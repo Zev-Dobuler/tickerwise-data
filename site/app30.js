@@ -145,3 +145,56 @@ const tick = () => { if (base(location.hash) === '#/tools') tools(); bar(); erDa
 let pend = 0; new MutationObserver(() => { if (pend) return; pend = 1; setTimeout(() => { pend = 0; tick(); }, 80); }).observe(app, { childList: true, subtree: true });
 window.addEventListener('hashchange', () => { setTimeout(tick, 60); setTimeout(tick, 600); }); setTimeout(tick, 300);
 })();
+
+/* Desktop header (Zev, Dec 1, 2026: "the header has become so stuffed with links that the search bar is so small that it's unusable").
+   Above 980px: logo | wide search | Markets ▾  Screener  Research ▾  Trading ▾ | ⭐ watchlist  🔔  account | Upgrade.
+   Click (not hover) dropdowns. The phone menu (burger, 980px and below) is unchanged: the original links stay in #navlinks for it. */
+(function () {
+  if (window.TWNAV2) return; window.TWNAV2 = 1;
+  const M = [
+    ['Markets', [['#/markets', 'Market Overview', 'Indexes, sectors, movers and sentiment'], ['#/themes', 'Themes', 'AI, defense, space, quantum and more'], ['#/insights', 'Insights', 'News and articles'], ['#/calendar', 'Earnings Calendar', 'Who reports and when']]],
+    ['#/screener', 'Screener'],
+    ['Research', [['#/compare', 'Compare', 'Stocks side by side'], ['#/investors', 'Investors', 'What famous investors and Congress buy'], ['#/xray', 'Portfolio Check', 'X-Ray, risk scan, crash test, correlation'], ['#/tools', 'All Tools', 'Every Tickerwise tool']]],
+    ['Trading', [['#/paper', 'Paper Trading', 'Practice with $100K, free'], ['#/social', 'Social Trading', 'Follow real investors (Pro)'], ['#/pick5', 'Contests', 'Pick 5, predictions and leagues']]]];
+  const st = document.createElement('style'); st.textContent = `#tw-nav2,#tw-wl,#tw-up{display:none}
+@media(min-width:981px){header.nav #navlinks{display:none!important}
+header.nav .nav-search{order:2;flex:1 1 auto;max-width:430px;min-width:260px;margin-left:8px}
+header.nav #tw-nav2{order:3;display:flex;align-items:center;gap:2px;margin-left:auto}
+header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}
+#tw-nav2>a,#tw-nav2 .dd>button{color:var(--ink2,#334155);font:600 14px Inter,sans-serif;padding:8px 11px;border-radius:10px;border:0;background:none;cursor:pointer;white-space:nowrap;text-decoration:none;display:inline-flex;align-items:center;gap:4px}
+#tw-nav2>a:hover,#tw-nav2 .dd>button:hover,#tw-nav2 .dd.open>button{background:#F1F5FB}
+#tw-nav2 .on,#tw-nav2 .dd.on>button{color:var(--ink,#0B1B3F);background:#EEF3FB}
+#tw-nav2 .dd{position:relative}#tw-nav2 .dd>button i{font-style:normal;font-size:10px;opacity:.6;transition:transform .15s}#tw-nav2 .dd.open>button i{transform:rotate(180deg)}
+#tw-nav2 .mn{display:none;position:absolute;top:calc(100% + 6px);left:0;min-width:270px;background:#fff;border:1px solid var(--line,#E2E8F0);border-radius:14px;box-shadow:0 18px 40px -12px rgba(11,27,63,.25);padding:6px;z-index:1000}
+#tw-nav2 .dd.open .mn{display:block}#tw-nav2 .mn a{display:block;padding:9px 12px;border-radius:10px;text-decoration:none}#tw-nav2 .mn a:hover,#tw-nav2 .mn a.on{background:#F1F5FB}
+#tw-nav2 .mn b{display:block;font:700 14px Inter,sans-serif;color:#0B1B3F}#tw-nav2 .mn span{display:block;font:500 12.5px Inter,sans-serif;color:#64748B;margin-top:1px}
+#tw-wl{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;border:1px solid var(--line,#E2E8F0);background:#fff;font-size:17px;text-decoration:none}#tw-wl:hover,#tw-wl.on{background:#FFF7E0;border-color:#F5C451}
+#tw-up{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:10px;background:linear-gradient(120deg,#4C1D95,#7C3AED);color:#fff!important;font:700 13.5px Inter,sans-serif;text-decoration:none;white-space:nowrap}}
+@media(min-width:981px) and (max-width:1180px){#tw-nav2>a,#tw-nav2 .dd>button{padding:8px 8px;font-size:13.5px}header.nav .nav-search{min-width:200px}}`; document.head.appendChild(st);
+  const $ = (s, r) => (r || document).querySelector(s);
+  const base = () => '#/' + location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0];
+  function build() {
+    const h = $('header.nav .nav-in'); if (!h) return;
+    if (!$('#tw-nav2', h)) {
+      const n = document.createElement('nav'); n.id = 'tw-nav2'; n.setAttribute('aria-label', 'Main');
+      n.innerHTML = M.map(m => typeof m[1] === 'string' ? `<a href="${m[0]}" data-h="${m[0]}">${m[1]}</a>` : `<div class="dd" data-k="${m[0]}"><button type="button" aria-expanded="false">${m[0]} <i>▾</i></button><div class="mn">${m[1].map(x => `<a href="${x[0]}" data-h="${x[0]}"><b>${x[1]}</b><span>${x[2]}</span></a>`).join('')}</div></div>`).join('');
+      const s = $('.nav-search', h); (s || h.lastChild).after(n);
+      n.querySelectorAll('.dd>button').forEach(b => b.onclick = e => { e.stopPropagation(); const d = b.parentNode, o = !d.classList.contains('open'); n.querySelectorAll('.dd').forEach(x => { x.classList.remove('open'); x.firstChild.setAttribute('aria-expanded', 'false'); }); if (o) { d.classList.add('open'); b.setAttribute('aria-expanded', 'true'); } });
+      n.querySelectorAll('.mn a').forEach(a => a.addEventListener('click', () => n.querySelectorAll('.dd').forEach(x => x.classList.remove('open'))));
+    }
+    const c = $('.nav-cta', h);
+    if (c && !$('#tw-wl', c)) c.insertAdjacentHTML('afterbegin', '<a id="tw-wl" href="#/watchlist" title="Watchlist" aria-label="Watchlist">⭐</a>');
+    if (c && !$('#tw-up', c)) c.insertAdjacentHTML('beforeend', '<a id="tw-up" href="#/plans">Upgrade</a>');
+    mark();
+  }
+  function mark() { const b = base(), n = $('#tw-nav2'); if (!n) return;
+    n.querySelectorAll('[data-h]').forEach(a => a.classList.toggle('on', a.dataset.h === b));
+    n.querySelectorAll('.dd').forEach(d => d.classList.toggle('on', !!d.querySelector('a.on')));
+    const w = $('#tw-wl'); if (w) w.classList.toggle('on', b === '#/watchlist'); }
+  document.addEventListener('click', e => { if (!e.target.closest || !e.target.closest('#tw-nav2 .dd')) document.querySelectorAll('#tw-nav2 .dd.open').forEach(x => x.classList.remove('open')); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelectorAll('#tw-nav2 .dd.open').forEach(x => x.classList.remove('open')); });
+  window.addEventListener('hashchange', () => { document.querySelectorAll('#tw-nav2 .dd.open').forEach(x => x.classList.remove('open')); mark(); });
+  const hd = document.querySelector('header.nav'); if (hd) new MutationObserver(() => { if (!document.getElementById('tw-nav2') || !document.getElementById('tw-wl') || !document.getElementById('tw-up')) build(); }).observe(hd, { childList: true, subtree: true });
+  build(); setTimeout(build, 800);
+  const q = document.getElementById('navq'); if (q) q.placeholder = 'Search any stock or theme…';
+})();
