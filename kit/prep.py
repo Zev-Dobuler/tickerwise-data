@@ -31,4 +31,8 @@ if o.themes: shutil.copy(o.themes, T + 'data/themes.json')
 k = os.path.dirname(os.path.abspath(__file__))
 for f in glob.glob(k + '/*.py'): shutil.copy(f, T + 'build/')
 for f in ('report-tw.js', 'report.css'): shutil.copy(os.path.join(k, f), T + 'prev/' + f)
+# report.py reads these page files from prev/ (FileNotFoundError: prev/bet.js without this)
+for f in ('bet.js', 'x.js', 'm.js', 'crashes.js', 'oh.js'):
+    if os.path.exists(T + 'page/' + f): shutil.copy(T + 'page/' + f, T + 'prev/' + f)
+    else: print('WARNING: page file missing, not copied to prev/:', f)
 print('datasets', n, 'holdings', len(rows), 'page files', len(os.listdir(T + 'page')))
