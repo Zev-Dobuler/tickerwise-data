@@ -148,7 +148,7 @@ window.addEventListener('hashchange', () => { setTimeout(tick, 60); setTimeout(t
 
 /* Desktop header (Zev, Dec 1, 2026: "the header has become so stuffed with links that the search bar is so small that it's unusable").
    Above 980px: logo | search | Markets ▾  Screener  Paper Trading  Compare  Research ▾  Trading ▾ (6 items, Dec 1) | ⭐ watchlist  🔔  account | Upgrade.
-   Click (not hover) dropdowns. The phone menu (burger, 980px and below) is unchanged: the original links stay in #navlinks for it. */
+   Click (not hover) dropdowns. The phone menu (burger, 980px and below) uses #navlinks, reordered by phone() to match this header. */
 (function () {
   if (window.TWNAV2) return; window.TWNAV2 = 1;
   const M = [
@@ -194,14 +194,34 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
     if (c && !$('#tw-up', c)) c.insertAdjacentHTML('beforeend', '<a id="tw-up" href="#/plans">Upgrade</a>');
     mark();
   }
-  function mark() { const b = base(), n = $('#tw-nav2'); if (!n) return;
+  /* Phone menu (980px and below) mirrors the desktop header (Zev, Dec 1, 2026): same links, same order, grouped under the same headings, plus Home, Watchlist and Plans.
+     Other modules add their own #navlinks links by data-r; this adds the missing ones and reorders, only when the order is off (no observer loop). */
+  const PH = [['', [['#/', 'home', 'Home']]], ['Markets', [['#/markets', 'markets', 'Market Overview'], ['#/themes', 'themes', 'Themes'], ['#/insights', 'insights', 'Insights'], ['#/calendar', 'calendar', 'Earnings Calendar']]],
+    ['', [['#/screener', 'screener', 'Screener'], ['#/paper', 'paper', 'Paper Trading'], ['#/compare', 'compare', 'Compare']]],
+    ['Research', [['#/investors', 'investors', 'Investors'], ['#/xray', 'xray', 'Portfolio Check'], ['#/tools', 'tools', 'All Tools']]],
+    ['Trading', [['#/social', 'social', 'Social Trading'], ['#/pick5', 'pick5', 'Contests'], ['#/community', 'community', 'Community']]],
+    ['', [['#/watchlist', 'watchlist', 'Watchlist'], ['#/plans', 'plans', 'Plans']]]];
+  const phs = document.createElement('style'); phs.textContent = '#navlinks .nl-h{display:none}@media(max-width:980px){#navlinks .nl-h{display:block;font:700 11px Inter,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#94A3B8;padding:14px 14px 4px;border-top:1px solid #EEF2F7;margin-top:6px}}'; document.head.appendChild(phs);
+  function phone() { const n = $('#navlinks'); if (!n) return; const want = [];
+    PH.forEach(g => { if (g[0]) want.push('h:' + g[0]); g[1].forEach(x => want.push(x[1])); });
+    const now = [...n.children].map(e => e.classList.contains('nl-h') ? 'h:' + e.textContent : (e.dataset.r || '?'));
+    if (now.join() === want.join()) return;
+    const by = {}; n.querySelectorAll('a[data-r]').forEach(a => { if (!by[a.dataset.r]) by[a.dataset.r] = a; });
+    const fr = document.createDocumentFragment();
+    PH.forEach(g => { if (g[0]) { const h = document.createElement('div'); h.className = 'nl-h'; h.textContent = g[0]; fr.appendChild(h); }
+      g[1].forEach(x => { let a = by[x[1]]; if (!a) { a = document.createElement('a'); a.href = x[0]; a.dataset.r = x[1]; a.textContent = x[2]; }
+        else if (x[1] !== 'tools' && a.textContent.trim() !== x[2]) a.textContent = x[2]; fr.appendChild(a); }); });
+    [...n.children].forEach(e => { if (e.classList.contains('nl-h') || !PH.some(g => g[1].some(x => x[1] === e.dataset.r))) e.remove(); });
+    n.appendChild(fr); }
+  function mark() { phone(); const b = base(), nl = $('#navlinks'); if (nl) ['calendar', 'xray', 'pick5', 'community', 'watchlist'].forEach(r => { const a = nl.querySelector(`a[data-r="${r}"]`); if (a) a.classList.toggle('on', b === '#/' + r); });
+    const n = $('#tw-nav2'); if (!n) return;
     n.querySelectorAll('[data-h]').forEach(a => a.classList.toggle('on', a.dataset.h === b));
     n.querySelectorAll('.dd').forEach(d => d.classList.toggle('on', !!d.querySelector('a.on')));
     const w = $('#tw-wl'); if (w) w.classList.toggle('on', b === '#/watchlist'); }
   document.addEventListener('click', e => { if (!e.target.closest || !e.target.closest('#tw-nav2 .dd')) document.querySelectorAll('#tw-nav2 .dd.open').forEach(x => x.classList.remove('open')); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelectorAll('#tw-nav2 .dd.open').forEach(x => x.classList.remove('open')); });
   window.addEventListener('hashchange', () => { document.querySelectorAll('#tw-nav2 .dd.open').forEach(x => x.classList.remove('open')); mark(); });
-  const hd = document.querySelector('header.nav'); if (hd) new MutationObserver(() => { { const b = document.getElementById('r3-bell'), w = document.getElementById('tw-wl'); if (!document.getElementById('tw-nav2') || !w || !document.getElementById('tw-up') || (b && (b.compareDocumentPosition(w) & 4))) build(); } }).observe(hd, { childList: true, subtree: true });
+  const hd = document.querySelector('header.nav'); if (hd) new MutationObserver(() => { { const b = document.getElementById('r3-bell'), w = document.getElementById('tw-wl'); phone(); if (!document.getElementById('tw-nav2') || !w || !document.getElementById('tw-up') || (b && (b.compareDocumentPosition(w) & 4))) build(); } }).observe(hd, { childList: true, subtree: true });
   build(); setTimeout(build, 800);
   const q = document.getElementById('navq'); if (q) q.placeholder = 'Search any stock or theme…';
 })();
