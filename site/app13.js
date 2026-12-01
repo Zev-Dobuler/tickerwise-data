@@ -261,8 +261,8 @@ function legendWatch(id) { const F = FI(); if (!F || $('#tt-lw', app)) return; c
   b.title = 'Adds ' + top.join(', ') + ' to your watchlist'; b.onclick = () => { const W = jget('tw-watchlist', []); top.forEach(t => { if (!W.includes(t)) W.push(t); }); jset('tw-watchlist', W); location.hash = '#/watchlist'; location.reload(); }; fb.after(b); }
 
 /* ---------- nav + router ---------- */
-function navBadge() { const a = $('#navlinks a[data-r="tools"]'); if (!a) return; const u = unread(); a.innerHTML = 'Tools' + (u ? `<span class="tt-badge">${u}</span>` : ''); }
-function nav() { const n = $('#navlinks'); if (!n) return; if (!$('a[data-r="tools"]', n)) { const a = document.createElement('a'); a.href = '#/tools'; a.dataset.r = 'tools'; a.textContent = 'Tools'; n.appendChild(a); navBadge(); } }
+function navBadge() { const a = $('#navlinks a[data-r="tools"]'); if (!a) return; const u = unread(); a.innerHTML = 'All Tools' + (u ? `<span class="tt-badge">${u}</span>` : ''); }
+function nav() { const n = $('#navlinks'); if (!n) return; if (!$('a[data-r="tools"]', n)) { const a = document.createElement('a'); a.href = '#/tools'; a.dataset.r = 'tools'; a.textContent = 'All Tools'; n.appendChild(a); navBadge(); } }
 const PAGES = { tools, briefing, signals, xray, alerts: alertsPage, learn };
 function route() {
   nav(); const p = location.hash.replace(/^#\/?/, '').split('#')[0].split('/'); $$('#navlinks a').forEach(a => { if (a.dataset.r === 'tools') a.classList.toggle('on', !!PAGES[p[0]]); });
