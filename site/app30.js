@@ -175,10 +175,10 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}
   const base = () => '#/' + location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0];
   function build() {
     const h = $('header.nav .nav-in'); if (!h) return;
-    if (!$('#tw-nav2', h)) {
-      const n = document.createElement('nav'); n.id = 'tw-nav2'; n.setAttribute('aria-label', 'Main');
-      n.innerHTML = M.map(m => typeof m[1] === 'string' ? `<a href="${m[0]}" data-h="${m[0]}">${m[1]}</a>` : `<div class="dd" data-k="${m[0]}"><button type="button" aria-expanded="false">${m[0]} <i>▾</i></button><div class="mn">${m[1].map(x => `<a href="${x[0]}" data-h="${x[0]}"><b>${x[1]}</b><span>${x[2]}</span></a>`).join('')}</div></div>`).join('');
-      const s = $('.nav-search', h); (s || h.lastChild).after(n);
+    let n = $('#tw-nav2', h);
+    if (!n) { n = document.createElement('nav'); n.id = 'tw-nav2'; n.setAttribute('aria-label', 'Main'); const s = $('.nav-search', h); (s || h.lastChild).after(n); }
+    if (!n.dataset.b) { /* index.html ships this same markup so the header never flashes the old links; here it is (re)built from M and wired */
+      n.dataset.b = 1; n.innerHTML = M.map(m => typeof m[1] === 'string' ? `<a href="${m[0]}" data-h="${m[0]}">${m[1]}</a>` : `<div class="dd" data-k="${m[0]}"><button type="button" aria-expanded="false">${m[0]} <i>▾</i></button><div class="mn">${m[1].map(x => `<a href="${x[0]}" data-h="${x[0]}"><b>${x[1]}</b><span>${x[2]}</span></a>`).join('')}</div></div>`).join('');
       n.querySelectorAll('.dd>button').forEach(b => b.onclick = e => { e.stopPropagation(); const d = b.parentNode, o = !d.classList.contains('open'); n.querySelectorAll('.dd').forEach(x => { x.classList.remove('open'); x.firstChild.setAttribute('aria-expanded', 'false'); }); if (o) { d.classList.add('open'); b.setAttribute('aria-expanded', 'true'); } });
       n.querySelectorAll('.mn a').forEach(a => a.addEventListener('click', () => n.querySelectorAll('.dd').forEach(x => x.classList.remove('open'))));
     }
