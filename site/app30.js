@@ -181,8 +181,12 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
     if (!n) { n = document.createElement('nav'); n.id = 'tw-nav2'; n.setAttribute('aria-label', 'Main'); const s = $('.nav-search', h); (s || h.lastChild).after(n); }
     if (!n.dataset.b) { /* index.html ships this same markup so the header never flashes the old links; here it is (re)built from M and wired */
       n.dataset.b = 1; n.innerHTML = M.map(m => typeof m[1] === 'string' ? `<a href="${m[0]}" data-h="${m[0]}">${m[1]}</a>` : `<div class="dd" data-k="${m[0]}"><button type="button" aria-expanded="false">${m[0]} <i>▾</i></button><div class="mn">${m[1].map(x => `<a href="${x[0]}" data-h="${x[0]}"><b>${x[1]}</b><span>${x[2]}</span></a>`).join('')}</div></div>`).join('');
-      n.querySelectorAll('.dd>button').forEach(b => b.onclick = e => { e.stopPropagation(); const d = b.parentNode, o = !d.classList.contains('open'); n.querySelectorAll('.dd').forEach(x => { x.classList.remove('open'); x.firstChild.setAttribute('aria-expanded', 'false'); }); if (o) { d.classList.add('open'); b.setAttribute('aria-expanded', 'true'); } });
+      const hov = window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches; n.querySelectorAll('.dd>button').forEach(b => b.onclick = e => { e.stopPropagation(); const d = b.parentNode, o = hov || !d.classList.contains('open'); n.querySelectorAll('.dd').forEach(x => { x.classList.remove('open'); x.firstChild.setAttribute('aria-expanded', 'false'); }); if (o) { d.classList.add('open'); b.setAttribute('aria-expanded', 'true'); } });
       n.querySelectorAll('.mn a').forEach(a => a.addEventListener('click', () => n.querySelectorAll('.dd').forEach(x => x.classList.remove('open'))));
+      /* hover opens the menu too (Zev, Dec 1, 2026), on mouse/trackpad screens; click still works, and touch uses click */
+      if (window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches) n.querySelectorAll('.dd').forEach(d => { let t;
+        d.addEventListener('mouseenter', () => { clearTimeout(t); t = setTimeout(() => { n.querySelectorAll('.dd').forEach(x => { if (x !== d) x.classList.remove('open'); }); d.classList.add('open'); d.firstChild.setAttribute('aria-expanded', 'true'); }, 80); });
+        d.addEventListener('mouseleave', () => { clearTimeout(t); t = setTimeout(() => { d.classList.remove('open'); d.firstChild.setAttribute('aria-expanded', 'false'); }, 250); }); });
     }
     const c = $('.nav-cta', h);
     if (c && !$('#tw-wl', c)) c.insertAdjacentHTML('afterbegin', '<a id="tw-wl" href="#/watchlist" title="Watchlist" aria-label="Watchlist">⭐</a>');
