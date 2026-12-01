@@ -147,18 +147,20 @@ window.addEventListener('hashchange', () => { setTimeout(tick, 60); setTimeout(t
 })();
 
 /* Desktop header (Zev, Dec 1, 2026: "the header has become so stuffed with links that the search bar is so small that it's unusable").
-   Above 980px: logo | wide search | Markets ▾  Screener  Research ▾  Trading ▾ | ⭐ watchlist  🔔  account | Upgrade.
+   Above 980px: logo | search | Markets ▾  Screener  Paper Trading  Compare  Research ▾  Trading ▾ (6 items, Dec 1) | ⭐ watchlist  🔔  account | Upgrade.
    Click (not hover) dropdowns. The phone menu (burger, 980px and below) is unchanged: the original links stay in #navlinks for it. */
 (function () {
   if (window.TWNAV2) return; window.TWNAV2 = 1;
   const M = [
     ['Markets', [['#/markets', 'Market Overview', 'Indexes, sectors, movers and sentiment'], ['#/themes', 'Themes', 'AI, defense, space, quantum and more'], ['#/insights', 'Insights', 'News and articles'], ['#/calendar', 'Earnings Calendar', 'Who reports and when']]],
     ['#/screener', 'Screener'],
-    ['Research', [['#/compare', 'Compare', 'Stocks side by side'], ['#/investors', 'Investors', 'What famous investors and Congress buy'], ['#/xray', 'Portfolio Check', 'X-Ray, risk scan, crash test, correlation'], ['#/tools', 'All Tools', 'Every Tickerwise tool']]],
-    ['Trading', [['#/paper', 'Paper Trading', 'Practice with $100K, free'], ['#/social', 'Social Trading', 'Follow real investors (Pro)'], ['#/pick5', 'Contests', 'Pick 5, predictions and leagues']]]];
+    ['#/paper', 'Paper Trading'],
+    ['#/compare', 'Compare'],
+    ['Research', [['#/investors', 'Investors', 'What famous investors and Congress buy'], ['#/xray', 'Portfolio Check', 'X-Ray, risk scan, crash test, correlation'], ['#/tools', 'All Tools', 'Every Tickerwise tool']]],
+    ['Trading', [['#/social', 'Social Trading', 'Follow real investors (Pro)'], ['#/pick5', 'Contests', 'Pick 5, predictions and leagues'], ['#/community', 'Community', 'Discussions, members and groups']]]];
   const st = document.createElement('style'); st.textContent = `#tw-nav2,#tw-wl,#tw-up{display:none}
 @media(min-width:981px){header.nav #navlinks{display:none!important}
-header.nav .nav-search{order:2;flex:1 1 auto;max-width:430px;min-width:260px;margin-left:8px}
+header.nav .nav-search{order:2;flex:1 1 auto;max-width:300px;min-width:170px;margin-left:8px}
 header.nav #tw-nav2{order:3;display:flex;align-items:center;gap:2px;margin-left:auto}
 header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}
 #tw-nav2>a,#tw-nav2 .dd>button{color:var(--ink2,#334155);font:600 14px Inter,sans-serif;padding:8px 11px;border-radius:10px;border:0;background:none;cursor:pointer;white-space:nowrap;text-decoration:none;display:inline-flex;align-items:center;gap:4px}
@@ -170,7 +172,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}
 #tw-nav2 .mn b{display:block;font:700 14px Inter,sans-serif;color:#0B1B3F}#tw-nav2 .mn span{display:block;font:500 12.5px Inter,sans-serif;color:#64748B;margin-top:1px}
 #tw-wl{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;border:1px solid var(--line,#E2E8F0);background:#fff;font-size:17px;text-decoration:none}#tw-wl:hover,#tw-wl.on{background:#FFF7E0;border-color:#F5C451}
 #tw-up{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:10px;background:linear-gradient(120deg,#4C1D95,#7C3AED);color:#fff!important;font:700 13.5px Inter,sans-serif;text-decoration:none;white-space:nowrap}}
-@media(min-width:981px) and (max-width:1180px){#tw-nav2>a,#tw-nav2 .dd>button{padding:8px 8px;font-size:13.5px}header.nav .nav-search{min-width:200px}}`; document.head.appendChild(st);
+@media(min-width:981px) and (max-width:1180px){#tw-nav2>a,#tw-nav2 .dd>button{padding:8px 8px;font-size:13.5px}header.nav .nav-search{min-width:140px}}`; document.head.appendChild(st);
   const $ = (s, r) => (r || document).querySelector(s);
   const base = () => '#/' + location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0];
   function build() {
