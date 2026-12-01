@@ -162,8 +162,8 @@ window.addEventListener('hashchange', () => { setTimeout(tick, 60); setTimeout(t
 @media(min-width:981px){header.nav #navlinks{display:none!important}
 header.nav .nav-search{order:2;flex:1 1 auto;max-width:300px;min-width:170px;margin-left:8px}
 header.nav #tw-nav2{order:3;display:flex;align-items:center;gap:2px;margin-left:auto}
-header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}
-#tw-nav2>a,#tw-nav2 .dd>button{color:var(--ink2,#334155);font:600 14px Inter,sans-serif;padding:8px 11px;border-radius:10px;border:0;background:none;cursor:pointer;white-space:nowrap;text-decoration:none;display:inline-flex;align-items:center;gap:4px}
+header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.nav .wrap.nav-in{max-width:1380px}
+#tw-nav2>a,#tw-nav2 .dd>button{color:var(--ink2,#334155);font:600 14px Inter,sans-serif;padding:8px 9px;border-radius:10px;border:0;background:none;cursor:pointer;white-space:nowrap;text-decoration:none;display:inline-flex;align-items:center;gap:4px}
 #tw-nav2>a:hover,#tw-nav2 .dd>button:hover,#tw-nav2 .dd.open>button{background:#F1F5FB}
 #tw-nav2 .on,#tw-nav2 .dd.on>button{color:var(--ink,#0B1B3F);background:#EEF3FB}
 #tw-nav2 .dd{position:relative}#tw-nav2 .dd>button i{font-style:normal;font-size:10px;opacity:.6;transition:transform .15s}#tw-nav2 .dd.open>button i{transform:rotate(180deg)}
