@@ -172,7 +172,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
 #tw-nav2 .mn b{display:block;font:700 14px Inter,sans-serif;color:#0B1B3F}#tw-nav2 .mn span{display:block;font:500 12.5px Inter,sans-serif;color:#64748B;margin-top:1px}
 #tw-wl{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;border:1px solid var(--line,#E2E8F0);background:#fff;font-size:17px;text-decoration:none}#tw-wl:hover,#tw-wl.on{background:#FFF7E0;border-color:#F5C451}
 #tw-up{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:10px;background:linear-gradient(120deg,#4C1D95,#7C3AED);color:#fff!important;font:700 13.5px Inter,sans-serif;text-decoration:none;white-space:nowrap}}
-@media(min-width:981px) and (max-width:1180px){#tw-nav2>a,#tw-nav2 .dd>button{padding:8px 8px;font-size:13.5px}header.nav .nav-search{min-width:140px}}`; document.head.appendChild(st);
+@media(min-width:981px) and (max-width:1320px){#tw-nav2>a,#tw-nav2 .dd>button{padding:7px 6px;font-size:13px}header.nav .nav-search{min-width:120px}#tw-up{padding:0 10px}header.nav .nav-in{gap:10px}}`; document.head.appendChild(st);
   const $ = (s, r) => (r || document).querySelector(s);
   const base = () => '#/' + location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0];
   function build() {
