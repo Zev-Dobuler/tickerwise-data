@@ -184,6 +184,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}
     }
     const c = $('.nav-cta', h);
     if (c && !$('#tw-wl', c)) c.insertAdjacentHTML('afterbegin', '<a id="tw-wl" href="#/watchlist" title="Watchlist" aria-label="Watchlist">⭐</a>');
+    const bl = c && $('#r3-bell', c), wl = c && $('#tw-wl', c); if (bl && wl && bl.compareDocumentPosition(wl) & 4) bl.before(wl); /* star before the bell */
     if (c && !$('#tw-up', c)) c.insertAdjacentHTML('beforeend', '<a id="tw-up" href="#/plans">Upgrade</a>');
     mark();
   }
@@ -194,7 +195,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}
   document.addEventListener('click', e => { if (!e.target.closest || !e.target.closest('#tw-nav2 .dd')) document.querySelectorAll('#tw-nav2 .dd.open').forEach(x => x.classList.remove('open')); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelectorAll('#tw-nav2 .dd.open').forEach(x => x.classList.remove('open')); });
   window.addEventListener('hashchange', () => { document.querySelectorAll('#tw-nav2 .dd.open').forEach(x => x.classList.remove('open')); mark(); });
-  const hd = document.querySelector('header.nav'); if (hd) new MutationObserver(() => { if (!document.getElementById('tw-nav2') || !document.getElementById('tw-wl') || !document.getElementById('tw-up')) build(); }).observe(hd, { childList: true, subtree: true });
+  const hd = document.querySelector('header.nav'); if (hd) new MutationObserver(() => { { const b = document.getElementById('r3-bell'), w = document.getElementById('tw-wl'); if (!document.getElementById('tw-nav2') || !w || !document.getElementById('tw-up') || (b && (b.compareDocumentPosition(w) & 4))) build(); } }).observe(hd, { childList: true, subtree: true });
   build(); setTimeout(build, 800);
   const q = document.getElementById('navq'); if (q) q.placeholder = 'Search any stock or theme…';
 })();
