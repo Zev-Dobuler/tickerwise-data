@@ -324,20 +324,15 @@ function route() { const p = location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0
 window.addEventListener('hashchange', () => setTimeout(route, 60));
 route();
 /* Watchlist summary (Zev, Dec 3, 2026): average analyst upside, score and risk across the watchlist, each stock counted equally */
-function wlSum() { if ((location.hash || '').split('?')[0] !== '#/watchlist') return; const app = $('#app'); if (!app || $('#tw-wlsum', app)) return;
+function wlSum() { if ((location.hash || '').split('?')[0] !== '#/watchlist') return; const k = document.querySelector('#dl-ws .dl-k'); if (!k || k.querySelector('[data-twx]')) return;
   let W = []; try { W = JSON.parse(localStorage.getItem('tw-watchlist') || '[]') || []; } catch (e) {} if (!W.length) return;
-  const anchor = app.querySelector('.card') || app.querySelector('.wrap'); if (!anchor) return;
   const avg = f => { const v = W.map(f).filter(x => x != null && isFinite(x)); return v.length ? { v: v.reduce((a, b) => a + b, 0) / v.length, n: v.length } : null; };
   const BY = (window.TWX || {}).BY || {};
   const up = avg(t => { const A = (TW.AN || {})[t], l = last(t); return A && nz(A[0]) && l && l.c ? (A[0] / l.c - 1) * 100 : null; });
-  const sc = avg(t => nz((BY[t] || {}).ws) ? BY[t].ws : null), rk = avg(t => riskOf({ s: BY[t] || {} }));
-  const d = document.createElement('div'); d.id = 'tw-wlsum'; d.className = 'mp-k'; d.style.margin = '0 0 16px';
-  d.innerHTML = `<div title="Average upside to the average analyst price target across your watchlist, each stock counted equally."><span>Watchlist Upside</span><b class="${cl(up && up.v)}">${up ? pct(up.v) : '—'}</b><small>${up ? 'average to analyst targets · ' + up.n + ' of ' + W.length + ' stocks' : 'no analyst targets yet'}</small></div>
-    <div><span>Average Tickerwise Score</span><b>${sc ? sc.v.toFixed(1) + '/10' : '—'}</b><small>${sc ? sc.n + ' scored stocks' : ''}</small></div>
-    <div title="Average exposure to the 12 risks on each stock's risk radar (1 = low, 10 = high)."><span>Average Risk</span><b style="color:${riskCol(rk && rk.v)}">${rk ? rk.v.toFixed(1) + '/10 · ' + riskLab(rk.v) : '—'}</b><small>each stock counted equally</small></div>`;
-  anchor.parentNode.insertBefore(d, anchor); }
+  const rk = avg(t => riskOf({ s: BY[t] || {} }));
+  k.insertAdjacentHTML('beforeend', `<div data-twx="up" title="Average upside to the average analyst price target across your watchlist, each stock counted equally."><span>Analyst Upside</span><b class="${cl(up && up.v)}">${up ? pct(up.v) : '—'}</b><small>${up ? 'average · ' + up.n + ' of ' + W.length + ' with targets' : 'no analyst targets yet'}</small></div><div data-twx="rk" title="Average exposure to the 12 risks on each stock's risk radar (1 = low, 10 = high), each stock counted equally."><span>Average Risk</span><b style="color:${riskCol(rk && rk.v)}">${rk ? rk.v.toFixed(1) + '/10' : '—'}</b><small>${rk ? riskLab(rk.v) + ' · 12-risk radar' : ''}</small></div>`); }
 window.addEventListener('hashchange', () => { [200, 700, 1500].forEach(ms => setTimeout(wlSum, ms)); });
 [400, 1200, 2500].forEach(ms => setTimeout(wlSum, ms));
-{ const ap = document.getElementById('app'); if (ap) new MutationObserver(() => { if ((location.hash || '').split('?')[0] === '#/watchlist' && !document.getElementById('tw-wlsum')) setTimeout(wlSum, 50); }).observe(ap, { childList: true }); }
+{ const ap = document.getElementById('app'); if (ap) new MutationObserver(() => { if ((location.hash || '').split('?')[0] === '#/watchlist' && !document.querySelector('#dl-ws [data-twx]')) setTimeout(wlSum, 50); }).observe(ap, { childList: true, subtree: true }); }
 window.TWMPAPI = { calc, load, parseImport, page };
 })();
