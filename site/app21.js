@@ -71,6 +71,23 @@ function hourglass() { const sp = day('SPY'), el = frame('hourglass', 'Trading d
     g.fillStyle = '#fff'; g.font = '800 22px Inter'; g.textAlign = W < 600 ? 'center' : 'right'; const tx = W < 600 ? W / 2 : cx - hw - 30, left = 960 - s.m; g.fillText(s.open ? `${Math.floor(left / 60)}h ${left % 60}m left` : !s.wk ? 'Weekend' : s.m < 570 ? 'Opens 9:30 AM' : 'Closed for the day', tx, W < 600 ? bot + 0 : mid); g.font = '600 13px Inter'; g.fillStyle = '#CBD5E1'; if (W >= 600) g.fillText(`S&P 500 last close ${pct(sp)}`, tx, mid + 24); g.textAlign = 'left'; }); return el; }
 
 /* 6. FEAR & GREED TANK */
+/* Fear & Greed gauge (Zev, Dec 3, 2026: replaces the tank on Markets). Classic half-dial with five zones and a needle, plus how it read before. Data: CNN Fear & Greed Index via TW.MK.fg (nightly). */
+function fgauge() { const fg = MK.fg || { s: 50, r: 'neutral' }, v = clamp(+fg.s || 0, 0, 100);
+  const Z = [[0, 25, 'Extreme Fear', '#DC2626'], [25, 45, 'Fear', '#F97316'], [45, 55, 'Neutral', '#94A3B8'], [55, 75, 'Greed', '#4ADE80'], [75, 100, 'Extreme Greed', '#16A34A']];
+  const zone = x => Z.find(z => x < z[1] || z[1] === 100) || Z[2], cx = 210, cy = 200, R = 160, r0 = 112;
+  const pt = (a, rr) => [cx + rr * Math.cos(Math.PI * (1 - a / 100)), cy - rr * Math.sin(Math.PI * (1 - a / 100))];
+  const arc = (a, b, c) => { const [x1, y1] = pt(a, R), [x2, y2] = pt(b, R), [x3, y3] = pt(b, r0), [x4, y4] = pt(a, r0); return `<path d="M${x1} ${y1}A${R} ${R} 0 0 1 ${x2} ${y2}L${x3} ${y3}A${r0} ${r0} 0 0 0 ${x4} ${y4}Z" fill="${c}" opacity="${zone(v)[3] === c ? 1 : .45}" stroke="#0B1530" stroke-width="3"/>`; };
+  const lab = Z.map(z => { const m = (z[0] + z[1]) / 2, [x, y] = pt(m, R + 22); return `<text x="${x}" y="${y}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#CBD5E1">${z[2].replace(' ', ' ')}</text>`; }).join('');
+  const ticks = [0, 25, 50, 75, 100].map(t => { const [x, y] = pt(t, r0 - 12); return `<text x="${x}" y="${y + 4}" text-anchor="middle" font-size="10" fill="#94A3B8">${t}</text>`; }).join('');
+  const [nx, ny] = pt(v, R - 6), zc = zone(v);
+  const svg = `<svg viewBox="0 0 420 250" width="100%" role="img" aria-label="Fear and Greed Index ${v}, ${zc[2]}">${Z.map(z => arc(z[0], z[1], z[3])).join('')}${lab}${ticks}
+    <line id="fgN" x1="${cx}" y1="${cy}" x2="${nx}" y2="${ny}" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="11" fill="#fff"/>
+    <text x="${cx}" y="${cy + 42}" text-anchor="middle" font-size="40" font-weight="800" fill="#fff" font-family="Space Grotesk,Inter,sans-serif">${v}</text></svg>`;
+  const chip = (n, x) => x == null || x === '' ? '' : `<div style="flex:1;min-width:78px;border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:7px 8px;text-align:center"><div style="font:600 11px Inter,sans-serif;color:#94A3B8">${n}</div><div style="font:800 16px 'Space Grotesk',Inter,sans-serif;color:${zone(+x)[3]}">${x}</div><div style="font:600 10.5px Inter,sans-serif;color:#CBD5E1">${zone(+x)[2]}</div></div>`;
+  const inner = `<div class="fg-g"><div class="fg-w"><div style="text-align:center;font:800 18px 'Space Grotesk',Inter,sans-serif;color:${zc[3]};margin:-4px 0 10px">${zc[2]}</div>${svg}<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px">${chip('Previous close', fg.pc)}${chip('1 week ago', fg.pw)}${chip('1 month ago', fg.pm)}${chip('1 year ago', fg.py)}</div></div></div>`;
+  if (!document.getElementById('fg-css')) { const c = document.createElement('style'); c.id = 'fg-css'; c.textContent = '.fg-g{display:flex;justify-content:flex-end;align-items:center;padding:26px 34px 22px;min-height:300px;box-sizing:border-box}.fg-w{width:min(100%,430px)}@media(max-width:760px){.fg-g{justify-content:center;padding:170px 14px 18px}}'; document.head.appendChild(c); }
+  const el = frame('fgauge', 'Fear & Greed', `The market's mood: <em>${v}</em>.`, `CNN's Fear & Greed Index reads ${v} (${esc(fg.r || zc[2].toLowerCase())}). Under 25 is extreme fear, over 75 is extreme greed. Updated every night.`, '', inner);
+  return el; }
 function tank() { const fg = MK.fg || { s: 50, r: 'neutral' }, el = frame('tank', 'Fear & Greed', `The market's mood: <em>${fg.s}</em>.`, `CNN's Fear & Greed Index reads ${fg.s} (${esc(fg.r)}). The tank fills with greed and drains with fear. Move your mouse, or tilt your phone, to slosh it.`, `week ago ${fg.pw ?? '—'} · month ago ${fg.pm ?? '—'} · year ago ${fg.py ?? '—'}`);
   let tilt = 0, tv = 0; addEventListener('deviceorientation', e => { if (e.gamma != null) tilt = clamp(e.gamma / 45, -1, 1); });
   host(el, (g, W, H, t, m) => { g.clearRect(0, 0, W, H); const tw = Math.min(220, W * .35), th = H - 140, x0 = W < 600 ? (W - tw) / 2 : W * .66 - tw / 2, y0 = 118, lvl = y0 + th * (1 - fg.s / 100), target = m.on ? clamp((m.x - (x0 + tw / 2)) / tw, -1, 1) : tilt; tv += (target - tv) * .05;
@@ -151,7 +168,7 @@ function terminal() { const el = frame('term', 'Tickerwise terminal', 'Pro data,
   if (RM) { const c = cmds(); box.innerHTML = `<span class="c">tw&gt;</span> ${esc(c[0])}\n${c[1]}`; } else setTimeout(tick, 300); return el; }
 
 /* ---------- placement ---------- */
-const MAP = { markets: [tank], briefing: [headlines], calendar: [tides, subway], previews: [subway], signals: [warp], dashboard: [sound], goal: [mountains], timemachine: [mountains] };
+const MAP = { markets: [fgauge], briefing: [headlines], calendar: [tides, subway], previews: [subway], signals: [warp], dashboard: [sound], goal: [mountains], timemachine: [mountains] };
 function put(list, where, how) { if (!where) return; const box = document.createElement('div'); box.className = 'bx-set bx-set3'; box.style.cssText = 'display:flex;flex-direction:column;gap:18px'; list.forEach(f => { try { const e = f(); if (e) box.appendChild(e); } catch (er) { if (window.console) console.error(er); } }); if (box.children.length) where[how || 'prepend'](box); }
 function route() { const p = location.hash.replace(/^#\/?/, '').split('#')[0].split('?')[0].split('/'), k = p[0] || 'home'; let n = 0; const wait = (ok, fn) => { const go = () => { if (ok()) fn(); else if (n++ < 45) setTimeout(go, 200); }; setTimeout(go, 700); };
   if (k === 'showcase') { wait(() => $('#bx-gal') && $$('#bx-gal .bx').length >= 11 && !$('#bx-gal .bx-set3'), () => { const gal = $('#bx-gal'), T = BY.NVDA ? 'NVDA' : S[0].t, box = document.createElement('div'); box.className = 'bx-set3'; box.style.cssText = 'display:contents'; [['Hear the Market', sound], ['Bulls vs Bears Tug of War', tug], ['Fear & Greed Tank', tank], ['Morphing Ticker', morph], ['Headline Wall', headlines], ['Earnings Subway', subway], ['Thermal Camera', thermal], ['Rate Tides', tides], ['3D Stock Cube', () => cube(T)], ['Warp Speed', warp], ['Parallax Mountains', mountains]].forEach(([nm, f], i) => { const h = document.createElement('h4'); h.textContent = (12 + i) + '. ' + nm; box.appendChild(h); try { const e = f(); if (e) box.appendChild(e); } catch (er) { if (window.console) console.error(er); } }); gal.appendChild(box); const ph = $('#app .page-h p'); if (ph) ph.textContent = 'All 35 live data banners in one place. Every one is drawn in real time from real Tickerwise data.'; }); return; }
@@ -159,5 +176,5 @@ function route() { const p = location.hash.replace(/^#\/?/, '').split('#')[0].sp
   if (MAP[k] && !p[1]) wait(() => $('#app .sec .wrap') && !$('#app .bx-set3'), () => put(MAP[k], $('#app .sec .wrap'), $('#app .bx-set') ? 'append' : 'prepend'));
 }
 window.addEventListener('hashchange', () => setTimeout(route, 100)); setTimeout(route, 130);
-window.TWB3 = { ink, art, sound, tug, hourglass, tank, morph, headlines, subway, thermal, tides, cube, warp, mountains, terminal };
+window.TWB3 = { ink, art, sound, tug, hourglass, tank, fgauge, morph, headlines, subway, thermal, tides, cube, warp, mountains, terminal };
 })();
