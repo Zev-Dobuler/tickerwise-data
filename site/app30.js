@@ -173,6 +173,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
 #tw-pf{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;border:1px solid var(--line,#E2E8F0);background:#fff;font-size:17px;text-decoration:none}#tw-pf:hover,#tw-pf.on{background:#EEF6FF;border-color:#93C5FD}
 #tw-wl{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;border:1px solid var(--line,#E2E8F0);background:#fff;font-size:17px;text-decoration:none}#tw-wl:hover,#tw-wl.on{background:#FFF7E0;border-color:#F5C451}
 #tw-up{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:10px;background:linear-gradient(120deg,#4C1D95,#7C3AED);color:#fff!important;font:700 13.5px Inter,sans-serif;text-decoration:none;white-space:nowrap}}
+@media(min-width:981px) and (max-width:1120px){#tw-wl,#tw-pf,#r3-bell{width:34px!important;height:34px!important;font-size:15px!important}header.nav .nav-search{min-width:92px!important}header.nav .nav-cta{gap:6px!important}#tw-nav2>a,#tw-nav2 .dd>button{padding:7px 5px!important;font-size:12.5px!important}#tw-up{padding:0 8px!important}}
 @media(min-width:981px) and (max-width:1320px){#tw-nav2>a,#tw-nav2 .dd>button{padding:7px 6px;font-size:13px}header.nav .nav-search{min-width:120px}#tw-up{padding:0 10px}header.nav .nav-in{gap:10px}}`; document.head.appendChild(st);
   const $ = (s, r) => (r || document).querySelector(s);
   const base = () => '#/' + location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0];
