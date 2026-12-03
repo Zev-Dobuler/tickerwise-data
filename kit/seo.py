@@ -1,14 +1,16 @@
-"""Google-facing static stock pages for Tickerwise: /stocks/<ticker>.html for every stock plus /stocks/index.html.
-Built every night by run.sh from the public pub.json.gz (market data only, nothing about any portfolio), zipped to
-$TW_REPO/seo.zip and committed. The nightly task then uploads the zip to Wix (UploadHeadlessWebsiteFiles, attachments =
-the raw GitHub URL of seo.zip); Wix's own pages-sitemap.xml lists the pages and refreshes itself when they change.
-Pages stay noindex until go-live: set INDEX = True (or env TW_INDEX=1) when the site moves to its real domain, and
-change SITE to the real domain then.
-usage: python3 seo.py [pub.json.gz] [out.zip]"""
-import gzip, json, os, sys, zipfile, html, datetime
+"""Google-facing stock pages for Tickerwise (/stocks/<ticker>.html and /stocks/index.html).
+How it works (Dec 3, 2026): Wix hosts small "shell" pages that hold the title, canonical URL and a link to the app; the
+shell loads /stocks/s.js, which fetches this repo's seo/<ticker>.json (raw GitHub, refreshed every night by run.sh) and
+fills in the page: score, pillars, key numbers, Bull vs Bear, sector links, title and description. So the numbers
+are always last night's, and Wix only needs new shells when a stock is added (seo/pending.json lists those; the nightly
+task uploads them with the ExecuteWixAPI code in kit/seo_shell.js, then copies the list to seo/uploaded.json).
+Market data only, nothing about any portfolio. Pages stay noindex until go-live: set TW_INDEX=1 and re-upload every
+shell (seo_shell.js with ALL tickers) when the site moves to its real domain, and change SITE.
+usage: python3 seo.py [pub.json.gz] [out_dir]"""
+import gzip, json, os, sys, html, datetime
 REPO = os.environ.get('TW_REPO', '/home/claude/tickerwise-data')
 PUB = sys.argv[1] if len(sys.argv) > 1 else os.path.join(REPO, 'pub.json.gz')
-OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(REPO, 'seo.zip')
+OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(REPO, 'seo')
 SITE = os.environ.get('TW_SITE', 'https://headless-zbqantyityr-zev798-1406.wix-site-host.com')
 INDEX = os.environ.get('TW_INDEX') == '1'
 P = json.load(gzip.open(PUB))
@@ -59,7 +61,7 @@ def page(s):
     ld = '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@type': 'WebPage', 'name': title, 'description': desc, 'url': url,
           'dateModified': P['asof'], 'about': {'@type': 'Corporation', 'name': n, 'tickerSymbol': t},
           'publisher': {'@type': 'Organization', 'name': 'Tickerwise', 'url': SITE + '/'}}, ensure_ascii=False).replace('</', '<\\/') + '</script>'
-    h = [head(title, desc, url, ld), f'<p class="m"><a href="/">Tickerwise</a> › <a href="/stocks/">Stocks</a> › {E(s["sec"])} › {E(t)}</p>',
+    h = [f'<p class="m"><a href="/">Tickerwise</a> › <a href="/stocks/">Stocks</a> › {E(s["sec"])} › {E(t)}</p>',
          f'<h1>{E(n)} ({E(t)}) Stock Score and Analysis</h1><p class="m">{E(s["th"])} · updated {AS}</p>\n']
     if ws is not None:
         txt = f'The Tickerwise Score rates {E(t)} from 1 to 10 on five things that matter.'
@@ -89,16 +91,19 @@ def page(s):
     if more:
         h.append(f'<div class="c"><h2>More {E(s["sec"])} Stocks</h2><div class="g">' + ''.join(
             f'<a href="/stocks/{o["t"].lower()}.html">{E(o["t"])}' + (f' · {o["ws"]}/10' if o['ws'] is not None else '') + '</a>' for o in more) + '</div></div>')
-    h.append('</div>' + FOOT + '</body></html>')
-    return ''.join(h)
+    return {'title': title, 'desc': desc, 'ld': ld[len('<script type="application/ld+json">'):-len('</script>')], 'body': ''.join(h)}
 N = len(S)
-idx = [head(f'All {N} Stock Scores | Tickerwise', f'Tickerwise scores {N} stocks and ETFs from 1 to 10 on momentum, earnings, growth, profitability and financial health. Browse by sector.', f'{SITE}/stocks/'),
-       f'<h1>All {N} Stocks Scored by Tickerwise</h1><p>Every stock and ETF we cover, rated 1 to 10 on momentum, earnings, growth, profitability and financial health. Updated {AS}.</p>']
+idx = [f'<h1>All {N} Stocks Scored by Tickerwise</h1><p>Every stock and ETF we cover, rated 1 to 10 on momentum, earnings, growth, profitability and financial health. Updated {AS}.</p>']
 for sec in sorted(bysec):
     idx.append(f'<div class="c"><h2>{E(sec)}</h2><div class="g">' + ''.join(
         f'<a href="/stocks/{o["t"].lower()}.html">{E(o["t"])}' + (f' · {o["ws"]}/10' if o['ws'] is not None else '') + '</a>' for o in bysec[sec]) + '</div></div>')
-idx.append('<p style="text-align:center"><a class="cta" href="/">Open Tickerwise →</a></p></div>' + FOOT + '</body></html>')
-with zipfile.ZipFile(OUT, 'w', zipfile.ZIP_DEFLATED) as z:
-    z.writestr('stocks/index.html', ''.join(idx))
-    for s in S: z.writestr(f'stocks/{s["t"].lower()}.html', page(s))
-print('seo.zip', N + 1, 'pages', os.path.getsize(OUT) // 1024, 'KB', 'indexable' if INDEX else 'noindex', AS)
+idx.append('<p style="text-align:center"><a class="cta" href="/">Open Tickerwise →</a></p>')
+os.makedirs(OUT, exist_ok=True)
+W = lambda n, o: json.dump(o, open(os.path.join(OUT, n + '.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+W('index', {'title': f'All {N} Stock Scores | Tickerwise', 'desc': f'Tickerwise scores {N} stocks and ETFs from 1 to 10 on momentum, earnings, growth, profitability and financial health. Browse by sector.', 'body': ''.join(idx), 'asof': AS})
+for s in S: o = page(s); o['asof'] = AS; W(s['t'].lower(), o)
+W('_names', {s['t']: s['n'] for s in S})
+up = os.path.join(OUT, 'uploaded.json'); done = json.load(open(up)) if os.path.exists(up) else []
+W('pending', sorted(t for t in (x['t'] for x in S) if t not in done))
+open(os.path.join(OUT, 's.css'), 'w').write(CSS)
+print('seo:', N, 'stocks +index,', len(json.load(open(os.path.join(OUT, 'pending.json')))), 'need a Wix shell,', 'indexable' if INDEX else 'noindex', AS)
