@@ -85,7 +85,7 @@ const css = document.createElement('style'); css.textContent = `
  .mp-hc>a{display:block;border:1.5px solid var(--line,#E2E8F0);border-radius:14px;padding:12px 14px;text-decoration:none;color:#0B1B3F;background:#fff}
  .mp-hc .r1{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.mp-hc .r1 b{font:800 17px 'Space Grotesk',sans-serif}.mp-hc .r1 span{font:800 16px Inter,sans-serif}
  .mp-hc .nm{font-size:12px;color:#64748B;margin:1px 0 8px}.mp-hc .g{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12.5px}.mp-hc .g div{display:flex;justify-content:space-between;gap:6px}.mp-hc .g em{font-style:normal;color:#64748B}
- .mp-hc .up{color:#047857;font-weight:700}.mp-hc .dn{color:#B91C1C;font-weight:700}
+ .mp-hc .mp-sc{display:inline-block;height:20px;line-height:20px;padding:0 8px!important;border-radius:999px}.mp-hc .up{color:#047857;font-weight:700}.mp-hc .dn{color:#B91C1C;font-weight:700}
  .mp-t.mp-tx{min-width:0!important}.mp-tx th:nth-child(6),.mp-tx td:nth-child(6),.mp-tx th:nth-child(7),.mp-tx td:nth-child(7){display:none}.mp-tx td,.mp-tx th{padding:8px 6px;font-size:12.5px}
  .mp-t.mp-sm{min-width:0!important}.mp-sm td,.mp-sm th{padding:8px 6px;font-size:12.5px;white-space:normal}
  .mp-sortbar{display:flex!important}}
@@ -121,7 +121,7 @@ function page() {
     ${card('Add A Trade', member() ? (lim === Infinity ? 'unlimited stocks' : nT + ' of ' + lim + ' stocks used') : nT + ' of ' + lim + ' stocks used (no account)', form())}
     ${empty ? card('Start Your Portfolio', '', `<div class="mp-empty"><b>Add your first trade</b><p class="muted" style="margin:0 0 12px">Enter a buy above, or paste the export from your broker.</p><button class="mp-btn g" id="mp-imp2" type="button">📋 Import From My Broker</button></div>`) : `
     ${attention(R)}
-    ${card('Your Holdings', R.open.length + ' stock' + (R.open.length === 1 ? '' : 's') + ' · click a header to sort', holdings(R), 'mp-hold')}
+    ${card('Your Holdings', R.open.length + ' stock' + (R.open.length === 1 ? '' : 's'), holdings(R), 'mp-hold')}
     <div class="mp-2">${card('Your Portfolio vs The S&amp;P 500', 'the same buys and sells, made in the S&amp;P 500 instead', '<div id="mp-bench"></div>')}${card('Allocation', 'by value', alloc(R))}</div>
     <div class="mp-2">${card('Check This Portfolio', 'Portfolio Check tools, filled in for you', `<p style="margin:0 0 12px;font-size:14px;line-height:1.55">Run the full check-up on these holdings without typing them again.</p><div class="mp-bar"><button class="mp-btn" id="mp-xr" type="button">🩻 X-Ray</button><button class="mp-btn g" id="mp-rs" type="button">🛡️ Risk Scan</button><button class="mp-btn g" id="mp-ct" type="button">💥 Crash Test</button></div>`)}
       ${card('Share Without Dollar Amounts', 'optional', `<p style="margin:0 0 12px;font-size:14px;line-height:1.55">Copies your holdings as percentages only, with no share counts, prices or dollar values, so you can share your mix without revealing your money.</p><button class="mp-btn g" id="mp-share" type="button">📋 Copy % Breakdown</button>`)}</div>
@@ -168,7 +168,7 @@ function holdings(R) {
         <div><em>Today</em><b class="${cl(h.dayP)}">${pct(h.dayP, 2)}</b></div><div><em>Price</em><b>${usd(h.px)}</b></div>
         <div><em>Gain</em><b class="${cl(h.un)}">${usd0(h.un)}</b></div><div><em>Gain %</em><b class="${cl(h.unP)}">${pct(h.unP)}</b></div>
         <div><em>Long-term</em><b class="${cl(h.unLT)}">${usd0(h.unLT)}</b></div><div><em>Short-term</em><b class="${cl(h.unST)}">${usd0(h.unST)}</b></div>
-        <div><em>Score</em>${sc ? `<b class="mp-sc" style="background:${sc[0]};color:${sc[1]};min-width:0;padding:1px 7px">${s.ws}/10</b>` : '<b>—</b>'}</div><div><em>Analyst upside</em><b class="${cl(up)}">${pct(up)}</b></div>
+        <div><em>Score</em>${sc ? `<b class="mp-sc" style="background:${sc[0]};color:${sc[1]};min-width:0;padding:1px 7px">${s.ws}/10</b>` : '<b>—</b>'}</div><div><em>Upside</em><b class="${cl(up)}">${pct(up)}</b></div>
         <div style="grid-column:1/-1"><em>Next earnings</em>${s.earn && s.earn.next && de != null && de >= 0 ? `<b class="${de <= 14 ? 'mp-er' : ''}">${esc(erF(s.earn.next))}</b>` : '<b>—</b>'}</div></div></a>`; }).join('')}</div>`;
   return cards + `<div class="mp-tw"><table class="mp-t"><thead><tr>${COLS.map(c => `<th data-s="${c[0]}">${c[1]}${SORT[0] === c[0] ? (SORT[1] > 0 ? ' ▲' : ' ▼') : ''}</th>`).join('')}</tr></thead><tbody>${L.map(h => { const s = h.s || {}, up = upside(h), de = daysTo((s.earn || {}).next), sc = nz(s.ws) ? scCol(s.ws) : null;
     return `<tr><td>${s.t ? `<a href="#/stock/${esc(h.t)}">${esc(h.t)}</a>` : `<b>${esc(h.t)}</b>`}<br><small>${esc(s.n || 'Not covered: cost only')}</small></td><td>${(+h.q.toFixed(4)).toLocaleString('en-US')}</td><td>${usd(h.avg)}</td><td>${usd(h.px)}</td>
