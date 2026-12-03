@@ -63,7 +63,16 @@ def latest(k):
 RATES = ['DFF', 'DGS3MO', 'DGS2', 'DGS10', 'T10Y2Y', 'T10Y3M', 'DFII10', 'T5YIE', 'BAMLH0A0HYM2', 'BAMLC0A0CM', 'VIXCLS', 'NFCI', 'STLFSI4', 'SAHMREALTIME', 'UNRATE', 'ICSA',
          'UMCSENT', 'USALOLITONOSTSAM', 'WALCL', 'RRPONTSYD', 'DCOILBRENTEU', 'GEPUCURRENT', 'M2SL', 'CPIAUCSL', 'PAYEMS', 'INDPRO', 'HOUST', 'PERMIT', 'DTWEXBGS', 'WTREGEN']
 K['fl'] = {k: latest(k) for k in RATES if k in fd}
-K['fm'] = {k: mser(k) for k in ['DFF', 'DGS2', 'DGS10', 'T10Y3M', 'UNRATE', 'SAHMREALTIME', 'VIXCLS', 'USALOLITONOSTSAM']}
+# Full FRED history before 2000 (kit/hist_pre2000.json, monthly averages to Dec 1999), so charts reach 20, 30 … 70 years back.
+import os
+try: HP = json.load(open(os.path.join(os.environ.get('TW_REPO', '/home/claude/tickerwise-data'), 'kit', 'hist_pre2000.json')))
+except Exception: HP = {}
+def mlong(k, d=1):
+    s = mser(k, d)
+    if k in HP and s[0] == '200001': return [HP[k][0], [r2(v, d) for v in HP[k][1]] + s[1]]
+    return s
+K['fm'] = {k: mlong(k) for k in ['DFF', 'DGS2', 'DGS10', 'T10Y3M', 'UNRATE', 'SAHMREALTIME', 'VIXCLS', 'USALOLITONOSTSAM']}
+K['fm']['SAHMREALTIME'] = mlong('SAHMREALTIME', 2)
 K['fm']['ICSA'] = [mser('ICSA', 0)[0], [None if v is None else round(v / 1000) for v in mser('ICSA', 0)[1]]]
 K['fm']['WALCL'] = [mser('WALCL', 0, '200301')[0], [None if v is None else round(v / 1e6, 2) for v in mser('WALCL', 0, '200301')[1]]]  # $ trillions
 cpi = mser('CPIAUCSL', 2, '199901')
@@ -138,6 +147,27 @@ try:
         K['rg']['h'].append([k, v])
     _m = _sc(_cur)
     if _m is not None: K['rg']['mtd'] = [_cur, _m]
+    # Back-fill before the first stored month with the same rules, from the long FRED history (VIX from 1990).
+    _P = {}
+    for _k, _src in (('VIXCLS', 1), ('NFCI', 2), ('T10Y3M', 3), ('SAHMREALTIME', 4)):
+        if _k in HP: _P[_src] = _ms([HP[_k][0]] + HP[_k][1])
+    def _sc2(k):
+        h = []
+        for i, (s, f) in enumerate(_S):
+            v = s.get(k)
+            if v is None: v = _P.get(i, {}).get(k)
+            if v is not None: h.append(f(v))
+        return round(sum(h) / len(h) * 100) if len(h) >= 4 else None
+    _first = K['rg']['h'][0][0]; _pre = []
+    y, mo = 1990, 1
+    while True:
+        k = '%04d-%02d' % (y, mo)
+        if k >= _first: break
+        v = _sc2(k)
+        if v is not None: _pre.append([k, v])
+        mo += 1
+        if mo > 12: mo, y = 1, y + 1
+    K['rg']['h'] = _pre + K['rg']['h']
 except Exception as _e:
     print('regime fill skipped:', _e)
 
@@ -148,7 +178,7 @@ monq = lambda a: [x for x in mon(a) if x[0] >= '198001' and x[0][4:] in ('01','0
 K['val'] = {'cape': monq(mp['cape']), 'pe': monq(mp['pe']), 'ey': mon(mp['ey'])[-1], 'dy': mon(mp['dy'])[-1],
             'fpe': [[x[0][:6], x[1]] for x in m['fpe']['sp500'][::4]] + [[m['fpe']['sp500'][-1][0][:6], m['fpe']['sp500'][-1][1]]],
             'fpen': [[x[0][:6], x[1]] for x in m['fpe']['ndx'][::4]] + [[m['fpe']['ndx'][-1][0][:6], m['fpe']['ndx'][-1][1]]],
-            'cur': m['fpe']['meta']['cur'], 'ps': [[x[0][:6], x[1]] for x in m['val2']['ps']], 'hea': [[x[0], x[1]] for x in m['val2']['hea'] if x[0] >= '198001'],
+            'cur': m['fpe']['meta']['cur'], 'ps': [[x[0][:6], x[1]] for x in m['val2']['ps']], 'hea': [[x[0], x[1]] for x in m['val2']['hea']],
             'wsj': m['pe']['wsj']}
 
 # ---------- calendar ----------
