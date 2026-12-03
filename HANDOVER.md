@@ -150,6 +150,19 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
   - Pro/Premium: unlimited (`window.TW_PLAN`, once paid plans exist).
   - A blocked add opens a sign-up or upgrade pop-up.
   - Sync: the most recent change wins. The guest list is merged into the account on first login.
+- **My Portfolio** (`#/myportfolio`, app31; built Dec 3, 2026; 💼 next to the ⭐ in the header; phone menu > Account):
+  - Real trades: buy and sell, date, shares, price, fees. Sells use FIFO lots.
+  - Shows unrealized and realized gains, long-term vs short-term, day change, Tickerwise Score, analyst upside, next earnings (yellow within 14 days) and a Needs Attention list.
+  - Portfolio vs the S&P 500, matching the same dollars on the same days.
+  - Sector and theme allocation, with warnings.
+  - Paste import: Schwab, Fidelity and Robinhood transactions or positions, or simple lines.
+  - Dividends are entered by hand (there is no dividend feed).
+  - Private by default, with a "% only" share option.
+  - Buttons fill in X-Ray, Risk Scan and Crash Test; those pages also get a "Use My Portfolio" button.
+  - Storage: `tw_port`, synced through MemberSync, newest change wins.
+  - Limits: 3 stocks without an account, 100 free, unlimited plus several portfolios on Pro/Premium.
+  - `#/portfolio` is still the owner's encrypted view (app3), which is separate.
+- **Reminder: dividends.** Tickerwise has no dividend data feed. My Portfolio takes dividends by hand until a dividend feed is added (it is on the wish list).
 - **Still open** (ask Zev):
   - Member sign-up test on the live site.
   - Submit sitemap.xml to Google Search Console.
