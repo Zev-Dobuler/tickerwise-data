@@ -37,7 +37,8 @@ const css = document.createElement('style'); css.textContent = `
 .p3-calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px}.p3-f{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px}.p3-f label{display:flex;flex-direction:column;gap:4px;font:600 12.5px Inter,sans-serif;color:#475569}.p3-f input{font:500 14px Inter,sans-serif;padding:9px 11px;border:1.5px solid var(--line,#E2E8F0);border-radius:10px;min-width:0}
 .p3-out{margin-top:12px;padding:12px 14px;border-radius:12px;background:#F0F9FF;font-size:14px;line-height:1.6}.p3-out b{font-size:18px}
 .p3-rrg{width:100%;height:auto;display:block;touch-action:pan-y}
-@media(max-width:640px){.p3-t{font-size:12.5px}.p3-t th,.p3-t td{padding:8px 6px}.p3-hide{display:none}}
+.p3-bar .mp-seg{flex-wrap:wrap;max-width:100%}
+@media(max-width:640px){.p3-t{font-size:12.5px}.p3-t th,.p3-t td{padding:8px 5px;white-space:normal}.p3-hide{display:none}.p3-t small{display:block}}
 `; document.head.appendChild(css);
 
 /* ================= Relative Rotation Graph ================= */
