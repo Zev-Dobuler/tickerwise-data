@@ -86,7 +86,7 @@ const css = document.createElement('style'); css.textContent = `
  .mp-hc .r1{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.mp-hc .r1 b{font:800 17px 'Space Grotesk',sans-serif}.mp-hc .r1 span{font:800 16px Inter,sans-serif}
  .mp-hc .nm{font-size:12px;color:#64748B;margin:1px 0 8px}.mp-hc .g{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12.5px}.mp-hc .g div{display:flex;justify-content:space-between;gap:6px}.mp-hc .g em{font-style:normal;color:#64748B}
  .mp-hc .mp-sc{display:inline-block;height:20px;line-height:20px;padding:0 8px!important;border-radius:999px}.mp-hc .up{color:#047857;font-weight:700}.mp-hc .dn{color:#B91C1C;font-weight:700}
- .mp-t.mp-tx{min-width:0!important}.mp-tx th:nth-child(6),.mp-tx td:nth-child(6),.mp-tx th:nth-child(7),.mp-tx td:nth-child(7){display:none}.mp-tx td,.mp-tx th{padding:8px 6px;font-size:12.5px}
+ .mp-t.mp-tx{min-width:0!important}.mp-tx th:nth-child(6),.mp-tx td:nth-child(6),.mp-tx th:nth-child(7),.mp-tx td:nth-child(7){display:none}.mp-tx td,.mp-tx th{padding:8px 3px;font-size:12.5px}
  .mp-t.mp-sm{min-width:0!important}.mp-sm td,.mp-sm th{padding:8px 6px;font-size:12.5px;white-space:normal}
  .mp-sortbar{display:flex!important}}
 .mp-sortbar{display:none;gap:6px;align-items:center;margin-bottom:10px;font-size:12.5px;color:#64748B}.mp-sortbar select{font:600 13px Inter,sans-serif;padding:7px 9px;border:1.5px solid var(--line,#E2E8F0);border-radius:9px;background:#fff}
