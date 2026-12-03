@@ -16,11 +16,26 @@ const redirectUri = () => location.origin + (/index\.html$/.test(location.pathna
 /* ---------- tokens ---------- */
 const M = () => jget(MK, null);
 async function visitor() { const PP = window.TWPP; if (PP && PP.token) return PP.token(); const r = await fetch(API + '/oauth2/token', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ clientId: CID, grantType: 'anonymous' }) }).then(x => x.json()); return r.access_token; }
+/* Stay logged in until the member logs out (Zev, Dec 3, 2026). The 4-hour access token is renewed with the refresh token.
+   Before: several parts of the site renewed at once with the same refresh token; Wix replaces it on each renewal, so the
+   second request was rejected and the member was logged out. Now one renewal at a time (shared across tabs via Web Locks),
+   a token another tab already renewed is reused, and a network error or a server hiccup never logs anyone out. */
+let REF = null; const nap = ms => new Promise(r => setTimeout(r, ms));
+async function renew() {
+  for (let k = 0; k < 4; k++) {
+    const cur = M(); if (!cur) return null; if (cur.exp > Date.now() + 60000) return cur.a;
+    let res = null, status = 0;
+    try { res = await fetch(API + '/oauth2/token', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ clientId: CID, grantType: 'refresh_token', refreshToken: cur.r }) }); status = res.status; } catch (e) { status = 0; }
+    if (res && res.ok) { const r = await res.json().catch(() => null); if (r && r.access_token) { const n = M() || cur; n.a = r.access_token; n.r = r.refresh_token || cur.r; n.exp = Date.now() + (r.expires_in || 14400) * 1000; jset(MK, n); return n.a; } }
+    const now = M(); if (!now) return null; if (now.r !== cur.r) continue; /* another tab renewed meanwhile: use its token */
+    if ((status === 400 || status === 401 || status === 403) && k >= 1) { localStorage.removeItem(MK); refreshUI(); return null; } /* refresh token really revoked or expired */
+    await nap(1200 * (k + 1)); }
+  return null; /* still offline or Wix busy: stay logged in and try again next time */
+}
 async function mtoken() {
   const m = M(); if (!m) return null; if (m.exp > Date.now() + 60000) return m.a;
-  const r = await fetch(API + '/oauth2/token', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ clientId: CID, grantType: 'refresh_token', refreshToken: m.r }) }).then(x => x.ok ? x.json() : null).catch(() => null);
-  if (!r || !r.access_token) { localStorage.removeItem(MK); refreshUI(); return null; }
-  m.a = r.access_token; m.r = r.refresh_token || m.r; m.exp = Date.now() + (r.expires_in || 14400) * 1000; jset(MK, m); return m.a;
+  if (!REF) REF = (navigator.locks && navigator.locks.request ? navigator.locks.request('tw-member-refresh', () => renew()) : renew()).finally(() => { REF = null; });
+  return REF;
 }
 async function login(mode) {
   const v = rand(48), ch = b64u(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(v))), state = rand(16), ret = location.hash && !/code=|state=/.test(location.hash) ? location.hash : '#/account';
