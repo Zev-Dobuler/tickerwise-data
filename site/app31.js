@@ -96,6 +96,9 @@ const card = (t, s, inner, id) => `<div class="card"${id ? ` id="${id}"` : ''}><
 const head = (t, sub, extra) => `<section class="page-h"><div class="wrap"><h1>${t}</h1><p>${sub}</p>${extra || ''}</div></section>`;
 const wrapS = h => `<section class="sec" style="padding-top:22px"><div class="wrap" style="display:flex;flex-direction:column;gap:18px">${h}</div></section>`;
 const scCol = v => v >= 8 ? ['#DCFCE7', '#047857'] : v >= 6 ? ['#E0F2FE', '#0369A1'] : v >= 4 ? ['#FEF3C7', '#B45309'] : ['#FEE2E2', '#B91C1C'];
+const riskOf = h => { const r = ((h.s || {}).risk || {}).r || {}, e = Object.keys(r).map(k => (r[k] || {}).e).filter(x => x != null && isFinite(x)); return e.length ? e.reduce((a, b) => a + b, 0) / e.length : null; };
+const riskLab = v => v == null ? '—' : v < 3.5 ? 'Low' : v < 5 ? 'Moderate' : v < 6.5 ? 'Elevated' : 'High';
+const riskCol = v => v == null ? 'inherit' : v < 3.5 ? '#059669' : v < 5 ? '#B07A00' : v < 6.5 ? '#EA580C' : '#DC2626';
 const upside = h => { const A = (TW.AN || {})[h.t]; return A && nz(A[0]) && h.px ? (A[0] / h.px - 1) * 100 : null; };
 const daysTo = s => /^\d{4}-\d{2}-\d{2}$/.test(s || '') ? dnum(s) - dnum(today()) : null;
 
@@ -107,13 +110,18 @@ function page() {
   const sel = `<div class="mp-bar"><select id="mp-sel" aria-label="Choose portfolio">${st.list.map(x => `<option value="${esc(x.id)}"${x.id === P.id ? ' selected' : ''}>${esc(x.name)}</option>`).join('')}</select>
     <button class="mp-btn g s" id="mp-new" type="button">+ New Portfolio${paid() ? '' : ' (Pro)'}</button><button class="mp-btn g s" id="mp-ren" type="button">Rename</button>${st.list.length > 1 ? '<button class="mp-btn g s" id="mp-del" type="button">Delete Portfolio</button>' : ''}</div>`;
   const totRet = (R.tot - R.cost) + R.real + R.divT, unP = R.cost ? (R.tot / R.cost - 1) * 100 : null;
+  /* Portfolio Upside and Portfolio Risk, both weighted by value (Zev, Dec 3, 2026) */
+  const wsum = f => { let a = 0, w = 0; R.open.forEach(h => { const v = f(h); if (v != null && isFinite(v) && h.val) { a += v * h.val; w += h.val; } }); return w ? { v: a / w, cov: R.tot ? w / R.tot * 100 : 0 } : null; };
+  const upW = wsum(upside), rkW = wsum(riskOf), btW = wsum(h => nz((h.s || {}).beta) ? h.s.beta : null);
   const kp = `<div class="mp-k">
     <div><span>Portfolio Value</span><b>${usd0(R.tot)}</b><small>${R.open.length} holding${R.open.length === 1 ? '' : 's'} at last close</small></div>
     <div><span>Today</span><b class="${cl(R.day)}">${usd0(R.day)}</b><small>${pct(R.tot - R.day ? R.day / (R.tot - R.day) * 100 : null, 2)}</small></div>
     <div><span>Unrealized Gain</span><b class="${cl(R.tot - R.cost)}">${usd0(R.tot - R.cost)}</b><small>${pct(unP)} on ${usd0(R.cost)} cost</small></div>
     <div><span>Realized Gain</span><b class="${cl(R.real)}">${usd0(R.real)}</b><small>long-term ${usd0(R.realLT)} · short-term ${usd0(R.realST)}</small></div>
     <div><span>Dividends (Entered)</span><b>${usd0(R.divT)}</b><small>added by hand</small></div>
-    <div><span>Total Return</span><b class="${cl(totRet)}">${usd0(totRet)}</b><small>unrealized + realized + dividends</small></div></div>`;
+    <div><span>Total Return</span><b class="${cl(totRet)}">${usd0(totRet)}</b><small>unrealized + realized + dividends</small></div>
+    <div title="Each stock's upside to its average analyst price target, weighted by how much of your portfolio it is."><span>Portfolio Upside</span><b class="${cl(upW && upW.v)}">${upW ? pct(upW.v) : '—'}</b><small>${upW ? 'to analyst targets, value-weighted' + (upW.cov < 99 ? ' (' + Math.round(upW.cov) + '% of value has targets)' : '') : 'no analyst targets yet'}</small></div>
+    <div title="Average exposure to the 12 risks on each stock's risk radar (1 = low, 10 = high), weighted by value. Beta is also value-weighted (the market = 1.00)."><span>Portfolio Risk</span><b style="color:${riskCol(rkW && rkW.v)}">${rkW ? rkW.v.toFixed(1) + '/10 · ' + riskLab(rkW.v) : '—'}</b><small>value-weighted${btW ? ' · beta ' + btW.v.toFixed(2) : ''}</small></div></div>`;
   const empty = !P.tx.length;
   app.innerHTML = head('My Portfolio', 'The stocks you actually own: every buy and sell, your real gains, how you compare with the S&P 500, and what needs your attention. Separate from your Watchlist (stocks you follow) and Paper Trading (practice money).', sel) + wrapS(`
     <div class="mp-priv">🔒 <span><b>Private.</b> ${member() ? 'Saved to your account (safe even if you clear cookies) and never shown in Community or on your profile.' : `Saved in this browser only and never shown to anyone. Without an account you can track ${lim} stocks; <a href="#" id="mp-su">create a free account</a> to track up to ${(window.TWA && window.TWA.limits || {}).free || 100} and keep them safe on every device.`}</span></div>
@@ -315,5 +323,21 @@ function route() { const p = location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0
   if (p === 'xray' || p === 'risk-scan') { let n = 0; const t = setInterval(() => { useBtn(); if ($('#mp-use') || n++ > 30) clearInterval(t); }, 150); } }
 window.addEventListener('hashchange', () => setTimeout(route, 60));
 route();
+/* Watchlist summary (Zev, Dec 3, 2026): average analyst upside, score and risk across the watchlist, each stock counted equally */
+function wlSum() { if ((location.hash || '').split('?')[0] !== '#/watchlist') return; const app = $('#app'); if (!app || $('#tw-wlsum', app)) return;
+  let W = []; try { W = JSON.parse(localStorage.getItem('tw-watchlist') || '[]') || []; } catch (e) {} if (!W.length) return;
+  const anchor = app.querySelector('.card') || app.querySelector('.wrap'); if (!anchor) return;
+  const avg = f => { const v = W.map(f).filter(x => x != null && isFinite(x)); return v.length ? { v: v.reduce((a, b) => a + b, 0) / v.length, n: v.length } : null; };
+  const BY = (window.TWX || {}).BY || {};
+  const up = avg(t => { const A = (TW.AN || {})[t], l = last(t); return A && nz(A[0]) && l && l.c ? (A[0] / l.c - 1) * 100 : null; });
+  const sc = avg(t => nz((BY[t] || {}).ws) ? BY[t].ws : null), rk = avg(t => riskOf({ s: BY[t] || {} }));
+  const d = document.createElement('div'); d.id = 'tw-wlsum'; d.className = 'mp-k'; d.style.margin = '0 0 16px';
+  d.innerHTML = `<div title="Average upside to the average analyst price target across your watchlist, each stock counted equally."><span>Watchlist Upside</span><b class="${cl(up && up.v)}">${up ? pct(up.v) : '—'}</b><small>${up ? 'average to analyst targets · ' + up.n + ' of ' + W.length + ' stocks' : 'no analyst targets yet'}</small></div>
+    <div><span>Average Tickerwise Score</span><b>${sc ? sc.v.toFixed(1) + '/10' : '—'}</b><small>${sc ? sc.n + ' scored stocks' : ''}</small></div>
+    <div title="Average exposure to the 12 risks on each stock's risk radar (1 = low, 10 = high)."><span>Average Risk</span><b style="color:${riskCol(rk && rk.v)}">${rk ? rk.v.toFixed(1) + '/10 · ' + riskLab(rk.v) : '—'}</b><small>each stock counted equally</small></div>`;
+  anchor.parentNode.insertBefore(d, anchor); }
+window.addEventListener('hashchange', () => { [200, 700, 1500].forEach(ms => setTimeout(wlSum, ms)); });
+[400, 1200, 2500].forEach(ms => setTimeout(wlSum, ms));
+{ const ap = document.getElementById('app'); if (ap) new MutationObserver(() => { if ((location.hash || '').split('?')[0] === '#/watchlist' && !document.getElementById('tw-wlsum')) setTimeout(wlSum, 50); }).observe(ap, { childList: true }); }
 window.TWMPAPI = { calc, load, parseImport, page };
 })();
