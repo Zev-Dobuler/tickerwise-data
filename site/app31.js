@@ -330,6 +330,8 @@ function wlSum() { if ((location.hash || '').split('?')[0] !== '#/watchlist') re
   const BY = (window.TWX || {}).BY || {};
   const up = avg(t => { const A = (TW.AN || {})[t], l = last(t); return A && nz(A[0]) && l && l.c ? (A[0] / l.c - 1) * 100 : null; });
   const rk = avg(t => riskOf({ s: BY[t] || {} }));
+  if (!document.getElementById('tw-wlk-css')) { const c = document.createElement('style'); c.id = 'tw-wlk-css'; c.textContent = '@media(min-width:720px){#dl-ws .dl-k{grid-template-columns:repeat(4,minmax(0,1fr))!important}}'; document.head.appendChild(c); }
+  const m = window.TWA && TWA.member && TWA.member(); if (m) { const ph = [...document.querySelectorAll('#app .page-h p')].find(x => /saved in this browser/i.test(x.textContent)); if (ph) ph.textContent = W.length + ' stock' + (W.length === 1 ? '' : 's') + ' saved to your account, on every device.'; }
   k.insertAdjacentHTML('beforeend', `<div data-twx="up" title="Average upside to the average analyst price target across your watchlist, each stock counted equally."><span>Analyst Upside</span><b class="${cl(up && up.v)}">${up ? pct(up.v) : '—'}</b><small>${up ? 'average · ' + up.n + ' of ' + W.length + ' with targets' : 'no analyst targets yet'}</small></div><div data-twx="rk" title="Average exposure to the 12 risks on each stock's risk radar (1 = low, 10 = high), each stock counted equally."><span>Average Risk</span><b style="color:${riskCol(rk && rk.v)}">${rk ? rk.v.toFixed(1) + '/10' : '—'}</b><small>${rk ? riskLab(rk.v) + ' · 12-risk radar' : ''}</small></div>`); }
 window.addEventListener('hashchange', () => { [200, 700, 1500].forEach(ms => setTimeout(wlSum, ms)); });
 [400, 1200, 2500].forEach(ms => setTimeout(wlSum, ms));
