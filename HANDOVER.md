@@ -1,0 +1,162 @@
+# Tickerwise — Handover And Rebuild Guide
+
+Last updated: December 3, 2026. Owner: Zev Dobuler.
+
+This document lets a brand-new Claude chat pick up Tickerwise exactly where it was left. If the original chat or project is ever lost, start a new chat, attach or paste this file, and say: **"Read the Tickerwise Handover and continue."**
+
+The private portfolio parts (holdings, the nightly report prompt) are not in this file, because this repository is public. They live in the separate "Schwab Report Handover".
+
+---
+
+## 1. What Tickerwise Is
+
+- A stock research website. The idea is "the greatest platform for any stock investor": one place instead of many paid subscriptions, user friendly, educational. ("Ticker" + "wise".)
+- Today it is a private preview: Zev plus possibly his siblings. **Siblings must never see Zev's portfolio.**
+- Plans: Free, Pro (~$25/month) and Premium (~$100/month). Paper Trading is free. Social Trading and Premium articles are in Pro. Anything that needs a backend or AI shows an "Upgraded Plan" lock instead of being hidden (`window.twPaid`).
+
+## 2. Where Everything Lives
+
+| Piece | Where | Notes |
+|---|---|---|
+| Live site | https://headless-zbqantyityr-zev798-1406.wix-site-host.com | Wix Headless |
+| Wix site | siteId / metaSiteId `b6de04ad-cf74-4ee9-98da-b29f1349e46e` | Dashboard: https://manage.wix.com/dashboard/b6de04ad-cf74-4ee9-98da-b29f1349e46e |
+| Code + nightly data | GitHub `Zev-Dobuler/tickerwise-data` (public) | This repo |
+| Wix-hosted base files | Uploaded to Wix: `index.html`, `styles.css`, `app.js`, `app2.js`, `app3.js`, `app4.js`, `tw-load.js`, `robots.txt`, `sitemap.xml` | Not in this repo (see Section 9) |
+| Source data | The Schwab report dashboard (a Claude artifact) | Its nightly run feeds Tickerwise |
+| Project docs (claude.ai project "Stocks") | `claude/tickerwise-retired-sections.md`, `claude/tickerwise-wishlist.md`, `claude/tickerwise-handover.md` (this file) | Retired sections and the feature wish list |
+
+## 3. How The Site Loads
+
+1. Wix serves `index.html`, which holds the static header (`#tw-nav2`, 6 menu items) plus `styles.css` and `app.js`–`app4.js` (the base app: router, stock pages, screener, login).
+2. `tw-load.js` asks GitHub for the **latest commit** of this repo, then loads:
+   - `pub.json.gz`: public data, the same for everyone.
+   - `priv.bin`: portfolio data, encrypted. It opens only with the owner's key (see Section 6).
+   - `site/bundle.js`: every add-on module, minified.
+3. Because the loader uses the latest commit, a `git push` goes live in about 1 minute. GitHub's API cache can lag, so wait and reload with `?v=<something new>`.
+
+## 4. Repository Map
+
+- `site/app5.js` … `site/app30.js`: the add-on modules. `kit/bundle.sh` minifies them in order into `site/bundle.js`.
+
+  | File | What it holds |
+  |---|---|
+  | app5 | Shared helpers; the `TW_OFF` retire switch; plans; date format ("July 5th") |
+  | app6 | Paper Trading + Leaderboard |
+  | app7 | Social Trading |
+  | app8 | Insights articles |
+  | app9 | Home page, motion, navigation |
+  | app10 | Community tab on each stock |
+  | app11 | Pro trading layer |
+  | app12 | Famous Investors (13F) |
+  | app13 | Tools hub, X-Ray, alerts, glossary |
+  | app14 | Member accounts (Wix OAuth, MemberSync) |
+  | app15 | Leagues, groups, options sim, widgets |
+  | app16 | Locked "Ask AI" prompts |
+  | app17 | Stock-page research extras, Pick 5, Academy |
+  | app18, app21, app24 | Motion banners (app24 also has the Compare Arena "Head to Head" banner with the winner stamp) |
+  | app19 | Hubs, bell, target history, segments, seasonality, peers |
+  | app20 | Games, quizzes, members |
+  | app22 | Thesis Tracker, bots, Chart Desk, Timeline |
+  | app23 | Price vs Targets, Risk Scan |
+  | app25 | Compare Scorecard |
+  | app26 | S&P 500 forward P/E |
+  | app27 | Home Market Movers + Latest News |
+  | app28 | All Stocks Screener |
+  | app29 | Draft Leagues |
+  | app30 | Overlays: tool hubs, section order and merges (`ovOrder`, `OVM`), the price chart with timeline pins, the desktop header (array `M`), the phone menu (array `PH`, same groups), premium locks and pop-up sizes |
+
+- `kit/`: the nightly data build.
+
+  | Script(s) | Job |
+  |---|---|
+  | `prep.py` | Reads the report's datasets |
+  | `bundles.py` | Splits the data into public and private bundles |
+  | `bp.py` | Prices |
+  | `b1.py`, `pk.py`, `bx.py`, `bm.py` | Stocks, risk, extras, markets |
+  | `qs.py`, `qh.py` | Quality stats and quarterly history |
+  | `nx.py` | Feature pulls |
+  | `wh.py` | What's Happening |
+  | `top.py` | Latest News |
+  | `ix.py` | Index universe |
+  | `snap.py` | Score history |
+  | `seal.py` | Encrypts the private bundle |
+  | `run.sh` | Runs everything and pushes |
+
+  Browser scripts run in Zev's Chrome:
+  - `zs.js`: Zacks Style Scores.
+  - `qs.js`, `qgm.js`: stockanalysis.com.
+  - `nx.js`: MarketBeat, Quiver, etfdb, Yahoo, Dataroma, stockanalysis.
+  - `ix.js`: index lists.
+- Data files at the repo root: `pub.json.gz`, `priv.bin`, `px.json` (prices), `qs.json`, `qh.json`, `nx.json`, `zs.json`, `scores_hist.json` (and `bb.json` / `wh.json` when the nightly run writes them).
+
+## 5. How To Change The Site
+
+**Add-on module change** (most changes):
+1. Clone or pull the repo to `/home/claude/tickerwise-data` (in a new session: `add_repo` owner `Zev-Dobuler`, repo `tickerwise-data`, access `push`).
+2. Edit `site/appN.js`, then check the syntax: `node -e "new Function(require('fs').readFileSync('site/appN.js','utf8'))"`.
+3. Bundle: `cd site && bash ../kit/bundle.sh`. This needs terser: `npm i --prefix /home/claude/tools terser`. The script expects it at `/home/claude/tools/node_modules/.bin/terser`.
+4. Commit:
+   - `git add -A site && git commit -m "..."`
+   - End the message with the attribution lines the session asks for.
+5. Push: `git pull -q --rebase && git push`.
+6. Wait about 1 minute, then check the live site at desktop **and** phone width (390px). Nothing may scroll sideways.
+
+**Wix base file change** (`index.html`, `styles.css`, `app.js`–`app4.js`, `tw-load.js`):
+- Upload with the Wix connector's `UploadHeadlessWebsiteFiles`.
+- **Every upload replaces the whole file: always send the COMPLETE file, never a placeholder.** A placeholder once took the site down for 2 minutes.
+- When the header menu changes, update BOTH `app30.js` (array `M`, plus `PH` for phones) and the static markup in `index.html`.
+
+**Removing a section:** switch it off, don't delete it. Add its key to `TW_OFF` (app5) or to the hide list in app30. Log it in the project doc `claude/tickerwise-retired-sections.md` so it can be offered again later.
+
+## 6. Data And Privacy
+
+- Every night, the Schwab report's scheduled run ("Holdings full refresh", 11:20 PM Israel time, Monday–Friday) rebuilds Tickerwise.
+  - It runs `kit/prep.py --datasets … --files … --sheet … --themes …` and then `bash kit/run.sh`.
+  - run.sh builds, encrypts, commits and pushes.
+- **The weekday news task** ("Tickerwise midday news", about 2 PM Israel time) refreshes the home page Latest News. It runs `kit/top.py` and `kit/patch_pub.py`.
+- **Encryption:** portfolio data is sealed to the owner's public key (`owner_pub.json`; ECDH P-256 + AES-256-GCM).
+  - The matching private key lives only in Zev's browser (`localStorage` item `tw_key`). Zev should keep his own copy of it in a password manager; Claude never handles it.
+  - Without that key, Tickerwise still works, but the logged-in portfolio view does not.
+- **Never** commit portfolio data in plain text: no holdings, values or weights. Only `priv.bin` (encrypted) carries them.
+
+## 7. Standing Rules (Zev's)
+
+- Show the live URL after every website update.
+- Title Case for headings, buttons and labels. Keep replies concise, and push back when warranted.
+- Report and website numbers must match 100%. Both use the same definitions.
+- Wish-list parity: wish-list stocks get every metric that holdings get.
+- NO Excel anywhere. All data comes from the report's online sources.
+- Mobile must never scroll sideways.
+- Never mention TalkMarkets or Zev's friend by name on the site.
+- News only from sources Tickerwise may legally use. Headlines are written in our own words, with a link to the source. Never copied headlines, article text or publisher photos.
+- Next-earnings dates read like "July 5th" (no year), everywhere.
+- All pop-ups use the same size site-wide (`.tw-tip` family: 16px text, 17px title).
+- Every skill output shows "Units: N (≈NK tokens)" under the Date Run line.
+- Emails from Claude go only to Zev's Gmail.
+
+## 8. Current State (Dec 3, 2026)
+
+- **Header:** logo | search | Markets ▾, Screener, Paper Trading, Compare, Research ▾, Trading ▾ | ⭐ watchlist, 🔔, account | Upgrade. Dropdowns open on hover with a mouse, and on tap on touch screens.
+- **Phone menu:**
+  - Home, Screener, Paper Trading, Compare
+  - Markets: Market Overview, Themes, Insights, Earnings Calendar
+  - Research: Investors, Portfolio Check, All Tools
+  - Trading: Social Trading, Contests, Community
+  - Account: Watchlist, Plans
+- **Compare "Head to Head" banner:** a winner stamp ("★ Metrics Winner ★ — NVDA wins 18 of 25"). A note below it says the wins are not a recommendation.
+- **Still open** (ask Zev):
+  - Member sign-up test on the live site.
+  - Submit sitemap.xml to Google Search Console.
+  - Publishers' photos vs own-words headlines.
+  - A 1:30 AM safety-net task (yes/no).
+  - Tools removals and merges.
+  - Golden / death cross markers on the price chart (yes/no).
+  - Move the "NVDA 8/10 · AMD 7/10" pill off the bars on phones.
+- **Known gap:** the nightly run doesn't yet produce Bull vs Bear (`bb.json`) or What's Happening (`wh.json`).
+
+## 9. Backups
+
+- **This repo:** the full code and data history.
+- **Wix:** the base files. They stay on Wix even if a chat or project is deleted. For an offline copy, open each file URL on the live site (e.g. `/app.js`) and save it.
+- **Zev's daily "Claude Project Backup" task:** saves projects, chats, memory, skills, artifacts and scheduled tasks to his PC ("Claude Back Up" on the Desktop) and to Google Drive.
+- **The handover documents:** this file, plus the "Schwab Report Handover", in the claude.ai project "Stocks" and in Zev's Gmail.
