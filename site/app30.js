@@ -200,11 +200,11 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   }
   /* Phone menu (980px and below) mirrors the desktop header (Zev, Dec 1, 2026): same links, same order, grouped under the same headings, plus Home, Watchlist and Plans.
      Other modules add their own #navlinks links by data-r; this adds the missing ones and reorders, only when the order is off (no observer loop). */
-  const PH = [['', [['#/', 'home', 'Home'], ['#/screener', 'screener', 'Screener'], ['#/paper', 'paper', 'Paper Trading'], ['#/compare', 'compare', 'Compare']]], ['Markets', [['#/markets', 'markets', 'Market Overview'], ['#/themes', 'themes', 'Themes'], ['#/insights', 'insights', 'Insights'], ['#/calendar', 'calendar', 'Earnings Calendar'], ['#/fed-watch', 'fed-watch', 'Fed Watch'], ['#/crashes', 'crashes', 'Market Crashes'], ['#/off-the-high', 'off-the-high', 'Off The High']]],
+  const PH = [['', [['#/account', 'acct', 'Log In / Sign Up'], ['#/', 'home', 'Home'], ['#/screener', 'screener', 'Screener'], ['#/paper', 'paper', 'Paper Trading'], ['#/compare', 'compare', 'Compare']]], ['Markets', [['#/markets', 'markets', 'Market Overview'], ['#/themes', 'themes', 'Themes'], ['#/insights', 'insights', 'Insights'], ['#/calendar', 'calendar', 'Earnings Calendar'], ['#/fed-watch', 'fed-watch', 'Fed Watch'], ['#/crashes', 'crashes', 'Market Crashes'], ['#/off-the-high', 'off-the-high', 'Off The High']]],
     ['Research', [['#/investors', 'investors', 'Investors'], ['#/xray', 'xray', 'Portfolio Check'], ['#/tools', 'tools', 'All Tools']]],
     ['Trading', [['#/social', 'social', 'Social Trading'], ['#/pick5', 'pick5', 'Contests'], ['#/community', 'community', 'Community']]],
     ['Account', [['#/watchlist', 'watchlist', 'Watchlist'], ['#/myportfolio', 'myportfolio', 'My Portfolio'], ['#/plans', 'plans', 'Plans']]]];
-  const phs = document.createElement('style'); phs.textContent = '#navlinks .nl-h{display:none}@media(max-width:980px){#navlinks .nl-h{display:block;font:700 11px Inter,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#94A3B8;padding:14px 14px 4px;border-top:1px solid #EEF2F7;margin-top:6px}}'; document.head.appendChild(phs);
+  const phs = document.createElement('style'); phs.textContent = '#navlinks .nl-h{display:none}@media(max-width:980px){header.nav #navlinks.open{max-height:calc(100vh - 66px);max-height:calc(100dvh - 66px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding-bottom:96px;box-sizing:border-box}#navlinks a[data-r=acct]{display:block;margin:6px 0 4px;text-align:center;background:linear-gradient(90deg,#00C176,#0EA5E9);color:#fff!important;font-weight:800;border-radius:12px;padding:12px}#navlinks a[data-r=acct].in{background:#EEF3FB;color:#0B1B3F!important}#navlinks .nl-h{display:block;font:700 11px Inter,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#94A3B8;padding:14px 14px 4px;border-top:1px solid #EEF2F7;margin-top:6px}}'; document.head.appendChild(phs);
   function phone() { const n = $('#navlinks'); if (!n) return; const want = [];
     PH.forEach(g => { if (g[0]) want.push('h:' + g[0]); g[1].forEach(x => want.push(x[1])); });
     const now = [...n.children].map(e => e.classList.contains('nl-h') ? 'h:' + e.textContent : (e.dataset.r || '?'));
@@ -213,10 +213,11 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
     const fr = document.createDocumentFragment();
     PH.forEach(g => { if (g[0]) { const h = document.createElement('div'); h.className = 'nl-h'; h.textContent = g[0]; fr.appendChild(h); }
       g[1].forEach(x => { let a = by[x[1]]; if (!a) { a = document.createElement('a'); a.href = x[0]; a.dataset.r = x[1]; a.textContent = x[2]; }
-        else if (x[1] !== 'tools' && a.textContent.trim() !== x[2]) a.textContent = x[2]; fr.appendChild(a); }); });
+        else if (x[1] !== 'tools' && x[1] !== 'acct' && a.textContent.trim() !== x[2]) a.textContent = x[2]; fr.appendChild(a); }); });
     [...n.children].forEach(e => { if (e.classList.contains('nl-h') || !PH.some(g => g[1].some(x => x[1] === e.dataset.r))) e.remove(); });
     n.appendChild(fr); }
-  function mark() { phone(); const b = base(), nl = $('#navlinks'); if (nl) ['calendar', 'xray', 'pick5', 'community', 'watchlist', 'myportfolio', 'tools', 'fed-watch', 'crashes', 'off-the-high'].forEach(r => { const a = nl.querySelector(`a[data-r="${r}"]`); if (a) a.classList.toggle('on', b === '#/' + r); });
+  function acct() { const a = document.querySelector('#navlinks a[data-r="acct"]'); if (!a) return; const m = window.TWA && TWA.member && TWA.member(); a.setAttribute('data-login', 'in'); const t = m ? 'My Account' + (m.nick ? ' · ' + m.nick.split(' ')[0] : '') : 'Log In / Sign Up'; if (a.textContent !== t) a.textContent = t; a.classList.toggle('in', !!m); } /* phone menu login (Dec 3, 2026): the header Log In button is hidden on phones */
+  function mark() { phone(); acct(); const b = base(), nl = $('#navlinks'); if (nl) ['calendar', 'xray', 'pick5', 'community', 'watchlist', 'myportfolio', 'tools', 'fed-watch', 'crashes', 'off-the-high'].forEach(r => { const a = nl.querySelector(`a[data-r="${r}"]`); if (a) a.classList.toggle('on', b === '#/' + r); });
     const n = $('#tw-nav2'); if (!n) return;
     n.querySelectorAll('[data-h]').forEach(a => a.classList.toggle('on', a.dataset.h === b));
     n.querySelectorAll('.dd').forEach(d => d.classList.toggle('on', !!d.querySelector('a.on')));
@@ -224,7 +225,8 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   document.addEventListener('click', e => { if (!e.target.closest || !e.target.closest('#tw-nav2 .dd')) document.querySelectorAll('#tw-nav2 .dd.open').forEach(x => x.classList.remove('open')); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelectorAll('#tw-nav2 .dd.open').forEach(x => x.classList.remove('open')); });
   window.addEventListener('hashchange', () => { document.querySelectorAll('#tw-nav2 .dd.open').forEach(x => x.classList.remove('open')); mark(); setTimeout(mark, 300); });
-  const hd = document.querySelector('header.nav'); if (hd) new MutationObserver(() => { { const b = document.getElementById('r3-bell'), w = document.getElementById('tw-wl'); phone(); if (!document.getElementById('tw-pf') || !document.getElementById('tw-nav2') || !w || !document.getElementById('tw-up') || (b && (b.compareDocumentPosition(w) & 4))) build(); } }).observe(hd, { childList: true, subtree: true });
+  const hd = document.querySelector('header.nav'); if (hd) new MutationObserver(() => { { const b = document.getElementById('r3-bell'), w = document.getElementById('tw-wl'); phone(); acct(); if (!document.getElementById('tw-pf') || !document.getElementById('tw-nav2') || !w || !document.getElementById('tw-up') || (b && (b.compareDocumentPosition(w) & 4))) build(); } }).observe(hd, { childList: true, subtree: true });
+  document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('#navlinks a'); if (a) setTimeout(() => { const n = document.getElementById('navlinks'); if (n) n.classList.remove('open'); }, 50); });
   build(); setTimeout(build, 800); setTimeout(mark, 1500);
   const q = document.getElementById('navq'); if (q) q.placeholder = 'Search any stock or theme…';
 })();
