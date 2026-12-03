@@ -31,7 +31,7 @@ const css = document.createElement('style'); css.textContent = `
 .p5-why{font-size:12.5px;color:#475569;line-height:1.45;text-align:left!important;min-width:220px}
 .p5-pill{display:inline-block;padding:2px 8px;border-radius:999px;font:700 12px Inter,sans-serif}.p5-pu{background:#DCFCE7;color:#047857}.p5-pd{background:#FEE2E2;color:#B91C1C}
 .p5-ch{width:100%;height:auto;display:block}.p5-note{font-size:12.5px;color:#64748B;line-height:1.55;margin:10px 0 0}
-@media(max-width:640px){.p5-t{font-size:12px}.p5-t th,.p5-t td{padding:7px 5px}.p5-hide{display:none}.p5-why{min-width:150px}}
+@media(max-width:640px){.p5-t{font-size:12px}.p5-t th,.p5-t td{padding:7px 5px}.p5-hide{display:none}.p5-why{min-width:0}.p5-t td,.p5-t th{white-space:normal;word-break:break-word}.p5-t small{display:block}}
 `; document.head.appendChild(css);
 let MK2 = null, LOADING = null;
 const load = () => MK2 ? Promise.resolve(MK2) : LOADING || (LOADING = fetch('https://raw.githubusercontent.com/Zev-Dobuler/tickerwise-data/main/mk2.json?h=' + Math.floor(Date.now() / 36e5), { cache: 'no-store' }).then(r => r.json()).then(j => (MK2 = j)).catch(() => (LOADING = null, null)));
