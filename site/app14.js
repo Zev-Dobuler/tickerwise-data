@@ -193,6 +193,7 @@ function gate(p0) { const g = GATED[p0]; if (!g || M() || window.TW_AUTH) return
     <p style="margin:14px 0 0;font-size:12px;color:#94A3B8">Free forever. Sign-up happens on a secure Wix page (email, Google or Facebook), then brings you right back here.</p></div></div></section>`;
   $$('[data-gate]', app).forEach(b => b.onclick = () => { b.textContent = 'Opening Secure Login…'; login(b.dataset.gate); });
   document.title = g[1] + ' — Tickerwise'; window.scrollTo(0, 0); return true; }
+let GT = null; new MutationObserver(() => { const q = location.hash.replace(/^#\/?/, '').split('#')[0].split('/'); if (!GATED[q[0]] || M() || window.TW_AUTH || $('[data-gate]', app)) return; clearTimeout(GT); GT = setTimeout(() => { if (!$('[data-gate]', app)) gate(q[0]); }, 30); }).observe(app, { childList: true });
 function route() { refreshUI(); const p = location.hash.replace(/^#\/?/, '').split('#')[0].split('/');
   if (GATED[p[0]] && !M() && !window.TW_AUTH) { [60, 250, 700].forEach(ms => setTimeout(() => { const q = location.hash.replace(/^#\/?/, '').split('#')[0].split('/'); if (q[0] === p[0] && !$('[data-gate]', app)) gate(p[0]); }, ms)); }
   if (p[0] === 'account') { account(); return; }
