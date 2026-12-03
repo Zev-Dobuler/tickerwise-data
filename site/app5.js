@@ -33,17 +33,20 @@ const lastPx = t => { const S = pxSeries(t); return S && S.length ? S[S.length -
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
 /* ===== 1. Market Heatmap (Markets → Heatmap) ===== */
-const HP = [['1D', 1], ['1W', 7], ['1M', 30], ['3M', 91], ['YTD', 'ytd'], ['1Y', 365]];
+const HP = [['1D', 1], ['1W', 7], ['1M', 30], ['3M', 91], ['YTD', 'ytd'], ['1Y', 365], ['5Y', 'y5'], ['10Y', 'y10'], ['20Y', 'y20'], ['30Y', 'y30']];
+/* 5–30 year changes come from lt.json (Yahoo monthly closes, loaded by app2 as window.TWLT); grey when a stock has not traded that long. */
+const LTI = { y5: 0, y10: 1, y20: 2, y30: 3 }, ltv = (t, p) => { const T = (window.TWLT || {}).T || {}, a = T[t] || T[String(t).replace('.', '-')]; return a ? a[LTI[p]] : null; };
 let hmP = '1D', hmG = 'sec', hmU = 'sp';
 const HU = [['sp', 'S&P 500', 1], ['ndx', 'Nasdaq-100', 2], ['dow', 'Dow 30', 4], ['all', 'All Three', 7], ['ours', 'Our Stocks', 0]];
 function chg(t, p) {
+  if (p in LTI) return ltv(t, p);
   const S = pxSeries(t); if (!S || S.length < 2) return null; const last = S[S.length - 1];
   if (p === 1) return (last.c / S[S.length - 2].c - 1) * 100;
   const tgt = p === 'ytd' ? Date.UTC(pxDate(last.d).getUTCFullYear(), 0, 1) / 864e5 - 1 : last.d - p;
   let b = null; for (let i = S.length - 1; i >= 0; i--) { if (S[i].d <= tgt) { b = S[i]; break; } } if (!b) return null; return (last.c / b.c - 1) * 100;
 }
 function hmCol(v, p) {
-  if (!nz(v)) return '#CBD5E1'; const sc = { 1: 3, 7: 6, 30: 12, 91: 20, ytd: 30, 365: 40 }[p] || 10, x = Math.max(-1, Math.min(1, v / sc));
+  if (!nz(v)) return '#CBD5E1'; const sc = { 1: 3, 7: 6, 30: 12, 91: 20, ytd: 30, 365: 40, y5: 100, y10: 250, y20: 500, y30: 1000 }[p] || 10, x = Math.max(-1, Math.min(1, v / sc));
   if (Math.abs(x) < 0.04) return '#414554';
   return x > 0 ? `rgb(${Math.round(65 - 55 * x)},${Math.round(69 + 110 * x)},${Math.round(84 - 10 * x)})` : `rgb(${Math.round(65 + 180 * -x)},${Math.round(69 - 25 * -x)},${Math.round(84 - 10 * -x)})`;
 }
@@ -62,9 +65,9 @@ function squarify(items, x, y, w, h) {
 }
 function heatmap() {
   const p = HP.find(x => x[0] === hmP)[1], W = 1200, H = 660;
-  const IX = ((TW.NX || {}).IX || {}).T, U = IX ? hmU : 'ours', PI = { 1: 4, 7: 5, 30: 6, 91: 7, ytd: 8, 365: 9 }[p], BIT = (HU.find(x => x[0] === U) || [])[2];
+  const IX = ((TW.NX || {}).IX || {}).T, U = IX ? hmU : 'ours', PI = { 1: 4, 7: 5, 30: 6, 91: 7, ytd: 8, 365: 9 }[p], LTP = p in LTI, BIT = (HU.find(x => x[0] === U) || [])[2];
   const items = U === 'ours' ? S.map(s => ({ s, cap: fcv(s, 'Market Cap') })).filter(o => nz(o.cap) && o.cap > 0).map(o => ({ s: o.s, v: Math.sqrt(o.cap), r: chg(o.s.t, p), cap: o.cap }))
-    : Object.entries(IX).filter(([t, v]) => (v[3] & BIT) && nz(v[2]) && v[2] > 0).map(([t, v]) => ({ s: BY[t] || { t, n: v[0], ix: 1 }, g: v[1] || 'Other', v: Math.sqrt(v[2]), r: v[PI], cap: v[2] * 1e9 }));
+    : Object.entries(IX).filter(([t, v]) => (v[3] & BIT) && nz(v[2]) && v[2] > 0).map(([t, v]) => ({ s: BY[t] || { t, n: v[0], ix: 1 }, g: v[1] || 'Other', v: Math.sqrt(v[2]), r: LTP ? ltv(t, p) : v[PI], cap: v[2] * 1e9 }));
   const gk = o => o.g || (hmG === 'sec' ? (o.s.sec || 'Other') : (o.s.th || 'Other'));
   const G = {}; items.forEach(o => { (G[gk(o)] = G[gk(o)] || []).push(o); });
   let groups = Object.entries(G).map(([k, v]) => ({ k, v: v.reduce((a, b) => a + b.v, 0), list: v.sort((a, b) => b.v - a.v) })).sort((a, b) => b.v - a.v);
@@ -79,7 +82,7 @@ function heatmap() {
       g += '</a>'; });
   });
   const up = items.filter(o => o.r > 0).length, dn = items.filter(o => o.r < 0).length, avg = items.filter(o => nz(o.r)).reduce((a, b, i, A) => a + b.r / A.length, 0);
-  const best = items.filter(o => nz(o.r)).sort((a, b) => b.r - a.r), sc = { 1: 3, 7: 6, 30: 12, 91: 20, ytd: 30, 365: 40 }[p];
+  const best = items.filter(o => nz(o.r)).sort((a, b) => b.r - a.r), sc = { 1: 3, 7: 6, 30: 12, 91: 20, ytd: 30, 365: 40, y5: 100, y10: 250, y20: 500, y30: 1000 }[p];
   const leg = [-1, -0.66, -0.33, 0, 0.33, 0.66, 1].map(x => `<span style="background:${hmCol(x * sc, p)}">${sg(x * sc, 0)}</span>`).join('');
   return `<div class="card hm"><div class="hm-top"><div class="seg">${HP.map(x => `<button type="button" class="${x[0] === hmP ? 'on' : ''}" onclick="twHm('${x[0]}')">${x[0]}</button>`).join('')}</div>
       ${((TW.NX || {}).IX) ? `<div class="seg">${HU.map(x => `<button type="button" class="${x[0] === hmU ? 'on' : ''}" onclick="twHmU('${x[0]}')">${x[1]}</button>`).join('')}</div>` : ''}${hmU === 'ours' || !((TW.NX || {}).IX) ? `<div class="seg">${[['sec', 'By Sector'], ['th', 'By Theme']].map(x => `<button type="button" class="${x[0] === hmG ? 'on' : ''}" onclick="twHmG('${x[0]}')">${x[1]}</button>`).join('')}</div>` : ''}
