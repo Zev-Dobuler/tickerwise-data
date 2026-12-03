@@ -169,6 +169,9 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
   - Pies: sectors vs the S&P 500 mix (GICS map in app32), countries (HQ map in app32) and company size.
   - Valuation vs the S&P 500, seasonality, earnings in the next 30 days and the "invest most like" famous investor.
   - The S&P 500 chart has 1M/3M/YTD/1Y/All ranges and a Value / Return % toggle.
+- **New research pages** (app33, Dec 3, 2026; tiles at the top of Tools): `#/rotation-graph` (Relative Rotation Graph: sectors, themes, My Portfolio, Watchlist vs the S&P 500), `#/earnings-season` (beat rates, surprises, reactions, by sector), `#/smart-money` (famous investors 40% + insiders 25% + institutions 20% + Congress 15%), `#/analyst-moves` (last 30 days of rating actions), `#/calculators` (8 calculators).
+- **My Portfolio tools** (app34): Portfolio Doctor, What-If, Rebalancer and Tax-Loss Harvester, in one tabbed card under Your Holdings.
+- **Paper Trading and Social Trading require a free account** (app14 `GATED`); visitors see a sign-up page.
 - **Reminder: dividends.** Tickerwise has no dividend data feed. My Portfolio takes dividends by hand until a dividend feed is added (it is on the wish list).
 - **Still open** (ask Zev):
   - Member sign-up test on the live site.
