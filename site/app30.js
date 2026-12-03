@@ -152,7 +152,7 @@ window.addEventListener('hashchange', () => { setTimeout(tick, 60); setTimeout(t
 (function () {
   if (window.TWNAV2) return; window.TWNAV2 = 1;
   const M = [
-    ['Markets', [['#/markets', 'Market Overview', 'Indexes, sectors, movers and sentiment'], ['#/themes', 'Themes', 'AI, defense, space, quantum and more'], ['#/insights', 'Insights', 'News and articles'], ['#/calendar', 'Earnings Calendar', 'Who reports and when']]],
+    ['Markets', [['#/markets', 'Market Overview', 'Indexes, sectors, movers and sentiment'], ['#/themes', 'Themes', 'AI, defense, space, quantum and more'], ['#/insights', 'Insights', 'News and articles'], ['#/calendar', 'Earnings Calendar', 'Who reports and when'], ['#/fed-watch', 'Fed Watch', 'Odds for every Fed meeting'], ['#/crashes', 'Market Crashes', 'Every drop since 1950 and the recovery'], ['#/off-the-high', 'Off The High', 'How far indexes are from their records']]],
     ['#/screener', 'Screener'],
     ['#/paper', 'Paper Trading'],
     ['#/compare', 'Compare'],
@@ -200,7 +200,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   }
   /* Phone menu (980px and below) mirrors the desktop header (Zev, Dec 1, 2026): same links, same order, grouped under the same headings, plus Home, Watchlist and Plans.
      Other modules add their own #navlinks links by data-r; this adds the missing ones and reorders, only when the order is off (no observer loop). */
-  const PH = [['', [['#/', 'home', 'Home'], ['#/screener', 'screener', 'Screener'], ['#/paper', 'paper', 'Paper Trading'], ['#/compare', 'compare', 'Compare']]], ['Markets', [['#/markets', 'markets', 'Market Overview'], ['#/themes', 'themes', 'Themes'], ['#/insights', 'insights', 'Insights'], ['#/calendar', 'calendar', 'Earnings Calendar']]],
+  const PH = [['', [['#/', 'home', 'Home'], ['#/screener', 'screener', 'Screener'], ['#/paper', 'paper', 'Paper Trading'], ['#/compare', 'compare', 'Compare']]], ['Markets', [['#/markets', 'markets', 'Market Overview'], ['#/themes', 'themes', 'Themes'], ['#/insights', 'insights', 'Insights'], ['#/calendar', 'calendar', 'Earnings Calendar'], ['#/fed-watch', 'fed-watch', 'Fed Watch'], ['#/crashes', 'crashes', 'Market Crashes'], ['#/off-the-high', 'off-the-high', 'Off The High']]],
     ['Research', [['#/investors', 'investors', 'Investors'], ['#/xray', 'xray', 'Portfolio Check'], ['#/tools', 'tools', 'All Tools']]],
     ['Trading', [['#/social', 'social', 'Social Trading'], ['#/pick5', 'pick5', 'Contests'], ['#/community', 'community', 'Community']]],
     ['Account', [['#/watchlist', 'watchlist', 'Watchlist'], ['#/myportfolio', 'myportfolio', 'My Portfolio'], ['#/plans', 'plans', 'Plans']]]];
@@ -216,7 +216,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
         else if (x[1] !== 'tools' && a.textContent.trim() !== x[2]) a.textContent = x[2]; fr.appendChild(a); }); });
     [...n.children].forEach(e => { if (e.classList.contains('nl-h') || !PH.some(g => g[1].some(x => x[1] === e.dataset.r))) e.remove(); });
     n.appendChild(fr); }
-  function mark() { phone(); const b = base(), nl = $('#navlinks'); if (nl) ['calendar', 'xray', 'pick5', 'community', 'watchlist', 'myportfolio', 'tools'].forEach(r => { const a = nl.querySelector(`a[data-r="${r}"]`); if (a) a.classList.toggle('on', b === '#/' + r); });
+  function mark() { phone(); const b = base(), nl = $('#navlinks'); if (nl) ['calendar', 'xray', 'pick5', 'community', 'watchlist', 'myportfolio', 'tools', 'fed-watch', 'crashes', 'off-the-high'].forEach(r => { const a = nl.querySelector(`a[data-r="${r}"]`); if (a) a.classList.toggle('on', b === '#/' + r); });
     const n = $('#tw-nav2'); if (!n) return;
     n.querySelectorAll('[data-h]').forEach(a => a.classList.toggle('on', a.dataset.h === b));
     n.querySelectorAll('.dd').forEach(d => d.classList.toggle('on', !!d.querySelector('a.on')));
