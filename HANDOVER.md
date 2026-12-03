@@ -144,6 +144,12 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
   - Trading: Social Trading, Contests, Community
   - Account: Watchlist, Plans
 - **Compare "Head to Head" banner:** a winner stamp ("★ Metrics Winner ★ — NVDA wins 18 of 25"). A note below it says the wins are not a recommendation.
+- **Watchlist limits** (Dec 3, 2026, app14):
+  - Without an account: 3 stocks, saved in that browser only.
+  - Free account: 100 stocks, saved in the member's Wix "MemberSync" record, so they survive cleared cookies and sync across devices.
+  - Pro/Premium: unlimited (`window.TW_PLAN`, once paid plans exist).
+  - A blocked add opens a sign-up or upgrade pop-up.
+  - Sync: the most recent change wins. The guest list is merged into the account on first login.
 - **Still open** (ask Zev):
   - Member sign-up test on the live site.
   - Submit sitemap.xml to Google Search Console.
