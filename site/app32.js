@@ -157,6 +157,7 @@ const css = document.createElement('style'); css.textContent = `
 .mi-pw li{display:grid;grid-template-columns:12px 1fr auto;gap:7px;align-items:center}.mi-pw li i{width:12px;height:12px;border-radius:3px}.mi-pw li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mi-pw li b{font-weight:700}
 @media(max-width:640px){.mi-gg{grid-template-columns:1fr 1fr}.mi-g b{font-size:18px}.mi-pw{justify-content:center}}
 `; document.head.appendChild(css);
+window.TWGICS = { secOf, ctryOf, isFund, SPX, G, ser, holdingsW, riskStats, concentration, wav };
 window.__mpAfter = (st, P, R) => { try { render(st, P, R); } catch (e) { if (window.console) console.error('My Portfolio insights', e); } };
 if (/^#\/myportfolio/.test(location.hash) && window.TWMPAPI && window.TWMPAPI.page) window.TWMPAPI.page(); /* first load: app31 drew before this file ran */
 })();
