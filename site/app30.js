@@ -158,7 +158,7 @@ window.addEventListener('hashchange', () => { setTimeout(tick, 60); setTimeout(t
     ['#/compare', 'Compare'],
     ['Research', [['#/investors', 'Investors', 'What famous investors and Congress buy'], ['#/xray', 'Portfolio Check', 'X-Ray, risk scan, crash test, correlation'], ['#/tools', 'All Tools', 'Every Tickerwise tool']]],
     ['Trading', [['#/social', 'Social Trading', 'Follow real investors (Pro)'], ['#/pick5', 'Contests', 'Pick 5, predictions and leagues'], ['#/community', 'Community', 'Discussions, members and groups']]]];
-  const st = document.createElement('style'); st.textContent = `#tw-nav2,#tw-wl,#tw-up{display:none}
+  const st = document.createElement('style'); st.textContent = `#tw-nav2,#tw-wl,#tw-pf,#tw-up{display:none}
 @media(min-width:981px){header.nav #navlinks{display:none!important}
 header.nav .nav-search{order:2;flex:1 1 auto;max-width:300px;min-width:170px;margin-left:8px}
 header.nav #tw-nav2{order:3;display:flex;align-items:center;gap:2px;margin-left:auto}
@@ -170,6 +170,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
 #tw-nav2 .mn{display:none;position:absolute;top:calc(100% + 6px);left:0;min-width:270px;background:#fff;border:1px solid var(--line,#E2E8F0);border-radius:14px;box-shadow:0 18px 40px -12px rgba(11,27,63,.25);padding:6px;z-index:1000}
 #tw-nav2 .dd.open .mn{display:block}#tw-nav2 .mn a{display:block;padding:9px 12px;border-radius:10px;text-decoration:none}#tw-nav2 .mn a:hover,#tw-nav2 .mn a.on{background:#F1F5FB}
 #tw-nav2 .mn b{display:block;font:700 14px Inter,sans-serif;color:#0B1B3F}#tw-nav2 .mn span{display:block;font:500 12.5px Inter,sans-serif;color:#64748B;margin-top:1px}
+#tw-pf{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;border:1px solid var(--line,#E2E8F0);background:#fff;font-size:17px;text-decoration:none}#tw-pf:hover,#tw-pf.on{background:#EEF6FF;border-color:#93C5FD}
 #tw-wl{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;border:1px solid var(--line,#E2E8F0);background:#fff;font-size:17px;text-decoration:none}#tw-wl:hover,#tw-wl.on{background:#FFF7E0;border-color:#F5C451}
 #tw-up{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:10px;background:linear-gradient(120deg,#4C1D95,#7C3AED);color:#fff!important;font:700 13.5px Inter,sans-serif;text-decoration:none;white-space:nowrap}}
 @media(min-width:981px) and (max-width:1320px){#tw-nav2>a,#tw-nav2 .dd>button{padding:7px 6px;font-size:13px}header.nav .nav-search{min-width:120px}#tw-up{padding:0 10px}header.nav .nav-in{gap:10px}}`; document.head.appendChild(st);
@@ -191,6 +192,8 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
     const c = $('.nav-cta', h);
     if (c && !$('#tw-wl', c)) c.insertAdjacentHTML('afterbegin', '<a id="tw-wl" href="#/watchlist" title="Watchlist" aria-label="Watchlist">⭐</a>');
     const bl = c && $('#r3-bell', c), wl = c && $('#tw-wl', c); if (bl && wl && bl.compareDocumentPosition(wl) & 4) bl.before(wl); /* star before the bell */
+    if (c && !$('#tw-pf', c)) { const w0 = $('#tw-wl', c); if (w0) w0.insertAdjacentHTML('afterend', '<a id="tw-pf" href="#/myportfolio" title="My Portfolio" aria-label="My Portfolio">💼</a>'); } /* My Portfolio next to the watchlist star (Dec 3, 2026) */
+    { const pf = c && $('#tw-pf', c), w1 = c && $('#tw-wl', c); if (pf && w1 && w1.nextElementSibling !== pf) w1.after(pf); }
     if (c && !$('#tw-up', c)) c.insertAdjacentHTML('beforeend', '<a id="tw-up" href="#/plans">Upgrade</a>');
     mark();
   }
@@ -199,7 +202,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   const PH = [['', [['#/', 'home', 'Home'], ['#/screener', 'screener', 'Screener'], ['#/paper', 'paper', 'Paper Trading'], ['#/compare', 'compare', 'Compare']]], ['Markets', [['#/markets', 'markets', 'Market Overview'], ['#/themes', 'themes', 'Themes'], ['#/insights', 'insights', 'Insights'], ['#/calendar', 'calendar', 'Earnings Calendar']]],
     ['Research', [['#/investors', 'investors', 'Investors'], ['#/xray', 'xray', 'Portfolio Check'], ['#/tools', 'tools', 'All Tools']]],
     ['Trading', [['#/social', 'social', 'Social Trading'], ['#/pick5', 'pick5', 'Contests'], ['#/community', 'community', 'Community']]],
-    ['Account', [['#/watchlist', 'watchlist', 'Watchlist'], ['#/plans', 'plans', 'Plans']]]];
+    ['Account', [['#/watchlist', 'watchlist', 'Watchlist'], ['#/myportfolio', 'myportfolio', 'My Portfolio'], ['#/plans', 'plans', 'Plans']]]];
   const phs = document.createElement('style'); phs.textContent = '#navlinks .nl-h{display:none}@media(max-width:980px){#navlinks .nl-h{display:block;font:700 11px Inter,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#94A3B8;padding:14px 14px 4px;border-top:1px solid #EEF2F7;margin-top:6px}}'; document.head.appendChild(phs);
   function phone() { const n = $('#navlinks'); if (!n) return; const want = [];
     PH.forEach(g => { if (g[0]) want.push('h:' + g[0]); g[1].forEach(x => want.push(x[1])); });
@@ -212,15 +215,15 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
         else if (x[1] !== 'tools' && a.textContent.trim() !== x[2]) a.textContent = x[2]; fr.appendChild(a); }); });
     [...n.children].forEach(e => { if (e.classList.contains('nl-h') || !PH.some(g => g[1].some(x => x[1] === e.dataset.r))) e.remove(); });
     n.appendChild(fr); }
-  function mark() { phone(); const b = base(), nl = $('#navlinks'); if (nl) ['calendar', 'xray', 'pick5', 'community', 'watchlist', 'tools'].forEach(r => { const a = nl.querySelector(`a[data-r="${r}"]`); if (a) a.classList.toggle('on', b === '#/' + r); });
+  function mark() { phone(); const b = base(), nl = $('#navlinks'); if (nl) ['calendar', 'xray', 'pick5', 'community', 'watchlist', 'myportfolio', 'tools'].forEach(r => { const a = nl.querySelector(`a[data-r="${r}"]`); if (a) a.classList.toggle('on', b === '#/' + r); });
     const n = $('#tw-nav2'); if (!n) return;
     n.querySelectorAll('[data-h]').forEach(a => a.classList.toggle('on', a.dataset.h === b));
     n.querySelectorAll('.dd').forEach(d => d.classList.toggle('on', !!d.querySelector('a.on')));
-    const w = $('#tw-wl'); if (w) w.classList.toggle('on', b === '#/watchlist'); }
+    const w = $('#tw-wl'); if (w) w.classList.toggle('on', b === '#/watchlist'); const pf = $('#tw-pf'); if (pf) pf.classList.toggle('on', b === '#/myportfolio'); }
   document.addEventListener('click', e => { if (!e.target.closest || !e.target.closest('#tw-nav2 .dd')) document.querySelectorAll('#tw-nav2 .dd.open').forEach(x => x.classList.remove('open')); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelectorAll('#tw-nav2 .dd.open').forEach(x => x.classList.remove('open')); });
   window.addEventListener('hashchange', () => { document.querySelectorAll('#tw-nav2 .dd.open').forEach(x => x.classList.remove('open')); mark(); setTimeout(mark, 300); });
-  const hd = document.querySelector('header.nav'); if (hd) new MutationObserver(() => { { const b = document.getElementById('r3-bell'), w = document.getElementById('tw-wl'); phone(); if (!document.getElementById('tw-nav2') || !w || !document.getElementById('tw-up') || (b && (b.compareDocumentPosition(w) & 4))) build(); } }).observe(hd, { childList: true, subtree: true });
+  const hd = document.querySelector('header.nav'); if (hd) new MutationObserver(() => { { const b = document.getElementById('r3-bell'), w = document.getElementById('tw-wl'); phone(); if (!document.getElementById('tw-pf') || !document.getElementById('tw-nav2') || !w || !document.getElementById('tw-up') || (b && (b.compareDocumentPosition(w) & 4))) build(); } }).observe(hd, { childList: true, subtree: true });
   build(); setTimeout(build, 800); setTimeout(mark, 1500);
   const q = document.getElementById('navq'); if (q) q.placeholder = 'Search any stock or theme…';
 })();

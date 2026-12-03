@@ -1,0 +1,292 @@
+/* Tickerwise app31 (Dec 3, 2026): My Portfolio (#/myportfolio) — a visitor's real holdings, next to the Watchlist.
+   Trades (buys and sells with date, shares, price, fees; several buys per stock), FIFO lots, realized and unrealized gains,
+   long-term vs short-term, day change, Tickerwise overlay (score, analyst upside, next earnings), Needs Attention,
+   portfolio vs the S&P 500 (same buys and sells), sector and theme allocation, paste import (Schwab, Fidelity, Robinhood),
+   manual dividends (no dividend feed yet), private by default, and one-click Portfolio Check (X-Ray, Risk Scan).
+   Storage: localStorage 'tw_port' = {cur, list:[{id, name, tx:[{id,t,k:'b'|'s',d,q,p,f}], div:[{id,t,d,a}]}]};
+   members sync it through app14 (MemberSync, newest change wins). Limits: 3 stocks without an account, 100 free, unlimited
+   and several portfolios on Pro/Premium. (#/portfolio is the owner's encrypted view in app3; this page is separate.) */
+(function () {
+if (window.TWMP) return; window.TWMP = 1;
+const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
+const X = window.TWX || {}, { S, BY, esc, nz } = X, TW = window.TW || {}, app = $('#app'); if (!app || !S || !esc) return;
+const K = 'tw_port', jget = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
+const jset = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
+const today = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+const dnum = s => Math.floor(Date.parse(s + 'T00:00:00Z') / 864e5), dstr = n => new Date(n * 864e5).toISOString().slice(0, 10);
+const PX = {}, ser = t => PX[t] || (PX[t] = (X.pxSeries ? X.pxSeries(t) || [] : []).filter(p => nz(p.c) && p.c > 0));
+const last = t => { const z = ser(t); return z[z.length - 1] || null; }, prev = t => { const z = ser(t); return z[z.length - 2] || null; };
+const closeOn = (t, d) => { const z = ser(t); let lo = 0, hi = z.length - 1, r = null; while (lo <= hi) { const m = (lo + hi) >> 1; if (z[m].d <= d) { r = z[m]; lo = m + 1; } else hi = m - 1; } return r; };
+const usd = (v, d = 2) => v == null || !isFinite(v) ? '—' : (v < 0 ? '−$' : '$') + Math.abs(v).toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
+const usd0 = v => usd(v, Math.abs(v) >= 1000 ? 0 : 2);
+const pct = (v, d = 1) => v == null || !isFinite(v) ? '—' : (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(d) + '%';
+const cl = v => v > 0 ? 'up' : v < 0 ? 'dn' : '';
+const fmtD = s => { if (!s) return '—'; const d = new Date(s + 'T00:00:00Z'); return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' }); };
+const erF = s => window.erFmt ? window.erFmt(s) : s;
+const member = () => !!(window.TWA && window.TWA.member && window.TWA.member());
+const paid = () => !!(window.TWA && window.TWA.paid && window.TWA.paid());
+const LIM = () => { const L = (window.TWA && window.TWA.limits) || { guest: 3, free: 100 }; return paid() ? Infinity : member() ? L.free : L.guest; };
+const pop = (kind, lim) => { if (window.TWA && window.TWA.limitPop) window.TWA.limitPop(kind, lim); else alert('Create a free account to add more.'); };
+
+/* ---------- data ---------- */
+function load() { let st = jget(K, null); if (!st || !Array.isArray(st.list) || !st.list.length) st = { cur: 'p1', list: [{ id: 'p1', name: 'My Portfolio', tx: [], div: [] }] };
+  st.list.forEach(P => { P.tx = P.tx || []; P.div = P.div || []; }); if (!st.list.find(P => P.id === st.cur)) st.cur = st.list[0].id; return st; }
+const save = st => jset(K, st);
+const cur = st => st.list.find(P => P.id === st.cur) || st.list[0];
+const allTickers = st => [...new Set(st.list.flatMap(P => P.tx.filter(x => x.k === 'b').map(x => x.t)))];
+
+/* FIFO engine: lots, realized (LT/ST), open position per ticker */
+function calc(P) {
+  const by = {}, tx = P.tx.slice().sort((a, b) => a.d < b.d ? -1 : a.d > b.d ? 1 : (a.k === 'b' ? -1 : 1));
+  const td = dnum(today());
+  tx.forEach(x => { const h = by[x.t] || (by[x.t] = { t: x.t, lots: [], real: 0, realLT: 0, realST: 0, sold: 0, warn: '' });
+    if (x.k === 'b') h.lots.push({ d: x.d, q: +x.q, c: (+x.q * +x.p + (+x.f || 0)) / +x.q });
+    else { let q = +x.q; const pps = +x.p - (+x.f || 0) / +x.q; while (q > 1e-9 && h.lots.length) { const L = h.lots[0], u = Math.min(q, L.q), g = u * (pps - L.c);
+        h.real += g; if (dnum(x.d) - dnum(L.d) > 365) h.realLT += g; else h.realST += g; L.q -= u; q -= u; h.sold += u; if (L.q <= 1e-9) h.lots.shift(); }
+      if (q > 1e-9) h.warn = 'Sold more shares than were bought (' + (+q.toFixed(4)) + ' extra); check the trades.'; } });
+  const H = Object.values(by).map(h => { const q = h.lots.reduce((a, L) => a + L.q, 0), cost = h.lots.reduce((a, L) => a + L.q * L.c, 0), l = last(h.t), p = prev(h.t), s = BY[h.t];
+    const px = l ? l.c : null, val = px != null ? q * px : null, ltQ = h.lots.filter(L => td - dnum(L.d) > 365).reduce((a, L) => a + L.q, 0);
+    const unLT = px != null ? h.lots.filter(L => td - dnum(L.d) > 365).reduce((a, L) => a + L.q * (px - L.c), 0) : null;
+    return Object.assign(h, { q, cost, avg: q ? cost / q : null, px, val, s, day: l && p && q ? q * (l.c - p.c) : null, dayP: l && p ? (l.c / p.c - 1) * 100 : null,
+      un: val != null ? val - cost : null, unP: val != null && cost ? (val / cost - 1) * 100 : null, ltQ, unLT, unST: px != null ? (val - cost) - unLT : null,
+      first: h.lots.length ? h.lots[0].d : null }); });
+  const open = H.filter(h => h.q > 1e-9), tot = open.reduce((a, h) => a + (h.val || 0), 0);
+  open.forEach(h => { h.w = tot && h.val != null ? h.val / tot * 100 : null; });
+  const divT = P.div.reduce((a, d) => a + (+d.a || 0), 0), real = H.reduce((a, h) => a + h.real, 0);
+  return { H, open: open.sort((a, b) => (b.val || 0) - (a.val || 0)), closed: H.filter(h => h.q <= 1e-9), tot, cost: open.reduce((a, h) => a + h.cost, 0),
+    day: open.reduce((a, h) => a + (h.day || 0), 0), real, realLT: H.reduce((a, h) => a + h.realLT, 0), realST: H.reduce((a, h) => a + h.realST, 0), divT };
+}
+const sharesOn = (P, t, d, skipId) => P.tx.filter(x => x.t === t && x.d <= d && x.id !== skipId).reduce((a, x) => a + (x.k === 'b' ? +x.q : -x.q), 0);
+
+/* ---------- styles ---------- */
+const css = document.createElement('style'); css.textContent = `
+.mp-k{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.mp-k>div{background:#fff;border:1.5px solid var(--line,#E2E8F0);border-radius:14px;padding:12px 14px;min-width:0}
+.mp-k span{display:block;font-size:12px;color:#64748B;font-weight:600}.mp-k b{display:block;font:800 21px 'Space Grotesk',sans-serif;margin-top:2px;overflow-wrap:anywhere}.mp-k small{display:block;font-size:12px;color:#64748B;margin-top:2px}
+.mp-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.mp-bar select,.mp-f input,.mp-f select,.mp-ta{font:500 14px Inter,sans-serif;padding:9px 11px;border:1.5px solid var(--line,#E2E8F0);border-radius:10px;background:#fff;min-width:0}
+.mp-btn{cursor:pointer;border:0;border-radius:10px;padding:10px 14px;font:700 14px Inter,sans-serif;background:linear-gradient(90deg,#00C176,#0EA5E9);color:#fff;white-space:nowrap}.mp-btn.g{background:#fff;color:#0B1B3F;border:1.5px solid var(--line,#E2E8F0)}.mp-btn.s{padding:6px 10px;font-size:12.5px}
+.mp-f{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;align-items:end}.mp-f label{display:flex;flex-direction:column;gap:4px;font:600 12.5px Inter,sans-serif;color:#475569;min-width:0}
+.mp-seg{display:inline-flex;border:1.5px solid var(--line,#E2E8F0);border-radius:10px;overflow:hidden}.mp-seg button{border:0;background:#fff;padding:9px 14px;font:700 14px Inter,sans-serif;cursor:pointer}.mp-seg button.on.b{background:#DCFCE7;color:#047857}.mp-seg button.on.s{background:#FEE2E2;color:#B91C1C}
+.mp-tw{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1.5px solid var(--line,#E2E8F0);border-radius:14px;background:#fff}
+.mp-t{border-collapse:collapse;width:100%;font:500 13.5px Inter,sans-serif;min-width:980px}.mp-t th{position:sticky;top:0;background:#F8FAFC;font:700 12px Inter,sans-serif;color:#475569;padding:9px 10px;text-align:center;border-bottom:1.5px solid var(--line,#E2E8F0);cursor:pointer;white-space:nowrap}
+.mp-t td{padding:9px 10px;text-align:center;vertical-align:middle;border-bottom:1px solid #EEF2F7;white-space:nowrap}.mp-t td:first-child,.mp-t th:first-child{text-align:left}.mp-t tr:hover td{background:#FAFCFF}
+.mp-t .up{color:#047857;font-weight:700}.mp-t .dn{color:#B91C1C;font-weight:700}.mp-t a{font-weight:800;color:#0B1B3F;text-decoration:none}.mp-t small{color:#94A3B8;font-weight:500}
+.mp-er{background:#FFE45C;border-radius:6px;padding:2px 6px;font-weight:700}.mp-sc{display:inline-block;min-width:38px;border-radius:999px;padding:2px 8px;font-weight:800}
+.mp-att{display:flex;flex-direction:column;gap:8px}.mp-att>div{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:12px;background:#F8FAFC;font-size:14px;line-height:1.5}
+.mp-al{display:flex;flex-direction:column;gap:8px}.mp-al>div{display:grid;grid-template-columns:minmax(90px,170px) 1fr 58px;gap:10px;align-items:center;font-size:13.5px}.mp-al i{display:block;height:12px;border-radius:6px;background:linear-gradient(90deg,#2F6FDE,#0EA5E9)}.mp-al em{font-style:normal;font-weight:700;text-align:right}
+.mp-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:18px}
+.mp-note{font-size:12.5px;color:#64748B;line-height:1.55;margin:8px 0 0}.mp-priv{display:flex;gap:10px;align-items:center;padding:10px 14px;border-radius:12px;background:#F0FDF4;border:1.5px solid #BBF7D0;font-size:13.5px;color:#14532D}
+.mp-tx td:last-child{white-space:nowrap}.mp-x{border:0;background:none;color:#94A3B8;cursor:pointer;font-size:15px}
+.mp-ch{width:100%;height:auto;display:block}.mp-lg{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;margin-top:6px}.mp-lg i{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
+.mp-empty{text-align:center;padding:26px 10px}.mp-empty b{display:block;font:800 22px 'Space Grotesk',sans-serif;margin-bottom:6px}
+@media(max-width:640px){.mp-al>div{grid-template-columns:96px 1fr 50px}.mp-k b{font-size:18px}}
+`; document.head.appendChild(css);
+
+const card = (t, s, inner, id) => `<div class="card"${id ? ` id="${id}"` : ''}><div class="card-h"><h3>${t}</h3>${s ? `<span>${s}</span>` : ''}</div>${inner}</div>`;
+const head = (t, sub, extra) => `<section class="page-h"><div class="wrap"><h1>${t}</h1><p>${sub}</p>${extra || ''}</div></section>`;
+const wrapS = h => `<section class="sec" style="padding-top:22px"><div class="wrap" style="display:flex;flex-direction:column;gap:18px">${h}</div></section>`;
+const scCol = v => v >= 8 ? ['#DCFCE7', '#047857'] : v >= 6 ? ['#E0F2FE', '#0369A1'] : v >= 4 ? ['#FEF3C7', '#B45309'] : ['#FEE2E2', '#B91C1C'];
+const upside = h => { const A = (TW.AN || {})[h.t]; return A && nz(A[0]) && h.px ? (A[0] / h.px - 1) * 100 : null; };
+const daysTo = s => /^\d{4}-\d{2}-\d{2}$/.test(s || '') ? dnum(s) - dnum(today()) : null;
+
+/* ---------- page ---------- */
+let SORT = ['val', -1], FORM = { k: 'b' };
+function page() {
+  const st = load(), P = cur(st), R = calc(P), lim = LIM(), nT = allTickers(st).length;
+  document.title = 'My Portfolio — Tickerwise';
+  const sel = `<div class="mp-bar"><select id="mp-sel" aria-label="Choose portfolio">${st.list.map(x => `<option value="${esc(x.id)}"${x.id === P.id ? ' selected' : ''}>${esc(x.name)}</option>`).join('')}</select>
+    <button class="mp-btn g s" id="mp-new" type="button">+ New Portfolio${paid() ? '' : ' (Pro)'}</button><button class="mp-btn g s" id="mp-ren" type="button">Rename</button>${st.list.length > 1 ? '<button class="mp-btn g s" id="mp-del" type="button">Delete Portfolio</button>' : ''}</div>`;
+  const totRet = (R.tot - R.cost) + R.real + R.divT, unP = R.cost ? (R.tot / R.cost - 1) * 100 : null;
+  const kp = `<div class="mp-k">
+    <div><span>Portfolio Value</span><b>${usd0(R.tot)}</b><small>${R.open.length} holding${R.open.length === 1 ? '' : 's'} at last close</small></div>
+    <div><span>Today</span><b class="${cl(R.day)}">${usd0(R.day)}</b><small>${pct(R.tot - R.day ? R.day / (R.tot - R.day) * 100 : null, 2)}</small></div>
+    <div><span>Unrealized Gain</span><b class="${cl(R.tot - R.cost)}">${usd0(R.tot - R.cost)}</b><small>${pct(unP)} on ${usd0(R.cost)} cost</small></div>
+    <div><span>Realized Gain</span><b class="${cl(R.real)}">${usd0(R.real)}</b><small>long-term ${usd0(R.realLT)} · short-term ${usd0(R.realST)}</small></div>
+    <div><span>Dividends (Entered)</span><b>${usd0(R.divT)}</b><small>added by hand</small></div>
+    <div><span>Total Return</span><b class="${cl(totRet)}">${usd0(totRet)}</b><small>unrealized + realized + dividends</small></div></div>`;
+  const empty = !P.tx.length;
+  app.innerHTML = head('My Portfolio', 'The stocks you actually own: every buy and sell, your real gains, how you compare with the S&P 500, and what needs your attention. Separate from your Watchlist (stocks you follow) and Paper Trading (practice money).', sel) + wrapS(`
+    <div class="mp-priv">🔒 <span><b>Private.</b> ${member() ? 'Saved to your account (safe even if you clear cookies) and never shown in Community or on your profile.' : `Saved in this browser only and never shown to anyone. Without an account you can track ${lim} stocks; <a href="#" id="mp-su">create a free account</a> to track up to ${(window.TWA && window.TWA.limits || {}).free || 100} and keep them safe on every device.`}</span></div>
+    ${empty ? '' : kp}
+    ${card('Add A Trade', member() ? (lim === Infinity ? 'unlimited stocks' : nT + ' of ' + lim + ' stocks used') : nT + ' of ' + lim + ' stocks used (no account)', form())}
+    ${empty ? card('Start Your Portfolio', '', `<div class="mp-empty"><b>Add your first trade</b><p class="muted" style="margin:0 0 12px">Enter a buy above, or paste the export from your broker.</p><button class="mp-btn g" id="mp-imp2" type="button">📋 Import From My Broker</button></div>`) : `
+    ${attention(R)}
+    ${card('Your Holdings', 'click a header to sort · scroll sideways on a phone', holdings(R))}
+    <div class="mp-2">${card('Your Portfolio vs The S&amp;P 500', 'the same buys and sells, made in the S&amp;P 500 instead', '<div id="mp-bench"></div>')}${card('Allocation', 'by value', alloc(R))}</div>
+    <div class="mp-2">${card('Check This Portfolio', 'Portfolio Check tools, filled in for you', `<p style="margin:0 0 12px;font-size:14px;line-height:1.55">Run the full check-up on these holdings without typing them again.</p><div class="mp-bar"><button class="mp-btn" id="mp-xr" type="button">🩻 X-Ray</button><button class="mp-btn g" id="mp-rs" type="button">🛡️ Risk Scan</button><button class="mp-btn g" id="mp-ct" type="button">💥 Crash Test</button></div>`)}
+      ${card('Share Without Dollar Amounts', 'optional', `<p style="margin:0 0 12px;font-size:14px;line-height:1.55">Copies your holdings as percentages only, with no share counts, prices or dollar values, so you can share your mix without revealing your money.</p><button class="mp-btn g" id="mp-share" type="button">📋 Copy % Breakdown</button>`)}</div>
+    ${card('Trade History', P.tx.length + ' trade' + (P.tx.length === 1 ? '' : 's'), txTable(P))}
+    ${R.closed.length ? card('Closed Positions', 'fully sold', closedTable(R)) : ''}`}
+    ${card('Dividends', 'enter by hand for now', divBlock(P))}
+    ${card('Import From Your Broker', 'Schwab, Fidelity, Robinhood or any CSV', importBlock(), 'mp-impc')}`);
+  wire(st, P, R);
+  if (!empty) setTimeout(() => bench(P), 30);
+}
+
+function form() { const k = FORM.k;
+  return `<div class="mp-f">
+    <label>Buy or Sell<span class="mp-seg"><button type="button" data-k="b" class="b${k === 'b' ? ' on' : ''}">Buy</button><button type="button" data-k="s" class="s${k === 's' ? ' on' : ''}">Sell</button></span></label>
+    <label>Stock<input id="mp-t" list="mp-dl" placeholder="Ticker, e.g. NVDA" autocapitalize="characters" autocomplete="off" value="${esc(FORM.t || '')}"></label>
+    <label>Date<input id="mp-d" type="date" max="${today()}" value="${esc(FORM.d || today())}"></label>
+    <label>Shares<input id="mp-q" type="number" min="0" step="any" placeholder="e.g. 10"></label>
+    <label>Price per Share $<input id="mp-p" type="number" min="0" step="any" placeholder="price paid"></label>
+    <label>Fees $<input id="mp-f" type="number" min="0" step="any" placeholder="0"></label>
+    <button class="mp-btn" id="mp-add" type="button">${k === 'b' ? 'Add Buy' : 'Add Sell'}</button></div>
+    <datalist id="mp-dl">${S.map(s => `<option value="${esc(s.t)}">${esc(s.n || '')}</option>`).join('')}</datalist>
+    <p class="mp-note" id="mp-msg">Tip: pick a date and stock and the price fills in with that day's close; change it to what you actually paid. Live values cover the ${S.length} stocks Tickerwise tracks; other tickers show your cost only.</p>`; }
+
+function attention(R) { const A = [];
+  R.open.forEach(h => { const s = h.s || {}, de = daysTo((s.earn || {}).next);
+    if (de != null && de >= 0 && de <= 7) A.push([0, '📅', `<b>${esc(h.t)}</b> reports earnings ${de === 0 ? 'today' : de === 1 ? 'tomorrow' : 'in ' + de + ' days'} (${esc(erF(s.earn.next))}).`]);
+    if (h.dayP != null && Math.abs(h.dayP) >= 5) A.push([1, h.dayP > 0 ? '🚀' : '📉', `<b>${esc(h.t)}</b> moved ${pct(h.dayP)} on the last trading day.`]);
+    if (nz(s.ws) && s.ws <= 4) A.push([2, '🔻', `<b>${esc(h.t)}</b> has a low Tickerwise Score of ${s.ws}/10. <a href="#/stock/${esc(h.t)}">See why</a>.`]);
+    if (h.w != null && h.w > 20) A.push([3, '⚖️', `<b>${esc(h.t)}</b> is ${h.w.toFixed(0)}% of your portfolio.`]);
+    if (h.warn) A.push([0, '⚠️', `<b>${esc(h.t)}</b>: ${esc(h.warn)}`]); });
+  const dropped = (window.__mpDrop || []).filter(x => R.open.some(h => h.t === x[0]));
+  dropped.forEach(x => A.push([2, '📉', `<b>${esc(x[0])}</b>'s Tickerwise Score fell from ${x[1]} to ${x[2]} over the last week.`]));
+  A.sort((a, b) => a[0] - b[0]);
+  return card('Needs Attention', A.length ? A.length + ' item' + (A.length === 1 ? '' : 's') : 'all clear', A.length ? `<div class="mp-att">${A.slice(0, 10).map(a => `<div><span>${a[1]}</span><span>${a[2]}</span></div>`).join('')}</div>` : '<p style="margin:0">✅ Nothing urgent: no earnings this week, no big moves, no weak scores and no oversized positions.</p>'); }
+
+const COLS = [['t', 'Stock'], ['q', 'Shares'], ['avg', 'Avg Cost'], ['px', 'Price'], ['dayP', 'Today'], ['val', 'Value'], ['w', '% of Portfolio'], ['un', 'Gain $'], ['unP', 'Gain %'], ['lt', 'Long-Term / Short-Term'], ['ws', 'Score'], ['up', 'Analyst Upside'], ['er', 'Next Earnings']];
+function holdings(R) {
+  const v = (h, k) => k === 'ws' ? (h.s || {}).ws : k === 'up' ? upside(h) : k === 'er' ? daysTo(((h.s || {}).earn || {}).next) : k === 'lt' ? h.ltQ : k === 't' ? h.t : h[k];
+  const L = R.open.slice().sort((a, b) => { const x = v(a, SORT[0]), y = v(b, SORT[0]); if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1; return (x < y ? -1 : x > y ? 1 : 0) * SORT[1]; });
+  return `<div class="mp-tw"><table class="mp-t"><thead><tr>${COLS.map(c => `<th data-s="${c[0]}">${c[1]}${SORT[0] === c[0] ? (SORT[1] > 0 ? ' ▲' : ' ▼') : ''}</th>`).join('')}</tr></thead><tbody>${L.map(h => { const s = h.s || {}, up = upside(h), de = daysTo((s.earn || {}).next), sc = nz(s.ws) ? scCol(s.ws) : null;
+    return `<tr><td>${s.t ? `<a href="#/stock/${esc(h.t)}">${esc(h.t)}</a>` : `<b>${esc(h.t)}</b>`}<br><small>${esc(s.n || 'Not covered: cost only')}</small></td><td>${(+h.q.toFixed(4)).toLocaleString('en-US')}</td><td>${usd(h.avg)}</td><td>${usd(h.px)}</td>
+      <td class="${cl(h.dayP)}">${pct(h.dayP, 2)}</td><td><b>${usd0(h.val)}</b></td><td>${h.w != null ? h.w.toFixed(1) + '%' : '—'}</td><td class="${cl(h.un)}">${usd0(h.un)}</td><td class="${cl(h.unP)}">${pct(h.unP)}</td>
+      <td>${h.px != null ? `<span class="${cl(h.unLT)}">${usd0(h.unLT)}</span> / <span class="${cl(h.unST)}">${usd0(h.unST)}</span><br><small>${(+h.ltQ.toFixed(2))} of ${(+h.q.toFixed(2))} shares held 1 year+</small>` : '—'}</td>
+      <td>${sc ? `<span class="mp-sc" style="background:${sc[0]};color:${sc[1]}">${s.ws}/10</span>` : '—'}</td><td class="${cl(up)}">${pct(up)}</td>
+      <td>${s.earn && s.earn.next && de != null && de >= 0 ? `<span class="${de <= 14 ? 'mp-er' : ''}">${esc(erF(s.earn.next))}</span>` : '—'}</td></tr>`; }).join('')}</tbody></table></div>
+    <p class="mp-note">Prices are the last close. Long-term = shares held more than one year (oldest shares count as sold first). Analyst Upside = average analyst price target vs the last close. Yellow = earnings within 14 days.</p>`; }
+
+function alloc(R) { const by = (f) => { const o = {}; R.open.forEach(h => { if (h.w == null) return; const k = f(h) || 'Other'; o[k] = (o[k] || 0) + h.w; }); return Object.entries(o).sort((a, b) => b[1] - a[1]); };
+  const sec = by(h => (h.s || {}).sec), th = by(h => (h.s || {}).th), W = [];
+  R.open.filter(h => h.w > 20).forEach(h => W.push(`<b>${esc(h.t)}</b> is ${h.w.toFixed(0)}% of the portfolio: one stock this large can swing your whole result.`));
+  sec.filter(x => x[1] > 40).forEach(x => W.push(`${x[1].toFixed(0)}% is in <b>${esc(x[0])}</b>: a slump in that sector would hit hard.`));
+  if (R.open.length && R.open.length < 5) W.push(`Only ${R.open.length} holding${R.open.length === 1 ? '' : 's'}: consider whether you're diversified enough.`);
+  const bars = L => `<div class="mp-al">${L.slice(0, 8).map(([k, v]) => `<div><span>${esc(k)}</span><i style="width:${Math.max(2, v)}%"></i><em>${v.toFixed(1)}%</em></div>`).join('')}</div>`;
+  return `<div class="mp-bar" style="margin-bottom:10px"><span class="mp-seg" id="mp-alt"><button type="button" class="on b" data-a="sec">Sector</button><button type="button" class="b" data-a="th">Theme</button></span></div>
+    <div id="mp-al-sec">${bars(sec)}</div><div id="mp-al-th" hidden>${bars(th)}</div>
+    ${W.length ? `<div class="mp-att" style="margin-top:12px">${W.map(w => `<div><span>⚠️</span><span>${w}</span></div>`).join('')}</div>` : '<p class="mp-note">✅ No single stock over 20% and no sector over 40%.</p>'}`; }
+
+function txTable(P) { const T = P.tx.slice().sort((a, b) => a.d < b.d ? 1 : a.d > b.d ? -1 : 0);
+  return `<div class="mp-tw"><table class="mp-t mp-tx" style="min-width:640px"><thead><tr><th>Stock</th><th>Type</th><th>Date</th><th>Shares</th><th>Price</th><th>Fees</th><th>Total</th><th></th></tr></thead><tbody>${T.map(x => `<tr><td><b>${esc(x.t)}</b></td><td class="${x.k === 'b' ? 'up' : 'dn'}">${x.k === 'b' ? 'Buy' : 'Sell'}</td><td>${fmtD(x.d)}</td><td>${(+x.q).toLocaleString('en-US')}</td><td>${usd(+x.p)}</td><td>${usd(+x.f || 0)}</td><td>${usd(+x.q * +x.p + (x.k === 'b' ? 1 : -1) * (+x.f || 0))}</td><td><button class="mp-x" data-dt="${esc(x.id)}" title="Delete this trade" aria-label="Delete trade">✕</button></td></tr>`).join('')}</tbody></table></div>`; }
+
+function closedTable(R) { return `<div class="mp-tw"><table class="mp-t" style="min-width:520px"><thead><tr><th>Stock</th><th>Shares Sold</th><th>Realized Gain</th><th>Long-Term</th><th>Short-Term</th></tr></thead><tbody>${R.closed.map(h => `<tr><td><b>${esc(h.t)}</b></td><td>${(+h.sold.toFixed(4)).toLocaleString('en-US')}</td><td class="${cl(h.real)}">${usd0(h.real)}</td><td class="${cl(h.realLT)}">${usd0(h.realLT)}</td><td class="${cl(h.realST)}">${usd0(h.realST)}</td></tr>`).join('')}</tbody></table></div>`; }
+
+function divBlock(P) { const D = P.div.slice().sort((a, b) => a.d < b.d ? 1 : -1);
+  return `<p style="margin:0 0 10px;font-size:14px;line-height:1.55">Tickerwise doesn't have a dividend data feed yet, so dividends aren't added automatically. Enter the ones you received and they count in your Total Return.</p>
+    <div class="mp-f"><label>Stock<input id="mp-dt" list="mp-dl" placeholder="Ticker" autocapitalize="characters"></label><label>Date Paid<input id="mp-dd" type="date" max="${today()}" value="${today()}"></label><label>Amount Received $<input id="mp-da" type="number" min="0" step="any" placeholder="e.g. 42.50"></label><button class="mp-btn g" id="mp-dadd" type="button">Add Dividend</button></div>
+    ${D.length ? `<div class="mp-tw" style="margin-top:12px"><table class="mp-t" style="min-width:420px"><thead><tr><th>Stock</th><th>Date</th><th>Amount</th><th></th></tr></thead><tbody>${D.map(d => `<tr><td><b>${esc(d.t)}</b></td><td>${fmtD(d.d)}</td><td>${usd(+d.a)}</td><td><button class="mp-x" data-dd="${esc(d.id)}" aria-label="Delete dividend">✕</button></td></tr>`).join('')}</tbody></table></div>` : ''}`; }
+
+function importBlock() { return `<p style="margin:0 0 10px;font-size:14px;line-height:1.55">Download your transactions or positions as a CSV from your broker, open it, copy everything and paste it here. We read Schwab, Fidelity and Robinhood exports, or simple lines like <code>NVDA, 10, 120.50, 2024-03-01</code> (ticker, shares, price, date; a minus sign before the shares means a sell). Nothing is uploaded: it's read right here in your browser.</p>
+  <textarea class="mp-ta" id="mp-csv" rows="6" style="width:100%;box-sizing:border-box" placeholder="Paste your broker's CSV here"></textarea>
+  <div class="mp-bar" style="margin-top:10px"><button class="mp-btn" id="mp-prev" type="button">Read It</button><span id="mp-imsg" class="mp-note" style="margin:0"></span></div><div id="mp-iprev"></div>`; }
+
+/* ---------- import parser ---------- */
+const CSVL = line => { const o = []; let c = '', q = false; for (let i = 0; i < line.length; i++) { const ch = line[i]; if (q) { if (ch === '"') { if (line[i + 1] === '"') { c += '"'; i++; } else q = false; } else c += ch; } else if (ch === '"') q = true; else if (ch === ',' || ch === '\t') { o.push(c.trim()); c = ''; } else c += ch; } o.push(c.trim()); return o; };
+const num = s => { if (s == null) return null; const t = String(s).replace(/[$,\s]/g, '').replace(/^\((.*)\)$/, '-$1'); const v = parseFloat(t); return isFinite(v) ? v : null; };
+const pdate = s => { s = String(s || '').trim().split(/\s+as of\s+/i).pop().split(' ')[0]; let m = s.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/); if (m) return m[1] + '-' + m[2].padStart(2, '0') + '-' + m[3].padStart(2, '0');
+  m = s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{2,4})/); if (m) { const y = m[3].length === 2 ? '20' + m[3] : m[3]; return y + '-' + m[1].padStart(2, '0') + '-' + m[2].padStart(2, '0'); } return null; };
+function parseImport(txt) {
+  const lines = String(txt || '').split(/\r?\n/).map(l => l.trim()).filter(Boolean), out = [], skip = [];
+  let hi = -1, H = [];
+  for (let i = 0; i < Math.min(lines.length, 15); i++) { const c = CSVL(lines[i]).map(x => x.toLowerCase()); if (c.some(x => /^(symbol|ticker|instrument)$/.test(x))) { hi = i; H = c; break; } }
+  if (hi < 0) { /* simple lines: T, shares, price, date */
+    lines.forEach(l => { const c = l.split(/[\s,;\t]+/).filter(Boolean); const t = (c[0] || '').toUpperCase().replace(/^\$/, ''), q = num(c[1]), p = num(c[2]), d = pdate(c[3]) || today();
+      if (/^[A-Z][A-Z.\-]{0,7}$/.test(t) && q && p) out.push({ t, k: q < 0 ? 's' : 'b', q: Math.abs(q), p, f: 0, d }); else skip.push(l); });
+    return { out, skip, kind: 'lines' }; }
+  const col = (...re) => { for (const r of re) { const i = H.findIndex(h => r.test(h)); if (i >= 0) return i; } return -1; };
+  const iS = col(/^(symbol|ticker|instrument)$/), iQ = col(/^(quantity|qty|shares)$/, /quantity/), iP = col(/^price( \(\$\))?$/, /^price/), iD = col(/^(date|trade date|run date|activity date|transaction date)$/, /date/),
+    iA = col(/^(action|trans code|transaction type)$/, /action|trans code/, /^type$/), iF = col(/fees|commission/), iF2 = H.findIndex(h => /^fees/.test(h)), iC = col(/cost basis( total)?$/, /^cost basis/), iAvg = col(/average cost|avg cost|price paid|cost\/share|cost per share/);
+  const positions = iA < 0 && iD < 0; /* a positions export: one holding per row, no trade dates */
+  lines.slice(hi + 1).forEach(l => { const c = CSVL(l), t = (c[iS] || '').toUpperCase().replace(/^\$/, '').trim();
+    if (!/^[A-Z][A-Z.\-]{0,7}$/.test(t) || /^(CASH|TOTAL|PENDING|ACCOUNT)/.test(t)) { if (l.length > 3) skip.push(l); return; }
+    let q = num(c[iQ]); if (!q) { skip.push(l); return; }
+    if (positions) { const avg = num(c[iAvg]) || (num(c[iC]) && q ? num(c[iC]) / q : null); if (!avg) { skip.push(l); return; } out.push({ t, k: 'b', q: Math.abs(q), p: avg, f: 0, d: today(), noDate: 1 }); return; }
+    const a = (c[iA] || '').toLowerCase(); let k = null;
+    if (/\b(buy|bought|bto|reinvest)/.test(a) || a === 'buy') k = 'b'; else if (/\b(sell|sold|stc)/.test(a)) k = 's'; else if (!a && q) k = q < 0 ? 's' : 'b';
+    if (!k) { skip.push(l); return; }
+    const p = num(c[iP]); if (!p) { skip.push(l); return; }
+    out.push({ t, k, q: Math.abs(q), p: Math.abs(p), f: Math.abs(num(c[iF]) || 0) + (iF2 >= 0 && iF2 !== iF ? Math.abs(num(c[iF2]) || 0) : 0), d: pdate(c[iD]) || today() }); });
+  return { out, skip, kind: positions ? 'positions' : 'trades' }; }
+
+/* ---------- actions ---------- */
+function canAdd(st, t) { if (allTickers(st).includes(t)) return true; const lim = LIM(); if (allTickers(st).length < lim) return true; pop('portfolio', lim); return false; }
+function wire(st, P, R) {
+  const rerender = () => page();
+  $('#mp-sel').onchange = e => { st.cur = e.target.value; save(st); rerender(); };
+  $('#mp-new').onclick = () => { if (!paid()) { pop('portfolios'); return; } const n = prompt('Name the new portfolio (e.g. IRA, Taxable, Kids):'); if (!n) return; const id = 'p' + uid(); st.list.push({ id, name: n.slice(0, 40), tx: [], div: [] }); st.cur = id; save(st); rerender(); };
+  $('#mp-ren').onclick = () => { const n = prompt('Rename this portfolio:', P.name); if (!n) return; P.name = n.slice(0, 40); save(st); rerender(); };
+  const del = $('#mp-del'); if (del) del.onclick = () => { if (!confirm('Delete "' + P.name + '" and all its trades? This cannot be undone.')) return; st.list = st.list.filter(x => x.id !== P.id); st.cur = st.list[0].id; save(st); rerender(); };
+  const su = $('#mp-su'); if (su) su.onclick = e => { e.preventDefault(); const b = $('[data-login="up"]'); if (b) b.click(); else pop('portfolio', LIM()); };
+  $$('.mp-seg [data-k]').forEach(b => b.onclick = () => { FORM.k = b.dataset.k; FORM.t = $('#mp-t').value; FORM.d = $('#mp-d').value; rerender(); });
+  const fillPx = () => { const t = $('#mp-t').value.trim().toUpperCase(), d = $('#mp-d').value; if (!t || !d || !BY[t]) return; const c = closeOn(t, dnum(d)); if (c && !$('#mp-p').dataset.typed) $('#mp-p').value = (+c.c).toFixed(2); };
+  $('#mp-t').addEventListener('change', fillPx); $('#mp-d').addEventListener('change', fillPx); $('#mp-p').addEventListener('input', e => { e.target.dataset.typed = 1; });
+  $('#mp-add').onclick = () => { const t = $('#mp-t').value.trim().toUpperCase().replace(/^\$/, ''), d = $('#mp-d').value, q = +$('#mp-q').value, p = +$('#mp-p').value, f = +$('#mp-f').value || 0, k = FORM.k, msg = $('#mp-msg');
+    const bad = s => { msg.innerHTML = '⚠️ ' + s; msg.style.color = '#B91C1C'; };
+    if (!/^[A-Z][A-Z.\-]{0,7}$/.test(t)) return bad('Enter a valid ticker.'); if (!d || d > today()) return bad('Pick a date that is today or earlier.');
+    if (!(q > 0)) return bad('Enter how many shares.'); if (!(p > 0)) return bad('Enter the price per share.');
+    if (k === 's' && sharesOn(P, t, d) < q - 1e-9) return bad(`You held ${(+sharesOn(P, t, d).toFixed(4))} shares of ${esc(t)} on that date, so you can't sell ${q}.`);
+    if (k === 'b' && !canAdd(st, t)) return;
+    P.tx.push({ id: uid(), t, k, d, q, p, f }); save(st); FORM = { k }; rerender(); };
+  $$('[data-dt]').forEach(b => b.onclick = () => { if (!confirm('Delete this trade?')) return; P.tx = P.tx.filter(x => x.id !== b.dataset.dt); save(st); rerender(); });
+  $$('[data-dd]').forEach(b => b.onclick = () => { P.div = P.div.filter(x => x.id !== b.dataset.dd); save(st); rerender(); });
+  $('#mp-dadd').onclick = () => { const t = $('#mp-dt').value.trim().toUpperCase(), d = $('#mp-dd').value, a = +$('#mp-da').value; if (!t || !d || !(a > 0)) { alert('Enter the stock, date and amount.'); return; } P.div.push({ id: uid(), t, d, a }); save(st); rerender(); };
+  $$('.mp-t th[data-s]').forEach(th => th.onclick = () => { const k = th.dataset.s; SORT = SORT[0] === k ? [k, -SORT[1]] : [k, k === 't' ? 1 : -1]; rerender(); });
+  $$('#mp-alt [data-a]').forEach(b => b.onclick = () => { $$('#mp-alt button').forEach(x => x.classList.toggle('on', x === b)); $('#mp-al-sec').hidden = b.dataset.a !== 'sec'; $('#mp-al-th').hidden = b.dataset.a !== 'th'; });
+  const imp2 = $('#mp-imp2'); if (imp2) imp2.onclick = () => { $('#mp-impc').scrollIntoView({ behavior: 'smooth' }); setTimeout(() => $('#mp-csv').focus(), 400); };
+  $('#mp-prev').onclick = () => { const r = parseImport($('#mp-csv').value), box = $('#mp-iprev'), m = $('#mp-imsg');
+    if (!r.out.length) { m.textContent = 'No trades or positions found. Make sure the header row (with "Symbol") is included.'; box.innerHTML = ''; return; }
+    const newT = [...new Set(r.out.map(x => x.t))].filter(t => !allTickers(st).includes(t)), room = LIM() - allTickers(st).length;
+    m.textContent = `Found ${r.out.length} ${r.kind === 'positions' ? 'positions' : 'trades'}${r.skip.length ? ', skipped ' + r.skip.length + ' other lines (cash, dividends, transfers, totals)' : ''}.`;
+    box.innerHTML = `${r.kind === 'positions' ? '<p class="mp-note">This is a positions export with no trade dates, so each holding is added as one buy today at your average cost. Gains are right; long-term / short-term needs the real dates (edit them in Trade History, or import a transactions export instead).</p>' : ''}
+      ${newT.length > room ? `<p class="mp-note" style="color:#B91C1C">This adds ${newT.length} new stocks but you have room for ${Math.max(0, room)}. ${member() ? 'Upgrade for unlimited stocks.' : 'Create a free account to track up to 100.'}</p>` : ''}
+      <div class="mp-tw" style="margin-top:10px;max-height:260px;overflow:auto"><table class="mp-t" style="min-width:480px"><thead><tr><th>Stock</th><th>Type</th><th>Date</th><th>Shares</th><th>Price</th></tr></thead><tbody>${r.out.slice(0, 200).map(x => `<tr><td><b>${esc(x.t)}</b></td><td class="${x.k === 'b' ? 'up' : 'dn'}">${x.k === 'b' ? 'Buy' : 'Sell'}</td><td>${x.noDate ? 'Today (no date in file)' : fmtD(x.d)}</td><td>${x.q}</td><td>${usd(x.p)}</td></tr>`).join('')}</tbody></table></div>
+      <div class="mp-bar" style="margin-top:10px"><button class="mp-btn" id="mp-doimp" type="button">Add ${r.out.length} to ${esc(P.name)}</button></div>`;
+    $('#mp-doimp').onclick = () => { if (newT.length > room) { pop('portfolio', LIM()); return; } r.out.forEach(x => P.tx.push({ id: uid(), t: x.t, k: x.k, d: x.d, q: x.q, p: x.p, f: x.f || 0 })); save(st); rerender(); }; };
+  const toCheck = (go) => { const rows = R.open.map(h => [h.t, +h.q.toFixed(6)]); if (!rows.length) return;
+    try { localStorage.setItem('tw_xray', JSON.stringify(rows.map(r => r[0] + ' ' + r[1]).join('\n'))); const rk = jget('tw_riskpf', {}) || {}; jset('tw_riskpf', Object.assign({ goal: 'growth', hz: 'long', cash: '' }, rk, { rows, ran: true })); } catch (e) {}
+    location.hash = go; if (go === '#/xray') { let n = 0; const t = setInterval(() => { const b = $('#xr-go'); if (b) { clearInterval(t); b.click(); } else if (n++ > 40) clearInterval(t); }, 120); } };
+  const xr = $('#mp-xr'); if (xr) xr.onclick = () => toCheck('#/xray'); const rs = $('#mp-rs'); if (rs) rs.onclick = () => toCheck('#/risk-scan'); const ct = $('#mp-ct'); if (ct) ct.onclick = () => toCheck('#/crashtest');
+  const sh = $('#mp-share'); if (sh) sh.onclick = () => { const txt = 'My portfolio mix (Tickerwise):\n' + R.open.filter(h => h.w != null).map(h => h.t + ' ' + h.w.toFixed(1) + '%').join('\n'); (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => { sh.textContent = '✓ Copied'; }, () => prompt('Copy this:', txt)); };
+}
+
+/* ---------- portfolio vs S&P 500 ---------- */
+function bench(P) { const box = $('#mp-bench'); if (!box) return; const spy = ser('SPY'); if (!spy.length) { box.innerHTML = '<p class="muted">S&P 500 prices are not available right now.</p>'; return; }
+  const tx = P.tx.filter(x => ser(x.t).length).slice().sort((a, b) => a.d < b.d ? -1 : 1); if (!tx.length) { box.innerHTML = '<p class="muted">None of these stocks have price history on Tickerwise yet.</p>'; return; }
+  const d0 = dnum(tx[0].d), days = spy.filter(p => p.d >= d0 - 1).map(p => p.d); if (days.length < 2) { box.innerHTML = '<p class="muted">The chart starts once there is more than one trading day since your first trade.</p>'; return; }
+  const sh = {}; let spyQ = 0, j = 0, inv = 0; const pts = [];
+  days.forEach(d => { while (j < tx.length && dnum(tx[j].d) <= d) { const x = tx[j++], c = closeOn('SPY', dnum(x.d)), amt = +x.q * +x.p + (x.k === 'b' ? 1 : -1) * (+x.f || 0);
+      sh[x.t] = (sh[x.t] || 0) + (x.k === 'b' ? +x.q : -x.q); if (c) spyQ += (x.k === 'b' ? 1 : -1) * amt / c.c; inv += x.k === 'b' ? amt : -amt; }
+    let v = 0; Object.entries(sh).forEach(([t, q]) => { if (q > 1e-9) { const c = closeOn(t, d); if (c) v += q * c.c; } }); const s = closeOn('SPY', d); pts.push([d, v, s ? Math.max(0, spyQ) * s.c : null, inv]); });
+  const P1 = pts.filter(p => p[2] != null), W = 760, Hh = 260, mx = Math.max(...P1.map(p => Math.max(p[1], p[2]))) * 1.06, mn = Math.min(...P1.map(p => Math.min(p[1], p[2]))) * 0.94;
+  const xs = d => (d - P1[0][0]) / Math.max(1, P1[P1.length - 1][0] - P1[0][0]) * (W - 70) + 4, ys = v => Hh - 26 - (v - mn) / Math.max(1, mx - mn) * (Hh - 40);
+  const path = k => P1.map((p, i) => (i ? 'L' : 'M') + xs(p[0]).toFixed(1) + ' ' + ys(p[k]).toFixed(1)).join('');
+  const L = P1[P1.length - 1], diff = L[1] - L[2], ticks = [0, .25, .5, .75, 1].map(f => { const v = mn + (mx - mn) * f; return `<line x1="0" x2="${W - 64}" y1="${ys(v)}" y2="${ys(v)}" stroke="#EEF2F7"/><text x="${W - 60}" y="${ys(v) + 4}" font-size="11" fill="#94A3B8">${usd0(v)}</text>`; }).join('');
+  const lab = [P1[0], P1[Math.floor(P1.length / 2)], L].map(p => `<text x="${xs(p[0])}" y="${Hh - 6}" font-size="11" fill="#94A3B8" text-anchor="middle">${fmtD(dstr(p[0]))}</text>`).join('');
+  box.innerHTML = `<svg class="mp-ch" viewBox="0 0 ${W} ${Hh}" role="img" aria-label="Portfolio value vs the S&P 500">${ticks}${lab}<path d="${path(2)}" fill="none" stroke="#94A3B8" stroke-width="2.2" stroke-dasharray="5 4"/><path d="${path(1)}" fill="none" stroke="#2F6FDE" stroke-width="2.6"/><circle cx="${xs(L[0])}" cy="${ys(L[1])}" r="4.5" fill="#2F6FDE"/><circle cx="${xs(L[0])}" cy="${ys(L[2])}" r="4.5" fill="#94A3B8"/><line id="mp-hv" y1="10" y2="${Hh - 26}" stroke="#CBD5E1" opacity="0"/></svg>
+    <div class="mp-lg"><span><i style="background:#2F6FDE"></i>Your portfolio <b>${usd0(L[1])}</b></span><span><i style="background:#94A3B8"></i>Same money in the S&amp;P 500 <b>${usd0(L[2])}</b></span></div>
+    <p style="margin:10px 0 0;font-size:14.5px"><b class="${cl(diff)}">${diff >= 0 ? 'Ahead' : 'Behind'} of the S&amp;P 500 by ${usd0(Math.abs(diff))}</b> <span class="muted">(${pct(L[2] ? (L[1] / L[2] - 1) * 100 : null)})</span></p><div id="mp-bt" class="mp-note"></div>
+    <p class="mp-note">Each buy is matched by buying the S&amp;P 500 (SPY) with the same dollars on the same day, and each sale by selling the same dollars. Stocks Tickerwise doesn't cover are left out of both lines. Dividends are not included in either line.</p>`;
+  const svg = $('svg', box), hv = $('#mp-hv', box), bt = $('#mp-bt', box);
+  svg.addEventListener('mousemove', e => { const r = svg.getBoundingClientRect(), x = (e.clientX - r.left) / r.width * W; let best = P1[0]; P1.forEach(p => { if (Math.abs(xs(p[0]) - x) < Math.abs(xs(best[0]) - x)) best = p; });
+    hv.setAttribute('x1', xs(best[0])); hv.setAttribute('x2', xs(best[0])); hv.setAttribute('opacity', 1); bt.innerHTML = `<b>${fmtD(dstr(best[0]))}</b>: your portfolio ${usd0(best[1])} · S&amp;P 500 ${usd0(best[2])}`; });
+  svg.addEventListener('mouseleave', () => { hv.setAttribute('opacity', 0); bt.innerHTML = ''; }); }
+
+/* score drops over the last week (for Needs Attention) */
+function scoreDrops() { if (!window.TWA || !window.TWA.hist || window.__mpDrop) return; window.__mpDrop = []; window.TWA.hist().then(H => { if (!H || !H.d || H.d.length < 2) return; const n = H.d.length - 1, k = Math.max(0, n - 5);
+  window.__mpDrop = Object.entries(H.T || {}).map(([t, r]) => [t, r[k] && r[k][0], r[n] && r[n][0]]).filter(x => x[1] != null && x[2] != null && x[2] < x[1]); if (/^#\/myportfolio/.test(location.hash)) page(); }).catch(() => {}); }
+
+/* "Use My Portfolio" on X-Ray and Risk Scan */
+function useBtn() { const st = load(), R = calc(cur(st)); if (!R.open.length) return; const p = location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0];
+  if (p === 'xray' && $('#xr-go') && !$('#mp-use')) { const b = document.createElement('button'); b.type = 'button'; b.id = 'mp-use'; b.className = 'tt-btn g'; b.textContent = '💼 Use My Portfolio'; b.onclick = () => { $('#xr-in').value = R.open.map(h => h.t + ' ' + (+h.q.toFixed(6))).join('\n'); $('#xr-go').click(); }; $('#xr-go').after(b); }
+  if (p === 'risk-scan' && $('#r6-pp') && !$('#mp-use')) { const b = document.createElement('button'); b.type = 'button'; b.id = 'mp-use'; b.className = 'btn ghost'; b.textContent = '💼 Use My Portfolio'; b.onclick = () => { const rk = jget('tw_riskpf', {}) || {}; jset('tw_riskpf', Object.assign({ goal: 'growth', hz: 'long', cash: '' }, rk, { rows: R.open.map(h => [h.t, +h.q.toFixed(6)]), ran: true })); location.reload(); }; $('#r6-pp').after(b); } }
+
+function route() { const p = location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0];
+  if (p === 'myportfolio') { scoreDrops(); page(); window.scrollTo(0, 0); return; }
+  if (p === 'xray' || p === 'risk-scan') { let n = 0; const t = setInterval(() => { useBtn(); if ($('#mp-use') || n++ > 30) clearInterval(t); }, 150); } }
+window.addEventListener('hashchange', () => setTimeout(route, 60));
+route();
+window.TWMPAPI = { calc, load, parseImport };
+})();
