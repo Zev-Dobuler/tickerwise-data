@@ -21,7 +21,7 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
 | Live site | https://headless-zbqantyityr-zev798-1406.wix-site-host.com | Wix Headless |
 | Wix site | siteId / metaSiteId `b6de04ad-cf74-4ee9-98da-b29f1349e46e` | Dashboard: https://manage.wix.com/dashboard/b6de04ad-cf74-4ee9-98da-b29f1349e46e |
 | Code + nightly data | GitHub `Zev-Dobuler/tickerwise-data` (public) | This repo |
-| Wix-hosted base files | Uploaded to Wix: `index.html`, `styles.css`, `app.js`, `app2.js`, `app3.js`, `app4.js`, `tw-load.js`, `robots.txt`, `sitemap.xml` | Not in this repo (see Section 9) |
+| Wix-hosted base files | Uploaded to Wix (last index.html upload Dec 3, 2026: Markets menu + 💼 icon): `index.html`, `styles.css`, `app.js`, `app2.js`, `app3.js`, `app4.js`, `tw-load.js`, `robots.txt`, `sitemap.xml` | Not in this repo (see Section 9) |
 | Source data | The Schwab report dashboard (a Claude artifact) | Its nightly run feeds Tickerwise |
 | Project docs (claude.ai project "Stocks") | `claude/tickerwise-retired-sections.md`, `claude/tickerwise-wishlist.md`, `claude/tickerwise-handover.md` (this file) | Retired sections and the feature wish list |
 
@@ -172,6 +172,12 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
 - **New research pages** (app33, Dec 3, 2026; tiles at the top of Tools): `#/rotation-graph` (Relative Rotation Graph: sectors, themes, My Portfolio, Watchlist vs the S&P 500), `#/earnings-season` (beat rates, surprises, reactions, by sector), `#/smart-money` (famous investors 40% + insiders 25% + institutions 20% + Congress 15%), `#/analyst-moves` (last 30 days of rating actions), `#/calculators` (8 calculators).
 - **My Portfolio tools** (app34): Portfolio Doctor, What-If, Rebalancer and Tax-Loss Harvester, in one tabbed card under Your Holdings.
 - **Paper Trading and Social Trading require a free account** (app14 `GATED`); visitors see a sign-up page.
+- **Market pages from the Schwab report** (app35, Dec 3, 2026), in the Markets menu, on Tools and as quick links on the Markets page:
+  - `#/fed-watch`: Fed meeting odds, rate path, inflation, short rates, the Fed rate since 2015, and What Bettors Expect (no midterm or Congress-control markets).
+  - `#/crashes`: every 5%+ drop since 1950 with why and the recovery, plus the VIX Spike Playbook.
+  - `#/off-the-high`: indexes vs their records, returns by period, and Fear & Greed "what happened next".
+  - Data: `kit/mk2.py` builds `mk2.json` (public, market-wide only) from the report's fedodds, bets, crashes, offhigh, since2000 and fear datasets, every night inside run.sh. app35 fetches it from GitHub.
+  - Not added: Options Sentiment (holdings only, so it would reveal the portfolio) and Midterm History (removed).
 - **Reminder: dividends.** Tickerwise has no dividend data feed. My Portfolio takes dividends by hand until a dividend feed is added (it is on the wish list).
 - **Still open** (ask Zev):
   - Member sign-up test on the live site.
