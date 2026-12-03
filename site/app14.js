@@ -7,7 +7,7 @@ if (window.TWA) return;
 const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
 const X = window.TWX || {}, { BY, esc, nz, dfmt } = X, app = $('#app'); if (!app) return;
 const CID = '5883ec70-a62e-4258-806c-af065b13f4c9', API = 'https://www.wixapis.com', MK = 'tw_member', PK = 'tw_pkce';
-const KEYS = ['tw-watchlist', 'tw_paper', 'tw_alerts', 'tw_journal', 'tw_replay', 'tw_streak', 'tw_inv_follow', 'tw_follow', 'tw_xray', 'tw_comm', 'tw_ps', 'tw_groups', 'tw_leagues', 'tw_orders', 'tw_opts', 'tw_dash', 'tw_votes', 'tw_thesis', 'tw_riskpf', 'tw_preds', 'tw_pred_res', 'tw_acad', 'tw_tdl', 'tw_pick5', 'tw_legend', 'tw_follow_m', 'tw_upv', 'tw_wl_at'];
+const KEYS = ['tw-watchlist', 'tw_paper', 'tw_alerts', 'tw_journal', 'tw_replay', 'tw_streak', 'tw_inv_follow', 'tw_follow', 'tw_xray', 'tw_comm', 'tw_ps', 'tw_groups', 'tw_leagues', 'tw_orders', 'tw_opts', 'tw_dash', 'tw_votes', 'tw_thesis', 'tw_riskpf', 'tw_preds', 'tw_pred_res', 'tw_acad', 'tw_tdl', 'tw_pick5', 'tw_legend', 'tw_follow_m', 'tw_upv', 'tw_wl_at', 'tw_port', 'tw_port_at'];
 const jget = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, jset = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 const b64u = buf => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const rand = n => b64u(crypto.getRandomValues(new Uint8Array(n)));
@@ -62,12 +62,16 @@ function merge(k, a, b) { // a = remote, b = local
 }
 /* Watchlist sync by newest change (Dec 3, 2026): the old union merge brought removed stocks back from the other device.
    First login merges the guest list into the account; after that the side changed most recently wins. */
+const AT = { 'tw-watchlist': 'tw_wl_at', tw_port: 'tw_port_at' }; /* My Portfolio (app31) syncs the same way */
 function mergeK(k, remote, first) { const r = remote[k], l = jget(k, null);
-  if (k === 'tw_wl_at') return Math.max(+r || 0, +l || 0) || null;
-  if (k !== 'tw-watchlist') return merge(k, r, l);
+  if (k === 'tw_wl_at' || k === 'tw_port_at') return Math.max(+r || 0, +l || 0) || null;
+  if (!AT[k]) return merge(k, r, l);
   if (r == null) return l; if (l == null) return r;
-  if (first) return [...new Set(r.concat(l))];
-  return (+remote.tw_wl_at || 0) > (+jget('tw_wl_at', 0) || 0) ? r : l; }
+  if (first) { if (k === 'tw-watchlist') return [...new Set(r.concat(l))];
+    const L = {}; (r.list || []).concat(l.list || []).forEach(P => { const ex = L[P.id]; if (!ex) { L[P.id] = JSON.parse(JSON.stringify(P)); return; }
+      ['tx', 'div'].forEach(f => { const ids = new Set((ex[f] || []).map(x => x.id)); ex[f] = (ex[f] || []).concat((P[f] || []).filter(x => !ids.has(x.id))); }); });
+    return Object.assign({}, r, { list: Object.values(L) }); }
+  return (+remote[AT[k]] || 0) > (+jget(AT[k], 0) || 0) ? r : l; }
 async function push() { if (!M()) return; const data = {}; KEYS.forEach(k => { const v = jget(k, null); if (v != null) data[k] = v; });
   const item = { nick: M().nick || '', data }, h = await mh(); if (!h.Authorization) return;
   const r = ITEM ? await fetch(API + '/wix-data/v2/items/' + ITEM, { method: 'PUT', headers: h, body: JSON.stringify({ dataCollectionId: 'MemberSync', dataItem: { id: ITEM, data: item } }) })
@@ -82,6 +86,19 @@ const wlLimit = () => !M() ? WL_GUEST : (/pro|premium/i.test(window.TW_PLAN || '
 function wlBlock(v) { let n, o; try { n = JSON.parse(v) || []; o = JSON.parse(localStorage.getItem('tw-watchlist') || '[]') || []; } catch (e) { return false; }
   const lim = wlLimit(); if (!Array.isArray(n) || n.length <= lim || !n.some(t => !o.includes(t))) return false;
   setTimeout(() => wlPop(lim), 0); return true; }
+/* Shared limit pop-up (Dec 3, 2026): kind 'portfolio' (My Portfolio holdings) and 'portfolios' (more than one portfolio) reuse it */
+function limitPop(kind, lim) { if (kind === 'watchlist' || !kind) return wlPop(lim); if ($('.ta-ov.wl')) return; const g = !M(), o = document.createElement('div'); o.className = 'ta-ov wl';
+  const many = kind === 'portfolios';
+  o.innerHTML = `<div class="ta-m" role="dialog" aria-modal="true"><button class="ta-x" aria-label="Close">×</button>` + (many
+    ? `<h3>More Than One Portfolio</h3><p>Pro and Premium plans let you keep several portfolios, such as an IRA, a taxable account and the kids' accounts, each with its own gains and charts.</p><button class="ta-b" data-plans>See Pro and Premium Plans</button>`
+    : g ? `<h3>Save Your Full Portfolio</h3><p>Without an account, My Portfolio holds ${lim} stocks and is saved in this browser only. Clearing your browser data (cookies) erases it, and it won't show on your other devices.</p>
+       <ul><li><b>Create a free account</b> to track up to ${WL_FREE} stocks</li><li>Your trades stay safe in your account, even if you clear cookies</li><li>See your portfolio on your phone, laptop and any browser</li><li>Pro and Premium plans: unlimited stocks and several portfolios</li></ul>
+       <button class="ta-b" data-go="up">Sign Up Free</button><button class="ta-b g" data-go="in">I Already Have an Account</button>`
+    : `<h3>Your Portfolio Is Full</h3><p>Free accounts can track up to ${WL_FREE} stocks. Upgrade for unlimited stocks and several portfolios.</p><button class="ta-b" data-plans>See Pro and Premium Plans</button>`) + `<button class="ta-b g" data-no>Not Now</button></div>`;
+  document.body.appendChild(o); const close = () => o.remove();
+  $('.ta-x', o).onclick = close; $('[data-no]', o).onclick = close; o.onclick = e => { if (e.target === o) close(); };
+  $$('[data-go]', o).forEach(b => b.onclick = () => { b.textContent = 'Opening Secure Login…'; login(b.dataset.go); });
+  const pl = $('[data-plans]', o); if (pl) pl.onclick = () => { o.remove(); location.hash = '#/plans'; }; }
 function wlPop(lim) { if ($('.ta-ov.wl')) return; const g = !M(), o = document.createElement('div'); o.className = 'ta-ov wl';
   o.innerHTML = `<div class="ta-m" role="dialog" aria-modal="true"><button class="ta-x" aria-label="Close">×</button>` + (g
     ? `<h3>Save Your Full Watchlist</h3><p>Without an account, your watchlist holds ${WL_GUEST} stocks and is saved in this browser only. Clearing your browser data (cookies) erases it, and it won't show on your other devices.</p>
@@ -95,7 +112,7 @@ function wlPop(lim) { if ($('.ta-ov.wl')) return; const g = !M(), o = document.c
   $$('[data-go]', o).forEach(b => b.onclick = () => { b.textContent = 'Opening Secure Login…'; login(b.dataset.go); });
   const pl = $('[data-plans]', o); if (pl) pl.onclick = () => { o.remove(); location.hash = '#/plans'; location.reload(); };
   const st = $('#star'); if (st) { st.classList.remove('on'); st.textContent = '☆ Add to watchlist'; } }
-Storage.prototype.setItem = function (k, v) { const wl = k === 'tw-watchlist' && !SKIP && this === window.localStorage; if (wl && wlBlock(v)) return; _set.call(this, k, v); if (wl) _set.call(this, 'tw_wl_at', String(Date.now())); if (!SKIP && this === window.localStorage && KEYS.includes(k) && M()) { clearTimeout(T); T = setTimeout(() => push().catch(() => {}), 2500); } };
+Storage.prototype.setItem = function (k, v) { const wl = k === 'tw-watchlist' && !SKIP && this === window.localStorage; if (wl && wlBlock(v)) return; _set.call(this, k, v); if (wl) _set.call(this, 'tw_wl_at', String(Date.now())); if (k === 'tw_port' && !SKIP && this === window.localStorage) _set.call(this, 'tw_port_at', String(Date.now())); if (!SKIP && this === window.localStorage && KEYS.includes(k) && M()) { clearTimeout(T); T = setTimeout(() => push().catch(() => {}), 2500); } };
 
 /* ---------- referrals: ?ref= or #/r/CODE ---------- */
 const myCode = () => { const m = M(); if (!m || !m.id) return ''; let h = 0; for (const c of m.id) h = (h * 33 + c.charCodeAt(0)) >>> 0; return (m.nick || 'tw').replace(/[^A-Za-z]/g, '').slice(0, 6).toUpperCase() + h.toString(36).slice(0, 4).toUpperCase(); };
@@ -170,5 +187,5 @@ new MutationObserver(() => refreshUI()).observe(document.body, { childList: true
 let pend = 0; new MutationObserver(() => { if (pend) return; pend = 1; setTimeout(() => { pend = 0; refreshUI(); }, 200); }).observe($('header') || document.body, { childList: true, subtree: true });
 window.addEventListener('hashchange', () => { if (/^#\/?(code|error)=/.test(location.hash)) { callback(); return; } setTimeout(route, 50); });
 callback().then(done => { if (done) return; route(); if (M()) { sync(); setInterval(() => { if (document.visibilityState === 'visible') sync(); }, 5 * 60 * 1000); } });
-window.TWA = { member: M, token: mtoken, login, logout, sync, push, hist, toast };
+window.TWA = { member: M, token: mtoken, login, logout, sync, push, hist, toast, limitPop, limits: { guest: WL_GUEST, free: WL_FREE }, paid: () => /pro|premium/i.test(window.TW_PLAN || '') };
 })();
