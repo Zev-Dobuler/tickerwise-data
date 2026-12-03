@@ -180,7 +180,21 @@ async function scoreHist(t) { const rc = $('#tt-rc'); if (!rc || $('#ta-sh', rc)
   rc.appendChild(el); }
 
 /* ---------- router ---------- */
+/* Paper Trading and Social Trading need a free account (Zev, Dec 3, 2026): their data must live in the account, not the browser.
+   Visitors see a sign-up page instead; the site owner (owner key) and members get the real page. */
+const GATED = { paper: ['📈', 'Paper Trading', 'Practice with $100,000 of pretend money on real prices, climb the leaderboard and join contests.', ['Your practice portfolios, trades and badges', 'The public leaderboard and Lead Trader path', 'Contests, leagues and challenges']],
+  social: ['👥', 'Social Trading', 'Follow investors who show their work: full portfolios, cost per share and every trade.', ['Follow Lead Traders, superinvestors and Congress', 'Trade alerts and your follow list', 'Copy a trader into a paper portfolio']] };
+function gate(p0) { const g = GATED[p0]; if (!g || M() || window.TW_AUTH) return false;
+  app.innerHTML = `<section class="page-h"><div class="wrap"><h1>${g[0]} ${g[1]}</h1><p>${g[2]}</p></div></section><section class="sec" style="padding-top:22px"><div class="wrap"><div class="card" style="max-width:620px;margin:0 auto;text-align:center;padding:28px 22px">
+    <div style="font-size:42px">🔒</div><h2 style="margin:6px 0 8px;font:800 26px 'Space Grotesk',sans-serif">Create A Free Account To Use ${g[1]}</h2>
+    <p class="muted" style="margin:0 0 14px;line-height:1.6">${g[1]} is free, but it needs an account so everything is saved safely in your login, on every device, and never lost when you clear your browser.</p>
+    <ul style="text-align:left;display:inline-block;margin:0 0 18px;padding-left:18px;line-height:1.9;font-size:14.5px">${g[3].map(x => `<li>${x}</li>`).join('')}</ul>
+    <div style="display:flex;flex-direction:column;gap:8px;max-width:340px;margin:0 auto"><button class="ta-b" data-gate="up" type="button">Sign Up Free</button><button class="ta-b g" data-gate="in" type="button">I Already Have an Account</button></div>
+    <p style="margin:14px 0 0;font-size:12px;color:#94A3B8">Free forever. Sign-up happens on a secure Wix page (email, Google or Facebook), then brings you right back here.</p></div></div></section>`;
+  $$('[data-gate]', app).forEach(b => b.onclick = () => { b.textContent = 'Opening Secure Login…'; login(b.dataset.gate); });
+  document.title = g[1] + ' — Tickerwise'; window.scrollTo(0, 0); return true; }
 function route() { refreshUI(); const p = location.hash.replace(/^#\/?/, '').split('#')[0].split('/');
+  if (GATED[p[0]] && !M() && !window.TW_AUTH) { [60, 250, 700].forEach(ms => setTimeout(() => { const q = location.hash.replace(/^#\/?/, '').split('#')[0].split('/'); if (q[0] === p[0] && !$('[data-gate]', app)) gate(p[0]); }, ms)); }
   if (p[0] === 'account') { account(); return; }
   if (p[0] === 'stock' && p[1] && (!p[2] || p[2] === 'overview')) { let n = 0; const go = () => { if ($('#tt-rc')) scoreHist(decodeURIComponent(p[1]).toUpperCase()); else if (n++ < 30) setTimeout(go, 200); }; setTimeout(go, 500); } }
 new MutationObserver(() => refreshUI()).observe(document.body, { childList: true, subtree: false });
