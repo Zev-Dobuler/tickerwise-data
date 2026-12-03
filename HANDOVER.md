@@ -162,6 +162,13 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
   - Storage: `tw_port`, synced through MemberSync, newest change wins.
   - Limits: 3 stocks without an account, 100 free, unlimited plus several portfolios on Pro/Premium.
   - `#/portfolio` is still the owner's encrypted view (app3), which is separate.
+- **My Portfolio insights** (app32, Dec 3, 2026):
+  - Scorecard: Tickerwise Score, Zacks Rank + Style Scores and TipRanks Smart Score (labelled PREVIEW; set `SHOW_PAID = false` in app32 before public launch), Concentration Risk Score (0–100) and investor style.
+  - Six factor speedometers, an Earnings Scorecard and Smart Money (famous investors, institutions, insiders, Congress, short interest).
+  - Analysts, 12-factor risk exposure, and volatility, drawdown, beta and correlation.
+  - Pies: sectors vs the S&P 500 mix (GICS map in app32), countries (HQ map in app32) and company size.
+  - Valuation vs the S&P 500, seasonality, earnings in the next 30 days and the "invest most like" famous investor.
+  - The S&P 500 chart has 1M/3M/YTD/1Y/All ranges and a Value / Return % toggle.
 - **Reminder: dividends.** Tickerwise has no dividend data feed. My Portfolio takes dividends by hand until a dividend feed is added (it is on the wish list).
 - **Still open** (ask Zev):
   - Member sign-up test on the live site.
