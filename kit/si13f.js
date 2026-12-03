@@ -17,7 +17,7 @@
     const p2 = (d.querySelector('#p2') || {}).innerText || (d.querySelector('#p2') || {}).textContent || '';
     const f = re => ((p2.match(re) || [])[1] || '').trim();
     const q = f(/Period:\s*([^\n]+?)\s*(?:Portfolio date|$)/), date = f(/Portfolio date:\s*([0-9]{1,2} \w{3} [0-9]{4})/), n = num(f(/No\. of stocks:\s*([\d,]+)/)), val = num(f(/Portfolio value:\s*\$([\d,]+)/));
-    L.push(['#', code, clean((d.querySelector('#f_name') || {}).textContent), q, date, n, val].join('|'));
+    L.push(['#', code, clean((d.querySelector('#f_name') || {}).textContent).slice(0, 80), q, date, n, val].join('|'));
     [...d.querySelector('#grid').rows].slice(1).forEach(r => { const c = [...r.cells].map(x => clean(x.textContent)); if (c.length < 9) return;
       const s = c[1], i = s.indexOf(' - '); const t = i > 0 ? s.slice(0, i) : s, nm = i > 0 ? s.slice(i + 3) : '';
       L.push(['H', t, nm, num(c[2]), c[3], num(c[4]), num(c[5]), num(c[8])].join('|')); });
