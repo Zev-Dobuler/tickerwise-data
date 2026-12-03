@@ -167,6 +167,128 @@ function attention(R) { const A = [];
   return card('Needs Attention', A.length ? A.length + ' item' + (A.length === 1 ? '' : 's') : 'all clear', A.length ? `<div class="mp-att">${A.slice(0, 10).map(a => `<div><span>${a[1]}</span><span>${a[2]}</span></div>`).join('')}</div>` : '<p style="margin:0">✅ Nothing urgent: no earnings this week, no big moves, no weak scores and no oversized positions.</p>'); }
 
 const COLS = [['t', 'Stock'], ['q', 'Shares'], ['avg', 'Avg Cost'], ['px', 'Price'], ['dayP', 'Today'], ['val', 'Value'], ['w', '% of Portfolio'], ['un', 'Gain $'], ['unP', 'Gain %'], ['lt', 'Long-Term / Short-Term'], ['ws', 'Score'], ['up', 'Analyst Upside'], ['er', 'Next Earnings']];
+/* ===== Views (Zev, Dec 3, 2026): Cards · Table · All Columns, on My Portfolio and the Watchlist. "All Columns" is one stock per row
+   with every screener column plus everything else we have; sortable, first column pinned, scrolls sideways. Choice saved per page. ===== */
+const FCV = (s, k) => X.fcv ? X.fcv(s, k) : null;
+const ZSV = (t, k) => { const z = (TW.ZS || {})[t]; return z && z[k] ? z[k] : null; }, ZN = { A: 5, B: 4, C: 3, D: 2, F: 1 };
+const CONSR = { 'Strong Buy': 5, 'Moderate Buy': 4, 'Buy': 4, 'Hold': 3, 'Moderate Sell': 2, 'Sell': 2, 'Strong Sell': 1 };
+const sgn = (v, d = 0) => v == null || !isFinite(v) ? '—' : `<span class="${cl(v)}">${pct(v, d)}</span>`;
+const p0 = v => v == null || !isFinite(v) ? '—' : Math.round(v) + '%';
+const topRisk = s => { const r = ((s || {}).risk || {}).r || {}; let b = null; Object.keys(r).forEach(k => { const e = (r[k] || {}).e; if (e != null && (!b || e > b[1])) b = [k, e]; }); return b; };
+const RKN = { china: 'China', tariffs: 'Tariffs', ai: 'AI Slowdown', rates_high: 'Higher Rates', rates_low: 'Falling Rates', rare: 'Rare Earths', comp: 'Competition', policy: 'Policy', recession: 'Recession', funding: 'Needs Funding', concentration: 'Customer Concentration', valuation: 'Valuation' };
+const lastPx = t => { const l = last(t); return l ? l.c : null; }, dayPx = t => { const a = last(t), b = prev(t); return a && b && b.c ? (a.c / b.c - 1) * 100 : null; };
+const anUp = t => { const A = (TW.AN || {})[t], c = lastPx(t); return A && nz(A[0]) && c ? (A[0] / c - 1) * 100 : null; };
+const FCOLS = [
+  ['Position', 'q', 'Shares', r => r.h && r.h.q, r => r.h ? (+r.h.q.toFixed(4)).toLocaleString('en-US') : '—', 1],
+  ['Position', 'avg', 'Avg Cost', r => r.h && r.h.avg, r => r.h ? usd(r.h.avg) : '—', 1],
+  ['Position', 'cost', 'Cost Basis', r => r.h && r.h.cost, r => r.h ? usd0(r.h.cost) : '—', 1],
+  ['Position', 'val', 'Value', r => r.h && r.h.val, r => r.h ? `<b>${usd0(r.h.val)}</b>` : '—', 1],
+  ['Position', 'w', '% Of Portfolio', r => r.h && r.h.w, r => r.h && r.h.w != null ? r.h.w.toFixed(1) + '%' : '—', 1],
+  ['Position', 'un', 'Gain $', r => r.h && r.h.un, r => r.h ? `<span class="${cl(r.h.un)}">${usd0(r.h.un)}</span>` : '—', 1],
+  ['Position', 'unP', 'Gain %', r => r.h && r.h.unP, r => r.h ? sgn(r.h.unP, 1) : '—', 1],
+  ['Position', 'unLT', 'Long-Term Gain', r => r.h && r.h.unLT, r => r.h ? `<span class="${cl(r.h.unLT)}">${usd0(r.h.unLT)}</span>` : '—', 1],
+  ['Position', 'unST', 'Short-Term Gain', r => r.h && r.h.unST, r => r.h ? `<span class="${cl(r.h.unST)}">${usd0(r.h.unST)}</span>` : '—', 1],
+  ['Position', 'ltQ', 'Shares Held 1 Yr+', r => r.h && r.h.ltQ, r => r.h ? (+r.h.ltQ.toFixed(2)).toLocaleString('en-US') : '—', 1],
+  ['Price', 'px', 'Price', r => lastPx(r.t), r => usd(lastPx(r.t)), 1],
+  ['Price', 'dayP', 'Today', r => dayPx(r.t), r => sgn(dayPx(r.t), 2), 1],
+  ['Scores', 'ws', 'Tickerwise Score', r => r.s.ws, r => nz(r.s.ws) ? `<span class="mp-sc" style="background:${scCol(r.s.ws)[0]};color:${scCol(r.s.ws)[1]}">${r.s.ws}/10</span>` : '—', 1],
+  ['Scores', 'zs', 'Zev Score', r => FCV(r.s, 'Zev Score'), r => nz(FCV(r.s, 'Zev Score')) ? FCV(r.s, 'Zev Score') : '—', 1],
+  ['Scores', 'zk', 'Zacks Rank', r => FCV(r.s, 'Zacks Score'), r => nz(FCV(r.s, 'Zacks Score')) ? FCV(r.s, 'Zacks Score') : '—', 1],
+  ['Scores', 'ss', 'Smart Score', r => FCV(r.s, 'Smart Score'), r => nz(FCV(r.s, 'Smart Score')) ? FCV(r.s, 'Smart Score') : '—', 1],
+  ['Analysts', 'up', 'Analyst Upside', r => anUp(r.t), r => sgn(anUp(r.t)), 1],
+  ['Analysts', 'tgt', 'Avg Price Target', r => ((TW.AN || {})[r.t] || [])[0], r => usd(((TW.AN || {})[r.t] || [])[0]), 1],
+  ['Analysts', 'cons', 'Consensus', r => CONSR[((TW.AN || {})[r.t] || [])[7]] || null, r => esc(((TW.AN || {})[r.t] || [])[7] || '—')],
+  ['Analysts', 'nan', 'Analysts', r => ((TW.AN || {})[r.t] || [])[9], r => nz(((TW.AN || {})[r.t] || [])[9]) ? TW.AN[r.t][9] : '—', 1],
+  ['Pillars', 'pm', 'Momentum', r => (r.s.P || {}).m, r => nz((r.s.P || {}).m) ? r.s.P.m : '—', 1],
+  ['Pillars', 'pe', 'Earnings', r => (r.s.P || {}).e, r => nz((r.s.P || {}).e) ? r.s.P.e : '—', 1],
+  ['Pillars', 'pg', 'Growth', r => (r.s.P || {}).g, r => nz((r.s.P || {}).g) ? r.s.P.g : '—', 1],
+  ['Pillars', 'pp', 'Profitability', r => (r.s.P || {}).p, r => nz((r.s.P || {}).p) ? r.s.P.p : '—', 1],
+  ['Pillars', 'pb', 'Financial Health', r => (r.s.P || {}).b, r => nz((r.s.P || {}).b) ? r.s.P.b : '—', 1],
+  ['Returns', 'r1m', '1M', r => (r.s.ret || {}).r1m, r => sgn((r.s.ret || {}).r1m), 1],
+  ['Returns', 'r3m', '3M', r => (r.s.ret || {}).r3m, r => sgn((r.s.ret || {}).r3m), 1],
+  ['Returns', 'r6m', '6M', r => (r.s.ret || {}).r6m, r => sgn((r.s.ret || {}).r6m), 1],
+  ['Returns', 'rytd', 'YTD', r => (r.s.ret || {}).rytd, r => sgn((r.s.ret || {}).rytd), 1],
+  ['Returns', 'r1y', '1Y', r => (r.s.ret || {}).r1y, r => sgn((r.s.ret || {}).r1y), 1],
+  ['Technicals', 'off', 'Off 52W High', r => (r.s.tech || {}).off, r => sgn((r.s.tech || {}).off), 1],
+  ['Technicals', 'v50', 'vs 50-Day', r => (r.s.tech || {}).v50, r => sgn((r.s.tech || {}).v50), 1],
+  ['Technicals', 'v200', 'vs 200-Day', r => (r.s.tech || {}).v200, r => sgn((r.s.tech || {}).v200), 1],
+  ['Technicals', 'rsi', 'RSI (14)', r => (r.s.tech || {}).rsi, r => nz((r.s.tech || {}).rsi) ? r.s.tech.rsi : '—', 1],
+  ['Technicals', 'beta', 'Beta', r => r.s.beta, r => nz(r.s.beta) ? (+r.s.beta).toFixed(2) : '—', 1],
+  ['Growth & Margins', 'rg', 'Revenue Growth', r => r.s.rg, r => sgn(r.s.rg), 1],
+  ['Growth & Margins', 'gm', 'Gross Margin', r => (r.s.mg || {}).gross, r => p0((r.s.mg || {}).gross), 1],
+  ['Growth & Margins', 'om', 'Operating Margin', r => (r.s.mg || {}).op, r => p0((r.s.mg || {}).op), 1],
+  ['Growth & Margins', 'nm', 'Net Margin', r => (r.s.mg || {}).net, r => p0((r.s.mg || {}).net), 1],
+  ['Growth & Margins', 'fm', 'FCF Margin', r => (r.s.mg || {}).fcf, r => p0((r.s.mg || {}).fcf), 1],
+  ['Valuation', 'fpe', 'Forward P/E', r => (r.s.val || {}).fpe > 0 ? r.s.val.fpe : null, r => (r.s.val || {}).fpe > 0 ? r.s.val.fpe.toFixed(1) : 'n/m', 1],
+  ['Valuation', 'ps', 'P/S', r => (r.s.val || {}).ps, r => nz((r.s.val || {}).ps) ? r.s.val.ps.toFixed(1) : '—', 1],
+  ['Valuation', 'peg', 'PEG', r => (r.s.val || {}).peg, r => nz((r.s.val || {}).peg) ? r.s.val.peg.toFixed(2) : '—', 1],
+  ['Earnings', 'l8', 'Beat Rate (8 Qtrs)', r => (r.s.earn || {}).l8, r => p0((r.s.earn || {}).l8), 1],
+  ['Earnings', 'l4', 'Beat Rate (4 Qtrs)', r => (r.s.earn || {}).l4, r => p0((r.s.earn || {}).l4), 1],
+  ['Earnings', 'stk', 'Beat Streak', r => (r.s.earn || {}).streak, r => nz((r.s.earn || {}).streak) ? r.s.earn.streak : '—', 1],
+  ['Earnings', 'er', 'Next Earnings', r => daysTo((r.s.earn || {}).next), r => { const d = daysTo((r.s.earn || {}).next); return d != null && d >= 0 ? `<span class="${d <= 14 ? 'mp-er' : ''}">${esc(erF(r.s.earn.next))}</span>` : '—'; }, 1],
+  ['Zacks Style', 'zv', 'Value', r => ZN[ZSV(r.t, 'v')] || null, r => ZSV(r.t, 'v') || '—', 1],
+  ['Zacks Style', 'zg', 'Growth', r => ZN[ZSV(r.t, 'g')] || null, r => ZSV(r.t, 'g') || '—', 1],
+  ['Zacks Style', 'zm', 'Momentum', r => ZN[ZSV(r.t, 'm')] || null, r => ZSV(r.t, 'm') || '—', 1],
+  ['Zacks Style', 'zvgm', 'VGM', r => ZN[ZSV(r.t, 'vgm')] || null, r => ZSV(r.t, 'vgm') || '—', 1],
+  ['Zacks Style', 'zir', 'Industry Rank', r => ZSV(r.t, 'ir'), r => ZSV(r.t, 'ir') ? ZSV(r.t, 'ir') + ' of ' + (ZSV(r.t, 'irn') || '—') : '—', 1],
+  ['Risk', 'rk', 'Average Risk', r => riskOf({ s: r.s }), r => { const v = riskOf({ s: r.s }); return v == null ? '—' : `<b style="color:${riskCol(v)}">${v.toFixed(1)}</b>`; }, 1],
+  ['Risk', 'trk', 'Biggest Risk', r => (topRisk(r.s) || [])[1], r => { const b = topRisk(r.s); return b ? esc(RKN[b[0]] || b[0]) + ' (' + b[1] + ')' : '—'; }],
+  ['About', 'th', 'Theme', r => r.s.th, r => esc(r.s.th || '—')],
+  ['About', 'sec', 'Sector', r => r.s.sec, r => esc(r.s.sec || '—')]];
+const FT = {};
+/* Custom columns (Zev, Dec 3, 2026): members choose which columns show and in what order; saved as tw_cols and synced to their account. Default = every column. */
+const colPref = () => { try { return JSON.parse(localStorage.getItem('tw_cols') || 'null') || null; } catch (e) { return null; } };
+function colsFor(pos) { const all = FCOLS.filter(c => pos || c[0] !== 'Position'), P = colPref(); if (!P || !window.TWA || !TWA.member || !TWA.member()) return all;
+  const by = {}; all.forEach(c => { by[c[1]] = c; }); const seen = {}, out = [];
+  (P.o || []).forEach(k => { if (by[k] && !seen[k]) { seen[k] = 1; out.push(by[k]); } }); all.forEach(c => { if (!seen[c[1]]) out.push(c); });
+  const hid = new Set(P.h || []); return out.filter(c => !hid.has(c[1])); }
+function colModal() { const m = window.TWA && TWA.member && TWA.member();
+  const o = document.createElement('div'); o.className = 'ft-ov'; o.innerHTML = '<div class="ft-md" role="dialog" aria-label="Customize columns"></div>'; document.body.appendChild(o);
+  const md = o.firstChild, close = () => o.remove(); o.addEventListener('click', e => { if (e.target === o) close(); });
+  if (!m) { md.innerHTML = `<h3>Customize Your Columns</h3><p>Create a free account to pick which columns you see and put them in your own order. Your layout is saved to your account on every device.</p><div class="ft-mb"><button type="button" class="ft-pri" data-login="up">Create Free Account</button><button type="button" data-login="in">Log In</button><button type="button" class="ft-x">Not now</button></div>`; md.querySelector('.ft-x').onclick = close; md.querySelectorAll('[data-login]').forEach(b => b.addEventListener('click', () => setTimeout(close, 50))); return; }
+  const P = colPref() || {}, all = FCOLS.slice(), by = {}; all.forEach(c => { by[c[1]] = c; });
+  let order = []; const seen = {}; (P.o || []).forEach(k => { if (by[k] && !seen[k]) { seen[k] = 1; order.push(k); } }); all.forEach(c => { if (!seen[c[1]]) order.push(c[1]); });
+  let hid = new Set(P.h || []);
+  const draw = () => { md.innerHTML = `<h3>Customize Your Columns</h3><p>Tick the columns you want, and use the arrows to move them. Position columns only show on My Portfolio. ${order.length - hid.size} of ${order.length} showing.</p>
+    <div class="ft-mq"><button type="button" data-a="all">Show all</button><button type="button" data-a="none">Hide all</button><button type="button" data-a="reset">Reset to default</button></div>
+    <ol class="ft-ml">${order.map((k, i) => `<li data-k="${k}" class="${hid.has(k) ? 'off' : ''}"><label><input type="checkbox" ${hid.has(k) ? '' : 'checked'}> <b>${by[k][2]}</b> <em>${by[k][0]}</em></label><span><button type="button" data-m="-1" aria-label="Move up" ${i ? '' : 'disabled'}>↑</button><button type="button" data-m="1" aria-label="Move down" ${i < order.length - 1 ? '' : 'disabled'}>↓</button></span></li>`).join('')}</ol>
+    <div class="ft-mb"><button type="button" class="ft-pri" data-a="save">Save</button><button type="button" class="ft-x">Cancel</button></div>`;
+    md.querySelector('.ft-x').onclick = close;
+    md.querySelectorAll('.ft-ml li').forEach(li => { const k = li.dataset.k; li.querySelector('input').onchange = e => { if (e.target.checked) hid.delete(k); else hid.add(k); draw(); };
+      li.querySelectorAll('[data-m]').forEach(b => b.onclick = () => { const i = order.indexOf(k), j = i + +b.dataset.m; if (j < 0 || j >= order.length) return; [order[i], order[j]] = [order[j], order[i]]; const y = md.scrollTop; draw(); md.scrollTop = y; }); });
+    md.querySelectorAll('[data-a]').forEach(b => b.onclick = () => { const a = b.dataset.a;
+      if (a === 'all') { hid = new Set(); draw(); } else if (a === 'none') { hid = new Set(order); draw(); } else if (a === 'reset') { order = all.map(c => c[1]); hid = new Set(); draw(); }
+      else if (a === 'save') { try { localStorage.setItem('tw_cols', JSON.stringify({ o: order, h: [...hid] })); } catch (e) {} close(); document.querySelectorAll('.ft-host').forEach(h => { const t = h.querySelector('.ft'); if (t) h.innerHTML = ftable(t.dataset.ft); }); } }); };
+  draw(); }
+document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('.ft-cust'); if (b) colModal(); });
+function ftable(id) { const T = FT[id]; if (!T) return ''; const pos = T.rows.some(r => r.h), C = colsFor(pos), [sk, sd] = T.sort, sc = C.find(c => c[1] === sk);
+  const L = T.rows.slice().sort((a, b) => { if (sk === 't') return a.t.localeCompare(b.t) * sd; if (!sc) return 0; const x = sc[3](a), y = sc[3](b); if (!nz(x) && !nz(y)) return 0; if (!nz(x)) return 1; if (!nz(y)) return -1; return (typeof x === 'string' ? x.localeCompare(y) : x - y) * sd; });
+  const groups = []; C.forEach(c => { const g = groups[groups.length - 1]; if (g && g[0] === c[0]) g[1]++; else groups.push([c[0], 1]); });
+  const ar = k => sk === k ? (sd > 0 ? ' ▲' : ' ▼') : '';
+  return `<div class="ft-tb"><button type="button" class="ft-cust">⚙ Customize Columns</button><span>${C.length} columns · scroll sideways for more</span></div><div class="ft-w"><table class="ft" data-ft="${id}"><thead><tr class="ft-g"><th></th>${groups.map(g => `<th colspan="${g[1]}">${g[0]}</th>`).join('')}</tr><tr><th data-k="t">Stock${ar('t')}</th>${C.map(c => `<th data-k="${c[1]}">${c[2]}${ar(c[1])}</th>`).join('')}</tr></thead><tbody>${L.map(r => `<tr><td>${r.s.t ? `<a href="#/stock/${esc(r.t)}"><b>${esc(r.t)}</b></a>` : `<b>${esc(r.t)}</b>`}<small>${esc(r.s.n || '')}</small></td>${C.map(c => `<td>${c[4](r)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="mp-note">Tap any column heading to sort. Prices are the last close. Zacks Rank: 1 = Strong Buy, 5 = Strong Sell. Risk: 1 = low, 10 = high, across 12 risks. Yellow = earnings within 14 days.</p>`; }
+document.addEventListener('click', e => { const th = e.target.closest && e.target.closest('.ft th[data-k]'); if (!th) return; const tb = th.closest('.ft'), id = tb.dataset.ft, T = FT[id]; if (!T) return; const k = th.dataset.k;
+  T.sort = T.sort[0] === k ? [k, -T.sort[1]] : [k, ['t', 'zk', 'fpe', 'ps', 'peg', 'rsi', 'er', 'zir', 'rk', 'trk'].includes(k) ? 1 : -1]; const w = tb.closest('.ft-host'); if (w) w.innerHTML = ftable(id); });
+const VIEWS = [['cards', 'Cards'], ['table', 'Table'], ['full', 'All Columns']];
+const viewBar = (key, cur) => `<div class="ft-vb" data-vk="${key}" role="group" aria-label="Choose view"><span>View</span>${VIEWS.map(v => `<button type="button" data-v="${v[0]}" class="${cur === v[0] ? 'on' : ''}">${v[1]}</button>`).join('')}</div>`;
+document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('.ft-vb button[data-v]'); if (!b) return; const bar = b.closest('.ft-vb'), key = bar.dataset.vk, host = bar.parentNode;
+  try { localStorage.setItem(key, b.dataset.v); } catch (x) {} host.setAttribute('data-view', b.dataset.v); bar.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); });
+const getView = key => { try { return localStorage.getItem(key) || ''; } catch (e) { return ''; } };
+{ const c = document.createElement('style'); c.textContent = `.ft-vb{display:flex;align-items:center;gap:6px;margin:0 0 12px;flex-wrap:wrap}.ft-vb span{font:700 12px Inter,sans-serif;color:#64748B;margin-right:2px}.ft-vb button{font:700 13px Inter,sans-serif;padding:7px 12px;border-radius:999px;border:1.5px solid var(--line,#E2E8F0);background:#fff;color:#0B1B3F;cursor:pointer}.ft-vb button.on{background:#0B1B3F;color:#fff;border-color:#0B1B3F}
+.ft-host{display:none}.ft-w{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1.5px solid var(--line,#E2E8F0);border-radius:14px;background:#fff;max-width:100%}
+.ft{border-collapse:separate;border-spacing:0;font:500 13px Inter,sans-serif;width:max-content;min-width:100%}.ft th{background:#F8FAFC;font:700 11.5px Inter,sans-serif;color:#475569;padding:8px 10px;text-align:center;border-bottom:1px solid #E2E8F0;white-space:nowrap;cursor:pointer;user-select:none}
+.ft tr.ft-g th{cursor:default;font:800 10.5px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#94A3B8;background:#F1F5F9;border-left:1px solid #E2E8F0}
+.ft td{padding:8px 10px;text-align:center;border-bottom:1px solid #EEF2F7;white-space:nowrap}.ft td:first-child,.ft th:first-child{position:sticky;left:0;z-index:2;text-align:left;background:#fff;box-shadow:1px 0 0 #E2E8F0;min-width:120px;max-width:170px}.ft th:first-child{background:#F8FAFC}
+.ft td:first-child small{display:block;font-size:11px;color:#64748B;overflow:hidden;text-overflow:ellipsis;max-width:160px}.ft tr:hover td{background:#FAFCFF}.ft .mp-sc{display:inline-block;padding:1px 8px;border-radius:999px;font-weight:800}.ft .up{color:#047857;font-weight:700}.ft .dn{color:#B91C1C;font-weight:700}
+.ft-cards{display:none;flex-direction:column;gap:10px}
+[data-view=full]>.ft-host{display:block}[data-view=full] .mp-hc,[data-view=full] .mp-sortbar,[data-view=full] .mp-tw,[data-view=full]>.mp-note,[data-view=full]>.wl-orig,[data-view=full]>.ft-cards{display:none!important}
+[data-view=table] .mp-hc,[data-view=table] .mp-sortbar,[data-view=table]>.ft-cards{display:none!important}[data-view=table] .mp-tw{display:block!important}[data-view=table]>.wl-orig{display:block!important}
+[data-view=cards] .mp-tw,[data-view=cards]>.wl-orig{display:none!important}[data-view=cards] .mp-hc{display:flex!important}[data-view=cards] .mp-sortbar{display:flex!important}[data-view=cards]>.ft-cards{display:flex!important}
+.ft-cards>a{display:block;border:1.5px solid var(--line,#E2E8F0);border-radius:14px;padding:12px 14px;text-decoration:none;color:#0B1B3F;background:#fff}.ft-cards .r1{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.ft-cards .r1 b{font:800 17px 'Space Grotesk',sans-serif}.ft-cards .nm{font-size:12px;color:#64748B;margin:1px 0 8px}.ft-cards .g{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12.5px}.ft-cards .g div{display:flex;justify-content:space-between;gap:6px}.ft-cards .g em{font-style:normal;color:#64748B}.ft-cards .up{color:#047857;font-weight:700}.ft-cards .dn{color:#B91C1C;font-weight:700}.ft-cards .mp-sc{display:inline-block;padding:0 8px;border-radius:999px;font-weight:800}
+.ft-tb{display:flex;align-items:center;gap:10px;margin:0 0 8px;flex-wrap:wrap}.ft-tb span{font-size:12px;color:#64748B}.ft-cust{font:700 13px Inter,sans-serif;padding:7px 12px;border-radius:10px;border:1.5px solid var(--line,#E2E8F0);background:#fff;cursor:pointer}
+.ft-ov{position:fixed;inset:0;background:rgba(11,27,63,.45);z-index:9999;display:flex;align-items:center;justify-content:center;padding:16px}.ft-md{background:#fff;border-radius:18px;max-width:520px;width:100%;max-height:85vh;overflow-y:auto;padding:20px;box-sizing:border-box}.ft-md h3{margin:0 0 6px;font:800 20px 'Space Grotesk',sans-serif}.ft-md p{margin:0 0 12px;color:#475569;font-size:14px;line-height:1.5}
+.ft-mq{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}.ft-mq button,.ft-mb button{font:700 13px Inter,sans-serif;padding:8px 12px;border-radius:10px;border:1.5px solid var(--line,#E2E8F0);background:#fff;cursor:pointer}.ft-mb{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;position:sticky;bottom:-20px;background:#fff;padding:10px 0}.ft-pri{background:#0B1B3F!important;color:#fff;border-color:#0B1B3F!important}
+.ft-ml{list-style:none;margin:0;padding:0;border:1.5px solid #EEF2F7;border-radius:12px}.ft-ml li{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 10px;border-bottom:1px solid #EEF2F7;font-size:13.5px}.ft-ml li.off b{color:#94A3B8}.ft-ml label{display:flex;align-items:center;gap:8px;min-width:0;flex:1}.ft-ml em{font-style:normal;font-size:11px;color:#94A3B8}.ft-ml li span{display:flex;gap:4px}.ft-ml li span button{width:32px;height:30px;border-radius:8px;border:1.5px solid #E2E8F0;background:#fff;cursor:pointer;font-weight:800}.ft-ml li span button:disabled{opacity:.3}
+@media(min-width:721px){.ft-cards{display:none;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}[data-view=cards]>.ft-cards{display:grid!important}}`; document.head.appendChild(c); }
 function holdings(R) {
   const v = (h, k) => k === 'ws' ? (h.s || {}).ws : k === 'up' ? upside(h) : k === 'er' ? daysTo(((h.s || {}).earn || {}).next) : k === 'lt' ? h.ltQ : k === 't' ? h.t : h[k];
   const L = R.open.slice().sort((a, b) => { const x = v(a, SORT[0]), y = v(b, SORT[0]); if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1; return (x < y ? -1 : x > y ? 1 : 0) * SORT[1]; });
@@ -179,13 +301,14 @@ function holdings(R) {
         <div><em>Long-term</em><b class="${cl(h.unLT)}">${usd0(h.unLT)}</b></div><div><em>Short-term</em><b class="${cl(h.unST)}">${usd0(h.unST)}</b></div>
         <div><em>Score</em>${sc ? `<b class="mp-sc" style="background:${sc[0]};color:${sc[1]};min-width:0;padding:1px 7px">${s.ws}/10</b>` : '<b>—</b>'}</div><div><em>Upside</em><b class="${cl(up)}">${pct(up)}</b></div>
         <div style="grid-column:1/-1"><em>Next earnings</em>${s.earn && s.earn.next && de != null && de >= 0 ? `<b class="${de <= 14 ? 'mp-er' : ''}">${esc(erF(s.earn.next))}</b>` : '<b>—</b>'}</div></div></a>`; }).join('')}</div>`;
-  return cards + `<div class="mp-tw"><table class="mp-t"><thead><tr>${COLS.map(c => `<th data-s="${c[0]}">${c[1]}${SORT[0] === c[0] ? (SORT[1] > 0 ? ' ▲' : ' ▼') : ''}</th>`).join('')}</tr></thead><tbody>${L.map(h => { const s = h.s || {}, up = upside(h), de = daysTo((s.earn || {}).next), sc = nz(s.ws) ? scCol(s.ws) : null;
+  FT.mp = { rows: L.map(h => ({ t: h.t, s: h.s || {}, h })), sort: (FT.mp && FT.mp.sort) || ['val', -1] }; const MV = getView('tw_mp_view');
+  return `<div class="ft-vh" data-view="${MV}">` + viewBar('tw_mp_view', MV) + cards + `<div class="ft-host">${ftable('mp')}</div>` + `<div class="mp-tw"><table class="mp-t"><thead><tr>${COLS.map(c => `<th data-s="${c[0]}">${c[1]}${SORT[0] === c[0] ? (SORT[1] > 0 ? ' ▲' : ' ▼') : ''}</th>`).join('')}</tr></thead><tbody>${L.map(h => { const s = h.s || {}, up = upside(h), de = daysTo((s.earn || {}).next), sc = nz(s.ws) ? scCol(s.ws) : null;
     return `<tr><td>${s.t ? `<a href="#/stock/${esc(h.t)}">${esc(h.t)}</a>` : `<b>${esc(h.t)}</b>`}<br><small>${esc(s.n || 'Not covered: cost only')}</small></td><td>${(+h.q.toFixed(4)).toLocaleString('en-US')}</td><td>${usd(h.avg)}</td><td>${usd(h.px)}</td>
       <td class="${cl(h.dayP)}">${pct(h.dayP, 2)}</td><td><b>${usd0(h.val)}</b></td><td>${h.w != null ? h.w.toFixed(1) + '%' : '—'}</td><td class="${cl(h.un)}">${usd0(h.un)}</td><td class="${cl(h.unP)}">${pct(h.unP)}</td>
       <td>${h.px != null ? `<span class="${cl(h.unLT)}">${usd0(h.unLT)}</span> / <span class="${cl(h.unST)}">${usd0(h.unST)}</span><br><small>${(+h.ltQ.toFixed(2))} of ${(+h.q.toFixed(2))} shares held 1 year+</small>` : '—'}</td>
       <td>${sc ? `<span class="mp-sc" style="background:${sc[0]};color:${sc[1]}">${s.ws}/10</span>` : '—'}</td><td class="${cl(up)}">${pct(up)}</td>
       <td>${s.earn && s.earn.next && de != null && de >= 0 ? `<span class="${de <= 14 ? 'mp-er' : ''}">${esc(erF(s.earn.next))}</span>` : '—'}</td></tr>`; }).join('')}</tbody></table></div>
-    <p class="mp-note">Prices are the last close. Long-term = shares held more than one year (oldest shares count as sold first). Analyst Upside = average analyst price target vs the last close. Yellow = earnings within 14 days.</p>`; }
+    <p class="mp-note">Prices are the last close. Long-term = shares held more than one year (oldest shares count as sold first). Analyst Upside = average analyst price target vs the last close. Yellow = earnings within 14 days.</p></div>`; }
 
 function alloc(R) { const by = (f) => { const o = {}; R.open.forEach(h => { if (h.w == null) return; const k = f(h) || 'Other'; o[k] = (o[k] || 0) + h.w; }); return Object.entries(o).sort((a, b) => b[1] - a[1]); };
   const sec = by(h => (h.s || {}).sec), th = by(h => (h.s || {}).th), W = [];
@@ -333,8 +456,23 @@ function wlSum() { if ((location.hash || '').split('?')[0] !== '#/watchlist') re
   if (!document.getElementById('tw-wlk-css')) { const c = document.createElement('style'); c.id = 'tw-wlk-css'; c.textContent = '@media(min-width:720px){#dl-ws .dl-k{grid-template-columns:repeat(4,minmax(0,1fr))!important}}'; document.head.appendChild(c); }
   const m = window.TWA && TWA.member && TWA.member(); if (m) { const ph = [...document.querySelectorAll('#app .page-h p')].find(x => /saved in this browser/i.test(x.textContent)); if (ph) ph.textContent = W.length + ' stock' + (W.length === 1 ? '' : 's') + ' saved to your account, on every device.'; }
   k.insertAdjacentHTML('beforeend', `<div data-twx="up" title="Average upside to the average analyst price target across your watchlist, each stock counted equally."><span>Analyst Upside</span><b class="${cl(up && up.v)}">${up ? pct(up.v) : '—'}</b><small>${up ? 'average · ' + up.n + ' of ' + W.length + ' with targets' : 'no analyst targets yet'}</small></div><div data-twx="rk" title="Average exposure to the 12 risks on each stock's risk radar (1 = low, 10 = high), each stock counted equally."><span>Average Risk</span><b style="color:${riskCol(rk && rk.v)}">${rk ? rk.v.toFixed(1) + '/10' : '—'}</b><small>${rk ? riskLab(rk.v) + ' · 12-risk radar' : ''}</small></div>`); }
-window.addEventListener('hashchange', () => { [200, 700, 1500].forEach(ms => setTimeout(wlSum, ms)); });
+function wlViews() { if ((location.hash || '').split('?')[0] !== '#/watchlist') return; const app = $('#app'); if (!app || $('.ft-vb[data-vk="tw_wl_view"]', app)) return;
+  let W = []; try { W = JSON.parse(localStorage.getItem('tw-watchlist') || '[]') || []; } catch (e) {} if (!W.length) return;
+  const tb = [...app.querySelectorAll('table')].find(t => !t.classList.contains('ft') && /Zev Score/i.test((t.tHead || {}).textContent || '')); if (!tb) return;
+  const wrap = tb.closest('.tbl-wrap') || tb.parentElement, host = wrap.parentElement; if (!host) return;
+  const BY = X.BY || {}; FT.wl = { rows: W.filter(t => BY[t]).map(t => ({ t, s: BY[t] })), sort: (FT.wl && FT.wl.sort) || ['ws', -1] }; const V = getView('tw_wl_view');
+  const cardsH = FT.wl.rows.slice().sort((a, b) => (b.s.ws || 0) - (a.s.ws || 0)).map(r => { const s = r.s, up = anUp(r.t), d = daysTo((s.earn || {}).next), rk = riskOf({ s }), A = (TW.AN || {})[r.t] || [], sc = nz(s.ws) ? scCol(s.ws) : null;
+    return `<a href="#/stock/${esc(r.t)}"><div class="r1"><b>${esc(r.t)}</b><span>${usd(lastPx(r.t))} ${sgn(dayPx(r.t), 2)}</span></div><div class="nm">${esc(s.n || '')} · ${esc(s.th || '')}</div><div class="g">
+      <div><em>Score</em>${sc ? `<b class="mp-sc" style="background:${sc[0]};color:${sc[1]}">${s.ws}/10</b>` : '<b>—</b>'}</div><div><em>Upside</em><b>${sgn(up)}</b></div>
+      <div><em>Analysts</em><b>${esc(A[7] || '—')}</b></div><div><em>1M</em><b>${sgn((s.ret || {}).r1m)}</b></div>
+      <div><em>1Y</em><b>${sgn((s.ret || {}).r1y)}</b></div><div><em>Off high</em><b>${sgn((s.tech || {}).off)}</b></div>
+      <div><em>Fwd P/E</em><b>${(s.val || {}).fpe > 0 ? s.val.fpe.toFixed(1) : 'n/m'}</b></div><div><em>Risk</em><b style="color:${riskCol(rk)}">${rk == null ? '—' : rk.toFixed(1) + '/10'}</b></div>
+      <div style="grid-column:1/-1"><em>Next earnings</em><b class="${d != null && d >= 0 && d <= 14 ? 'mp-er' : ''}">${d != null && d >= 0 ? esc(erF(s.earn.next)) : '—'}</b></div></div></a>`; }).join('');
+  wrap.classList.add('wl-orig'); host.setAttribute('data-view', V);
+  wrap.insertAdjacentHTML('beforebegin', viewBar('tw_wl_view', V) + `<div class="ft-cards">${cardsH}</div><div class="ft-host">${ftable('wl')}</div>`); }
+window.addEventListener('hashchange', () => { [200, 700, 1500].forEach(ms => setTimeout(() => { wlSum(); wlViews(); }, ms)); });
+[500, 1300, 2600].forEach(ms => setTimeout(wlViews, ms));
 [400, 1200, 2500].forEach(ms => setTimeout(wlSum, ms));
-{ const ap = document.getElementById('app'); if (ap) new MutationObserver(() => { if ((location.hash || '').split('?')[0] === '#/watchlist' && !document.querySelector('#dl-ws [data-twx]')) setTimeout(wlSum, 50); }).observe(ap, { childList: true, subtree: true }); }
+{ const ap = document.getElementById('app'); if (ap) new MutationObserver(() => { if ((location.hash || '').split('?')[0] === '#/watchlist') { if (!document.querySelector('#dl-ws [data-twx]')) setTimeout(wlSum, 50); if (!document.querySelector('.ft-vb[data-vk="tw_wl_view"]')) setTimeout(wlViews, 60); } }).observe(ap, { childList: true, subtree: true }); }
 window.TWMPAPI = { calc, load, parseImport, page };
 })();
