@@ -30,7 +30,8 @@ cd "$R"
 [ -f /home/claude/tw2/data/qhist.json ] && cp /home/claude/tw2/data/qhist.json qh.json
 [ -f /home/claude/tw2/data/nx.json ] && cp /home/claude/tw2/data/nx.json nx.json
 [ -f /home/claude/tw2/data/lt_raw.json ] && python3 -c "import json,sys;d=json.load(open('/home/claude/tw2/data/lt_raw.json'));assert len(d['M'])>30 and len(d['T'])>300 and d.get('brl');json.dump(d,open('lt.json','w'),separators=(',',':'))" || echo "lt pull incomplete: lt.json keeps the previous data"
-git -c user.email=noreply@anthropic.com -c user.name=Claude add pub.json.gz priv.bin px.json scores_hist.json $( [ -f mk2.json ] && echo mk2.json ) $( [ -f qs.json ] && echo qs.json ) $( [ -f bb.json ] && echo bb.json ) $( [ -f zs.json ] && echo zs.json ) $( [ -f wh.json ] && echo wh.json ) $( [ -f qh.json ] && echo qh.json ) $( [ -f nx.json ] && echo nx.json ) $( [ -f lt.json ] && echo lt.json ) $( [ -d seo ] && echo seo )
+node "$K/ts.js" "$R" || echo "ts failed: Support & Resistance and Technical Breakouts keep the previous data"
+git -c user.email=noreply@anthropic.com -c user.name=Claude add pub.json.gz priv.bin px.json scores_hist.json $( [ -f ts.json ] && echo ts.json ) $( [ -f shares.json ] && echo shares.json ) $( [ -f sotd.json ] && echo sotd.json ) $( [ -f mk2.json ] && echo mk2.json ) $( [ -f qs.json ] && echo qs.json ) $( [ -f bb.json ] && echo bb.json ) $( [ -f zs.json ] && echo zs.json ) $( [ -f wh.json ] && echo wh.json ) $( [ -f qh.json ] && echo qh.json ) $( [ -f nx.json ] && echo nx.json ) $( [ -f lt.json ] && echo lt.json ) $( [ -d seo ] && echo seo )
 git -c user.email=noreply@anthropic.com -c user.name=Claude commit -qm "Data: $(date -u +%Y-%m-%d)" || { echo "no change"; exit 0; }
 git -c push.negotiate=true push origin HEAD
 echo "pushed $(git rev-parse --short HEAD)"
