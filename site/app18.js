@@ -381,7 +381,7 @@ function route() {
   if (k === 'showcase') { showcase(); window.scrollTo(0, 0); return; }
   let n = 0; const wait = (ok, fn) => { const go = () => { if (ok()) fn(); else if (n++ < 40) setTimeout(go, 200); }; setTimeout(go, 500); };
   const W = () => !$('#app .bx-set') && $('#app .sec .wrap'), first = () => $('#app .sec .wrap');
-  const map = { markets: [], investors: twOff('river') ? [] : [river], signals: [rain], dashboard: [city], calendar: [ripple], briefing: [ripple], community: [aurora], learn: [] };
+  const map = { markets: [], investors: twOff('river') ? [] : [river], signals: [rain], dashboard: [city], calendar: [ripple], briefing: [ripple], community: [], learn: [] }; /* aurora (Market Breadth northern lights) retired Dec 4, 2026 */
   if (k === 'tools') wait(() => $('#app .tt-g') && !$('#bx-tt'), () => $('#app .tt-g').insertAdjacentHTML('beforeend', twOffH('#/showcase') ? '' : '<a class="tt-tool" id="bx-tt" href="#/showcase"><em>New</em><i>✨</i><b>Motion Gallery</b><span>All 20 live data banners in one place.</span></a>'));
   if (map[k] && !(k === 'investors' && p[1]) && !(k === 'paper' && p[1])) wait(W, () => put(map[k], first()));
   if (k === 'stock' && p[1]) { const t = decodeURIComponent(p[1]).toUpperCase(), tab = p[2] || 'overview'; wait(() => $('.main') && !$('.main .bx-set'), () => { if (tab === 'overview' && !(window.twOff && twOff('dna'))) put([() => dna(t)], $('.main'));  }); }
