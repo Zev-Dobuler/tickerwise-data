@@ -230,3 +230,31 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   build(); setTimeout(build, 800); setTimeout(mark, 1500);
   const q = document.getElementById('navq'); if (q) q.placeholder = 'Search any stock or theme…';
 })();
+;
+/* Thousands separators everywhere (Zev, Dec 4, 2026: "I would like to see commas in numbers, whether regular numbers or percentages").
+   One site-wide pass over text (HTML and SVG) and tooltips, so every formatter is covered: 238960.2% → 238,960.2%, $1234.56 → $1,234.56, 12345678 → 12,345,678.
+   Plain 4-digit numbers with no decimals, %, $ or x (years like 1948) and anything inside dates, times, links, inputs or code are left alone. */
+(function () {
+  if (window.TWCOMMA) return; window.TWCOMMA = 1;
+  const RE = /(^|[^\w.,\-\/:#])([$€£]?)([+\-−]?)(\d{4,})(\.\d+)?(?=[^\w\-\/:]|$)/g;
+  const grp = s => s.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  const fix = s => { if (!s || !/\d{4}/.test(s)) return s; return s.replace(RE, (m, pre, cur, sg, int, dec, i, str) => {
+      if (int.length > 4 && int[0] === '0') return m;
+      const after = str.slice(i + m.length, i + m.length + 2);
+      const ok = dec || cur || /^\s?[%xX×]/.test(after) || (int.length >= 5 && !/^\s?(?:BC|AD)/.test(after));
+      return ok ? pre + cur + sg + grp(int) + (dec || '') : m; }); };
+  const SKIP = { SCRIPT: 1, STYLE: 1, TEXTAREA: 1, INPUT: 1, CODE: 1, PRE: 1, NOSCRIPT: 1 };
+  function walk(root) {
+    if (!root) return;
+    const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => { for (let p = n.parentNode; p && p !== root.parentNode; p = p.parentNode) { if (SKIP[p.nodeName] || (p.isContentEditable)) return NodeFilter.FILTER_REJECT; if (p === root) break; } return /\d{4}/.test(n.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP; } });
+    const L = []; while (w.nextNode()) L.push(w.currentNode);
+    L.forEach(n => { const v = fix(n.nodeValue); if (v !== n.nodeValue) n.nodeValue = v; });
+    if (root.querySelectorAll) root.querySelectorAll('[data-tip],[title]').forEach(e => { ['data-tip', 'title'].forEach(a => { const v = e.getAttribute(a); if (v && /\d{4}/.test(v)) { const f = fix(v); if (f !== v) e.setAttribute(a, f); } }); });
+  }
+  let pend = null; const Q = new Set();
+  const run = () => { pend = null; const R = [...Q]; Q.clear(); R.forEach(walk); };
+  const mo = new MutationObserver(ms => { ms.forEach(m => { if (m.type === 'childList') m.addedNodes.forEach(n => { if (n.nodeType === 1) Q.add(n); else if (n.nodeType === 3 && n.parentNode) Q.add(n.parentNode); }); else if (m.target && m.target.parentNode) Q.add(m.target.parentNode); }); if (!pend) pend = setTimeout(run, 30); });
+  const start = () => { walk(document.body); mo.observe(document.body, { childList: true, subtree: true, characterData: true }); };
+  if (document.body) start(); else document.addEventListener('DOMContentLoaded', start);
+  window.TWX = window.TWX || {}; window.TWX.commas = fix;
+})();
