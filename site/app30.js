@@ -381,7 +381,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   const fix = () => { const m = location.hash.match(/^#\/stock\/([^/?#]+)/); if (!m) return; const k = document.querySelector('#app .kpis'); if (!k || k.querySelector('.kpi-funds')) return; const t = decodeURIComponent(m[1]).toUpperCase(), v = (((window.TW || {}).NX || {}).SI || {})[t]; if (!v || !v[3] || !v[3].length) return;
     const A = v[3].map(r => String(r[2] || '')), add = A.filter(a => /^(Buy|Add)/i.test(a)).length, out = A.filter(a => /^Sell/i.test(a)).length, trim = A.filter(a => /^Reduce/i.test(a)).length;
     const el = document.createElement('a'); el.className = 'kpi kpi-funds'; el.href = '#/stock/' + encodeURIComponent(t) + '/institutions'; el.title = 'Big funds that own ' + t + ', from last quarter\'s 13F filings';
-    el.innerHTML = `<span>Big Funds Last Quarter</span><b style="font-size:17px"><span class="up">+${add} Added</span> · <span class="dn">−${trim + out} Trimmed</span></b><small>${v[0]} big funds own it${out ? ` · ${out} sold out` : ''}</small>`; k.appendChild(el); };
+    el.innerHTML = `<span>Funds Added / Trimmed</span><b style="white-space:nowrap"><i class="up" style="font-style:normal">+${add}</i> / <i class="dn" style="font-style:normal">−${trim + out}</i></b><small style="color:#64748B">of ${v[0]} big funds · last quarter${out ? ` · ${out} sold out` : ''}</small>`; el.style.textDecoration = 'none'; el.style.color = 'inherit'; k.appendChild(el); };
   let t = null; const go = () => { if (!t) t = setTimeout(() => { t = null; fix(); }, 150); };
   const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true }); addEventListener('hashchange', go); go();
 })();
