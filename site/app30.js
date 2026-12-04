@@ -307,3 +307,14 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true });
   addEventListener('resize', go); go();
 })();
+
+/* Site-wide pop-up guard (Zev, Dec 4, 2026): after any chart's own hover code runs, a visible pop-up is kept inside the chart's card (and the screen).
+   Near the right edge it flips to the left of the mouse; it never leaves the card. Works for every tooltip style on the site, old or new. */
+(() => {
+  const SEL = '.tw-tip, .tip, .tt-pop, [class*="tooltip"], [class$="-tip"], [class*="-tip "], [id$="-tip"], [id*="tooltip"]';
+  let ev = null, raf = 0;
+  const fix = () => { raf = 0; const e = ev; if (!e || !e.target || !e.target.closest) return; const host = e.target.closest('.card, .bx, [data-bx], .lc-box, .chart'); if (!host) return; const hr = host.getBoundingClientRect(), L = Math.max(hr.left, 0) + 4, R = Math.min(hr.right, innerWidth) - 4;
+    document.querySelectorAll(SEL).forEach(t => { if (t.closest('header, nav')) return; const cs = getComputedStyle(t); if (!/fixed|absolute/.test(cs.position) || cs.display === 'none' || cs.visibility === 'hidden' || +cs.opacity === 0) return; const b = t.getBoundingClientRect(); if (!b.width || b.bottom < hr.top - 40 || b.top > hr.bottom + 40) return;
+      let want = b.left; if (b.right > R) want = e.clientX - b.width - 14; if (want + b.width > R) want = R - b.width; if (want < L) want = L; const dx = want - b.left; if (Math.abs(dx) < .5) return; const cur = parseFloat(cs.left); if (isNaN(cur)) return; t.style.left = (cur + dx) + 'px'; }); };
+  document.addEventListener('mousemove', e => { ev = e; if (!raf) raf = requestAnimationFrame(() => requestAnimationFrame(fix)); }, { passive: true, capture: true });
+})();
