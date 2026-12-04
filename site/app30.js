@@ -339,7 +339,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
 /* Title Case on every tab and button site-wide (Zev, Dec 4, 2026): the first letter of every word is capitalized ("Largest Portfolio", "Next 2 Weeks",
    "Add To Watchlist"). Only all-lowercase words change, so tickers, eVTOL, iPhone and numbers are left alone. */
 (() => {
-  const SEL = 'button, [role=tab], .seg > *, .fi-seg > *, .tt-seg > *, .tz-ch > *, .s2-pre > *, .lc-seg > *, .tw-cv > *, .btn, a.btn, .tabs > *, .pill-tabs > *, nav a, label, option, optgroup, legend, .page-h h1, h2, h3, h4, .so-steps b, .card-h h3, th';
+  const SEL = 'button, [role=tab], .seg > *, .fi-seg > *, .tt-seg > *, .tz-ch > *, .s2-pre > *, .lc-seg > *, .tw-cv > *, .btn, a.btn, .tabs > *, .pill-tabs > *, nav a, label, option, optgroup, legend, .page-h h1, h2, h3, h4, .so-steps b, .card-h h3, th, .kpi > span';
   const tc = s => s.replace(/(^|[\s(\-\/·])([a-z])([a-z']*)(?=$|[\s),.:;!?\-\/·])/g, (m, p, a, b) => p + a.toUpperCase() + b);
   const run = root => { (root.matches && root.matches(SEL) ? [root] : []).concat([...(root.querySelectorAll ? root.querySelectorAll(SEL) : [])]).forEach(el => { if (el.tagName !== 'OPTION' && el.tagName !== 'OPTGROUP' && el.closest('.mlist, td, textarea, [contenteditable], .hero, footer p')) return;
     if (el.tagName === 'OPTION' || el.tagName === 'OPTGROUP') { if (el.label && el.label.length <= 50) { const u = tc(el.textContent); if (u !== el.textContent) el.textContent = u; if (el.tagName === 'OPTGROUP') el.label = tc(el.label); } return; }
@@ -371,6 +371,17 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
 (() => {
   if (!document.getElementById('pwt-css')) { const st = document.createElement('style'); st.id = 'pwt-css'; st.textContent = 'table.pwt th:not(:first-child){white-space:normal!important;width:78px;min-width:58px;max-width:96px;line-height:1.25;vertical-align:middle;text-align:center}table.pwt td:not(:first-child){text-align:center}table.pwt td.pwt-wrap{white-space:normal!important;min-width:110px;max-width:150px}'; document.head.appendChild(st); }
   const fix = () => { if (!/^#\/(watchlist|myportfolio)/.test(location.hash)) return; document.querySelectorAll('#app table.tw').forEach(t => { if (!t.classList.contains('pwt')) t.classList.add('pwt'); const hr = t.tHead && t.tHead.rows[t.tHead.rows.length - 1]; if (!hr) return; [...hr.cells].forEach((c, i) => { if (/^(Theme|Industry|Sector)\b/i.test(c.textContent.trim())) [...t.tBodies[0].rows].forEach(r => { const d = r.cells[i]; if (d && !d.classList.contains('pwt-wrap')) d.classList.add('pwt-wrap'); }); }); }); };
+  let t = null; const go = () => { clearTimeout(t); t = setTimeout(fix, 150); };
+  const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true }); addEventListener('hashchange', go); go();
+})();
+
+
+/* Stock header KPI row (Zev, Dec 4, 2026): big-fund moves last quarter (13F), replacing the Fund Flows banner on the Institutions tab. */
+(() => {
+  const fix = () => { const m = location.hash.match(/^#\/stock\/([^/?#]+)/); if (!m) return; const k = document.querySelector('#app .kpis'); if (!k || k.querySelector('.kpi-funds')) return; const t = decodeURIComponent(m[1]).toUpperCase(), v = (((window.TW || {}).NX || {}).SI || {})[t]; if (!v || !v[3] || !v[3].length) return;
+    const A = v[3].map(r => String(r[2] || '')), add = A.filter(a => /^(Buy|Add)/i.test(a)).length, out = A.filter(a => /^Sell/i.test(a)).length, trim = A.filter(a => /^Reduce/i.test(a)).length;
+    const el = document.createElement('a'); el.className = 'kpi kpi-funds'; el.href = '#/stock/' + encodeURIComponent(t) + '/institutions'; el.title = 'Big funds that own ' + t + ', from last quarter\'s 13F filings';
+    el.innerHTML = `<span>Big Funds Last Quarter</span><b style="font-size:17px"><span class="up">+${add} Added</span> · <span class="dn">−${trim + out} Trimmed</span></b><small>${v[0]} big funds own it${out ? ` · ${out} sold out` : ''}</small>`; k.appendChild(el); };
   let t = null; const go = () => { clearTimeout(t); t = setTimeout(fix, 150); };
   const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true }); addEventListener('hashchange', go); go();
 })();
