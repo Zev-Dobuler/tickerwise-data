@@ -28,7 +28,7 @@ const MN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'Aug
 const wd = d => (new Date(d * 864e5).getUTCDay() + 6) % 7; /* 0 = Monday */
 const ym = d => { const t = new Date(d * 864e5); return [t.getUTCFullYear(), t.getUTCMonth()]; };
 const fmtD = d => new Date(d * 864e5).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
-const pct = (v, dp = 2) => v == null || !isFinite(v) ? '—' : (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v * 100).toFixed(dp) + '%';
+const pct = (v, dp = 2) => { if (v == null || !isFinite(v)) return '—'; const t = Math.abs(v * 100).toFixed(dp); return (+t === 0 ? '' : v > 0 ? '+' : '−') + t + '%'; };
 const nf = n => Number(n).toLocaleString('en-US');
 const stats = a => { if (!a.length) return null; const s = a.slice().sort((x, y) => x - y), sum = a.reduce((x, y) => x + y, 0); return { n: a.length, avg: sum / a.length, med: s.length % 2 ? s[(s.length - 1) / 2] : (s[s.length / 2 - 1] + s[s.length / 2]) / 2, up: a.filter(x => x > 0).length, best: s[s.length - 1], worst: s[0] }; };
 const DP = [['4w', 'Last 4 Weeks', 28], ['8w', 'Last 8 Weeks', 56], ['12w', 'Last 12 Weeks', 84], ['6m', 'Last 6 Months', 182], ['1y', 'Last Year', 365], ['5y', 'Last 5 Years', 1826], ['10y', 'Last 10 Years', 3652], ['20y', 'Last 20 Years', 7305], ['all', 'All History', 1e9]];
