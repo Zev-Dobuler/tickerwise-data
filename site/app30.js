@@ -355,3 +355,14 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   let t = null; const go = () => { clearTimeout(t); t = setTimeout(mv, 150); };
   const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true }); go();
 })();
+
+/* No Home flash, site-wide (Zev, Dec 4, 2026): pages drawn by the add-on modules arrive a few milliseconds after the base router, which first paints Home
+   for routes it doesn't know (e.g. My Portfolio ⇄ My Watchlist). This runs in the same hashchange event, right after the base router: if it just drew Home
+   for a page that isn't Home, the page area stays hidden until the real page replaces it (at most 2.5 s). */
+(() => {
+  const ap = document.getElementById('app'); if (!ap) return; let tm = null, mo = null;
+  const show = () => { ap.style.visibility = ''; clearTimeout(tm); if (mo) { mo.disconnect(); mo = null; } };
+  window.addEventListener('hashchange', () => { const h = location.hash.replace(/^#\/?/, '').split(/[?#]/)[0]; if (!h || h === 'home') { show(); return; }
+    if (!ap.querySelector('section.hero')) return; ap.style.visibility = 'hidden'; clearTimeout(tm); tm = setTimeout(show, 2500);
+    if (mo) mo.disconnect(); mo = new MutationObserver(() => { if (!ap.querySelector('section.hero')) show(); }); mo.observe(ap, { childList: true, subtree: true }); });
+})();
