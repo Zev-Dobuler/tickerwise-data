@@ -408,7 +408,7 @@ function calMerge() { if (!/^#\/markets\/calendar/.test(location.hash) || $('#tw
     $$('[data-cv]', box).forEach(b => { const on = b.dataset.cv === v; b.style.background = on ? '#fff' : 'transparent'; b.style.boxShadow = on ? '0 1px 3px rgba(15,23,42,.12)' : 'none'; b.style.fontWeight = on ? '700' : '500'; b.style.color = '#0F172A'; b.style.border = '0'; }); };
   $$('[data-cv]', box).forEach(b => b.onclick = () => setV(b.dataset.cv)); setV(view);
   $$('[data-ic]', box).forEach(b => b.onclick = () => { const k = b.dataset.ic; if (k === 'fed') icsFile(X.fed.sort((a, c) => a.d < c.d ? -1 : 1), 'Tickerwise Fed And Options Dates', 'date'); else if (k === 'eco') icsFile(X.eco, 'Tickerwise Economic Releases', 'release'); else ics(k === 'wl' ? X.W : k === 'pp' ? X.P : X.up, k === 'wl' ? 'Tickerwise Watchlist Earnings' : k === 'pp' ? 'Tickerwise Paper Earnings' : 'Tickerwise Earnings'); }); }
-{ let t = null; const ap = document.getElementById('app'); if (ap) new MutationObserver(() => { clearTimeout(t); t = setTimeout(() => { calMerge(); calStars(); }, 150); }).observe(ap, { childList: true, subtree: true }); }
+{ let t = null; const ap = document.getElementById('app'); if (ap) new MutationObserver(() => { if (!t) t = setTimeout(() => { t = null; calMerge(); calStars(); }, 150); }).observe(ap, { childList: true, subtree: true }); }
 
 /* =================== STOCK OF THE DAY =================== */
 /* Stock of the Day story (Zev, Dec 4, 2026): the nightly run writes sotd.json with today's pick and two paragraphs in our own words (news and company
