@@ -6,16 +6,17 @@
    ALSO EVERY RUN (added Nov 22, 2026, for the home page Market Movers, the Market Heatmap index tabs, Latest News and the S&P 500 forward P/E card):
    (1) INDEX UNIVERSE: follow the header of kit/ix.js (pullIX on a stockanalysis.com tab, then pullIXR on a finance.yahoo.com tab) and save
        /home/claude/tw2/data/ix_raw.json and ixr_raw.json. run.sh merges them (kit/ix.py).
-   (0) STOCK OF THE DAY STORY (added Dec 4, 2026, Zev: "Stock of the Day deserves more text, more effort"): Pick the Stock of the Day for the coming morning: a stock on the site wi
-       th Tickerwise Score 7 or higher that has real news or company developments in the last few days, and that is not in the "hist" list of the current repo sotd.json (the last 30 picks
-       ). Research it with WebSearch/WebFetch (legal sources only: company press releases, filings, Reuters/AP-syndicated pages, trade press; never paywalled copy). Write /home/claude/tic
-       kerwise-data/sotd.json = {"d": "<the Israel date of the coming morning, YYYY-MM-DD (today's date if the run is after midnight)>", "t": "<ticker>", "h": "Why <Company> Is Today's Pi
-       ck", "p": ["<paragraph 1>", "<paragraph 2>"], "src": [["<headline>", "<url>", "<publisher>"], …], "hist": [<this ticker>, then the previous hist, at most 30]}. Two paragraphs of 90
-       –140 words each, entirely in our own words (no copied sentences, no quotes longer than a few words), Title-Case headline: paragraph 1 = what is going on with the company now (recen
-       t developments, news, guidance, deals) and why that makes it today's pick; paragraph 2 = what it means for the stock, the site's own numbers (score, 1-year move, distance from the 
-       52-week high, analyst actions) and the main risks. Every fact must come from a source you read or from the site's data; never invent numbers or dates. Never mention Zev's portfolio
-       . Add sotd.json to the commit (git add sotd.json). If nothing qualifies or research fails, keep the previous sotd.json (the page then falls back to its own daily pick) and say so i
-       n the hand-over.
+   (0) STOCK OF THE DAY STORY (added Dec 4, 2026, Zev: "Stock of the Day deserves more text, more effort"): Pick the Stock of the Day for the coming morning: a stock on the
+       site with Tickerwise Score 7 or higher that has real news or company developments in the last few days, and that is not in the "hist" list of the current repo
+       sotd.json (the last 30 picks). Research it with WebSearch/WebFetch (legal sources only: company press releases, filings, Reuters/AP-syndicated pages, trade press;
+       never paywalled copy). Write /home/claude/tickerwise-data/sotd.json = {"d": "<the Israel date of the coming morning, YYYY-MM-DD (today's date if the run is after
+       midnight)>", "t": "<ticker>", "h": "Why <Company> Is Today's Pick", "p": ["<paragraph 1>", "<paragraph 2>"], "src": [["<headline>", "<url>", "<publisher>"], …],
+       "hist": [<this ticker>, then the previous hist, at most 30]}. Two paragraphs of 90–140 words each, entirely in our own words (no copied sentences, no quotes longer
+       than a few words), Title-Case headline: paragraph 1 = what is going on with the company now (recent developments, news, guidance, deals) and why that makes it
+       today's pick; paragraph 2 = what it means for the stock, the site's own numbers (score, 1-year move, distance from the 52-week high, analyst actions) and the main
+       risks. Every fact must come from a source you read or from the site's data; never invent numbers or dates. Never mention Zev's portfolio. Add sotd.json to the
+       commit (git add sotd.json). If nothing qualifies or research fails, keep the previous sotd.json (the page then falls back to its own daily pick) and say so in the
+       hand-over.
    (2) LATEST NEWS: write /home/claude/tw2/data/top_raw.json = {"read": "<NY trading date>", "A": [[headline, source name, source URL, unix time of the source's publication], ...]}
        with the 15 to 20 most market-moving US stories of the last 24 hours (markets, Fed and rates, economic data, big company news, earnings, deals),
        newest first, from this run's own research plus a few web searches. LEGAL RULES (Zev, Nov 22, 2026: only content we are allowed to use):
