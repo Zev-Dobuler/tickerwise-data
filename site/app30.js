@@ -258,3 +258,28 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   if (document.body) start(); else document.addEventListener('DOMContentLoaded', start);
   window.TWX = window.TWX || {}; window.TWX.commas = fix;
 })();
+;
+/* Indexes & Sectors (Markets › Overview), Zev, Dec 4, 2026: the best cell in each column gets an outline and ▲, the worst ▼;
+   tap a column heading to rank the rows by that period (tap again to flip; the Index / Sector heading restores the original order). */
+(function () {
+  if (window.TWIXS) return; window.TWIXS = 1;
+  const css = document.createElement('style'); css.textContent = '.ixs-w td.ixs-b{box-shadow:inset 0 0 0 2px #059669;position:relative}.ixs-w td.ixs-l{box-shadow:inset 0 0 0 2px #DC2626}.ixs-w td .ixs-t{font-size:10px;margin-right:5px;vertical-align:1px}.ixs-w td.ixs-b .ixs-t{color:#059669}.ixs-w td.ixs-l .ixs-t{color:#DC2626}.ixs-w thead th{cursor:pointer;user-select:none;white-space:nowrap}.ixs-w thead th:hover{color:#2F6BFF}.ixs-w thead th .ixs-a{margin-left:4px;font-size:10px;color:#2F6BFF}.ixs-n{font-size:12px;color:#64748B;margin:8px 2px 0}'; document.head.appendChild(css);
+  const val = td => { const t = (td.textContent || '').replace(/[▲▼,%+\s]/g, '').replace('−', '-'); const v = parseFloat(t); return isFinite(v) ? v : null; };
+  function enhance() {
+    const card = [...document.querySelectorAll('#app .card')].find(c => { const h = c.querySelector('.card-h h3'); return h && h.textContent.trim() === 'Indexes & Sectors'; }); if (!card) return;
+    const tb = card.querySelector('table'); if (!tb || tb.dataset.ixs) return; tb.dataset.ixs = '1'; tb.classList.add('ixs-w');
+    const body = tb.tBodies[0], rows = [...body.rows]; rows.forEach((r, i) => r.dataset.o = i);
+    const ths = [...tb.tHead.rows[0].cells], nc = ths.length;
+    for (let c = 1; c < nc; c++) { const cells = rows.map(r => r.cells[c]).filter(Boolean), vs = cells.map(val), ok = vs.filter(v => v != null); if (ok.length < 2) continue;
+      const mx = Math.max(...ok), mn = Math.min(...ok);
+      cells.forEach((td, i) => { if (vs[i] === mx) { td.classList.add('ixs-b'); td.title = 'Best ' + ths[c].textContent.trim(); td.querySelector('b')?.insertAdjacentHTML('afterbegin', '<span class="ixs-t">▲</span>'); } else if (vs[i] === mn) { td.classList.add('ixs-l'); td.title = 'Worst ' + ths[c].textContent.trim(); td.querySelector('b')?.insertAdjacentHTML('afterbegin', '<span class="ixs-t">▼</span>'); } }); }
+    let cur = -1, dir = -1;
+    ths.forEach((th, c) => { th.title = c ? 'Rank by ' + th.textContent.trim() : 'Original order'; th.onclick = () => {
+      if (c === 0) { cur = -1; rows.slice().sort((a, b) => a.dataset.o - b.dataset.o).forEach(r => body.appendChild(r)); }
+      else { dir = cur === c ? -dir : -1; cur = c; rows.slice().sort((a, b) => { const x = val(a.cells[c]), y = val(b.cells[c]); if (x == null && y == null) return a.dataset.o - b.dataset.o; if (x == null) return 1; if (y == null) return -1; return dir < 0 ? y - x : x - y; }).forEach(r => body.appendChild(r)); }
+      ths.forEach((h, k) => { const a = h.querySelector('.ixs-a'); if (a) a.remove(); if (k === cur && k) h.insertAdjacentHTML('beforeend', `<span class="ixs-a">${dir < 0 ? '▼' : '▲'}</span>`); }); }; });
+    if (!card.querySelector('.ixs-n')) card.insertAdjacentHTML('beforeend', '<p class="ixs-n">▲ best and ▼ worst in each period · tap a column heading to rank by it</p>');
+  }
+  let t = null; const ap = document.getElementById('app'); if (ap) new MutationObserver(() => { clearTimeout(t); t = setTimeout(enhance, 120); }).observe(ap, { childList: true, subtree: true });
+  setTimeout(enhance, 800);
+})();
