@@ -7,7 +7,7 @@ import json, os, sys
 # Longer Why / What investors feared texts for Market Crashes (Zev, Dec 4, 2026): kit/crash_why.json maps the report's short text to the site's longer version.
 try:
     import os as _os
-    WHY = {(a, b): (c, d) for a, b, c, d in json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'crash_why.json')))}
+    WHY = {(x[0], x[1]): (x[2], x[3], x[4] if len(x) > 4 else None) for x in json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'crash_why.json')))}
 except Exception:
     WHY = {}
 D = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/tw2/data/'
