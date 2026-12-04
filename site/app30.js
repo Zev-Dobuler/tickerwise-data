@@ -289,3 +289,17 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
 (function () { if (document.getElementById('tw-bar2-css')) return; const c = document.createElement('style'); c.id = 'tw-bar2-css';
   c.textContent = '.bar2{grid-template-columns:max-content minmax(0,1fr) 64px!important;column-gap:18px;margin-bottom:11px!important;min-height:22px;align-items:center}.bar2>span{white-space:nowrap;min-width:170px}@media(max-width:560px){.bar2{grid-template-columns:120px minmax(0,1fr) 56px!important;column-gap:10px}.bar2>span{min-width:0;overflow:hidden;text-overflow:ellipsis;font-size:13px}}';
   document.head.appendChild(c); })();
+
+/* Ownership Signals insider cards (Zev, Dec 4, 2026): title on two lines ("Insider Buying:" / "Most Insiders") and every card header in a row the same height, so the first stock in each column lines up. */
+(() => {
+  if (!document.getElementById('ins-h-css')) { const st = document.createElement('style'); st.id = 'ins-h-css'; st.textContent = '.card-h.ins-h{align-items:flex-start}.card-h.ins-h h3{flex:0 0 auto;white-space:nowrap;line-height:1.35}.card-h.ins-h>span{flex:1 1 auto;min-width:0}@media(max-width:900px){.card-h.ins-h{min-height:0!important}}'; document.head.appendChild(st); }
+  const fix = () => {
+    const hs = [...document.querySelectorAll('.card-h > h3')].filter(h => /^Insider (Buying|Selling):/.test(h.textContent));
+    hs.forEach(h => { if (!h.dataset.ins) { h.dataset.ins = 1; h.innerHTML = h.textContent.replace(/^(Insider (?:Buying|Selling):)\s*/, '$1<br>'); h.parentElement.classList.add('ins-h'); } });
+    const grids = new Set(hs.map(h => h.closest('.grid')).filter(Boolean));
+    grids.forEach(g => { const H = [...g.querySelectorAll('.card-h.ins-h')]; H.forEach(x => x.style.minHeight = ''); if (innerWidth <= 900) return; const m = Math.max(...H.map(x => x.offsetHeight)); H.forEach(x => x.style.minHeight = m + 'px'); });
+  };
+  let t = null; const go = () => { clearTimeout(t); t = setTimeout(fix, 150); };
+  const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true });
+  addEventListener('resize', go); go();
+})();
