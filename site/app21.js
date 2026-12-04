@@ -80,9 +80,9 @@ function fgauge() { const fg = MK.fg || { s: 50, r: 'neutral' }, v = clamp(+fg.s
   const lab = Z.map(z => { const m = (z[0] + z[1]) / 2, [x, y] = pt(m, R + 22); return `<text x="${x}" y="${y}" text-anchor="middle" font-size="16.5" font-weight="700" fill="#CBD5E1">${z[2].replace(' ', ' ')}</text>`; }).join('');
   const ticks = [0, 25, 50, 75, 100].map(t => { const [x, y] = pt(t, r0 - 12); return `<text x="${x}" y="${y + 4}" text-anchor="middle" font-size="16" fill="#94A3B8">${t}</text>`; }).join('');
   const [nx, ny] = pt(v, R - 6), zc = zone(v);
-  const svg = `<svg viewBox="-38 -6 496 284" width="100%" role="img" aria-label="Fear and Greed Index ${v}, ${zc[2]}">${Z.map(z => arc(z[0], z[1], z[3])).join('')}${lab}${ticks}
+  const svg = `<svg viewBox="-38 -6 496 288" width="100%" role="img" aria-label="Fear and Greed Index ${v}, ${zc[2]}">${Z.map(z => arc(z[0], z[1], z[3])).join('')}${lab}${ticks}
     <line id="fgN" x1="${cx}" y1="${cy}" x2="${nx}" y2="${ny}" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="11" fill="#fff"/>
-    <text x="${cx}" y="${cy + 62}" text-anchor="middle" font-size="46" font-weight="800" fill="#fff" font-family="Space Grotesk,Inter,sans-serif">${v}</text></svg>`;
+    <text x="${cx}" y="${cy + 72}" text-anchor="middle" font-size="50" font-weight="800" fill="#fff" font-family="Space Grotesk,Inter,sans-serif">${v}</text></svg>`;
   const chip = (n, x) => x == null || x === '' ? '' : `<div class="fg-c"><span>${n}</span><b style="color:${zone(+x)[3]}">${x}</b><small>${zone(+x)[2]}</small></div>`;
   const inner = `<div class="fg-g"><div class="fg-sp"></div><div class="fg-w">${svg}</div><div class="fg-cs">${chip('Previous close', fg.pc)}${chip('1 week ago', fg.pw)}${chip('1 month ago', fg.pm)}${chip('1 year ago', fg.py)}</div></div>`;
   /* Compact layout (Zev, Dec 4, 2026: "way too tall"): text | gauge | four larger boxes in one row on desktop. */
