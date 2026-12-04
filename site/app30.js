@@ -339,10 +339,11 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
 /* Title Case on every tab and button site-wide (Zev, Dec 4, 2026): the first letter of every word is capitalized ("Largest Portfolio", "Next 2 Weeks",
    "Add To Watchlist"). Only all-lowercase words change, so tickers, eVTOL, iPhone and numbers are left alone. */
 (() => {
-  const SEL = 'button, [role=tab], .seg > *, .fi-seg > *, .tt-seg > *, .tz-ch > *, .s2-pre > *, .lc-seg > *, .tw-cv > *, .btn, a.btn, .tabs > *, .pill-tabs > *';
+  const SEL = 'button, [role=tab], .seg > *, .fi-seg > *, .tt-seg > *, .tz-ch > *, .s2-pre > *, .lc-seg > *, .tw-cv > *, .btn, a.btn, .tabs > *, .pill-tabs > *, nav a, label, option, optgroup, legend, .page-h h1, h2, h3, h4, .so-steps b, .card-h h3, th';
   const tc = s => s.replace(/(^|[\s(\-\/·])([a-z])([a-z']*)(?=$|[\s),.:;!?\-\/·])/g, (m, p, a, b) => p + a.toUpperCase() + b);
-  const run = root => { (root.matches && root.matches(SEL) ? [root] : []).concat([...(root.querySelectorAll ? root.querySelectorAll(SEL) : [])]).forEach(el => { if (el.closest('.mlist, td, input, select, textarea, [contenteditable]') || el.textContent.length > 60) return;
-    const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT); let n; while ((n = w.nextNode())) { const v = n.nodeValue, u = tc(v); if (u !== v) n.nodeValue = u; } }); };
+  const run = root => { (root.matches && root.matches(SEL) ? [root] : []).concat([...(root.querySelectorAll ? root.querySelectorAll(SEL) : [])]).forEach(el => { if (el.tagName !== 'OPTION' && el.tagName !== 'OPTGROUP' && el.closest('.mlist, td, textarea, [contenteditable], .hero, footer p')) return;
+    if (el.tagName === 'OPTION' || el.tagName === 'OPTGROUP') { if (el.label && el.label.length <= 50) { const u = tc(el.textContent); if (u !== el.textContent) el.textContent = u; if (el.tagName === 'OPTGROUP') el.label = tc(el.label); } return; }
+    const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT); let n; while ((n = w.nextNode())) { const v = n.nodeValue; if (v.trim().length > 50 || (n.parentElement && n.parentElement.closest('small, .muted, p, .tw-tip'))) continue; const u = tc(v); if (u !== v) n.nodeValue = u; } }); };
   let q = new Set(), t = null; const flush = () => { t = null; const L = [...q]; q = new Set(); L.forEach(x => { if (x.isConnected) run(x); }); };
   new MutationObserver(ms => { ms.forEach(m => { const x = m.type === 'characterData' ? m.target.parentElement : m.target; if (x && x.nodeType === 1) q.add(x); }); if (!t) t = setTimeout(flush, 60); }).observe(document.body, { childList: true, subtree: true, characterData: true });
   run(document.body);
