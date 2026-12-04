@@ -329,6 +329,23 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-wait
   m.onclick = ev => { if (ev.target === m || ev.target.tagName === 'BUTTON') m.remove(); }; document.body.appendChild(m); });
 function navLink() { const n = $('#navlinks'); if (n && !$('a[data-r="plans"]', n)) n.insertAdjacentHTML('beforeend', '<a href="#/plans" data-r="plans" class="nav-plans">Plans</a>'); }
 
+/* Theme Heatmap on Markets › Overview: same period bar as the Market Heatmap (Zev, Dec 4, 2026). Each tile = average change of the theme's stocks over the period. */
+let thP = '1M';
+const TH_D = { 1: 4, 7: 10, 30: 30, 91: 45, ytd: 60, 365: 80, y5: 200, y10: 500, y20: 1000, y30: 2000 };
+const thCol = (v, p) => { if (!nz(v)) return '#F3F6FB'; const d = TH_D[p] || 30; return v >= 0 ? `rgba(0,193,118,${Math.min(0.55, 0.08 + v / d)})` : `rgba(240,50,79,${Math.min(0.5, 0.08 + -v / d)})`; };
+function themeHeat() {
+  const H = [...document.querySelectorAll('#app .sec-h')].find(h => /Theme Heatmap/.test(h.textContent)); if (!H) return; const box = H.nextElementSibling; if (!box || !box.classList.contains('heat')) return;
+  if (!H.nextElementSibling.previousElementSibling.classList.contains('th-bar') && !document.querySelector('#app .th-bar')) box.insertAdjacentHTML('beforebegin', '<div class="hm-top th-bar" style="margin:0 0 12px"></div>');
+  const bar = document.querySelector('#app .th-bar'), p = HP.find(x => x[0] === thP)[1];
+  bar.innerHTML = `<div class="seg">${HP.map(x => `<button type="button" class="${x[0] === thP ? 'on' : ''}" data-thp="${x[0]}">${x[0]}</button>`).join('')}</div>`;
+  bar.querySelectorAll('[data-thp]').forEach(b => b.onclick = () => { thP = b.dataset.thp; themeHeat(); });
+  const M = {}; S.forEach(st => { (M[st.th] = M[st.th] || []).push(st); });
+  const T = Object.entries(M).filter(([, L]) => L.length >= 2).map(([th, L]) => { const v = L.map(st => chg(st.t, p)).filter(nz); return { th, n: L.length, k: v.length, r: v.length ? v.reduce((a, b) => a + b, 0) / v.length : null }; })
+    .sort((a, b) => (nz(b.r) ? b.r : -1e9) - (nz(a.r) ? a.r : -1e9));
+  box.innerHTML = T.map(t => `<a href="#/theme/${encodeURIComponent(t.th)}" class="hv" data-tip="${esc(t.th + '|~' + t.n + ' stocks · click to open|!Avg ' + thP + ' change: ' + (nz(t.r) ? sg(t.r) : '—') + (t.k < t.n ? ' (' + t.k + ' of ' + t.n + ' stocks have ' + thP + ' history)' : ''))}" data-c="${cls(t.r)}" style="background:${thCol(t.r, p)}"><b>${esc(t.th)}</b><span>${t.n} stocks</span><div class="pv ${cls(t.r)}">${nz(t.r) ? sg(t.r) : '—'}</div></a>`).join('');
+  const sub = H.querySelector('p'); if (sub) sub.textContent = 'Average ' + ({ '1D': '1-day', '1W': '1-week', '1M': '1-month', '3M': '3-month', YTD: 'year-to-date', '1Y': '1-year', '5Y': '5-year', '10Y': '10-year', '20Y': '20-year', '30Y': '30-year' })[thP] + ' change of the stocks in each theme' + (/^(5|10|20|30)Y$/.test(thP) ? ' (only stocks that have traded that long count)' : '') + '.';
+}
+
 /* ===== router hook (after app.js – app4.js) ===== */
 function post() {
   const h = location.hash.replace(/^#\/?/, '').split('#')[0], p = h.split('/'), r = p[0] || 'home';
@@ -336,6 +353,7 @@ function post() {
     navLink(); $$('#navlinks a').forEach(a => { if (a.dataset.r === 'plans') a.classList.toggle('on', r === 'plans'); });
     if (r === 'plans') { plans(); window.scrollTo(0, 0); return; }
     if (r === 'markets') patchMarketsHeat(p[1]);
+    if (r === 'markets' && !p[1]) { themeHeat(); setTimeout(themeHeat, 900); }
     if (r === 'home' || r === '') patchHomeHeat();
     if (r === 'screener' && p[1] !== 'earnings') savedBar();
     if (r === 'watchlist') watchPro();
