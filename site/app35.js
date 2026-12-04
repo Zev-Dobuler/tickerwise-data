@@ -34,7 +34,7 @@ const css = document.createElement('style'); css.textContent = `
 @media(max-width:640px){.p5-t{font-size:12px}.p5-t th,.p5-t td{padding:7px 5px}.p5-hide{display:none}.p5-why{min-width:0}.p5-t td,.p5-t th{white-space:normal;word-break:break-word}.p5-t small{display:block}}
 `; document.head.appendChild(css);
 let MK2 = null, LOADING = null;
-const load = () => MK2 ? Promise.resolve(MK2) : LOADING || (LOADING = fetch('https://raw.githubusercontent.com/Zev-Dobuler/tickerwise-data/main/mk2.json?v=2&h=' + Math.floor(Date.now() / 36e5), { cache: 'no-store' }).then(r => r.json()).then(j => (MK2 = j)).catch(() => (LOADING = null, null)));
+const load = () => MK2 ? Promise.resolve(MK2) : LOADING || (LOADING = fetch('https://raw.githubusercontent.com/Zev-Dobuler/tickerwise-data/main/mk2.json?v=3&h=' + Math.floor(Date.now() / 36e5), { cache: 'no-store' }).then(r => r.json()).then(j => (MK2 = j)).catch(() => (LOADING = null, null)));
 const pill = v => v == null || !isFinite(v) ? '—' : `<span class="p5-pill ${v >= 0 ? 'p5-pu' : 'p5-pd'}">${pct(v)}</span>`;
 function lineChart(series, opt = {}) { /* series: [{n, c, pts:[[x(day number), y]], dash, step}] */
   const all = series.flatMap(s => s.pts), W = 760, H = opt.h || 240; if (all.length < 2) return '<p class="p5-note">Not enough data.</p>';
