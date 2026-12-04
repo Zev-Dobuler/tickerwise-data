@@ -186,7 +186,7 @@ function constellation() { const W0 = jget('tw-watchlist', []).filter(t => BY[t]
 
 /* ---------- placement (one banner per page) ---------- */
 const MAP = { compare: arena, congress: dome, 'short-squeeze': springs, correlation: web, pick5: podium, leagues: podium, academy: path, account: shelf };
-const TAB = { analysts: fan, insiders: beads, institutions: currents, earnings: dominoes, technicals: seasonClock };
+const TAB = { analysts: fan, insiders: beads, earnings: dominoes, technicals: seasonClock }; /* institutions: currents (Fund Flows banner) retired Dec 4, 2026; its counts moved to the header KPI row (app30 kpiFunds) */
 function put(fn, where, how) { if (!where) return; let e = null; try { e = fn(); } catch (er) { if (window.console) console.error(er); } if (!e) return; const box = document.createElement('div'); box.className = 'bx-set bx-set4'; box.style.cssText = 'display:flex;flex-direction:column;gap:18px'; box.appendChild(e); where[how || 'prepend'](box); }
 function route() { const p = location.hash.replace(/^#\/?/, '').split('#')[0].split('?')[0].split('/'), k = p[0] || 'home'; let n = 0; const wait = (ok, fn) => { const go = () => { if (ok()) fn(); else if (n++ < 45) setTimeout(go, 200); }; setTimeout(go, 750); };
   if (k === 'showcase') { wait(() => $('#bx-gal') && $('#bx-gal .bx-set3') && !$('#bx-gal .bx-set4'), () => { const gal = $('#bx-gal'), T = BY.NVDA ? 'NVDA' : S[0].t, box = document.createElement('div'); box.className = 'bx-set4'; box.style.cssText = 'display:contents'; let i = 23;
