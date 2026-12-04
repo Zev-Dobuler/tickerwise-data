@@ -292,11 +292,14 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
 
 /* Ownership Signals insider cards (Zev, Dec 4, 2026): title on two lines ("Insider Buying:" / "Most Insiders") and every card header in a row the same height, so the first stock in each column lines up. */
 (() => {
-  if (!document.getElementById('ins-h-css')) { const st = document.createElement('style'); st.id = 'ins-h-css'; st.textContent = '.card-h.ins-h{align-items:flex-start}.card-h.ins-h h3{flex:0 0 auto;white-space:nowrap;line-height:1.35}.card-h.ins-h>span{flex:1 1 auto;min-width:0}@media(max-width:900px){.card-h.ins-h{min-height:0!important}}'; document.head.appendChild(st); }
+  if (!document.getElementById('ins-h-css')) { const st = document.createElement('style'); st.id = 'ins-h-css'; st.textContent = '.card-h.ins-h{align-items:flex-start}/*g4o*/.grid.g4o{grid-template-columns:repeat(4,minmax(0,1fr))}.grid.g4o .card{min-width:0}@media(max-width:1100px){.grid.g4o{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.grid.g4o{grid-template-columns:1fr}}.card-h.ins-h h3{flex:0 0 auto;white-space:nowrap;line-height:1.35}.card-h.ins-h>span{flex:1 1 auto;min-width:0}@media(max-width:900px){.card-h.ins-h{min-height:0!important}}'; document.head.appendChild(st); }
   const fix = () => {
     const hs = [...document.querySelectorAll('.card-h > h3')].filter(h => /^Insider (Buying|Selling):/.test(h.textContent));
     hs.forEach(h => { if (!h.dataset.ins) { h.dataset.ins = 1; h.innerHTML = h.textContent.replace(/^(Insider (?:Buying|Selling):)\s*/, '$1<br>'); h.parentElement.classList.add('ins-h'); } });
     const grids = new Set(hs.map(h => h.closest('.grid')).filter(Boolean));
+    /* Most Shorted / Strongest vs Nasdaq / Shortest Cash Runway / Most Institutional: one row of 4 (Zev, Dec 4, 2026) */
+    const g2 = [...document.querySelectorAll('.grid.g2')].filter(g => /^(Most Shorted|Shortest Cash Runway)/.test((g.querySelector('.card-h h3') || {}).textContent || ''));
+    if (g2.length === 2 && g2[0].nextElementSibling === g2[1]) { [...g2[1].children].forEach(c => g2[0].appendChild(c)); g2[1].remove(); g2[0].classList.remove('g2'); g2[0].classList.add('g4o'); }
     grids.forEach(g => { const H = [...g.querySelectorAll('.card-h.ins-h')]; H.forEach(x => x.style.minHeight = ''); if (innerWidth <= 900) return; const m = Math.max(...H.map(x => x.offsetHeight)); H.forEach(x => x.style.minHeight = m + 'px'); });
   };
   let t = null; const go = () => { clearTimeout(t); t = setTimeout(fix, 150); };
