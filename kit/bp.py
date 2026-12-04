@@ -93,7 +93,10 @@ for t, h in hist.items():
     while dv and dv[0] is None: dv.pop(0)
     vals = [x for x in wv + dv if x is not None]
     if len(dv) < 5 or not vals: continue
-    e = math.floor(math.log10(max(vals))) - 3; u = 10 ** e
+    # 4 significant digits of the LOWER of the peak and the cheapest recent close (Dec 5, 2026 fix: stocks that fell 95%+ or had big
+    # reverse splits, e.g. MNTS from $102,000 split-adjusted to $1.92, were stored as $0 and 15 others at 3 digits, e.g. TTD $15.0 vs $14.97)
+    rec = [x for x in dv if x and x > 0]
+    e = min(math.floor(math.log10(max(vals))), math.floor(math.log10(min(rec))) if rec else 99) - 3; u = 10 ** e
     def deltas(a):
         o = []; p = 0; last = None
         for x in a:
