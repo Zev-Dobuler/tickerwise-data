@@ -303,7 +303,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
     document.querySelectorAll('.grid.g4o').forEach(g => grids.add(g));
     grids.forEach(g => { const H = [...g.querySelectorAll(':scope>.card>.card-h')]; H.forEach(x => x.style.minHeight = ''); if (innerWidth <= 900) return; const m = Math.max(...H.map(x => x.offsetHeight)); H.forEach(x => x.style.minHeight = m + 'px'); });
   };
-  let t = null; const go = () => { clearTimeout(t); t = setTimeout(fix, 150); };
+  let t = null; const go = () => { if (!t) t = setTimeout(() => { t = null; fix(); }, 150); };
   const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true });
   addEventListener('resize', go); go();
 })();
@@ -323,7 +323,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
 /* Screener table (Zev, Dec 4, 2026): exactly 10 stocks visible before the table's own scroller. */
 (() => {
   const fit = () => { document.querySelectorAll('.s2-wrap').forEach(w => { const t = w.querySelector('table'); if (!t) return; const th = t.tHead ? t.tHead.getBoundingClientRect().height : 0, rows = [...(t.tBodies[0] || t).rows].filter(r => r.offsetParent && !(t.tHead && t.tHead.contains(r))).slice(0, 10); if (!rows.length) return; const h = Math.ceil(th + rows.reduce((a, r) => a + r.getBoundingClientRect().height, 0) + (w.offsetHeight - w.clientHeight) + 2); if (w.style.maxHeight !== h + 'px') w.style.maxHeight = h + 'px'; }); };
-  let t = null; const go = () => { clearTimeout(t); t = setTimeout(fit, 120); };
+  let t = null; const go = () => { if (!t) t = setTimeout(() => { t = null; fit(); }, 120); };
   const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true }); addEventListener('resize', go); go();
 })();
 
@@ -332,7 +332,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
 (() => {
   if (!document.getElementById('cmpx-css')) { const st = document.createElement('style'); st.id = 'cmpx-css'; st.textContent = '.tbl-wrap.cmpx{max-height:none!important;overflow:visible!important}.tbl-wrap.cmpx>table{table-layout:fixed;width:100%!important;min-width:0!important}.tbl-wrap.cmpx th,.tbl-wrap.cmpx td{white-space:normal!important;overflow-wrap:anywhere;word-break:normal}.tbl-wrap.cmpx th:not(:first-child),.tbl-wrap.cmpx td:not(:first-child){text-align:center!important;vertical-align:middle!important}.tbl-wrap.cmpx th:not(:first-child) *,.tbl-wrap.cmpx td:not(:first-child) *{margin-left:auto;margin-right:auto;justify-content:center}.tbl-wrap.cmpx th:first-child,.tbl-wrap.cmpx td:first-child{width:200px;vertical-align:middle}@media(max-width:700px){.tbl-wrap.cmpx th:first-child,.tbl-wrap.cmpx td:first-child{width:110px}.tbl-wrap.cmpx th,.tbl-wrap.cmpx td{font-size:12.5px;padding-left:6px!important;padding-right:6px!important}}'; document.head.appendChild(st); }
   const fix = () => { if (!/^#\/compare/.test(location.hash)) return; document.querySelectorAll('#app .tbl-wrap > table.tw').forEach(t => { const w = t.parentElement; if (!w.classList.contains('cmpx') && t.rows.length > 20) w.classList.add('cmpx'); }); };
-  let t = null; const go = () => { clearTimeout(t); t = setTimeout(fix, 120); };
+  let t = null; const go = () => { if (!t) t = setTimeout(() => { t = null; fix(); }, 120); };
   const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true }); addEventListener('hashchange', go); go();
 })();
 
@@ -352,7 +352,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
 /* Compare: the stock picker sits right under the Head to Head banner (Zev, Dec 4, 2026) */
 (() => {
   const mv = () => { if (!/^#\/compare/.test(location.hash)) return; const p = document.querySelector('#app .cmp-pick'), a = document.querySelector('#app [data-bx=arena]'); if (!p || !a) return; const set = a.closest('.bx-set') || a; let after = set; const nx = set.nextElementSibling; if (nx && nx.classList.contains('bx-note')) after = nx; if (after.nextElementSibling !== p) { after.after(p); p.style.margin = '18px 0'; } };
-  let t = null; const go = () => { clearTimeout(t); t = setTimeout(mv, 150); };
+  let t = null; const go = () => { if (!t) t = setTimeout(() => { t = null; mv(); }, 150); };
   const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true }); go();
 })();
 
@@ -371,7 +371,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
 (() => {
   if (!document.getElementById('pwt-css')) { const st = document.createElement('style'); st.id = 'pwt-css'; st.textContent = 'table.pwt th:not(:first-child){white-space:normal!important;width:78px;min-width:58px;max-width:96px;line-height:1.25;vertical-align:middle;text-align:center}table.pwt td:not(:first-child){text-align:center}table.pwt td.pwt-wrap{white-space:normal!important;min-width:110px;max-width:150px}'; document.head.appendChild(st); }
   const fix = () => { if (!/^#\/(watchlist|myportfolio)/.test(location.hash)) return; document.querySelectorAll('#app table.tw').forEach(t => { if (!t.classList.contains('pwt')) t.classList.add('pwt'); const hr = t.tHead && t.tHead.rows[t.tHead.rows.length - 1]; if (!hr) return; [...hr.cells].forEach((c, i) => { if (/^(Theme|Industry|Sector)\b/i.test(c.textContent.trim())) [...t.tBodies[0].rows].forEach(r => { const d = r.cells[i]; if (d && !d.classList.contains('pwt-wrap')) d.classList.add('pwt-wrap'); }); }); }); };
-  let t = null; const go = () => { clearTimeout(t); t = setTimeout(fix, 150); };
+  let t = null; const go = () => { if (!t) t = setTimeout(() => { t = null; fix(); }, 150); };
   const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true }); addEventListener('hashchange', go); go();
 })();
 
@@ -382,6 +382,6 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
     const A = v[3].map(r => String(r[2] || '')), add = A.filter(a => /^(Buy|Add)/i.test(a)).length, out = A.filter(a => /^Sell/i.test(a)).length, trim = A.filter(a => /^Reduce/i.test(a)).length;
     const el = document.createElement('a'); el.className = 'kpi kpi-funds'; el.href = '#/stock/' + encodeURIComponent(t) + '/institutions'; el.title = 'Big funds that own ' + t + ', from last quarter\'s 13F filings';
     el.innerHTML = `<span>Big Funds Last Quarter</span><b style="font-size:17px"><span class="up">+${add} Added</span> · <span class="dn">−${trim + out} Trimmed</span></b><small>${v[0]} big funds own it${out ? ` · ${out} sold out` : ''}</small>`; k.appendChild(el); };
-  let t = null; const go = () => { clearTimeout(t); t = setTimeout(fix, 150); };
+  let t = null; const go = () => { if (!t) t = setTimeout(() => { t = null; fix(); }, 150); };
   const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true }); addEventListener('hashchange', go); go();
 })();
