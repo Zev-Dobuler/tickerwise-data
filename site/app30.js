@@ -366,3 +366,11 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
     if (!ap.querySelector('section.hero')) return; ap.style.visibility = 'hidden'; clearTimeout(tm); tm = setTimeout(show, 2500);
     if (mo) mo.disconnect(); mo = new MutationObserver(() => { if (!ap.querySelector('section.hero')) show(); }); mo.observe(ap, { childList: true, subtree: true }); });
 })();
+
+/* My Portfolio / My Watchlist tables (Zev, Dec 4, 2026): headers from the second column wrap onto more lines so the columns are narrower and more fit in view. */
+(() => {
+  if (!document.getElementById('pwt-css')) { const st = document.createElement('style'); st.id = 'pwt-css'; st.textContent = 'table.pwt th:not(:first-child){white-space:normal!important;width:78px;min-width:58px;max-width:96px;line-height:1.25;vertical-align:middle;text-align:center}table.pwt td:not(:first-child){text-align:center}table.pwt td.pwt-wrap{white-space:normal!important;min-width:110px;max-width:150px}'; document.head.appendChild(st); }
+  const fix = () => { if (!/^#\/(watchlist|myportfolio)/.test(location.hash)) return; document.querySelectorAll('#app table.tw').forEach(t => { if (!t.classList.contains('pwt')) t.classList.add('pwt'); const hr = t.tHead && t.tHead.rows[t.tHead.rows.length - 1]; if (!hr) return; [...hr.cells].forEach((c, i) => { if (/^(Theme|Industry|Sector)\b/i.test(c.textContent.trim())) [...t.tBodies[0].rows].forEach(r => { const d = r.cells[i]; if (d && !d.classList.contains('pwt-wrap')) d.classList.add('pwt-wrap'); }); }); }); };
+  let t = null; const go = () => { clearTimeout(t); t = setTimeout(fix, 150); };
+  const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true }); addEventListener('hashchange', go); go();
+})();
