@@ -59,7 +59,7 @@ const css = document.createElement('style'); css.textContent = `
 const HUB = [['analyze', '🔬 Analyze', 'research and signals', ['briefing', 'signals', 'xray', 'confluence', 'score-changes', 'previews', 'congress', 'short-squeeze', 'correlation', 'fairvalue', 'baskets', 'crashtest', 'timemachine', 'sotd', 'investors', 'ask']],
   ['learn', '🎓 Learn', 'grow your skills', ['academy', 'learn', 'letters', 'legend-quiz', 'brokers', 'goal', 'widgets', 'showcase', 'app']],
   ['play', '🎮 Play', 'games and contests', ['tickerdle', 'pick5', 'predict', 'replay-board', 'paper/replay', 'leagues', 'paper', 'options', 'orders']],
-  ['track', '📌 Track', 'your money and your lists', ['dashboard', 'alerts', 'calendar', 'portfolio-lab', 'recap', 'account']],
+  ['track', '📌 Track', 'your money and your lists', ['dashboard', 'alerts', 'markets/calendar', 'portfolio-lab', 'recap', 'account']],
   ['community', '💬 Community', 'people and ideas', ['community', 'feed', 'calls', 'groups', 'creators', 'social', 'members']]];
 function hubs() {
   const g = $('#app .tt-g'); if (!g || $('#r3-hub')) return; let n = g.children.length, k = 0; const settle = () => { if (!$('#app .tt-g') || $('#r3-hub')) return; const m = $('#app .tt-g').children.length; if (m !== n || k++ < 3) { n = m; setTimeout(settle, 300); return; } build(); }; setTimeout(settle, 300);
