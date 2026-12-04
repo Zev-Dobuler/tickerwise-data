@@ -111,6 +111,8 @@ function heatmap() {
     <div class="chart hm-svg"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Market heatmap">${g}</svg></div>
     <p class="nx-src">${U === 'ours' ? 'Every stock we cover (funds without a market cap are left out).' : `Every ${(HU.find(x => x[0] === U) || [])[1] === 'All Three' ? 'S&P 500, Nasdaq-100 and Dow 30' : (HU.find(x => x[0] === U) || [])[1]} stock (${items.length}); boxes for stocks we cover open their page. Index members, sectors and market caps from stockanalysis.com, price changes from Yahoo Finance, as of ${dfmt((TW.NX.IX || {}).read)} close.`} Box size = market cap (square-root scaled, so smaller companies stay visible); color = price change over the period. ${U === 'ours' ? `Click a box to open the stock. Prices as of ${dfmt(TW.asof)} close.` : ''}</p>${hmTop(best)}</div>`;
 }
+/* Period change for any stock by heatmap period label (used by the Themes page period bar, Dec 4, 2026) */
+window.TWX = window.TWX || {}; window.TWX.chgP = (t, label) => { const h = HP.find(x => x[0] === label); return h ? chg(t, h[1]) : null; };
 window.twHm = p => { hmP = p; const el = $('.card.hm'); if (el) { const y = scrollY; el.outerHTML = heatmap(); scrollTo(0, y); } };
 window.twHmU = u => { hmU = u; const el = $('.card.hm'); if (el) { const y = scrollY; el.outerHTML = heatmap(); scrollTo(0, y); } };
 window.twHmG = g => { hmG = g; const el = $('.card.hm'); if (el) { const y = scrollY; el.outerHTML = heatmap(); scrollTo(0, y); } };
