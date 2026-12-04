@@ -20,12 +20,17 @@
    (0b) ETF NET ASSETS (added Dec 4, 2026): right after pullETF, open a stockanalysis.com tab, set window.EL = every unique ETF ticker in the ETF output, run pullAUM()
        (block below), and put window.__OUT into nx_new.json as AUM. The stock pages show only ETFs with $1B+ in net assets, with a Net Assets column, so without AUM the
        section stays as it was.
-   (0c) SHARE SALES (added Dec 4, 2026, Zev approved a Share Sales page): update /home/claude/tickerwise-data/shares.json = {asof, note, E: [[date YYYY-MM-DD, ticker, type,
-       amount in $, shares or null, price or null, details in our own words (1–2 sentences: what was sold, terms, use of money), source headline, source URL, 1 = dilutive
-       (stock offering, convertible, ATM program, PIPE, warrants, stock-paid deal) / 0 = debt raise / -1 = buyback]]}. Each run: WebSearch the last 2 days for public
-       offerings, ATM programs, convertible notes, PIPEs, stock-paid acquisitions, big debt raises and new buyback authorizations by any stock on the site (pub.json R
-       tickers; skip ETFs), read the company release or SEC filing, and add new events (no duplicates); drop events older than 6 months; set asof to today. Never invent
-       amounts or dates; skip anything you cannot confirm from the source. git add shares.json (run.sh does).
+   (0c) SHARE SALES (added Dec 4, 2026; SEC method since the same day, Zev: "get better sources"): keep /home/claude/tickerwise-data/shares.json = {asof, note, E: [[date
+       YYYY-MM-DD, ticker, type, amount in US$ or null, shares or null, price or null, details in our own words (1–2 sentences: what, terms, use of money), source title,
+       source URL (the SEC filing folder https://www.sec.gov/Archives/edgar/data/<CIK>/<accession without dashes>/), 1 = dilutive (stock offering, ATM program,
+       convertible, mandatory convertible preferred, PIPE / registered direct, warrants, stock-paid deal, IPO) / 0 = debt, loan or non-convertible preferred / -1 =
+       buyback, display text when the amount is not in US$ (e.g. "C$6.0B", "155.3M shares")]]}. Each run, in a sec.gov tab (built-in browser, sec.gov is approved): load
+       https://www.sec.gov/files/company_tickers.json for CIKs, then for every non-ETF stock on the site fetch https://data.sec.gov/submissions/CIK<10-digit>.json (~150
+       ms apart) and list filings dated after shares.json asof with form 424B2/424B4/424B5 (skip banks' 424B2 structured notes: BAC, GS, JPM, MS, AXP, SCHW), 8-K with
+       items 2.03 or 3.02, and 6-K. Open each new filing's primary document and read the cover / 'public offering price' table or the 8-K paragraph for the real amounts.
+       Skip 424B3/424B7 resale prospectuses (selling holders, no new money), shelf registrations (S-3, S-3ASR) and small revolver amendments; keep term loans of $1B+. Add
+       new events (no duplicates; use the final prospectus, not the preliminary one), drop events older than 6 months, set asof to today. Never invent amounts or dates.
+       git add shares.json (run.sh does).
    (2) LATEST NEWS: write /home/claude/tw2/data/top_raw.json = {"read": "<NY trading date>", "A": [[headline, source name, source URL, unix time of the source's publication], ...]}
        with the 15 to 20 most market-moving US stories of the last 24 hours (markets, Fed and rates, economic data, big company news, earnings, deals),
        newest first, from this run's own research plus a few web searches. LEGAL RULES (Zev, Nov 22, 2026: only content we are allowed to use):
