@@ -334,8 +334,8 @@ let thP = '1M';
 const TH_D = { 1: 4, 7: 10, 30: 30, 91: 45, ytd: 60, 365: 80, y5: 200, y10: 500, y20: 1000, y30: 2000 };
 const thCol = (v, p) => { if (!nz(v)) return '#F3F6FB'; const d = TH_D[p] || 30; return v >= 0 ? `rgba(0,193,118,${Math.min(0.55, 0.08 + v / d)})` : `rgba(240,50,79,${Math.min(0.5, 0.08 + -v / d)})`; };
 function themeHeat() {
-  const H = [...document.querySelectorAll('#app .sec-h')].find(h => /Theme Heatmap/.test(h.textContent)); if (!H) return; const box = H.nextElementSibling; if (!box || !box.classList.contains('heat')) return;
-  if (!H.nextElementSibling.previousElementSibling.classList.contains('th-bar') && !document.querySelector('#app .th-bar')) box.insertAdjacentHTML('beforebegin', '<div class="hm-top th-bar" style="margin:0 0 12px"></div>');
+  const H = [...document.querySelectorAll('#app .sec-h')].find(h => /Theme Heatmap/.test(h.textContent)); if (!H) return; let box = H.nextElementSibling; if (box && box.classList.contains('th-bar')) box = box.nextElementSibling; if (!box || !box.classList.contains('heat')) return;
+  if (!document.querySelector('#app .th-bar')) box.insertAdjacentHTML('beforebegin', '<div class="hm-top th-bar" style="margin:0 0 12px"></div>');
   const bar = document.querySelector('#app .th-bar'), p = HP.find(x => x[0] === thP)[1];
   bar.innerHTML = `<div class="seg">${HP.map(x => `<button type="button" class="${x[0] === thP ? 'on' : ''}" data-thp="${x[0]}">${x[0]}</button>`).join('')}</div>`;
   bar.querySelectorAll('[data-thp]').forEach(b => b.onclick = () => { thP = b.dataset.thp; themeHeat(); });
