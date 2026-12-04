@@ -474,5 +474,15 @@ window.addEventListener('hashchange', () => { [200, 700, 1500].forEach(ms => set
 [500, 1300, 2600].forEach(ms => setTimeout(wlViews, ms));
 [400, 1200, 2500].forEach(ms => setTimeout(wlSum, ms));
 { const ap = document.getElementById('app'); if (ap) new MutationObserver(() => { if ((location.hash || '').split('?')[0] === '#/watchlist') { if (!document.querySelector('#dl-ws [data-twx]')) setTimeout(wlSum, 50); if (!document.querySelector('.ft-vb[data-vk="tw_wl_view"]')) setTimeout(wlViews, 60); } }).observe(ap, { childList: true, subtree: true }); }
+/* My Portfolio ⇄ My Watchlist tabs (Zev, Dec 4, 2026): two tabs at the top of both pages, and both pages named "My …". */
+{ const css = document.createElement('style'); css.textContent = '.pw-tabs{display:flex;gap:6px;margin:14px 0 2px;flex-wrap:wrap}.pw-tabs a{display:inline-flex;align-items:center;gap:7px;padding:9px 16px;border-radius:999px;border:1.5px solid var(--line,#E2E8F0);background:#fff;color:#0F172A;font-weight:700;font-size:14px;text-decoration:none}.pw-tabs a.on{background:#0B1B3F;border-color:#0B1B3F;color:#fff}.pw-tabs a:not(.on):hover{border-color:#2F6BFF;color:#2F6BFF}'; document.head.appendChild(css); }
+function pwTabs() { const h = (location.hash || '').split('?')[0], k = h === '#/watchlist' ? 'wl' : h === '#/myportfolio' ? 'pf' : ''; if (!k) return;
+  const ph = document.querySelector('#app section.page-h .wrap'); if (!ph) return;
+  if (k === 'wl') { const h1 = ph.querySelector('h1'); if (h1 && h1.textContent !== 'My Watchlist') h1.textContent = 'My Watchlist'; if (document.title !== 'My Watchlist — Tickerwise') document.title = 'My Watchlist — Tickerwise';
+    const e = document.querySelector('#app .empty-state h3'); if (e && /^Your watchlist/i.test(e.textContent)) e.textContent = e.textContent.replace(/^Your watchlist/i, 'My Watchlist'); }
+  const cur = ph.querySelector('.pw-tabs'); if (cur && cur.dataset.k === k) return; if (cur) cur.remove();
+  const h1 = ph.querySelector('h1'); const t = `<div class="pw-tabs" data-k="${k}" role="tablist"><a href="#/myportfolio" role="tab" class="${k === 'pf' ? 'on' : ''}" aria-selected="${k === 'pf'}">💼 My Portfolio</a><a href="#/watchlist" role="tab" class="${k === 'wl' ? 'on' : ''}" aria-selected="${k === 'wl'}">⭐ My Watchlist</a></div>`;
+  if (h1) h1.insertAdjacentHTML('beforebegin', t); else ph.insertAdjacentHTML('afterbegin', t); }
+{ const ap = document.getElementById('app'); if (ap) new MutationObserver(pwTabs).observe(ap, { childList: true, subtree: false }); window.addEventListener('hashchange', () => [80, 400, 1200].forEach(ms => setTimeout(pwTabs, ms))); [300, 1200].forEach(ms => setTimeout(pwTabs, ms)); }
 window.TWMPAPI = { calc, load, parseImport, page };
 })();

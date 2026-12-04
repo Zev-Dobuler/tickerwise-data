@@ -191,7 +191,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
         d.addEventListener('mouseleave', () => { clearTimeout(t); t = setTimeout(() => { d.classList.remove('open'); d.firstChild.setAttribute('aria-expanded', 'false'); }, 250); }); });
     }
     const c = $('.nav-cta', h);
-    if (c && !$('#tw-wl', c)) c.insertAdjacentHTML('afterbegin', '<a id="tw-wl" href="#/watchlist" title="Watchlist" aria-label="Watchlist">⭐</a>');
+    if (c && !$('#tw-wl', c)) c.insertAdjacentHTML('afterbegin', '<a id="tw-wl" href="#/watchlist" title="My Watchlist" aria-label="My Watchlist">⭐</a>');
     const bl = c && $('#r3-bell', c), wl = c && $('#tw-wl', c); if (bl && wl && bl.compareDocumentPosition(wl) & 4) bl.before(wl); /* star before the bell */
     if (c && !$('#tw-pf', c)) { const w0 = $('#tw-wl', c); if (w0) w0.insertAdjacentHTML('afterend', '<a id="tw-pf" href="#/myportfolio" title="My Portfolio" aria-label="My Portfolio">💼</a>'); } /* My Portfolio next to the watchlist star (Dec 3, 2026) */
     { const pf = c && $('#tw-pf', c), w1 = c && $('#tw-wl', c); if (pf && w1 && w1.nextElementSibling !== pf) w1.after(pf); }
@@ -203,7 +203,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   const PH = [['', [['#/account', 'acct', 'Log In / Sign Up'], ['#/', 'home', 'Home'], ['#/screener', 'screener', 'Screener'], ['#/paper', 'paper', 'Paper Trading'], ['#/compare', 'compare', 'Compare']]], ['Markets', [['#/markets', 'markets', 'Market Overview'], ['#/themes', 'themes', 'Themes'], ['#/insights', 'insights', 'Insights'], ['#/calendar', 'calendar', 'Earnings Calendar'], ['#/fed-watch', 'fed-watch', 'Fed Watch'], ['#/crashes', 'crashes', 'Market Crashes'], ['#/off-the-high', 'off-the-high', 'Off The High']]],
     ['Research', [['#/investors', 'investors', 'Investors'], ['#/xray', 'xray', 'Portfolio Check'], ['#/tools', 'tools', 'All Tools']]],
     ['Trading', [['#/social', 'social', 'Social Trading'], ['#/pick5', 'pick5', 'Contests'], ['#/community', 'community', 'Community']]],
-    ['Account', [['#/watchlist', 'watchlist', 'Watchlist'], ['#/myportfolio', 'myportfolio', 'My Portfolio'], ['#/plans', 'plans', 'Plans']]]];
+    ['Account', [['#/watchlist', 'watchlist', 'My Watchlist'], ['#/myportfolio', 'myportfolio', 'My Portfolio'], ['#/plans', 'plans', 'Plans']]]];
   const phs = document.createElement('style'); phs.textContent = '#navlinks .nl-h{display:none}@media(max-width:980px){header.nav #navlinks.open{max-height:calc(100vh - 66px);max-height:calc(100dvh - 66px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding-bottom:96px;box-sizing:border-box}#navlinks a[data-r=acct]{display:block;margin:6px 0 4px;text-align:center;background:linear-gradient(90deg,#00C176,#0EA5E9);color:#fff!important;font-weight:800;border-radius:12px;padding:12px}#navlinks a[data-r=acct].in{background:#EEF3FB;color:#0B1B3F!important}#navlinks .nl-h{display:block;font:700 11px Inter,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#94A3B8;padding:14px 14px 4px;border-top:1px solid #EEF2F7;margin-top:6px}}'; document.head.appendChild(phs);
   function phone() { const n = $('#navlinks'); if (!n) return; const want = [];
     PH.forEach(g => { if (g[0]) want.push('h:' + g[0]); g[1].forEach(x => want.push(x[1])); });
