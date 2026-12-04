@@ -64,11 +64,13 @@ function squarify(items, x, y, w, h) {
   return out;
 }
 /* Top 20 and bottom 20 under the heatmap, for whatever period and universe is showing (Zev, Dec 4, 2026). */
+/* The same period and index bars repeated above the lists (Zev, Dec 4, 2026); both bars drive the map and the lists, and switching keeps the scroll position. */
+const hmSegs = () => `<div class="seg">${HP.map(x => `<button type="button" class="${x[0] === hmP ? 'on' : ''}" onclick="twHm('${x[0]}')">${x[0]}</button>`).join('')}</div>${((TW.NX || {}).IX) ? `<div class="seg">${HU.map(x => `<button type="button" class="${x[0] === hmU ? 'on' : ''}" onclick="twHmU('${x[0]}')">${x[1]}</button>`).join('')}</div>` : ''}`;
 let hmN = 20; window.twHmN = n => { hmN = n; const el = $('.card.hm'); if (el) { const y = scrollY; el.outerHTML = heatmap(); scrollTo(0, y); } };
 function hmTop(best) {
   if (!best.length) return ''; const half = Math.floor(best.length / 2), NS = [20, 50, 100, 200].filter((x, i) => i === 0 || x <= half), n = Math.min(NS.includes(hmN) ? hmN : NS[NS.length - 1] < hmN ? NS[NS.length - 1] : 20, half), top = best.slice(0, n), bot = best.slice(-n).reverse();
   const tb = (L, t, k) => `<div class="hm-tt ${k}"><div class="hm-th"><span class="hm-ic">${k === 'up' ? '▲' : '▼'}</span><b>${t}</b><small>${hmP} change · ${({ sp: 'S&P 500', ndx: 'Nasdaq-100', dow: 'Dow 30', all: 'S&P 500, Nasdaq-100 and Dow 30', ours: 'stocks we cover' })[(TW.NX || {}).IX ? hmU : 'ours']}</small></div><table><thead><tr><th class="c">#</th><th>Stock</th><th class="hm-sec">Sector</th><th class="r">${hmP}</th></tr></thead><tbody>${L.map((o, i) => `<tr><td class="c"><span class="hm-rk">${i + 1}</span></td><td class="hm-nm">${o.s.ix ? `<b>${esc(o.s.t)}</b>` : `<a href="#/stock/${esc(o.s.t)}"><b>${esc(o.s.t)}</b></a>`}<span>${esc(String(o.s.n || ''))}</span></td><td class="hm-sec">${esc(o.g || o.s.sec || '—')}</td><td class="r"><span class="hm-pill ${cls(o.r)}">${sg(o.r, 1)}</span></td></tr>`).join('')}</tbody></table></div>`;
-  return `<style>.hm-nb{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:18px}.hm-nb>span{font:700 12px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#64748B}.hm-tg{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:12px}
+  return `<style>.hm-top2{margin-top:22px;padding-top:18px;border-top:1.5px solid var(--line,#E2E8F0)}.hm-nb{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:18px}.hm-nb>span{font:700 12px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#64748B}.hm-tg{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:12px}
 .hm-tt{border:1.5px solid var(--line,#E2E8F0);border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 1px 3px rgba(15,23,42,.05)}
 .hm-th{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1.5px solid var(--line,#E2E8F0)}.hm-tt.up .hm-th{background:linear-gradient(90deg,#ECFDF5,#fff)}.hm-tt.dn .hm-th{background:linear-gradient(90deg,#FEF2F2,#fff)}
 .hm-th b{font:800 16px 'Space Grotesk',Inter,sans-serif;color:#0F172A}.hm-th small{margin-left:auto;font-size:12px;color:#64748B;text-align:right}
@@ -79,7 +81,7 @@ function hmTop(best) {
 .hm-rk{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:7px;background:#EEF2F7;font:700 12px Inter,sans-serif;color:#334155}
 .hm-nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hm-nm b{color:#0F172A}.hm-nm a b{color:#2F6BFF}.hm-nm span{margin-left:7px;color:#64748B;font-size:12.5px}
 .hm-pill{display:inline-block;min-width:70px;text-align:center;padding:3px 9px;border-radius:999px;font-weight:800;font-size:13px}.hm-pill.up{background:#DCFCE7;color:#047857}.hm-pill.dn{background:#FEE2E2;color:#B91C1C}
-@media(max-width:820px){.hm-tg{grid-template-columns:1fr}}@media(max-width:520px){.hm-tt .hm-sec{display:none}.hm-th small{display:none}.hm-tt .r{width:96px}}</style><div class="hm-nb"><span>Show</span><div class="seg">${NS.map(x => `<button type="button" class="${x === n || (x === NS[0] && n < x) ? 'on' : ''}" onclick="twHmN(${x})">Top &amp; Bottom ${Math.min(x, half)}</button>`).join('')}</div></div><div class="hm-tg">${tb(top, 'Top ' + n, 'up')}${tb(bot, 'Bottom ' + n, 'dn')}</div>${/^(5|10|20|30)Y$/.test(hmP) ? '<p class="nx-src">Stocks that have not traded that long are left out of the lists.</p>' : ''}`;
+@media(max-width:820px){.hm-tg{grid-template-columns:1fr}}@media(max-width:520px){.hm-tt .hm-sec{display:none}.hm-th small{display:none}.hm-tt .r{width:96px}}</style><div class="hm-top hm-top2">${hmSegs()}</div><div class="hm-nb"><span>Show</span><div class="seg">${NS.map(x => `<button type="button" class="${x === n || (x === NS[0] && n < x) ? 'on' : ''}" onclick="twHmN(${x})">Top &amp; Bottom ${Math.min(x, half)}</button>`).join('')}</div></div><div class="hm-tg">${tb(top, 'Top ' + n, 'up')}${tb(bot, 'Bottom ' + n, 'dn')}</div>${/^(5|10|20|30)Y$/.test(hmP) ? '<p class="nx-src">Stocks that have not traded that long are left out of the lists.</p>' : ''}`;
 }
 function heatmap() {
   const p = HP.find(x => x[0] === hmP)[1], W = 1200, H = 660;
@@ -109,9 +111,9 @@ function heatmap() {
     <div class="chart hm-svg"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Market heatmap">${g}</svg></div>
     <p class="nx-src">${U === 'ours' ? 'Every stock we cover (funds without a market cap are left out).' : `Every ${(HU.find(x => x[0] === U) || [])[1] === 'All Three' ? 'S&P 500, Nasdaq-100 and Dow 30' : (HU.find(x => x[0] === U) || [])[1]} stock (${items.length}); boxes for stocks we cover open their page. Index members, sectors and market caps from stockanalysis.com, price changes from Yahoo Finance, as of ${dfmt((TW.NX.IX || {}).read)} close.`} Box size = market cap (square-root scaled, so smaller companies stay visible); color = price change over the period. ${U === 'ours' ? `Click a box to open the stock. Prices as of ${dfmt(TW.asof)} close.` : ''}</p>${hmTop(best)}</div>`;
 }
-window.twHm = p => { hmP = p; const el = $('.card.hm'); if (el) el.outerHTML = heatmap(); };
-window.twHmU = u => { hmU = u; const el = $('.card.hm'); if (el) el.outerHTML = heatmap(); };
-window.twHmG = g => { hmG = g; const el = $('.card.hm'); if (el) el.outerHTML = heatmap(); };
+window.twHm = p => { hmP = p; const el = $('.card.hm'); if (el) { const y = scrollY; el.outerHTML = heatmap(); scrollTo(0, y); } };
+window.twHmU = u => { hmU = u; const el = $('.card.hm'); if (el) { const y = scrollY; el.outerHTML = heatmap(); scrollTo(0, y); } };
+window.twHmG = g => { hmG = g; const el = $('.card.hm'); if (el) { const y = scrollY; el.outerHTML = heatmap(); scrollTo(0, y); } };
 function patchMarketsHeat(sub) {
   const ph = $('.page-h .wrap'), nav = ph && $('.subnav', ph); if (!nav) return;
   if (!$('a[data-k="heatmap"]', nav)) nav.insertAdjacentHTML('afterbegin', `<a href="#/markets/heatmap" data-k="heatmap" class="hm-tab">🟩 Heatmap</a>`);
