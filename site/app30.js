@@ -326,3 +326,12 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   let t = null; const go = () => { clearTimeout(t); t = setTimeout(fit, 120); };
   const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true }); addEventListener('resize', go); go();
 })();
+
+/* Compare page main table (Zev, Dec 4, 2026): fits the screen with no sideways scroll; long cells (Theme, Zacks Industry Rank…) wrap and grow taller;
+   every column after the first is centered both ways; no inner scroll box. */
+(() => {
+  if (!document.getElementById('cmpx-css')) { const st = document.createElement('style'); st.id = 'cmpx-css'; st.textContent = '.tbl-wrap.cmpx{max-height:none!important;overflow:visible!important}.tbl-wrap.cmpx>table{table-layout:fixed;width:100%!important;min-width:0!important}.tbl-wrap.cmpx th,.tbl-wrap.cmpx td{white-space:normal!important;overflow-wrap:anywhere;word-break:normal}.tbl-wrap.cmpx th:not(:first-child),.tbl-wrap.cmpx td:not(:first-child){text-align:center!important;vertical-align:middle!important}.tbl-wrap.cmpx th:not(:first-child) *,.tbl-wrap.cmpx td:not(:first-child) *{margin-left:auto;margin-right:auto;justify-content:center}.tbl-wrap.cmpx th:first-child,.tbl-wrap.cmpx td:first-child{width:200px;vertical-align:middle}@media(max-width:700px){.tbl-wrap.cmpx th:first-child,.tbl-wrap.cmpx td:first-child{width:110px}.tbl-wrap.cmpx th,.tbl-wrap.cmpx td{font-size:12.5px;padding-left:6px!important;padding-right:6px!important}}'; document.head.appendChild(st); }
+  const fix = () => { if (!/^#\/compare/.test(location.hash)) return; document.querySelectorAll('#app .tbl-wrap > table.tw').forEach(t => { const w = t.parentElement; if (!w.classList.contains('cmpx') && t.rows.length > 20) w.classList.add('cmpx'); }); };
+  let t = null; const go = () => { clearTimeout(t); t = setTimeout(fix, 120); };
+  const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true }); addEventListener('hashchange', go); go();
+})();
