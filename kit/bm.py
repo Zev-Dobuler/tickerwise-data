@@ -74,6 +74,7 @@ def mlong(k, d=1):
 K['fm'] = {k: mlong(k) for k in ['DFF', 'DGS2', 'DGS10', 'T10Y3M', 'UNRATE', 'SAHMREALTIME', 'VIXCLS', 'USALOLITONOSTSAM']}
 K['fm']['SAHMREALTIME'] = mlong('SAHMREALTIME', 2)
 K['fm']['ICSA'] = [mser('ICSA', 0)[0], [None if v is None else round(v / 1000) for v in mser('ICSA', 0)[1]]]
+K['fm']['M2SL'] = mser('M2SL', 0)  # $ billions, for cash on the sidelines as a % of the money supply (Dec 4, 2026)
 K['fm']['WALCL'] = [mser('WALCL', 0, '200301')[0], [None if v is None else round(v / 1e6, 2) for v in mser('WALCL', 0, '200301')[1]]]  # $ trillions
 cpi = mser('CPIAUCSL', 2, '199901')
 K['fm']['CPIY'] = ['200001', [r2((cpi[1][i] / cpi[1][i - 12] - 1) * 100, 1) if cpi[1][i] and cpi[1][i - 12] else None for i in range(12, len(cpi[1]))]]
