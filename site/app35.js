@@ -131,5 +131,6 @@ function strip(cur) { /* quick links on the Markets pages; the current one is hi
 function route() { const p = location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0]; if (PAGES[p]) { render(p); window.scrollTo(0, 0); return; }
   if (p === 'tools') { let n = 0; const t = setInterval(() => { tiles(); if ($('[data-p35]') || n++ > 30) clearInterval(t); }, 150); }
   if (p === 'markets' && !location.hash.includes('heatmap')) { let n = 0; const t = setInterval(() => { strip(); if ($('#p35-strip') || n++ > 30) clearInterval(t); }, 200); } }
-window.addEventListener('hashchange', () => setTimeout(route, 70)); route();
+/* Our pages render in the same hashchange event as the base router (no delay), so its Home fallback never paints (Zev, Dec 4, 2026: Home flashed between Fed Watch, Market Crashes and Off The High). */
+window.addEventListener('hashchange', () => { const p = location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0]; if (PAGES[p]) route(); else setTimeout(route, 70); }); route();
 })();
