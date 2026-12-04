@@ -49,7 +49,7 @@ const dn = s => Math.floor(Date.parse(String(s).slice(0, 10) + 'T00:00:00Z') / 8
 let FFH = null, FFR = 'All', FFT = []; fetch('https://raw.githubusercontent.com/Zev-Dobuler/tickerwise-data/main/mkhist.json?v=4&h=' + Math.floor(Date.now() / 36e5)).then(r => r.json()).then(j => { FFH = j; if ($('#p5-ffr')) ffr(); }).catch(() => {});
 function ffSeries() { const mk = ((window.TW || {}).MK || {}).fm || {}, D = mk.DFF; if (!D) return []; let st = D[0], v = D[1];
   if (st === '200001' && FFH && FFH.fm && FFH.fm.DFF) { st = FFH.fm.DFF[0]; v = FFH.fm.DFF[1].concat(v); }
-  let y = +st.slice(0, 4), m = +st.slice(4); return v.map(x => { const d = Math.floor(Date.UTC(y, m - 1, 15) / 864e5); m++; if (m > 12) { m = 1; y++; } return x == null ? null : [d, x]; }).filter(Boolean); }
+  let y = +st.slice(0, 4), m = +st.slice(4); return v.map(x => { const d = Math.floor(Date.UTC(y, m - 1, 1) / 864e5); m++; if (m > 12) { m = 1; y++; } return x == null ? null : [d, x]; }).filter(Boolean); }
 function ffr() { const box = $('#p5-ffr'); if (!box) return; const E = ffSeries(), now = Math.floor(Date.now() / 864e5); if (!E.length && !FFT.length) { box.innerHTML = '<p class="p5-note">Not enough data.</p>'; return; }
   const first = E.length ? E[0][0] : FFT[0][0], span = (now - first) / 365.25, R = [['1Y', 1], ['3Y', 3], ['5Y', 5], ['10Y', 10], ['15Y', 15], ['20Y', 20], ['30Y', 30], ['40Y', 40], ['50Y', 50], ['60Y', 60], ['70Y', 70]].filter(r => r[1] < span * 0.95).concat([['All', 0]]);
   if (!R.some(r => r[0] === FFR)) FFR = 'All'; const yrs = (R.find(r => r[0] === FFR) || ['All', 0])[1], cut = yrs ? now - yrs * 365.25 : -1e9;
