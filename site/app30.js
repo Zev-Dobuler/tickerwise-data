@@ -321,7 +321,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
 
 /* Screener table (Zev, Dec 4, 2026): exactly 10 stocks visible before the table's own scroller. */
 (() => {
-  const fit = () => { document.querySelectorAll('.s2-wrap').forEach(w => { const t = w.querySelector('table'); if (!t) return; const th = t.tHead ? t.tHead.getBoundingClientRect().height : 0, rows = [...(t.tBodies[0] || t).rows].filter(r => r.offsetParent && !(t.tHead && t.tHead.contains(r))).slice(0, 10); if (!rows.length) return; const h = Math.ceil(th + rows.reduce((a, r) => a + r.getBoundingClientRect().height, 0) + 2); if (w.style.maxHeight !== h + 'px') w.style.maxHeight = h + 'px'; }); };
+  const fit = () => { document.querySelectorAll('.s2-wrap').forEach(w => { const t = w.querySelector('table'); if (!t) return; const th = t.tHead ? t.tHead.getBoundingClientRect().height : 0, rows = [...(t.tBodies[0] || t).rows].filter(r => r.offsetParent && !(t.tHead && t.tHead.contains(r))).slice(0, 10); if (!rows.length) return; const h = Math.ceil(th + rows.reduce((a, r) => a + r.getBoundingClientRect().height, 0) + (w.offsetHeight - w.clientHeight) + 2); if (w.style.maxHeight !== h + 'px') w.style.maxHeight = h + 'px'; }); };
   let t = null; const go = () => { clearTimeout(t); t = setTimeout(fit, 120); };
   const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true }); addEventListener('resize', go); go();
 })();
