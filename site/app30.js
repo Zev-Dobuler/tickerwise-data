@@ -156,7 +156,7 @@ window.addEventListener('hashchange', () => { setTimeout(tick, 60); setTimeout(t
     ['#/screener', 'Screener'],
     ['#/paper', 'Paper Trading'],
     ['#/compare', 'Compare'],
-    ['Research', [['#/investors', 'Investors', 'What famous investors and Congress buy'], ['#/breakouts', 'Technical Breakouts', 'Breakouts, support bounces and golden crosses'], ['#/changes', 'Daily Changes', 'What changed since yesterday'], ['#/share-sales', 'Share Sales', 'Who is selling new stock or raising debt'], ['#/xray', 'Portfolio Check', 'X-Ray, risk scan, crash test, correlation'], ['#/tools', 'All Tools', 'Every Tickerwise tool']]],
+    ['Research', [['#/investors', 'Investors', 'What famous investors and Congress buy'], ['#/breakouts', 'Technical Breakouts', 'Breakouts, support bounces and golden crosses'], ['#/changes', 'Daily Changes', 'Scores that changed since yesterday'], ['#/share-sales', 'Share Sales', 'Who is selling new stock or raising debt'], ['#/xray', 'Portfolio Check', 'X-Ray, risk scan, crash test, correlation'], ['#/tools', 'All Tools', 'Every Tickerwise tool']]],
     ['Trading', [['#/social', 'Social Trading', 'Follow real investors (Pro)'], ['#/pick5', 'Contests', 'Pick 5, predictions and leagues'], ['#/community', 'Community', 'Discussions, members and groups']]]];
   const st = document.createElement('style'); st.textContent = `#tw-nav2,#tw-wl,#tw-pf,#tw-up{display:none}
 @media(min-width:981px){header.nav #navlinks{display:none!important}
