@@ -335,3 +335,22 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   let t = null; const go = () => { clearTimeout(t); t = setTimeout(fix, 120); };
   const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true }); addEventListener('hashchange', go); go();
 })();
+
+/* Title Case on every tab and button site-wide (Zev, Dec 4, 2026): the first letter of every word is capitalized ("Largest Portfolio", "Next 2 Weeks",
+   "Add To Watchlist"). Only all-lowercase words change, so tickers, eVTOL, iPhone and numbers are left alone. */
+(() => {
+  const SEL = 'button, [role=tab], .seg > *, .fi-seg > *, .tt-seg > *, .tz-ch > *, .s2-pre > *, .lc-seg > *, .tw-cv > *, .btn, a.btn, .tabs > *, .pill-tabs > *';
+  const tc = s => s.replace(/(^|[\s(\-\/·])([a-z])([a-z']*)(?=$|[\s),.:;!?\-\/·])/g, (m, p, a, b) => p + a.toUpperCase() + b);
+  const run = root => { (root.matches && root.matches(SEL) ? [root] : []).concat([...(root.querySelectorAll ? root.querySelectorAll(SEL) : [])]).forEach(el => { if (el.closest('.mlist, td, input, select, textarea, [contenteditable]') || el.textContent.length > 60) return;
+    const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT); let n; while ((n = w.nextNode())) { const v = n.nodeValue, u = tc(v); if (u !== v) n.nodeValue = u; } }); };
+  let q = new Set(), t = null; const flush = () => { t = null; const L = [...q]; q = new Set(); L.forEach(x => { if (x.isConnected) run(x); }); };
+  new MutationObserver(ms => { ms.forEach(m => { const x = m.type === 'characterData' ? m.target.parentElement : m.target; if (x && x.nodeType === 1) q.add(x); }); if (!t) t = setTimeout(flush, 60); }).observe(document.body, { childList: true, subtree: true, characterData: true });
+  run(document.body);
+})();
+
+/* Compare: the stock picker sits right under the Head to Head banner (Zev, Dec 4, 2026) */
+(() => {
+  const mv = () => { if (!/^#\/compare/.test(location.hash)) return; const p = document.querySelector('#app .cmp-pick'), a = document.querySelector('#app [data-bx=arena]'); if (!p || !a) return; const set = a.closest('.bx-set') || a; let after = set; const nx = set.nextElementSibling; if (nx && nx.classList.contains('bx-note')) after = nx; if (after.nextElementSibling !== p) { after.after(p); p.style.margin = '18px 0'; } };
+  let t = null; const go = () => { clearTimeout(t); t = setTimeout(mv, 150); };
+  const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true }); go();
+})();
