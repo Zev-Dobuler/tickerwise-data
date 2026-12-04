@@ -110,7 +110,8 @@ function keyPrices(t, z) { const K = z.kp || {}, rate = (x, w) => !x || !x[0] ? 
 function techCardFull(t, z) { const a = asym(t, z), fl = techFlags(t, z), fm = v => v == null ? '—' : '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   const trT = z.tr === 'Uptrend' ? 'Uptrend (above a rising 200-day)' : z.tr === 'Downtrend' ? 'Downtrend (below a falling 200-day)' : z.tr === 'Sideways' ? 'Sideways (price and the 200-day disagree)' : 'Too new (under 200 days of history)';
   const lv = (k, cls, nm, l, tip) => `<div class="${cls}" title="${esc(tip)}"><span>${nm}</span><b>${l ? (l[2] ? '≈' : '') + usd(l[0]) : '—'}</b> ${l ? `<small class="${l[1] < 0 ? 'dn' : 'up'}">${pct(l[1], 1)}</small>` : ''}${l && l[3] != null && k !== 'y5' ? `<em>Strength ${l[3]}${l[2] ? ' · Best Guess' : ''}</em>` : k === 'y5' && l ? `<em>Tested ${l[3]} Time${l[3] === 1 ? '' : 's'}${z.y5y < 4.5 ? ' · Under 5 Years Of History' : ''}</em>` : ''}</div>`;
-  const rr = z.sup && z.res && z.sup[1] < 0 ? z.res[1] / Math.abs(z.sup[1]) : null;
+  /* downside = nearest support, or strong support when the nearest is closer than one typical move (tol), so a level right under the price doesn't give a silly 60-to-1 */
+  const dnL = z.sup && z.sup[1] < 0 && Math.abs(z.sup[1]) >= (z.tol || 3) ? z.sup : (z.vsup && z.vsup[1] < 0 ? z.vsup : z.sup), rr = dnL && z.res && dnL[1] < 0 ? z.res[1] / Math.abs(dnL[1]) : null;
   const BC = { Bullish: '#047857', Bearish: '#B91C1C', Watch: '#B07A00' };
   const alerts = z.als.length ? z.als.map(x => { const c = BC[x.b] || '#475569', h = x.h; let hist = '';
       if (!z.bn) hist = 'Not enough price history to test.'; else if (!h || h.n < 3) hist = h && h.n ? `Only ${h.n} past case${h.n > 1 ? 's' : ''} in 5 years, too few to judge.` : 'No past cases in 5 years.';
@@ -126,7 +127,7 @@ function techCardFull(t, z) { const a = asym(t, z), fl = techFlags(t, z), fm = v
     ${fl.length ? `<div class="t36-warn">${fl.map(x => `<div>⚠ ${esc(x)}</div>`).join('')}</div>` : ''}
     <div class="t36-lv">${lv('sup', 'sup', 'Nearest Support', z.sup, 'The closest price below today where the stock turned up before')}${lv('vsup', 'sup', 'Strong Support', z.vsup, 'The closest support with strength 6+ within 50%, else the strongest level below the nearest one')}${lv('fort', 'sup', 'Fortress Support', z.fort, 'The backup floor under Strong support: the strongest level further down')}${lv('y5', 'sup', '5-Year Support', z.y5, 'The floor of the whole 5-year chart')}${lv('res', 'res', 'Nearest Resistance', z.res, 'The closest price above today where the stock turned down before')}</div>
     <p style="margin:0 0 6px"><b>Asymmetric Bet:</b> ${asymCell(a)} ${a ? esc(a.txt) + '.' : 'Needs an analyst target.'}</p>
-    <p style="margin:0 0 12px"><b>Reward / Risk To The Nearest Levels:</b> ${rr == null ? (z.res ? '—' : 'no resistance above (at or near its highs).') : `${rr.toFixed(1)} to 1 (${pct(z.res[1])} up to resistance vs ${pct(z.sup[1])} down to support)${rr >= 2 ? ', favourable.' : rr < 1 ? ', unfavourable: more room down than up.' : '.'}`}</p>
+    <p style="margin:0 0 12px"><b>Reward / Risk To The Nearest Levels:</b> ${rr == null ? (z.res ? '—' : 'no resistance above (at or near its highs).') : `${rr.toFixed(1)} to 1 (${pct(z.res[1])} up to resistance vs ${pct(dnL[1])} down to ${dnL === z.sup ? 'nearest' : 'strong'} support${dnL !== z.sup ? ', since the nearest sits within one typical day\'s move' : ''})${rr >= 2 ? ', favourable.' : rr < 1 ? ', unfavourable: more room down than up.' : '.'}`}</p>
     ${keyPrices(t, z)}
     <h4 class="t36-h4">Active Alerts</h4><div class="t36-al">${alerts}</div>
     <h4 class="t36-h4">The Last 12 Months</h4>${techChartSVG(z)}
