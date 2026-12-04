@@ -64,7 +64,7 @@ function host(el, draw, opt) {
   size(); new ResizeObserver(size).observe(cv);
   cv.addEventListener('pointermove', e => { const r = cv.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; mouse.on = 1; }); cv.addEventListener('pointerleave', () => { mouse.on = 0; mouse.x = mouse.y = -1e4; const tp = $('.bx-tip', el); if (tp) tp.style.display = 'none'; });
   new IntersectionObserver(es => { vis = es[0].isIntersecting; }).observe(el);
-  const tip = (txt, x, y) => { const tp = $('.bx-tip', el); if (!tp) return; if (!txt) { tp.style.display = 'none'; return; } tp.innerHTML = txt; tp.style.display = 'block'; tp.style.left = x + 'px'; tp.style.top = y + 'px'; };
+  const tip = (txt, x, y) => { const tp = $('.bx-tip', el); if (!tp) return; if (!txt) { tp.style.display = 'none'; return; } tp.innerHTML = txt; tp.style.display = 'block'; const bw = el.clientWidth, tw = tp.offsetWidth; tp.style.left = Math.max(4, Math.min(x + tw + 8 > bw ? x - tw - 16 : x, bw - tw - 4)) + 'px'; tp.style.top = y + 'px'; };
   const loop = now => { if (!el.isConnected) return; if (vis && W) { draw(g, W, H, (now - t0) / 1000, mouse, tip); } if (!RM) requestAnimationFrame(loop); };
   requestAnimationFrame(loop); if (RM) setTimeout(() => draw(g, W, H, 4, mouse, tip), 60);
 }
