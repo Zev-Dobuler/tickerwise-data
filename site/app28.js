@@ -178,7 +178,7 @@ const css = `
 #s2 .s2-cols span.l{font:700 12px 'Inter',sans-serif;color:#64748B}
 #s2 .s2-cols button[data-grp]{border:1px solid #CBD5E1;background:#fff;border-radius:8px;padding:4px 9px;font:600 12px 'Inter',sans-serif;cursor:pointer;color:#94A3B8;text-decoration:line-through}
 #s2 .s2-cols button[data-grp].on{color:#0F172A;text-decoration:none;border-color:#94A3B8;background:#F8FAFC}
-#s2 .s2-wrap{overflow:auto;max-height:min(78vh,700px);border:1px solid #E2E8F0;border-radius:14px;background:#fff}
+#s2 .s2-wrap{overflow:auto;max-height:min(62vh,560px);border:1px solid #E2E8F0;border-radius:14px;background:#fff}
 #s2 table{border-collapse:separate;border-spacing:0;font-size:13px;min-width:100%}
 #s2 th,#s2 td{padding:8px 10px;border-bottom:1px solid #F1F5F9;white-space:nowrap;text-align:right}
 #s2 th,#s2 td{text-align:center;vertical-align:middle}#s2 thead tr:not(.gr) th{white-space:normal;line-height:1.2;min-width:58px;max-width:92px;vertical-align:bottom}
