@@ -284,3 +284,8 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   let t = null; const ap = document.getElementById('app'); if (ap) new MutationObserver(() => { clearTimeout(t); t = setTimeout(enhance, 120); }).observe(ap, { childList: true, subtree: true });
   setTimeout(enhance, 800);
 })();
+;
+/* Bar lists (Sector Participation, Fear & Greed components): every label on one line, equal row heights, ~15% more space between rows (Zev, Dec 4, 2026). */
+(function () { if (document.getElementById('tw-bar2-css')) return; const c = document.createElement('style'); c.id = 'tw-bar2-css';
+  c.textContent = '.bar2{grid-template-columns:max-content minmax(0,1fr) 64px!important;column-gap:18px;margin-bottom:11px!important;min-height:22px;align-items:center}.bar2>span{white-space:nowrap;min-width:170px}@media(max-width:560px){.bar2{grid-template-columns:120px minmax(0,1fr) 56px!important;column-gap:10px}.bar2>span{min-width:0;overflow:hidden;text-overflow:ellipsis;font-size:13px}}';
+  document.head.appendChild(c); })();
