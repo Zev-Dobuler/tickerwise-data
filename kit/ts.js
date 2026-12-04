@@ -28,6 +28,11 @@ for (const [t, a] of Object.entries(PX.T)) {
   const held = L => { if (!L) return null; let n = 0, h = 0, last = -99; for (let i = 1; i < KC.length - 20; i++) { const c = KC[i], p = KC[i - 1];
       if (c <= L * (1 + KT / 100) && c >= L * (1 - KT / 100) && p > L * (1 + KT / 100) && i - last >= 10) { last = i; n++; let ok = true; for (let k = i + 1; k <= i + 20; k++) if (KC[k] < L * (1 - KT / 100)) { ok = false; break; } if (ok) h++; } } return [n, h]; };
   const brk = L => { if (!L) return null; let n = 0, w = 0, last = -99; for (let i = 1; i < KC.length - 20; i++) if (KC[i - 1] < L && KC[i] > L * (1 + KT / 200) && i - last >= 10) { last = i; n++; if (KC[i + 20] > KC[i]) w++; } return [n, w]; };
+  /* New Highs & Lows page (Zev, Dec 4, 2026): the latest new 52-week CLOSING high and low within the last 30 sessions: [date, close, sessions ago, how many new highs/lows in those 30 sessions] */
+  const hl = (() => { const n = KC.length, D = s.D, o = { h: null, l: null }; let nh = 0, nl = 0;
+    for (let i = Math.max(253, n - 30); i < n; i++) { let mx = -Infinity, mn = Infinity; for (let k = i - 252; k < i; k++) { if (KC[k] > mx) mx = KC[k]; if (KC[k] < mn) mn = KC[k]; }
+      if (KC[i] > mx) { nh++; o.h = [D[i], r2(KC[i]), n - 1 - i]; } if (KC[i] < mn) { nl++; o.l = [D[i], r2(KC[i]), n - 1 - i]; } }
+    if (o.h) o.h.push(nh); if (o.l) o.l.push(nl); return o.h || o.l ? o : null; })();
   const kp = { res: s.res ? brk(s.res.level) : null, sup: s.sup ? held(s.sup.level) : null, vsup: s.vsup ? held(s.vsup.level) : null, fort: s.fort ? held(s.fort.level) : null };
   /* per-stock detail for the Technicals tab chart and tables (tsd/<T>.json, loaded only when that tab opens) */
   { const N = Math.min(252, s.C.length), o = s.C.length - N, rr = a2 => a2.slice(o).map(v => v == null ? null : r2(v));
@@ -38,7 +43,7 @@ for (const [t, a] of Object.entries(PX.T)) {
     fs.writeFileSync(path.join(REPO, 'tsd', t + '.json'), JSON.stringify({ t, date: s.date, p: r2(s.price), m50: r2(s.ma50), m200: r2(s.ma200), rsi: r1(s.rsi), sc: s.score, lb: s.scoreLabel, tr: s.trend, tol: r1(s.tol), bu: s.baseUp == null ? null : r2(s.baseUp), bn: s.baseN || 0,
       D: s.D.slice(o), C: rr(s.C), M50: rr(s.M50), M200: rr(s.M200), RSI: s.RSI.slice(o).map(v => v == null ? null : Math.round(v * 10) / 10), lvs, als, dv, kp,
       sup: lv(s.sup), vsup: lv(s.vsup), fort: lv(s.fort), y5: s.y5 ? [r2(s.y5.level), r1(s.y5.dist), 0, s.y5.turns] : null, y5y: s.y5years, res: lv(s.res) })); }
-  out.T[t] = { p: r2(s.price), sc: s.score, lb: s.scoreLabel, tr: s.trend, rsi: r1(s.rsi), m50: r2(s.ma50), m200: r2(s.ma200), sup: lv(s.sup), vsup: lv(s.vsup), fort: lv(s.fort), y5: s.y5 ? [r2(s.y5.level), r1(s.y5.dist), 0, s.y5.turns] : null, y5y: s.y5years, res: lv(s.res), al, kp };
+  out.T[t] = { p: r2(s.price), sc: s.score, lb: s.scoreLabel, tr: s.trend, rsi: r1(s.rsi), m50: r2(s.ma50), m200: r2(s.ma200), sup: lv(s.sup), vsup: lv(s.vsup), fort: lv(s.fort), y5: s.y5 ? [r2(s.y5.level), r1(s.y5.dist), 0, s.y5.turns] : null, y5y: s.y5years, res: lv(s.res), al, kp, hl };
 }
 fs.writeFileSync(path.join(REPO, 'ts.json'), JSON.stringify(out));
 console.log('ts.json:', Object.keys(out.T).length, 'stocks, as of', out.asof); console.log(JSON.stringify(types));
