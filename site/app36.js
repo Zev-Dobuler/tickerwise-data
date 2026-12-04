@@ -20,7 +20,9 @@ const fmtD = s => { if (!s) return '—'; const d = new Date(String(s).slice(0, 
 const card = (t, s, inner, id) => `<div class="card"${id ? ` id="${id}"` : ''}><div class="card-h"><h3>${t}</h3>${s ? `<span>${s}</span>` : ''}</div>${inner}</div>`;
 const head = (t, sub) => `<section class="page-h"><div class="wrap"><h1>${t}</h1><p>${sub}</p></div></section>`;
 const wrapS = h => `<section class="sec" style="padding-top:22px"><div class="wrap" style="display:flex;flex-direction:column;gap:18px">${h}</div></section>`;
-const tk = t => `<a href="#/stock/${encodeURIComponent(t)}" class="t36-tk"><b>${esc(t)}</b><small>${esc(((BY[t] || {}).n || '').slice(0, 28))}</small></a>`;
+/* company name cut to its first 3 words, without the legal suffix (Zev, Dec 4, 2026: keeps the Stock column narrow) */
+const shortN = n => String(n || '').replace(/,?\s+(Inc\.?|Corporation|Corp\.?|Holdings?|Ltd\.?|plc|N\.V\.|S\.A\.|Co\.?|Company|Group)$/i, '').split(/\s+/).slice(0, 3).join(' ').replace(/,$/, '');
+const tk = t => `<a href="#/stock/${encodeURIComponent(t)}" class="t36-tk" title="${esc((BY[t] || {}).n || '')}"><b>${esc(t)}</b><small>${esc(shortN((BY[t] || {}).n))}</small></a>`;
 const SC = { 'Strongly bullish': ['#047857', '#fff'], Bullish: ['#D1FAE5', '#065F46'], Neutral: ['#E2E8F0', '#334155'], Bearish: ['#FCE7EB', '#9F1239'], 'Strongly bearish': ['#B91C1C', '#fff'] };
 const chip = (sc, lb) => { const c = SC[lb] || SC.Neutral; return `<span class="t36-chip" style="background:${c[0]};color:${c[1]}" title="${esc(lb || '')}">${sc > 0 ? '+' : ''}${sc}</span>`; };
 const biasB = b => `<span class="t36-b ${b === 'Bullish' ? 'up' : b === 'Bearish' ? 'dn' : ''}">${b === 'Bullish' ? '▲' : b === 'Bearish' ? '▼' : '•'} ${esc(b)}</span>`;
@@ -40,7 +42,7 @@ const asymCell = a => !a ? '—' : `<span class="t36-asym ${a.r >= 3 ? 'g2' : a.
 const css = document.createElement('style'); css.textContent = `
 .t36-chip{display:inline-flex;align-items:center;justify-content:center;min-width:44px;padding:3px 10px;border-radius:999px;font:800 13px Inter,sans-serif}
 .t36-b{font:700 12px Inter,sans-serif;white-space:nowrap}.t36-b.up{color:#047857}.t36-b.dn{color:#B91C1C}
-.t36-tk{display:flex;flex-direction:column;text-decoration:none;color:inherit;min-width:0}.t36-tk b{color:#2F6BFF}.t36-tk small{font-size:11.5px;color:#64748B;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:190px}
+.t36-tk{display:flex;flex-direction:column;text-decoration:none;color:inherit;min-width:0}.t36-tk b{color:#2F6BFF}.t36-tk small{font-size:11.5px;color:#64748B;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:150px}
 .t36-lv{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:12px 0}.t36-lv>div{border:1.5px solid var(--line,#E2E8F0);border-radius:12px;padding:10px 12px;background:#fff;min-width:0}
 .t36-lv span{display:block;font:700 11.5px Inter,sans-serif;color:#64748B;margin-bottom:4px}.t36-lv b{font:800 18px Inter,sans-serif}.t36-lv small{font-size:12px}.t36-lv em{display:block;font-style:normal;font-size:11.5px;color:#94A3B8;margin-top:2px}
 .t36-lv .sup b{color:#047857}.t36-lv .res b{color:#B91C1C}
