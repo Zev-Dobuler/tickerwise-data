@@ -17,6 +17,9 @@
        risks. Every fact must come from a source you read or from the site's data; never invent numbers or dates. Never mention Zev's portfolio. Add sotd.json to the
        commit (git add sotd.json). If nothing qualifies or research fails, keep the previous sotd.json (the page then falls back to its own daily pick) and say so in the
        hand-over.
+   (0d) BEST DAYS & MONTHS (added Dec 4, 2026): on a finance.yahoo.com (or query1.finance.yahoo.com) tab run pullDOW() (block below) and save window.__OUT to
+       /home/claude/tw2/data/dow_raw.json; run.sh appends the new closes to the repo's dow.json (kit/dow.py) and commits it. It drops today's bar when the US market
+       is still open. Without it the #/best-days page keeps its last closes.
    (0b) ETF NET ASSETS (added Dec 4, 2026): right after pullETF, open a stockanalysis.com tab, set window.EL = every unique ETF ticker in the ETF output, run pullAUM()
        (block below), and put window.__OUT into nx_new.json as AUM. The stock pages show only ETFs with $1B+ in net assets, with a Net Assets column, so without AUM the
        section stays as it was.
@@ -109,3 +112,10 @@ window.pullCALL = async () => { const o = {}; window.__done = 0; const cut = Dat
       const L = (r.news || []).filter(n => (n.relatedTickers || []).includes(t) && /earnings call|call transcript|call highlights/i.test(n.title) && n.providerPublishTime > cut).sort((a, b) => (/highlights/i.test(b.title) - /highlights/i.test(a.title)) || b.providerPublishTime - a.providerPublishTime).slice(0, 2)
         .map(n => { const R = (n.thumbnail && n.thumbnail.resolutions) || [], o2 = R.find(x => x.tag === 'original'); return [n.title, n.publisher, n.link.replace('https://finance.yahoo.com/', ''), n.providerPublishTime, o2 ? o2.url.replace('https://media.zenfs.com/en/', '~') : '']; });
       if (L.length) o[t] = L; } catch (e) {} window.__done++; await sl(300); } window.__OUT = JSON.stringify(o); };
+
+/* --- DOW: query1.finance.yahoo.com — last month of daily closes and opens for the 4 indexes -> {SPX|NDX|DJI|RUT: [[day, close, open]]} --- */
+async function pullDOW() { const IX = { SPX: '^GSPC', NDX: '^IXIC', DJI: '^DJI', RUT: '^RUT' }, O = {};
+  const ny = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/New_York' })), today = Math.floor(Date.UTC(ny.getFullYear(), ny.getMonth(), ny.getDate()) / 864e5), open = ny.getHours() * 60 + ny.getMinutes() < 16 * 60 + 10;
+  for (const [k, t] of Object.entries(IX)) { try { const j = await fetch('https://query1.finance.yahoo.com/v8/finance/chart/' + encodeURIComponent(t) + '?range=1mo&interval=1d').then(r => r.json()), r = j.chart.result[0], q = r.indicators.quote[0], tz = r.meta.gmtoffset || 0;
+      O[k] = r.timestamp.map((x, i) => [Math.floor((x + tz) / 86400), q.close[i], q.open[i]]).filter(a => a[1] != null && !(open && a[0] >= today)); } catch (e) { } }
+  window.__OUT = JSON.stringify(O); window.__done = 1; return Object.fromEntries(Object.entries(O).map(([k, v]) => [k, v.length])); }
