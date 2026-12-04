@@ -17,7 +17,7 @@ def chg(sym, src=None):
     return [v.get('n'), [r2(c.get(k), 1) for k in ['d', 'w', 'm', 'q', 'ytd', 'y']]]
 GROUPS = [
     ['United States', ['^GSPC', '^IXIC', '^DJI', '^RUT', 'RSP']],
-    ['Futures', ['ES=F', 'NQ=F', 'YM=F', 'RTY=F']],
+    # Futures table removed (Zev, Dec 4, 2026): with nightly data it only repeats the index rows.
     ['Europe', ['^STOXX50E', '^GDAXI', '^FTSE', '^FCHI']],
     ['Asia & Middle East', ['^N225', '^HSI', '000001.SS', '^KS11', '^TWII', '^BSESN', '^TA125.TA']],
     ['Emerging Markets & China', ['EEM', 'FXI', 'KWEB', 'EWT']],
