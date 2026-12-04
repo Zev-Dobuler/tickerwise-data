@@ -263,7 +263,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
    tap a column heading to rank the rows by that period (tap again to flip; the Index / Sector heading restores the original order). */
 (function () {
   if (window.TWIXS) return; window.TWIXS = 1;
-  const css = document.createElement('style'); css.textContent = '.ixs-w td.ixs-b{box-shadow:inset 0 0 0 1.5px #D4A017;border-radius:8px}.ixs-w td .ixs-t{display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:linear-gradient(135deg,#F5D061,#D4A017);color:#fff;font-size:10px;margin-right:6px;vertical-align:1px;box-shadow:0 1px 3px rgba(180,130,0,.35)}.ixs-w thead th{cursor:pointer;user-select:none;white-space:nowrap}.ixs-w thead th:hover{color:#2F6BFF}.ixs-w thead th .ixs-a{margin-left:4px;font-size:10px;color:#2F6BFF}.ixs-n{font-size:12px;color:#64748B;margin:8px 2px 0}'; document.head.appendChild(css);
+  const css = document.createElement('style'); css.textContent = '.ixs-w td .ixs-t{display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:linear-gradient(135deg,#F5D061,#D4A017);color:#fff;font-size:10px;margin-right:6px;vertical-align:1px;box-shadow:0 1px 3px rgba(180,130,0,.35)}.ixs-w td .ixs-t.lo{background:linear-gradient(135deg,#F87171,#B91C1C);box-shadow:0 1px 3px rgba(185,28,28,.35);font-size:9px}.ixs-w thead th{cursor:pointer;user-select:none;white-space:nowrap}.ixs-w thead th:hover{color:#2F6BFF}.ixs-w thead th .ixs-a{margin-left:4px;font-size:10px;color:#2F6BFF}.ixs-n{font-size:12px;color:#64748B;margin:8px 2px 0}'; document.head.appendChild(css);
   const val = td => { const t = (td.textContent || '').replace(/[★▲▼,%+\s]/g, '').replace('−', '-'); const v = parseFloat(t); return isFinite(v) ? v : null; };
   function enhance() {
     const card = [...document.querySelectorAll('#app .card')].find(c => { const h = c.querySelector('.card-h h3'); return h && h.textContent.trim() === 'Indexes & Sectors'; }); if (!card) return;
@@ -272,13 +272,13 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
     const ths = [...tb.tHead.rows[0].cells], nc = ths.length;
     for (let c = 1; c < nc; c++) { const cells = rows.map(r => r.cells[c]).filter(Boolean), vs = cells.map(val), ok = vs.filter(v => v != null); if (ok.length < 2) continue;
       const mx = Math.max(...ok), mn = Math.min(...ok);
-      cells.forEach((td, i) => { if (vs[i] === mx) { td.classList.add('ixs-b'); td.title = 'Best ' + ths[c].textContent.trim(); td.querySelector('b')?.insertAdjacentHTML('afterbegin', '<span class="ixs-t">★</span>'); } }); }
+      cells.forEach((td, i) => { if (vs[i] === mx) { td.classList.add('ixs-b'); td.title = 'Best ' + ths[c].textContent.trim(); td.querySelector('b')?.insertAdjacentHTML('afterbegin', '<span class="ixs-t">★</span>'); } else if (vs[i] === mn) { td.classList.add('ixs-l'); td.title = 'Worst ' + ths[c].textContent.trim(); td.querySelector('b')?.insertAdjacentHTML('afterbegin', '<span class="ixs-t lo">▼</span>'); } }); }
     let cur = -1, dir = -1;
     ths.forEach((th, c) => { th.title = c ? 'Rank by ' + th.textContent.trim() : 'Original order'; th.onclick = () => {
       if (c === 0) { cur = -1; rows.slice().sort((a, b) => a.dataset.o - b.dataset.o).forEach(r => body.appendChild(r)); }
       else { dir = cur === c ? -dir : -1; cur = c; rows.slice().sort((a, b) => { const x = val(a.cells[c]), y = val(b.cells[c]); if (x == null && y == null) return a.dataset.o - b.dataset.o; if (x == null) return 1; if (y == null) return -1; return dir < 0 ? y - x : x - y; }).forEach(r => body.appendChild(r)); }
       ths.forEach((h, k) => { const a = h.querySelector('.ixs-a'); if (a) a.remove(); if (k === cur && k) h.insertAdjacentHTML('beforeend', `<span class="ixs-a">${dir < 0 ? '▼' : '▲'}</span>`); }); }; });
-    if (!card.querySelector('.ixs-n')) card.insertAdjacentHTML('beforeend', '<p class="ixs-n"><span style="color:#D4A017">★</span> best in each period · tap a column heading to rank by it</p>');
+    if (!card.querySelector('.ixs-n')) card.insertAdjacentHTML('beforeend', '<p class="ixs-n"><span style="color:#D4A017">★</span> best and <span style="color:#B91C1C">▼</span> worst in each period · tap a column heading to rank by it</p>');
   }
   let t = null; const ap = document.getElementById('app'); if (ap) new MutationObserver(() => { clearTimeout(t); t = setTimeout(enhance, 120); }).observe(ap, { childList: true, subtree: true });
   setTimeout(enhance, 800);
