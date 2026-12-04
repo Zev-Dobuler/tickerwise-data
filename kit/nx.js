@@ -17,6 +17,15 @@
        risks. Every fact must come from a source you read or from the site's data; never invent numbers or dates. Never mention Zev's portfolio. Add sotd.json to the
        commit (git add sotd.json). If nothing qualifies or research fails, keep the previous sotd.json (the page then falls back to its own daily pick) and say so in the
        hand-over.
+   (0b) ETF NET ASSETS (added Dec 4, 2026): right after pullETF, open a stockanalysis.com tab, set window.EL = every unique ETF ticker in the ETF output, run pullAUM()
+       (block below), and put window.__OUT into nx_new.json as AUM. The stock pages show only ETFs with $1B+ in net assets, with a Net Assets column, so without AUM the
+       section stays as it was.
+   (0c) SHARE SALES (added Dec 4, 2026, Zev approved a Share Sales page): update /home/claude/tickerwise-data/shares.json = {asof, note, E: [[date YYYY-MM-DD, ticker, type,
+       amount in $, shares or null, price or null, details in our own words (1–2 sentences: what was sold, terms, use of money), source headline, source URL, 1 = dilutive
+       (stock offering, convertible, ATM program, PIPE, warrants, stock-paid deal) / 0 = debt raise / -1 = buyback]]}. Each run: WebSearch the last 2 days for public
+       offerings, ATM programs, convertible notes, PIPEs, stock-paid acquisitions, big debt raises and new buyback authorizations by any stock on the site (pub.json R
+       tickers; skip ETFs), read the company release or SEC filing, and add new events (no duplicates); drop events older than 6 months; set asof to today. Never invent
+       amounts or dates; skip anything you cannot confirm from the source. git add shares.json (run.sh does).
    (2) LATEST NEWS: write /home/claude/tw2/data/top_raw.json = {"read": "<NY trading date>", "A": [[headline, source name, source URL, unix time of the source's publication], ...]}
        with the 15 to 20 most market-moving US stories of the last 24 hours (markets, Fed and rates, economic data, big company news, earnings, deals),
        newest first, from this run's own research plus a few web searches. LEGAL RULES (Zev, Nov 22, 2026: only content we are allowed to use):
@@ -27,7 +36,7 @@
    (3) S&P 500 FORWARD P/E: from the newest FactSet Earnings Insight (the macro step already reads it) write /home/claude/tw2/data/spe_raw.json =
        {"v": forward 12-month P/E, "d": "<report date YYYY-MM-DD>", "a5": 5-year average, "a10": 10-year average, "src": "FactSet Earnings Insight, <Mon D, YYYY>"}.
        Use FactSet's exact published numbers; if the report can't be read, skip the file (the site keeps last week's numbers).
-   Cadence: SEA (Yahoo) weekly; SI (Dataroma) and SEG (stockanalysis) weekly on Mondays; CG (Quiver), ETF (etfdb) and TH (MarketBeat) nightly. NEWS and CALL (Yahoo Finance) nightly. */
+   Cadence: SEA (Yahoo) weekly; SI (Dataroma) and SEG (stockanalysis) weekly on Mondays; CG (Quiver), ETF (etfdb) and TH (MarketBeat) nightly; AUM (stockanalysis ETF pages, right after ETF) nightly. NEWS and CALL (Yahoo Finance) nightly. */
 
 const sl = ms => new Promise(r => setTimeout(r, ms));
 const rows = (d, sel) => [...d.querySelectorAll(sel || 'table tr')].map(r => [...r.cells].map(c => c.textContent.replace(/\s+/g, ' ').trim()));
@@ -61,12 +70,17 @@ window.pullCG = async () => { const o = {}; window.__done = 0; const cut = new D
         return [/^Purch/i.test(a[1] || '') ? 'P' : /^Sale/i.test(a[1] || '') ? 'S' : 'O', (a[2] || '').replace(/\$/g, ''), p[1] || r[2], (p[2] || '')[0] || '', p[3] || '', dd(r[4]) || dd(r[3])]; }).filter(r => r[5] && new Date(r[5]) >= cut);
       o[t] = [R.filter(r => r[0] === 'P').length, R.filter(r => r[0] === 'S').length, R.slice(0, 8)]; } window.__done++; await sl(2500); } window.__OUT = JSON.stringify(o); };
 
-/* --- ETF: etfdb.com — ETFs holding the stock -> [number of ETFs, top 6 [ticker, name, expense ratio %, weight %]]. --- */
+/* --- ETF: etfdb.com — ETFs holding the stock -> [number of ETFs, top 25 by weight [ticker, name, expense ratio %, weight %]] (25 since Dec 4, 2026: the site shows only ETFs with $1B+ in net assets, see pullAUM). --- */
 window.pullETF = async () => { const o = {}; window.__done = 0;
   for (const t of TK) { const d = await getDoc('/stock/' + t.replace('-', '.') + '/'); if (d) { const n = (d.body.textContent.match(/(\d[\d,]*) ETFs with exposure/) || [])[1];
-      const R = rows(d).slice(1).filter(c => c.length === 5).slice(0, 6).map(r => [r[0], r[1].replace(/ ETF$/, '').slice(0, 36), r[3].replace('%', ''), r[4].replace('%', '')]); if (R.length) o[t] = [n ? +n.replace(/,/g, '') : null, R]; }
+      const R = rows(d).slice(1).filter(c => c.length === 5).slice(0, 25).map(r => [r[0], r[1].replace(/ ETF$/, '').slice(0, 36), r[3].replace('%', ''), r[4].replace('%', '')]); if (R.length) o[t] = [n ? +n.replace(/,/g, '') : null, R]; }
     window.__done++; await sl(500); } window.__OUT = JSON.stringify(o); };
 
+/* --- AUM (added Dec 4, 2026, Zev: "only ETFs that have $1 billion or more in net assets", with a Net Assets column): on a stockanalysis.com tab, after pullETF,
+   set window.EL = [every unique ETF ticker in the ETF output] and run pullAUM(); output {ETF ticker: net assets in dollars}. Collect it as nx_new.json AUM. --- */
+window.pullAUM = async () => { const o = {}, mult = { T: 1e12, B: 1e9, M: 1e6, K: 1e3 }; window.__done = 0; window.TK = EL;
+  for (const s of EL) { try { const h = await (await fetch('/etf/' + s.toLowerCase() + '/')).text(), m = h.match(/Assets<\/[^>]+>\s*<[^>]+>\$?([\d.,]+)([TBMK])?</); if (m) o[s] = Math.round(parseFloat(m[1].replace(/,/g, '')) * (mult[m[2]] || 1)); } catch (e) {} window.__done++; }
+  window.__OUT = JSON.stringify(o); };
 /* --- TH: marketbeat.com — analyst target history. window.MX = {ticker: 'NASDAQ'|'NYSE'|'NYSEAMERICAN'} for stocks (from SEA exchange codes NMS/NGM/NCM -> NASDAQ, NYQ -> NYSE, ASE -> NYSEAMERICAN; skip ETFs).
    For each of the last 12 month-ends and today: average of each firm's latest target dated within the prior 365 days -> [[date, avg, firms]]. kit/nx.py keeps points with 3+ firms. --- */
 window.pullTH = async () => { const o = {}; window.__done = 0; const now = new Date(), ends = [];
