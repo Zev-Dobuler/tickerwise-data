@@ -266,7 +266,8 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   const css = document.createElement('style'); css.textContent = '.ixs-w td .ixs-t{display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:linear-gradient(135deg,#F5D061,#D4A017);color:#fff;font-size:10px;margin-right:6px;vertical-align:1px;box-shadow:0 1px 3px rgba(180,130,0,.35)}.ixs-w td .ixs-t.lo{background:linear-gradient(135deg,#F87171,#B91C1C);box-shadow:0 1px 3px rgba(185,28,28,.35);font-size:9px}.ixs-w thead th{cursor:pointer;user-select:none;white-space:nowrap}.ixs-w thead th:hover{color:#2F6BFF}.ixs-w thead th .ixs-a{margin-left:4px;font-size:10px;color:#2F6BFF}.ixs-n{font-size:12px;color:#64748B;margin:8px 2px 0}'; document.head.appendChild(css);
   const val = td => { const t = (td.textContent || '').replace(/[★▲▼,%+\s]/g, '').replace('−', '-'); const v = parseFloat(t); return isFinite(v) ? v : null; };
   function enhance() {
-    const card = [...document.querySelectorAll('#app .card')].find(c => { const h = c.querySelector('.card-h h3'); return h && h.textContent.trim() === 'Indexes & Sectors'; }); if (!card) return;
+    [...document.querySelectorAll('#app .card')].filter(c => { const h = c.querySelector('.card-h h3'); return h && /^(Indexes & Sectors|Sector & Style Returns)$/.test(h.textContent.trim()); }).forEach(one); }
+  function one(card) {
     const tb = card.querySelector('table'); if (!tb || tb.dataset.ixs) return; tb.dataset.ixs = '1'; tb.classList.add('ixs-w');
     const body = tb.tBodies[0], rows = [...body.rows]; rows.forEach((r, i) => r.dataset.o = i);
     const ths = [...tb.tHead.rows[0].cells], nc = ths.length;
