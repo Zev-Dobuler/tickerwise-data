@@ -322,7 +322,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
 
 /* Screener table (Zev, Dec 4, 2026): exactly 10 stocks visible before the table's own scroller. */
 (() => {
-  const fit = () => { document.querySelectorAll('.s2-wrap').forEach(w => { const t = w.querySelector('table'); if (!t) return; const th = t.tHead ? t.tHead.getBoundingClientRect().height : 0, rows = [...(t.tBodies[0] || t).rows].filter(r => r.offsetParent && !(t.tHead && t.tHead.contains(r))).slice(0, 10); if (!rows.length) return; const h = Math.ceil(th + rows.reduce((a, r) => a + r.getBoundingClientRect().height, 0) + (w.offsetHeight - w.clientHeight) + 2); if (w.style.maxHeight !== h + 'px') w.style.maxHeight = h + 'px'; }); };
+  const fit = () => { document.querySelectorAll('.s2-wrap').forEach(w => { const t = w.querySelector('table'); if (!t) return; const th = t.tHead ? t.tHead.getBoundingClientRect().height : 0, rows = [...(t.tBodies[0] || t).rows].filter(r => r.offsetParent && !(t.tHead && t.tHead.contains(r))).slice(0, 8); /* 8 rows: 20% shorter than 10 (Zev, Dec 4, 2026) */ if (!rows.length) return; const h = Math.ceil(th + rows.reduce((a, r) => a + r.getBoundingClientRect().height, 0) + (w.offsetHeight - w.clientHeight) + 2); if (w.style.maxHeight !== h + 'px') w.style.maxHeight = h + 'px'; }); };
   let t = null; const go = () => { if (!t) t = setTimeout(() => { t = null; fit(); }, 120); };
   const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true }); addEventListener('resize', go); go();
 })();
@@ -384,4 +384,54 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
     el.innerHTML = `<span>Funds Added / Trimmed</span><b style="white-space:nowrap"><i class="up" style="font-style:normal">+${add}</i> / <i class="dn" style="font-style:normal">−${trim + out}</i></b><small style="color:#64748B">of ${v[0]} big funds · last quarter${out ? ` · ${out} sold out` : ''}</small>`; el.style.textDecoration = 'none'; el.style.color = 'inherit'; k.appendChild(el); };
   let t = null; const go = () => { if (!t) t = setTimeout(() => { t = null; fix(); }, 150); };
   const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true }); addEventListener('hashchange', go); go();
+})();
+
+/* Column help, site-wide (Zev, Dec 4, 2026): hovering a non-standard column header shows what it means (dotted underline + "?" cursor), and every page that
+   uses one gets a "How These Columns Work" card at the bottom with the same explanations, for phones where hover doesn't exist. */
+(() => {
+  const H = {
+    'Tickerwise Score': 'Our 1–10 rating for every stock. It combines five pillars, each scored 0–100: Momentum (price trend vs the market), Earnings (beat record and estimate changes), Growth (revenue and earnings growth), Profitability (margins and cash flow) and Financial Health (debt, cash, liquidity). Higher is better.',
+    'Zev Score': 'A 0–100 rating from Zev\'s own stock-picking model, kept separate from the Tickerwise Score as a second opinion. Higher is better.',
+    'Zacks Rank': 'Zacks Investment Research\'s 1–5 rank, driven mainly by how analysts\' earnings estimates are changing. 1 = Strong Buy, 3 = Hold, 5 = Strong Sell. Lower is better.',
+    'Smart Score': 'TipRanks\' 1–10 score that blends eight signals: analyst ratings, insider trades, hedge fund moves, news sentiment, blogger opinion, investor holdings, fundamentals and technicals. 8–10 = Outperform.',
+    'Technical Score': 'From the price chart alone, −100 to +100. Every active signal (support or resistance near or broken, 50/200-day averages, golden or death crosses, 52-week highs or lows, RSI divergence) adds or subtracts points: a triggered signal counts double, signals with the main trend count more, against it less, and signals that worked well on this stock before count more. Above +15 = Bullish, +50 = Strongly bullish; below −15 = Bearish.',
+    'Asymmetric Bet': 'How much upside there is for each 1% of downside. Upside = the average analyst target, discounted for company size (big companies move less) and the Smart Score, capped at +150%. Downside = the drop to Fortress support (for $50B+ companies, the average of Strong and Fortress). 3× or more = strong, under 1× = more room down than up.',
+    'Buy-Zone Score': 'One point each for: 30%+ below the 52-week high, below the 200-day average, RSI 30 or lower, analyst upside of 30%+, and a PEG ratio of 1 or less. 3+ = in a buy zone on these measures.',
+    'Nearest Support': 'The closest price below today where the stock turned up at least twice in the last 2 years.',
+    'Strong Support': 'The closest support tested enough times to have strength 6+ (within 50% of the price); ≈ marks a best guess when none qualifies.',
+    'Fortress Support': 'The backup floor under Strong support: the strongest level further down.',
+    'Nearest Resistance': 'The closest price above today where the stock turned down before. A close above it is a breakout.',
+    'RSI (14)': 'Relative Strength Index over 14 days, 0–100. 70+ = overbought (pullbacks more common), 30 or lower = oversold (bounces more common).',
+    'RSI': 'Relative Strength Index over 14 days, 0–100. 70+ = overbought, 30 or lower = oversold.',
+    'Trend': 'Up = above a rising 200-day average. Down = below a falling one. Side = the price and the 200-day disagree.',
+    'Analyst Upside': 'How far the average analyst price target is above today\'s price.',
+    'Analyst Target': 'How far the average analyst price target is above (or below) today\'s price.',
+    'EPS Beats (Last 8)': 'In how many of the last 8 quarterly reports earnings per share beat the analysts\' estimate.',
+    'Revenue Beats (Last 8)': 'In how many of the last 8 quarterly reports revenue beat the analysts\' estimate.',
+    'EPS Estimate, 90-Day Change': 'How much analysts have raised (or cut) their earnings estimate for the coming year over the last 90 days. Rising estimates tend to lift stocks.',
+    'Guidance': 'What the company said about its own outlook at its last report: Raised, Maintained, Lowered or Mixed.',
+    'Off 52-Week High': 'How far the price is below its highest close of the last 52 weeks.',
+    'Vs 200-Day Average': 'How far the price is above or below its 200-day average, the long-term trend line.',
+    'Vs 50-Day Average': 'How far the price is above or below its 50-day average, the medium-term trend line.',
+    'Forward P/E': 'Price divided by the next 12 months of expected earnings per share. Lower = cheaper; compare within the same industry.',
+    'P/E Growth': 'PEG ratio: forward P/E divided by expected earnings growth. Around 1 or lower is often seen as reasonable value for the growth.',
+    'Beta': 'How much the stock tends to move with the market: 1 = like the market, 2 = twice as much, under 1 = calmer.',
+    'Risk': 'Our 1–10 risk level across 12 risks (dilution, debt, valuation, concentration, volatility and more). 1 = low, 10 = high.'
+  };
+  const norm = s => s.replace(/[▲▼↑↓⬍]/g, '').replace(/\s+/g, ' ').trim();
+  const key = s => { const n = norm(s); if (H[n]) return n; const k = Object.keys(H).find(x => x.toLowerCase() === n.toLowerCase()); return k || null; };
+  if (!document.getElementById('colhelp-css')) { const st = document.createElement('style'); st.id = 'colhelp-css'; st.textContent = 'th.ch-has{text-decoration:underline dotted #94A3B8;text-underline-offset:3px;cursor:help}.ch-tip{position:fixed;z-index:9999;max-width:min(340px,calc(100vw - 16px));background:#0B1B3F;color:#E2EAFB;border-radius:10px;padding:10px 12px;font:400 14px/1.5 Inter,sans-serif;box-shadow:0 8px 24px rgba(11,27,63,.25);pointer-events:none;display:none;text-align:left;text-transform:none;letter-spacing:0}.ch-tip b{display:block;color:#fff;font-size:15px;margin-bottom:3px}#ch-gl dl{margin:0;display:grid;gap:10px}#ch-gl dt{font:700 14px Inter,sans-serif;color:#0F172A}#ch-gl dd{margin:2px 0 0;font-size:13.5px;line-height:1.6;color:#475569}'; document.head.appendChild(st); }
+  const tip = document.createElement('div'); tip.className = 'ch-tip'; document.body.appendChild(tip);
+  document.addEventListener('mouseover', e => { const th = e.target.closest && e.target.closest('th.ch-has'); if (!th) return; const k = th.dataset.ch; tip.innerHTML = `<b>${k}</b>${H[k]}`; tip.style.display = 'block'; const r = th.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight; let x = r.left + r.width / 2 - w / 2; x = Math.max(8, Math.min(innerWidth - w - 8, x)); let y = r.bottom + 8; if (y + h > innerHeight - 8) y = Math.max(8, r.top - h - 8); tip.style.left = x + 'px'; tip.style.top = y + 'px'; });
+  document.addEventListener('mouseout', e => { const th = e.target.closest && e.target.closest('th.ch-has'); if (th && !th.contains(e.relatedTarget)) tip.style.display = 'none'; });
+  addEventListener('scroll', () => { tip.style.display = 'none'; }, { passive: true }); addEventListener('hashchange', () => { tip.style.display = 'none'; });
+  const fix = () => { const ap = document.getElementById('app'); if (!ap) return; const used = new Set();
+    ap.querySelectorAll('th').forEach(th => { const k = key(th.textContent); if (!k) return; used.add(k); if (!th.classList.contains('ch-has')) { th.classList.add('ch-has'); th.dataset.ch = k; } });
+    let gl = document.getElementById('ch-gl'); const want = [...used].sort().join('|');
+    if (!used.size) { if (gl) gl.remove(); return; } if (gl && gl.dataset.k === want && ap.contains(gl)) return; if (gl) gl.remove();
+    const host = [...ap.querySelectorAll('.sec .wrap')].pop(); if (!host) return;
+    gl = document.createElement('div'); gl.className = 'card'; gl.id = 'ch-gl'; gl.dataset.k = want; gl.style.marginTop = '18px';
+    gl.innerHTML = `<div class="card-h"><h3>How These Columns Work</h3><span>hover any underlined column header for the same note</span></div><dl>${[...used].map(k => `<div><dt>${k}</dt><dd>${H[k]}</dd></div>`).join('')}</dl>`; host.appendChild(gl); };
+  let t = null; const go = () => { if (!t) t = setTimeout(() => { t = null; fix(); }, 300); };
+  const ap = document.getElementById('app'); if (ap) new MutationObserver(ms => { if (ms.every(m => m.target.id === 'ch-gl' || (m.target.closest && m.target.closest('#ch-gl')))) return; go(); }).observe(ap, { childList: true, subtree: true }); go();
 })();
