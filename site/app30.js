@@ -323,7 +323,11 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
 
 /* Screener table (Zev, Dec 4, 2026): exactly 10 stocks visible before the table's own scroller. */
 (() => {
-  const fit = () => { document.querySelectorAll('.s2-wrap').forEach(w => { const t = w.querySelector('table'); if (!t) return; const th = t.tHead ? t.tHead.getBoundingClientRect().height : 0, rows = [...(t.tBodies[0] || t).rows].filter(r => r.offsetParent && !(t.tHead && t.tHead.contains(r))).slice(0, 8); /* 8 rows: 20% shorter than 10 (Zev, Dec 4, 2026) */ if (!rows.length) return; const h = Math.ceil(th + rows.reduce((a, r) => a + r.getBoundingClientRect().height, 0) + (w.offsetHeight - w.clientHeight) + 2); if (w.style.maxHeight !== h + 'px') w.style.maxHeight = h + 'px'; }); };
+  const fit = () => { document.querySelectorAll('.s2-wrap').forEach(w => { const t = w.querySelector('table'); if (!t) return; const th = t.tHead ? t.tHead.getBoundingClientRect().height : 0, rows = [...(t.tBodies[0] || t).rows].filter(r => r.offsetParent && !(t.tHead && t.tHead.contains(r))).slice(0, 8); /* 8 rows: 20% shorter than 10 (Zev, Dec 4, 2026) */ if (!rows.length) return; const h = Math.ceil(th + rows.reduce((a, r) => a + r.getBoundingClientRect().height, 0) + (w.offsetHeight - w.clientHeight) + 2); if (w.style.maxHeight !== h + 'px') w.style.maxHeight = h + 'px'; try { localStorage.setItem('t30-s2h', h); } catch (e) {} });
+    /* Earnings Setups table: same height as the All Stocks table (Zev, Dec 5, 2026); measured there, or 8 of its own rows if All Stocks wasn't opened yet */
+    document.querySelectorAll('.es-wrap').forEach(w => { let h = 0; try { h = +localStorage.getItem('t30-s2h') || 0; } catch (e) {}
+      if (!h) { const t = w.querySelector('table'); if (!t) return; const th = t.tHead ? t.tHead.getBoundingClientRect().height : 0, rows = [...(t.tBodies[0] || t).rows].filter(r => r.offsetParent && !(t.tHead && t.tHead.contains(r))).slice(0, 8); if (!rows.length) return; h = Math.ceil(th + rows.reduce((a, r) => a + r.getBoundingClientRect().height, 0) + (w.offsetHeight - w.clientHeight) + 2); }
+      if (w.style.maxHeight !== h + 'px') w.style.maxHeight = h + 'px'; }); };
   let t = null; const go = () => { if (!t) t = setTimeout(() => { t = null; fit(); }, 120); };
   const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true }); addEventListener('resize', go); go();
 })();
