@@ -171,8 +171,14 @@ function article(id) {
   wire(); document.title = a.title + ' — Tickerwise Insights';
 }
 function myFeed() {
-  const o = rdF(), L = library(), au = Object.keys(o.a), tks = Object.keys(o.t), f = L.filter(a => au.includes(a.au) || a.t.some(t => o.t[t]));
-  app.innerHTML = head('My Feed', 'Articles from the authors and stocks you follow.', 'my') + wrap(`${card('Following', '', `<p style="margin:0 0 8px">${au.length || tks.length ? [...au.map(k => '<b>' + esc(AU[k][0]) + '</b>'), ...tks.map(tk)].join(' ') : 'You are not following any authors or stocks yet. Use the Follow buttons on any article, or follow a desk on the <a href="#/insights/authors">Authors</a> page.'}</p>
+  /* My Feed = followed authors + followed stocks + every watchlist (⭐) stock + every My Portfolio holding (Zev, Dec 7, 2026). Follows sync to the account (app14 KEYS). */
+  const jg = k => { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } };
+  const wl = (jg('tw-watchlist') || []).map(t => String(t).toUpperCase()), P = jg('tw_port'), pf = P && P.list && (P.list.find(x => x.id === P.cur) || P.list[0]), Q = {};
+  ((pf && pf.tx) || []).forEach(x => { const t = String(x.t || '').toUpperCase(); if (t) Q[t] = (Q[t] || 0) + (x.k === 's' ? -1 : 1) * (+x.q || 0); });
+  const pt = Object.keys(Q).filter(t => Q[t] > 1e-9);
+  const o = rdF(), L = library(), au = Object.keys(o.a), tks = Object.keys(o.t), ALLT = new Set([...tks, ...wl, ...pt]), f = L.filter(a => au.includes(a.au) || a.t.some(t => ALLT.has(t)));
+  const grp = (lab, arr) => arr.length ? `<div style="margin:0 0 8px"><span class="muted" style="font-size:13px;margin-right:6px">${lab}:</span>${arr.map(tk).join(' ')}</div>` : '';
+  app.innerHTML = head('My Feed', 'Articles about your portfolio, your watchlist and the authors and stocks you follow.', 'my') + wrap(`${card('Following', '', `${au.length || ALLT.size ? `${au.length ? `<div style="margin:0 0 8px"><span class="muted" style="font-size:13px;margin-right:6px">Authors:</span>${au.map(k => '<b>' + esc(AU[k][0]) + '</b>').join(' ')}</div>` : ''}${grp('My Portfolio', pt)}${grp('Watchlist ⭐', wl.filter(t => !pt.includes(t)))}${grp('Followed', tks.filter(t => !pt.includes(t) && !wl.includes(t)))}` : '<p style="margin:0 0 8px">Nothing here yet. Add stocks to your watchlist with the ⭐, add holdings in <a href="#/myportfolio">My Portfolio</a>, use the Follow buttons on any article, or follow a desk on the <a href="#/insights/authors">Authors</a> page.</p>'}
     <div style="background:#F5F3FF;border:1px solid #DDD6FE;border-radius:12px;padding:10px 14px;font-size:13.5px">🔔 <b>Alerts:</b> when accounts launch, you'll get an email the moment a followed author publishes or a new article mentions a stock you follow. Choose instant, daily or weekly.</div>`)}
     ${card('Your Articles', f.length + ' articles', `<div class="in-l">${f.slice(0, 60).map(item).join('') || '<p class="muted">Nothing yet.</p>'}</div>`)}${preview}`);
 }
