@@ -36,12 +36,12 @@ const css = document.createElement('style'); css.textContent = `
 .p5-ott{position:fixed;display:none;pointer-events:none;z-index:9999;background:#0B1B3F;color:#fff;border-radius:9px;padding:8px 10px;font:500 12.5px/1.55 Inter,sans-serif;box-shadow:0 6px 18px rgba(11,27,63,.25);white-space:nowrap}
 .p5-odds{cursor:default}
 /* Market Crashes drop-size buttons: minus signs in deepening reds, selected = solid (Zev, Dec 7, 2026) */
-.cr-dl{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;max-width:100%}.cr-dl>b{font:700 12.5px Inter,sans-serif;color:#475569}
+.cr-dl{display:inline-flex;align-items:center;gap:8px;margin-left:22px;flex-wrap:wrap;max-width:100%}.cr-dl>b{font:700 12.5px Inter,sans-serif;color:#475569}
 .cr-sz{flex-wrap:wrap;max-width:100%;gap:4px}.cr-sz button.b{padding:7px 11px!important;font:700 12.5px Inter,sans-serif!important;color:#7F1D1D!important;border-radius:8px!important;border:0!important;box-shadow:none!important}
 .cr-sz .cr-l0{background:#FFF1F1!important}.cr-sz .cr-l1{background:#FEE2E2!important}.cr-sz .cr-l2{background:#FECACA!important}.cr-sz .cr-l3{background:#FCA5A5!important}.cr-sz .cr-l4{background:#F98B8B!important}
 .cr-sz button.b.on{color:#fff!important}.cr-sz .cr-l0.on{background:#F87171!important}.cr-sz .cr-l1.on{background:#EF4444!important}.cr-sz .cr-l2.on{background:#DC2626!important}.cr-sz .cr-l3.on{background:#B91C1C!important}.cr-sz .cr-l4.on{background:#7F1D1D!important}
 .p5-ch{width:100%;height:auto;display:block}.p5-note{font-size:12.5px;color:#64748B;line-height:1.55;margin:10px 0 0}
-@media(max-width:640px){.p5-t{font-size:12px}.p5-t th,.p5-t td{padding:7px 5px}.p5-hide{display:none}.p5-why{min-width:0}.p5-t td,.p5-t th{white-space:normal;word-break:break-word}.p5-t small{display:block}}
+@media(max-width:640px){.cr-dl{margin-left:0}.p5-t{font-size:12px}.p5-t th,.p5-t td{padding:7px 5px}.p5-hide{display:none}.p5-why{min-width:0}.p5-t td,.p5-t th{white-space:normal;word-break:break-word}.p5-t small{display:block}}
 `; document.head.appendChild(css);
 let MK2 = null, LOADING = null; const P5C = { n: 0 };
 const load = () => MK2 ? Promise.resolve(MK2) : LOADING || (LOADING = fetch('https://raw.githubusercontent.com/Zev-Dobuler/tickerwise-data/main/mk2.json?v=3&h=' + Math.floor(Date.now() / 36e5), { cache: 'no-store' }).then(r => r.json()).then(j => (MK2 = j)).catch(() => (LOADING = null, null)));
