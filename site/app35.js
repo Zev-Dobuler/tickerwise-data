@@ -30,10 +30,15 @@ const css = document.createElement('style'); css.textContent = `
 .p5-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px}
 .p5-why{font-size:12.5px;color:#475569;line-height:1.45;text-align:left!important;min-width:220px}
 .p5-pill{display:inline-block;padding:2px 8px;border-radius:999px;font:700 12px Inter,sans-serif}.p5-pu{background:#DCFCE7;color:#047857}.p5-pd{background:#FEE2E2;color:#B91C1C}
+.p5-chw{position:relative}.p5-chw .p5-ch{cursor:crosshair;touch-action:pan-y}
+.p5-tt{position:absolute;display:none;pointer-events:none;z-index:5;background:#0B1B3F;color:#fff;border-radius:9px;padding:8px 10px;font:500 12.5px/1.5 Inter,sans-serif;box-shadow:0 6px 18px rgba(11,27,63,.25);white-space:nowrap;max-width:calc(100% - 8px)}
+.p5-tt b{font-weight:700}.p5-tt i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.p5-ott{position:fixed;display:none;pointer-events:none;z-index:9999;background:#0B1B3F;color:#fff;border-radius:9px;padding:8px 10px;font:500 12.5px/1.55 Inter,sans-serif;box-shadow:0 6px 18px rgba(11,27,63,.25);white-space:nowrap}
+.p5-odds{cursor:default}
 .p5-ch{width:100%;height:auto;display:block}.p5-note{font-size:12.5px;color:#64748B;line-height:1.55;margin:10px 0 0}
 @media(max-width:640px){.p5-t{font-size:12px}.p5-t th,.p5-t td{padding:7px 5px}.p5-hide{display:none}.p5-why{min-width:0}.p5-t td,.p5-t th{white-space:normal;word-break:break-word}.p5-t small{display:block}}
 `; document.head.appendChild(css);
-let MK2 = null, LOADING = null;
+let MK2 = null, LOADING = null; const P5C = { n: 0 };
 const load = () => MK2 ? Promise.resolve(MK2) : LOADING || (LOADING = fetch('https://raw.githubusercontent.com/Zev-Dobuler/tickerwise-data/main/mk2.json?v=3&h=' + Math.floor(Date.now() / 36e5), { cache: 'no-store' }).then(r => r.json()).then(j => (MK2 = j)).catch(() => (LOADING = null, null)));
 const pill = v => v == null || !isFinite(v) ? '—' : `<span class="p5-pill ${v >= 0 ? 'p5-pu' : 'p5-pd'}">${pct(v)}</span>`;
 function lineChart(series, opt = {}) { /* series: [{n, c, pts:[[x(day number), y]], dash, step}] */
@@ -43,7 +48,8 @@ function lineChart(series, opt = {}) { /* series: [{n, c, pts:[[x(day number), y
   const ticks = [0, 0.5, 1].map(f => { const v = y0 - pad + (y1 - y0 + 2 * pad) * f; return `<line x1="0" x2="${W - 60}" y1="${ys(v)}" y2="${ys(v)}" stroke="#EEF2F7"/><text x="${W - 56}" y="${ys(v) + 4}" font-size="11" fill="#94A3B8">${v.toFixed(opt.dp != null ? opt.dp : 1)}${opt.u || ''}</text>`; }).join('');
   const dl = [x0, (x0 + x1) / 2, x1].map((v, i) => `<text x="${xs(v)}" y="${H - 6}" font-size="11" fill="#94A3B8" text-anchor="${['start', 'middle', 'end'][i]}">${fmtD(new Date(v * 864e5).toISOString())}</text>`).join('');
   const path = s => s.pts.map((p, i) => { const X = xs(p[0]).toFixed(1), Y = ys(p[1]).toFixed(1); if (!i) return 'M' + X + ' ' + Y; return s.step ? 'H' + X + 'V' + Y : 'L' + X + ' ' + Y; }).join('');
-  return `<svg class="p5-ch" viewBox="0 0 ${W} ${H}">${ticks}${dl}${opt.ref != null ? `<line x1="0" x2="${W - 60}" y1="${ys(opt.ref)}" y2="${ys(opt.ref)}" stroke="#EF4444" stroke-dasharray="5 4"/><text x="8" y="${ys(opt.ref) - 5}" font-size="11" fill="#EF4444" font-weight="700">${esc(opt.refLab || '')}</text>` : ''}${series.map(s => `<path d="${path(s)}" fill="none" stroke="${s.c}" stroke-width="2.4"${s.dash ? ' stroke-dasharray="5 4"' : ''}/>`).join('')}</svg><div class="p5-bar" style="margin:6px 0 0;font-size:12.5px">${series.map(s => `<span><i style="display:inline-block;width:14px;height:3px;background:${s.c};vertical-align:middle;margin-right:6px"></i>${esc(s.n)}</span>`).join('')}</div>`; }
+  const cid = 'c' + (++P5C.n); P5C[cid] = { W, H, x0, x1, lo: y0 - pad, hi: y1 - pad + 2 * pad, u: opt.u || '', dp: opt.dp != null ? Math.max(opt.dp, 2) : 2, S: series.map(s => ({ n: s.n, c: s.c, step: !!s.step, pts: s.pts })) };
+  return `<div class="p5-chw" data-c="${cid}"><svg class="p5-ch" viewBox="0 0 ${W} ${H}">${ticks}${dl}${opt.ref != null ? `<line x1="0" x2="${W - 60}" y1="${ys(opt.ref)}" y2="${ys(opt.ref)}" stroke="#EF4444" stroke-dasharray="5 4"/><text x="8" y="${ys(opt.ref) - 5}" font-size="11" fill="#EF4444" font-weight="700">${esc(opt.refLab || '')}</text>` : ''}${series.map(s => `<path d="${path(s)}" fill="none" stroke="${s.c}" stroke-width="2.4"${s.dash ? ' stroke-dasharray="5 4"' : ''}/>`).join('')}<g class="p5-hv" style="display:none"><line y1="0" y2="${H - 24}" stroke="#94A3B8" stroke-dasharray="3 3"/></g></svg><div class="p5-tt"></div></div><div class="p5-bar" style="margin:6px 0 0;font-size:12.5px">${series.map(s => `<span><i style="display:inline-block;width:14px;height:3px;background:${s.c};vertical-align:middle;margin-right:6px"></i>${esc(s.n)}</span>`).join('')}</div>`; }
 const dn = s => Math.floor(Date.parse(String(s).slice(0, 10) + 'T00:00:00Z') / 864e5);
 /* Fed funds history back to 1954 with period tabs and an average line (Zev, Dec 4, 2026). Pre-2000 months come from mkhist.json, 2000+ from the nightly Markets data. */
 let FFH = null, FFR = 'All', FFT = []; fetch('https://raw.githubusercontent.com/Zev-Dobuler/tickerwise-data/main/mkhist.json?v=4&h=' + Math.floor(Date.now() / 36e5)).then(r => r.json()).then(j => { FFH = j; if ($('#p5-ffr')) ffr(); }).catch(() => {});
@@ -62,13 +68,13 @@ function ffr() { const box = $('#p5-ffr'); if (!box) return; const E = ffSeries(
 function fed(M) { const F = M.fed; if (!F) return '<p>Fed data is not available yet.</p>'; const N = F.now || {};
   const meet = (F.meet || []).filter(m => m[0] && dn(m[0]) >= Math.floor(Date.now() / 864e5) - 1);
   const nx = meet[0], lean = nx ? (nx[1] >= 50 ? 'a hike' : nx[3] >= 50 ? 'a cut' : 'no change') : '—';
-  const odds = (h, s, c) => `<div class="p5-odds">${[[h, '#DC2626', 'Hike'], [s, '#64748B', 'Hold'], [c, '#16A34A', 'Cut']].filter(x => x[0] > 0.5).map(x => `<i style="width:${x[0]}%;background:${x[1]}" title="${x[2]} ${x[0].toFixed(1)}%">${x[0] >= 12 ? x[2] + ' ' + x[0].toFixed(0) + '%' : ''}</i>`).join('')}</div>`;
+  const odds = (h, s, c, m) => `<div class="p5-odds" data-tt="${esc(JSON.stringify([m || '', h, s, c]))}">${[[h, '#DC2626', 'Hike'], [s, '#64748B', 'Hold'], [c, '#16A34A', 'Cut']].filter(x => x[0] > 0.5).map(x => `<i style="width:${x[0]}%;background:${x[1]}">${x[0] >= 12 ? x[2] + ' ' + x[0].toFixed(0) + '%' : ''}</i>`).join('')}</div>`;
   const M0 = F.macro || {}, ser = (k, n, c) => ({ n, c, pts: (M0[k] || []).map(p => [dn(p[0]), p[1]]) });
   const T = F.tsy || [], tc = F.tsy_cols || [], tser = (i, n, c) => ({ n, c, pts: T.map(r => [dn(r[0]), r[i + 1]]).filter(p => p[1] != null) });
   const tg = (F.target || []).map(r => [dn(r[0]), r[2]]); if (tg.length) tg.push([Math.floor(Date.now() / 864e5), tg[tg.length - 1][1]]); FFT = tg;
   const groups = {}; (M.odds || []).forEach(q => (groups[q.g] = groups[q.g] || []).push(q));
   return `<div class="p5-k">${stat('Fed Funds Target', N.lower != null ? num(N.lower) + '–' + num(N.upper) + '%' : '—', 'effective rate ' + num(N.effr) + '%')}${stat('Last Move', N.last_move ? (N.last_move.bp > 0 ? '+' : '') + N.last_move.bp + ' bp' : '—', N.last_move ? fmtD(N.last_move.date) : '', N.last_move ? (N.last_move.bp > 0 ? 'dn' : 'up') : '')}${stat('Next Meeting', fmtD(N.next), 'markets lean toward ' + lean)}${nx ? stat('Rate After Next Meeting', num(nx[4]) + '%', 'expected upper bound (' + (nx[5] > 0 ? '+' : '') + num(nx[5], 0) + ' bp)') : ''}</div>
-    ${card('Odds For Each Fed Meeting', 'Kalshi and Polymarket, combined', `<div class="p5-tw"><table class="p5-t"><thead><tr><th>Meeting</th><th style="min-width:180px">Hike · Hold · Cut</th><th>Expected Rate</th><th class="p5-hide">Market Depth</th></tr></thead><tbody>${meet.map(m => `<tr><td><b>${fmtD(m[0])}</b></td><td>${odds(m[1] || 0, m[2] || 0, m[3] || 0)}</td><td>${num(m[4])}%<br><small>${m[5] > 0 ? '+' : ''}${num(m[5], 0)} bp</small></td><td class="p5-hide">${esc(m[8] || '—')}</td></tr>`).join('')}</tbody></table></div><p class="p5-note">Probabilities are what traders pay for each outcome on regulated prediction markets, not a forecast by Tickerwise. Expected rate = the probability-weighted upper bound.</p>`)}
+    ${card('Odds For Each Fed Meeting', 'Kalshi and Polymarket, combined', `<div class="p5-tw"><table class="p5-t"><thead><tr><th>Meeting</th><th style="min-width:180px">Hike · Hold · Cut</th><th>Expected Rate</th><th class="p5-hide">Market Depth</th></tr></thead><tbody>${meet.map(m => `<tr><td><b>${fmtD(m[0])}</b></td><td>${odds(m[1] || 0, m[2] || 0, m[3] || 0, fmtD(m[0]))}</td><td>${num(m[4])}%<br><small>${m[5] > 0 ? '+' : ''}${num(m[5], 0)} bp</small></td><td class="p5-hide">${esc(m[8] || '—')}</td></tr>`).join('')}</tbody></table></div><p class="p5-note">Probabilities are what traders pay for each outcome on regulated prediction markets, not a forecast by Tickerwise. Expected rate = the probability-weighted upper bound.</p>`)}
     <div class="p5-2">${(F.dist || []).map(d => card(esc(d.title || 'Year-end rate'), 'Polymarket', `<div class="p5-q" style="background:none;padding:0">${(d.m || []).filter(x => x[2] >= 0.5).map(x => `<div><span>${esc(x[0])}</span><span style="display:flex;align-items:center;gap:6px"><i style="width:${Math.max(3, x[2])}%;flex:none"></i><b style="margin:0;font-size:12.5px">${x[2].toFixed(0)}%</b></span></div>`).join('')}</div>`)).join('')}
       ${(F.path || []).map(d => card(esc(d.title || 'Decision path'), 'Polymarket', `<div class="p5-q" style="background:none;padding:0">${(d.m || []).filter(x => x[1] >= 0.5).map(x => `<div><span>${esc(x[0])}</span><span style="display:flex;align-items:center;gap:6px"><i style="width:${Math.max(3, x[1])}%;flex:none"></i><b style="margin:0;font-size:12.5px">${x[1].toFixed(0)}%</b></span></div>`).join('')}</div>${(F.one || []).length ? `<p class="p5-note">${F.one.map(o => esc(o[0]) + ': <b>' + num(o[1], 0) + '%</b>').join(' · ')}</p>` : ''}`)).join('')}</div>
     <div class="p5-2">${card('Inflation vs The Fed\'s 2% Target', 'year over year', lineChart([ser('cpi', 'CPI', '#2F6FDE'), ser('core_cpi', 'Core CPI', '#8B5CF6'), ser('core_pce', 'Core PCE (the Fed\'s favorite)', '#F59E0B')].filter(s => s.pts.length), { ref: 2, refLab: '2% target', u: '%' }))}
@@ -133,4 +139,42 @@ function route() { const p = location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0
   if (p === 'markets' && !location.hash.includes('heatmap')) { let n = 0; const t = setInterval(() => { strip(); if ($('#p35-strip') || n++ > 30) clearInterval(t); }, 200); } }
 /* Our pages render in the same hashchange event as the base router (no delay), so its Home fallback never paints (Zev, Dec 4, 2026: Home flashed between Fed Watch, Market Crashes and Off The High). */
 window.addEventListener('hashchange', () => { const p = location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0]; if (PAGES[p]) route(); else setTimeout(route, 70); }); route();
+
+/* Hover pop-ups on every Fed Watch graph (Zev, Dec 7, 2026): line charts show the date and each line's value under the cursor; the odds bars show hike / hold / cut. */
+(function () {
+  const nf = (v, dp) => v.toLocaleString('en-US', { minimumFractionDigits: dp, maximumFractionDigits: dp });
+  const at = (s, X) => { const P = s.pts; if (!P.length || X < P[0][0] - 45 || X > P[P.length - 1][0] + 45) return null; let lo = 0, hi = P.length - 1; while (hi - lo > 1) { const m = (lo + hi) >> 1; if (P[m][0] <= X) lo = m; else hi = m; } if (s.step) return P[X >= P[hi][0] ? hi : lo]; return Math.abs(P[lo][0] - X) <= Math.abs(P[hi][0] - X) ? P[lo] : P[hi]; };
+  const monthly = s => { const P = s.pts; if (P.length < 3) return false; const g = (P[P.length - 1][0] - P[0][0]) / (P.length - 1); return g > 20; };
+  const lab = (d, mo) => new Date(d * 864e5).toLocaleDateString('en-US', mo ? { month: 'short', year: 'numeric', timeZone: 'UTC' } : { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+  function move(e) {
+    const w = e.target.closest && e.target.closest('.p5-chw'); if (!w) return; const C = P5C[w.dataset.c]; if (!C) return;
+    const svg = w.querySelector('svg'), r = svg.getBoundingClientRect(), k = C.W / r.width, px = (e.clientX - r.left) * k;
+    if (px < 6 || px > C.W - 60) return hide(w);
+    const X = C.x0 + (px - 6) / (C.W - 66) * Math.max(1, C.x1 - C.x0), ys = v => C.H - 24 - (v - C.lo) / (C.hi - C.lo) * (C.H - 36);
+    const hits = C.S.map(s => ({ s, p: at(s, X) })).filter(h => h.p); if (!hits.length) return hide(w);
+    const mo = hits.every(h => monthly(h.s)), d = hits[0].p[0];
+    const g = w.querySelector('.p5-hv'); g.style.display = ''; const vx = 6 + (d - C.x0) / Math.max(1, C.x1 - C.x0) * (C.W - 66);
+    g.innerHTML = `<line x1="${vx}" x2="${vx}" y1="0" y2="${C.H - 24}" stroke="#94A3B8" stroke-dasharray="3 3"/>` + hits.map(h => `<circle cx="${6 + (h.p[0] - C.x0) / Math.max(1, C.x1 - C.x0) * (C.W - 66)}" cy="${ys(h.p[1])}" r="4.5" fill="${h.s.c}" stroke="#fff" stroke-width="2"/>`).join('');
+    const tt = w.querySelector('.p5-tt'); tt.innerHTML = `<b>${lab(d, mo)}</b>` + hits.map(h => `<div><i style="background:${h.s.c}"></i>${esc(h.s.n)}: <b>${nf(h.p[1], C.dp)}${esc(C.u)}</b></div>`).join('');
+    tt.style.display = 'block'; const wr = w.getBoundingClientRect(), tw = tt.offsetWidth, th = tt.offsetHeight, cx = e.clientX - wr.left, cy = e.clientY - wr.top;
+    let L = cx + 14; if (L + tw > wr.width - 2) L = cx - tw - 14; if (L < 2) L = Math.max(2, wr.width - tw - 2); let T = cy - th - 12; if (T < 2) T = Math.min(cy + 16, Math.max(2, wr.height - th - 2));
+    tt.style.left = L + 'px'; tt.style.top = T + 'px';
+  }
+  function hide(w) { const tt = w.querySelector('.p5-tt'), g = w.querySelector('.p5-hv'); if (tt) tt.style.display = 'none'; if (g) g.style.display = 'none'; }
+  let ott = null;
+  function omove(e) {
+    const b = e.target.closest && e.target.closest('.p5-odds'); if (!b) { if (ott) ott.style.display = 'none'; return; }
+    let D; try { D = JSON.parse(b.dataset.tt); } catch (x) { return; }
+    if (!ott) { ott = document.createElement('div'); ott.className = 'p5-ott'; document.body.appendChild(ott); }
+    const row = (n, v, c) => `<div><i style="display:inline-block;width:9px;height:9px;border-radius:50%;background:${c};margin-right:6px;vertical-align:middle"></i>${n}: <b>${nf(v, 1)}%</b></div>`;
+    ott.innerHTML = (D[0] ? `<b>${esc(D[0])} Meeting</b>` : '') + row('Hike', D[1], '#F87171') + row('Hold', D[2], '#CBD5E1') + row('Cut', D[3], '#4ADE80');
+    ott.style.display = 'block'; const tw = ott.offsetWidth, th = ott.offsetHeight, vw = document.documentElement.clientWidth;
+    let L = e.clientX + 14; if (L + tw > vw - 6) L = e.clientX - tw - 14; if (L < 6) L = 6; let T = e.clientY - th - 12; if (T < 6) T = e.clientY + 16;
+    ott.style.left = L + 'px'; ott.style.top = T + 'px';
+  }
+  document.addEventListener('pointermove', e => { move(e); omove(e); }, { passive: true });
+  document.addEventListener('pointerdown', e => { move(e); omove(e); }, { passive: true });
+  document.addEventListener('pointerout', e => { const w = e.target.closest && e.target.closest('.p5-chw'); if (w && !w.contains(e.relatedTarget)) hide(w); if (ott && e.target.closest && e.target.closest('.p5-odds') && !(e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest('.p5-odds'))) ott.style.display = 'none'; });
+  window.addEventListener('scroll', () => { if (ott) ott.style.display = 'none'; }, { passive: true });
+})();
 })();
