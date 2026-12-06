@@ -78,13 +78,16 @@ window.addEventListener('hashchange', () => { if (!/^#\/themes/.test(location.ha
 
 /* ---------- 2. Pop-up percentages: green bold up, red bold down ---------- */
 const TIP = '.tw-tip,.r5-tip,.ptl-tip,.tm-tip,.th-tip,.bx-tip,.t36-tip,.tq-tip,.ch-tip,.tip,[class*="-tip "],[class$="-tip"],[class*="tooltip"],[role="tooltip"]';
-const UP = '#00995A', DN = '#D72B45';
+const UP = '#00995A', DN = '#D72B45', UPd = '#4ADE80', DNd = '#FF8A8A';
+/* dark pop-ups get lighter shades so the green and red stay readable */
+const dark = el => { for (let e = el; e && e.nodeType === 1; e = e.parentElement) { const c = getComputedStyle(e).backgroundColor, m = /rgba?\(([\d.]+),\s*([\d.]+),\s*([\d.]+)(?:,\s*([\d.]+))?/.exec(c || '');
+  if (m && (m[4] == null || +m[4] > 0.3)) return (0.299 * m[1] + 0.587 * m[2] + 0.114 * m[3]) < 128; } return false; };
 const RX = /([+−–-]?\s?\d[\d,]*(?:\.\d+)?\s?%)/g;
 const SVGNS = 'http://www.w3.org/2000/svg';
 function paint(root) {
   if (!root || root.dataset.pcBusy) return; root.dataset.pcBusy = '1';
   const W = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => !n.nodeValue || n.nodeValue.indexOf('%') < 0 || (n.parentNode && n.parentNode.closest && n.parentNode.closest('.twpc')) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
-  const L = []; while (W.nextNode()) L.push(W.currentNode);
+  const L = []; while (W.nextNode()) L.push(W.currentNode); if (!L.length) { delete root.dataset.pcBusy; return; } const dk = dark(root), cu = dk ? UPd : UP, cd = dk ? DNd : DN;
   L.forEach(n => { const s = n.nodeValue; RX.lastIndex = 0; if (!RX.test(s)) return; RX.lastIndex = 0;
     const svg = n.parentNode && n.parentNode.namespaceURI === SVGNS, f = document.createDocumentFragment(); let at = 0, m, any = false;
     while ((m = RX.exec(s))) { const raw = m[1], num = parseFloat(raw.replace(/[−–]/g, '-').replace(/[^\d.-]/g, '')); const pre = s.slice(at, m.index);
@@ -94,7 +97,7 @@ function paint(root) {
       let lead = ''; let body = raw; if (raw[0] === '-' && !neg) { lead = '-'; body = raw.slice(1); }
       if (lead) f.appendChild(document.createTextNode(lead));
       const e = svg ? document.createElementNS(SVGNS, 'tspan') : document.createElement('b'); e.setAttribute('class', 'twpc'); e.textContent = body;
-      if (svg) { e.setAttribute('fill', v > 0 ? UP : DN); e.setAttribute('font-weight', '700'); } else e.style.cssText = 'color:' + (v > 0 ? UP : DN) + ' !important;font-weight:700 !important';
+      if (svg) { e.setAttribute('fill', v > 0 ? cu : cd); e.setAttribute('font-weight', '700'); } else e.style.cssText = 'color:' + (v > 0 ? cu : cd) + ' !important;font-weight:700 !important';
       f.appendChild(e); at = m.index + raw.length; }
     if (!any) return; if (at < s.length) f.appendChild(document.createTextNode(s.slice(at))); n.parentNode.replaceChild(f, n); });
   delete root.dataset.pcBusy;
