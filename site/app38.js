@@ -78,6 +78,7 @@ window.addEventListener('hashchange', () => { if (!/^#\/themes/.test(location.ha
 
 /* Themes page cards: Avg 1 Week, 1 Month, 3 Months and 1 Year on every card (Zev, Dec 6, 2026), same math as the period bar (TWX.chgP average over the theme's stocks).
    Replaces the base card's single "Avg 1-year" row; when the period bar shows one of these four, that row is bolded and the duplicate highlight row is hidden. */
+(() => { const st = document.createElement('style'); st.textContent = '.scard .sc-row b.up{color:#00995A!important}.scard .sc-row b.dn{color:#D72B45!important}'; document.head.appendChild(st); })(); /* every positive number on a theme card green, every negative red (Zev, Dec 7, 2026) */
 const TAV = [['1W', 'Avg 1 week'], ['1M', 'Avg 1 month'], ['3M', 'Avg 3 months'], ['1Y', 'Avg 1 year']];
 const sgn = v => v == null ? '—' : (v > 0 ? '+' : v < 0 ? '\u2212' : '') + Math.abs(v).toFixed(Math.abs(v) >= 100 ? 0 : 1) + '%';
 function themeAvgs() {
