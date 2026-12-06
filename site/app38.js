@@ -131,7 +131,7 @@ new MutationObserver(M => {
   const roots = new Set();
   M.forEach(m => { const r = tipOf(m.target); if (r) roots.add(r); m.addedNodes && m.addedNodes.forEach(n => { if (n.nodeType === 1) { if (n.matches && n.matches(TIP)) roots.add(n); else { const r2 = tipOf(n); if (r2) roots.add(r2); } } }); });
   roots.forEach(paint);
-  if (!q && M.some(m => m.type === 'childList' && m.addedNodes.length && app.contains(m.target) && !(m.target.closest && (m.target.closest('svg') || m.target.closest(TIP))))) q = requestAnimationFrame(run);
+  if (!q && M.some(m => m.type === 'childList' && m.addedNodes.length && app.contains(m.target) && !(m.target.closest && (m.target.closest('svg') || m.target.closest(TIP))))) q = setTimeout(run, 30);
 }).observe(document.body, { childList: true, subtree: true, characterData: true });
 run(); $$(TIP).forEach(paint);
 })();
