@@ -246,7 +246,7 @@ function view() {
     <div class="s2-top"><input id="s2q" placeholder="Search ticker, company or theme" value="${esc(ST.q)}">
       <select id="s2th"><option value="">All themes</option>${[...new Set(S.map(s => s.th))].sort().map(x => `<option ${x === ST.th ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select>
       <select id="s2sec"><option value="">All sectors</option>${[...new Set(S.map(s => s.sec))].sort().map(x => `<option ${x === ST.sec ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select>
-      <button type="button" class="s2-btn${ST.open ? ' pri' : ''}" id="s2f">Filters${act ? ' (' + act + ')' : ''} ${ST.open ? '▴' : '▾'}</button>
+      <button type="button" class="s2-btn${ST.open ? ' pri' : ''}" id="s2f" title="${ST.open ? 'Hide the extra filters' : 'Open more filters: valuation, growth, earnings, analysts, technicals and more'}"><span style="font-size:13px;margin-right:2px">⚙︎</span> ${ST.open ? 'Hide Filters' : 'More Filters'}${act ? ' (' + act + ')' : ''} ${ST.open ? '▴' : '▾'}</button>
       ${act ? clrAll() : ''}<span class="s2-cnt">Showing <b>${L.length}</b> of ${S.length}</span></div>
     ${ST.open ? panel() + `<div style="display:flex;justify-content:flex-end;align-items:center;gap:12px;margin:8px 2px 2px">${clrAll()}<span class="s2-cnt" style="margin-left:0">Showing <b>${L.length}</b> of ${S.length}</span></div>` : ''}
     <div class="s2-cols"><span class="l">Columns:</span>${GROUPS.map(gn => `<button type="button" data-grp="${esc(gn)}" class="${ST.hide.includes(gn) ? '' : 'on'}">${esc(gn)}</button>`).join('')}
