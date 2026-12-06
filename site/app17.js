@@ -416,6 +416,26 @@ function calMerge() { if (!/^#\/markets\/calendar/.test(location.hash) || $('#tw
   const setV = v => { if (!CVT.some(c => c[0] === v)) v = 'all'; view = v; try { localStorage.setItem('tw-calview', v); } catch (e) {} CVT.slice(1).forEach(c => { const el = cardOf(c[2]); if (el) el.style.display = v === 'all' || v === c[0] ? '' : 'none'; }); grid.style.gridTemplateColumns = v === 'fed' || v === 'opex' ? '1fr' : ''; grid.style.display = v === 'all' || v === 'fed' || v === 'opex' ? '' : 'none';
     $$('[data-cv]', box).forEach(b => { const on = b.dataset.cv === v; b.style.background = on ? '#fff' : 'transparent'; b.style.boxShadow = on ? '0 1px 3px rgba(15,23,42,.12)' : 'none'; b.style.fontWeight = on ? '700' : '500'; b.style.color = '#0F172A'; b.style.border = '0'; }); };
   $$('[data-cv]', box).forEach(b => b.onclick = () => setV(b.dataset.cv)); setV(view);
+  /* Earnings tab drop-down (Zev, Dec 7, 2026): My Portfolio, My Watchlist, My Paper Holdings, All Upcoming Earnings; filters the Upcoming Earnings table */
+  const EF = [['mp', '💼 My Portfolio', X.M], ['wl', '☆ My Watchlist', X.W], ['pp', '📈 My Paper Holdings', X.P], ['all', 'All Upcoming Earnings', X.up]];
+  let ef = 'all'; try { ef = localStorage.getItem('tw-calerf') || 'all'; } catch (e) {} if (!EF.some(x => x[0] === ef)) ef = 'all';
+  const eb = $('[data-cv="er"]', box), tl = $('.tw-cv', box); tl.style.position = 'relative'; tl.style.overflow = 'visible';
+  const menu = document.createElement('div'); menu.className = 'tw-erm'; menu.setAttribute('role', 'menu');
+  menu.style.cssText = 'position:absolute;z-index:40;top:calc(100% + 6px);background:#fff;border:1.5px solid #E2E8F0;border-radius:12px;box-shadow:0 12px 30px rgba(15,23,42,.14);padding:6px;display:none;min-width:250px';
+  tl.appendChild(menu);
+  const rowT = r => { const a = r.querySelector('a[href*="#/stock/"]'), m = a ? a.getAttribute('href').match(/#\/stock\/([^/?#]+)/) : null; return m ? decodeURIComponent(m[1]) : ((r.querySelector('b') || {}).textContent || '').trim(); };
+  const applyEF = () => { const set = new Set((EF.find(x => x[0] === ef) || EF[3])[2].map(s => s.t)), t = $('#app table.ert'); eb.textContent = ef === 'all' ? 'Earnings ▾' : 'Earnings · ' + EF.find(x => x[0] === ef)[1].replace(/^\S+\s/, '') + ' ▾';
+    menu.innerHTML = EF.map(x => `<button type="button" data-ef="${x[0]}" style="display:flex;justify-content:space-between;gap:14px;width:100%;border:0;background:${x[0] === ef ? '#EEF2FF' : 'transparent'};padding:9px 12px;border-radius:9px;font:${x[0] === ef ? 700 : 500} 14px Inter,sans-serif;color:#0F172A;cursor:pointer;text-align:left"><span>${x[1]}</span><span style="color:#64748B">${x[2].length.toLocaleString()}</span></button>`).join('');
+    $$('[data-ef]', menu).forEach(m => m.onclick = e => { e.stopPropagation(); ef = m.dataset.ef; try { localStorage.setItem('tw-calerf', ef); } catch (er) {} menu.style.display = 'none'; setV('er'); applyEF(); });
+    if (!t) return; let n = 0; [...(t.tBodies[0] || t).rows].forEach(r => { if (r.parentNode === t.tHead || r.classList.contains('tw-erx')) return; const show = ef === 'all' || set.has(rowT(r)); r.style.display = show ? '' : 'none'; if (show) n++; });
+    let x = $('.tw-erx', t); if (!n && ef !== 'all') { if (!x) { x = document.createElement('tr'); x.className = 'tw-erx'; (t.tBodies[0] || t).appendChild(x); } x.innerHTML = `<td colspan="20" class="muted" style="padding:22px;text-align:center">No upcoming earnings for ${EF.find(y => y[0] === ef)[1].replace(/^\S+\s/, '')} yet.</td>`; } else if (x) x.remove(); };
+  const place = () => { menu.style.left = (eb.offsetLeft) + 'px'; };
+  const open = () => { place(); menu.style.display = 'block'; }, close = () => { menu.style.display = 'none'; };
+  let ht; eb.addEventListener('mouseenter', () => { clearTimeout(ht); open(); }); eb.addEventListener('mouseleave', () => { ht = setTimeout(close, 220); });
+  menu.addEventListener('mouseenter', () => clearTimeout(ht)); menu.addEventListener('mouseleave', () => { ht = setTimeout(close, 220); });
+  eb.addEventListener('click', () => { if (menu.style.display === 'block' && matchMedia('(hover:none)').matches) close(); else open(); });
+  document.addEventListener('click', e => { if (!menu.contains(e.target) && e.target !== eb) close(); });
+  applyEF(); const mo = new MutationObserver(() => { if (!/^#\/markets\/calendar/.test(location.hash) || !document.body.contains(box)) { mo.disconnect(); return; } const t = $('#app table.ert'); if (t && !t.dataset.ef) { t.dataset.ef = '1'; applyEF(); } }); mo.observe(app, { childList: true, subtree: true });
   $$('[data-ic]', box).forEach(b => b.onclick = () => { const k = b.dataset.ic; if (k === 'fed') icsFile(X.fed.sort((a, c) => a.d < c.d ? -1 : 1), 'Tickerwise Fed And Options Dates', 'date'); else if (k === 'eco') icsFile(X.eco, 'Tickerwise Economic Releases', 'release'); else ics(k === 'mp' ? X.M : k === 'wl' ? X.W : k === 'pp' ? X.P : X.up, k === 'mp' ? 'Tickerwise Portfolio Earnings' : k === 'wl' ? 'Tickerwise Watchlist Earnings' : k === 'pp' ? 'Tickerwise Paper Earnings' : 'Tickerwise Earnings'); }); }
 { let t = null; const ap = document.getElementById('app'); if (ap) new MutationObserver(() => { if (!t) t = setTimeout(() => { t = null; calMerge(); calStars(); }, 150); }).observe(ap, { childList: true, subtree: true }); }
 
