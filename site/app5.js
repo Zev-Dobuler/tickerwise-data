@@ -1,6 +1,6 @@
 /* Forward P/E 2Y (Zev, Dec 6, 2026): one more year of forward P/E, to the right of every Forward P/E column, sort and filter.
    price ÷ expected EPS 13-24 months out (same blend as Forward P/E, one year later). Zacks consensus via Nasdaq.com, kit/fpe2.py. */
-(function () { const TW = window.TW || {}, P = TW.FP2 || {};
+(function () { const TW = window.TW || {}, F = TW.F || {}, P = {}; Object.keys(F).forEach(t => { const a = F[t]['Forward P/E 2Y']; if (a) P[t] = [a[0]].concat(a.slice(3)); });
   (TW.stocks || []).forEach(s => { s.val = s.val || {}; const x = P[s.t]; s.val.fpe2 = x && x[0] != null ? x[0] : null; });
   const yr = s => s ? 'FY' + String(s).slice(-4) : '';
   window.twFP2 = {

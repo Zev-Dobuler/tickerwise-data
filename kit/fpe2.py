@@ -37,7 +37,7 @@ for t, rows in (E.get('d') or {}).items():
     v = round(p / e, 2) if e else None
     FP2[t] = [v, n, round(e, 2), round(lo, 2), round(hi, 2), y1[0], y2 and y2[0], round(w1, 2), 'neg' if e <= 0 else '']
 for t, x in FP2.items():
-    F.setdefault(t, {})['Forward P/E 2Y'] = [x[0], None, None]
+    F.setdefault(t, {})['Forward P/E 2Y'] = [x[0], None, None] + x[1:]  # the site's loader keeps F, not new top-level keys
 pub['FP2'] = FP2; pub['FP2d'] = {'asof': E.get('asof'), 'src': E.get('src', 'Zacks consensus via Nasdaq.com'), 'built': today.isoformat()}
 for w in ('Holdings Value', '% Holdings', 'Purchase Price', 'Shares Owned'): assert w not in json.dumps(pub), w
 open(os.path.join(R, 'pub.json.gz'), 'wb').write(gzip.compress(json.dumps(pub, separators=(',', ':'), ensure_ascii=False).encode(), mtime=0))
