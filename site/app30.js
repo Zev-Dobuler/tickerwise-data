@@ -428,6 +428,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
     'Vs 200-Day Average': 'How far the price is above or below its 200-day average, the long-term trend line.',
     'Vs 50-Day Average': 'How far the price is above or below its 50-day average, the medium-term trend line.',
     'Forward P/E': 'Price divided by the next 12 months of expected earnings per share. Lower = cheaper; compare within the same industry.',
+    'Forward P/E 2Y': 'Price divided by expected earnings per share 13 to 24 months out (one year after Forward P/E). Shows whether the stock gets cheaper if growth holds. Blank when fewer than 3 analysts estimate that far.',
     'P/E Growth': 'PEG ratio: forward P/E divided by expected earnings growth. Around 1 or lower is often seen as reasonable value for the growth.',
     'Beta': 'How much the stock tends to move with the market: 1 = like the market, 2 = twice as much, under 1 = calmer.',
     'Risk': 'Our 1–10 risk level across 12 risks (dilution, debt, valuation, concentration, volatility and more). 1 = low, 10 = high.'
