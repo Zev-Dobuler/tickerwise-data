@@ -114,7 +114,7 @@ document.head.appendChild(css);
 const head = (t, sub) => `<section class="page-h"><div class="wrap"><h1>${t}</h1><p>${sub}</p></div></section>`;
 const wrapS = h => `<section class="sec" style="padding-top:22px"><div class="wrap" style="display:flex;flex-direction:column;gap:18px">${h}</div></section>`;
 function route() { const p = location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0]; if (p !== 'best-days') return; document.title = 'Best Days & Months — Tickerwise';
-  app.innerHTML = head('Best Days & Months', 'Which days of the week and months of the year have been green or red for the S&amp;P 500, Nasdaq, Dow and Russell 2000, over any period you pick.') + wrapS('<div class="card"><p class="muted" style="margin:0">Loading…</p></div>'); window.scrollTo(0, 0);
+  app.innerHTML = head('Best Days & Months', 'Which days of the week and months of the year have been green or red for the S&amp;P 500, Nasdaq, Dow and Russell 2000, over any period you pick.') + wrapS('<div class="card"><p class="muted" style="margin:0">Loading…</p></div>'); window.scrollTo(0, 0); if (window.TW35nav) TW35nav('best-days');
   load().then(() => { if (!/^#\/best-days/.test(location.hash)) return; const W = $('#app .sec .wrap'); if (W) render(W); }); }
 window.addEventListener('hashchange', route); route();
 window.TW37 = { data: () => D };
