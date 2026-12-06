@@ -220,6 +220,7 @@ const FCOLS = [
   ['Growth & Margins', 'nm', 'Net Margin', r => (r.s.mg || {}).net, r => p0((r.s.mg || {}).net), 1],
   ['Growth & Margins', 'fm', 'FCF Margin', r => (r.s.mg || {}).fcf, r => p0((r.s.mg || {}).fcf), 1],
   ['Valuation', 'fpe', 'Forward P/E', r => (r.s.val || {}).fpe > 0 ? r.s.val.fpe : null, r => (r.s.val || {}).fpe > 0 ? r.s.val.fpe.toFixed(1) : 'n/m', 1],
+  ['Valuation', 'fpe2', 'Forward P/E 2Y', r => (r.s.val || {}).fpe2 > 0 ? r.s.val.fpe2 : null, r => (r.s.val || {}).fpe2 > 0 ? r.s.val.fpe2.toFixed(1) : nz((r.s.val || {}).fpe2) ? 'n/m' : '—', 1],
   ['Valuation', 'ps', 'P/S', r => (r.s.val || {}).ps, r => nz((r.s.val || {}).ps) ? r.s.val.ps.toFixed(1) : '—', 1],
   ['Valuation', 'peg', 'PEG', r => (r.s.val || {}).peg, r => nz((r.s.val || {}).peg) ? r.s.val.peg.toFixed(2) : '—', 1],
   ['Earnings', 'l8', 'Beat Rate (8 Qtrs)', r => (r.s.earn || {}).l8, r => p0((r.s.earn || {}).l8), 1],
@@ -267,7 +268,7 @@ function ftable(id) { const T = FT[id]; if (!T) return ''; const pos = T.rows.so
   const ar = k => sk === k ? (sd > 0 ? ' ▲' : ' ▼') : '';
   return `<div class="ft-tb"><button type="button" class="ft-cust">⚙ Customize Columns</button><span>${C.length} columns · scroll sideways for more</span></div><div class="ft-w"><table class="ft" data-ft="${id}"><thead><tr class="ft-g"><th></th>${groups.map(g => `<th colspan="${g[1]}">${g[0]}</th>`).join('')}</tr><tr><th data-k="t">Stock${ar('t')}</th>${C.map(c => `<th data-k="${c[1]}">${c[2]}${ar(c[1])}</th>`).join('')}</tr></thead><tbody>${L.map(r => `<tr><td>${r.s.t ? `<a href="#/stock/${esc(r.t)}"><b>${esc(r.t)}</b></a>` : `<b>${esc(r.t)}</b>`}<small>${esc(r.s.n || '')}</small></td>${C.map(c => `<td>${c[4](r)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="mp-note">Tap any column heading to sort. Prices are the last close. Zacks Rank: 1 = Strong Buy, 5 = Strong Sell. Risk: 1 = low, 10 = high, across 12 risks. Yellow = earnings within 14 days.</p>`; }
 document.addEventListener('click', e => { const th = e.target.closest && e.target.closest('.ft th[data-k]'); if (!th) return; const tb = th.closest('.ft'), id = tb.dataset.ft, T = FT[id]; if (!T) return; const k = th.dataset.k;
-  T.sort = T.sort[0] === k ? [k, -T.sort[1]] : [k, ['t', 'zk', 'fpe', 'ps', 'peg', 'rsi', 'er', 'zir', 'rk', 'trk'].includes(k) ? 1 : -1]; const w = tb.closest('.ft-host'); if (!w) return; const sc = w.querySelector('.ft-w'), sl = sc ? sc.scrollLeft : 0, y = window.scrollY; w.innerHTML = ftable(id); const sc2 = w.querySelector('.ft-w'); if (sc2) sc2.scrollLeft = sl; window.scrollTo(window.scrollX, y); }); /* sorting keeps the sideways and page scroll position (Zev, Dec 3, 2026) */
+  T.sort = T.sort[0] === k ? [k, -T.sort[1]] : [k, ['t', 'zk', 'fpe', 'fpe2', 'ps', 'peg', 'rsi', 'er', 'zir', 'rk', 'trk'].includes(k) ? 1 : -1]; const w = tb.closest('.ft-host'); if (!w) return; const sc = w.querySelector('.ft-w'), sl = sc ? sc.scrollLeft : 0, y = window.scrollY; w.innerHTML = ftable(id); const sc2 = w.querySelector('.ft-w'); if (sc2) sc2.scrollLeft = sl; window.scrollTo(window.scrollX, y); }); /* sorting keeps the sideways and page scroll position (Zev, Dec 3, 2026) */
 const VIEWS = [['cards', 'Cards'], ['table', 'Table'], ['full', 'All Columns']];
 const viewBar = (key, cur) => `<div class="ft-vb" data-vk="${key}" role="group" aria-label="Choose view"><span>View</span>${VIEWS.map(v => `<button type="button" data-v="${v[0]}" class="${cur === v[0] ? 'on' : ''}">${v[1]}</button>`).join('')}</div>`;
 document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('.ft-vb button[data-v]'); if (!b) return; const bar = b.closest('.ft-vb'), key = bar.dataset.vk, host = bar.parentNode;
@@ -466,7 +467,7 @@ function wlViews() { if ((location.hash || '').split('?')[0] !== '#/watchlist') 
       <div><em>Score</em>${sc ? `<b class="mp-sc" style="background:${sc[0]};color:${sc[1]}">${s.ws}/10</b>` : '<b>—</b>'}</div><div><em>Upside</em><b>${sgn(up)}</b></div>
       <div><em>Analysts</em><b>${esc(A[7] || '—')}</b></div><div><em>1M</em><b>${sgn((s.ret || {}).r1m)}</b></div>
       <div><em>1Y</em><b>${sgn((s.ret || {}).r1y)}</b></div><div><em>Off high</em><b>${sgn((s.tech || {}).off)}</b></div>
-      <div><em>Fwd P/E</em><b>${(s.val || {}).fpe > 0 ? s.val.fpe.toFixed(1) : 'n/m'}</b></div><div><em>Risk</em><b style="color:${riskCol(rk)}">${rk == null ? '—' : rk.toFixed(1) + '/10'}</b></div>
+      <div><em>Fwd P/E</em><b>${(s.val || {}).fpe > 0 ? s.val.fpe.toFixed(1) : 'n/m'}</b></div><div title="${esc(twFP2.tip(s.t))}"><em>Fwd P/E 2Y</em><b>${twFP2.txt(s.t).replace('x', '')}</b></div><div><em>Risk</em><b style="color:${riskCol(rk)}">${rk == null ? '—' : rk.toFixed(1) + '/10'}</b></div>
       <div style="grid-column:1/-1"><em>Next earnings</em><b class="${d != null && d >= 0 && d <= 14 ? 'mp-er' : ''}">${d != null && d >= 0 ? esc(erF(s.earn.next)) : '—'}</b></div></div></a>`; }).join('');
   wrap.classList.add('wl-orig'); host.setAttribute('data-view', V);
   wrap.insertAdjacentHTML('beforebegin', viewBar('tw_wl_view', V) + `<div class="ft-cards">${cardsH}</div><div class="ft-host">${ftable('wl')}</div>`); }

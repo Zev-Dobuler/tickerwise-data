@@ -54,7 +54,7 @@ const C = [
   ['v50', 'vs 50-Day', 'Performance', s => s.tech.v50, v => pctc(v), cuts([-20, -10, 0, 10, 20], '%')], ['v200', 'vs 200-Day', 'Performance', s => s.tech.v200, v => pctc(v), cuts([-20, -10, 0, 10, 20], '%')],
   ['rsi', 'RSI (14)', 'Performance', s => s.tech.rsi, v => v == null ? '—' : `<span style="color:${v < 30 ? '#2F6BFF' : v > 70 ? '#E5484D' : 'inherit'};font-weight:${v < 30 || v > 70 ? 700 : 400}">${Math.round(v)}</span>`, [['Oversold (under 30)', null, 30], ['30 to 50', 30, 50], ['50 to 70', 50, 70], ['Overbought (over 70)', 70, null]], 1],
   ['beta', 'Beta', 'Performance', s => num(s.beta), v => n1(v, 2), [['Under 0.8', null, 0.8], ['0.8 to 1.2', 0.8, 1.2], ['1.2 to 2', 1.2, 2], ['Over 2', 2, null]], 1],
-  ['pe', 'P/E', 'Valuation', s => FN(s, 'P/E'), mult, MULT, 1], ['fpe', 'Forward P/E', 'Valuation', s => num(s.val.fpe), mult, MULT, 1],
+  ['pe', 'P/E', 'Valuation', s => FN(s, 'P/E'), mult, MULT, 1], ['fpe', 'Forward P/E', 'Valuation', s => num(s.val.fpe), mult, MULT, 1], ['fpe2', 'Forward P/E 2Y', 'Valuation', s => num(s.val.fpe2), mult, MULT, 1],
   ['peg', 'PEG', 'Valuation', s => num(s.val.peg), v => v == null ? '<span class="muted">—</span>' : v <= 0 ? '<span class="muted">n/m</span>' : `<span class="${v < 1 ? 'up' : v > 2.5 ? 'dn' : ''}">${v.toFixed(2)}</span>`, [['Under 1', 0.001, 1], ['1 to 2', 1, 2], ['2 to 3', 2, 3], ['Over 3', 3, null]], 1],
   ['ps', 'P/S', 'Valuation', s => num(s.val.ps), mult, [['Under 2x', 0.001, 2], ['2x to 5x', 2, 5], ['5x to 10x', 5, 10], ['10x to 20x', 10, 20], ['Over 20x', 20, null]], 1],
   ['fps', 'Forward P/S', 'Valuation', s => FN(s, 'Forward P/S'), mult, [['Under 2x', 0.001, 2], ['2x to 5x', 2, 5], ['5x to 10x', 5, 10], ['10x to 20x', 10, 20], ['Over 20x', 20, null]], 1],
@@ -142,7 +142,7 @@ function sorted(L) {
   return L.slice().sort((a, b) => { for (const [k, d] of ST.sort) { const c = CK[k]; if (!c) continue; let x = c[3](a), y = c[3](b); if (k === 'cons') { x = CONS[x]; y = CONS[y]; } if (['vgm', 'zv', 'zg', 'zm'].includes(k)) { x = GRADE[x]; y = GRADE[y]; }
     const nx = x == null || x === '', ny = y == null || y === ''; if (nx && ny) continue; if (nx) return 1; if (ny) return -1; const r = typeof x === 'string' ? x.localeCompare(y) : x - y; if (r) return r * d; } return b.ws - a.ws; });
 }
-const LOWFIRST = ['zk', 'pe', 'fpe', 'peg', 'ps', 'fps', 'pb', 'pfcf', 'eve', 'de', 'rsi', 'nx', 'sh', 'dtc', 'ir', 'dil', 'th'];
+const LOWFIRST = ['zk', 'pe', 'fpe', 'fpe2', 'peg', 'ps', 'fps', 'pb', 'pfcf', 'eve', 'de', 'rsi', 'nx', 'sh', 'dtc', 'ir', 'dil', 'th'];
 /* ---------- render ---------- */
 const css = `
 #s2 .s2-pre{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 12px}

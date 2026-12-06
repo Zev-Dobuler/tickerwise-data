@@ -12,7 +12,7 @@ const f0 = v => nz(v) ? (+v).toFixed(0) : '—', f1 = v => nz(v) ? (+v).toFixed(
 const CONS = { 'Strong Buy': 5, 'Moderate Buy': 4, Buy: 4, Hold: 3, 'Moderate Sell': 2, Sell: 1, 'Strong Sell': 1 };
 /* [category, metric, value(s), 1 higher better / -1 lower better, format] */
 const M = [
-  ['Valuation', 'Forward P/E', s => pos((s.val || {}).fpe), -1, mx], ['Valuation', 'Price/Sales', s => pos((s.val || {}).ps), -1, mx], ['Valuation', 'PEG', s => pos((s.val || {}).peg), -1, f1],
+  ['Valuation', 'Forward P/E', s => pos((s.val || {}).fpe), -1, mx], ['Valuation', 'Forward P/E 2Y', s => pos((s.val || {}).fpe2), -1, mx], ['Valuation', 'Price/Sales', s => pos((s.val || {}).ps), -1, mx], ['Valuation', 'PEG', s => pos((s.val || {}).peg), -1, f1],
   ['Valuation', 'Upside to analyst target', s => { const A = (TW.AN || {})[s.t], l = last(s.t); return A && nz(A[0]) && l ? (A[0] / l.c - 1) * 100 : null; }, 1, pc],
   ['Growth', 'Revenue growth (y/y)', s => n(s.rg), 1, pc], ['Growth', 'Growth pillar', s => n((s.P || {}).g), 1, f0], ['Growth', 'Earnings growth (y/y)', s => { const v = (s.earn || {}).yoy; return typeof v === 'number' ? v : null; }, 1, pc],
   ['Profitability', 'Gross margin', s => n((s.mg || {}).gross), 1, pc], ['Profitability', 'Operating margin', s => n((s.mg || {}).op), 1, pc], ['Profitability', 'Net margin', s => n((s.mg || {}).net), 1, pc], ['Profitability', 'Free cash flow margin', s => n((s.mg || {}).fcf), 1, pc], ['Profitability', 'Profitability pillar', s => n((s.P || {}).p), 1, f0],

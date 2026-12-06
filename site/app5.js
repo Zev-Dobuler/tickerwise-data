@@ -1,3 +1,16 @@
+/* Forward P/E 2Y (Zev, Dec 6, 2026): one more year of forward P/E, to the right of every Forward P/E column, sort and filter.
+   price ÷ expected EPS 13-24 months out (same blend as Forward P/E, one year later). Zacks consensus via Nasdaq.com, kit/fpe2.py. */
+(function () { const TW = window.TW || {}, P = TW.FP2 || {};
+  (TW.stocks || []).forEach(s => { s.val = s.val || {}; const x = P[s.t]; s.val.fpe2 = x && x[0] != null ? x[0] : null; });
+  const yr = s => s ? 'FY' + String(s).slice(-4) : '';
+  window.twFP2 = {
+    v: t => { const x = P[t]; return x && x[0] != null ? x[0] : null; },
+    txt: (t, d = 1) => { const x = P[t]; return !x || x[0] == null ? '—' : x[0] > 0 ? x[0].toFixed(d) + 'x' : 'n/m'; },
+    tip: t => { const x = P[t]; if (!x) return 'Forward P/E 2Y: price ÷ expected earnings 13 to 24 months out. No estimate for this stock.';
+      if (x[8] === 'nf') return 'Forward P/E 2Y: no analyst estimate yet for the year after ' + yr(x[5]) + '.';
+      if (x[8] === 'few') return 'Forward P/E 2Y: hidden, fewer than 3 analysts estimate that far out (' + (x[1] || 0) + ').';
+      return 'Forward P/E 2Y: price ÷ expected EPS 13 to 24 months out (' + yr(x[5]) + (x[6] ? ' and ' + yr(x[6]) : '') + ' blended), $' + x[2].toFixed(2) + ' a share. ' + x[1] + ' analysts, range $' + x[3].toFixed(2) + ' to $' + x[4].toFixed(2) + '. ' + (x[8] === 'neg' ? 'Losses expected, so n/m. ' : '') + 'Zacks consensus.'; } };
+})();
 /* Next-earnings dates read "July 5th", no year, everywhere on the site (Zev, Nov 24, 2026) */
 window.erFmt = d => { const m = /^(\d{4})-(\d\d)-(\d\d)/.exec(d || ''); if (!m) return d || ''; const n = +m[3], sf = n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th'; return ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][+m[2] - 1] + ' ' + n + sf; };
 /* ---------- Tickerwise new features (Nov 22, 2026): Market Heatmap, Fair Value, Analyst Target History, Revenue by Segment & Geography, Seasonality,

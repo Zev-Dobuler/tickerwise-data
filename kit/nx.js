@@ -17,6 +17,9 @@
        risks. Every fact must come from a source you read or from the site's data; never invent numbers or dates. Never mention Zev's portfolio. Add sotd.json to the
        commit (git add sotd.json). If nothing qualifies or research fails, keep the previous sotd.json (the page then falls back to its own daily pick) and say so in the
        hand-over.
+   (0e) FORWARD P/E 2Y EPS (added Dec 6, 2026; weekly is enough: run it on Mondays, or whenever eps_fy.json in the repo is over 7 days old): in the
+       Browser pane open https://www.nasdaq.com/market-activity/stocks/amd/earnings and run pullEPS() (block below) with window.TK set; save window.__OUT to
+       /home/claude/tw2/data/eps_fy_raw.json. run.sh then runs kit/fpe2.py (Forward P/E 2Y) and keeps the pull in the repo as eps_fy.json.
    (0d) BEST DAYS & MONTHS (added Dec 4, 2026): on a finance.yahoo.com (or query1.finance.yahoo.com) tab run pullDOW() (block below) and save window.__OUT to
        /home/claude/tw2/data/dow_raw.json; run.sh appends the new closes to the repo's dow.json (kit/dow.py) and commits it. It drops today's bar when the US market
        is still open. Without it the #/best-days page keeps its last closes.
@@ -119,3 +122,10 @@ async function pullDOW() { const IX = { SPX: '^GSPC', NDX: '^IXIC', DJI: '^DJI',
   for (const [k, t] of Object.entries(IX)) { try { const j = await fetch('https://query1.finance.yahoo.com/v8/finance/chart/' + encodeURIComponent(t) + '?range=1mo&interval=1d').then(r => r.json()), r = j.chart.result[0], q = r.indicators.quote[0], tz = r.meta.gmtoffset || 0;
       O[k] = r.timestamp.map((x, i) => [Math.floor((x + tz) / 86400), q.close[i], q.open[i]]).filter(a => a[1] != null && !(open && a[0] >= today)); } catch (e) { } }
   window.__OUT = JSON.stringify(O); window.__done = 1; return Object.fromEntries(Object.entries(O).map(([k, v]) => [k, v.length])); }
+
+/* (0e) Zacks consensus EPS by fiscal year, via Nasdaq.com (Forward P/E 2Y). Run on a www.nasdaq.com tab. */
+async function pullEPS() { window.__OUT = null; const out = {}, sleep = ms => new Promise(r => setTimeout(r, ms));
+  for (const t of window.TK) { try { const r = await fetch('https://api.nasdaq.com/api/analyst/' + encodeURIComponent(t.replace('-', '.')) + '/earnings-forecast').then(r => r.json());
+    const rows = r && r.data && r.data.yearlyForecast && r.data.yearlyForecast.rows; out[t] = rows ? rows.map(x => [x.fiscalEnd, x.consensusEPSForecast, x.lowEPSForecast, x.highEPSForecast, x.noOfEstimates]) : null; } catch (e) { out[t] = null; }
+    await sleep(250); }
+  window.__OUT = JSON.stringify({ asof: new Date().toISOString().slice(0, 10), src: 'Zacks consensus via Nasdaq.com', d: out }); return Object.keys(out).length; }
