@@ -119,6 +119,24 @@ const PRE = [
   ['Short Squeeze Watch', 'Short interest over 10% and above the 50-day', s => g(s, 'sh') > 10 && g(s, 'v50') > 0],
   ['Beaten-Down Quality', '30%+ off the high with a score of 7+', s => g(s, 'off') <= -30 && s.ws >= 7]
 ];
+/* one-sentence explanations for the ready-made screens (Zev, Dec 7, 2026): shown beside the pills when one is picked, and on hover */
+const PEX = {
+  'Top Scores': 'Stocks with a Tickerwise Score of 8 or more. Our 1–10 score blends momentum, earnings, growth, profitability and financial health into one number.',
+  'Analyst Favorites': 'Wall Street rates them Strong or Moderate Buy, and the average price target is at least 20% above today\'s price.',
+  'Deep Value': 'Priced under 15 times next year\'s earnings, yet still scoring 6+. Cheap, but not broken.',
+  'Cheap Growth': 'Revenue growing over 15% a year, with a PEG under 1.5: the price is low compared with how fast earnings are growing.',
+  'Momentum': 'Above the 200-day average, up over the last 3 months, with RSI between 50 and 70. Strong trend, not yet overheated.',
+  'Oversold Bounce': 'RSI under 30 (heavily sold) but a score of 6+. Good companies that may have fallen too far, too fast.',
+  'Fast Growers': 'Revenue growing more than 30% a year, the fastest growers on the site.',
+  'Profitable Growth': 'Revenue growth of 15%+ and a net margin of 15%+. Growing fast and already making real money.',
+  'Quality Compounders': 'Return on invested capital 15%+, debt below equity, and a net margin of 10%+. The kind of business that grows its value year after year.',
+  'Beat Machines': 'Beat earnings estimates in at least 7 of the last 8 quarters. They keep promising low and delivering high.',
+  'Earnings Soon': 'Report earnings in the next 14 days. Expect bigger moves around the report.',
+  'Smart Money': 'At least 3 famous investors own the stock, based on their latest public filings.',
+  'Insider Buying': 'Company insiders bought more shares than they sold. Insiders sell for many reasons but buy for one.',
+  'Short Squeeze Watch': 'Over 10% of shares are sold short, and the price is above the 50-day average. If the rise continues, short sellers may be forced to buy back.',
+  'Beaten-Down Quality': '30% or more below the 52-week high, with a score of 7+. Strong companies on sale.'
+};
 /* ---------- state ---------- */
 const FKEYS = C.filter(c => c[5]).map(c => c[0]);
 let ST = { q: '', th: '', sec: '', f: {}, cons: [], acc: [], ch: {}, pre: '', sort: [['ws', -1]], hide: [], open: false };
@@ -149,6 +167,7 @@ const css = `
 #s2 .s2-pre button{border:1.5px solid #F28C28;background:#fff;color:#C2410C;font:700 12.5px 'Inter',sans-serif;padding:6px 11px;border-radius:999px;cursor:pointer}
 #s2 .s2-pre button.on{background:#F28C28;color:#fff}
 #s2 .s2-pre button.clr{border-color:#0F172A;color:#0F172A}
+#s2 .s2-ex{flex:1 1 320px;min-width:0;align-self:center;font:500 13.5px/1.5 'Inter',sans-serif;color:#334155;background:#FFF7ED;border:1px solid #FED7AA;border-radius:10px;padding:7px 12px}#s2 .s2-ex b{color:#C2410C;font-weight:700}
 #s2 .s2-clr{border:1.5px solid #C00000;background:#fff;color:#C00000;font:700 12.5px 'Inter',sans-serif;padding:6px 12px;border-radius:999px;cursor:pointer;white-space:nowrap}#s2 .s2-clr:hover{background:#C00000;color:#fff}#s2 .s2-clr.off{opacity:.4;cursor:default;border-color:#94A3B8;color:#64748B;background:#fff}
 #s2 .s2-clrg{margin-left:8px;border:0;background:#FEE2E2;color:#B91C1C;font:700 11px 'Inter',sans-serif;padding:3px 9px;border-radius:999px;cursor:pointer;text-transform:none;letter-spacing:0;vertical-align:middle}#s2 .s2-clrg:hover{background:#C00000;color:#fff}
 #s2 .s2-bar{display:inline-block;width:34px;height:6px;border-radius:3px;background:#EEF2F7;margin-right:6px;vertical-align:middle;overflow:hidden}#s2 .s2-bar i{display:block;height:100%}
@@ -222,7 +241,7 @@ function view() {
   const grp = []; vis.forEach(c => { const l = grp[grp.length - 1]; if (l && l[0] === c[2]) l[1]++; else grp.push([c[2], 1]); });
   const arrow = k => { const i = ST.sort.findIndex(x => x[0] === k); return i < 0 ? '' : `<span class="ar">${ST.sort[i][1] > 0 ? '▲' : '▼'}${ST.sort.length > 1 ? i + 1 : ''}</span>`; };
   const M = mine();
-  return `<div style="font:800 12px 'Inter',sans-serif;color:#64748B;letter-spacing:.06em;text-transform:uppercase;margin:18px 0 8px">Ready-made screens · click to load</div><div class="s2-pre">${PRE.map(p => `<button type="button" data-pre="${esc(p[0])}" title="${esc(p[1])}" class="${ST.pre === p[0] ? 'on' : ''}">${esc(p[0])} (${S.filter(s => { const o = ST.pre; ST.pre = p[0]; const r = pass(s); ST.pre = o; return r; }).length})</button>`).join('')}<button type="button" class="clr" data-clear>Clear all filters</button></div>
+  return `<div style="font:800 12px 'Inter',sans-serif;color:#64748B;letter-spacing:.06em;text-transform:uppercase;margin:18px 0 8px">Ready-made screens · click to load</div><div class="s2-pre">${PRE.map(p => `<button type="button" data-pre="${esc(p[0])}" title="${esc(PEX[p[0]] || p[1])}" class="${ST.pre === p[0] ? 'on' : ''}">${esc(p[0])} (${S.filter(s => { const o = ST.pre; ST.pre = p[0]; const r = pass(s); ST.pre = o; return r; }).length})</button>`).join('')}${ST.pre && PEX[ST.pre] ? `<div class="s2-ex"><b>${esc(ST.pre)}:</b> ${esc(PEX[ST.pre])}</div>` : ''}</div>
     ${0 && M.length ? `<div class="s2-mine"><span class="muted" style="font-size:12px;font-weight:700">My screens:</span>${M.map((m, i) => `<button type="button" data-load="${i}">${esc(m.n)}</button>`).join('')}</div>` : ''}
     <div class="s2-top"><input id="s2q" placeholder="Search ticker, company or theme" value="${esc(ST.q)}">
       <select id="s2th"><option value="">All themes</option>${[...new Set(S.map(s => s.th))].sort().map(x => `<option ${x === ST.th ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select>
