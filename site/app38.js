@@ -76,6 +76,26 @@ document.addEventListener('click', e => { const b = e.target && e.target.closest
   if (e.target && e.target.closest && e.target.closest('#thper button, #threset')) TS2.on = false; }, true);
 window.addEventListener('hashchange', () => { if (!/^#\/themes/.test(location.hash)) TS2.on = false; });
 
+/* Themes page cards: Avg 1 Week, 1 Month, 3 Months and 1 Year on every card (Zev, Dec 6, 2026), same math as the period bar (TWX.chgP average over the theme's stocks).
+   Replaces the base card's single "Avg 1-year" row; when the period bar shows one of these four, that row is bolded and the duplicate highlight row is hidden. */
+const TAV = [['1W', 'Avg 1 week'], ['1M', 'Avg 1 month'], ['3M', 'Avg 3 months'], ['1Y', 'Avg 1 year']];
+const sgn = v => v == null ? '—' : (v > 0 ? '+' : v < 0 ? '\u2212' : '') + Math.abs(v).toFixed(Math.abs(v) >= 100 ? 0 : 1) + '%';
+function themeAvgs() {
+  const grid = $('#thgrid'); if (!grid) return; const CP = (window.TWX || {}).chgP; if (!CP) return;
+  const per = txt($('#thper button.on')) || '1M';
+  $$('a.card.scard', grid).forEach(a => { if (a.dataset.avg === per) return; a.dataset.avg = per;
+    const name = decodeURIComponent((a.getAttribute('href') || '').replace('#/theme/', '')), L = S.filter(x => x.th === name);
+    $$('.sc-row[data-av]', a).forEach(r => r.remove());
+    const rows = $$('.sc-row', a), y1 = rows.find(r => /^Avg 1-year/.test(txt($('span', r)))), hl = rows.find(r => /^Avg .* change/.test(txt($('span', r))));
+    const anchor = y1 || hl || rows[rows.length - 1]; if (!anchor) return;
+    const frag = document.createDocumentFragment();
+    TAV.forEach(([k, lab]) => { const v = L.map(x => CP(x.t, k)).filter(x => x != null && !Number.isNaN(x)), m = v.length ? v.reduce((p, q) => p + q, 0) / v.length : null;
+      const d = document.createElement('div'); d.className = 'sc-row'; d.dataset.av = k; const on = k === per;
+      d.innerHTML = `<span>${lab}${v.length && v.length < L.length ? ` <small class="muted">(${v.length} of ${L.length})</small>` : ''}</span><b class="${m > 0 ? 'up' : m < 0 ? 'dn' : ''}"${on ? ' style="font-size:1.15em"' : ''}>${sgn(m)}</b>`; frag.appendChild(d); });
+    anchor.after(frag); if (y1) y1.style.display = 'none';
+    if (hl) hl.style.display = TAV.some(x => x[0] === per) ? 'none' : ''; });
+}
+
 /* ---------- 2. Pop-up percentages: green bold up, red bold down ---------- */
 const TIP = '.tw-tip,.r5-tip,.ptl-tip,.tm-tip,.th-tip,.bx-tip,.t36-tip,.tq-tip,.ch-tip,.tip,[class*="-tip "],[class$="-tip"],[class*="tooltip"],[role="tooltip"]';
 const UP = '#00995A', DN = '#D72B45', UPd = '#4ADE80', DNd = '#FF8A8A';
@@ -106,7 +126,7 @@ const tipOf = n => { const el = n && (n.nodeType === 1 ? n : n.parentElement); r
 
 /* ---------- one observer for both ---------- */
 let q = null;
-const run = () => { q = null; try { tiles(); baseTable(); compareRow(); themeSort(); } catch (e) { console.warn('app38', e); } };
+const run = () => { q = null; try { tiles(); baseTable(); compareRow(); themeSort(); themeAvgs(); } catch (e) { console.warn('app38', e); } };
 new MutationObserver(M => {
   const roots = new Set();
   M.forEach(m => { const r = tipOf(m.target); if (r) roots.add(r); m.addedNodes && m.addedNodes.forEach(n => { if (n.nodeType === 1) { if (n.matches && n.matches(TIP)) roots.add(n); else { const r2 = tipOf(n); if (r2) roots.add(r2); } } }); });
