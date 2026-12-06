@@ -205,7 +205,7 @@ function bannerFor(r) {
   }; return B[r];
 }
 function ensureBanner() {
-  const r = rt(), k = r[0] || 'home'; if (k === 'social' && r[1]) return; if (k === 'paper') return; const b = bannerFor(k); if (!b) return;
+  const r = rt(), k = r[0] || 'home'; if (k === 'social' && r[1]) return; if (k === 'paper') return; if (k === 'insights') return; /* Research Desk banner removed from Insights (Zev, Dec 6, 2026: "not needed"); retired-sections log */ const b = bannerFor(k); if (!b) return;
   if ($('.tq-sec[data-k="' + k + '"]', app)) return; $$('.tq-sec', app).forEach(e => e.remove());
   const sec = document.createElement('section'); sec.className = 'tq-sec'; sec.dataset.k = k; sec.innerHTML = `<div class="wrap">${banner(...b)}</div>`;
   if (k === 'home') { const hero = app.firstElementChild; if (!hero) return; hero.after(sec); }
