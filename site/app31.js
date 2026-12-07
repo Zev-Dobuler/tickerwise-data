@@ -289,7 +289,7 @@ const getView = key => { let v = ''; try { v = localStorage.getItem(key) || ''; 
 /* holdings cards on desktop (their styles were phone-only, so Cards on a computer showed bare text; Dec 7, 2026) */
 .mp-hc>a{display:block;border:1.5px solid var(--line,#E2E8F0);border-radius:14px;padding:12px 14px;text-decoration:none;color:#0B1B3F;background:#fff;min-width:0}.mp-hc>a:hover{border-color:#93C5FD;box-shadow:0 4px 14px rgba(15,23,42,.06)}
 .mp-hc .r1{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.mp-hc .r1 b{font:800 17px 'Space Grotesk',sans-serif}.mp-hc .r1 span{font:800 16px Inter,sans-serif}.mp-hc .nm{font-size:12px;color:#64748B;margin:1px 0 8px}
-.mp-hc .g{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12.5px}.mp-hc .g div{display:flex;justify-content:space-between;gap:6px;min-width:0}.mp-hc .g em{font-style:normal;color:#64748B}
+.mp-hc .g{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:12.5px}.mp-hc .g div{display:flex;justify-content:space-between;gap:6px;min-width:0}.mp-hc .g em{font-style:normal;color:#64748B}.mp-hc .mp-sc{display:inline-block;height:20px;line-height:20px;padding:0 8px!important;border-radius:999px}.mp-hc .up{color:#047857;font-weight:700}.mp-hc .dn{color:#B91C1C;font-weight:700}
 @media(min-width:641px){[data-view=cards] .mp-hc{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}}`; document.head.appendChild(c); }
 function holdings(R) {
   const v = (h, k) => k === 'ws' ? (h.s || {}).ws : k === 'up' ? upside(h) : k === 'er' ? daysTo(((h.s || {}).earn || {}).next) : k === 'lt' ? h.ltQ : k === 't' ? h.t : h[k];
