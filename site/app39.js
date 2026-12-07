@@ -88,8 +88,9 @@ function data() {
     all = S.map(s => { let c = CAP ? CAP(s.t) : null; if (!(c > 0)) c = AUM[s.t] > 0 ? AUM[s.t] : null; return { t: s.t, n: s.n, g: (ST.v === 'th' ? s.th : s.sec) || 'Other', r: CP(s.t, ST.p), pg: 1, cap: c }; }); }
   const G = {}; all.forEach(o => { (G[o.g] = G[o.g] || []).push(o); });
   const groups = Object.entries(G).map(([g, L]) => { const has = L.filter(o => o.r != null && isFinite(o.r)).sort((a, b) => b.r - a.r);
-    const eq = has.length ? has.reduce((a, b) => a + b.r, 0) / has.length : null, wl = has.filter(o => o.cap > 0), wt = wl.reduce((a, b) => a + b.cap, 0);
-    const cw = wt > 0 ? wl.reduce((a, b) => a + b.r * b.cap, 0) / wt : null, fb = ST.w === 'cap' && cw == null && eq != null;
+    /* size at the START of the period (today's value ÷ (1 + return)), the way an index holds it: weighting by today's size would over-count the stocks that already soared */
+    const eq = has.length ? has.reduce((a, b) => a + b.r, 0) / has.length : null, wl = has.filter(o => o.cap > 0 && o.r > -100).map(o => ({ r: o.r, w: o.cap / (1 + o.r / 100) })), wt = wl.reduce((a, b) => a + b.w, 0);
+    const cw = wt > 0 ? wl.reduce((a, b) => a + b.r * b.w, 0) / wt : null, fb = ST.w === 'cap' && cw == null && eq != null;
     return { g, L, has, avg: ST.w === 'cap' && cw != null ? cw : eq, fb, nw: wl.length, cap: wt, up: has.filter(o => o.r > 0).length }; });
   groups.sort((a, b) => (b.avg == null ? -1e9 : b.avg) - (a.avg == null ? -1e9 : a.avg));
   const ranked = all.filter(o => o.r != null && isFinite(o.r)).sort((a, b) => b.r - a.r);
@@ -117,7 +118,7 @@ function render() {
       const L = g.has[0], Z = g.has[g.has.length - 1];
       return `<tr class="${zone(i)}"><td class="pos">${i < 3 ? MED[i] : i + 1}</td><td class="l"><a href="#ch-${i}">${esc(g.g)}</a>${i === 0 ? '<span class="ch-zone c">Champion</span>' : zone(i) === 'rel' ? '<span class="ch-zone r">Relegation</span>' : ''}</td><td><b class="${cls(g.avg)}">${pct(g.avg)}</b>${g.fb ? '*' : ''}</td><td>${g.up} of ${g.has.length}</td>
         <td class="l"><a${L.pg ? ` href="#/stock/${esc(L.t)}"` : ''}>${esc(L.t)}</a> <b class="${cls(L.r)}">${pct(L.r)}</b></td><td class="l hp">${g.has.length > 1 ? `<a${Z.pg ? ` href="#/stock/${esc(Z.t)}"` : ''}>${esc(Z.t)}</a> <b class="${cls(Z.r)}">${pct(Z.r)}</b>` : '—'}</td></tr>`; }).join('')}</tbody></table></div>
-    <p class="ch-nt" style="margin-top:8px">Click any column to sort; click again to flip. Pos and the medals always show the rank by average return. Average = ${ST.w === 'cap' ? `the ${word}'s return with each stock weighted by its market value (funds by their assets), the way the indexes are built` : `the simple average of the ${word}'s stocks, each counted equally`}. Up = how many of them rose.${G.some(g => g.fb) ? ' * No sizes available, so counted equally.' : ''}</p>`);
+    <p class="ch-nt" style="margin-top:8px">Click any column to sort; click again to flip. Pos and the medals always show the rank by average return. Average = ${ST.w === 'cap' ? `the ${word}'s return with each stock weighted by its market value at the start of the period (funds by their assets), the way the indexes are built` : `the simple average of the ${word}'s stocks, each counted equally`}. Up = how many of them rose.${G.some(g => g.fb) ? ' * No sizes available, so counted equally.' : ''}</p>`);
   /* group cards: podium + list + relegation zone */
   const cards = G.map((g, i) => { const H = g.has, n = H.length, kTop = Math.min(ST.n, Math.ceil(n / 2)), kBot = Math.min(ST.n, n - kTop), topL = H.slice(0, kTop), botL = kBot ? H.slice(n - kBot) : [];
     const pod = topL.slice(0, 3), podH = pod.length === 3 ? `<div class="ch-pod">${[1, 0, 2].map(j => { const s = pod[j]; return `<a class="p${j + 1}"${s.pg ? ` href="#/stock/${esc(s.t)}"` : ''} title="${esc(s.n)}"><span class="m">${MED[j]}</span><span class="t">${esc(s.t)}</span><span class="v ${cls(s.r)}">${pct(s.r)}</span><span class="blk">${j + 1}</span></a>`; }).join('')}</div>` : '';
