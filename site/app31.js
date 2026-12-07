@@ -225,7 +225,7 @@ function movers(R) { setTimeout(mvFit, 0); setTimeout(mvFit, 400); const H = (R.
     <div class="mv-hd"><b class="${cl(tot)}">${tot > 0 ? '+' : ''}${usdW(tot)}</b><span class="${cl(totP)}">${totP != null ? pct(totP, 2) : ''}</span><small>${lab}${span ? ' · holdings bought during the period count from their buy date' : ''}</small></div>
     ${bar}<p class="mv-by">Ranked by ${byU ? 'dollar impact on your portfolio' : 'the stock’s own % move (any size of position)'}</p>
     <div class="mv-2">${col(gain, true)}${col(lose, false)}</div>
-    ${oth.length ? `<div class="mv-r mv-o"><a><b>Everything else</b><small>${oth.length} holding${oth.length === 1 ? '' : 's'}</small></a><span></span><span></span><b class="${cl(othImp)}">${othImp > 0 ? '+' : ''}${usdW(othImp)}</b></div>` : ''}</div>`; }
+    </div>`; }
 
 if (!window.__mvBound) { window.__mvBound = 1; window.addEventListener('resize', () => mvFit());
   document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-mov],[data-movm]'); if (!b) return; if (b.dataset.movm) { MOVM = b.dataset.movm; } else { MOVP = b.dataset.mov; try { localStorage.setItem('tw_mp_mov', MOVP); } catch (x) {} } const c = document.getElementById('mp-mov'); if (c && window.__mvR) { const t = document.createElement('div'); t.innerHTML = movers(window.__mvR); if (t.firstElementChild) c.replaceWith(t.firstElementChild); } });
