@@ -154,17 +154,13 @@ function form() { const k = FORM.k;
     <datalist id="mp-dl">${S.map(s => `<option value="${esc(s.t)}">${esc(s.n || '')}</option>`).join('')}</datalist>
     <p class="mp-note" id="mp-msg">Tip: pick a date and stock and the price fills in with that day's close; change it to what you actually paid. Live values cover the ${S.length} stocks Tickerwise tracks; other tickers show your cost only.</p>`; }
 
+/* "Needs Attention" replaced by earnings only (Zev, Dec 7, 2026: "remove that section ... unless upcoming earnings in the next 14 days") */
 function attention(R) { const A = [];
   R.open.forEach(h => { const s = h.s || {}, de = daysTo((s.earn || {}).next);
-    if (de != null && de >= 0 && de <= 7) A.push([0, '📅', `<b>${esc(h.t)}</b> reports earnings ${de === 0 ? 'today' : de === 1 ? 'tomorrow' : 'in ' + de + ' days'} (${esc(erF(s.earn.next))}).`]);
-    if (h.dayP != null && Math.abs(h.dayP) >= 5) A.push([1, h.dayP > 0 ? '🚀' : '📉', `<b>${esc(h.t)}</b> moved ${pct(h.dayP)} on the last trading day.`]);
-    if (nz(s.ws) && s.ws <= 4) A.push([2, '🔻', `<b>${esc(h.t)}</b> has a low Tickerwise Score of ${s.ws}/10. <a href="#/stock/${esc(h.t)}">See why</a>.`]);
-    if (h.w != null && h.w > 20) A.push([3, '⚖️', `<b>${esc(h.t)}</b> is ${h.w.toFixed(0)}% of your portfolio.`]);
-    if (h.warn) A.push([0, '⚠️', `<b>${esc(h.t)}</b>: ${esc(h.warn)}`]); });
-  const dropped = (window.__mpDrop || []).filter(x => R.open.some(h => h.t === x[0]));
-  dropped.forEach(x => A.push([2, '📉', `<b>${esc(x[0])}</b>'s Tickerwise Score fell from ${x[1]} to ${x[2]} over the last week.`]));
+    if (de != null && de >= 0 && de <= 14) A.push([de, `<b><a href="#/stock/${esc(h.t)}/earnings">${esc(h.t)}</a></b> reports earnings ${de === 0 ? 'today' : de === 1 ? 'tomorrow' : 'in ' + de + ' days'} (${esc(erF(s.earn.next))}).`]); });
+  if (!A.length) return '';
   A.sort((a, b) => a[0] - b[0]);
-  return card('Needs Attention', A.length ? A.length + ' item' + (A.length === 1 ? '' : 's') : 'all clear', A.length ? `<div class="mp-att">${A.slice(0, 10).map(a => `<div><span>${a[1]}</span><span>${a[2]}</span></div>`).join('')}</div>` : '<p style="margin:0">✅ Nothing urgent: no earnings this week, no big moves, no weak scores and no oversized positions.</p>'); }
+  return card('Earnings In The Next 14 Days', A.length + ' stock' + (A.length === 1 ? '' : 's'), `<div class="mp-att">${A.map(a => `<div><span>📅</span><span>${a[1]}</span></div>`).join('')}</div>`); }
 
 const COLS = [['t', 'Stock'], ['q', 'Shares'], ['avg', 'Avg Cost'], ['px', 'Price'], ['dayP', 'Today'], ['val', 'Value'], ['w', '% of Portfolio'], ['un', 'Gain $'], ['unP', 'Gain %'], ['lt', 'Long-Term / Short-Term'], ['ws', 'Score'], ['up', 'Analyst Upside'], ['er', 'Next Earnings']];
 /* ===== Views (Zev, Dec 3, 2026): Cards · Table · All Columns, on My Portfolio and the Watchlist. "All Columns" is one stock per row
