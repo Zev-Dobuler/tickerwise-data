@@ -1,5 +1,5 @@
 /* Tickerwise app40 (Dec 7, 2026): Screener header pop-ups (Zev: "a pop-up for every header that gives an explanation of what it means and how it's
-   calculated, on both Earnings Setups and All Stocks"), and the Best Earnings Reaction screen highlighted in yellow.
+   calculated, on both Earnings Setups and All Stocks"), and the explanation of the picked ready-made screen highlighted in yellow.
    Works on the rendered tables: #s2 (All Stocks, app28) and #es-t (Earnings Setups), by each header's data-k. */
 (function () {
 if (window.TWP40) return; window.TWP40 = 1;
@@ -113,10 +113,9 @@ const css = document.createElement('style'); css.textContent = `
 .tw-htip{position:fixed;z-index:9999;max-width:min(320px,calc(100vw - 16px));background:#0B1B3F;color:#fff;border-radius:10px;padding:9px 12px;font:500 12.5px/1.5 Inter,sans-serif;box-shadow:0 8px 22px rgba(11,27,63,.28);pointer-events:none;display:none;text-transform:none;letter-spacing:0;text-align:left;white-space:normal}
 .tw-htip b{display:block;font:800 13px Inter,sans-serif;margin-bottom:3px;color:#FCD34D}.tw-htip i{display:block;font-style:normal;color:#CBD5E1;margin-top:4px}
 #s2 thead th[data-k],#es-t thead th[data-k]{cursor:help}
-/* Best Earnings Reaction screen stands out (Zev, Dec 7, 2026) */
-.es-pre[data-p="Best Earnings Reaction"]{background:#FFE45C!important;color:#3B2F00!important;box-shadow:0 0 0 2px #E0A800 inset,0 2px 8px rgba(224,168,0,.35)!important;font-weight:800!important}
-.es-pre[data-p="Best Earnings Reaction"]:hover{background:#FFD92E!important}
-.es-pre[data-p="Best Earnings Reaction"].on,.es-pre[data-p="Best Earnings Reaction"].active,.es-pre[data-p="Best Earnings Reaction"][aria-pressed="true"]{background:#F5B700!important;color:#1a1a1a!important;box-shadow:0 0 0 3px #B45309 inset,0 3px 10px rgba(180,83,9,.35)!important}
+/* the explanation of whichever ready-made screen is picked, highlighted in yellow (Zev, Dec 7, 2026) */
+#es-desc p.es-desc,#s2 .s2-ex{background:#FFF6CC!important;border:2px solid #F5C400!important;border-radius:10px!important;color:#3B2F00!important}
+#es-desc p.es-desc b,#s2 .s2-ex b{color:#8A5A00!important}
 `; document.head.appendChild(css);
 const tip = document.createElement('div'); tip.className = 'tw-htip'; document.body.appendChild(tip);
 let cur = null;
