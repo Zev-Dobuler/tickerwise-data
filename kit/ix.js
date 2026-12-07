@@ -3,7 +3,10 @@
    1. On a stockanalysis.com tab: pullIX() -> {read, T:{sym:[name, sector, marketCap $B, index bits (1 = S&P 500, 2 = Nasdaq-100, 4 = Dow 30), 1-day %]}}.
       Save as /home/claude/tw2/data/ix_raw.json.
    2. On a finance.yahoo.com tab: set window.IXT = Object.keys(ix_raw.T), then pullIXR() -> {sym:[1W %, 1M %, 3M %, YTD %, 1Y %, 1D %]} (daily closes, 1 year; also ^GSPC ^IXIC ^NDX ^DJI).
-      Save as /home/claude/tw2/data/ixr_raw.json. kit/ix.py merges both into nx_new.json key IX. */
+      Save as /home/claude/tw2/data/ixr_raw.json. kit/ix.py merges both into nx_new.json key IX.
+   3. MARKET STRIP (Dec 7, 2026; the Yahoo-style strip on top of My Portfolio): on the same finance.yahoo.com tab run pullStrip(), poll window.__done until
+      it equals window.__total (9), then read window.__OUT (small, one get_page_text) and save it as /home/claude/tw2/data/strip_raw.json.
+      run.sh checks it (9 rows, today's or the last trading day's session) and publishes it as strip.json (public: index/commodity levels only). */
 
 window.pullIX = async () => { window.__done = 0; window.__total = 14; window.__OUT = null;
   const res = (d, i) => { const v = d[i]; if (Array.isArray(v)) return v.map(x => res(d, x)); if (v && typeof v === 'object') { const o = {}; for (const k in v) o[k] = res(d, v[k]); return o; } return v; };
@@ -26,3 +29,14 @@ window.pullIXR = async () => { IXT = IXT.filter(t => t[0] !== '^').concat(['^GSP
       o[t] = [pc(at(L[0] - 7)), pc(at(L[0] - 30)), pc(at(L[0] - 91)), pc(at(y0)), D[0][0] <= L[0] - 360 ? pc(at(L[0] - 365)) : null, +((L[1] / D[D.length - 2][1] - 1) * 100).toFixed(2)]; } catch (e) {} window.__done++; };
   for (let i = 0; i < IXT.length; i += 6) await Promise.all(IXT.slice(i, i + 6).map(go));
   window.__OUT = JSON.stringify(o); return Object.keys(o).length; };
+
+window.pullStrip = async () => { const S = [['^GSPC', 'S&P 500'], ['^DJI', 'Dow 30'], ['^IXIC', 'Nasdaq'], ['^RUT', 'Russell 2000'], ['^TNX', '10-Yr Bond'], ['^VIX', 'VIX'], ['GC=F', 'Gold'], ['BTC-USD', 'Bitcoin'], ['CL=F', 'Crude Oil']];
+  window.__done = 0; window.__total = S.length; window.__OUT = null; const rows = [];
+  const r4 = v => v == null ? null : +(+v).toPrecision(6);
+  for (const [s, n] of S) { let row = null;
+    for (let k = 0; k < 3 && !row; k++) { try { const j = await fetch('https://query1.finance.yahoo.com/v8/finance/chart/' + encodeURIComponent(s) + '?range=1d&interval=5m').then(r => r.json());
+        const r = j.chart.result[0], m = r.meta, cl = (r.indicators.quote[0].close || []), pts = cl.filter(v => v != null).map(r4);
+        if (m.regularMarketPrice != null && m.chartPreviousClose != null) row = [s, n, r4(m.regularMarketPrice), r4(m.chartPreviousClose), new Date(m.regularMarketTime * 1000).toISOString(), pts]; } catch (e) {}
+      if (!row) await new Promise(r => setTimeout(r, 1500)); }
+    if (row) rows.push(row); window.__done++; }
+  window.__OUT = JSON.stringify({ read: new Date().toISOString(), S: rows }); return rows.length; };

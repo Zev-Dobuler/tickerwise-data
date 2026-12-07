@@ -29,11 +29,12 @@ cd "$R"
 [ -f /home/claude/tw2/data/whatsup.json ] && cp /home/claude/tw2/data/whatsup.json wh.json
 [ -f /home/claude/tw2/data/qhist.json ] && cp /home/claude/tw2/data/qhist.json qh.json
 [ -f /home/claude/tw2/data/nx.json ] && cp /home/claude/tw2/data/nx.json nx.json
+[ -f /home/claude/tw2/data/strip_raw.json ] && python3 -c "import json;d=json.load(open('/home/claude/tw2/data/strip_raw.json'));assert len(d['S'])>=6 and all(len(r)==6 for r in d['S']);json.dump(d,open('strip.json','w'),separators=(',',':'))" || echo 'strip skipped: My Portfolio market strip keeps the previous data'
 [ -f /home/claude/tw2/data/lt_raw.json ] && python3 -c "import json,sys;d=json.load(open('/home/claude/tw2/data/lt_raw.json'));assert len(d['M'])>30 and len(d['T'])>300 and d.get('brl');json.dump(d,open('lt.json','w'),separators=(',',':'))" || echo "lt pull incomplete: lt.json keeps the previous data"
 python3 "$K/dow.py" "$R" || echo "dow failed: Best Days & Months keeps the previous data"
 node "$K/ts.js" "$R" || echo "ts failed: Support & Resistance and Technical Breakouts keep the previous data"
 python3 "$K/fpe2.py" "$R" || echo "fpe2 failed: Forward P/E 2Y keeps the previous data"
-git -c user.email=noreply@anthropic.com -c user.name=Claude add pub.json.gz priv.bin px.json scores_hist.json $( [ -f ts.json ] && echo ts.json ) $( [ -d tsd ] && echo tsd ) $( [ -f shares.json ] && echo shares.json ) $( [ -f sotd.json ] && echo sotd.json ) $( [ -f dow.json ] && echo dow.json ) $( [ -f eps_fy.json ] && echo eps_fy.json ) $( [ -f mk2.json ] && echo mk2.json ) $( [ -f qs.json ] && echo qs.json ) $( [ -f bb.json ] && echo bb.json ) $( [ -f zs.json ] && echo zs.json ) $( [ -f wh.json ] && echo wh.json ) $( [ -f qh.json ] && echo qh.json ) $( [ -f nx.json ] && echo nx.json ) $( [ -f lt.json ] && echo lt.json ) $( [ -d seo ] && echo seo )
+git -c user.email=noreply@anthropic.com -c user.name=Claude add pub.json.gz priv.bin px.json scores_hist.json $( [ -f strip.json ] && echo strip.json ) $( [ -f ts.json ] && echo ts.json ) $( [ -d tsd ] && echo tsd ) $( [ -f shares.json ] && echo shares.json ) $( [ -f sotd.json ] && echo sotd.json ) $( [ -f dow.json ] && echo dow.json ) $( [ -f eps_fy.json ] && echo eps_fy.json ) $( [ -f mk2.json ] && echo mk2.json ) $( [ -f qs.json ] && echo qs.json ) $( [ -f bb.json ] && echo bb.json ) $( [ -f zs.json ] && echo zs.json ) $( [ -f wh.json ] && echo wh.json ) $( [ -f qh.json ] && echo qh.json ) $( [ -f nx.json ] && echo nx.json ) $( [ -f lt.json ] && echo lt.json ) $( [ -d seo ] && echo seo )
 git -c user.email=noreply@anthropic.com -c user.name=Claude commit -qm "Data: $(date -u +%Y-%m-%d)" || { echo "no change"; exit 0; }
 git -c push.negotiate=true push origin HEAD
 echo "pushed $(git rev-parse --short HEAD)"
