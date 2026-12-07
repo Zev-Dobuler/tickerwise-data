@@ -80,6 +80,17 @@ const css = document.createElement('style'); css.textContent = `
 .mp-ch{width:100%;height:auto;display:block}.mp-lg{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;margin-top:6px}.mp-lg i{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
 .mp-empty{text-align:center;padding:26px 10px}.mp-empty b{display:block;font:800 22px 'Space Grotesk',sans-serif;margin-bottom:6px}
 .mp-hc{display:none}
+/* What Moved Your Portfolio */
+.mv-tabs{display:inline-flex;gap:4px;background:#F1F5FB;border-radius:10px;padding:3px}.mv-tabs button{border:0;background:none;border-radius:8px;padding:5px 11px;font:700 12.5px Inter,sans-serif;color:#334155;cursor:pointer}.mv-tabs button.on{background:#0B1B3F;color:#fff}
+.mv-hd{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:2px 0 10px}.mv-hd>b{font:800 26px 'Space Grotesk',Inter,sans-serif}.mv-hd>span{font:800 15px Inter,sans-serif}.mv-hd small{color:#64748B;font-size:12.5px}
+.mv-bar{display:flex;gap:3px;height:30px;border-radius:9px;overflow:hidden;margin-bottom:12px}.mv-bar i{display:flex;align-items:center;justify-content:center;min-width:4px;cursor:default;overflow:hidden}.mv-bar i.up{background:#10B981}.mv-bar i.dn{background:#EF4444}.mv-bar i.oth{opacity:.55}
+.mv-bar i span{font:800 11.5px Inter,sans-serif;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 4px}
+.mv-rows{display:flex;flex-direction:column;gap:2px}.mv-r{display:grid;grid-template-columns:minmax(0,1.4fr) 120px 80px 100px minmax(0,1.2fr);gap:10px;align-items:center;padding:8px 6px;border-top:1px solid var(--line,#EEF2F7);font-size:13.5px}
+.mv-r a{text-decoration:none;color:#0B1B3F;min-width:0;display:flex;flex-direction:column}.mv-r a small{color:#64748B;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mv-r>b{text-align:right;font-weight:800}.mv-r>span:nth-child(3){text-align:right;font-weight:700}
+.mv-w{color:#64748B;font-size:12.5px}.mv-sh{display:flex;align-items:center;gap:8px;min-width:0}.mv-sh i{display:block;height:8px;border-radius:4px;flex:none;max-width:60%}.mv-sh em{font-style:normal;font-size:12px;color:#64748B;white-space:nowrap}
+.mv-o b{color:inherit}.mv-tip{position:fixed;z-index:9999;display:none;pointer-events:none;background:#0B1B3F;color:#fff;border-radius:9px;padding:7px 10px;font:600 12.5px/1.5 Inter,sans-serif;white-space:nowrap}.mv-tip b{display:block;color:#FCD34D}
+@media(max-width:640px){.mv-r{grid-template-columns:minmax(0,1fr) 64px 84px}.mv-w,.mv-sh{display:none}.mv-hd>b{font-size:22px}}
+
 /* Trade History collapsed by default (Zev, Dec 7, 2026) */
 .mp-th>summary{list-style:none;cursor:pointer;margin:0!important}.mp-th>summary::-webkit-details-marker{display:none}.mp-th>summary span b{color:#2563EB;font-weight:700}
 .mp-th .mp-thx{display:none}.mp-th[open] .mp-tho{display:none}.mp-th[open] .mp-thx{display:inline}.mp-thc{padding-bottom:18px}
@@ -131,6 +142,7 @@ function page() {
     ${empty ? '' : kp}
     ${card('Add A Trade', member() ? (lim === Infinity ? 'unlimited stocks' : nT + ' of ' + lim + ' stocks used') : nT + ' of ' + lim + ' stocks used (no account)', form())}
     ${empty ? card('Start Your Portfolio', '', `<div class="mp-empty"><b>Add your first trade</b><p class="muted" style="margin:0 0 12px">Enter a buy above, or paste the export from your broker.</p><button class="mp-btn g" id="mp-imp2" type="button">📋 Import From My Broker</button></div>`) : `
+    ${empty ? '' : (window.__mvR = R, movers(R))}
     ${attention(R)}
     ${card('Your Holdings', R.open.length + ' stock' + (R.open.length === 1 ? '' : 's'), holdings(R), 'mp-hold')}
     <div class="mp-2">${card('Your Portfolio vs The S&amp;P 500', 'the same buys and sells, made in the S&amp;P 500 instead', '<div id="mp-bench"></div>')}${card('Allocation', 'by value', alloc(R))}</div>
@@ -157,6 +169,32 @@ function form() { const k = FORM.k;
     <datalist id="mp-dl">${S.map(s => `<option value="${esc(s.t)}">${esc(s.n || '')}</option>`).join('')}</datalist>
     <p class="mp-note" id="mp-msg">Tip: pick a date and stock and the price fills in with that day's close; change it to what you actually paid. Live values cover the ${S.length} stocks Tickerwise tracks; other tickers show your cost only.</p>`; }
 
+/* What Moved Your Portfolio (Zev, Dec 7, 2026; idea from Yahoo's "What's Driving It Today", in our own look): dollar impact of each holding over the
+   last trading day / week / month, a proportional green-red bar, the top 5 movers and "everything else". Nightly closes, so "last trading day", not live. */
+let MOVP = 'd'; try { MOVP = localStorage.getItem('tw_mp_mov') || 'd'; } catch (e) {}
+function movers(R) { const H = (R.open || []).filter(h => h.q > 1e-9 && h.px != null); if (!H.length) return '';
+  const span = { w: 7, m: 30 }[MOVP], lastD = Math.max(...H.map(h => (last(h.t) || {}).d).filter(v => v != null)), S = span ? lastD - span : null;
+  const rows = H.map(h => { let imp = null, mv = null;
+    if (!span) { imp = h.day; mv = h.dayP; }
+    else { const b0 = closeOn(h.t, S); if (b0) mv = (h.px / b0.c - 1) * 100;
+      imp = h.lots.reduce((a, L) => { const from = Math.max(dnum(L.d), S), b = closeOn(h.t, from); return b ? a + L.q * (h.px - b.c) : a; }, 0); }
+    return { h, imp, mv }; }).filter(r => r.imp != null && isFinite(r.imp));
+  if (!rows.length) return '';
+  const tot = rows.reduce((a, r) => a + r.imp, 0), val = H.reduce((a, h) => a + (h.val || 0), 0), totP = val - tot > 0 ? tot / (val - tot) * 100 : null;
+  const gross = rows.reduce((a, r) => a + Math.abs(r.imp), 0) || 1, srt = rows.slice().sort((a, b) => Math.abs(b.imp) - Math.abs(a.imp)), top = srt.slice(0, 5), rest = srt.slice(5), restImp = rest.reduce((a, r) => a + r.imp, 0);
+  const seg = top.map(r => ({ t: r.h.t, v: r.imp, mv: r.mv, w: Math.abs(r.imp) / gross * 100 })); if (rest.length) seg.push({ t: 'Other', v: restImp, w: rest.reduce((a, r) => a + Math.abs(r.imp), 0) / gross * 100, n: rest.length });
+  const lab = { d: 'last trading day', w: 'last week', m: 'last month' }[MOVP];
+  const tabs = [['d', 'Day'], ['w', 'Week'], ['m', 'Month']].map(([k, n]) => `<button type="button" data-mov="${k}" class="${MOVP === k ? 'on' : ''}">${n}</button>`).join('');
+  const bar = `<div class="mv-bar">${seg.map(g => `<i class="${g.v > 0 ? 'up' : g.v < 0 ? 'dn' : ''}${g.t === 'Other' ? ' oth' : ''}" style="flex:${Math.max(g.w, 0.6).toFixed(2)} 1 0" data-mt="${esc(g.t === 'Other' ? g.n + ' other holdings' : g.t)}" data-mv="${esc(usd0(g.v))}${g.mv != null ? ' · ' + esc(pct(g.mv)) : ''}">${g.w >= 9 ? `<span>${esc(g.t)}</span>` : ''}</i>`).join('')}</div>`;
+  const row = r => { const h = r.h, sh = Math.abs(r.imp) / gross * 100; return `<div class="mv-r"><a href="#/stock/${esc(h.t)}"><b>${esc(h.t)}</b><small>${esc(((h.s || {}).n || '').replace(/,? (Inc\.?|Corporation|Corp\.?|Ltd\.?|plc)$/i, ''))}</small></a><span class="mv-w">${h.w != null ? h.w.toFixed(1) + '% of portfolio' : ''}</span><span class="${cl(r.mv)}">${pct(r.mv)}</span><b class="${cl(r.imp)}">${usd0(r.imp)}</b><span class="mv-sh"><i style="width:${sh.toFixed(1)}%;background:${r.imp >= 0 ? '#10B981' : '#EF4444'}"></i><em>${sh.toFixed(0)}% of the move</em></span></div>`; };
+  return `<div class="card" id="mp-mov"><div class="card-h"><h3>What Moved Your Portfolio</h3><span class="mv-tabs">${tabs}</span></div>
+    <div class="mv-hd"><b class="${cl(tot)}">${usd0(tot)}</b><span class="${cl(totP)}">${totP != null ? pct(totP, 2) : ''}</span><small>${lab}${span ? ' · holdings bought during the period count from their buy date' : ''}</small></div>
+    ${bar}<div class="mv-rows">${top.map(row).join('')}${rest.length ? `<div class="mv-r mv-o"><a><b>Everything else</b><small>${rest.length} holding${rest.length === 1 ? '' : 's'}</small></a><span class="mv-w"></span><span></span><b class="${cl(restImp)}">${usd0(restImp)}</b><span class="mv-sh"><i style="width:${(rest.reduce((a, r) => a + Math.abs(r.imp), 0) / gross * 100).toFixed(1)}%;background:#94A3B8"></i><em>${(rest.reduce((a, r) => a + Math.abs(r.imp), 0) / gross * 100).toFixed(0)}% of the move</em></span></div>` : ''}</div></div>`; }
+if (!window.__mvBound) { window.__mvBound = 1;
+  document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-mov]'); if (!b) return; MOVP = b.dataset.mov; try { localStorage.setItem('tw_mp_mov', MOVP); } catch (x) {} const c = document.getElementById('mp-mov'); if (c && window.__mvR) { const t = document.createElement('div'); t.innerHTML = movers(window.__mvR); if (t.firstElementChild) c.replaceWith(t.firstElementChild); } });
+  let tip = null; document.addEventListener('mousemove', e => { const i = e.target.closest && e.target.closest('.mv-bar i'); if (!i) { if (tip) tip.style.display = 'none'; return; }
+    if (!tip) { tip = document.createElement('div'); tip.className = 'mv-tip'; document.body.appendChild(tip); }
+    tip.innerHTML = `<b>${i.dataset.mt}</b>${i.dataset.mv}`; tip.style.display = 'block'; const w = tip.offsetWidth, vw = document.documentElement.clientWidth; tip.style.left = Math.min(Math.max(6, e.clientX - w / 2), vw - w - 6) + 'px'; tip.style.top = Math.max(6, e.clientY - tip.offsetHeight - 12) + 'px'; }, { passive: true }); }
 /* "Needs Attention" replaced by earnings only (Zev, Dec 7, 2026: "remove that section ... unless upcoming earnings in the next 14 days") */
 function attention(R) { const A = [];
   R.open.forEach(h => { const s = h.s || {}, de = daysTo((s.earn || {}).next);
