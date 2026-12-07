@@ -80,6 +80,9 @@ const css = document.createElement('style'); css.textContent = `
 .mp-ch{width:100%;height:auto;display:block}.mp-lg{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;margin-top:6px}.mp-lg i{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
 .mp-empty{text-align:center;padding:26px 10px}.mp-empty b{display:block;font:800 22px 'Space Grotesk',sans-serif;margin-bottom:6px}
 .mp-hc{display:none}
+/* Trade History collapsed by default (Zev, Dec 7, 2026) */
+.mp-th>summary{list-style:none;cursor:pointer;margin:0!important}.mp-th>summary::-webkit-details-marker{display:none}.mp-th>summary span b{color:#2563EB;font-weight:700}
+.mp-th .mp-thx{display:none}.mp-th[open] .mp-tho{display:none}.mp-th[open] .mp-thx{display:inline}.mp-thc{padding-bottom:18px}
 @media(max-width:640px){.mp-al>div{grid-template-columns:96px 1fr 50px}.mp-k b{font-size:18px}
  #mp-hold .mp-tw{display:none}.mp-hc{display:flex;flex-direction:column;gap:10px}
  .mp-hc>a{display:block;border:1.5px solid var(--line,#E2E8F0);border-radius:14px;padding:12px 14px;text-decoration:none;color:#0B1B3F;background:#fff}
@@ -133,7 +136,7 @@ function page() {
     <div class="mp-2">${card('Your Portfolio vs The S&amp;P 500', 'the same buys and sells, made in the S&amp;P 500 instead', '<div id="mp-bench"></div>')}${card('Allocation', 'by value', alloc(R))}</div>
     <div class="mp-2">${card('Check This Portfolio', 'Portfolio Check tools, filled in for you', `<p style="margin:0 0 12px;font-size:14px;line-height:1.55">Run the full check-up on these holdings without typing them again.</p><div class="mp-bar"><button class="mp-btn" id="mp-xr" type="button">🩻 X-Ray</button><button class="mp-btn g" id="mp-rs" type="button">🛡️ Risk Scan</button><button class="mp-btn g" id="mp-ct" type="button">💥 Crash Test</button></div>`)}
       ${card('Share Without Dollar Amounts', 'optional', `<p style="margin:0 0 12px;font-size:14px;line-height:1.55">Copies your holdings as percentages only, with no share counts, prices or dollar values, so you can share your mix without revealing your money.</p><button class="mp-btn g" id="mp-share" type="button">📋 Copy % Breakdown</button>`)}</div>
-    ${card('Trade History', P.tx.length + ' trade' + (P.tx.length === 1 ? '' : 's'), txTable(P))}
+    <div class="card mp-thc"><details class="mp-th"><summary class="card-h"><h3>Trade History</h3><span>${P.tx.length.toLocaleString('en-US')} trade${P.tx.length === 1 ? '' : 's'} · <b class="mp-tho">Click to see all trades ▾</b><b class="mp-thx">Hide trades ▴</b></span></summary><div style="margin-top:12px">${txTable(P)}</div></details></div>
     ${R.closed.length ? card('Closed Positions', 'fully sold', closedTable(R)) : ''}`}
     ${card('Dividends', 'enter by hand for now', divBlock(P))}
     ${card('Import From Your Broker', 'Schwab, Fidelity, Robinhood or any CSV', importBlock(), 'mp-impc')}`);
