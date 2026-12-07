@@ -199,6 +199,7 @@ function mkStrip() { const box = $('#mp-strip'); if (!box) return;
    last trading day / week / month, a proportional green-red bar, the top 5 movers and "everything else". Nightly closes, so "last trading day", not live. */
 let MOVP = 'd', MOVM = 'usd'; /* Dollars is always the default on load (Zev, Dec 7, 2026) */ try { MOVP = localStorage.getItem('tw_mp_mov') || 'd'; } catch (e) {}
 function mvFit() { document.querySelectorAll('.mv-bar i span').forEach(sp => { sp.classList.remove('hid'); if (sp.scrollWidth > sp.parentElement.clientWidth - 2) sp.classList.add('hid'); }); }
+const usdW = v => usd(v == null ? v : Math.round(v), 0); /* whole dollars in What Moved (Zev, Dec 7, 2026) */
 function movers(R) { setTimeout(mvFit, 0); setTimeout(mvFit, 400); const H = (R.open || []).filter(h => h.q > 1e-9 && h.px != null); if (!H.length) return '';
   const span = { w: 7, m: 30 }[MOVP], lastD = Math.max(...H.map(h => (last(h.t) || {}).d).filter(v => v != null)), S = span ? lastD - span : null;
   const rows = H.map(h => { let imp = null, mv = null;
@@ -212,19 +213,19 @@ function movers(R) { setTimeout(mvFit, 0); setTimeout(mvFit, 400); const H = (R.
   const seg = top.map(r => ({ t: r.h.t, v: r.imp, mv: r.mv, w: Math.abs(r.imp) / gross * 100 })); if (rest.length) seg.push({ t: 'Other', v: restImp, w: rest.reduce((a, r) => a + Math.abs(r.imp), 0) / gross * 100, n: rest.length });
   const lab = { d: 'last trading day', w: 'last week', m: 'last month' }[MOVP];
   const tabs = [['d', 'Day'], ['w', 'Week'], ['m', 'Month']].map(([k, n]) => `<button type="button" data-mov="${k}" class="${MOVP === k ? 'on' : ''}">${n}</button>`).join('');
-  const bar = `<div class="mv-bar">${seg.map(g => `<i class="${g.v > 0 ? 'up' : g.v < 0 ? 'dn' : ''}${g.t === 'Other' ? ' oth' : ''}" style="flex:${Math.max(g.w, 0.6).toFixed(2)} 1 0" data-mt="${esc(g.t === 'Other' ? g.n + ' other holdings' : g.t)}" data-mv="${esc(usd0(g.v))}${g.mv != null ? ' · ' + esc(pct(g.mv)) : ''}"><span>${esc(g.t)}</span></i>`).join('')}</div>`;
+  const bar = `<div class="mv-bar">${seg.map(g => `<i class="${g.v > 0 ? 'up' : g.v < 0 ? 'dn' : ''}${g.t === 'Other' ? ' oth' : ''}" style="flex:${Math.max(g.w, 0.6).toFixed(2)} 1 0" data-mt="${esc(g.t === 'Other' ? g.n + ' other holdings' : g.t)}" data-mv="${esc(usdW(g.v))}${g.mv != null ? ' · ' + esc(pct(g.mv)) : ''}"><span>${esc(g.t)}</span></i>`).join('')}</div>`;
   const byU = MOVM === 'usd', key = r => byU ? r.imp : r.mv;
   const gain = rows.filter(r => key(r) != null && key(r) > 0).sort((x, y) => key(y) - key(x)).slice(0, 6), lose = rows.filter(r => key(r) != null && key(r) < 0).sort((x, y) => key(x) - key(y)).slice(0, 6);
   const shown = new Set([...gain, ...lose]), oth = rows.filter(r => !shown.has(r)), othImp = oth.reduce((a, r) => a + r.imp, 0);
   const mtab = [['usd', 'Dollars'], ['pct', 'Percent']].map(([k, n]) => `<button type="button" data-movm="${k}" class="${MOVM === k ? 'on' : ''}">${n}</button>`).join('');
   const nm = h => esc(((h.s || {}).n || '').replace(/,? (Inc\.?|Corporation|Corp\.?|Ltd\.?|plc)$/i, ''));
-  const row = r => { const h = r.h; return `<div class="mv-r"><a href="#/stock/${esc(h.t)}"><b>${esc(h.t)}</b></a><span class="mv-pw">${h.w != null ? h.w.toFixed(1) + '%' : '—'}</span><span class="${cl(r.mv)}${byU ? '' : ' mv-k'}">${pct(r.mv)}</span><b class="${cl(r.imp)}${byU ? ' mv-k' : ''}">${r.imp > 0 ? '+' : ''}${usd0(r.imp)}</b></div>`; };
+  const row = r => { const h = r.h; return `<div class="mv-r"><a href="#/stock/${esc(h.t)}"><b>${esc(h.t)}</b></a><span class="mv-pw">${h.w != null ? h.w.toFixed(1) + '%' : '—'}</span><span class="${cl(r.mv)}${byU ? '' : ' mv-k'}">${pct(r.mv)}</span><b class="${cl(r.imp)}${byU ? ' mv-k' : ''}">${r.imp > 0 ? '+' : ''}${usdW(r.imp)}</b></div>`; };
   const col = (L, up) => { const n = L.length, word = up ? 'rose' : 'fell'; return `<div class="mv-col"><div class="mv-r mv-th"><h4 class="${up ? 'up' : 'dn'}">${up ? '▲ Top Gainers' : '▼ Top Losers'}</h4><span>Portfolio</span><span>Move</span><span>Impact</span></div>${n ? L.map(row).join('') : `<p class="mv-none">No holdings ${word} over this period.</p>`}${n && n < 6 ? `<p class="mv-none">Only ${n} holding${n === 1 ? '' : 's'} ${word}.</p>` : ''}</div>`; };
   return `<div class="card" id="mp-mov"><div class="card-h mv-h"><span class="mv-tl"><h3>What Moved Your Portfolio</h3><span class="mv-tabs">${mtab}</span></span><span class="mv-tabs">${tabs}</span></div>
-    <div class="mv-hd"><b class="${cl(tot)}">${tot > 0 ? '+' : ''}${usd0(tot)}</b><span class="${cl(totP)}">${totP != null ? pct(totP, 2) : ''}</span><small>${lab}${span ? ' · holdings bought during the period count from their buy date' : ''}</small></div>
+    <div class="mv-hd"><b class="${cl(tot)}">${tot > 0 ? '+' : ''}${usdW(tot)}</b><span class="${cl(totP)}">${totP != null ? pct(totP, 2) : ''}</span><small>${lab}${span ? ' · holdings bought during the period count from their buy date' : ''}</small></div>
     ${bar}<p class="mv-by">Ranked by ${byU ? 'dollar impact on your portfolio' : 'the stock’s own % move (any size of position)'}</p>
     <div class="mv-2">${col(gain, true)}${col(lose, false)}</div>
-    ${oth.length ? `<div class="mv-r mv-o"><a><b>Everything else</b><small>${oth.length} holding${oth.length === 1 ? '' : 's'}</small></a><span></span><span></span><b class="${cl(othImp)}">${othImp > 0 ? '+' : ''}${usd0(othImp)}</b></div>` : ''}</div>`; }
+    ${oth.length ? `<div class="mv-r mv-o"><a><b>Everything else</b><small>${oth.length} holding${oth.length === 1 ? '' : 's'}</small></a><span></span><span></span><b class="${cl(othImp)}">${othImp > 0 ? '+' : ''}${usdW(othImp)}</b></div>` : ''}</div>`; }
 
 if (!window.__mvBound) { window.__mvBound = 1; window.addEventListener('resize', () => mvFit());
   document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-mov],[data-movm]'); if (!b) return; if (b.dataset.movm) { MOVM = b.dataset.movm; } else { MOVP = b.dataset.mov; try { localStorage.setItem('tw_mp_mov', MOVP); } catch (x) {} } const c = document.getElementById('mp-mov'); if (c && window.__mvR) { const t = document.createElement('div'); t.innerHTML = movers(window.__mvR); if (t.firstElementChild) c.replaceWith(t.firstElementChild); } });
