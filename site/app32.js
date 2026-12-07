@@ -75,10 +75,14 @@ function riskStats(W) { const days = 365, spy = returnsOf('SPY', days), R = W.ma
   let cs = 0, cw = 0; for (let i = 0; i < R.length; i++) for (let j = i + 1; j < R.length; j++) { const a = [], b = []; D.forEach(d => { const x = R[i].r[d], y = R[j].r[d]; if (x != null && y != null) { a.push(x); b.push(y); } }); if (a.length < 60) continue;
     const ma = mean(a), mb = mean(b), c = mean(a.map((x, k) => (x - ma) * (b[k] - mb))) / Math.sqrt(mean(a.map(x => (x - ma) ** 2)) * mean(b.map(x => (x - mb) ** 2))); const w = R[i].w * R[j].w; cs += c * w; cw += w; }
   return { vol, svol, beta, dd: dd * 100, sdd: sdd * 100, ret, sret, sharpe: vol ? (ret - 4) / vol : null, corr: cw ? cs / cw : null, n: ok.length }; }
+/* Concentration Risk Score v2 (Zev, Dec 7, 2026: "I have a much higher concentration risk"): stricter scales, a top-5 share, and funds by what they hold
+   (TQQQ = 3x the Nasdaq-100, counted as Technology; broad-market funds don't count toward the largest sector). */
+const LEV = { TQQQ: 3, BITX: 2 }, SEC_AS = { TQQQ: G.IT };
 function concentration(W, rs) { const ws = W.map(x => x.w * 100).sort((a, b) => b - a), effN = 1 / W.reduce((a, x) => a + x.w * x.w, 0), top = ws[0] || 0, top5 = ws.slice(0, 5).reduce((a, b) => a + b, 0);
-  const sec = {}; W.forEach(x => { const k = secOf(x.t); sec[k] = (sec[k] || 0) + x.w * 100; }); const maxSec = Math.max(...Object.values(sec)), maxSecK = Object.keys(sec).find(k => sec[k] === maxSec);
-  const a = clamp(top * 2), b = clamp(100 * (1 - (Math.min(effN, 20) - 1) / 19)), c = clamp((maxSec - 20) / 60 * 100), d = rs && rs.corr != null ? clamp((rs.corr - 0.2) / 0.6 * 100) : 50;
-  const score = Math.round(0.3 * a + 0.3 * b + 0.2 * c + 0.2 * d); return { score, effN, top, top5, maxSec, maxSecK, corr: rs && rs.corr, parts: [a, b, c, d], lab: score < 30 ? 'Low' : score < 60 ? 'Moderate' : 'High' }; }
+  const sec = {}; let ex = 0; W.forEach(x => { const k = SEC_AS[x.t] || secOf(x.t), e = x.w * (LEV[x.t] || 1); ex += e; sec[k] = (sec[k] || 0) + e; });
+  Object.keys(sec).forEach(k => { sec[k] = sec[k] / ex * 100; }); const cand = Object.keys(sec).filter(k => k !== G.BRD); const maxSecK = cand.sort((p, q) => sec[q] - sec[p])[0] || Object.keys(sec)[0], maxSec = sec[maxSecK] || 0;
+  const a = clamp((top - 5) / 20 * 100), t5 = clamp((top5 - 25) / 50 * 100), b = clamp((30 - Math.min(Math.max(effN, 5), 30)) / 25 * 100), c = clamp((maxSec - 25) / 45 * 100), d = rs && rs.corr != null ? clamp((rs.corr - 0.2) / 0.6 * 100) : 50;
+  const score = Math.round(0.25 * a + 0.2 * t5 + 0.2 * b + 0.2 * c + 0.15 * d); return { score, effN, top, top5, maxSec, maxSecK, corr: rs && rs.corr, parts: [a, b, c, d, t5], lab: score < 30 ? 'Low' : score < 60 ? 'Moderate' : 'High' }; }
 
 /* ---------- render ---------- */
 function render(st, P, R) {
@@ -100,7 +104,7 @@ function render(st, P, R) {
       ${gauge(cc.score, 'Concentration Risk', cc.lab + ' risk · lower is safer', { rev: 1, big: cc.score + '/100' })}</div>
     ${SHOW_PAID ? `<div class="mi-z"><span>Zacks Style Scores <em class="mi-pv">preview</em></span>${[['v', 'Value'], ['g', 'Growth'], ['m', 'Momentum'], ['vgm', 'VGM']].map(([k, n]) => { const v = zs(k).v; return `<b class="mi-l mi-l${letOf(v)}">${n} ${letOf(v)}</b>`; }).join('')}</div>` : ''}
     <div class="mi-per"><span class="mi-pe">${persona[0]}</span><div><b>Your style: ${persona[1]}</b><span>${persona[2]} Beta ${f1(beta, 2)} (the market = 1.00).</span></div></div>
-    <details class="mi-d"><summary>How the Concentration Risk Score works</summary><p>0–100, higher = more concentrated. It blends: your largest position (${cc.top.toFixed(0)}% → ${Math.round(cc.parts[0])}), how many stocks you effectively own (${cc.effN.toFixed(1)} equal-sized positions → ${Math.round(cc.parts[1])}), your largest sector (${esc(cc.maxSecK)} ${cc.maxSec.toFixed(0)}% → ${Math.round(cc.parts[2])}) and how closely your stocks move together (average correlation ${cc.corr != null ? cc.corr.toFixed(2) : '—'} → ${Math.round(cc.parts[3])}). Weights 30/30/20/20. Under 30 is low, 30–59 moderate, 60+ high.</p></details>
+    <details class="mi-d"><summary>How the Concentration Risk Score works</summary><p>0–100, higher = more concentrated. It blends five parts, each 0–100: your largest position (${cc.top.toFixed(0)}% → ${Math.round(cc.parts[0])}; 5% scores 0, 25%+ scores 100), your 5 largest positions together (${cc.top5.toFixed(0)}% → ${Math.round(cc.parts[4])}; 25% scores 0, 75%+ scores 100), how many stocks you effectively own (${cc.effN.toFixed(1)} equal-sized positions → ${Math.round(cc.parts[1])}; 30+ scores 0, 5 or fewer scores 100), your largest sector by exposure (${esc(cc.maxSecK)} ${cc.maxSec.toFixed(0)}% → ${Math.round(cc.parts[2])}; 25% scores 0, 70%+ scores 100; TQQQ counts 3x as Technology, broad-market funds are left out) and how closely your stocks move together (average correlation ${cc.corr != null ? cc.corr.toFixed(2) : '—'} → ${Math.round(cc.parts[3])}). Weights 25/20/20/20/15. Under 30 is low, 30–59 moderate, 60+ high.</p></details>
     ${W.length < R.open.length ? `<p class="mp-note">${R.open.length - W.length} holding(s) without a live price are left out of these scores.</p>` : ''}`);
   kp.after(top);
   /* 2. Insights below the allocation */
