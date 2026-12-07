@@ -84,7 +84,7 @@ const css = document.createElement('style'); css.textContent = `
 .mb{display:flex;background:#0B1B3F;border-radius:14px;overflow-x:auto;scrollbar-width:none}.mb::-webkit-scrollbar{display:none}
 .mb-i{flex:1 0 118px;min-width:0;display:flex;flex-direction:column;gap:3px;padding:11px 12px 9px;border-right:1px solid rgba(255,255,255,.08);text-decoration:none}.mb-i:last-child{border-right:0}.mb-i:hover{background:rgba(255,255,255,.04)}
 .mb-n{color:#9FB0D6;font:600 11.5px Inter,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mb-p{color:#fff;font:700 15.5px 'Space Grotesk',Inter,sans-serif;white-space:nowrap}
-.mb-c{align-self:flex-start;font:800 12px Inter,sans-serif;border-radius:999px;padding:2px 8px;color:#fff}.mb-c.up{background:#10B981}.mb-c.dn{background:#EF4444}.mb-sp{display:block;width:100%;height:30px;margin-top:4px}
+.mb-c{align-self:flex-start;font:800 12px Inter,sans-serif;border-radius:999px;padding:2px 8px;color:#fff}.mb-c.up,.mb-c.dn{color:#fff!important}.mb-c.up{background:#10B981}.mb-c.dn{background:#EF4444}.mb-sp{display:block;width:100%;height:30px;margin-top:4px}
 @media(max-width:640px){.mb-i{flex:1 1 0;padding:10px 9px 8px}.mb-p{font-size:14px}}
 
 #mp-strip:empty{display:none}.ms{display:flex;align-items:center;gap:4px;background:#fff;border:1px solid var(--line,#E3E8F3);border-radius:14px;padding:8px 6px}
