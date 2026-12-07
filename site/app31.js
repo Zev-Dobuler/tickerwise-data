@@ -81,6 +81,14 @@ const css = document.createElement('style'); css.textContent = `
 .mp-empty{text-align:center;padding:26px 10px}.mp-empty b{display:block;font:800 22px 'Space Grotesk',sans-serif;margin-bottom:6px}
 .mp-hc{display:none}
 /* market strip */
+.mc{display:flex;background:#fff;border:1px solid var(--line,#E3E8F3);border-radius:16px;box-shadow:0 1px 2px rgba(11,27,63,.04),0 8px 24px rgba(11,27,63,.06);overflow-x:auto;scrollbar-width:none}.mc::-webkit-scrollbar{display:none}
+.mc-i{flex:1 0 128px;min-width:0;position:relative;display:flex;flex-direction:column;padding:12px 13px 8px;border-right:1px solid #EEF2F7;text-decoration:none;color:#0B1B3F}.mc-i:last-child{border-right:0}.mc-i:hover{background:#FAFBFE}
+.mc-i::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--ac)}
+.mc-n{font:600 11.5px Inter,sans-serif;color:#64748B;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mc-p{font:700 16.5px 'Space Grotesk',Inter,sans-serif;margin-top:3px;letter-spacing:-.01em;white-space:nowrap}
+.mc-r{display:flex;align-items:center;gap:6px;margin-top:4px;white-space:nowrap}.mc-pill{font:800 11px Inter,sans-serif;color:#fff!important;border-radius:999px;padding:2px 7px}.mc-ch{font:700 11.5px Inter,sans-serif}
+.mc-sp{display:block;width:calc(100% + 8px);height:34px;margin:6px -4px 0}
+@media(max-width:640px){.mc-i{flex:1 1 0;padding:11px 9px 7px}.mc-p{font-size:14.5px}.mc-ch{display:none}.mc-sp{height:30px}}
+
 .ma{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}.ma::-webkit-scrollbar{display:none}
 .ma-i{flex:1 0 118px;min-width:0;border-radius:12px;padding:10px 11px 8px;text-decoration:none;display:flex;flex-direction:column}.ma-i:hover{filter:brightness(.97)}
 .ma-n{font:700 12px Inter,sans-serif;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ma-p{font:700 16px 'Space Grotesk',Inter,sans-serif;color:#0B1B3F;margin:2px 0;white-space:nowrap}
@@ -194,7 +202,7 @@ function form() { const k = FORM.k;
 
 /* Market strip on top of My Portfolio (Zev, Dec 7, 2026; Yahoo-style). Data: strip.json, published nightly by run.sh from kit/ix.js pullStrip()
    (last session, 5-minute prices). Desktop shows all 9 with arrows to scroll inside the box; phones show S&P 500, Dow and Nasdaq only. */
-let STRIP = null, STRIPL = null; const STRIP_STYLE = 'a2'; /* 'a2' = heat tiles + day chart (trying it, Dec 8, 2026); 'b2' = dark band + day chart (Zev's earlier pick, kept); 'yahoo' = the original Yahoo-style strip (kept) */
+let STRIP = null, STRIPL = null; const STRIP_STYLE = 'c'; /* 'c' = light premium band + day chart (Zev's pick, Dec 8, 2026); kept: 'a2' heat tiles + day chart, 'b2' dark band + day chart, 'yahoo' the original Yahoo-style strip */
 function mkStrip() { const box = $('#mp-strip'); if (!box) return;
   const draw = () => { const b = $('#mp-strip'); if (!b || !STRIP || !STRIP.S || !STRIP.S.length) return; const S = STRIP.S;
     const n2 = (v, s) => v == null ? '—' : v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: s === '^TNX' ? 3 : 2 });
@@ -202,6 +210,12 @@ function mkStrip() { const box = $('#mp-strip'); if (!box) return;
       const c = up ? '#047857' : '#B91C1C', d = pts.map((v, i) => (i ? 'L' : 'M') + x(i) + ' ' + y(v)).join('');
       return `<svg class="ms-sp" viewBox="0 0 ${W} ${H}" aria-hidden="true"><line x1="0" x2="${W}" y1="${y(prev)}" y2="${y(prev)}" stroke="#94A3B8" stroke-dasharray="1.5 2" stroke-width="1"/><path d="${d}" fill="none" stroke="${c}" stroke-width="1.4"/></svg>`; };
     const t = new Date(Math.max(...S.map(r => Date.parse(r[4]) || 0))), when = isFinite(t) ? t.toLocaleString('en-US', { timeZone: 'America/New_York', weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' ET' : '';
+    if (STRIP_STYLE === 'c') { const spc = (pts, prev, up, k) => { if (!pts || pts.length < 2) return ''; const W = 120, H = 34, mn = Math.min(prev, ...pts), mx = Math.max(prev, ...pts), r = mx - mn || 1, y = v => (H - 3 - (v - mn) / r * (H - 8)).toFixed(1), x = i => (i / (pts.length - 1) * W).toFixed(1);
+        const c = up ? '#059669' : '#DC2626', d = pts.map((v, i) => (i ? 'L' : 'M') + x(i) + ' ' + y(v)).join(''), id = 'mcg' + k;
+        return `<svg class="mc-sp" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${up ? 'rgba(5,150,105,.22)' : 'rgba(220,38,38,.20)'}"/><stop offset="1" stop-color="rgba(255,255,255,0)"/></linearGradient></defs><path d="${d} L${W} ${H} L0 ${H} Z" fill="url(#${id})"/><line x1="0" x2="${W}" y1="${y(prev)}" y2="${y(prev)}" stroke="#94A3B8" stroke-dasharray="2 3" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="${d}" fill="none" stroke="${c}" stroke-width="1.7" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-linecap="round"/></svg>`; };
+      b.innerHTML = `<div class="mc">${S.map(([s, n, p, pc, , pts], i) => { const ch = p - pc, cp = pc ? ch / pc * 100 : 0, up = ch >= 0, col = up ? '#059669' : '#DC2626', sg = ch > 0 ? '+' : ch < 0 ? '−' : '';
+        return `<a class="mc-i${i > 2 ? ' ms-x' : ''}" href="#/markets/global" style="--ac:${col}"><span class="mc-n">${esc(n)}</span><b class="mc-p">${n2(p, s)}</b><span class="mc-r"><span class="mc-pill" style="background:${col}">${sg}${Math.abs(cp).toFixed(2)}%</span><span class="mc-ch" style="color:${col}">${sg}${n2(Math.abs(ch), s)}</span></span>${spc((pts || []).concat([p]), pc, up, i)}</a>`; }).join('')}</div><p class="ms-as">Markets as of ${esc(when)} · updated nightly</p>`; return; }
+    /* STRIP_STYLE 'a2': heat tiles + day chart (tried Dec 8, 2026; kept) */
     if (STRIP_STYLE === 'a2') { const sp3 = (pts, prev, ink) => { if (!pts || pts.length < 2) return ''; const W = 120, H = 30, mn = Math.min(prev, ...pts), mx = Math.max(prev, ...pts), r = mx - mn || 1, y = v => (H - 2 - (v - mn) / r * (H - 4)).toFixed(1), x = i => (i / (pts.length - 1) * W).toFixed(1);
         const d = pts.map((v, i) => (i ? 'L' : 'M') + x(i) + ' ' + y(v)).join('');
         return `<svg class="ma-sp" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><path d="${d} L${W} ${H} L0 ${H} Z" fill="rgba(255,255,255,.35)"/><line x1="0" x2="${W}" y1="${y(prev)}" y2="${y(prev)}" stroke="rgba(11,27,63,.45)" stroke-dasharray="2 3" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="${d}" fill="none" stroke="${ink}" stroke-width="1.6" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>`; };
