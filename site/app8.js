@@ -153,7 +153,7 @@ let IQ = '', IK = 'All', IP = 'all', N = 30;
 function latest() {
   const L = library(), kinds = ['All', ...new Set(L.map(a => a.kind))], f = L.filter(a => (IK === 'All' || a.kind === IK) && (IP === 'all' || (IP === 'free' ? !a.prem : a.prem)) && (!IQ || (a.title + ' ' + a.t.join(' ')).toLowerCase().includes(IQ.toLowerCase())));
   const NA = newsAll(); const feat = L.find(a => a.ec) || L[0], picks = L.filter(a => a.ec || a.kind === 'Money Flow').slice(0, 4);
-  app.innerHTML = head('Insights', 'Analysis and stories on the stocks we cover, written from every data point on Tickerwise and refreshed every night.', '') + wrap(`
+  app.innerHTML = head('News &amp; Analysis', 'Market news, analysis and stories on the stocks we cover, written from every data point on Tickerwise and refreshed every night.', '') + wrap(`
     <div class="in-hero"><a class="in-feat" href="#/insights/a/${encodeURIComponent(feat.id)}"><div class="in-fc">${cover(feat, 600, 260, 1)}</div><div class="in-m" style="color:#C4D3F5">${badge(feat)}</div><h2>${esc(feat.title)}</h2><p>${esc(feat.dek)}</p><p style="margin-top:12px;font-size:13px">${esc(AU[feat.au][0])} · ${feat.min} min read</p></a>
       ${card('Featured', '', `<div class="in-l">${picks.map(a => `<a class="in-a" href="#/insights/a/${encodeURIComponent(a.id)}" style="padding:10px 0"><div><div class="in-m">${badge(a)}</div><h4 style="font-size:15px">${esc(a.title)}</h4></div></a>`).join('')}</div>`)}</div>
     ${NA.length ? card('Market News', 'from Yahoo Finance and its partners · <a href="#/insights/news">All news →</a>', `<div class="in-ng">${NA.slice(0, 8).map(nCard).join('')}</div>${newsNote}`) : ''}
@@ -164,7 +164,7 @@ function latest() {
   $$('[data-k]').forEach(b => b.onclick = () => { IK = b.dataset.k; N = 30; latest(); }); $$('[data-p]').forEach(b => b.onclick = () => { IP = b.dataset.p; N = 30; latest(); }); const m = $('#in-more'); if (m) m.onclick = () => { N += 30; latest(); };
 }
 function article(id) {
-  const L = library(), a = L.find(x => x.id === id); if (!a) { app.innerHTML = head('Insights', 'Article not found.', '') + wrap('<a class="btn ghost" href="#/insights">← All articles</a>'); return; }
+  const L = library(), a = L.find(x => x.id === id); if (!a) { app.innerHTML = head('News &amp; Analysis', 'Article not found.', '') + wrap('<a class="btn ghost" href="#/insights">← All articles</a>'); return; }
   const rel = L.filter(x => x !== a && x.t.some(t => a.t.includes(t))).slice(0, 4);
   app.innerHTML = `<section class="sec" style="padding-top:26px"><div class="wrap"><div class="in-art"><a href="#/insights" style="font-size:14px">← Insights</a><div class="in-m" style="margin-top:10px">${badge(a)}</div><h1>${esc(a.title)}</h1><p class="dek">${esc(a.dek)}</p><div style="border-radius:16px;overflow:hidden;height:220px;margin:0 0 16px">${cover(a, 780, 220, 1)}</div>
     <div class="in-auth">${avA(a.au)}<div style="flex:1"><b>${esc(AU[a.au][0])}</b><div class="in-m">${dfmt(a.date)} · ${a.min} min read</div></div>${fbtn('a', a.au)}</div>
@@ -218,13 +218,13 @@ function stockBox(t) { const m = $('.main'); if (!m || $('#in-stock')) return; c
   m.insertAdjacentHTML('beforeend', h); }
 
 /* ---------- router ---------- */
-function navLink() { const n = $('#navlinks'); if (n && !$('a[data-r="insights"]', n)) { const pl = $('a[data-r="paper"]', n) || $('a[data-r="plans"]', n), a = '<a href="#/insights" data-r="insights">Insights</a>'; if (pl) pl.insertAdjacentHTML('beforebegin', a); else n.insertAdjacentHTML('beforeend', a); } }
+function navLink() { const n = $('#navlinks'); if (n && !$('a[data-r="insights"]', n)) { const pl = $('a[data-r="paper"]', n) || $('a[data-r="plans"]', n), a = '<a href="#/insights" data-r="insights">News</a>'; if (pl) pl.insertAdjacentHTML('beforebegin', a); else n.insertAdjacentHTML('beforeend', a); } }
 function route() {
   const h = location.hash.replace(/^#\/?/, '').split('#')[0], p = h.split('/'); navLink(); $$('#navlinks a').forEach(a => { if (a.dataset.r === 'insights') a.classList.toggle('on', p[0] === 'insights'); });
   if (p[0] === 'stock' && (!p[2] || p[2] === 'overview')) { try { stockBox(decodeURIComponent(p[1] || '').toUpperCase()); } catch (e) {} return; }
   if (p[0] !== 'insights') return; $$('#navlinks a').forEach(a => { if (a.dataset.r !== 'insights') a.classList.remove('on'); });
   try { if (p[1] === 'a' && p[2]) article(decodeURIComponent(p[2])); else if (p[1] === 'news') newsPage(); else if (p[1] === 'my') myFeed(); else if (p[1] === 'authors') authors(); else if (p[1] === 'write') write(); else latest(); } catch (e) { if (window.console) console.error(e); }
-  if (p[1] !== 'a') document.title = 'Insights — Tickerwise'; window.scrollTo(0, 0);
+  if (p[1] !== 'a') document.title = 'News & Analysis — Tickerwise'; window.scrollTo(0, 0);
 }
 window.TWIN = { library, item, badge, AU, newsAll, nCard, cover };
 window.addEventListener('hashchange', route); route();
