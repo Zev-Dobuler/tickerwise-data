@@ -81,6 +81,12 @@ const css = document.createElement('style'); css.textContent = `
 .mp-empty{text-align:center;padding:26px 10px}.mp-empty b{display:block;font:800 22px 'Space Grotesk',sans-serif;margin-bottom:6px}
 .mp-hc{display:none}
 /* market strip */
+.ma{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}.ma::-webkit-scrollbar{display:none}
+.ma-i{flex:1 0 118px;min-width:0;border-radius:12px;padding:10px 11px 8px;text-decoration:none;display:flex;flex-direction:column}.ma-i:hover{filter:brightness(.97)}
+.ma-n{font:700 12px Inter,sans-serif;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ma-p{font:700 16px 'Space Grotesk',Inter,sans-serif;color:#0B1B3F;margin:2px 0;white-space:nowrap}
+.ma-c{font:800 13px Inter,sans-serif;white-space:nowrap}.ma-c small{font-weight:600;font-size:11.5px;opacity:.8}.ma-sp{display:block;width:calc(100% + 4px);height:30px;margin:6px -2px 0}
+@media(max-width:640px){.ma{gap:6px}.ma-i{flex:1 1 0;padding:9px 9px 7px}.ma-p{font-size:14.5px}.ma-c small{display:block}.ma-sp{height:26px}}
+
 .mb{display:flex;background:#0B1B3F;border-radius:14px;overflow-x:auto;scrollbar-width:none}.mb::-webkit-scrollbar{display:none}
 .mb-i{flex:1 0 118px;min-width:0;display:flex;flex-direction:column;gap:3px;padding:11px 12px 9px;border-right:1px solid rgba(255,255,255,.08);text-decoration:none}.mb-i:last-child{border-right:0}.mb-i:hover{background:rgba(255,255,255,.04)}
 .mb-n{color:#9FB0D6;font:600 11.5px Inter,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mb-p{color:#fff;font:700 15.5px 'Space Grotesk',Inter,sans-serif;white-space:nowrap}
@@ -188,7 +194,7 @@ function form() { const k = FORM.k;
 
 /* Market strip on top of My Portfolio (Zev, Dec 7, 2026; Yahoo-style). Data: strip.json, published nightly by run.sh from kit/ix.js pullStrip()
    (last session, 5-minute prices). Desktop shows all 9 with arrows to scroll inside the box; phones show S&P 500, Dow and Nasdaq only. */
-let STRIP = null, STRIPL = null; const STRIP_STYLE = 'b2'; /* 'b2' = dark band + day chart (Zev's pick, Dec 7, 2026); 'yahoo' = the original Yahoo-style strip */
+let STRIP = null, STRIPL = null; const STRIP_STYLE = 'a2'; /* 'a2' = heat tiles + day chart (trying it, Dec 8, 2026); 'b2' = dark band + day chart (Zev's earlier pick, kept); 'yahoo' = the original Yahoo-style strip (kept) */
 function mkStrip() { const box = $('#mp-strip'); if (!box) return;
   const draw = () => { const b = $('#mp-strip'); if (!b || !STRIP || !STRIP.S || !STRIP.S.length) return; const S = STRIP.S;
     const n2 = (v, s) => v == null ? '—' : v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: s === '^TNX' ? 3 : 2 });
@@ -196,6 +202,12 @@ function mkStrip() { const box = $('#mp-strip'); if (!box) return;
       const c = up ? '#047857' : '#B91C1C', d = pts.map((v, i) => (i ? 'L' : 'M') + x(i) + ' ' + y(v)).join('');
       return `<svg class="ms-sp" viewBox="0 0 ${W} ${H}" aria-hidden="true"><line x1="0" x2="${W}" y1="${y(prev)}" y2="${y(prev)}" stroke="#94A3B8" stroke-dasharray="1.5 2" stroke-width="1"/><path d="${d}" fill="none" stroke="${c}" stroke-width="1.4"/></svg>`; };
     const t = new Date(Math.max(...S.map(r => Date.parse(r[4]) || 0))), when = isFinite(t) ? t.toLocaleString('en-US', { timeZone: 'America/New_York', weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' ET' : '';
+    if (STRIP_STYLE === 'a2') { const sp3 = (pts, prev, ink) => { if (!pts || pts.length < 2) return ''; const W = 120, H = 30, mn = Math.min(prev, ...pts), mx = Math.max(prev, ...pts), r = mx - mn || 1, y = v => (H - 2 - (v - mn) / r * (H - 4)).toFixed(1), x = i => (i / (pts.length - 1) * W).toFixed(1);
+        const d = pts.map((v, i) => (i ? 'L' : 'M') + x(i) + ' ' + y(v)).join('');
+        return `<svg class="ma-sp" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><path d="${d} L${W} ${H} L0 ${H} Z" fill="rgba(255,255,255,.35)"/><line x1="0" x2="${W}" y1="${y(prev)}" y2="${y(prev)}" stroke="rgba(11,27,63,.45)" stroke-dasharray="2 3" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="${d}" fill="none" stroke="${ink}" stroke-width="1.6" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>`; };
+      b.innerHTML = `<div class="ma">${S.map(([s, n, p, pc, , pts], i) => { const ch = p - pc, cp = pc ? ch / pc * 100 : 0, up = ch >= 0, a = Math.min(1, Math.abs(cp) / 3), ink = up ? '#064E3B' : '#7F1D1D', sg = ch > 0 ? '+' : ch < 0 ? '−' : '';
+        return `<a class="ma-i${i > 2 ? ' ms-x' : ''}" href="#/markets/global" style="background:${up ? `rgba(16,185,129,${(0.10 + a * 0.55).toFixed(2)})` : `rgba(239,68,68,${(0.10 + a * 0.55).toFixed(2)})`};color:${ink}"><span class="ma-n">${esc(n)}</span><b class="ma-p">${n2(p, s)}</b><span class="ma-c">${sg}${Math.abs(cp).toFixed(2)}% <small>${sg}${n2(Math.abs(ch), s)}</small></span>${sp3((pts || []).concat([p]), pc, ink)}</a>`; }).join('')}</div><p class="ms-as">Markets as of ${esc(when)} · updated nightly</p>`; return; }
+    /* STRIP_STYLE 'b2': dark band + day chart (live Dec 7, 2026; saved on Zev's request) */
     if (STRIP_STYLE === 'b2') { const sp2 = (pts, prev, up) => { if (!pts || pts.length < 2) return ''; const W = 120, H = 30, mn = Math.min(prev, ...pts), mx = Math.max(prev, ...pts), r = mx - mn || 1, y = v => (H - 2 - (v - mn) / r * (H - 4)).toFixed(1), x = i => (i / (pts.length - 1) * W).toFixed(1);
         const c = up ? '#34D399' : '#F87171', d = pts.map((v, i) => (i ? 'L' : 'M') + x(i) + ' ' + y(v)).join('');
         return `<svg class="mb-sp" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><path d="${d} L${W} ${H} L0 ${H} Z" fill="${up ? 'rgba(52,211,153,.18)' : 'rgba(248,113,113,.18)'}"/><line x1="0" x2="${W}" y1="${y(prev)}" y2="${y(prev)}" stroke="rgba(159,176,214,.6)" stroke-dasharray="2 3" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="${d}" fill="none" stroke="${c}" stroke-width="1.6" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>`; };
