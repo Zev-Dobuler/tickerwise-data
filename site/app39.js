@@ -17,7 +17,7 @@ try { Object.assign(ST, JSON.parse(localStorage.getItem('tw-champ') || '{}')); }
 const save = () => { try { localStorage.setItem('tw-champ', JSON.stringify(ST)); } catch (e) {} };
 const pct = (v, dp = 1) => v == null || !isFinite(v) ? '—' : (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toLocaleString('en-US', { minimumFractionDigits: dp, maximumFractionDigits: dp }) + '%';
 const cls = v => v > 0 ? 'up' : v < 0 ? 'dn' : '';
-const short = n => String(n || '').replace(/,? (Inc\.?|Corporation|Corp\.?|Holdings?,? Inc\.?|Ltd\.?|plc|N\.V\.|S\.A\.|Co\.?|Company|Group|Limited|Incorporated)$/i, '').replace(/,$/, '');
+const short = n => String(n || '').replace(/,? (Inc\.?|Corporation|Corp\.?|Holdings?,? Inc\.?|Ltd\.?|plc|N\.V\.|S\.A\.|Co\.|Limited|Incorporated)$/i, '').replace(/,$/, '');
 const MED = ['🥇', '🥈', '🥉'];
 
 const css = document.createElement('style'); css.textContent = `
