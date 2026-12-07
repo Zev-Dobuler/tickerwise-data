@@ -15,7 +15,7 @@ const IXP = { '1D': 4, '1W': 5, '1M': 6, '3M': 7, 'YTD': 8, '1Y': 9 }; /* TW.NX.
 const IXT = () => (((window.TW || {}).NX || {}).IX || {}).T || null;
 try { Object.assign(ST, JSON.parse(localStorage.getItem('tw-champ') || '{}')); } catch (e) {}
 const save = () => { try { localStorage.setItem('tw-champ', JSON.stringify(ST)); } catch (e) {} };
-const pct = (v, dp = 1) => v == null || !isFinite(v) ? '—' : (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toLocaleString('en-US', { minimumFractionDigits: dp, maximumFractionDigits: dp }) + '%';
+const pct = (v, dp = 1) => v == null || !isFinite(v) ? '—' : (+Math.abs(v).toFixed(dp) === 0 ? '' : v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toLocaleString('en-US', { minimumFractionDigits: dp, maximumFractionDigits: dp }) + '%';
 const cls = v => v > 0 ? 'up' : v < 0 ? 'dn' : '';
 const short = n => String(n || '').replace(/,? (Inc\.?|Corporation|Corp\.?|Holdings?,? Inc\.?|Ltd\.?|plc|N\.V\.|S\.A\.|Co\.|Limited|Incorporated)$/i, '').replace(/,$/, '');
 const MED = ['🥇', '🥈', '🥉'];
