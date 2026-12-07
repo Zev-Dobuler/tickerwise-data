@@ -5,7 +5,7 @@
    Same fields for every stock: holdings and wish list are pulled identically.
    ALSO EVERY RUN (added Nov 22, 2026, for the home page Market Movers, the Market Heatmap index tabs, Latest News and the S&P 500 forward P/E card):
    (1) INDEX UNIVERSE: follow the header of kit/ix.js (pullIX on a stockanalysis.com tab, then pullIXR on a finance.yahoo.com tab) and save
-       /home/claude/tw2/data/ix_raw.json and ixr_raw.json. run.sh merges them (kit/ix.py).
+       /home/claude/tw2/data/ix_raw.json and ixr_raw.json. run.sh merges them (kit/ix.py). Step 3 there (pullStrip -> strip_raw.json) feeds the My Portfolio market strip.
    (0) STOCK OF THE DAY STORY (added Dec 4, 2026, Zev: "Stock of the Day deserves more text, more effort"): Pick the Stock of the Day for the coming morning: a stock on the
        site with Tickerwise Score 7 or higher that has real news or company developments in the last few days, and that is not in the "hist" list of the current repo
        sotd.json (the last 30 picks). Research it with WebSearch/WebFetch (legal sources only: company press releases, filings, Reuters/AP-syndicated pages, trade press;
