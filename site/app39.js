@@ -10,7 +10,7 @@ const app = $('#app'); if (!app) return;
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const PER = [['1D', '1 Day'], ['1W', '1 Week'], ['1M', '1 Month'], ['3M', '3 Months'], ['YTD', 'YTD'], ['1Y', '1 Year'], ['5Y', '5 Years'], ['10Y', '10 Years'], ['20Y', '20 Years'], ['30Y', '30 Years']];
 const SIZES = [[3, 'Top 3 & Bottom 3'], [5, 'Top 5 & Bottom 5'], [10, 'Top 10 & Bottom 10']], OV = [10, 20, 50];
-let ST = { u: 'ours', v: 'sec', p: '1M', n: 3, o: 10 };
+let ST = { u: 'ours', v: 'sec', p: '1M', n: 3, o: 10, sk: 'pos', sd: 1 };
 const IXP = { '1D': 4, '1W': 5, '1M': 6, '3M': 7, 'YTD': 8, '1Y': 9 }; /* TW.NX.IX.T rows: [name, sector, cap $B, index bits, 1D, 1W, 1M, 3M, YTD, 1Y] */
 const IXT = () => (((window.TW || {}).NX || {}).IX || {}).T || null;
 try { Object.assign(ST, JSON.parse(localStorage.getItem('tw-champ') || '{}')); } catch (e) {}
@@ -32,7 +32,7 @@ const css = document.createElement('style'); css.textContent = `
 .ch-seg button.on{background:#0B1B3F;color:#fff;box-shadow:0 2px 6px rgba(11,27,63,.25)}.ch-seg.gold button.on{background:linear-gradient(135deg,#F5B700,#D97706);color:#fff}
 .ch-tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .ch-lt{width:100%;border-collapse:separate;border-spacing:0 6px;font:14px Inter,sans-serif;min-width:620px}
-.ch-lt th{font:700 12px Inter,sans-serif;color:#64748B;text-align:center;padding:0 8px}.ch-lt th.l,.ch-lt td.l{text-align:left}
+.ch-lt th{font:700 12px Inter,sans-serif;color:#64748B;text-align:center;padding:0 8px}.ch-lt th.ch-so{cursor:pointer;user-select:none;white-space:nowrap}.ch-lt th.ch-so:hover,.ch-lt th.on{color:#0B1B3F}.ch-lt th i{font-style:normal;font-size:10px;margin-left:4px;opacity:.55}.ch-lt th.on i{opacity:1;color:#2563EB}.ch-lt th.l,.ch-lt td.l{text-align:left}
 .ch-lt td{background:#F8FAFC;padding:10px 8px;text-align:center;white-space:nowrap}.ch-lt td:first-child{border-radius:12px 0 0 12px}.ch-lt td:last-child{border-radius:0 12px 12px 0}
 .ch-lt tr.g1 td{background:#FFF8DB}.ch-lt tr.g2 td{background:#F1F4F9}.ch-lt tr.g3 td{background:#FBEFE4}.ch-lt tr.rel td{background:#FEF2F2}
 .ch-lt .pos{font:800 15px 'Space Grotesk',Inter,sans-serif;width:44px}.ch-lt a{color:#0B1B3F;text-decoration:none;font-weight:700}.ch-lt a:hover{text-decoration:underline}
@@ -96,11 +96,12 @@ function render() {
     <div class="ch-row"><b>Period</b>${seg('cp', PER.map(([k, n]) => [k, n, isIX && IXP[k] == null, isIX && IXP[k] == null ? 'Up to 1 year for the full index list; longer periods are for the stocks we cover' : '']), ST.p)}</div><div class="ch-row"><b>Show</b>${seg('cn', SIZES, ST.n, 1)}</div></div></div>`;
   /* league table */
   const zone = i => i < 3 ? 'g' + (i + 1) : i >= nG - 3 && nG > 6 ? 'rel' : '';
-  const lt = card('League Table', `every ${word} ranked by average return · ${esc(P[1].toLowerCase())}`, `<div class="ch-tw"><table class="ch-lt"><thead><tr><th>Pos</th><th class="l">${Word}</th><th>Average</th><th>Up</th><th class="l">Leader</th><th class="l hp">Laggard</th></tr></thead><tbody>${G.map((g, i) => {
+  const lt = card('League Table', `every ${word} ranked by average return · ${esc(P[1].toLowerCase())}`, `<div class="ch-tw"><table class="ch-lt"><thead><tr>${[['pos', 'Pos', ''], ['name', Word, 'l'], ['avg', 'Average', ''], ['up', 'Up', ''], ['lead', 'Leader', 'l'], ['lag', 'Laggard', 'l hp']].map(([k, n, c]) => `<th class="${c} ch-so${ST.sk === k ? ' on' : ''}" data-sk="${k}" title="Sort by ${n}">${n}<i>${ST.sk === k ? (ST.sd > 0 ? '▲' : '▼') : '↕'}</i></th>`).join('')}</tr></thead><tbody>${(() => { const SK = { pos: (g, i) => i, name: g => g.g.toLowerCase(), avg: g => g.avg, up: g => g.has.length ? g.up / g.has.length : 0, lead: g => g.has[0].r, lag: g => g.has[g.has.length - 1].r }[ST.sk] || ((g, i) => i);
+      return G.map((g, i) => [g, i]).sort((a, b) => { const x = SK(a[0], a[1]), y = SK(b[0], b[1]); return (x < y ? -1 : x > y ? 1 : a[1] - b[1]) * ST.sd; }); })().map(([g, i]) => {
       const L = g.has[0], Z = g.has[g.has.length - 1];
       return `<tr class="${zone(i)}"><td class="pos">${i < 3 ? MED[i] : i + 1}</td><td class="l"><a href="#ch-${i}">${esc(g.g)}</a>${i === 0 ? '<span class="ch-zone c">Champion</span>' : zone(i) === 'rel' ? '<span class="ch-zone r">Relegation</span>' : ''}</td><td><b class="${cls(g.avg)}">${pct(g.avg)}</b></td><td>${g.up} of ${g.has.length}</td>
         <td class="l"><a${L.pg ? ` href="#/stock/${esc(L.t)}"` : ''}>${esc(L.t)}</a> <b class="${cls(L.r)}">${pct(L.r)}</b></td><td class="l hp">${g.has.length > 1 ? `<a${Z.pg ? ` href="#/stock/${esc(Z.t)}"` : ''}>${esc(Z.t)}</a> <b class="${cls(Z.r)}">${pct(Z.r)}</b>` : '—'}</td></tr>`; }).join('')}</tbody></table></div>
-    <p class="ch-nt" style="margin-top:8px">Average = the simple average of the ${word}'s stocks over the period. Up = how many of them rose.</p>`);
+    <p class="ch-nt" style="margin-top:8px">Click any column to sort; click again to flip. Pos and the medals always show the rank by average return. Average = the simple average of the ${word}'s stocks over the period. Up = how many of them rose.</p>`);
   /* group cards: podium + list + relegation zone */
   const cards = G.map((g, i) => { const H = g.has, n = H.length, kTop = Math.min(ST.n, Math.ceil(n / 2)), kBot = Math.min(ST.n, n - kTop), topL = H.slice(0, kTop), botL = kBot ? H.slice(n - kBot) : [];
     const pod = topL.slice(0, 3), podH = pod.length === 3 ? `<div class="ch-pod">${[1, 0, 2].map(j => { const s = pod[j]; return `<a class="p${j + 1}"${s.pg ? ` href="#/stock/${esc(s.t)}"` : ''} title="${esc(s.n)}"><span class="m">${MED[j]}</span><span class="t">${esc(s.t)}</span><span class="v ${cls(s.r)}">${pct(s.r)}</span><span class="blk">${j + 1}</span></a>`; }).join('')}</div>` : '';
@@ -118,6 +119,7 @@ function render() {
   W.innerHTML = hero + ctl + lt + `<div class="ch-grid">${cards}</div>` + ov
     + `<p class="muted" style="margin:0;font-size:12.5px">Price change only (dividends not included), ${isIX ? `from the same index data as the heatmap (read ${esc((((window.TW || {}).NX || {}).IX || {}).read || '')}); industries are the standard market sectors, and stocks we cover open their page.` : 'from the same daily prices as the heatmap and Themes page.'}${miss ? ` ${miss} of ${D.all.length} stocks have no price history this far back (listed later) and are left out of this period.` : ''} Past performance does not predict future returns. Not investment advice.</p>`;
   $$('[data-cv]', W).forEach(b => b.onclick = () => { ST.v = b.dataset.cv; save(); keep(render); });
+  $$('[data-sk]', W).forEach(th => th.onclick = () => { const k = th.dataset.sk; if (ST.sk === k) ST.sd = -ST.sd; else { ST.sk = k; ST.sd = k === 'pos' || k === 'name' ? 1 : -1; } save(); keep(render); });
   $$('[data-cu]', W).forEach(b => b.onclick = () => { ST.u = b.dataset.cu; if (ST.u === 'ix') { ST.v = 'sec'; if (IXP[ST.p] == null) ST.p = '1Y'; } save(); keep(render); });
   $$('[data-cp]', W).forEach(b => b.onclick = () => { ST.p = b.dataset.cp; save(); keep(render); });
   $$('[data-cn]', W).forEach(b => b.onclick = () => { ST.n = +b.dataset.cn; save(); keep(render); });
