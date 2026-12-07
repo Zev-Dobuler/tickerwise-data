@@ -139,6 +139,7 @@ function heatmap() {
 }
 /* Period change for any stock by heatmap period label (used by the Themes page period bar, Dec 4, 2026) */
 window.TWX = window.TWX || {}; window.TWX.chgP = (t, label) => { const h = HP.find(x => x[0] === label); return h ? chg(t, h[1]) : null; };
+window.TWX.cap = t => { const s = BY[t]; const v = s ? fcv(s, 'Market Cap') : null; return nz(v) && v > 0 ? v : null; }; /* Industry Champions size weighting (app39) */
 window.twHm = p => { hmP = p; const el = $('.card.hm'); if (el) { const y = scrollY; el.outerHTML = heatmap(); scrollTo(0, y); } };
 window.twHmU = u => { hmU = u; const el = $('.card.hm'); if (el) { const y = scrollY; el.outerHTML = heatmap(); scrollTo(0, y); } };
 window.twHmG = g => { hmG = g; const el = $('.card.hm'); if (el) { const y = scrollY; el.outerHTML = heatmap(); scrollTo(0, y); } };
