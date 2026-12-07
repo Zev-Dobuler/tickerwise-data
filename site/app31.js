@@ -164,6 +164,7 @@ function page() {
     ${card('Import From Your Broker', 'Schwab, Fidelity, Robinhood or any CSV', importBlock(), 'mp-impc')}`);
   wire(st, P, R);
   if (!empty) setTimeout(() => bench(P), 30);
+  mkStrip();
   if (!empty && window.__mpAfter) setTimeout(() => window.__mpAfter(st, P, R), 0); /* app32 insights */
 }
 
@@ -213,12 +214,12 @@ function movers(R) { setTimeout(mvFit, 0); setTimeout(mvFit, 400); const H = (R.
   const tabs = [['d', 'Day'], ['w', 'Week'], ['m', 'Month']].map(([k, n]) => `<button type="button" data-mov="${k}" class="${MOVP === k ? 'on' : ''}">${n}</button>`).join('');
   const bar = `<div class="mv-bar">${seg.map(g => `<i class="${g.v > 0 ? 'up' : g.v < 0 ? 'dn' : ''}${g.t === 'Other' ? ' oth' : ''}" style="flex:${Math.max(g.w, 0.6).toFixed(2)} 1 0" data-mt="${esc(g.t === 'Other' ? g.n + ' other holdings' : g.t)}" data-mv="${esc(usd0(g.v))}${g.mv != null ? ' · ' + esc(pct(g.mv)) : ''}"><span>${esc(g.t)}</span></i>`).join('')}</div>`;
   const byU = MOVM === 'usd', key = r => byU ? r.imp : r.mv;
-  const gain = rows.filter(r => key(r) != null && key(r) > 0).sort((x, y) => key(y) - key(x)).slice(0, 4), lose = rows.filter(r => key(r) != null && key(r) < 0).sort((x, y) => key(x) - key(y)).slice(0, 4);
+  const gain = rows.filter(r => key(r) != null && key(r) > 0).sort((x, y) => key(y) - key(x)).slice(0, 6), lose = rows.filter(r => key(r) != null && key(r) < 0).sort((x, y) => key(x) - key(y)).slice(0, 6);
   const shown = new Set([...gain, ...lose]), oth = rows.filter(r => !shown.has(r)), othImp = oth.reduce((a, r) => a + r.imp, 0);
   const mtab = [['usd', 'Dollars'], ['pct', 'Percent']].map(([k, n]) => `<button type="button" data-movm="${k}" class="${MOVM === k ? 'on' : ''}">${n}</button>`).join('');
   const nm = h => esc(((h.s || {}).n || '').replace(/,? (Inc\.?|Corporation|Corp\.?|Ltd\.?|plc)$/i, ''));
   const row = r => { const h = r.h; return `<div class="mv-r"><a href="#/stock/${esc(h.t)}"><b>${esc(h.t)}</b></a><span class="mv-pw">${h.w != null ? h.w.toFixed(1) + '%' : '—'}</span><span class="${cl(r.mv)}${byU ? '' : ' mv-k'}">${pct(r.mv)}</span><b class="${cl(r.imp)}${byU ? ' mv-k' : ''}">${r.imp > 0 ? '+' : ''}${usd0(r.imp)}</b></div>`; };
-  const col = (L, up) => { const n = L.length, word = up ? 'rose' : 'fell'; return `<div class="mv-col"><div class="mv-r mv-th"><h4 class="${up ? 'up' : 'dn'}">${up ? '▲ Top Gainers' : '▼ Top Losers'}</h4><span>Portfolio</span><span>Move</span><span>Impact</span></div>${n ? L.map(row).join('') : `<p class="mv-none">No holdings ${word} over this period.</p>`}${n && n < 4 ? `<p class="mv-none">Only ${n} holding${n === 1 ? '' : 's'} ${word}.</p>` : ''}</div>`; };
+  const col = (L, up) => { const n = L.length, word = up ? 'rose' : 'fell'; return `<div class="mv-col"><div class="mv-r mv-th"><h4 class="${up ? 'up' : 'dn'}">${up ? '▲ Top Gainers' : '▼ Top Losers'}</h4><span>Portfolio</span><span>Move</span><span>Impact</span></div>${n ? L.map(row).join('') : `<p class="mv-none">No holdings ${word} over this period.</p>`}${n && n < 6 ? `<p class="mv-none">Only ${n} holding${n === 1 ? '' : 's'} ${word}.</p>` : ''}</div>`; };
   return `<div class="card" id="mp-mov"><div class="card-h mv-h"><span class="mv-tl"><h3>What Moved Your Portfolio</h3><span class="mv-tabs">${mtab}</span></span><span class="mv-tabs">${tabs}</span></div>
     <div class="mv-hd"><b class="${cl(tot)}">${tot > 0 ? '+' : ''}${usd0(tot)}</b><span class="${cl(totP)}">${totP != null ? pct(totP, 2) : ''}</span><small>${lab}${span ? ' · holdings bought during the period count from their buy date' : ''}</small></div>
     ${bar}<p class="mv-by">Ranked by ${byU ? 'dollar impact on your portfolio' : 'the stock’s own % move (any size of position)'}</p>
