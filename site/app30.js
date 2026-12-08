@@ -451,3 +451,12 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   let t = null; const go = () => { if (!t) t = setTimeout(() => { t = null; fix(); }, 300); };
   const ap = document.getElementById('app'); if (ap) new MutationObserver(ms => { if (ms.every(m => m.target.id === 'ch-gl' || (m.target.closest && m.target.closest('#ch-gl')))) return; go(); }).observe(ap, { childList: true, subtree: true }); go();
 })();
+;/* Stock page tabs keep your place (Zev, Dec 8, 2026): tapping another section tab of the same stock no longer jumps to the top of the page;
+   the tab grid stays exactly where it was on screen, so the new section starts right below it. */
+(function () { let keep = null;
+  document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('.tabs-box a[href^="#/stock/"]'); if (!a) return; const box = a.closest('.tabs-box'), cur = (location.hash.match(/^#\/stock\/([^/?#]+)/) || [])[1], nxt = (a.getAttribute('href').match(/^#\/stock\/([^/?#]+)/) || [])[1];
+    if (!cur || cur !== nxt) return; keep = { off: box.getBoundingClientRect().top, until: Date.now() + 2500 }; }, true);
+  const stop = () => { if (keep) keep.until = 0; }; ['touchstart', 'wheel', 'keydown'].forEach(ev => addEventListener(ev, stop, { passive: true }));
+  addEventListener('hashchange', () => { if (!keep || Date.now() > keep.until) return; const k = keep, t0 = Date.now(); let n = 0;
+    const go = () => { if (k.until === 0 || Date.now() - t0 > 1500) { keep = null; return; } const box = document.querySelector('.tabs-box'); if (box) { const y = box.getBoundingClientRect().top + scrollY - k.off; if (Math.abs(scrollY - y) > 2) scrollTo(0, Math.max(0, y)); n++; } requestAnimationFrame(go); };
+    requestAnimationFrame(go); }); })();
