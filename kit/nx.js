@@ -7,7 +7,7 @@
    (1) INDEX UNIVERSE: follow the header of kit/ix.js (pullIX on a stockanalysis.com tab, then pullIXR on a finance.yahoo.com tab) and save
        /home/claude/tw2/data/ix_raw.json and ixr_raw.json. run.sh merges them (kit/ix.py). Step 3 there (pullStrip -> strip_raw.json) feeds the My Portfolio market strip.
    (0) STOCK OF THE DAY STORY (added Dec 4, 2026, Zev: "Stock of the Day deserves more text, more effort"): Pick the Stock of the Day for the coming morning: a stock on the
-       site with Tickerwise Score 7 or higher that has real news or company developments in the last few days, and that is not in the "hist" list of the current repo
+       site with Tickerwise Score (index 16 of each pub.json "R" row; index 4 is not the score) 7 or higher that has real news or company developments in the last few days, and that is not in the "hist" list of the current repo
        sotd.json (the last 30 picks). Research it with WebSearch/WebFetch (legal sources only: company press releases, filings, Reuters/AP-syndicated pages, trade press;
        never paywalled copy). Write /home/claude/tickerwise-data/sotd.json = {"d": "<the Israel date of the coming morning, YYYY-MM-DD (today's date if the run is after
        midnight)>", "t": "<ticker>", "h": "Why <Company> Is Today's Pick", "p": ["<paragraph 1>", "<paragraph 2>"], "src": [["<headline>", "<url>", "<publisher>"], …],
