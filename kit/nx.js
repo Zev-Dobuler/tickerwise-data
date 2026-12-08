@@ -84,7 +84,8 @@ window.pullCG = async () => { const o = {}; window.__done = 0; const cut = new D
 /* --- ETF: etfdb.com — ETFs holding the stock -> [number of ETFs, top 25 by weight [ticker, name, expense ratio %, weight %]] (25 since Dec 4, 2026: the site shows only ETFs with $1B+ in net assets, see pullAUM). --- */
 window.pullETF = async () => { const o = {}; window.__done = 0;
   for (const t of TK) { const d = await getDoc('/stock/' + t.replace('-', '.') + '/'); if (d) { const n = (d.body.textContent.match(/(\d[\d,]*) ETFs with exposure/) || [])[1];
-      const R = rows(d).slice(1).filter(c => c.length === 5).slice(0, 25).map(r => [r[0], r[1].replace(/ ETF$/, '').slice(0, 36), r[3].replace('%', ''), r[4].replace('%', '')]); if (R.length) o[t] = [n ? +n.replace(/,/g, '') : null, R]; }
+      const seen = new Set(); /* Dec 7, 2026: etfdb now renders every row twice, so drop repeats before taking the top 25 */
+      const R = rows(d).slice(1).filter(c => c.length === 5 && !seen.has(c[0]) && seen.add(c[0])).slice(0, 25).map(r => [r[0], r[1].replace(/ ETF$/, '').slice(0, 36), r[3].replace('%', ''), r[4].replace('%', '')]); if (R.length) o[t] = [n ? +n.replace(/,/g, '') : null, R]; }
     window.__done++; await sl(500); } window.__OUT = JSON.stringify(o); };
 
 /* --- AUM (added Dec 4, 2026, Zev: "only ETFs that have $1 billion or more in net assets", with a Net Assets column): on a stockanalysis.com tab, after pullETF,
