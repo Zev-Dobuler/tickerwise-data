@@ -10,7 +10,8 @@
   sheets(); inl(document.documentElement);
   let q = false; new MutationObserver(ms => { let ns = false; for (const m of ms) { if (m.type === 'attributes') { const el = m.target; if (el.style && el.style.fontSize && !doneE.has(el)) inl(el); continue; } if (m.target && m.target.tagName === 'STYLE') ns = true; for (const n of m.addedNodes) { if (n.nodeType !== 1) continue; if (n.tagName === 'STYLE' || n.tagName === 'LINK') ns = true; else inl(n); } }
     if (ns && !q) { q = true; requestAnimationFrame(() => { q = false; sheets(); }); } }).observe(document.documentElement, { childList: true, subtree: true });
-  window.addEventListener('load', sheets); })();
+  window.addEventListener('load', sheets);
+  { const st = document.createElement('style'); st.textContent = '#r2-k{display:none!important}'; document.head.appendChild(st); } /* Ctrl+K search button means nothing on a phone; frees the header line */ })();
 /* Forward P/E 2Y (Zev, Dec 6, 2026): one more year of forward P/E, to the right of every Forward P/E column, sort and filter.
    price ÷ expected EPS 13-24 months out (same blend as Forward P/E, one year later). Zacks consensus via Nasdaq.com, kit/fpe2.py. */
 (function () { const TW = window.TW || {}, F = TW.F || {}, P = {}; Object.keys(F).forEach(t => { const a = F[t]['Forward P/E 2Y']; if (a) P[t] = [a[0]].concat(a.slice(3)); });
