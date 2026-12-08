@@ -1,7 +1,7 @@
 /* Bigger text on phones (Zev, Dec 8, 2026): every font on every page one size (+1px) larger on phones only, like Yahoo's easier-to-read mobile app.
    Rewrites the px font sizes in all stylesheets (including ones the pages add later) and in inline styles, once per sheet/element. TW_FZ = the step;
    set it to 2 for one more size. Desktop is untouched. */
-(function () { const STEP = window.TW_FZ = window.TW_FZ || 1; if (!window.matchMedia || !matchMedia('(max-width:640px)').matches) return;
+(function () { const STEP = window.TW_FZ = window.TW_FZ || 2; /* +2px since Dec 8, 2026 (Zev: one more size) */ if (!window.matchMedia || !matchMedia('(max-width:640px)').matches) return;
   const doneS = new WeakSet(), doneE = new WeakSet(), bump = st => { const v = st.getPropertyValue('font-size'); const m = /^([\d.]+)px$/.exec((v || '').trim()); if (!m || +m[1] < 6) return; st.setProperty('font-size', (+m[1] + STEP) + 'px', st.getPropertyPriority('font-size')); };
   const walk = rules => { for (const r of rules) { if (r.style && r.style.fontSize) bump(r.style); if (r.cssRules && r.cssRules.length) walk(r.cssRules); } };
   const sheets = () => { for (const sh of document.styleSheets) { if (doneS.has(sh)) continue; let R; try { R = sh.cssRules; } catch (e) { doneS.add(sh); continue; } if (!R) continue; doneS.add(sh); try { walk(R); } catch (e) {} } };
