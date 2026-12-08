@@ -1,3 +1,16 @@
+/* Bigger text on phones (Zev, Dec 8, 2026): every font on every page one size (+1px) larger on phones only, like Yahoo's easier-to-read mobile app.
+   Rewrites the px font sizes in all stylesheets (including ones the pages add later) and in inline styles, once per sheet/element. TW_FZ = the step;
+   set it to 2 for one more size. Desktop is untouched. */
+(function () { const STEP = window.TW_FZ = window.TW_FZ || 1; if (!window.matchMedia || !matchMedia('(max-width:640px)').matches) return;
+  const doneS = new WeakSet(), doneE = new WeakSet(), bump = st => { const v = st.getPropertyValue('font-size'); const m = /^([\d.]+)px$/.exec((v || '').trim()); if (!m || +m[1] < 6) return; st.setProperty('font-size', (+m[1] + STEP) + 'px', st.getPropertyPriority('font-size')); };
+  const walk = rules => { for (const r of rules) { if (r.style && r.style.fontSize) bump(r.style); if (r.cssRules && r.cssRules.length) walk(r.cssRules); } };
+  const sheets = () => { for (const sh of document.styleSheets) { if (doneS.has(sh)) continue; let R; try { R = sh.cssRules; } catch (e) { doneS.add(sh); continue; } if (!R) continue; doneS.add(sh); try { walk(R); } catch (e) {} } };
+  const inl = root => { const L = root.querySelectorAll ? root.querySelectorAll('[style*="font"]') : []; const one = el => { if (doneE.has(el) || !el.style || !el.style.fontSize) return; doneE.add(el); bump(el.style); };
+    if (root.nodeType === 1 && root.getAttribute && /font/.test(root.getAttribute('style') || '')) one(root); L.forEach(one); };
+  sheets(); inl(document.documentElement);
+  let q = false; new MutationObserver(ms => { let ns = false; for (const m of ms) { if (m.type === 'attributes') { const el = m.target; if (el.style && el.style.fontSize && !doneE.has(el)) inl(el); continue; } if (m.target && m.target.tagName === 'STYLE') ns = true; for (const n of m.addedNodes) { if (n.nodeType !== 1) continue; if (n.tagName === 'STYLE' || n.tagName === 'LINK') ns = true; else inl(n); } }
+    if (ns && !q) { q = true; requestAnimationFrame(() => { q = false; sheets(); }); } }).observe(document.documentElement, { childList: true, subtree: true });
+  window.addEventListener('load', sheets); })();
 /* Forward P/E 2Y (Zev, Dec 6, 2026): one more year of forward P/E, to the right of every Forward P/E column, sort and filter.
    price ÷ expected EPS 13-24 months out (same blend as Forward P/E, one year later). Zacks consensus via Nasdaq.com, kit/fpe2.py. */
 (function () { const TW = window.TW || {}, F = TW.F || {}, P = {}; Object.keys(F).forEach(t => { const a = F[t]['Forward P/E 2Y']; if (a) P[t] = [a[0]].concat(a.slice(3)); });
