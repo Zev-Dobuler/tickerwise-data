@@ -1,1 +1,31 @@
-{"d": "2026-12-08", "t": "S", "h": "Why SentinelOne Is Today's Pick", "p": ["SentinelOne is today's pick because its December 3 earnings report showed growth and profits improving at the same time. Revenue for the quarter ended October 31 rose 22% to $314.7 million, ahead of the roughly $310 million Wall Street expected, and annual recurring revenue climbed 21% to about $1.28 billion. Adjusted operating margin more than doubled to 14.4% from 6.8% a year earlier, helped in part by using AI tools in its own sales and renewals work, and free cash flow reached $27.9 million. Management raised its full-year outlook to about $1.209 billion in revenue and $0.34 in adjusted earnings per share, and the board approved a $300 million share buyback. The report also landed in a week when calls from big tech companies for a fast move to stronger, quantum-proof encryption sent rival security stocks sharply higher.", "Investors rewarded the report: the shares jumped on December 4 and closed at $32.22 on December 7, just 4% below their 52-week high of $33.57 and up about 122% over the past year. SentinelOne carries a Tickerwise Score of 7 out of 10, with top marks for momentum and earnings but a weak profitability reading, since it still loses money on a GAAP basis (a net loss of $40.8 million last quarter). Analysts lean positive, with 16 buys, 12 holds and no sells, yet their average price target of $31.35 now sits slightly below the share price, so much of the good news may already be priced in. The main risks are tough competition from CrowdStrike, Microsoft and Palo Alto Networks, a rich valuation after such a fast run, and any slowdown in growth."], "src": [["SentinelOne Form 8-K: Third Quarter Fiscal Year 2027 Financial Results", "https://last10k.com/sec-filings/s/0001583708-26-000062.htm", "SentinelOne via SEC (Last10K)"], ["SentinelOne's Q3 revenue grows 22%, raises its outlook sending shares up 10% premarket", "https://stockanalysis.com/news/sentinelone-q3-fy2027-earnings-outlook-raised/", "Stock Analysis"], ["SentinelOne Shares Surge 13% As Third Quarter Earnings Exceed Estimates And Full-Year Outlook Improves", "https://finviz.com/news/430124/sentinelone-shares-surge-13-as-third-quarter-earnings-exceed-estimates-and-full-year-outlook-improves", "Finviz (InvestorsHub)"]], "hist": ["S", "CVX"]}
+{
+ "d": "2026-12-09",
+ "t": "JNJ",
+ "h": "Why Johnson & Johnson Is Today's Pick",
+ "p": [
+  "Johnson & Johnson is today's pick because it just gave investors a rare long-range roadmap. At its Enterprise Business Review on December 8, the company targeted 7% to 9% compound operational sales growth from 2026 through 2032, with growth expected to reach double digits in 2029. It guided 2027 adjusted earnings per share to $10.90 to $11.10 on 5% to 6% sales growth, said its Innovative Medicine unit could top $100 billion in yearly sales by 2032, and projected about $30 billion of free cash flow in 2029. The plan follows a positive Phase 3 bladder-cancer result for erda-iDRS reported on December 3.",
+  "For the stock, the news lands on a steady name: J&J closed nearly flat at $267.84 on December 8, up about 33% over the past year and about 8% below its 52-week high of $290.25. It carries a Tickerwise Score of 7 and a TipRanks Smart Score of 8, and 12 of 17 analysts rate it a Buy, with an average target near $291. Several firms, including Wells Fargo, Goldman Sachs and Morgan Stanley, reaffirmed Buy ratings in early December. The next test is the ASH blood-cancer meeting on December 12 to 15, where J&J has more than 40 abstracts, then fourth-quarter results on January 26. The main risks are drug-pricing pressure, ongoing talc litigation and patent expiries on older medicines."
+ ],
+ "src": [
+  [
+   "Johnson & Johnson outlines strategy for accelerating growth and innovation",
+   "https://www.jnj.com/media-center/press-releases/enterprise-business-review-2026",
+   "Johnson & Johnson"
+  ],
+  [
+   "J&J reports significant disease-free survival improvement with erda-iDRS in bladder cancer (J&J press release, Dec 3, 2026)",
+   "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-statistically-significant-improvement-in-disease-free-survival-with-erda-idrs-the-first-locally-delivered-targeted-therapy-in-intermediate-risk-bladder-cancer",
+   "Johnson & Johnson"
+  ],
+  [
+   "J&J showcases hematology leadership at ASH 2026, Dec 12-15 (J&J press release, Nov 10, 2026)",
+   "https://www.jnj.com/media-center/press-releases/johnson-johnson-showcases-continued-hematology-leadership-and-next-generation-innovation-at-ash-2026",
+   "Johnson & Johnson"
+  ]
+ ],
+ "hist": [
+  "JNJ",
+  "S",
+  "CVX"
+ ]
+}
