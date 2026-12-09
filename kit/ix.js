@@ -6,7 +6,11 @@
       Save as /home/claude/tw2/data/ixr_raw.json. kit/ix.py merges both into nx_new.json key IX.
    3. MARKET STRIP (Dec 7, 2026; the Yahoo-style strip on top of My Portfolio): on the same finance.yahoo.com tab run pullStrip(), poll window.__done until
       it equals window.__total (9), then read window.__OUT (small, one get_page_text) and save it as /home/claude/tw2/data/strip_raw.json.
-      run.sh checks it (9 rows, today's or the last trading day's session) and publishes it as strip.json (public: index/commodity levels only). */
+      run.sh checks it (9 rows, today's or the last trading day's session) and publishes it as strip.json (public: index/commodity levels only).
+   4. HIGHS (Dec 9, 2026; My Portfolio "Distance From High" card): on the same tab set window.__SYMS = Object.keys(<TW.NX.IX.T from pub.json.gz>) plus the
+      TW.stocks tickers (or run it from the site tab's list via copy), then run pullHighs(); poll window.__done until it equals window.__total, read window.__OUT
+      in 45,000-character slices (pre + get_page_text) and save as /home/claude/tw2/data/hi_raw.json. run.sh publishes it as hi.json:
+      {read, H:{sym:[last price, 52-week high, all-time high, 'YYYY-MM' of the all-time high]}} (split-adjusted monthly highs, Yahoo). */
 
 window.pullIX = async () => { window.__done = 0; window.__total = 14; window.__OUT = null;
   const res = (d, i) => { const v = d[i]; if (Array.isArray(v)) return v.map(x => res(d, x)); if (v && typeof v === 'object') { const o = {}; for (const k in v) o[k] = res(d, v[k]); return o; } return v; };
@@ -40,3 +44,11 @@ window.pullStrip = async () => { const S = [['^GSPC', 'S&P 500'], ['^DJI', 'Dow 
       if (!row) await new Promise(r => setTimeout(r, 1500)); }
     if (row) rows.push(row); window.__done++; }
   window.__OUT = JSON.stringify({ read: new Date().toISOString(), S: rows }); return rows.length; };
+
+window.pullHighs = async () => { const S = (window.__SYMS || []).slice(); window.__done = 0; window.__total = S.length; window.__OUT = null; const H = {}, r4 = v => v == null ? null : +(+v).toPrecision(6);
+  const one = async t => { for (let k = 0; k < 3; k++) { try { const j = await fetch('https://query1.finance.yahoo.com/v8/finance/chart/' + encodeURIComponent(t.replace('.', '-')) + '?range=max&interval=1mo').then(r => r.json());
+        const r = j.chart.result[0], m = r.meta, hi = r.indicators.quote[0].high || [], ts = r.timestamp || []; let a = -1, ai = -1; hi.forEach((v, i) => { if (v != null && v > a) { a = v; ai = i; } });
+        const px = m.regularMarketPrice; if (px != null && a > 0) { H[t] = [r4(px), r4(Math.max(m.fiftyTwoWeekHigh || 0, px)), r4(Math.max(a, px)), ai >= 0 ? new Date(ts[ai] * 1000).toISOString().slice(0, 7) : null]; return; } } catch (e) {}
+      await new Promise(r => setTimeout(r, 800)); } };
+  let i = 0; const work = async () => { while (i < S.length) { const t = S[i++]; await one(t); window.__done++; } };
+  await Promise.all(Array.from({ length: 6 }, work)); window.__OUT = JSON.stringify({ read: new Date().toISOString(), H }); return Object.keys(H).length; };
