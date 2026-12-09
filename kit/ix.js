@@ -17,7 +17,7 @@ window.pullIX = async () => { window.__done = 0; window.__total = 14; window.__O
       T[r.s] = [r.n, null, r.marketCap ? +(r.marketCap / 1e9).toFixed(1) : null, (T[r.s] ? T[r.s][3] : 0) | bits, r.change != null ? +r.change : null]; }
     window.__done++; }
   for (const s of ['technology', 'healthcare', 'financials', 'consumer-discretionary', 'communication-services', 'industrials', 'consumer-staples', 'energy', 'utilities', 'real-estate', 'materials']) {
-    for (const r of await get('/stocks/sector/' + s + '/__data.json', 'data')) if (T[r.s]) T[r.s][1] = r.sector; window.__done++; await new Promise(r => setTimeout(r, 400)); }
+    for (const r of await get('/stocks/sector/' + s + '/__data.json', 'data')) if (T[r.s]) T[r.s][1] = r.sector || s.split('-').map(w => w[0].toUpperCase() + w.slice(1)).join(' '); /* Dec 8, 2026: sector pages no longer send a per-row sector, so name it from the page slug */ window.__done++; await new Promise(r => setTimeout(r, 400)); }
   window.__OUT = JSON.stringify({ read: new Date().toISOString().slice(0, 10), T }); return Object.keys(T).length; };
 
 window.pullIXR = async () => { IXT = IXT.filter(t => t[0] !== '^').concat(['^GSPC', '^IXIC', '^NDX', '^DJI']); /* index benchmarks for Industry Champions (IX.B) */ window.__done = 0; window.__total = IXT.length; window.__OUT = null; const o = {};
