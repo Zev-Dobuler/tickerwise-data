@@ -80,6 +80,14 @@ const css = document.createElement('style'); css.textContent = `
 .mp-ch{width:100%;height:auto;display:block}.mp-lg{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;margin-top:6px}.mp-lg i{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
 .mp-empty{text-align:center;padding:26px 10px}.mp-empty b{display:block;font:800 22px 'Space Grotesk',sans-serif;margin-bottom:6px}
 .mp-hc{display:none}
+
+/* Distance From High */
+.df-hd{margin:2px 0 10px;font-size:13px;color:#475569}.df-hd b{color:#0B1B3F}.df-r{display:grid;grid-template-columns:74px minmax(0,1fr) 92px;gap:10px;align-items:center;padding:5px 0}
+.df-l{font:700 13px Inter,sans-serif;white-space:nowrap}.df-l i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:6px}.df-b{position:relative;height:28px;background:#F5F7FB;border-radius:7px}.df-b>i{position:absolute;left:0;top:0;bottom:0;border-radius:7px;opacity:.9}
+.df-b>u{position:absolute;top:-3px;bottom:-3px;width:3px;margin-left:-1px;background:#0B1B3F;border-radius:2px;z-index:2}.df-t{position:relative;z-index:1;display:block;padding:0 8px;line-height:28px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:700 11.5px Inter,sans-serif}
+.df-t a{color:#0B1B3F;text-decoration:none;text-shadow:0 0 3px #fff,0 0 3px #fff}.df-v{text-align:right;font:800 13.5px Inter,sans-serif}.df-v small{display:block;font:600 10.5px Inter,sans-serif;color:#64748B}
+.df-h{border-bottom:1px solid #E3E8F3;padding-bottom:6px}.df-h>*{font:700 11.5px Inter,sans-serif!important;color:#64748B}.df-ft{margin:8px 0 0;font-size:11.5px;color:#94A3B8}.df-ft u{display:inline-block;width:3px;height:11px;background:#0B1B3F;vertical-align:-1px;margin-right:4px}
+@media(max-width:640px){.df-r{grid-template-columns:58px minmax(0,1fr) 70px;gap:8px}}
 /* market strip */
 .mc{display:flex;background:#fff;border:1px solid var(--line,#E3E8F3);border-radius:16px;box-shadow:0 1px 2px rgba(11,27,63,.04),0 8px 24px rgba(11,27,63,.06);overflow-x:auto;scrollbar-width:none}.mc::-webkit-scrollbar{display:none}
 .mc-i{flex:1 0 128px;min-width:0;position:relative;display:flex;flex-direction:column;padding:12px 13px 8px;border-right:1px solid #EEF2F7;text-decoration:none;color:#0B1B3F}.mc-i:last-child{border-right:0}.mc-i:hover{background:#FAFBFE}
@@ -173,6 +181,7 @@ function page() {
     ${card('Add A Trade', member() ? (lim === Infinity ? 'unlimited stocks' : nT + ' of ' + lim + ' stocks used') : nT + ' of ' + lim + ' stocks used (no account)', form())}
     ${empty ? card('Start Your Portfolio', '', `<div class="mp-empty"><b>Add your first trade</b><p class="muted" style="margin:0 0 12px">Enter a buy above, or paste the export from your broker.</p><button class="mp-btn g" id="mp-imp2" type="button">📋 Import From My Broker</button></div>`) : `
     ${empty ? '' : (window.__mvR = R, movers(R))}
+    ${empty ? '' : dfh(R)}
     ${attention(R)}
     ${card('Your Holdings', R.open.length + ' stock' + (R.open.length === 1 ? '' : 's'), holdings(R), 'mp-hold')}
     <div class="mp-2">${card('Your Portfolio vs The S&amp;P 500', 'the same buys and sells, made in the S&amp;P 500 instead', '<div id="mp-bench"></div>')}${card('Allocation', 'by value', alloc(R))}</div>
@@ -237,6 +246,35 @@ function mkStrip() { const box = $('#mp-strip'); if (!box) return;
    last trading day / week / month, a proportional green-red bar, the top 5 movers and "everything else". Nightly closes, so "last trading day", not live. */
 let MOVP = 'd', MOVM = 'usd'; /* Dollars is always the default on load (Zev, Dec 7, 2026) */ try { MOVP = localStorage.getItem('tw_mp_mov') || 'd'; } catch (e) {}
 function mvFit() { document.querySelectorAll('.mv-bar i span').forEach(sp => { sp.classList.remove('hid'); if (sp.scrollWidth > sp.parentElement.clientWidth - 2) sp.classList.add('hid'); }); }
+/* Distance From High (Zev, Dec 9, 2026; option 2 of 3 mock-ups): how many holdings sit 0–5%, 5–10% … 50%+ below their 52-week or all-time high,
+   by count, % of portfolio or dollars, with the S&P 500 in the same buckets as a marker (count: share of its stocks; %: share of index weight).
+   Highs come from hi.json (nightly, kit/ix.js pullHighs: Yahoo split-adjusted monthly highs); 52-week falls back to the stock's own 52-week figure. */
+let DFH = null, DFHL = null, DFHM = '52', DFHV = 'n'; try { DFHM = localStorage.getItem('tw_dfh_m') || '52'; DFHV = localStorage.getItem('tw_dfh_v') || 'n'; } catch (e) {}
+const DFB = [['0–5%', 0, 5], ['5–10%', 5, 10], ['10–15%', 10, 15], ['15–20%', 15, 20], ['20–30%', 20, 30], ['30–50%', 30, 50], ['50%+', 50, 1e9]], DFC = ['#047857', '#10B981', '#84CC16', '#EAB308', '#F59E0B', '#EF4444', '#991B1B'];
+function dfhLoad() { if (DFH || DFHL) return; DFHL = fetch('https://raw.githubusercontent.com/Zev-Dobuler/tickerwise-data/main/hi.json?h=' + Math.floor(Date.now() / 36e5), { cache: 'no-store' }).then(r => r.json()).then(j => { DFH = j; const c = document.getElementById('mp-dfh'); if (c && window.__mvR) { const t = document.createElement('div'); t.innerHTML = dfh(window.__mvR); if (t.firstElementChild) c.replaceWith(t.firstElementChild); } }).catch(() => { DFHL = null; }); }
+const dfOff = (t, mode) => { const H = DFH && DFH.H && (DFH.H[t] || DFH.H[t.replace('-', '.')]); if (H) { const hi = mode === 'ath' ? H[2] : H[1]; return hi > 0 ? Math.max(0, (1 - H[0] / hi) * 100) : null; } if (mode === '52') { const s = (TW.stocks || []).find(x => x.t === t); const o = s && s.tech && s.tech.off; return o != null ? Math.max(0, -o) : null; } return null; };
+const dfIdx = o => DFB.findIndex(b => o >= b[1] && o < b[2]);
+function dfh(R) { dfhLoad(); const H = (R.open || []).filter(h => h.q > 1e-9 && h.val > 0); if (!H.length) return '';
+  const rows = DFB.map(() => ({ L: [], v: 0 })), miss = []; let tot = 0;
+  H.forEach(h => { const o = dfOff(h.t, DFHM); if (o == null) { miss.push(h.t); return; } const r = rows[dfIdx(o)]; r.L.push([h.t, o]); r.v += h.val; tot += h.val; });
+  const n = H.length - miss.length; if (!n) return '';
+  const sp = DFB.map(() => ({ n: 0, w: 0 })); let spN = 0, spW = 0; const IX = (TW.NX && TW.NX.IX && TW.NX.IX.T) || {};
+  Object.keys(IX).forEach(t => { const r = IX[t]; if (!(r[3] & 1)) return; const o = dfOff(t, DFHM); if (o == null) return; const b = sp[dfIdx(o)]; b.n++; b.w += r[2] || 0; spN++; spW += r[2] || 0; });
+  const hasSP = spN > 50, share = (r, i) => DFHV === 'n' ? r.L.length / n * 100 : r.v / tot * 100, spS = i => DFHV === 'n' ? sp[i].n / spN * 100 : sp[i].w / spW * 100;
+  const mx = Math.max(...rows.map(share), ...(hasSP && DFHV !== 'v' ? DFB.map((_, i) => spS(i)) : [0]), 1);
+  const offs = rows.flatMap(r => r.L.map(x => x[1])).sort((a, b) => a - b), med = offs[Math.floor(offs.length / 2)], near = rows[0].L.length;
+  const spMed = hasSP ? (() => { const a = []; Object.keys(IX).forEach(t => { if (IX[t][3] & 1) { const o = dfOff(t, DFHM); if (o != null) a.push(o); } }); a.sort((x, y) => x - y); return a[Math.floor(a.length / 2)]; })() : null;
+  const hiName = DFHM === 'ath' ? 'all-time high' : '52-week high';
+  const tabs = (k, cur, list) => `<span class="mv-tabs">${list.map(([v, l]) => `<button type="button" data-${k}="${v}" class="${cur === v ? 'on' : ''}">${l}</button>`).join('')}</span>`;
+  const valH = DFHV === 'n' ? '# Of Stocks' : DFHV === 'p' ? '% Of Portfolio' : '$ Value';
+  const body = rows.map((r, i) => { const w = share(r, i), val = DFHV === 'n' ? `${r.L.length}` : DFHV === 'p' ? (r.v / tot * 100).toFixed(1) + '%' : usdW(r.v), s = hasSP && DFHV !== 'v' ? spS(i) : null;
+    return `<div class="df-r"><span class="df-l"><i style="background:${DFC[i]}"></i>${DFB[i][0]}</span><div class="df-b"><i style="width:${Math.max(w / mx * 100, r.L.length ? 1.5 : 0).toFixed(1)}%;background:${DFC[i]}"></i>${s != null ? `<u style="left:${(s / mx * 100).toFixed(1)}%" title="S&P 500: ${s.toFixed(1)}%"></u>` : ''}<span class="df-t">${r.L.map(x => `<a href="#/stock/${esc(x[0])}" title="${esc(x[0])}: ${x[1].toFixed(1)}% below its ${hiName}">${esc(x[0])}</a>`).join(' ')}</span></div><b class="df-v">${val}${s != null ? `<small>S&P ${s.toFixed(0)}%</small>` : ''}</b></div>`; }).join('');
+  return `<div class="card" id="mp-dfh"><div class="card-h mv-h"><span class="mv-tl"><h3>Distance From High</h3>${tabs('dfm', DFHM, [['52', '52-Week'], ['ath', 'All-Time']])}</span>${tabs('dfv', DFHV, [['n', '#'], ['p', '%'], ['v', '$']])}</div>
+    <p class="df-hd"><b>Your typical holding is ${med.toFixed(0)}% below its ${hiName}</b> · ${near} of ${n} within 5%${spMed != null ? ` · S&P 500 typical stock: ${spMed.toFixed(0)}% below` : ''}</p>
+    <div class="df-r df-h"><span class="df-l">Below High</span><span>Stocks</span><b class="df-v">${valH}</b></div>${body}
+    <p class="df-ft">${hasSP && DFHV !== 'v' ? `<u></u> S&P 500 in the same buckets (${DFHV === 'n' ? 'share of its ' + spN + ' stocks' : 'share of the index by size'}). ` : ''}${miss.length ? `Not included (no price history): ${miss.map(esc).join(', ')}. ` : ''}${DFH ? 'Highs as of ' + esc(new Date(DFH.read).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })) + '.' : ''}</p></div>`; }
+if (!window.__dfBound) { window.__dfBound = 1; document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-dfm],[data-dfv]'); if (!b) return; if (b.dataset.dfm) { DFHM = b.dataset.dfm; try { localStorage.setItem('tw_dfh_m', DFHM); } catch (x) {} } else { DFHV = b.dataset.dfv; try { localStorage.setItem('tw_dfh_v', DFHV); } catch (x) {} }
+  const c = document.getElementById('mp-dfh'); if (c && window.__mvR) { const t = document.createElement('div'); t.innerHTML = dfh(window.__mvR); if (t.firstElementChild) c.replaceWith(t.firstElementChild); } }); }
 const usdW = v => usd(v == null ? v : Math.round(v), 0); /* whole dollars in What Moved (Zev, Dec 7, 2026) */
 function movers(R) { setTimeout(mvFit, 0); setTimeout(mvFit, 400); const H = (R.open || []).filter(h => h.q > 1e-9 && h.px != null); if (!H.length) return '';
   const span = { w: 7, m: 30 }[MOVP], lastD = Math.max(...H.map(h => (last(h.t) || {}).d).filter(v => v != null)), S = span ? lastD - span : null;
