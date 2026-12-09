@@ -257,7 +257,7 @@ const dfIdx = o => DFB.findIndex(b => o >= b[1] && o < b[2]);
 function dfh(R) { dfhLoad(); const H = (R.open || []).filter(h => h.q > 1e-9 && h.val > 0); if (!H.length) return '';
   const rows = DFB.map(() => ({ L: [], v: 0 })), miss = []; let tot = 0;
   H.forEach(h => { const o = dfOff(h.t, DFHM); if (o == null) { miss.push(h.t); return; } const r = rows[dfIdx(o)]; r.L.push([h.t, o]); r.v += h.val; tot += h.val; });
-  const n = H.length - miss.length; if (!n) return '';
+  const n = H.length - miss.length; if (!n) return DFH ? '' : '<div class="card" id="mp-dfh"><div class="card-h"><h3>Distance From High</h3></div><p class="df-ft">Loading the highs…</p></div>';
   const sp = DFB.map(() => ({ n: 0, w: 0 })); let spN = 0, spW = 0; const IX = (TW.NX && TW.NX.IX && TW.NX.IX.T) || {};
   Object.keys(IX).forEach(t => { const r = IX[t]; if (!(r[3] & 1)) return; const o = dfOff(t, DFHM); if (o == null) return; const b = sp[dfIdx(o)]; b.n++; b.w += r[2] || 0; spN++; spW += r[2] || 0; });
   const hasSP = spN > 50, share = (r, i) => DFHV === 'n' ? r.L.length / n * 100 : r.v / tot * 100, spS = i => DFHV === 'n' ? sp[i].n / spN * 100 : sp[i].w / spW * 100;
