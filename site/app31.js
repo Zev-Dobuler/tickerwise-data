@@ -87,7 +87,7 @@ const css = document.createElement('style'); css.textContent = `
 .df-b>u{position:absolute;top:-3px;bottom:-3px;width:3px;margin-left:-1px;background:#0B1B3F;border-radius:2px;z-index:1}.df-t{position:relative;z-index:2;display:block;padding:0 8px;line-height:28px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:700 11.5px Inter,sans-serif}
 .df-t a{color:#0B1B3F;text-decoration:none;background:rgba(255,255,255,.9);border-radius:5px;padding:2px 5px;margin-right:2px}.df-v{text-align:right;font:800 13.5px Inter,sans-serif}.df-v small{display:block;font:600 10.5px Inter,sans-serif;color:#64748B}
 .df-h{border-bottom:1px solid #E3E8F3;padding-bottom:6px}.df-h>*{font:700 11.5px Inter,sans-serif!important;color:#64748B}.df-ft{margin:8px 0 0;font-size:11.5px;color:#94A3B8}.df-ft u{display:inline-block;width:3px;height:11px;background:#0B1B3F;vertical-align:-1px;margin-right:4px}
-@media(max-width:640px){.df-r{grid-template-columns:58px minmax(0,1fr) 70px;gap:8px}}
+@media(max-width:640px){.df-r{grid-template-columns:70px minmax(0,1fr) 66px;gap:6px}.df-l i{display:none}.df-h .df-l,.df-h>span{white-space:normal;line-height:1.2}.df-t{padding:0 4px}.df-t a{padding:1px 3px}}
 /* market strip */
 .mc{display:flex;background:#fff;border:1px solid var(--line,#E3E8F3);border-radius:16px;box-shadow:0 1px 2px rgba(11,27,63,.04),0 8px 24px rgba(11,27,63,.06);overflow-x:auto;scrollbar-width:none}.mc::-webkit-scrollbar{display:none}
 .mc-i{flex:1 0 128px;min-width:0;position:relative;display:flex;flex-direction:column;padding:12px 13px 8px;border-right:1px solid #EEF2F7;text-decoration:none;color:#0B1B3F}.mc-i:last-child{border-right:0}.mc-i:hover{background:#FAFBFE}
