@@ -2,6 +2,7 @@
    Run every night (see kit/nx.js header). Two steps, each fire-and-forget like kit/nx.js (start it, poll window.__done / window.__total, read window.__OUT with get_page_text in <=45K slices):
    1. On a stockanalysis.com tab: pullIX() -> {read, T:{sym:[name, sector, marketCap $B, index bits (1 = S&P 500, 2 = Nasdaq-100, 4 = Dow 30), 1-day %]}}.
       Save as /home/claude/tw2/data/ix_raw.json.
+      Dec 10, 2026: stockanalysis now sends list/sector data as {columns, rows} tables and no longer sends inIndex; pullIX reads both that and the old record lists (index bits then come from which list a stock is on).
    2. On a finance.yahoo.com tab: set window.IXT = Object.keys(ix_raw.T), then pullIXR() -> {sym:[1W %, 1M %, 3M %, YTD %, 1Y %, 1D %]} (daily closes, 1 year; also ^GSPC ^IXIC ^NDX ^DJI).
       Save as /home/claude/tw2/data/ixr_raw.json. kit/ix.py merges both into nx_new.json key IX.
    3. MARKET STRIP (Dec 7, 2026; the Yahoo-style strip on top of My Portfolio): on the same finance.yahoo.com tab run pullStrip(), poll window.__done until
@@ -14,7 +15,8 @@
 
 window.pullIX = async () => { window.__done = 0; window.__total = 14; window.__OUT = null;
   const res = (d, i) => { const v = d[i]; if (Array.isArray(v)) return v.map(x => res(d, x)); if (v && typeof v === 'object') { const o = {}; for (const k in v) o[k] = res(d, v[k]); return o; } return v; };
-  const get = async (u, key) => { for (let k = 0; k < 4; k++) { try { const r = await fetch(u); if (r.ok) { const j = await r.json(); const n = j.nodes.find(x => x && x.data && x.data[0] && x.data[0][key] != null); if (n) return res(n.data, n.data[0][key]); } } catch (e) {} await new Promise(r => setTimeout(r, 1500 * (k + 1))); } return []; };
+  const recs = v => Array.isArray(v) ? v : (v && Array.isArray(v.columns) && Array.isArray(v.rows)) ? v.rows.map(r => { const o = {}; v.columns.forEach((c, i) => { o[c] = r[i]; }); return o; }) : []; /* old: list of records; new (Dec 10, 2026): {columns, rows} */
+  const get = async (u, key) => { for (let k = 0; k < 4; k++) { try { const r = await fetch(u); if (r.ok) { const j = await r.json(); const n = j.nodes.find(x => x && x.data && x.data[0] && x.data[0][key] != null); if (n) return recs(res(n.data, n.data[0][key])); } } catch (e) {} await new Promise(r => setTimeout(r, 1500 * (k + 1))); } return []; };
   const T = {}, BIT = { SP500: 1, NASDAQ100: 2, DOW30: 4 };
   for (const [u, b] of [['/list/sp-500-stocks/', 1], ['/list/nasdaq-100-stocks/', 2], ['/list/dow-jones-stocks/', 4]]) {
     for (const r of await get(u + '__data.json', 'stockData')) { const bits = (r.inIndex || []).reduce((a, x) => a | (BIT[x] || 0), b);
