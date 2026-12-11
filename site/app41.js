@@ -98,7 +98,7 @@ function render() {
       <div class="mw-leg">${L.map(w => `<button type="button" data-go="${esc(w.id)}"><i style="background:${col(w)}">${w._n}</i><span>${esc(w.name)}</span></button>`).join('')}</div></div></div>
     <div class="mw-bar"><span class="mp-seg" id="mw-s" style="flex-wrap:wrap;max-width:100%">${[['sev', 'Biggest Impact'], ['soon', 'Soonest'], ['worse', 'Getting Worse']].map(([k, n]) => `<button type="button" class="b${SORT === k ? ' on' : ''}" data-v="${k}" style="padding:7px 11px;font-size:12.5px">${n}</button>`).join('')}</span>
       <span style="display:flex;gap:8px"><button type="button" class="btn" id="mw-all" style="padding:7px 12px;font-size:12.5px">Open All</button><button type="button" class="btn" id="mw-none" style="padding:7px 12px;font-size:12.5px">Close All</button></span></div>
-    <div style="display:flex;flex-direction:column;gap:12px">${L.map(card).join('')}</div>
+    <div style="display:flex;flex-direction:column;gap:36px">${L.map(card).join('')}</div>
     ${signup('mw-ml1')}
     <p class="mw-note">Tickerwise’s own summary of public reporting, reviewed every week (next review ${esc(fmtD(D.next_review))}). Outcomes are scenarios, not predictions, and nothing here is investment advice. Live gauges are the last close.</p>
   </div></section>`;
