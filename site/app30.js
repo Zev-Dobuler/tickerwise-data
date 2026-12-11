@@ -267,6 +267,22 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   const start = () => { walk(document.body); mo.observe(document.body, { childList: true, subtree: true, characterData: true }); };
   if (document.body) start(); else document.addEventListener('DOMContentLoaded', start);
   window.TWX = window.TWX || {}; window.TWX.commas = fix; window.TWX.dates = dfix;
+  /* Expiry rule (Zev, Dec 12, 2026): anything forward-looking comes off the site once its date has passed.
+     passed(text, settle) is true when the settle date (YYYY-MM-DD) is today or earlier, or when the latest date the
+     text names has ended: a full date ("Dec 31, 2026", "January 27th, 2027", "2026-12-11"), a month ("late February 2027"
+     ends with that month), a quarter ("Q1 2027"), or a bare year ("in 2026" ends December 31st). Text with no date
+     relies on the settle date alone. */
+  const MO = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11 };
+  function lastDate(t) { t = String(t || ''); let best = null; const put = d => { if (best == null || d > best) best = d; return ' '; }, mo = x => MO[x.slice(0, 3).toLowerCase()];
+    t = t.replace(/\b(20\d\d)-(\d\d)-(\d\d)\b/g, (x, y, m, d) => put(Date.UTC(+y, +m - 1, +d)));
+    t = t.replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? (\d{1,2})(?:st|nd|rd|th)?,? (20\d\d)\b/gi, (x, m, d, y) => put(Date.UTC(+y, mo(m), +d)));
+    t = t.replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* (20\d\d)\b/gi, (x, m, y) => put(Date.UTC(+y, mo(m) + 1, 0)));
+    t = t.replace(/\bQ([1-4]) (20\d\d)\b/g, (x, q, y) => put(Date.UTC(+y, +q * 3, 0)));
+    t.replace(/\b(20\d\d)\b/g, (x, y) => put(Date.UTC(+y, 11, 31)));
+    return best; }
+  function today() { const n = new Date(); return Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()); }
+  window.TWX.lastDate = lastDate;
+  window.TWX.passed = (text, settle) => { const T = today(); if (settle && /^\d{4}-\d\d-\d\d/.test(settle) && Date.parse(String(settle).slice(0, 10) + 'T00:00:00Z') <= T) return true; const L = lastDate(text); return L != null && L < T; };
 })();
 ;
 /* Indexes & Sectors (Markets › Overview), Zev, Dec 4, 2026: the best cell in each column gets an outline and ▲, the worst ▼;

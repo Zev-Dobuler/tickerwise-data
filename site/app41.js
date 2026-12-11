@@ -54,7 +54,14 @@ let D = null, DL = null, ST = null, SORT = 'sev', OPEN = {}, TAB = {};
 const load = () => DL || (DL = Promise.all([
   fetch(RAW + 'worries.json?h=' + Math.floor(Date.now() / 36e5), { cache: 'no-store' }).then(r => r.json()),
   fetch(RAW + 'strip.json?h=' + Math.floor(Date.now() / 36e5), { cache: 'no-store' }).then(r => r.json()).catch(() => null)
-]).then(([w, s]) => { D = w; ST = s; return w; }).catch(() => { DL = null; return null; }));
+]).then(([w, s]) => { D = w ? expire(w) : w; ST = s; return D; }).catch(() => { DL = null; return null; }));
+/* Expiry rule (Zev, Dec 12, 2026): once a date passes, "Coming up" items and "Watch next" dates for it come off the page
+   until the weekly review rewrites them; the next key date moves to the next one still ahead. Uses TWX.passed (app30). */
+function expire(d) { const P = (window.TWX || {}).passed, L = (window.TWX || {}).lastDate; if (!P) return d; const iso = n => new Date(n).toISOString().slice(0, 10), T = Date.now();
+  (d.W || []).forEach(w => { w.tl = (w.tl || []).filter(x => !/^Ahead: /.test(x[0]) || !P(x[0]));
+    if (w.next && P('', w.next)) { const seg = String(w.nextTxt || '').split(/;\s*/).filter(x => x && !P(x)), nd = seg.map(x => L(x.split(':')[0])).filter(x => x != null).sort((a, b) => a - b)[0];
+      w.nextTxt = seg.join('; '); w.next = nd != null ? iso(nd) : ''; if (nd != null) { const dd = (nd - T) / 864e5; w.soon = dd <= 7 ? 0 : dd <= 31 ? 1 : dd <= 92 ? 2 : dd <= 183 ? 3 : dd <= 365 ? 4 : 5; } } });
+  return d; }
 const col = w => TR[w.trend] ? TR[w.trend][1] : '#64748B';
 const strip = id => { const r = ST && (ST.S || []).find(x => x[0] === id); return r ? { n: r[1], v: r[2], p: r[3], ch: r[3] ? (r[2] / r[3] - 1) * 100 : null } : null; };
 const gauge = id => { const g = strip(id); if (!g) return ''; const v = id === '^TNX' ? num(g.v, 2) + '%' : num(g.v, id === '^VIX' ? 2 : 0); return `<span title="As of ${esc(fmtD(ST.read))}">${esc(g.n)} <b>${v}</b> <small style="color:${g.ch > 0 ? (id === '^VIX' || id === '^TNX' ? '#B01E36' : '#00794A') : (id === '^VIX' || id === '^TNX' ? '#00794A' : '#B01E36')}">${pct(g.ch)}</small></span>`; };
@@ -77,8 +84,8 @@ function card(w) {
     : `<ul class="mw-tl">${(w.tl || []).map(x => { const a = /^Ahead: /.test(x[0]); return `<li${a ? ' class="ah"' : ''}>${a ? '<span class="mw-cu">Coming up</span> ' : ''}<b>${esc(x[0].replace(/^Ahead: /, ''))}</b>: ${esc(x[1])}</li>`; }).join('')}</ul>`;
   const g = (w.g || []).map(gauge).join(''), tk = (w.tk || []).map(t => cov(t) ? `<a href="#/stock/${esc(t)}">${esc(t)}</a>` : `<span>${esc(t)}</span>`).join(''), lk = (w.links || []).map(x => `<a href="${esc(x[1])}">${esc(x[0])} →</a>`).join('');
   return `<div class="mw-c${on ? ' on' : ''}" id="mw-${esc(w.id)}"><button type="button" class="mw-h" data-id="${esc(w.id)}" aria-expanded="${on}"><span class="mw-n" style="background:${tr[1]}">${w._n}</span><span style="min-width:0"><h3>${esc(w.name)}</h3><p>${esc(w.short)}</p>
-    <span class="mw-ch"><span>Impact: ${SEV[w.sev]}</span><span style="color:${tr[1]}">${tr[2]} ${tr[0]}</span><span>A real issue since ${esc(my(w.since))}</span><span>Next: ${esc(fmtD(w.next))}</span></span></span><span class="mw-tg">⌄</span></button>
-    <div class="mw-b"><p class="mw-note" style="margin-top:12px"><b>Since:</b> ${esc(w.sinceTxt)}. <b>Watch next:</b> ${esc(w.nextTxt)}.</p>
+    <span class="mw-ch"><span>Impact: ${SEV[w.sev]}</span><span style="color:${tr[1]}">${tr[2]} ${tr[0]}</span><span>A real issue since ${esc(my(w.since))}</span>${w.next ? `<span>Next: ${esc(fmtD(w.next))}</span>` : ''}</span></span><span class="mw-tg">⌄</span></button>
+    <div class="mw-b"><p class="mw-note" style="margin-top:12px"><b>Since:</b> ${esc(w.sinceTxt)}. ${w.nextTxt ? `<b>Watch next:</b> ${esc(w.nextTxt)}.` : ''}</p>
     <div class="mw-tabs">${tabs.map(([k, n]) => `<button type="button" class="${tab === k ? 'on' : ''}" data-id="${esc(w.id)}" data-t="${k}">${n}</button>`).join('')}</div>${body}
     ${g ? `<div class="mw-g"><b style="font-size:13px;align-self:center">Gauges (close ${esc(fmtD(ST && ST.read))}):</b>${g}</div>` : ''}${tk ? `<div class="mw-g"><b style="font-size:13px;align-self:center">Stocks most exposed:</b>${tk}</div>` : ''}${lk ? `<div class="mw-g">${lk}</div>` : ''}
     <p class="mw-src">Sources: ${(w.src || []).map(s => `<a href="${esc(s[1])}"${/^#/.test(s[1]) ? '' : ' target="_blank" rel="noopener"'}>${esc(s[0])}</a>`).join(' · ')}</p></div></div>`;
