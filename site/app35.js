@@ -73,9 +73,9 @@ function ffr() { const box = $('#p5-ffr'); if (!box) return; const E = ffSeries(
 
 /* Inflation chart: detailed view since 2023, or CPI since 2000 (Zev, Dec 12, 2026) */
 let INFS = [], INFR = '2023';
-function infH() { const c = (((window.TW || {}).MK || {}).fm || {}).CPIY, S = INFR === '2000' ? [{ n: 'CPI', c: '#2F6FDE', pts: c ? (() => { let y = +c[0].slice(0, 4), m = +c[0].slice(4); return c[1].map(x => { const d = Math.floor(Date.UTC(y, m - 1, 1) / 864e5); m++; if (m > 12) { m = 1; y++; } return x == null ? null : [d, x]; }).filter(Boolean); })() : [] }].filter(s => s.pts.length) : INFS;
+function infH() { const c = (((window.TW || {}).MK || {}).fm || {}).CPIY, S = INFR === '2000' ? [{ n: 'CPI', c: '#2F6FDE', pts: c ? (() => { let y = +c[0].slice(0, 4) + (c[0] === '200001' ? 1 : 0), m = +c[0].slice(4); /* old builds labelled CPIY one year early */ return c[1].map(x => { const d = Math.floor(Date.UTC(y, m - 1, 1) / 864e5); m++; if (m > 12) { m = 1; y++; } return x == null ? null : [d, x]; }).filter(Boolean); })() : [] }].filter(s => s.pts.length) : INFS;
   const av = INFR === '2000' && S.length ? S[0].pts.reduce((a, p) => a + p[1], 0) / S[0].pts.length : null;
-  return seg('p5-infs', [['2023', 'Since 2023'], ['2000', 'Since 2000']], INFR) + '<div style="margin-top:10px">' + lineChart(S, { ref: 2, refLab: '2% target', u: '%', refs: av != null ? [{ v: av, c: '#2F6FDE' }] : [] }) + '</div>' + (av != null ? `<p class="p5-note">Monthly, year over year. Dotted blue line = average since 2000 (${av.toFixed(1)}%).</p>` : ''); }
+  return seg('p5-infs', [['2023', 'Since 2023'], ['2000', 'Since 2001']], INFR) + '<div style="margin-top:10px">' + lineChart(S, { ref: 2, refLab: '2% target', u: '%', refs: av != null ? [{ v: av, c: '#2F6FDE' }] : [] }) + '</div>' + (av != null ? `<p class="p5-note">Monthly, year over year. Dotted blue line = average since 2001 (${av.toFixed(1)}%).</p>` : ''); }
 function inf() { const b = $('#p5-inf'); if (!b) return; b.innerHTML = infH(); $$('#p5-infs [data-v]').forEach(x => x.onclick = () => { INFR = x.dataset.v; inf(); }); }
 
 /* ================= Fed Watch ================= */
