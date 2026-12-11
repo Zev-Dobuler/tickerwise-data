@@ -77,9 +77,11 @@ K['fm']['ICSA'] = [mser('ICSA', 0)[0], [None if v is None else round(v / 1000) f
 K['fm']['M2SL'] = mser('M2SL', 0)  # $ billions, for cash on the sidelines as a % of the money supply (Dec 4, 2026)
 K['fm']['WALCL'] = [mser('WALCL', 0, '200301')[0], [None if v is None else round(v / 1e6, 2) for v in mser('WALCL', 0, '200301')[1]]]  # $ trillions
 cpi = mser('CPIAUCSL', 2, '199901')
-K['fm']['CPIY'] = ['200001', [r2((cpi[1][i] / cpi[1][i - 12] - 1) * 100, 1) if cpi[1][i] and cpi[1][i - 12] else None for i in range(12, len(cpi[1]))]]
+K['fm']['CPIY'] = [str(int(cpi[0][:4]) + 1) + cpi[0][4:],  # first YoY value is 12 months after the series start (fixed Dec 12, 2026)
+ [r2((cpi[1][i] / cpi[1][i - 12] - 1) * 100, 1) if cpi[1][i] and cpi[1][i - 12] else None for i in range(12, len(cpi[1]))]]
 ip = mser('INDPRO', 2, '199901')
-K['fm']['INDY'] = ['200001', [r2((ip[1][i] / ip[1][i - 12] - 1) * 100, 1) if ip[1][i] and ip[1][i - 12] else None for i in range(12, len(ip[1]))]]
+K['fm']['INDY'] = [str(int(ip[0][:4]) + 1) + ip[0][4:],
+ [r2((ip[1][i] / ip[1][i - 12] - 1) * 100, 1) if ip[1][i] and ip[1][i - 12] else None for i in range(12, len(ip[1]))]]
 K['fomc'] = m['cal'].get('fomc') or []
 K['opex'] = m['cal'].get('opex') or []
 
