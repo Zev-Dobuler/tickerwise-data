@@ -46,7 +46,7 @@ const css = document.createElement('style'); css.textContent = `
 .mw-ml form{display:flex;flex-direction:column;gap:8px;min-width:0}.mw-ml .r{display:flex;gap:8px;flex-wrap:wrap}.mw-ml input[type=text],.mw-ml input[type=email]{flex:1 1 160px;min-width:0;padding:10px 12px;border-radius:10px;border:0;font:inherit;font-size:14px}
 .mw-ml label{font-size:13px;color:#D6E2FF;display:flex;gap:6px;align-items:center}.mw-ml button{padding:10px 16px;border-radius:10px;border:0;background:#00E38C;color:#0B1B3F;font-weight:800;cursor:pointer;font-size:14px}.mw-ml .m{font-size:13px;min-height:18px}
 .mw-note{font-size:12.5px;color:#64748B;line-height:1.5;margin:0}
-@media (max-width:760px){.mw-map,.mw-ml{grid-template-columns:minmax(0,1fr)}.mw-h{grid-template-columns:30px minmax(0,1fr) 18px;gap:10px;padding:14px}.mw-n{width:30px;height:30px;line-height:30px;font-size:13px}.mw-b{padding:0 14px 14px}}
+@media (max-width:760px){.mw-map,.mw-ml{grid-template-columns:minmax(0,1fr)}.mw-leg span{white-space:normal}.mw-h{grid-template-columns:30px minmax(0,1fr) 18px;gap:10px;padding:14px}.mw-n{width:30px;height:30px;line-height:30px;font-size:13px}.mw-b{padding:0 14px 14px}}
 `; document.head.appendChild(css);
 
 let D = null, DL = null, ST = null, SORT = 'sev', OPEN = {}, TAB = {};
