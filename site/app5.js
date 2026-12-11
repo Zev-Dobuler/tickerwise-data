@@ -1,3 +1,13 @@
+/* Date style for the whole site (Zev, Dec 12, 2026): "July 5th, 2026".
+   1. Written text always shows the year. 2. No relative words ("this year", "last month") in written text.
+   3. Dates the site works out live may drop the year only when it is the current year. 4. Months alone: "February 2026"; quarters: "Q1 2027".
+   TWX.dfmt (every add-on's date formatter) now returns "July 5th, 2026"; TWX.dfmtS(d) drops the year when it is the current year. */
+(function () { const MN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const ord = n => n + (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
+  const L = (d, short) => { const m = /^(\d{4})-(\d\d)-(\d\d)/.exec(typeof d === 'string' ? d : d instanceof Date && !isNaN(d) ? d.toISOString() : ''); if (!m) return d ? String(d) : '—';
+    const y = +m[1], s = MN[+m[2] - 1] + ' ' + ord(+m[3]); return short && y === new Date().getFullYear() ? s : s + ', ' + y; };
+  window.TWX = window.TWX || {}; window.TWX.dfmt = d => L(d, false); window.TWX.dfmtS = d => L(d, true);
+  window.TWX.mfmt = d => { const m = /^(\d{4})-(\d\d)/.exec(String(d || '')); return m ? MN[+m[2] - 1] + ' ' + m[1] : String(d || '—'); }; })();
 /* Bigger text on phones (Zev, Dec 8, 2026): every font on every page one size (+1px) larger on phones only, like Yahoo's easier-to-read mobile app.
    Rewrites the px font sizes in all stylesheets (including ones the pages add later) and in inline styles, once per sheet/element. TW_FZ = the step;
    set it to 2 for one more size. Desktop is untouched. */
@@ -25,8 +35,8 @@
       if (x[8] === 'few') return 'Forward P/E 2Y: hidden, fewer than 3 analysts estimate that far out (' + (x[1] || 0) + ').';
       return 'Forward P/E 2Y: price ÷ expected EPS 13 to 24 months out (' + yr(x[5]) + (x[6] ? ' and ' + yr(x[6]) : '') + ' blended), $' + x[2].toFixed(2) + ' a share. ' + x[1] + ' analysts, range $' + x[3].toFixed(2) + ' to $' + x[4].toFixed(2) + '. ' + (x[8] === 'neg' ? 'Losses expected, so n/m. ' : '') + 'Zacks consensus.'; } };
 })();
-/* Next-earnings dates read "July 5th", no year, everywhere on the site (Zev, Nov 24, 2026) */
-window.erFmt = d => { const m = /^(\d{4})-(\d\d)-(\d\d)/.exec(d || ''); if (!m) return d || ''; const n = +m[3], sf = n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th'; return ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][+m[2] - 1] + ' ' + n + sf; };
+/* Next-earnings dates read "July 5th" (Zev, Nov 24, 2026); the year is added when it isn't the current year (date rule, Dec 12, 2026) */
+window.erFmt = d => /^\d{4}-\d\d-\d\d/.test(d || '') ? window.TWX.dfmtS(d) : (d || '');
 /* ---------- Tickerwise new features (Nov 22, 2026): Market Heatmap, Fair Value, Analyst Target History, Revenue by Segment & Geography, Seasonality,
    Superinvestors, Congress Trades, ETFs That Own This, Saved Screens, Pricing Plans and more Pro banners. Same data and layout for every stock. ---------- */
 /* RETIRED SECTIONS (Zev, Nov 24, 2026): switched off, code kept. To restore one, remove its key from TW_OFF.

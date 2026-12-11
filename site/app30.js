@@ -246,11 +246,19 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
       const ok = dec || cur || /^\s?[%xX×]/.test(after) || (int.length >= 5 && !/^\s?(?:BC|AD)/.test(after));
       return ok ? pre + cur + sg + grp(int) + (dec || '') : m; }); };
   const SKIP = { SCRIPT: 1, STYLE: 1, TEXTAREA: 1, INPUT: 1, CODE: 1, PRE: 1, NOSCRIPT: 1 };
+  /* Date rule (Zev, Dec 12, 2026): every date reads "July 5th, 2026" (written text keeps its year; live dates may drop it in the current year);
+     months alone read "February 2026". Turns "Jul 5, 2026" / "Jul 5" / "Jul 2026" in any text into that style. Not inside charts (svg). */
+  const MN = { Jan: 'January', Feb: 'February', Mar: 'March', Apr: 'April', May: 'May', Jun: 'June', Jul: 'July', Aug: 'August', Sep: 'September', Sept: 'September', Oct: 'October', Nov: 'November', Dec: 'December' };
+  const MF = 'Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?';
+  const DRE = new RegExp('\\b(' + MF + ')\\.? (\\d{1,2})(?:st|nd|rd|th)?(?:, (\\d{4}))?(?=$|[\\s,;:)\\]–—\\-.!?·|/])', 'g'), MRE = new RegExp('\\b(Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)\\.? (\\d{4})\\b', 'g'), HASM = new RegExp('\\b(' + MF + ')\\b');
+  const full = m => MN[m.slice(0, 3) === 'Sep' ? 'Sep' : m.slice(0, 3)] || m;
+  const ord = n => n + (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
+  const dfix = t => { if (!HASM.test(t)) return t; return t.replace(DRE, (x, m, d, y) => { const n = +d; if (n < 1 || n > 31) return x; return full(m) + ' ' + ord(n) + (y ? ', ' + y : ''); }).replace(MRE, (x, m, y) => full(m) + ' ' + y); };
   function walk(root) {
     if (!root) return;
-    const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => { for (let p = n.parentNode; p && p !== root.parentNode; p = p.parentNode) { if (SKIP[p.nodeName] || (p.isContentEditable)) return NodeFilter.FILTER_REJECT; if (p === root) break; } return /\d{4}/.test(n.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP; } });
+    const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => { for (let p = n.parentNode; p && p !== root.parentNode; p = p.parentNode) { if (SKIP[p.nodeName] || (p.isContentEditable)) return NodeFilter.FILTER_REJECT; if (p === root) break; } return /\d{4}/.test(n.nodeValue) || HASM.test(n.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP; } });
     const L = []; while (w.nextNode()) L.push(w.currentNode);
-    L.forEach(n => { const v = fix(n.nodeValue); if (v !== n.nodeValue) n.nodeValue = v; });
+    L.forEach(n => { let v = fix(n.nodeValue); if (!(n.parentNode && n.parentNode.closest && n.parentNode.closest('svg'))) v = dfix(v); if (v !== n.nodeValue) n.nodeValue = v; });
     if (root.querySelectorAll) root.querySelectorAll('[data-tip],[title]').forEach(e => { ['data-tip', 'title'].forEach(a => { const v = e.getAttribute(a); if (v && /\d{4}/.test(v)) { const f = fix(v); if (f !== v) e.setAttribute(a, f); } }); });
   }
   let pend = null; const Q = new Set();
@@ -258,7 +266,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   const mo = new MutationObserver(ms => { ms.forEach(m => { if (m.type === 'childList') m.addedNodes.forEach(n => { if (n.nodeType === 1) Q.add(n); else if (n.nodeType === 3 && n.parentNode) Q.add(n.parentNode); }); else if (m.target && m.target.parentNode) Q.add(m.target.parentNode); }); if (!pend) pend = setTimeout(run, 30); });
   const start = () => { walk(document.body); mo.observe(document.body, { childList: true, subtree: true, characterData: true }); };
   if (document.body) start(); else document.addEventListener('DOMContentLoaded', start);
-  window.TWX = window.TWX || {}; window.TWX.commas = fix;
+  window.TWX = window.TWX || {}; window.TWX.commas = fix; window.TWX.dates = dfix;
 })();
 ;
 /* Indexes & Sectors (Markets › Overview), Zev, Dec 4, 2026: the best cell in each column gets an outline and ▲, the worst ▼;
