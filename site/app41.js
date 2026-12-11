@@ -30,6 +30,7 @@ const css = document.createElement('style'); css.textContent = `
 .mw-n{width:34px;height:34px;border-radius:50%;color:#fff;font:700 15px/34px Inter,sans-serif;text-align:center}
 .mw-h h3{margin:0;font-size:17px;color:#0B1B3F;line-height:1.3}.mw-h p{margin:4px 0 0;font-size:14px;color:#475569;line-height:1.45}
 .mw-ch{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.mw-ch span{font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;background:#F1F5FB;color:#334155;white-space:nowrap}
+.mw-c.on{border:3px solid #F5C518;box-shadow:0 6px 22px rgba(245,197,24,.28)}.mw-c.on .mw-h{background:#FFF6CC}.mw-c.on .mw-h h3{color:#0B1B3F}
 .mw-tg{font-size:22px;color:#64748B;transition:transform .2s;line-height:34px}.mw-c.on .mw-tg{transform:rotate(180deg)}
 .mw-b{display:none;padding:0 18px 18px;border-top:1px solid #EEF2F7}.mw-c.on .mw-b{display:block}
 .mw-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 12px}.mw-tabs button{all:unset;cursor:pointer;font-size:13.5px;font-weight:700;padding:7px 13px;border-radius:999px;background:#F1F5FB;color:#334155}.mw-tabs button.on{background:#0B1B3F;color:#fff}
