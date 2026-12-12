@@ -182,6 +182,7 @@ function list() {
   $$('#gl-az a').forEach(a => a.onclick = e => { e.preventDefault(); const t = $('#gl-' + a.dataset.l); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
 }
 function render() {
+  if (location.hash.split('/')[2]) { Q = ''; CAT = 'All'; } /* a link to one term always shows it */
   document.title = 'Investing Glossary — Tickerwise';
   app.innerHTML = `<section class="page-h"><div class="wrap"><h1>Investing Glossary</h1><p>The words you will meet on Tickerwise and across the market, explained in plain English, with examples and links to where you can see each one in action.</p></div></section>
   <section class="sec" style="padding-top:8px"><div class="wrap">
