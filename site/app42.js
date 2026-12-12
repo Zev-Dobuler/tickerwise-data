@@ -233,6 +233,13 @@ const CAT = [
     'How would {T} fit in a portfolio of mostly tech stocks?',
     'Rate {T} from 1 to 10 on growth, profitability, valuation and risk.',
     'What changed about {T}’s story in the last 6 months?']]];
+/* Why ask here (Zev, Dec 12, 2026): anyone can paste these questions into a general chatbot, so the page says what our answers add. */
+const WHY = [
+  ['🎯', 'Numbers That Match The Page', 'Answers use the same prices, earnings and ratios you see on Tickerwise, so the AI never quotes an old quarter or a figure that contradicts the stock page.'],
+  ['🧮', 'Our Own Scores And Signals', 'Answers can draw on what only Tickerwise calculates: technical signals, distance from the high, Market Worries, Fed-day history and more.'],
+  ['💼', 'Your Portfolio And Watchlist', 'Ask how a risk hits your own holdings. A general chatbot doesn’t know what you own; Tickerwise does.'],
+  ['⚡', 'One Question, All Your Stocks', 'Run a question on every stock on your watchlist at once and compare the answers side by side, instead of 15 separate chats.'],
+  ['📊', 'Charts, Sources And Dates', 'Each answer comes with the matching chart or table, links to the right tab, and the date of the data behind it.']];
 const COUNT = CAT.reduce((a, c) => a + c[3].length, 0);
 let CUR = 'earnings', TK = '';
 try { CUR = sessionStorage.getItem('aip-cat') || CUR; TK = sessionStorage.getItem('aip-tk') || ''; } catch (e) {}
@@ -240,6 +247,7 @@ const css = document.createElement('style'); css.textContent = `
 .aip-lock{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:linear-gradient(120deg,#F3EEFF,#EAF0FF);border:1.5px solid #D9CCFF;border-radius:16px;padding:14px 18px}
 .aip-lock b{font:800 16px 'Space Grotesk',Inter,sans-serif;color:#0B1B3F}.aip-lock p{margin:2px 0 0;font-size:13.5px;color:#475569}.aip-lock>div{flex:1 1 260px;min-width:0}
 .aip-lock a{background:linear-gradient(90deg,#7C3AED,#2F6BFF);color:#fff;font:800 14px Inter,sans-serif;padding:10px 16px;border-radius:12px;text-decoration:none;white-space:nowrap}
+.aip-why{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px}.aip-why>div{background:#F8FAFC;border-radius:12px;padding:12px 14px;min-width:0}.aip-why i{font-style:normal;font-size:20px}.aip-why b{display:block;font:800 14.5px Inter,sans-serif;color:#0B1B3F;margin:4px 0 3px}.aip-why p{margin:0;font-size:13px;line-height:1.45;color:#475569}
 .aip-pick{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.aip-pick label{font:700 14px Inter,sans-serif;color:#334155}
 .aip-pick input{flex:0 1 280px;min-width:0;padding:11px 14px;border-radius:12px;border:1.5px solid var(--line,#E2E8F0);font:600 15px Inter,sans-serif;text-transform:uppercase}
 .aip-pick input:focus{outline:none;border-color:#2F6BFF;box-shadow:0 0 0 3px #EAF0FF}.aip-sel{font-size:14px;color:#334155;min-width:0}.aip-sel b{color:#0B1B3F}
@@ -267,6 +275,7 @@ function render() {
   app.innerHTML = `<section class="page-h"><div class="wrap"><h1>AI Prompts <span class="tw-up">Upgraded Plan</span></h1><p>Pick a stock, pick a topic and click a question. Our AI answers it for that stock in seconds, using the same data you see across Tickerwise. ${CAT.length} topics, ${COUNT} ready-made questions.</p></div></section>
   <section class="sec" style="padding-top:22px"><div class="wrap" style="display:flex;flex-direction:column;gap:16px">
     <div class="aip-lock"><div><b>🔒 AI Prompts are part of the Upgraded Plan</b><p>Browse every question below for free. Running them on a stock, and asking your own, comes with the Upgraded Plan.</p></div><a href="#/plans">See Plans</a></div>
+    <div class="card"><div class="card-h"><h3>Why Ask Here, Not In A General AI Chatbot?</h3><span>You can copy any question. Here is what you would miss.</span></div><div class="aip-why">${WHY.map(w => `<div><i>${w[0]}</i><b>${esc(w[1])}</b><p>${esc(w[2])}</p></div>`).join('')}</div></div>
     <div class="card"><div class="aip-pick"><label for="aip-t">1. Choose A Stock</label><input id="aip-t" list="aip-l" placeholder="Type a ticker, e.g. AMD" value="${esc(TK)}" autocomplete="off" maxlength="10"><datalist id="aip-l">${opts}</datalist><span class="aip-sel" id="aip-s">${TK ? `Questions below are about <b>${esc(TK)}</b>${nameOf(TK) ? ' · ' + esc(nameOf(TK)) : ''}` : 'Then pick a topic and click a question.'}</span></div></div>
     <div><p style="margin:0 0 8px;font:700 14px Inter,sans-serif;color:#334155">2. Pick A Topic</p><div class="aip-tabs" id="aip-c">${CAT.map(x => `<button type="button" data-c="${x[0]}" class="${x[0] === c[0] ? 'on' : ''}"><span>${x[1]}</span>${esc(x[2])} <small>${x[3].length}</small></button>`).join('')}</div></div>
     <div class="card"><div class="card-h"><h3>${c[1]} ${esc(c[2])}</h3><span>3. Click a question to run it${TK ? ' on ' + esc(TK) : ''}</span></div><div class="aip-g">${c[3].map((q, i) => `<div role="button" tabindex="0" class="aip-q" data-i="${i}"><span>${fill(esc(q), 1)}</span><i>🔒 Run</i></div>`).join('')}</div></div>
