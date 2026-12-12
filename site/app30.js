@@ -513,12 +513,19 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
       return v == null ? h : h.replace(/(Unemployment<\/span><b>)[^<]*(<\/b>)/, '$1' + (+v).toFixed(1) + '%$2'); } catch (e) { return h; } };
   const hook = () => { const T = window.twTip; if (!T || T._lr) return !!T; const o = T.show; T.show = (h, ev) => { if (typeof h === 'string' && h.includes('Unemployment</span>')) h = unFix(h); o(h, ev); }; T._lr = 1; return true; };
   if (!hook()) { let n = 0; const iv = setInterval(() => { if (hook() || ++n > 40) clearInterval(iv); }, 250); }
-  const isTip = el => { if (el.closest('.mx')) return false; return [...el.classList].some(c => /(^|-)tip$/.test(c)); };
+  /* pop-up types found by behavior: CSS rules that are hidden until hover, ignore the mouse and float (tw-tip, p5-tt, t36-tip, bx-tip …) */
+  let SEL = '', nSh = -1, tS = 0;
+  const sel = () => { const n = document.styleSheets.length; if (n === nSh && Date.now() - tS < 4000) return SEL; nSh = n; tS = Date.now(); const S = new Set(['[class*="tip"]']);
+    for (const s of document.styleSheets) { let rs; try { rs = s.cssRules; } catch (e) { continue; } for (const r of rs) { const st = r.style; if (!st || !r.selectorText) continue;
+      if (st.pointerEvents === 'none' && /absolute|fixed/.test(st.position) && (st.display === 'none' || st.opacity === '0' || st.visibility === 'hidden')) S.add(r.selectorText); } }
+    return SEL = [...S].join(','); };
+  const isTip = el => !el.closest('.mx') && (el.textContent || '').trim().length > 0;
   let ev0 = null, q = 0;
   const place = () => { q = 0; const ev = ev0; if (!ev) return; const vw = document.documentElement.clientWidth, vh = innerHeight, cx = ev.clientX, cy = ev.clientY;
     const tg = ev.target && ev.target.closest ? ev.target : null, chart = tg ? tg.closest('svg, canvas, [data-lc], .card, .bx, .hm') : null, B = chart ? chart.getBoundingClientRect() : { left: 0, right: vw };
     const right = cx > (B.left + B.right) / 2;
-    document.querySelectorAll('[class*="tip"]').forEach(el => { if (!isTip(el)) return; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || +cs.opacity === 0) return;
+    let L0; try { L0 = document.querySelectorAll(sel()); } catch (e) { L0 = document.querySelectorAll('[class*="tip"]'); }
+    L0.forEach(el => { if (!isTip(el)) return; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || +cs.opacity === 0) return;
       if ((cs.position !== 'fixed' && cs.position !== 'absolute') || cs.pointerEvents !== 'none') return; const r = el.getBoundingClientRect(); if (!r.width) return;
       const sx = r.width / (el.offsetWidth || r.width) || 1, sy = r.height / (el.offsetHeight || r.height) || 1;
       let L = right ? cx - r.width - 14 : cx + 14; L = Math.max(8, Math.min(L, vw - r.width - 8));
@@ -526,5 +533,5 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
       if (cs.position === 'fixed') { let T = cy + 16; if (T + r.height > vh - 8) T = cy - r.height - 16; T = Math.max(8, Math.min(T, vh - r.height - 8)); const nt = parseFloat(cs.top) + (T - r.top) / sy; if (isFinite(nt)) { el.style.bottom = 'auto'; el.style.top = nt + 'px'; } }
       else { const r2 = el.getBoundingClientRect(); if (r2.bottom > vh - 8) { const nt = parseFloat(cs.top) - (r2.bottom - vh + 8) / sy; if (isFinite(nt)) el.style.top = nt + 'px'; } } }); };
   const on = ev => { ev0 = ev; if (!q) { q = 1; requestAnimationFrame(place); } };
-  window.addEventListener('mousemove', on); window.addEventListener('click', on);
+  window.addEventListener('pointermove', on); window.addEventListener('mousemove', on); window.addEventListener('click', on);
 })();
