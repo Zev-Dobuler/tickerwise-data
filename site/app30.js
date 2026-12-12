@@ -511,7 +511,15 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
       const d = new Date(Date.parse(m[1].replace(/(\d+)(st|nd|rd|th)/, '$1') + ' UTC')); if (isNaN(d)) return h;
       const i = (d.getUTCFullYear() - +U[0].slice(0, 4)) * 12 + d.getUTCMonth() + 1 - +U[0].slice(4), v = Array.isArray(U[1]) ? U[1][i] : U[i + 1];
       return v == null ? h : h.replace(/(Unemployment<\/span><b>)[^<]*(<\/b>)/, '$1' + (+v).toFixed(1) + '%$2'); } catch (e) { return h; } };
-  const hook = () => { const T = window.twTip; if (!T || T._lr) return !!T; const o = T.show; T.show = (h, ev) => { if (typeof h === 'string' && h.includes('Unemployment</span>')) h = unFix(h); o(h, ev); }; T._lr = 1; return true; };
+  /* Market Valuation charts (Zev, Dec 13, 2026): pop-up values with one decimal, read from the data for the month shown */
+  const VMAP = [[/Shiller CAPE/, { 'CAPE': 'cape' }], [/Forward P\/E/, { 'S&amp;P 500': 'fpe', 'Nasdaq 100': 'fpen' }], [/Household Stock Allocation/, { 'Equity allocation': 'hea' }]];
+  const valFix = (h, ev) => { try { const c = ev && ev.target && ev.target.closest ? ev.target.closest('.card') : null, hd = c && c.querySelector('h3'), V = ((window.TW || {}).MK || {}).val; if (!hd || !V) return h;
+      const m = VMAP.find(x => x[0].test(hd.textContent)), dm = h.match(/<b>([^<]+)<\/b>/); if (!m || !dm) return h;
+      const d = new Date(Date.parse(dm[1].replace(/(\d+)(st|nd|rd|th)/, '$1') + ' UTC')); if (isNaN(d)) return h; const ym = '' + d.getUTCFullYear() + String(d.getUTCMonth() + 1).padStart(2, '0');
+      Object.entries(m[1]).forEach(([lab, k]) => { const row = (V[k] || []).find(r => r[0] === ym); if (!row || row[1] == null) return; const esc = lab.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        h = h.replace(new RegExp('(<span>' + esc + '</span><b>)([^<]*?)(x|%)?(</b>)'), (s, a, v, u, z) => a + (+row[1]).toFixed(1) + (u || '') + z); });
+      return h; } catch (e) { return h; } };
+  const hook = () => { const T = window.twTip; if (!T || T._lr) return !!T; const o = T.show; T.show = (h, ev) => { if (typeof h === 'string' && h.includes('Unemployment</span>')) h = unFix(h); if (typeof h === 'string') h = valFix(h, ev); o(h, ev); }; T._lr = 1; return true; };
   if (!hook()) { let n = 0; const iv = setInterval(() => { if (hook() || ++n > 40) clearInterval(iv); }, 250); }
   /* pop-up types found by behavior: CSS rules that are hidden until hover, ignore the mouse and float (tw-tip, p5-tt, t36-tip, bx-tip …) */
   let SEL = '', nSh = -1, tS = 0;
