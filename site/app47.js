@@ -77,7 +77,7 @@ const css = document.createElement('style'); css.textContent = `
 .mx-fs .mx-ph{position:relative;flex:none;max-width:78vw;width:270px;--glow:color-mix(in srgb,var(--ac) 55%,transparent);transform:rotate(var(--t)) rotateY(calc(var(--ry) * .5));animation:mxFloat 6s ease-in-out infinite}
 .mx-fs:hover .mx-ph{transform:rotate(0deg) rotateY(0deg) scale(1.03)}.mx-fs:hover .scr img{animation-play-state:paused}
 .mx-strip{position:relative;overflow:hidden;padding:30px 0 10px;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.mx-strip .mx-row{gap:26px;animation-duration:70s}.mx-strip .mx-row:hover{animation-play-state:paused}
+.mx-strip .mx-row{gap:26px;animation-duration:70s}.mx-strip .mx-row:hover{animation-play-state:paused}.mx-sc{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;cursor:grab;touch-action:pan-x pan-y;user-select:none;-webkit-user-select:none}.mx-sc::-webkit-scrollbar{display:none}.mx-sc.drag{cursor:grabbing}.mx-sc img{-webkit-user-drag:none;user-select:none}.mx-strip .mx-row.mx-srow{animation:none!important;padding:0 4px}.mx-sb{position:absolute;top:calc(50% - 30px);z-index:3;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(11,16,32,.72);backdrop-filter:blur(6px);color:#fff;font:400 30px/1 Inter,sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0 0 4px;transition:background .2s}.mx-sb:hover{background:rgba(47,107,255,.85)}.mx-sb.l{left:max(16px,4vw)}.mx-sb.r{right:max(16px,4vw)}.mx-shint{text-align:center;margin:6px 0 0;font:600 12.5px Inter,sans-serif;color:#8FA3C8}@media(max-width:520px){.mx-sb{width:38px;height:38px;font-size:24px}}
 .mx-strip .mx-ph{position:relative;width:200px;padding:26px 9px 9px;border-radius:32px;animation:none;flex:none}.mx-strip .mx-ph .scr{border-radius:24px}.mx-strip .mx-ph .isl{top:6px;width:60px;height:15px}.mx-strip .mx-ph .shine{inset:26px 9px 9px;border-radius:24px}
 .mx-strip figure{margin:0;flex:none;width:200px;text-align:center}.mx-strip figcaption{margin-top:12px;font:700 13.5px/1.35 Inter,sans-serif;color:#C2CFEF;width:200px;white-space:normal;overflow-wrap:break-word}
 .mx-how{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.mx-how>div{padding:22px}.mx-how b{font:800 17px Inter,sans-serif;color:#fff}.mx-how ol{margin:12px 0 0;padding-left:20px;font-size:15px;line-height:1.8;color:#C2CFEF}.mx-how ol b{font-size:15px}
@@ -183,7 +183,7 @@ function render() {
     <h2 class="mx-h2 mx-rv">Made For The Moments Between Moments</h2><p class="mx-sub mx-rv">Real Tickerwise screens, scrolling on their own. Hover a phone to pause it. The ones marked “Only on Tickerwise” you won’t find on the big finance sites.</p>
     ${FEAT.map((f, i) => `<div class="mx-f${i % 2 ? ' r' : ''} mx-rv" style="--ac:${f[7]}"><div class="mx-ft"><span class="n">${String(i + 1).padStart(2, '0')} / ${String(FEAT.length).padStart(2, '0')}</span><h3>${esc(f[1])}</h3><p>${esc(f[2])}</p><div class="mx-tags">${f[3].map(t => `<span class="${/Only on/.test(t) ? 'u' : ''}">${/Only on/.test(t) ? '★ ' : ''}${esc(t)}</span>`).join('')}</div><a class="go" href="${f[4]}">See it live →</a></div><div class="mx-fs"><div class="mx-ring"></div>${phone(f[0], '', `--t:${f[5]}deg;--ry:${f[6]}deg;animation-delay:-${i * 0.8}s`)}</div></div>`).join('')}
     <h2 class="mx-h2 mx-rv">Swipe Through Tickerwise</h2></div>
-  <div class="mx-strip"><div class="mx-row">${[...FEAT, ...FEAT].map(f => `<figure>${phone(f[0])}<figcaption>${esc(f[1].split(/[,.]/)[0])}</figcaption></figure>`).join('')}</div></div>
+  <div class="mx-strip"><div class="mx-sc" id="mx-sc"><div class="mx-row mx-srow">${[...FEAT, ...FEAT].map(f => `<figure>${phone(f[0])}<figcaption>${esc(f[1].split(/[,.]/)[0])}</figcaption></figure>`).join('')}</div></div><button type="button" class="mx-sb l" data-d="-1" aria-label="Previous screens">‹</button><button type="button" class="mx-sb r" data-d="1" aria-label="More screens">›</button></div><p class="mx-shint">Swipe or drag to browse faster</p>
   <div class="mx-in"><div id="mx-how" style="scroll-margin-top:90px"><h2 class="mx-h2 mx-rv">On Your Home Screen In 10 Seconds</h2><p class="mx-sub mx-rv">It sits on your home screen with its own icon, one tap away. No store, no download.</p>
       <div class="mx-how mx-rv"><div class="mx-glass"><b>📱 On iPhone (Safari)</b><ol><li>Open Tickerwise in Safari.</li><li>Tap the Share button.</li><li>Choose <b>Add to Home Screen</b>, then <b>Add</b>.</li></ol></div><div class="mx-glass"><b>🤖 On Android (Chrome)</b><ol><li>Open Tickerwise in Chrome.</li><li>Tap the ⋮ menu.</li><li>Choose <b>Add to Home screen</b>.</li></ol></div></div></div>
     <div class="mx-end mx-rv"><h2>Your Next Good Decision<br><span class="mx-grad">Can Start Anywhere.</span></h2><p>Free to start. No download. Just open Tickerwise on your phone.</p><div class="mx-cta" style="justify-content:center"><a class="p" href="#/screener">Find A Stock →</a><a class="s" href="#" data-login="up">Create A Free Account</a></div></div></div></div>`;
@@ -193,6 +193,25 @@ let RAF = 0, ROT = 0;
 function motion() {
   cancelAnimationFrame(RAF); clearInterval(ROT);
   const root = $('#mx'); if (!root) return; const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* Swipe strip (Zev, Dec 12, 2026): drifts slowly by itself; swipe, drag, wheel or the arrows to move faster. Any touch pauses the drift for a moment. */
+  (() => { const sc = $('#mx-sc', root); if (!sc) return; let hold = 0, last = performance.now(), acc = 0, drag = null, fl = 0;
+    const half = () => sc.scrollWidth / 2, wrap = () => { const h = half(); if (h < 50) return; if (sc.scrollLeft >= h) sc.scrollLeft -= h; else if (sc.scrollLeft < 1) sc.scrollLeft += h; };
+    const pause = ms => { hold = Math.max(hold, Date.now() + (ms || 2500)); };
+    sc.scrollLeft = 2;
+    const step = t => { if (!document.body.contains(sc)) return; const dt = Math.min(64, t - last); last = t;
+      if (fl && !drag) { sc.scrollLeft -= fl * dt; fl *= Math.pow(0.94, dt / 16); if (Math.abs(fl) < 0.02) fl = 0; pause(1500); }
+      else if (!still && !drag && Date.now() > hold) { acc += dt * 0.05; const n = Math.floor(acc); if (n) { sc.scrollLeft += n; acc -= n; } }
+      wrap(); requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+    ['touchstart', 'touchmove', 'touchend', 'wheel'].forEach(e => sc.addEventListener(e, () => pause(2500), { passive: true }));
+    sc.addEventListener('mouseenter', () => pause(1e9)); sc.addEventListener('mouseleave', () => { hold = Date.now() + 400; });
+    sc.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; fl = 0; drag = { x: e.clientX, sl: sc.scrollLeft, lx: e.clientX, lt: performance.now(), v: 0 }; sc.classList.add('drag'); sc.setPointerCapture(e.pointerId); });
+    sc.addEventListener('pointermove', e => { if (!drag) return; const n = performance.now(); sc.scrollLeft = drag.sl - (e.clientX - drag.x); if (n > drag.lt) drag.v = (e.clientX - drag.lx) / (n - drag.lt); drag.lx = e.clientX; drag.lt = n;
+      const h = half(); if (sc.scrollLeft >= h - 1) { sc.scrollLeft -= h; drag.sl -= h; } else if (sc.scrollLeft < 1) { sc.scrollLeft += h; drag.sl += h; } });
+    const end = () => { if (!drag) return; fl = Math.max(-4, Math.min(4, drag.v)); drag = null; sc.classList.remove('drag'); pause(2500); };
+    sc.addEventListener('pointerup', end); sc.addEventListener('pointercancel', end); sc.addEventListener('dragstart', e => e.preventDefault());
+    $$('.mx-sb', root).forEach(b => b.onclick = () => { fl = 0; pause(3000); sc.scrollBy({ left: +b.dataset.d * Math.min(sc.clientWidth * 0.8, 680), behavior: still ? 'auto' : 'smooth' }); });
+  })();
   /* reveal on scroll */
   if ('IntersectionObserver' in window && !still) { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 }); $$('.mx-rv', root).forEach(el => io.observe(el)); } else $$('.mx-rv', root).forEach(el => el.classList.add('in'));
   /* counters */
