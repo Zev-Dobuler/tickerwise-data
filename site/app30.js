@@ -516,7 +516,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   const valFix = (h, ev) => { try { const c = ev && ev.target && ev.target.closest ? ev.target.closest('.card') : null, hd = c && c.querySelector('h3'), V = ((window.TW || {}).MK || {}).val; if (!hd || !V) return h;
       const m = VMAP.find(x => x[0].test(hd.textContent)), dm = h.match(/<b>([^<]+)<\/b>/); if (!m || !dm) return h;
       const d = new Date(Date.parse(dm[1].replace(/(\d+)(st|nd|rd|th)/, '$1') + ' UTC')); if (isNaN(d)) return h; const ym = '' + d.getUTCFullYear() + String(d.getUTCMonth() + 1).padStart(2, '0');
-      Object.entries(m[1]).forEach(([lab, k]) => { const row = (V[k] || []).find(r => r[0] === ym); if (!row || row[1] == null) return; const esc = lab.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      Object.entries(m[1]).forEach(([lab, k]) => { const mi = s => +s.slice(0, 4) * 12 + +s.slice(4, 6), me = mi(ym); let row = null, bd = 1e9; (V[k] || []).forEach(r => { const dd = Math.abs(mi(r[0]) - me); if (dd < bd) { bd = dd; row = r; } }); if (bd > 3) row = null; if (!row || row[1] == null) return; const esc = lab.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
         h = h.replace(new RegExp('(<span>' + esc + '</span><b>)([^<]*?)(x|%)?(</b>)'), (s, a, v, u, z) => a + (+row[1]).toFixed(1) + (u || '') + z); });
       return h; } catch (e) { return h; } };
   const hook = () => { const T = window.twTip; if (!T || T._lr) return !!T; const o = T.show; T.show = (h, ev) => { if (typeof h === 'string' && h.includes('Unemployment</span>')) h = unFix(h); if (typeof h === 'string') h = valFix(h, ev); o(h, ev); }; T._lr = 1; return true; };
