@@ -116,7 +116,7 @@ const css = document.createElement('style'); css.textContent = `
 @media(max-width:900px){.mx-lab{grid-template-columns:minmax(0,1fr)}.mx-lab .big{grid-column:auto}.mx-live{grid-template-columns:minmax(0,1fr);gap:10px}}
 @media(max-width:900px){.mx-hero{grid-template-columns:minmax(0,1fr);padding:36px 0 10px;min-height:0}.mx h1{font-size:40px}.mx-stage{height:430px}.mx-ph.h1{left:-4%;top:60px;width:160px}.mx-ph.h2{left:calc(50% - 100px);width:200px;top:20px}.mx-ph.h3{left:auto;right:-4%;top:70px;width:160px}
   .mx-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.mx-stats b{font-size:30px}.mx-perks{grid-template-columns:repeat(2,minmax(0,1fr))}.mx-h2{font-size:30px;margin-top:60px}
-  .mx-f,.mx-f.r{grid-template-columns:minmax(0,1fr);gap:10px;padding:36px 0}.mx-f.r .mx-ft{order:0}.mx-ft h3{font-size:28px}.mx-fs .mx-ph{width:230px}.mx-fs .mx-ring{width:320px;height:320px}.mx-how{grid-template-columns:minmax(0,1fr)}.mx-end h2{font-size:30px}.mx-chip{display:none}}
+  .mx-f,.mx-f.r{grid-template-columns:minmax(0,1fr);gap:36px;padding:40px 0}.mx-fs{padding:0}.mx-fs .mx-ph{transform:none!important;animation:none!important}.mx-f.r .mx-ft{order:0}.mx-ft h3{font-size:28px}.mx-fs .mx-ph{width:230px}.mx-fs .mx-ring{width:320px;height:320px}.mx-how{grid-template-columns:minmax(0,1fr)}.mx-end h2{font-size:30px}.mx-chip{display:none}}
 @media(max-width:520px){.mx-perks{grid-template-columns:minmax(0,1fr)}.mx-stage{height:380px}.mx-ph.h1,.mx-ph.h3{width:130px}.mx-ph.h2{width:180px;left:calc(50% - 90px)}}
 @media(prefers-reduced-motion:reduce){.mx *,.mx *:before{animation:none!important;transition:none!important}.mx.js .mx-rv:not(.in){opacity:1;transform:none}}`;
 document.head.appendChild(css);
