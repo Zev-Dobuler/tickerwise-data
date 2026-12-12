@@ -1,4 +1,4 @@
-/* Tickerwise app41 (Dec 11, 2026): Market Worries (#/market-worries, also #/market-woes), in the Markets menu.
+/* Tickerwise app41 (Dec 11, 2026): Market Risks & Worries (#/market-worries, also #/market-woes), in the Markets menu.
    Zev: "every single thing that the market is currently worrying about", with when it became a real issue, when a solution could come,
    possible outcomes and whether they help stocks; a visual on top, then each worry collapsed, opening to The Problem / Outcomes / Timeline;
    a quick version plus a deeper one for professionals; and a mailing-list sign-up for daily updates.
@@ -99,12 +99,12 @@ function card(w) {
 }
 const signup = id => `<div class="mw-ml" id="${id}"><div><h3>Get the market’s worries in your inbox</h3><p>Join the Tickerwise list for a short daily market update and an alert when a worry gets better or worse. Free. Daily emails start soon; you can leave any time.</p></div>
   <form><div class="r"><input type="text" name="n" placeholder="First name (optional)" autocomplete="given-name"><input type="email" name="e" placeholder="Email address" required autocomplete="email"></div>
-  <div class="r"><label><input type="checkbox" name="d" checked> Daily market update</label><label><input type="checkbox" name="w" checked> Market Worries changes</label></div>
+  <div class="r"><label><input type="checkbox" name="d" checked> Daily market update</label><label><input type="checkbox" name="w" checked> Market Risks & Worries changes</label></div>
   <div class="r" style="align-items:center"><button type="submit">Join The List</button><span class="m"></span></div></form></div>`;
 function sorted() { const L = D.W.slice().sort((a, b) => b.sev - a.sev || b.att - a.att || a.soon - b.soon).map((w, i) => Object.assign(w, { _n: i + 1 })); const imp = (a, b) => b.sev - a.sev || b.att - a.att; if (TR[SORT]) return L.filter(w => w.trend === SORT).sort(imp); return L.slice().sort(SORT === 'soon' ? (a, b) => a.soon - b.soon || b.sev - a.sev : imp); }
 function render() {
   if (!ROUTES.includes(location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0])) return;
-  const head = `<section class="page-h"><div class="wrap"><h1>Market Worries</h1><p>Everything the market is worried about right now: how it started, what could fix it, when, and what each outcome would mean for stocks.</p></div></section>`;
+  const head = `<section class="page-h"><div class="wrap"><h1>Market Risks & Worries</h1><p>Every risk the market is worried about right now: how it started, what could fix it, when, and what each outcome would mean for stocks.</p></div></section>`;
   if (!D) { app.innerHTML = head + `<section class="sec"><div class="wrap"><div class="card"><p style="margin:0">Loading the worries…</p></div></div></section>`; load().then(w => { if (w) render(); else app.innerHTML = head + `<section class="sec"><div class="wrap"><div class="card"><p style="margin:0">This page is not available right now. Please try again later.</p></div></div></section>`; }); return; }
   const L = sorted(), A = D.W.slice().sort((a, b) => a._n - b._n), nx = A.filter(w => w.next >= new Date().toISOString().slice(0, 10)).sort((a, b) => a.next < b.next ? -1 : 1)[0], worse = A.filter(w => w.trend === 'worse').length, soon = A.filter(w => w.soon <= 1).length;
   app.innerHTML = head + `<section class="sec" style="padding-top:22px"><div class="wrap" style="display:flex;flex-direction:column;gap:18px">
@@ -129,8 +129,8 @@ function bind() {
   const all = v => { D.W.forEach(w => OPEN[w.id] = v); render(); }; $('#mw-all').onclick = () => all(true); $('#mw-none').onclick = () => all(false);
   $$('.mw-ml form').forEach(f => f.onsubmit = async e => { e.preventDefault(); const m = f.querySelector('.m'), em = f.e.value.trim();
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { m.textContent = 'Please enter a valid email.'; return; }
-    const lists = [f.d.checked && 'Daily market update', f.w.checked && 'Market Worries changes'].filter(Boolean); if (!lists.length) { m.textContent = 'Pick at least one list.'; return; }
-    m.textContent = 'Joining…'; try { const t = PP.token ? await PP.token() : null; const r = await fetch(API + '/wix-data/v2/items', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: t || '' }, body: JSON.stringify({ dataCollectionId: 'MailingList', dataItem: { data: { email: em, name: f.n.value.trim(), lists: lists.join(', '), source: 'Market Worries' } } }) }); if (!r.ok) throw 0;
+    const lists = [f.d.checked && 'Daily market update', f.w.checked && 'Market Risks & Worries changes'].filter(Boolean); if (!lists.length) { m.textContent = 'Pick at least one list.'; return; }
+    m.textContent = 'Joining…'; try { const t = PP.token ? await PP.token() : null; const r = await fetch(API + '/wix-data/v2/items', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: t || '' }, body: JSON.stringify({ dataCollectionId: 'MailingList', dataItem: { data: { email: em, name: f.n.value.trim(), lists: lists.join(', '), source: 'Market Risks & Worries' } } }) }); if (!r.ok) throw 0;
       m.textContent = 'You’re on the list. Thank you!'; f.querySelector('button').disabled = true; } catch (x) { m.textContent = 'Could not join right now. Please try again.'; } });
 }
 window.addEventListener('hashchange', () => { if (ROUTES.includes(location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0])) { render(); window.scrollTo(0, 0); } });
