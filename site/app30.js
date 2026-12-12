@@ -485,17 +485,19 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
     const go = () => { if (k.until === 0 || Date.now() - t0 > 1500) { keep = null; return; } const box = document.querySelector('.tabs-box'); if (box) { const y = box.getBoundingClientRect().top + scrollY - k.off; if (Math.abs(scrollY - y) > 2) scrollTo(0, Math.max(0, y)); n++; } requestAnimationFrame(go); };
     requestAnimationFrame(go); }); })();
 
-/* Company logos in the ticker squares (Zev, Dec 12, 2026): trial on our A, B and C tickers only, from FMP's company-image
-   endpoint (unlicensed until we pay FMP; on the pre-launch list). White logos get a navy square. If an image fails, the
-   letters and the colored square stay. Every element with class "logo" whose text is one of these tickers is upgraded. */
+/* Company logos in the ticker squares (Zev, Dec 12, 2026; trial on A–C, then approved for every stock the same night).
+   Every stock we cover (TWX.BY) gets its logo automatically, so new stocks added to the site or the wish list get one with no extra step.
+   Source: FMP's company-image endpoint (unlicensed until we pay FMP; on the pre-launch list: no going live without it).
+   White or very light logos on a transparent background are detected from their pixels and get a navy square.
+   If an image fails (FMP has none, e.g. EUV, HBMX), the letters and the colored square stay. */
 (() => {
   const SRC = t => 'https://financialmodelingprep.com/image-stock/' + encodeURIComponent(t) + '.png';
-  const ON = new Set(['AAOI', 'ACHR', 'ALAB', 'AMD', 'AMPX', 'AMZN', 'ANET', 'ANT', 'APLD', 'ASTS', 'AVAV', 'AXP', 'AXTI', 'BA', 'BAC', 'BE', 'BETA', 'BITX', 'BKSY', 'BMNR', 'BRK-B', 'BSX', 'BZUN', 'CAT', 'CBRS', 'CCJ', 'CEG', 'CGNX', 'CIBR', 'CIEN', 'COHR', 'COST', 'CRDO', 'CRM', 'CRWD', 'CRWV', 'CVX']);
-  const DARK = new Set(['ANET', 'AVAV', 'BA', 'BKSY', 'CEG']);
+  const known = t => { const B = (window.TWX || {}).BY || {}; return !!B[t] || /^[A-Z]{1,5}(-[A-Z])?$/.test(t) && Object.keys(B).length === 0; };
   const st = document.createElement('style'); st.textContent = '.logo.tw-lg{background:#fff!important;border:1.5px solid var(--line,#E5EAF3);overflow:hidden;display:flex;align-items:center;justify-content:center}.logo.tw-lg.tw-lgd{background:#0B1B3F!important;border-color:#0B1B3F}.logo.tw-lg img{width:78%;height:78%;object-fit:contain;display:block}';
   document.head.appendChild(st);
-  const up = el => { if (el.dataset.lg) return; const t = (el.textContent || '').trim().toUpperCase(); if (!ON.has(t)) return; el.dataset.lg = t;
-    const img = new Image(); img.alt = t + ' logo'; img.onload = () => { el.textContent = ''; el.appendChild(img); el.classList.add('tw-lg'); if (DARK.has(t)) el.classList.add('tw-lgd'); el.title = t; }; img.src = SRC(t); };
+  const light = img => { try { const c = document.createElement('canvas'); c.width = c.height = 40; const x = c.getContext('2d'); x.drawImage(img, 0, 0, 40, 40); const d = x.getImageData(0, 0, 40, 40).data; let n = 0, w = 0; for (let k = 0; k < d.length; k += 4) if (d[k + 3] > 40) { n++; if (d[k] * .299 + d[k + 1] * .587 + d[k + 2] * .114 > 235) w++; } return n > 0 && n < 1560 && w / n >= 0.6; } catch (e) { return false; } };
+  const up = el => { if (el.dataset.lg) return; const t = (el.textContent || '').trim().toUpperCase(); if (!t || !known(t)) return; el.dataset.lg = t;
+    const img = new Image(); img.crossOrigin = 'anonymous'; img.alt = t + ' logo'; img.onload = () => { const dk = light(img); el.textContent = ''; el.appendChild(img); el.classList.add('tw-lg'); if (dk) el.classList.add('tw-lgd'); el.title = t; }; img.src = SRC(t); };
   const run = r => (r.querySelectorAll ? r.querySelectorAll('.logo:not([data-lg])') : []).forEach(up);
   let tm = null; new MutationObserver(() => { if (!tm) tm = setTimeout(() => { tm = null; run(document); }, 80); }).observe(document.body, { childList: true, subtree: true });
   run(document);
