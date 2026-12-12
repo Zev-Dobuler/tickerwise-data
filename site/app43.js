@@ -17,7 +17,7 @@ const WHO = [['📈', 'Active traders', 'checking setups, earnings and momentum'
 const OPT = [
   ['🖼️', 'Display Placements', 'Banner and in-page placements on stock pages, the Markets section and the Screener, targeted by sector, theme or page.'],
   ['📰', 'Sponsored Insights', 'Articles and explainers written with you and clearly labeled as sponsored, shown alongside our research.'],
-  ['✉️', 'Newsletter Sponsorship', 'Your brand in our daily market email and Market Worries alerts, read by people who asked to hear from us.'],
+  ['✉️', 'Newsletter Sponsorship', 'Your brand in our daily market email and Market Risks & Worries alerts, read by people who asked to hear from us.'],
   ['🏷️', 'Theme And Sector Sponsorships', 'Become the presenting sponsor of a theme or sector page, such as AI chips, energy or cybersecurity.'],
   ['🧰', 'Tool Sponsorships', 'Put your name on a tool investors return to: the Screener, Compare, calculators or Paper Trading challenges.'],
   ['🤝', 'Custom Programs', 'Lead generation, product launches, webinars or something new. Tell us the goal and we will design it with you.']];
