@@ -269,7 +269,7 @@ function render() {
     <div class="aip-lock"><div><b>🔒 AI Prompts are part of the Upgraded Plan</b><p>Browse every question below for free. Running them on a stock, and asking your own, comes with the Upgraded Plan.</p></div><a href="#/plans">See Plans</a></div>
     <div class="card"><div class="aip-pick"><label for="aip-t">1. Choose a stock</label><input id="aip-t" list="aip-l" placeholder="Type a ticker, e.g. AMD" value="${esc(TK)}" autocomplete="off" maxlength="10"><datalist id="aip-l">${opts}</datalist><span class="aip-sel" id="aip-s">${TK ? `Questions below are about <b>${esc(TK)}</b>${nameOf(TK) ? ' · ' + esc(nameOf(TK)) : ''}` : 'Then pick a topic and click a question.'}</span></div></div>
     <div><p style="margin:0 0 8px;font:700 14px Inter,sans-serif;color:#334155">2. Pick a topic</p><div class="aip-tabs" id="aip-c">${CAT.map(x => `<button type="button" data-c="${x[0]}" class="${x[0] === c[0] ? 'on' : ''}"><span>${x[1]}</span>${esc(x[2])} <small>${x[3].length}</small></button>`).join('')}</div></div>
-    <div class="card"><div class="card-h"><h3>${c[1]} ${esc(c[2])}</h3><span>3. Click a question to run it${TK ? ' on ' + esc(TK) : ''}</span></div><div class="aip-g">${c[3].map((q, i) => `<button type="button" class="aip-q" data-i="${i}"><span>${fill(esc(q), 1)}</span><i>🔒 Run</i></button>`).join('')}</div></div>
+    <div class="card"><div class="card-h"><h3>${c[1]} ${esc(c[2])}</h3><span>3. Click a question to run it${TK ? ' on ' + esc(TK) : ''}</span></div><div class="aip-g">${c[3].map((q, i) => `<div role="button" tabindex="0" class="aip-q" data-i="${i}"><span>${fill(esc(q), 1)}</span><i>🔒 Run</i></div>`).join('')}</div></div>
     <div class="card"><div class="card-h"><h3>✍️ Ask Your Own Question</h3><span>Upgraded Plan</span></div><form class="aip-own" id="aip-o"><input name="q" placeholder="${TK ? 'Ask anything about ' + esc(TK) + '…' : 'Ask anything about a stock…'}"><button type="submit">🔒 Ask AI</button></form></div>
     <p class="mw-note" style="font-size:12.5px;color:#64748B;margin:0">AI answers are for education and research, not investment advice. Answers will show their sources and the date of the data used.</p>
   </div></section>`;
@@ -287,7 +287,7 @@ function bind() {
   inp.onchange = set; inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); set(); } };
   $$('#aip-c button').forEach(b => b.onclick = () => { CUR = b.dataset.c; try { sessionStorage.setItem('aip-cat', CUR); } catch (e) {} render(); });
   const c = CAT.find(x => x[0] === CUR) || CAT[0];
-  $$('.aip-q').forEach(b => b.onclick = () => lock(fill(c[3][+b.dataset.i], 0)));
+  $$('.aip-q').forEach(b => { b.onclick = () => lock(fill(c[3][+b.dataset.i], 0)); b.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); b.click(); } }; }); /* div, not button: the site-wide Title Case pass skips it, so questions stay in sentence case */
   $('#aip-o').onsubmit = e => { e.preventDefault(); lock(e.target.q.value.trim()); };
 }
 const on = () => ROUTES.includes(location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0]);
