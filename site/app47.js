@@ -67,14 +67,14 @@ const css = document.createElement('style'); css.textContent = `
 .mx-stats>div{padding:20px;text-align:center}.mx-stats b{display:block;font:800 40px 'Space Grotesk',Inter,sans-serif;color:#fff;letter-spacing:-.02em}.mx-stats span{font:600 13.5px Inter,sans-serif;color:#9FB2DE}
 .mx-perks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.mx-perks>div{padding:18px}.mx-perks i{font-style:normal;font-size:26px}.mx-perks b{display:block;margin:8px 0 4px;font:800 15.5px Inter,sans-serif;color:#fff}.mx-perks p{margin:0;font-size:13.5px;color:#9FB2DE;line-height:1.5}
 .mx-h2{text-align:center;margin:90px 0 10px;font:800 42px/1.1 'Space Grotesk',Inter,sans-serif;color:#fff;letter-spacing:-.02em}.mx-sub{text-align:center;margin:0 auto 20px;max-width:640px;color:#9FB2DE;font-size:16.5px;line-height:1.55}
-.mx-f{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding:60px 0;perspective:1400px}
+.mx-f{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center;padding:60px 0}.mx-ft{position:relative;z-index:2;min-width:0}
 .mx-f.r .mx-ft{order:2}.mx-ft .n{font:800 14px Inter,sans-serif;letter-spacing:.14em;color:var(--ac)}
 .mx-ft h3{margin:8px 0 12px;font:800 38px/1.08 'Space Grotesk',Inter,sans-serif;color:#fff;letter-spacing:-.02em}.mx-ft p{margin:0 0 18px;font-size:17px;line-height:1.65;color:#C2CFEF;max-width:520px}
 .mx-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}.mx-tags span{font:700 12.5px Inter,sans-serif;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#DCE6FF}.mx-tags span.u{background:linear-gradient(90deg,#7C3AED,#2F6BFF);border-color:transparent;color:#fff;box-shadow:0 6px 20px rgba(124,58,237,.4)}
 .mx-ft a.go{font:800 15px Inter,sans-serif;color:var(--ac);text-decoration:none}.mx-ft a.go:hover{text-decoration:underline}
-.mx-fs{position:relative;display:flex;justify-content:center;padding:30px 0}
+.mx-fs{position:relative;display:flex;justify-content:center;padding:30px 0;perspective:1200px;perspective-origin:50% 50%;min-width:0}
 .mx-fs .ring{position:absolute;width:420px;height:420px;max-width:100%;border-radius:50%;top:50%;left:50%;translate:-50% -50%;background:conic-gradient(from 0deg,transparent,var(--ac),transparent 40%);opacity:.35;filter:blur(30px);animation:mxSpin 10s linear infinite}@keyframes mxSpin{to{rotate:360deg}}
-.mx-fs .mx-ph{position:relative;flex:none;max-width:78vw;width:270px;--glow:color-mix(in srgb,var(--ac) 55%,transparent);transform:rotate(var(--t)) rotateY(var(--ry));animation:mxFloat 6s ease-in-out infinite}
+.mx-fs .mx-ph{position:relative;flex:none;max-width:78vw;width:270px;--glow:color-mix(in srgb,var(--ac) 55%,transparent);transform:rotate(var(--t)) rotateY(calc(var(--ry) * .5));animation:mxFloat 6s ease-in-out infinite}
 .mx-fs:hover .mx-ph{transform:rotate(0deg) rotateY(0deg) scale(1.03)}.mx-fs:hover .scr img{animation-play-state:paused}
 .mx-strip{position:relative;overflow:hidden;padding:30px 0 10px;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
 .mx-strip .mx-row{gap:26px;animation-duration:70s}.mx-strip .mx-row:hover{animation-play-state:paused}
