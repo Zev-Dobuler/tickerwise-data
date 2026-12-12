@@ -104,6 +104,7 @@ const signup = id => `<div class="mw-ml" id="${id}"><div><h3>Get the market’s 
 function sorted() { const L = D.W.slice().sort((a, b) => b.sev - a.sev || b.att - a.att || a.soon - b.soon).map((w, i) => Object.assign(w, { _n: i + 1 })); const imp = (a, b) => b.sev - a.sev || b.att - a.att; if (TR[SORT]) return L.filter(w => w.trend === SORT).sort(imp); return L.slice().sort(SORT === 'soon' ? (a, b) => a.soon - b.soon || b.sev - a.sev : imp); }
 function render() {
   if (!ROUTES.includes(location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0])) return;
+  document.title = 'Market Risks & Worries — Tickerwise';
   const head = `<section class="page-h"><div class="wrap"><h1>Market Risks & Worries</h1><p>Every risk the market is worried about right now: how it started, what could fix it, when, and what each outcome would mean for stocks.</p></div></section>`;
   if (!D) { app.innerHTML = head + `<section class="sec"><div class="wrap"><div class="card"><p style="margin:0">Loading the worries…</p></div></div></section>`; load().then(w => { if (w) render(); else app.innerHTML = head + `<section class="sec"><div class="wrap"><div class="card"><p style="margin:0">This page is not available right now. Please try again later.</p></div></div></section>`; }); return; }
   const L = sorted(), A = D.W.slice().sort((a, b) => a._n - b._n), nx = A.filter(w => w.next >= new Date().toISOString().slice(0, 10)).sort((a, b) => a.next < b.next ? -1 : 1)[0], worse = A.filter(w => w.trend === 'worse').length, soon = A.filter(w => w.soon <= 1).length;
