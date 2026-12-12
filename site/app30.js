@@ -484,3 +484,19 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   addEventListener('hashchange', () => { if (!keep || Date.now() > keep.until) return; const k = keep, t0 = Date.now(); let n = 0;
     const go = () => { if (k.until === 0 || Date.now() - t0 > 1500) { keep = null; return; } const box = document.querySelector('.tabs-box'); if (box) { const y = box.getBoundingClientRect().top + scrollY - k.off; if (Math.abs(scrollY - y) > 2) scrollTo(0, Math.max(0, y)); n++; } requestAnimationFrame(go); };
     requestAnimationFrame(go); }); })();
+
+/* Company logos in the ticker squares (Zev, Dec 12, 2026): trial on our A, B and C tickers only, from FMP's company-image
+   endpoint (unlicensed until we pay FMP; on the pre-launch list). White logos get a navy square. If an image fails, the
+   letters and the colored square stay. Every element with class "logo" whose text is one of these tickers is upgraded. */
+(() => {
+  const SRC = t => 'https://financialmodelingprep.com/image-stock/' + encodeURIComponent(t) + '.png';
+  const ON = new Set(['AAOI', 'ACHR', 'ALAB', 'AMD', 'AMPX', 'AMZN', 'ANET', 'ANT', 'APLD', 'ASTS', 'AVAV', 'AXP', 'AXTI', 'BA', 'BAC', 'BE', 'BETA', 'BITX', 'BKSY', 'BMNR', 'BRK-B', 'BSX', 'BZUN', 'CAT', 'CBRS', 'CCJ', 'CEG', 'CGNX', 'CIBR', 'CIEN', 'COHR', 'COST', 'CRDO', 'CRM', 'CRWD', 'CRWV', 'CVX']);
+  const DARK = new Set(['ANET', 'AVAV', 'BA', 'BKSY', 'CEG']);
+  const st = document.createElement('style'); st.textContent = '.logo.tw-lg{background:#fff!important;border:1.5px solid var(--line,#E5EAF3);overflow:hidden;display:flex;align-items:center;justify-content:center}.logo.tw-lg.tw-lgd{background:#0B1B3F!important;border-color:#0B1B3F}.logo.tw-lg img{width:78%;height:78%;object-fit:contain;display:block}';
+  document.head.appendChild(st);
+  const up = el => { if (el.dataset.lg) return; const t = (el.textContent || '').trim().toUpperCase(); if (!ON.has(t)) return; el.dataset.lg = t;
+    const img = new Image(); img.alt = t + ' logo'; img.onload = () => { el.textContent = ''; el.appendChild(img); el.classList.add('tw-lg'); if (DARK.has(t)) el.classList.add('tw-lgd'); el.title = t; }; img.src = SRC(t); };
+  const run = r => (r.querySelectorAll ? r.querySelectorAll('.logo:not([data-lg])') : []).forEach(up);
+  let tm = null; new MutationObserver(() => { if (!tm) tm = setTimeout(() => { tm = null; run(document); }, 80); }).observe(document.body, { childList: true, subtree: true });
+  run(document);
+})();
