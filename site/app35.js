@@ -41,7 +41,7 @@ const css = document.createElement('style'); css.textContent = `
 .cr-sz .cr-l0{background:#FFF1F1!important}.cr-sz .cr-l1{background:#FEE2E2!important}.cr-sz .cr-l2{background:#FECACA!important}.cr-sz .cr-l3{background:#FCA5A5!important}.cr-sz .cr-l4{background:#F98B8B!important}
 .cr-sz button.b.on{color:#fff!important}.cr-sz .cr-l0.on{background:#F87171!important}.cr-sz .cr-l1.on{background:#EF4444!important}.cr-sz .cr-l2.on{background:#DC2626!important}.cr-sz .cr-l3.on{background:#B91C1C!important}.cr-sz .cr-l4.on{background:#7F1D1D!important}
 .p5-ch{width:100%;height:auto;display:block}.p5-note{font-size:12.5px;color:#64748B;line-height:1.55;margin:10px 0 0}
-@media(max-width:640px){.cr-dl{margin-left:0}.p5-t{font-size:12px}.p5-t th,.p5-t td{padding:7px 5px}.p5-hide{display:none}.p5-why{min-width:0}.p5-t td,.p5-t th{white-space:normal;word-break:normal;overflow-wrap:normal}.p5-odds{min-width:96px}.p5-t th{font-size:11px}.p5-t small{display:block}}
+@media(max-width:640px){.cr-dl{margin-left:0}.p5-t{font-size:12px}.p5-t th,.p5-t td{padding:7px 5px}.p5-hide{display:none}.p5-why{min-width:0}.p5-t td,.p5-t th{white-space:normal;word-break:normal;overflow-wrap:normal}.p5-odds{min-width:96px;font-size:10.5px}.p5-t th{font-size:11px;min-width:0!important}.p5-t small{display:block}}
 `; document.head.appendChild(css);
 let MK2 = null, LOADING = null; const P5C = { n: 0 };
 const load = () => MK2 ? Promise.resolve(MK2) : LOADING || (LOADING = fetch('https://raw.githubusercontent.com/Zev-Dobuler/tickerwise-data/main/mk2.json?v=3&h=' + Math.floor(Date.now() / 36e5), { cache: 'no-store' }).then(r => r.json()).then(j => (MK2 = j)).catch(() => (LOADING = null, null)));
