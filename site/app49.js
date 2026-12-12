@@ -176,7 +176,7 @@ document.head.appendChild(css);
 function list() {
   const q = Q.trim().toLowerCase(), L = G.filter(g => (CAT === 'All' || g[1] === CAT) && (!q || g[0].toLowerCase().includes(q) || g[2].toLowerCase().includes(q)));
   const by = {}; L.forEach(g => { const k = /^[0-9]/.test(g[0]) ? '#' : g[0][0].toUpperCase(); (by[k] = by[k] || []).push(g); });
-  $('#gl-az').innerHTML = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(c => by[c] ? `<a href="#gl-${c}" data-l="${c}">${c}</a>` : `<span>${c}</span>`).join('');
+  $('#gl-az').innerHTML = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(c => by[c] ? `<a href="#gl-${c}" data-l="${c}">${c}</a>` : '').join('');
   $('#gl-n').textContent = L.length === G.length ? `${G.length} terms` : `${L.length} of ${G.length} terms`;
   $('#gl-list').innerHTML = L.length ? Object.keys(by).sort().map(k => `<div class="gl-L" id="gl-${k}">${k}</div><div class="gl-g">${by[k].map(g => `<div class="gl-t" id="t-${id(g[0])}"><h3>${esc(g[0])}</h3><span class="c">${esc(g[1])}</span><p>${esc(g[2])}</p>${g[3] ? `<div class="ex"><b>Example:</b> ${esc(g[3])}</div>` : ''}${g[4] ? `<a class="go" href="${g[4][0]}">${esc(g[4][1])} on Tickerwise →</a>` : ''}</div>`).join('')}</div>`).join('') : `<div class="card"><p style="margin:0">No terms match “${esc(Q)}”. Try a shorter word.</p></div>`;
   $$('#gl-az a').forEach(a => a.onclick = e => { e.preventDefault(); const t = $('#gl-' + a.dataset.l); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
