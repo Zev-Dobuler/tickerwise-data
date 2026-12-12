@@ -46,12 +46,12 @@ const css = document.createElement('style'); css.textContent = `
 .mx-cta a:hover{transform:translateY(-2px)}.mx-cta .p{background:linear-gradient(90deg,#00E38C,#22D3EE);color:#04122A;box-shadow:0 10px 30px rgba(0,227,140,.35)}.mx-cta .s{color:#fff;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(8px)}
 .mx-soon{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.mx-soon span{font:700 12.5px Inter,sans-serif;color:#9FB2DE;border:1px dashed rgba(255,255,255,.28);border-radius:999px;padding:6px 12px}
 .mx-stage{position:relative;height:600px;perspective:1400px}
-.mx-ph{position:absolute;width:250px;border-radius:40px;padding:12px;background:linear-gradient(145deg,#2A3350,#0B1020 40%,#1A2238);box-shadow:0 40px 80px rgba(0,0,0,.55),0 0 0 1.5px rgba(255,255,255,.14) inset,0 0 60px var(--glow,rgba(47,107,255,.35));transform-style:preserve-3d;animation:mxFloat 7s ease-in-out infinite;transition:transform .25s ease-out}
+.mx-ph{position:absolute;width:250px;border-radius:40px;padding:34px 12px 12px;background:linear-gradient(145deg,#2A3350,#0B1020 40%,#1A2238);box-shadow:0 40px 80px rgba(0,0,0,.55),0 0 0 1.5px rgba(255,255,255,.14) inset,0 0 60px var(--glow,rgba(47,107,255,.35));transform-style:preserve-3d;animation:mxFloat 7s ease-in-out infinite;transition:transform .25s ease-out}
 .mx-ph .scr{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:375/812;background:#fff}
 .mx-ph .scr img{position:absolute;left:0;top:0;display:block;width:100%!important;height:auto!important;max-width:none;animation:mxScroll var(--dur,16s) cubic-bezier(.65,0,.35,1) infinite;will-change:transform}
 @keyframes mxScroll{0%,12%{transform:translateY(0)}44%,56%{transform:translateY(var(--s))}88%,100%{transform:translateY(0)}}
-.mx-ph .isl{position:absolute;top:20px;left:50%;transform:translateX(-50%);width:78px;height:22px;border-radius:12px;background:#05070F;z-index:3}
-.mx-ph .shine{position:absolute;inset:12px;border-radius:30px;background:linear-gradient(115deg,rgba(255,255,255,.18),transparent 35%);pointer-events:none;z-index:2}
+.mx-ph .isl{position:absolute;top:8px;left:50%;transform:translateX(-50%);width:78px;height:22px;border-radius:12px;background:#05070F;z-index:3}
+.mx-ph .shine{position:absolute;inset:34px 12px 12px;border-radius:30px;background:linear-gradient(115deg,rgba(255,255,255,.18),transparent 35%);pointer-events:none;z-index:2}
 @keyframes mxFloat{0%,100%{translate:0 0}50%{translate:0 -16px}}
 .mx-ph.h1{left:2%;top:70px;width:210px;--r:-14deg;--ry:22deg;opacity:.92;animation-delay:-2s}.mx-ph.h2{left:30%;top:10px;z-index:3;--r:0deg;--ry:-6deg;width:260px}.mx-ph.h3{left:62%;top:90px;width:210px;--r:12deg;--ry:-24deg;opacity:.92;animation-delay:-4s}
 .mx-ph.h1,.mx-ph.h2,.mx-ph.h3{transform:rotate(var(--r)) rotateY(calc(var(--ry) + var(--mx,0deg))) rotateX(var(--my,0deg))}
@@ -60,7 +60,7 @@ const css = document.createElement('style'); css.textContent = `
 .mx-band{position:relative;padding:22px 0;border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.02);overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .mx-row{display:flex;gap:14px;width:max-content;animation:mxMarq 60s linear infinite}.mx-row.r{animation-direction:reverse;margin-top:12px}
 .mx-row span{display:inline-flex;align-items:center;gap:8px;padding:8px 14px 8px 8px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);font:800 13px Inter,sans-serif;color:#DCE6FF;white-space:nowrap}
-.mx-row img{width:26px;height:26px;border-radius:8px;background:#fff;object-fit:contain;padding:2px}
+.mx-row i.logo{width:28px;height:28px;border-radius:8px;flex:none;display:inline-flex;align-items:center;justify-content:center;font:800 8px Inter,sans-serif;font-style:normal;background:#1E293B;color:#fff;overflow:hidden}
 @keyframes mxMarq{to{transform:translateX(-50%)}}
 .mx-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:48px 0}
 .mx-glass{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
@@ -78,7 +78,7 @@ const css = document.createElement('style'); css.textContent = `
 .mx-fs:hover .mx-ph{transform:rotate(0deg) rotateY(0deg) scale(1.03)}.mx-fs:hover .scr img{animation-play-state:paused}
 .mx-strip{position:relative;overflow:hidden;padding:30px 0 10px;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
 .mx-strip .mx-row{gap:26px;animation-duration:70s}.mx-strip .mx-row:hover{animation-play-state:paused}
-.mx-strip .mx-ph{position:relative;width:200px;padding:9px;border-radius:32px;animation:none;flex:none}.mx-strip .mx-ph .scr{border-radius:24px}.mx-strip .mx-ph .isl{top:15px;width:60px;height:17px}.mx-strip .mx-ph .shine{inset:9px;border-radius:24px}
+.mx-strip .mx-ph{position:relative;width:200px;padding:26px 9px 9px;border-radius:32px;animation:none;flex:none}.mx-strip .mx-ph .scr{border-radius:24px}.mx-strip .mx-ph .isl{top:6px;width:60px;height:15px}.mx-strip .mx-ph .shine{inset:26px 9px 9px;border-radius:24px}
 .mx-strip figure{margin:0;flex:none;text-align:center}.mx-strip figcaption{margin-top:12px;font:700 13.5px Inter,sans-serif;color:#C2CFEF}
 .mx-how{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.mx-how>div{padding:22px}.mx-how b{font:800 17px Inter,sans-serif;color:#fff}.mx-how ol{margin:12px 0 0;padding-left:20px;font-size:15px;line-height:1.8;color:#C2CFEF}.mx-how ol b{font-size:15px}
 .mx-end{position:relative;margin:90px 0 70px;padding:56px 24px;text-align:center;border-radius:28px;overflow:hidden;background:radial-gradient(600px 300px at 50% 0%,rgba(124,58,237,.45),transparent 70%),rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12)}
@@ -157,7 +157,7 @@ let TK = 0, TY = 0;
 function liveBits() { clearInterval(TK); clearTimeout(TY); if (matchMedia('(prefers-reduced-motion: reduce)').matches) { const a = $('#mx-a'); if (a) a.textContent = CHAT[0][1]; return; }
   let p = 420.30; TK = setInterval(() => { const t = $('#mx-tick'); if (!t) { clearInterval(TK); return; } const d = (Math.random() - .46) * 1.4; p = Math.max(380, p + d); const ch = p - 407.5, pc = ch / 407.5 * 100; t.textContent = '$' + p.toFixed(2); t.className = 'mx-tick ' + (d >= 0 ? 'up' : 'dn'); const t2 = $('#mx-tick2'); t2.textContent = (ch >= 0 ? '+' : '−') + '$' + Math.abs(ch).toFixed(2) + ' (' + (ch >= 0 ? '+' : '−') + Math.abs(pc).toFixed(2) + '%)'; t2.style.color = ch >= 0 ? '#00E38C' : '#FF6B81'; const t3 = $('#mx-tick3'); if (t3) t3.textContent = '$' + p.toFixed(2); }, 1100);
   let ci = 0; const type = () => { const q = $('#mx-q'), a = $('#mx-a'); if (!q || !a) return; const [Q, A] = CHAT[ci % CHAT.length]; q.textContent = Q; a.textContent = ''; let k = 0; const step = () => { if (!a.isConnected) return; a.textContent = A.slice(0, ++k); if (k < A.length) TY = setTimeout(step, 22); else TY = setTimeout(() => { ci++; type(); }, 3500); }; TY = setTimeout(step, 700); }; type(); }
-function logos() { const B = X.BY || (window.TWX || {}).BY || {}, T = Object.keys(B).filter(t => !/^(EUV|HBMX)$/.test(t)); if (!T.length) return ''; const half = Math.ceil(T.length / 2), row = L => L.map(t => `<span><img src="https://financialmodelingprep.com/image-stock/${encodeURIComponent(t)}.png" alt="" loading="lazy" onerror="this.remove()">${esc(t)}</span>`).join('');
+function logos() { const B = X.BY || (window.TWX || {}).BY || {}, T = Object.keys(B).filter(t => !/^(EUV|HBMX)$/.test(t)); if (!T.length) return ''; const half = Math.ceil(T.length / 2), row = L => L.map(t => `<span><i class="logo">${esc(t)}</i>${esc(t)}</span>`).join(''); /* .logo squares get the real logo (and a navy square for white logos) from the site-wide logo code in app30 */
   const a = T.slice(0, half), b = T.slice(half); return `<div class="mx-band"><div class="mx-row">${row(a)}${row(a)}</div><div class="mx-row r">${row(b)}${row(b)}</div></div>`; }
 function render() {
   document.title = 'Tickerwise On Your Phone';
