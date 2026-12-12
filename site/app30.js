@@ -503,20 +503,28 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   run(document);
 })();
 
-/* Chart pop-ups (Zev, Dec 12, 2026): past the middle of a chart the pop-up sits LEFT of the mouse, and never leaves the screen.
-   Unemployment pop-up shows one decimal (axis stays 0% / 4% / 8%). */
+/* Chart pop-ups (Zev, Dec 12, 2026): on EVERY chart and graph on the site, when the mouse is on the right half of the chart the pop-up sits LEFT of the mouse
+   (right half → left of cursor, left half → right of cursor), always fully on screen. Works with the larger text sizes (the #app zoom that pushed pop-ups off to the bottom right).
+   Runs after each chart's own code has placed its pop-up, so it covers every pop-up type at once. Unemployment pop-up shows one decimal. */
 (function () {
-  const fix = () => { const T = window.twTip; if (!T || T._lr) return !!T; const o = T.show;
-    T.show = (h, ev) => { if (typeof h === 'string' && h.includes('Unemployment</span>')) h = unFix(h); o(h, ev);
-      const t = document.querySelector('.tw-tip'); if (!t || !ev || t.style.display === 'none') return;
-      const box = ev.target && ev.target.closest ? ev.target.closest('[data-lc], svg, .card') : null, B = box ? box.getBoundingClientRect() : { left: 0, right: innerWidth };
-      const w = t.offsetWidth, vw = document.documentElement.clientWidth, right = ev.clientX > (B.left + B.right) / 2;
-      let x = right ? ev.clientX - w - 16 : ev.clientX + 16; x = Math.max(8, Math.min(x, vw - w - 8)); t.style.left = x + 'px'; };
-    T._lr = 1; return true; };
-  if (!fix()) { let n = 0; const iv = setInterval(() => { if (fix() || ++n > 40) clearInterval(iv); }, 250); }
-  /* exact unemployment value (one decimal) from the monthly data, for the month in the pop-up */
   const unFix = h => { try { const m = h.match(/<b>([^<]+)<\/b>/), U = (((window.TW || {}).MK || {}).fm || {}).UNRATE; if (!m || !U) return h;
       const d = new Date(Date.parse(m[1].replace(/(\d+)(st|nd|rd|th)/, '$1') + ' UTC')); if (isNaN(d)) return h;
       const i = (d.getUTCFullYear() - +U[0].slice(0, 4)) * 12 + d.getUTCMonth() + 1 - +U[0].slice(4), v = Array.isArray(U[1]) ? U[1][i] : U[i + 1];
       return v == null ? h : h.replace(/(Unemployment<\/span><b>)[^<]*(<\/b>)/, '$1' + (+v).toFixed(1) + '%$2'); } catch (e) { return h; } };
+  const hook = () => { const T = window.twTip; if (!T || T._lr) return !!T; const o = T.show; T.show = (h, ev) => { if (typeof h === 'string' && h.includes('Unemployment</span>')) h = unFix(h); o(h, ev); }; T._lr = 1; return true; };
+  if (!hook()) { let n = 0; const iv = setInterval(() => { if (hook() || ++n > 40) clearInterval(iv); }, 250); }
+  const isTip = el => { if (el.closest('.mx')) return false; return [...el.classList].some(c => /(^|-)tip$/.test(c)); };
+  let ev0 = null, q = 0;
+  const place = () => { q = 0; const ev = ev0; if (!ev) return; const vw = document.documentElement.clientWidth, vh = innerHeight, cx = ev.clientX, cy = ev.clientY;
+    const tg = ev.target && ev.target.closest ? ev.target : null, chart = tg ? tg.closest('svg, canvas, [data-lc], .card, .bx, .hm') : null, B = chart ? chart.getBoundingClientRect() : { left: 0, right: vw };
+    const right = cx > (B.left + B.right) / 2;
+    document.querySelectorAll('[class*="tip"]').forEach(el => { if (!isTip(el)) return; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || +cs.opacity === 0) return;
+      if ((cs.position !== 'fixed' && cs.position !== 'absolute') || cs.pointerEvents !== 'none') return; const r = el.getBoundingClientRect(); if (!r.width) return;
+      const sx = r.width / (el.offsetWidth || r.width) || 1, sy = r.height / (el.offsetHeight || r.height) || 1;
+      let L = right ? cx - r.width - 14 : cx + 14; L = Math.max(8, Math.min(L, vw - r.width - 8));
+      const nl = parseFloat(cs.left) + (L - r.left) / sx; if (isFinite(nl)) { el.style.right = 'auto'; el.style.left = nl + 'px'; }
+      if (cs.position === 'fixed') { let T = cy + 16; if (T + r.height > vh - 8) T = cy - r.height - 16; T = Math.max(8, Math.min(T, vh - r.height - 8)); const nt = parseFloat(cs.top) + (T - r.top) / sy; if (isFinite(nt)) { el.style.bottom = 'auto'; el.style.top = nt + 'px'; } }
+      else { const r2 = el.getBoundingClientRect(); if (r2.bottom > vh - 8) { const nt = parseFloat(cs.top) - (r2.bottom - vh + 8) / sy; if (isFinite(nt)) el.style.top = nt + 'px'; } } }); };
+  const on = ev => { ev0 = ev; if (!q) { q = 1; requestAnimationFrame(place); } };
+  window.addEventListener('mousemove', on); window.addEventListener('click', on);
 })();
