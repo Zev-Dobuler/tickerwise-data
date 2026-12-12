@@ -180,7 +180,7 @@ function realAnim() { RPT.forEach(clearInterval); RPT = []; const still = matchM
         const g = still ? 1 : Math.max(0, Math.min(1, (t - t0 - 1500) / 4200)), i = Math.round(g * (P.length - 1)), p = P[i], px = X(p[0]), py = Y(p[1]);
         dt.setAttribute('cx', px); dt.setAttribute('cy', py); vl.setAttribute('x1', px); vl.setAttribute('x2', px); dt.style.opacity = vl.style.opacity = g > 0 ? 1 : 0;
         tip.style.opacity = g > 0 ? 1 : 0; tip.innerHTML = `<b>${MON[Math.round((p[0] % 1) * 12) % 12]} ${Math.floor(p[0])}</b><span><i></i>Unemployment <b>${p[1].toFixed(1)}%</b></span>`;
-        const sx = px / W * cw.clientWidth, sy = py / H * cw.clientHeight, tw = tip.offsetWidth; tip.style.left = (sx > cw.clientWidth / 2 ? sx - tw - 8 : sx + 8) + 'px'; tip.style.top = Math.max(0, sy - 34) + 'px';
+        const sx = px / W * cw.clientWidth, sy = py / H * cw.clientHeight, tw = tip.offsetWidth; tip.style.left = Math.max(0, Math.min(cw.clientWidth - tw, sx > cw.clientWidth / 2 ? sx - tw - 8 : sx + 8)) + 'px'; tip.style.top = Math.max(0, sy - 34) + 'px';
         if (k < 1 || g < 1) raf = requestAnimationFrame(go); };
       raf = requestAnimationFrame(go); }); }
   /* 2. Revenue by quarter: bars grow one by one, cycling through big names */
