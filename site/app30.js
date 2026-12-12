@@ -507,12 +507,16 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
    Unemployment pop-up shows one decimal (axis stays 0% / 4% / 8%). */
 (function () {
   const fix = () => { const T = window.twTip; if (!T || T._lr) return !!T; const o = T.show;
-    T.show = (h, ev) => { if (typeof h === 'string') h = h.replace(/(Unemployment<\/span><b>)(-?\d+)%/g, '$1$2.0%'); o(h, ev);
+    T.show = (h, ev) => { if (typeof h === 'string' && h.includes('Unemployment</span>')) h = unFix(h); o(h, ev);
       const t = document.querySelector('.tw-tip'); if (!t || !ev || t.style.display === 'none') return;
       const box = ev.target && ev.target.closest ? ev.target.closest('[data-lc], svg, .card') : null, B = box ? box.getBoundingClientRect() : { left: 0, right: innerWidth };
       const w = t.offsetWidth, vw = document.documentElement.clientWidth, right = ev.clientX > (B.left + B.right) / 2;
       let x = right ? ev.clientX - w - 16 : ev.clientX + 16; x = Math.max(8, Math.min(x, vw - w - 8)); t.style.left = x + 'px'; };
     T._lr = 1; return true; };
   if (!fix()) { let n = 0; const iv = setInterval(() => { if (fix() || ++n > 40) clearInterval(iv); }, 250); }
-  const lc = window.lineChart; if (typeof lc === 'function' && !lc._un) { const w = function (series, o) { if (series && series[0] && series[0].n === 'Unemployment') o = Object.assign({}, o || {}, { f: v => (Math.abs(v - Math.round(v)) < 0.05 ? Math.round(v).toFixed(0) : v.toFixed(1)) + '%' }); return lc(series, o); }; w._un = 1; window.lineChart = w; }
+  /* exact unemployment value (one decimal) from the monthly data, for the month in the pop-up */
+  const unFix = h => { try { const m = h.match(/<b>([^<]+)<\/b>/), U = (((window.TW || {}).MK || {}).fm || {}).UNRATE; if (!m || !U) return h;
+      const d = new Date(Date.parse(m[1].replace(/(\d+)(st|nd|rd|th)/, '$1') + ' UTC')); if (isNaN(d)) return h;
+      const i = (d.getUTCFullYear() - +U[0].slice(0, 4)) * 12 + d.getUTCMonth() + 1 - +U[0].slice(4), v = Array.isArray(U[1]) ? U[1][i] : U[i + 1];
+      return v == null ? h : h.replace(/(Unemployment<\/span><b>)[^<]*(<\/b>)/, '$1' + (+v).toFixed(1) + '%$2'); } catch (e) { return h; } };
 })();
