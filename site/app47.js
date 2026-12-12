@@ -74,7 +74,7 @@ const css = document.createElement('style'); css.textContent = `
 .mx-ft a.go{font:800 15px Inter,sans-serif;color:var(--ac);text-decoration:none}.mx-ft a.go:hover{text-decoration:underline}
 .mx-fs{position:relative;display:flex;justify-content:center;padding:30px 0}
 .mx-fs .ring{position:absolute;width:420px;height:420px;max-width:100%;border-radius:50%;top:50%;left:50%;translate:-50% -50%;background:conic-gradient(from 0deg,transparent,var(--ac),transparent 40%);opacity:.35;filter:blur(30px);animation:mxSpin 10s linear infinite}@keyframes mxSpin{to{rotate:360deg}}
-.mx-fs .mx-ph{position:relative;width:270px;--glow:color-mix(in srgb,var(--ac) 55%,transparent);transform:rotate(var(--t)) rotateY(var(--ry));animation:mxFloat 6s ease-in-out infinite}
+.mx-fs .mx-ph{position:relative;flex:none;max-width:78vw;width:270px;--glow:color-mix(in srgb,var(--ac) 55%,transparent);transform:rotate(var(--t)) rotateY(var(--ry));animation:mxFloat 6s ease-in-out infinite}
 .mx-fs:hover .mx-ph{transform:rotate(0deg) rotateY(0deg) scale(1.03)}.mx-fs:hover .scr img{animation-play-state:paused}
 .mx-strip{position:relative;overflow:hidden;padding:30px 0 10px;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
 .mx-strip .mx-row{gap:26px;animation-duration:70s}.mx-strip .mx-row:hover{animation-play-state:paused}
