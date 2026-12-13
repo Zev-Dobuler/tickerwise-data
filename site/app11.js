@@ -187,9 +187,9 @@ function vizNet(el) {
 function vizPlans(el) {
   const tip = tipOf(el);
   const P = [
-    { n: 'Free', p: '$0', s: 'forever', c: '#00E38C', f: ['Scores + full stock pages', 'Screener', 'Paper Trading + leaderboard', 'Free articles'] },
-    { n: 'Pro', p: '$25', s: '/month', c: '#7FE3FF', f: ['Everything in Free', 'Social Trading + alerts', 'All Premium Insights', 'AI chat + 5-page reports'] },
-    { n: 'Premium', p: '$100', s: '/month', c: '#F5B84B', f: ['Everything in Pro', 'Unlimited AI research', '20-page deep dives', 'Portfolio X-Ray'] }];
+    { n: 'Free', p: '$0', s: 'forever', c: '#00E38C', f: ['Scores + full stock pages', 'Screener', 'Paper Trading + leaderboard', 'Free articles'], fs: ['Scores', 'Screener', 'Paper Trading', 'Articles'] },
+    { n: 'Pro', p: '$25', s: '/month', c: '#7FE3FF', f: ['Everything in Free', 'Social Trading + alerts', 'All Premium Insights', 'AI chat + 5-page reports'], fs: ['All of Free', 'Social Trading', 'Premium Insights', 'AI chat'] },
+    { n: 'Premium', p: '$100', s: '/month', c: '#F5B84B', f: ['Everything in Pro', 'Unlimited AI research', '20-page deep dives', 'Portfolio X-Ray'], fs: ['All of Pro', 'Unlimited AI', 'Deep dives', 'X-Ray'] }];
   const rr = (x, a, b, w, h, r) => { x.beginPath(); x.moveTo(a + r, b); x.arcTo(a + w, b, a + w, b + h, r); x.arcTo(a + w, b + h, a, b + h, r); x.arcTo(a, b + h, a, b, r); x.arcTo(a, b, a + w, b, r); x.closePath(); };
   host(el, (x, w, h, t) => {
     const pad = 14, gap = w < 520 ? 8 : 14, top = 46, cw = (w - pad * 2 - gap * 2) / 3, ch = h - top - 34, sm = cw < 150, per = 7, cyc = RM ? 1 : (t % per) / per;
@@ -201,8 +201,8 @@ function vizPlans(el) {
       x.fillStyle = pl.c; x.font = `800 ${sm ? 12 : 14}px Inter`; x.fillText(pl.n.toUpperCase(), x0 + 12, top + 24);
       x.fillStyle = '#fff'; x.font = `800 ${sm ? 20 : 28}px "Space Grotesk", Inter`; x.fillText(pl.p, x0 + 12, top + (sm ? 50 : 60));
       const pw = x.measureText(pl.p).width; x.fillStyle = 'rgba(159,179,221,.9)'; x.font = `600 ${sm ? 10 : 12}px Inter`; x.fillText(pl.s, x0 + 16 + pw, top + (sm ? 50 : 60));
-      const fy = top + (sm ? 72 : 88), lh = sm ? 20 : 26, shown = on ? Math.min(pl.f.length, Math.floor(cyc * 1.6 * (pl.f.length + 1))) : pl.f.length;
-      pl.f.forEach((f, j) => {
+      const fy = top + (sm ? 72 : 88), lh = Math.max(14, Math.min(sm ? 20 : 26, (top + ch - fy - 6) / 4)), shown = on ? Math.min(pl.f.length, Math.floor(cyc * 1.6 * (pl.f.length + 1))) : pl.f.length;
+      (sm ? pl.fs : pl.f).forEach((f, j) => {
         const y = fy + j * lh; if (y > top + ch - 8) return; const lit = j < shown;
         x.globalAlpha = lit ? 1 : .35; x.fillStyle = pl.c; x.font = `800 ${sm ? 11 : 13}px Inter`; x.fillText('✓', x0 + 12, y);
         x.fillStyle = '#E6EDFB'; x.font = `600 ${sm ? 10 : 12.5}px Inter`;
@@ -230,7 +230,7 @@ function bannerFor(r) {
     themes: ['pulse', 'Theme momentum', 'Themes move together. <em>See who leads.</em>', 'The lines replay real 6-month price paths for the top performers in our themes, against the market.', [[new Set(S.map(s => s.th)).size, 'themes'], [S.length, 'stocks'], [pct(spx6), 'S&amp;P 6 months']]],
     compare: ['candles', 'Price action replay', 'Compare with <em>the full picture</em>.', 'A bar-by-bar replay of the last 60 sessions for the most-watched stocks, with the 50-day average.', [[S.length, 'stocks to compare'], ['60', 'sessions replayed'], ['50-day', 'moving average']]],
     insights: ['pulse', 'Research desk', 'Stories backed by <em>the numbers</em>.', 'Every article connects to live scores and real price history, so you can check the thesis yourself.', [[S.length, 'stocks covered'], [hiS, 'top-scored names'], [pct(spx6), 'S&amp;P 6 months']]],
-    plans: ['plans', 'Plans · start free', 'Practice free. <em>Upgrade when you are ready.</em>', (twOff('replay') ? 'Paper Trading is' : 'Paper Trading and Market Replay are') + ' free on every plan. Pro adds Social Trading and all Premium Insights; Premium adds unlimited AI research.', [['$0', 'Free forever'], ['$25', 'Pro per month'], ['$100', 'Premium per month']], 'Tickerwise plans · Paper Trading free on every plan'],
+    plans: ['plans', 'Plans · start free', 'Practice free. <em>Upgrade when you are ready.</em>', (twOff('replay') ? 'Paper Trading is' : 'Paper Trading and Market Replay are') + ' free on every plan. Pro adds Social Trading and all Premium Insights; Premium adds unlimited AI research.', [['$0', 'Free forever'], ['$25', 'Pro per month'], ['$100', 'Premium per month']], 'Tickerwise plans'],
     social: ['net', 'Social network · Lead Traders', 'See who holds what, <em>and how it is working</em>.', 'Lines connect each Lead Trader to their largest positions. Every trade is at a real closing price.', [[L.length, 'Lead Traders'], [topL ? pct(topL.r12, 0) : '—', 'best 12-month return'], [L.reduce((a, m) => a + m.trades, 0), 'trades tracked']], 'Demo Lead Traders · real closing prices']
   }; return B[r];
 }
