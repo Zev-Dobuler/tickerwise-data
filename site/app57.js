@@ -41,7 +41,7 @@ function series(d, P) {
 const lag = P => P === 'A' ? 1 : 4;
 const disp = (k, f, i, r) => { /* displayed value for row k at period i under the current view */
   const raw = k === 'capex' ? r.capexN : k === 'buy' ? r.buyN : r[k]; const v = raw ? raw[i] : null;
-  if (ST.v === 'g') { const b = raw ? raw[i - lag(ST.p)] : null; if (f === 'n' || f === 'e') return { t: sgp(gro(v, b)), c: cl(gro(v, b)) }; const g = gro(raw ? raw[i] : null, b); return { t: sgp(g), c: cl(k === 'capex' || k === 'cogs' ? -g : g) }; }
+  if (ST.v === 'g') { const pos = r[k] || raw, g = pos ? gro(pos[i], pos[i - lag(ST.p)]) : null; return { t: sgp(g), c: cl(['capex', 'cogs', 'rd', 'sga', 'amort', 'tax', 'sh', 'ap', 'cl', 'std', 'ltd', 'tl'].includes(k) ? -g : g) }; }
   if (ST.v === '%' && f !== 'e' && f !== 'n') { const base = ST.s === 'bs' ? r.ta[i] : r.rev[i]; return { t: nz(v) && base ? pct(v / base * 100) : '—', c: '' }; }
   return { t: f === 'e' ? (nz(v) ? (v < 0 ? '−$' : '$') + Math.abs(v).toFixed(2) : '—') : f === 'n' ? cnt(v) : money(v), c: nz(v) && v < 0 ? 'fs-neg' : '' };
 };
