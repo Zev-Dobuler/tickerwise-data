@@ -11,8 +11,8 @@ const esc = x => String(x == null ? '' : x).replace(/[&<>"]/g, c => ({ '&': '&am
 const nz = v => v != null && isFinite(v);
 const MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const ord = d => d + (d % 10 === 1 && d !== 11 ? 'st' : d % 10 === 2 && d !== 12 ? 'nd' : d % 10 === 3 && d !== 13 ? 'rd' : 'th');
-const dlong = s => { const [y, m, d] = s.split('-').map(Number); return `${MON[m - 1]} ${ord(d)}, ${y}`; };
-const plab = (s, P) => { const [y, m] = s.split('-').map(Number); return P === 'A' ? 'FY ' + y : `Q${Math.ceil(m / 3)} ${y}`; };
+const dlong = s => { if (s.startsWith('TTM')) s = s.slice(4); const [y, m, d] = s.split('-').map(Number); return `${MON[m - 1]} ${ord(d)}, ${y}`; };
+const plab = (s, P) => { if (s.startsWith('TTM')) return 'Last 12 Mo.'; const [y, m] = s.split('-').map(Number); return P === 'A' ? 'FY ' + y : `Q${Math.ceil(m / 3)} ${y}`; };
 const money = (v, dp) => { if (!nz(v)) return '—'; const a = Math.abs(v), s = v < 0 ? '−' : ''; if (a >= 1e9) return s + '$' + (a / 1e9).toLocaleString('en-US', { minimumFractionDigits: dp == null ? 2 : dp, maximumFractionDigits: dp == null ? 2 : dp }) + 'B'; if (a >= 1e6) return s + '$' + Math.round(a / 1e6).toLocaleString('en-US') + 'M'; return s + '$' + Math.round(a).toLocaleString('en-US'); };
 const cnt = v => !nz(v) ? '—' : (v / 1e9).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + 'B';
 const pct = (v, dp = 1) => !nz(v) ? '—' : (v < 0 ? '−' : '') + Math.abs(v).toLocaleString('en-US', { minimumFractionDigits: dp, maximumFractionDigits: dp }) + '%';
@@ -27,21 +27,33 @@ const ROWS = {
 };
 const SNAME = { is: 'Income Statement', bs: 'Balance Sheet', cf: 'Cash Flow' };
 
-function series(d, P) {
-  const r = Object.assign({}, d[P].r), n = d[P].end.length;
+const INST = ['cash', 'sti', 'ar', 'inv', 'ca', 'ppe', 'gw', 'ia', 'ta', 'ap', 'cl', 'ltd', 'std', 'tl', 'eq', 'sh'];
+function derive(r) {
   r.fcf = r.ocf.map((v, i) => nz(v) && nz(r.capex[i]) ? v - r.capex[i] : null);
   r.capexN = r.capex.map(v => nz(v) ? -v : null); r.buyN = (r.buy || []).map(v => nz(v) ? -v : null);
   r.cashinv = r.cash.map((v, i) => nz(v) ? v + (r.sti[i] || 0) : null);
   r.debt = r.ltd.map((v, i) => nz(v) || nz(r.std[i]) ? (v || 0) + (r.std[i] || 0) : null);
   r.gm = r.gp.map((v, i) => nz(v) && r.rev[i] ? v / r.rev[i] * 100 : null);
   r.om = r.op.map((v, i) => nz(v) && r.rev[i] ? v / r.rev[i] * 100 : null);
-  r.nm = r.ni.map((v, i) => nz(v) && r.rev[i] ? v / r.rev[i] * 100 : null);
-  r.n = n; return r;
+  r.nm = r.ni.map((v, i) => nz(v) && r.rev[i] ? v / r.rev[i] * 100 : null); return r;
 }
+/* Annual view gets a "Last 12 Months" column (the latest four quarters) when there are quarters after the last fiscal year (Zev, December 14th, 2026). */
+function series(d, P) {
+  const r = {}, E = d[P].end.slice(); Object.keys(d[P].r).forEach(k => { if (Array.isArray(d[P].r[k]) && k !== 'e4') r[k] = d[P].r[k].slice(); });
+  const Q = d.Q, qn = Q.end.length, tp = {};
+  if (P === 'A' && Q.end[qn - 1] > E[E.length - 1]) {
+    Object.keys(r).forEach(k => { const q = Q.r[k] || []; const sum = (a, b) => { const s = q.slice(a, b); return s.length === 4 && s.every(nz) ? s.reduce((x, y) => x + y, 0) : null; };
+      if (INST.includes(k)) { r[k].push(nz(q[qn - 1]) ? q[qn - 1] : null); tp[k] = [nz(q[qn - 5]) ? q[qn - 5] : null]; }
+      else { let v = sum(qn - 4, qn), p = sum(qn - 8, qn - 4); if (k === 'eps') { v = nz(v) ? Math.round(v * 100) / 100 : v; p = nz(p) ? Math.round(p * 100) / 100 : p; } r[k].push(v); tp[k] = [p]; } });
+    E.push('TTM|' + Q.end[qn - 1]); r.hasT = 1; derive(tp);
+  }
+  derive(r); r.E = E; r.n = E.length; r.tp = tp; return r;
+}
+const pvk = (r, k, i) => r.hasT && i === r.n - 1 ? ((r.tp[k] || [])[0] ?? null) : ((r[k] || [])[i - lag(ST.p)] ?? null);
 const lag = P => P === 'A' ? 1 : 4;
 const disp = (k, f, i, r) => { /* displayed value for row k at period i under the current view */
   const raw = k === 'capex' ? r.capexN : k === 'buy' ? r.buyN : r[k]; const v = raw ? raw[i] : null;
-  if (ST.v === 'g') { const pos = r[k] || raw, g = pos ? gro(pos[i], pos[i - lag(ST.p)]) : null; return { t: sgp(g), c: cl(['capex', 'cogs', 'rd', 'sga', 'amort', 'tax', 'sh', 'ap', 'cl', 'std', 'ltd', 'tl'].includes(k) ? -g : g) }; }
+  if (ST.v === 'g') { const pos = r[k] || raw, g = pos ? gro(pos[i], pvk(r, k, i)) : null; return { t: sgp(g), c: cl(['capex', 'cogs', 'rd', 'sga', 'amort', 'tax', 'sh', 'ap', 'cl', 'std', 'ltd', 'tl'].includes(k) ? -g : g) }; }
   if (ST.v === '%' && f !== 'e' && f !== 'n') { const base = ST.s === 'bs' ? r.ta[i] : r.rev[i]; return { t: nz(v) && base ? pct(v / base * 100) : '—', c: '' }; }
   return { t: f === 'e' ? (nz(v) ? (v < 0 ? '−$' : '$') + Math.abs(v).toFixed(2) : '—') : f === 'n' ? cnt(v) : money(v), c: nz(v) && v < 0 ? 'fs-neg' : '' };
 };
@@ -49,28 +61,28 @@ const cl = g => !nz(g) ? '' : g > 0 ? 'fs-up' : g < 0 ? 'fs-dn' : '';
 const spark = (arr, col) => { const v = arr.map((x, i) => [i, x]).filter(p => nz(p[1])); if (v.length < 2) return ''; const mn = Math.min(...v.map(p => p[1])), mx = Math.max(...v.map(p => p[1])), n = arr.length - 1 || 1; return `<svg viewBox="0 0 80 22" class="fs-sp"><polyline points="${v.map(p => `${(2 + p[0] / n * 76).toFixed(1)},${(19 - (mx === mn ? 8 : (p[1] - mn) / (mx - mn) * 16)).toFixed(1)}`).join(' ')}" fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round"/></svg>`; };
 
 function chips(r, P) {
-  const i = r.n - 1, j = i - lag(P), per = plab(DATA.cur[P].end[i], P);
+  const i = r.n - 1, per = plab(r.E[i], P), pv = k => pvk(r, k, i), J = new Proxy({}, { get: (_, k) => pv(k) });
   const C = (lab, val, sub, c) => `<div class="fs-chip"><small>${lab}</small><b>${val}</b>${sub ? `<i class="${c || ''}">${sub}</i>` : ''}</div>`;
-  const vs = P === 'A' ? 'vs year before' : 'vs a year before';
-  if (ST.s === 'is') return C('Revenue · ' + per, money(r.rev[i], 1), sgp(gro(r.rev[i], r.rev[j])) + ' ' + vs, cl(gro(r.rev[i], r.rev[j]))) + C('Gross Margin', pct(r.gm[i]), nz(r.gm[j]) ? (r.gm[i] - r.gm[j] >= 0 ? '+' : '−') + Math.abs(r.gm[i] - r.gm[j]).toFixed(1) + ' pts' : '', cl(r.gm[i] - r.gm[j])) + C('Net Income', money(r.ni[i], 2), sgp(gro(r.ni[i], r.ni[j])), cl(gro(r.ni[i], r.ni[j]))) + C('Diluted EPS', nz(r.eps[i]) ? '$' + r.eps[i].toFixed(2) : '—', sgp(gro(r.eps[i], r.eps[j])), cl(gro(r.eps[i], r.eps[j])));
+  const vs = r.hasT ? 'vs 12 months before' : P === 'A' ? 'vs year before' : 'vs a year before';
+  if (ST.s === 'is') return C('Revenue · ' + per, money(r.rev[i], 1), sgp(gro(r.rev[i], J.rev)) + ' ' + vs, cl(gro(r.rev[i], J.rev))) + C('Gross Margin', pct(r.gm[i]), nz(J.gm) ? (r.gm[i] - J.gm >= 0 ? '+' : '−') + Math.abs(r.gm[i] - J.gm).toFixed(1) + ' pts' : '', cl(r.gm[i] - J.gm)) + C('Net Income', money(r.ni[i], 2), sgp(gro(r.ni[i], J.ni)), cl(gro(r.ni[i], J.ni))) + C('Diluted EPS', nz(r.eps[i]) ? '$' + r.eps[i].toFixed(2) : '—', sgp(gro(r.eps[i], J.eps)), cl(gro(r.eps[i], J.eps)));
   if (ST.s === 'bs') { const net = nz(r.cashinv[i]) ? r.cashinv[i] - (r.debt[i] || 0) : null, cr = r.ca[i] && r.cl[i] ? r.ca[i] / r.cl[i] : null; return C('Cash & Investments · ' + per, money(r.cashinv[i], 1)) + C('Total Debt', money(r.debt[i], 1)) + C(net >= 0 ? 'Net Cash' : 'Net Debt', money(Math.abs(net), 1), net >= 0 ? 'more cash than debt' : 'more debt than cash', net >= 0 ? 'fs-up' : 'fs-dn') + C('Current Ratio', nz(cr) ? cr.toFixed(1) + 'x' : '—', 'current assets ÷ current liabilities'); }
-  return C('Cash From Operations · ' + per, money(r.ocf[i], 1), sgp(gro(r.ocf[i], r.ocf[j])), cl(gro(r.ocf[i], r.ocf[j]))) + C('Capital Spending', money(r.capex[i], 2)) + C('Free Cash Flow', money(r.fcf[i], 1), nz(r.rev[i]) && nz(r.fcf[i]) ? pct(r.fcf[i] / r.rev[i] * 100) + ' of revenue' : '', '') + C('Share Buybacks', money(r.buy[i], 2));
+  return C('Cash From Operations · ' + per, money(r.ocf[i], 1), sgp(gro(r.ocf[i], J.ocf)), cl(gro(r.ocf[i], J.ocf))) + C('Capital Spending', money(r.capex[i], 2)) + C('Free Cash Flow', money(r.fcf[i], 1), nz(r.rev[i]) && nz(r.fcf[i]) ? pct(r.fcf[i] / r.rev[i] * 100) + ' of revenue' : '', '') + C('Share Buybacks', money(r.buy[i], 2));
 }
 
 function chartIS(r, P) {
-  const E = DATA.cur[P].end, n = r.n, W = 900, H = 250, L = 52, R = 48, T = 18, B = 34, cw = (W - L - R) / n, bw = Math.min(30, cw / 3.6);
+  const E = r.E, n = r.n, W = 900, H = 250, L = 52, R = 48, T = 18, B = 34, cw = (W - L - R) / n, bw = Math.min(30, cw / 3.6);
   const mx = Math.max(...r.rev.filter(nz)) * 1.12, mnv = Math.min(0, ...r.op.filter(nz), ...r.ni.filter(nz)), y = v => T + (mx - v) / (mx - mnv) * (H - T - B), y0 = y(0);
   const gmMax = 100, yg = v => T + (gmMax - v) / gmMax * (H - T - B);
-  let g = ''; const step = mx / 4; const ex = Math.pow(10, Math.floor(Math.log10(step))), st = Math.ceil(step / ex) * ex;
+  let g = '', hits = ''; const step = mx / 4; const ex = Math.pow(10, Math.floor(Math.log10(step))), st = Math.ceil(step / ex) * ex;
   for (let v = 0; v <= mx; v += st) g += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="#EEF2F7"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end" font-size="11" fill="#94A3B8">${money(v, v >= 1e10 || v === 0 ? 0 : 1)}</text>`;
   [0, 25, 50, 75, 100].forEach(v => g += `<text x="${W - R + 6}" y="${yg(v) + 4}" font-size="11" fill="#C2410C" opacity=".75">${v}%</text>`);
   const bars = [['rev', '#2F6BFF'], ['op', '#0E7490'], ['ni', '#059669']];
-  E.forEach((e, i) => { const cx = L + cw * i + cw / 2; bars.forEach(([k, c], b) => { const v = r[k][i]; if (!nz(v)) return; const x = cx + (b - 1) * (bw + 2) - bw / 2, yy = Math.min(y(v), y0), h = Math.max(1, Math.abs(y(v) - y0)); g += `<rect x="${x.toFixed(1)}" y="${yy.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="2" fill="${v < 0 ? '#DC2626' : c}"/>`; });
+  E.forEach((e, i) => { const cx = L + cw * i + cw / 2; bars.forEach(([k, c], b) => { const v = r[k][i]; if (!nz(v)) return; const x = cx + (b - 1) * (bw + 2) - bw / 2, yy = Math.min(y(v), y0), h = Math.max(1, Math.abs(y(v) - y0)); g += `<rect x="${x.toFixed(1)}" y="${yy.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="2" fill="${v < 0 ? '#DC2626' : c}"${e.startsWith('TTM') ? ' opacity=".55"' : ''}/>`; });
     g += `<text x="${cx}" y="${H - 12}" text-anchor="middle" font-size="${n > 10 ? 10.5 : 11.5}" font-weight="700" fill="#334155">${plab(e, P)}</text>`;
-    g += `<rect class="fs-hit" x="${L + cw * i}" y="${T}" width="${cw}" height="${H - T - B}" fill="transparent" data-i="${i}"/>`; });
+    hits += `<rect class="hv" x="${L + cw * i}" y="${T}" width="${cw}" height="${H - T - B}" fill="transparent" data-c="${cl(gro(r.rev[i], pvk(r, 'rev', i))).replace('fs-up', 'up').replace('fs-dn', 'dn')}" data-tip="${esc([plab(e, P), '~' + (e.startsWith('TTM') ? '12 months to ' + dlong(e) : (P === 'A' ? 'Fiscal year' : 'Quarter') + ' ended ' + dlong(e)), 'Revenue: ' + money(r.rev[i]), 'Gross margin: ' + pct(r.gm[i]), 'Operating income: ' + money(r.op[i]) + ' (' + pct(r.om[i]) + ')', 'Net income: ' + money(r.ni[i]) + ' (' + pct(r.nm[i]) + ')', 'Diluted EPS: ' + (nz(r.eps[i]) ? '$' + r.eps[i].toFixed(2) : '—'), nz(gro(r.rev[i], pvk(r, 'rev', i))) ? '!Revenue growth: ' + sgp(gro(r.rev[i], pvk(r, 'rev', i))) : ''].filter(Boolean).join('|'))}"/>`; });
   g += `<line x1="${L}" x2="${W - R}" y1="${y0}" y2="${y0}" stroke="#94A3B8"/>`;
   const pts = E.map((e, i) => nz(r.gm[i]) ? [L + cw * i + cw / 2, yg(r.gm[i])] : null).filter(Boolean);
-  g += `<polyline points="${pts.map(p => p.map(v => v.toFixed(1)).join(',')).join(' ')}" fill="none" stroke="#F28C28" stroke-width="2.5"/>` + pts.map(p => `<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="3.5" fill="#fff" stroke="#F28C28" stroke-width="2"/>`).join('');
+  g += `<polyline points="${pts.map(p => p.map(v => v.toFixed(1)).join(',')).join(' ')}" fill="none" stroke="#F28C28" stroke-width="2.5"/>` + pts.map(p => `<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="3.5" fill="#fff" stroke="#F28C28" stroke-width="2"/>`).join(''); g += hits;
   return `<div class="fs-leg"><span><i style="background:#2F6BFF"></i>Revenue</span><span><i style="background:#0E7490"></i>Operating Income</span><span><i style="background:#059669"></i>Net Income</span><span><i class="ln" style="background:#F28C28"></i>Gross Margin % (right axis)</span></div><svg viewBox="0 0 ${W} ${H}" class="fs-svg" font-family="Inter,sans-serif">${g}</svg>`;
 }
 function chartBS(r, P) {
@@ -78,7 +90,7 @@ function chartBS(r, P) {
   const A = [['Cash & short-term investments', r.cashinv[i], '#2F6BFF'], ['Receivables & inventory', (r.ar[i] || 0) + (r.inv[i] || 0), '#60A5FA'], ['Goodwill & intangibles (from acquisitions)', (r.gw[i] || 0) + (r.ia[i] || 0), '#CBD5E1'], ['Property, equipment & other', ta - (r.cashinv[i] || 0) - (r.ar[i] || 0) - (r.inv[i] || 0) - (r.gw[i] || 0) - (r.ia[i] || 0), '#94A3B8']];
   const Lb = [['Debt', r.debt[i] || 0, '#DC2626'], ['Other liabilities', (r.tl[i] || 0) - (r.debt[i] || 0), '#FCA5A5'], ["Shareholders' equity", r.eq[i], '#059669']];
   const box = (t, sub, arr) => `<div class="fs-card"><h4>${t}</h4><div class="fs-sub">${sub}</div><div class="fs-gauge">${arr.map(a => `<i style="width:${Math.max(0, a[1] / ta * 100).toFixed(1)}%;background:${a[2]}" title="${esc(a[0])}"></i>`).join('')}</div>${arr.map(a => `<div class="fs-mrow"><span><em style="background:${a[2]}"></em>${a[0]}</span><b>${money(a[1], 1)} <small>${pct(a[1] / ta * 100, 0)}</small></b></div>`).join('')}</div>`;
-  const per = plab(DATA.cur[P].end[i], P);
+  const per = plab(r.E[i], P);
   return `<div class="fs-two">${box('What It Owns', `${per} · total assets ${money(ta, 1)}`, A)}${box('What It Owes, And What Belongs To Shareholders', per, Lb)}</div>`;
 }
 function chartCF(r, P) {
@@ -91,24 +103,23 @@ function chartCF(r, P) {
   return `<svg viewBox="0 0 ${W} ${H}" class="fs-svg" font-family="Inter,sans-serif">${g}</svg>`;
 }
 function table(r, P) {
-  const E = DATA.cur[P].end, d = DATA.cur, e4 = (d[P].r.e4 || []);
+  const E = r.E, d = DATA.cur, e4 = (d[P].r.e4 || []);
   const rows = ROWS[ST.s].filter(([k]) => { const a = k === 'fcf' ? r.fcf : r[k]; return a && a.some(nz); });
-  const head = `<tr><th>${SNAME[ST.s]} · ${ST.v === '%' ? (ST.s === 'bs' ? '% Of Total Assets' : '% Of Revenue') : ST.v === 'g' ? (P === 'A' ? 'Growth Vs Year Before' : 'Growth Vs Same Quarter A Year Before') : 'USD'}</th><th class="fs-tr">Trend</th>${E.map(e => `<th title="${P === 'A' ? 'Fiscal year' : 'Quarter'} ended ${dlong(e)}">${plab(e, P)}</th>`).join('')}</tr>`;
+  const head = `<tr><th>${SNAME[ST.s]} · ${ST.v === '%' ? (ST.s === 'bs' ? '% Of Total Assets' : '% Of Revenue') : ST.v === 'g' ? (P === 'A' ? 'Growth Vs Year Before' : 'Growth Vs Same Quarter A Year Before') : 'USD'}</th><th class="fs-tr">Trend</th>${E.map(e => `<th title="${e.startsWith('TTM') ? '12 months to ' + dlong(e) + ' (latest four quarters)' : (P === 'A' ? 'Fiscal year' : 'Quarter') + ' ended ' + dlong(e)}">${plab(e, P)}</th>`).join('')}</tr>`;
   const body = rows.map(([k, lab, kind, f]) => { const arr = k === 'capex' ? r.capexN : k === 'buy' ? r.buyN : r[k]; const col = kind === 'k' ? '#0B1B3F' : '#94A3B8';
-    return `<tr class="fs-${kind}"><td>${esc(lab)}</td><td class="fs-tr">${kind === 'k' || k === 'eps' ? spark(arr, k === 'ni' ? '#059669' : k === 'op' ? '#0E7490' : k === 'rev' ? '#2F6BFF' : col) : ''}</td>${E.map((e, i) => { const x = disp(k, f, i, r); const yy = ST.v === '$' && kind === 'k' && k !== 'eq' && ST.s !== 'bs' ? gro(arr[i], arr[i - lag(P)]) : null; return `<td class="${x.c}">${x.t}${k === 'eps' && P === 'Q' && e4.includes(i) && ST.v === '$' ? '<sup>*</sup>' : ''}${nz(yy) ? `<span class="fs-yy ${cl(yy)}">${sgp(yy, 0)}</span>` : ''}</td>`; }).join('')}</tr>`; }).join('');
+    return `<tr class="fs-${kind}"><td>${esc(lab)}</td><td class="fs-tr">${kind === 'k' || k === 'eps' ? spark(arr, k === 'ni' ? '#059669' : k === 'op' ? '#0E7490' : k === 'rev' ? '#2F6BFF' : col) : ''}</td>${E.map((e, i) => { const x = disp(k, f, i, r); const yy = ST.v === '$' && kind === 'k' && k !== 'eq' && ST.s !== 'bs' ? gro(r[k] ? r[k][i] : arr[i], pvk(r, k, i)) : null; return `<td class="${x.c}">${x.t}${k === 'eps' && P === 'Q' && e4.includes(i) && ST.v === '$' ? '<sup>*</sup>' : ''}${nz(yy) ? `<span class="fs-yy ${cl(yy)}">${sgp(yy, 0)}</span>` : ''}</td>`; }).join('')}</tr>`; }).join('');
   return `<div class="fs-tw"><table class="fs-t"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
 }
 function render(box) {
-  const d = DATA.cur, P = ST.p, r = series(d, P), last = d[P].end[r.n - 1];
+  const d = DATA.cur, P = ST.p, r = series(d, P), last = r.E[r.n - 1];
   const seg = (k, opts) => `<div class="fs-seg">${opts.map(o => `<button type="button" data-fs="${k}:${o[0]}" class="${ST[k] === o[0] ? 'on' : ''}">${o[1]}</button>`).join('')}</div>`;
   const vis = ST.s === 'is' ? `<div class="fs-card"><h4>Revenue, Profit And Margins</h4><div class="fs-sub">${P === 'A' ? 'Fiscal years' : 'Quarters'} · bars in dollars, line is gross margin</div>${chartIS(r, P)}</div>` : ST.s === 'bs' ? chartBS(r, P) : `<div class="fs-card"><h4>Where The Cash Went · ${plab(last, P)}</h4><div class="fs-sub">From the cash the business made to what was left after investment and buybacks</div>${chartCF(r, P)}</div>`;
   box.innerHTML = `<div class="card-h"><h3>Full Financial Statements</h3><span>${d.name} · from SEC filings</span></div>
     <div class="fs-bar">${seg('s', [['is', '<span class="fs-lg">Income Statement</span><span class="fs-sm">Income</span>'], ['bs', '<span class="fs-lg">Balance Sheet</span><span class="fs-sm">Balance</span>'], ['cf', 'Cash Flow']])}<div class="fs-bar2">${seg('p', [['A', 'Annual'], ['Q', 'Quarterly']])}${seg('v', [['$', '$'], ['%', ST.s === 'bs' ? '% Of Assets' : '% Of Revenue'], ['g', 'Growth']])}</div></div>
     <div class="fs-chips">${chips(r, P)}</div>${vis}${table(r, P)}
-    <p class="fs-src">Source: SEC EDGAR, ${d.name}'s 10-K (annual) and 10-Q (quarterly) filings, as reported (GAAP). Latest: ${P === 'A' ? 'fiscal year' : 'quarter'} ended ${dlong(last)}. ${ST.s === 'cf' ? 'Free cash flow = cash from operations minus capital spending. ' : ''}${ST.s === 'bs' ? 'Total liabilities = total assets minus shareholders’ equity. ' : ''}${P === 'Q' && ST.s === 'is' ? 'Fourth-quarter figures = full year minus the first three quarters; * fourth-quarter EPS is net income ÷ full-year diluted shares. ' : ''}${ST.s === 'cf' && P === 'Q' ? 'Quarterly cash flows are worked out from the year-to-date totals in each filing. ' : ''}Read ${dlong(d.read)}.</p>`;
+    <p class="fs-src">Source: SEC EDGAR, ${d.name}'s 10-K (annual) and 10-Q (quarterly) filings, as reported (GAAP). ${r.hasT ? `Last 12 Mo. = the latest four quarters, to ${dlong(last)} (balance sheet: as of that date); the next annual report covers the fiscal year ending in December. ` : `Latest: ${P === 'A' ? 'fiscal year' : 'quarter'} ended ${dlong(last)}. `} ${ST.s === 'cf' ? 'Free cash flow = cash from operations minus capital spending. ' : ''}${ST.s === 'bs' ? 'Total liabilities = total assets minus shareholders’ equity. ' : ''}${P === 'Q' && ST.s === 'is' ? 'Fourth-quarter figures = full year minus the first three quarters; * fourth-quarter EPS is net income ÷ full-year diluted shares. ' : ''}${ST.s === 'cf' && P === 'Q' ? 'Quarterly cash flows are worked out from the year-to-date totals in each filing. ' : ''}Read ${dlong(d.read)}.</p>`;
   $$('[data-fs]', box).forEach(b => b.onclick = () => { const [k, v] = b.dataset.fs.split(':'); ST[k] = v; render(box); });
   const tw = $('.fs-tw', box); if (tw) tw.scrollLeft = tw.scrollWidth;
-  $$('.fs-hit', box).forEach(h => { h.addEventListener('mousemove', ev => { const i = +h.dataset.i, T = window.twTip; if (!T) return; T.show(`<b>${plab(d[P].end[i], P)}</b><br>Revenue ${money(r.rev[i])}<br>Gross margin ${pct(r.gm[i])}<br>Operating income ${money(r.op[i])} (${pct(r.om[i])})<br>Net income ${money(r.ni[i])} (${pct(r.nm[i])})<br>Diluted EPS ${nz(r.eps[i]) ? '$' + r.eps[i].toFixed(2) : '—'}`, ev); }); h.addEventListener('mouseleave', () => window.twTip && window.twTip.hide && window.twTip.hide()); });
 }
 const CSS = `#fs-box{margin-bottom:18px}#fs-box .card-h span{color:#64748B;font-size:13px}
 .fs-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:4px 0 14px}.fs-bar2{display:flex;gap:10px;flex-wrap:wrap}
@@ -117,7 +128,7 @@ const CSS = `#fs-box{margin-bottom:18px}#fs-box .card-h span{color:#64748B;font-
 .fs-up{color:#059669!important}.fs-dn{color:#DC2626!important}.fs-neg{color:#B91C1C}
 .fs-card{border:1.5px solid var(--line,#E5EAF3);border-radius:14px;padding:14px 16px;margin-bottom:14px;background:#fff;min-width:0}.fs-card h4{margin:0 0 2px;font:700 16px 'Space Grotesk',Inter,sans-serif;color:#0B1B3F}.fs-sub{color:#64748B;font-size:12.5px;margin-bottom:8px}
 .fs-leg{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#64748B;margin:0 0 4px}.fs-leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}.fs-leg i.ln{height:3px;border-radius:2px;vertical-align:2px}
-.fs-svg{display:block;width:100%;height:auto}.fs-hit{cursor:crosshair}
+.fs-svg{display:block;width:100%;height:auto}
 .fs-two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.fs-gauge{height:12px;border-radius:7px;background:#EEF2F7;overflow:hidden;display:flex;margin:4px 0 10px}.fs-gauge i{display:block;height:100%}
 .fs-mrow{display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:13.5px;border-bottom:1px solid #F1F5F9;padding:6px 0}.fs-mrow span{display:flex;align-items:center;gap:7px;min-width:0}.fs-mrow em{width:9px;height:9px;border-radius:3px;flex:none}.fs-mrow b{color:#0B1B3F;white-space:nowrap}.fs-mrow small{color:#64748B;font-weight:600;margin-left:4px}
 .fs-tw{overflow-x:auto;border:1.5px solid var(--line,#E5EAF3);border-radius:12px;background:#fff}
