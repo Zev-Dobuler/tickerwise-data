@@ -639,4 +639,4 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
 /* Screener: hide the Earnings Preview PRO banner (added by the Wix base app4.js before .scr-views). Zev, Dec 14, 2026.
    It stays on stock Earnings tabs. Restore: delete this block. */
 (function () { if (document.getElementById('tw-scr-off')) return; const s = document.createElement('style'); s.id = 'tw-scr-off';
-  s.textContent = '.pro-t[data-what="Earnings Preview"]:has(+ .scr-views){display:none!important}'; document.head.appendChild(s); })();
+  s.textContent = '.scr-views ~ .pro-t[data-what="Earnings Preview"],.pro-t[data-what="Earnings Preview"]:has(~ .scr-views){display:none!important}'; document.head.appendChild(s); })();
