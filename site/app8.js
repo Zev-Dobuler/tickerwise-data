@@ -161,7 +161,7 @@ function latest() {
       <div class="in-filter">${kinds.map(k => `<button type="button" class="btn ${k === IK ? 'primary' : 'ghost'}" data-k="${esc(k)}" style="padding:5px 11px;font-size:13px">${esc(k)}</button>`).join('')}</div>
       <div class="in-l">${f.slice(0, N).map(item).join('') || '<p class="muted">No articles match.</p>'}</div>${f.length > N ? '<button type="button" class="btn ghost" id="in-more" style="margin-top:12px">Show more</button>' : ''}`)}${preview}`);
   $('#in-q').oninput = e => { IQ = e.target.value; clearTimeout(window.__inq); window.__inq = setTimeout(() => { const p = e.target.selectionStart; latest(); const i = $('#in-q'); i.focus(); i.setSelectionRange(p, p); }, 250); };
-  $$('[data-k]').forEach(b => b.onclick = () => { IK = b.dataset.k; N = 30; latest(); }); $$('[data-p]').forEach(b => b.onclick = () => { IP = b.dataset.p; N = 30; latest(); }); const m = $('#in-more'); if (m) m.onclick = () => { N += 30; latest(); };
+  $$('#app [data-k]').forEach(b => b.onclick = () => { IK = b.dataset.k; N = 30; latest(); }); $$('[data-p]').forEach(b => b.onclick = () => { IP = b.dataset.p; N = 30; latest(); }); const m = $('#in-more'); if (m) m.onclick = () => { N += 30; latest(); };
 }
 function article(id) {
   const L = library(), a = L.find(x => x.id === id); if (!a) { app.innerHTML = head('News &amp; Analysis', 'Article not found.', '') + wrap('<a class="btn ghost" href="#/insights">← All articles</a>'); return; }

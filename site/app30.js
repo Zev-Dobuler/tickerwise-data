@@ -168,7 +168,7 @@ window.addEventListener('hashchange', () => { setTimeout(tick, 60); setTimeout(t
       ['Find Ideas', [L('#/themes', '🧭', 'Themes', 'AI, defense, space, quantum'), L('#/champions', '🏆', 'Industry Champions', 'Leaders and laggards by industry'), L('#/investors', '🎩', 'Famous Investors & Congress', 'What they’re buying and selling'), L('#/breakouts', '🚀', 'Technical Breakouts', 'Breakouts and golden crosses'), L('#/share-sales', '🧾', 'Share Sales', 'Who is selling stock or raising debt')]],
       ['Tools', [L('#/xray', '🩻', 'Portfolio Check', 'X-ray, risk scan, crash test'), L('#/ai-prompts', '✨', 'AI Prompts', 'Ready-made AI questions', { b: '🔒' }), L('#/tools', '🧰', 'All Tools', 'Every Tickerwise tool')]]] }],
     ['Trading', { w: 1060, rich: 'trd', links: [L('#/paper', '🎮', 'Paper Trading', ''), L('#/social', '👥', 'Social Trading', ''), L('#/pick5', '🏅', 'Contests', ''), L('#/community', '💬', 'Community', '')] }]];
-  const ATTR = x => ` href="${x[0]}" data-h="${x[0]}"${x[4].go ? ` data-go="${x[4].go}"` : ''}${x[4].pre ? ` data-pre="${x[4].pre}"` : ''}`;
+  const ATTR = x => ` href="${x[0]}" data-h="${x[0]}"${x[4].go ? ` data-tgo="${x[4].go}"` : ''}${x[4].pre ? ` data-tpre="${x[4].pre}"` : ''}`;
   const ITEM = x => `<a class="twm-mi"${ATTR(x)}><i>${x[1]}</i><div><b>${x[2]}${x[4].b ? ` <em class="twm-mb">${x[4].b}</em>` : ''}</b><small>${x[3]}</small></div></a>`;
   const PANEL = m => { const o = m[1]; if (o.rich) return `<div class="mn twm-mg twm-mr" data-rich="${o.rich}" style="width:${o.w}px"></div>`;
     return `<div class="mn twm-mg" style="width:${o.w}px;grid-template-columns:repeat(${o.cols.length},minmax(0,1fr))">${o.cols.map(c => `<div class="twm-mc"><h5>${c[0]}</h5>${c[1].map(ITEM).join('')}</div>`).join('')}</div>`; };
@@ -185,7 +185,7 @@ window.addEventListener('hashchange', () => { setTimeout(tick, 60); setTimeout(t
       const cal = nx.map(s => { const d = new Date(String(s.earn.next).slice(0, 10) + 'T00:00:00Z'); return `<div><b>${MO[d.getUTCMonth()]}</b><strong>${d.getUTCDate()}</strong><span>${esc(s.t)}</span></div>`; }).join('');
       const bars = nx.map(s => { const v = +s.earn.l8; return isFinite(v) && v > 0 ? `<div><i style="height:${Math.max(6, v * .42)}px;background:${v >= 75 ? '#00B86B' : v >= 50 ? '#F5A524' : '#F0324F'}"></i><span>${esc(s.t)} ${Math.round(v)}%</span></div>` : ''; }).join('');
       const PRE = [['🏆', 'Top Scores'], ['💸', 'Cheap Growth'], ['📅', 'Earnings Soon'], ['🎯', 'Analyst Favorites'], ['📉', 'Beaten-Down Quality']];
-      return `<div class="twm-hc"><a class="twm-hh"${ATTR(L('#/screener', '', '', ''))}><i>🔎</i><div><b>All Stocks</b><small>Every stock we cover, ranked by Tickerwise Score every night</small></div></a>
+      return `<div class="twm-hc"><a class="twm-hh"${ATTR(L('#/screener', '', '', ''))}><i>🔎</i><div><b>All Stocks</b><small>Every stock we cover, ranked by our Tickerwise Score</small></div></a>
         <a class="twm-vis"${ATTR(L('#/screener', '', '', ''))}><div class="twm-ex">Top scores right now</div>${rows}</a><div class="twm-ln">${S.length.toLocaleString('en-US')} stocks · filter by score, trend, valuation and analysts</div><a class="twm-go"${ATTR(L('#/screener', '', '', ''))}>Open The Screener →</a></div>
         <div class="twm-hc"><a class="twm-hh"${ATTR(L('#/screener/earnings', '', '', ''))}><i>📣</i><div><b>Earnings Setups</b><small>See how each stock is set up before it reports</small></div></a>
         <a class="twm-vis"${ATTR(L('#/screener/earnings', '', '', ''))}><div class="twm-ex">Next to report</div><div class="twm-cal">${cal || '<p>No dates yet</p>'}</div>${bars ? `<div class="twm-ex" style="margin-top:10px">Beat rate, last 8 reports</div><div class="twm-bb">${bars}</div>` : ''}</a><div class="twm-ln">Beat history, estimate trends and price moves after past reports</div><a class="twm-go"${ATTR(L('#/screener/earnings', '', '', ''))}>See Earnings Setups →</a></div>
@@ -246,12 +246,12 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
     let n = $('#tw-nav2', h);
     if (!n) { n = document.createElement('nav'); n.id = 'tw-nav2'; n.setAttribute('aria-label', 'Main'); const s = $('.nav-search', h); (s || h.lastChild).after(n); }
     if (!n.dataset.b) { /* index.html ships this same markup so the header never flashes the old links; here it is (re)built from M and wired */
-      n.dataset.b = 1; n.innerHTML = M.map(m => typeof m[1] === 'string' ? `<a href="${m[0]}" data-h="${m[0]}">${m[1]}</a>` : `<div class="dd" data-k="${m[0]}"><button type="button" aria-expanded="false">${m[0]} <i>▾</i></button>${PANEL(m)}</div>`).join('');
+      n.dataset.b = 1; n.innerHTML = M.map(m => typeof m[1] === 'string' ? `<a href="${m[0]}" data-h="${m[0]}">${m[1]}</a>` : `<div class="dd" data-mk="${m[0]}"><button type="button" aria-expanded="false">${m[0]} <i>▾</i></button>${PANEL(m)}</div>`).join('');
       const hov = window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches; n.querySelectorAll('.dd>button').forEach(b => b.onclick = e => { e.stopPropagation(); const d = b.parentNode, o = hov || !d.classList.contains('open'); n.querySelectorAll('.dd').forEach(x => { x.classList.remove('open'); x.firstChild.setAttribute('aria-expanded', 'false'); }); if (o) { d.classList.add('open'); pos(d); b.setAttribute('aria-expanded', 'true'); } });
       n.addEventListener('click', e => { if (e.target.closest('.mn a')) n.querySelectorAll('.dd').forEach(x => x.classList.remove('open')); });
       /* hover opens the menu too (Zev, Dec 1, 2026), on mouse/trackpad screens; click still works, and touch uses click */
       if (window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches) n.querySelectorAll('.dd').forEach(d => { let t;
-        d.addEventListener('mouseenter', () => { clearTimeout(t); t = setTimeout(() => { n.querySelectorAll('.dd').forEach(x => { if (x !== d) x.classList.remove('open'); }); d.classList.add('open'); pos(d); d.firstChild.setAttribute('aria-expanded', 'true'); }, 80); });
+        d.addEventListener('mouseenter', () => { clearTimeout(t); clearTimeout(window.__twHT); const busy = [...n.querySelectorAll('.dd.open')].some(x => x !== d); window.__twHT = t = setTimeout(() => { n.querySelectorAll('.dd').forEach(x => { if (x !== d) x.classList.remove('open'); }); d.classList.add('open'); pos(d); d.firstChild.setAttribute('aria-expanded', 'true'); }, busy ? 320 : 80); });
         d.addEventListener('mouseleave', () => { clearTimeout(t); t = setTimeout(() => { d.classList.remove('open'); d.firstChild.setAttribute('aria-expanded', 'false'); }, 250); }); });
     }
     const c = $('.nav-cta', h);
@@ -288,7 +288,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
     PH.forEach(g => { if (g[0]) { const h = document.createElement('div'); h.className = 'nl-h'; h.dataset.g = g[0]; h.textContent = g[0]; h.onclick = e => { e.stopPropagation(); PHOPEN = PHOPEN === g[0] ? '' : g[0]; phPaint(n); }; fr.appendChild(h); }
       g[1].forEach(x => { let a = by[x[1]]; if (!a) { a = document.createElement('a'); a.dataset.r = x[1]; }
         a.href = x[0]; const sp = x[3];
-        if (sp && g[0] && g[0] !== 'Account') { a.dataset.g = g[0]; if (sp[4].go) a.dataset.go = sp[4].go; else delete a.dataset.go; if (sp[4].pre) a.dataset.pre = sp[4].pre; else delete a.dataset.pre;
+        if (sp && g[0] && g[0] !== 'Account') { a.dataset.g = g[0]; if (sp[4].go) a.dataset.tgo = sp[4].go; else delete a.dataset.tgo; if (sp[4].pre) a.dataset.tpre = sp[4].pre; else delete a.dataset.tpre;
           const html = `<i class="pi">${sp[1]}</i><span><span class="pt">${sp[2]}${sp[4].b ? `<em class="pb">${sp[4].b}</em>` : ''}</span><span class="pd">${sp[3]}</span></span>`; if (a.innerHTML !== html) a.innerHTML = html; }
         else { delete a.dataset.g; if (g[0] === 'Account') a.dataset.g = 'Account'; if (x[1] !== 'tools' && x[1] !== 'acct' && a.textContent.trim() !== x[2]) a.textContent = x[2]; }
         fr.appendChild(a); }); });
@@ -311,10 +311,10 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
     const iv = setInterval(() => { k++;
       if (g) { const lg = g.toLowerCase(), el = [...document.querySelectorAll('#app h2, #app h3, #app h4, #app .card-h b')].find(h => h.textContent.trim().toLowerCase().startsWith(lg));
         if (el) { const c = el.closest('.card') || el, jump = () => window.scrollTo(0, Math.max(0, c.getBoundingClientRect().top + window.scrollY - 90)); jump(); [400, 1000, 2000].forEach(ms => setTimeout(() => { const y = c.getBoundingClientRect().top; if (document.body.contains(c) && (y < 40 || y > 160)) jump(); }, ms)); g = ''; try { sessionStorage.removeItem('tw-go'); } catch (e) {} } }
-      if (p) { const b = document.querySelector(`#s2 button[data-pre="${p.replace(/"/g, '')}"]`); if (b) { if (!b.classList.contains('on')) b.click(); p = ''; try { sessionStorage.removeItem('tw-pre'); } catch (e) {} } }
+      if (p) { const b = document.querySelector(`#s2 button[data-tpre="${p.replace(/"/g, '')}"]`); if (b) { if (!b.classList.contains('on')) b.click(); p = ''; try { sessionStorage.removeItem('tw-pre'); } catch (e) {} } }
       if ((!g && !p) || k > 50) { clearInterval(iv); try { sessionStorage.removeItem('tw-go'); sessionStorage.removeItem('tw-pre'); } catch (e) {} } }, 200); };
-  document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a[data-go], a[data-pre]'); if (!a) return;
-    try { if (a.dataset.go) sessionStorage.setItem('tw-go', a.dataset.go); if (a.dataset.pre) sessionStorage.setItem('tw-pre', a.dataset.pre); } catch (x) {}
+  document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a[data-tgo], a[data-tpre]'); if (!a) return;
+    try { if (a.dataset.tgo) sessionStorage.setItem('tw-go', a.dataset.tgo); if (a.dataset.tpre) sessionStorage.setItem('tw-pre', a.dataset.tpre); } catch (x) {}
     if (location.hash === a.getAttribute('href') || (a.getAttribute('href') === '#/' && !location.hash)) setTimeout(doGo, 60); }, true);
   window.addEventListener('hashchange', () => setTimeout(doGo, 120));
   build(); setTimeout(build, 800); setTimeout(mark, 1500);
