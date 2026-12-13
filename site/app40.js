@@ -112,7 +112,7 @@ const E = {
 const css = document.createElement('style'); css.textContent = `
 .tw-htip{position:fixed;z-index:9999;max-width:min(320px,calc(100vw - 16px));background:#0B1B3F;color:#fff;border-radius:10px;padding:9px 12px;font:500 12.5px/1.5 Inter,sans-serif;box-shadow:0 8px 22px rgba(11,27,63,.28);pointer-events:none;display:none;text-transform:none;letter-spacing:0;text-align:left;white-space:normal}
 .tw-htip b{display:block;font:800 13px Inter,sans-serif;margin-bottom:3px;color:#FCD34D}.tw-htip i{display:block;font-style:normal;color:#CBD5E1;margin-top:4px}
-#s2 thead th[data-k],#es-t thead th[data-k]{cursor:help}
+#s2 thead th[data-k],#es-t thead th[data-k]{cursor:pointer}
 /* the explanation of whichever ready-made screen is picked, highlighted in yellow (Zev, Dec 7, 2026) */
 #es-desc p.es-desc,#s2 .s2-ex{background:#FFF6CC!important;border:2px solid #F5C400!important;border-radius:10px!important;color:#3B2F00!important}
 #es-desc p.es-desc b,#s2 .s2-ex b{color:#8A5A00!important}
