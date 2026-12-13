@@ -66,7 +66,7 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-aiq]
 function box(keys, v, title, max) {
   const L = []; keys.forEach(k => (Q[k] || []).forEach(q => L.push(q.replace(/\{t\}/g, v.t || '').replace(/\{n\}/g, v.n || '').replace(/\{x\}/g, v.x || ''))));
   const el = document.createElement('div'); el.className = 'ai-box'; el.id = 'ai-box';
-  el.innerHTML = `<div class="ai-h"><i>✦</i>${esc(title || 'Ask AI about this page')} ${UP}</div><div class="ai-q">${L.slice(0, max || 4).map(q => `<button data-aiq="${esc(q)}">✦ ${esc(q)} <b>🔒</b></button>`).join('')}</div>`;
+  el.innerHTML = `<div class="ai-h"><i>✦</i>${esc(title || 'Ask AI about this page')} ${UP}</div><div class="ai-q">${L.slice(0, Math.min(max || 4, 3)).map(q => `<button data-aiq="${esc(q)}">✦ ${esc(q)} <b>🔒</b></button>`).join('')}</div>`;
   return el;
 }
 function place(el, where) { if ($('#ai-box')) return; const tgt = where(); if (!tgt) return false; tgt.el ? tgt.el[tgt.how || 'after'](el) : null; return true; }
@@ -77,6 +77,9 @@ function route() {
   const p = location.hash.replace(/^#\/?/, '').split('#')[0].split('?')[0].split('/'), k = p[0] || 'home'; let tries = 0;
   const go = () => {
     if ($('#ai-box')) return; let done = false;
+    /* Upsell diet (Zev, Dec 14, 2026): the Ask AI box shows only on core pages, and app56 moves it to the bottom of the page.
+       Restore everywhere: delete this line. */
+    if (!(k === 'home' || k === 'stock' || k === 'compare' || k === 'watchlist' || k === 'investors' || (k === 'markets' && (!p[1] || p[1] === 'overview')))) return;
     if (k === 'stock' && p[1]) { const t = decodeURIComponent(p[1]).toUpperCase(), tab = p[2] || 'overview', m = $('.main'); if (m) { const keys = TABK[tab] ? [TABK[tab], 'stock'] : ['stock']; m.prepend(box(keys, { t, n: nm(t) }, 'Ask AI about ' + t, TABK[tab] ? 4 : 6)); done = true; } }
     else if (k === 'investors' && p[1] && p[1] !== 'stock') { const F = window.TWFI, inv = F && F.INV && F.INV.find(i => i.id === p[1]); const w = inv && W(); if (w) { w.prepend(box(['investor'], { x: inv.name || '' }, 'Ask AI about this investor', 3)); done = true; } }
     else if (k === 'paper' && p[1] === 'replay') { const w = $('#app .sec .wrap'); if (w) { w.prepend(box(['replay'], {}, 'Ask AI about your replay', 1)); done = true; } }
@@ -87,7 +90,9 @@ function route() {
   setTimeout(go, 900);
 }
 /* small "✦ Ask AI" chips next to key headings anywhere they appear */
-new MutationObserver(() => {
+/* Upsell diet (Zev, Dec 14, 2026): the small "✦ Ask AI 🔒" chips next to headings are off. Restore: set CHIPS = true. */
+const CHIPS = false;
+if (CHIPS) new MutationObserver(() => {
   $$('#app .card-h h3:not([data-ai])').forEach(h => { h.dataset.ai = 1; const t = h.textContent.trim(), tk = (location.hash.match(/^#\/stock\/([^/]+)/) || [])[1];
     const map = { 'Report Card': `Explain ${tk || 'this stock'}'s Report Card grades`, 'Famous Investors Who Own': null, 'Net Money Flow': 'Why are the legends moving money this way?', 'Your Option Positions': 'Should I close or hold my options?', 'Leaderboard': 'What are the leaders doing differently?', 'Sector Rotation': 'What does this sector rotation mean for me?', 'Group Watchlist': 'Which group pick looks strongest?' };
     const q = map[t]; if (q) { const c = document.createElement('button'); c.className = 'ai-chip'; c.dataset.aiq = q; c.innerHTML = '✦ Ask AI 🔒'; h.appendChild(c); } });
