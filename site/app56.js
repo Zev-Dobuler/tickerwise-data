@@ -23,9 +23,9 @@
     const head = $('.sp-head-in .pro-t, .sp-head .pro-t');
     let fr = $(':scope > .tw-fr', m);
     if (!fr && head) { fr = head.cloneNode(true); fr.removeAttribute('id'); fr.classList.add('tw-fr'); m.appendChild(fr); }
-    if (fr) { /* middle of the tab: the order value of the middle visible section */
-      const kids = [...m.children].filter(e => e !== fr && e.id !== 'ai-box' && vis(e)).map(e => +getComputedStyle(e).order || 0).sort((a, b) => a - b);
-      if (kids.length) { const o = kids[Math.floor(kids.length / 2)] + ''; if (fr.style.order !== o) fr.style.order = o; }
+    if (fr) { /* middle of the tab: just before the middle visible section, by flex order then page order */
+      const kids = [...m.children].map((e, i) => ({ e, i, o: +getComputedStyle(e).order || 0 })).filter(x => x.e !== fr && x.e.id !== 'ai-box' && vis(x.e)).sort((a, b) => a.o - b.o || a.i - b.i);
+      if (kids.length) { const mid = kids[Math.floor(kids.length / 2)]; if (fr.style.order !== String(mid.o)) fr.style.order = mid.o; if (fr.nextElementSibling !== mid.e) m.insertBefore(fr, mid.e); }
     }
   }
   function bottom(el) { /* move el to the end of the page's last visible content section */
