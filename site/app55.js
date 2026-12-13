@@ -11,6 +11,8 @@ function run() {
   const fi = $('footer.foot .foot-in'); if (!fi) return;
   [['#/insights/write', 'Write For Tickerwise']].forEach(([h, n]) => { if (!fi.querySelector(`a[href="${h}"]`)) { const a = document.createElement('a'); a.href = h; a.textContent = n; fi.appendChild(a); } });
   const cols = [...fi.children].filter(c => c.querySelector('h4')), byH = h => cols.find(c => (c.querySelector('h4') || {}).textContent === h) || fi.querySelector(`[data-tw-col="${h}"]`);
+  /* Research also links Trending Stocks, Paper Trading and Plans (Zev, Dec 13, 2026) */
+  const rc = byH('Research'); if (rc) [['#/trending', 'Trending Stocks'], ['#/paper', 'Paper Trading'], ['#/plans', 'Plans & Pricing']].forEach(([h, n]) => { if (!fi.querySelector(`a[href="${h}"]`)) { const a = document.createElement('a'); a.href = h; a.textContent = n; rc.appendChild(a); } });
   const all = $$('a', fi), seen = new Set(), want = new Map(); PLAN.forEach(([h, ks]) => ks.forEach(k => want.set(k, h)));
   let done = true; PLAN.forEach(([h, ks]) => { const c = byH(h); if (!c) { done = false; return; } const links = $$('a', c).map(key).filter(k => want.has(k)); if (links.join() !== ks.filter(k => all.some(a => key(a) === k)).join()) done = false; });
   if (done && fi.classList.contains('tw-f5')) return;
