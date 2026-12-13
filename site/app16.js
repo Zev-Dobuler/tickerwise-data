@@ -17,7 +17,8 @@ const Q = {
   investor: ['Explain {x}\'s strategy in plain English', 'What did {x} change last quarter, and why might that be?', 'Build me a paper portfolio inspired by {x}'],
   paper: ['Review my paper portfolio: what is my biggest risk?', 'Why am I beating or lagging the S&P 500?', 'Suggest three trades that would balance my portfolio'],
   social: ['Which Lead Trader fits my risk level?', 'Why is the top Lead Trader winning this month?'],
-  screener: ['Find me profitable growth stocks under 30x earnings', 'Turn my idea into a screen: "AI stocks that are still cheap"'],
+  /* screener: removed Dec 14, 2026 (Zev): one AI prompt per screener page, the AI Stock Finder box. Restore: re-add
+     screener: ['Find me profitable growth stocks under 30x earnings', 'Turn my idea into a screen: "AI stocks that are still cheap"'], */
   markets: ['What moved the market today, in one paragraph?', 'Is this a good time to be careful?', 'Which sectors are leading and why?'],
   themes: ['Which theme has the strongest momentum right now?', 'Explain this theme and its best stocks for a beginner'],
   compare: ['Make the case: which of these is the better buy?', 'Compare these companies\' moats in plain English'],

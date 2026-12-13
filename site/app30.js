@@ -635,3 +635,8 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   const on = ev => { ev0 = ev; if (!q) { q = 1; setTimeout(() => { place(); requestAnimationFrame(() => { const k = q; place(); q = k; }); }, 0); } };
   window.addEventListener('pointermove', on); window.addEventListener('mousemove', on); window.addEventListener('click', on);
 })();
+
+/* Screener: hide the Earnings Preview PRO banner (added by the Wix base app4.js before .scr-views). Zev, Dec 14, 2026.
+   It stays on stock Earnings tabs. Restore: delete this block. */
+(function () { if (document.getElementById('tw-scr-off')) return; const s = document.createElement('style'); s.id = 'tw-scr-off';
+  s.textContent = '.pro-t[data-what="Earnings Preview"]:has(+ .scr-views){display:none!important}'; document.head.appendChild(s); })();
