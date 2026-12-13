@@ -13,7 +13,7 @@
   css.textContent = `.sp-head-in .pro-t,.sp-head .pro-t{display:none!important}
 #app .main .pro-t:not(.tw-fr):not([data-what="Full Report"]),#app .main .cm-teaser,.ai-chip{display:none!important}
 #app .main > #ai-box{order:9999!important;margin-top:8px}
-#app .main > .tw-fr{margin:4px 0}`;
+#app .main > .tw-fr{margin:4px 0;width:100%!important;max-width:none!important;align-self:stretch;box-sizing:border-box}`;
   document.head.appendChild(css);
   const app = document.getElementById('app');
   const vis = e => e && e.offsetParent !== null;
