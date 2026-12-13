@@ -140,7 +140,7 @@ function library() { if (ALL) return ALL; const out = [analystWatch(), earningsA
 /* ---------- follows ---------- */
 const FK = 'tw_ins_follow', rdF = () => { try { return JSON.parse(localStorage.getItem(FK) || '{"a":{},"t":{}}'); } catch (e) { return { a: {}, t: {} }; } }, wrF = o => { try { localStorage.setItem(FK, JSON.stringify(o)); } catch (e) {} };
 const fbtn = (type, id, label) => { const on = !!rdF()[type][id]; return `<button type="button" class="in-btn ${on ? 'on' : ''}" data-ft="${type}" data-fi="${esc(id)}">${on ? '✓ Following' : '＋ Follow' + (label ? ' ' + esc(label) : '')}</button>`; };
-function wire() { $$('[data-ft]').forEach(b => b.onclick = () => { const o = rdF(), ty = b.dataset.ft, id = b.dataset.fi; if (o[ty][id]) delete o[ty][id]; else o[ty][id] = 1; wrF(o); const on = !!o[ty][id]; b.classList.toggle('on', on); b.textContent = on ? '✓ Following' : '＋ Follow'; }); }
+function wire() { $$('#app [data-ft]').forEach(b => b.onclick = () => { const o = rdF(), ty = b.dataset.ft, id = b.dataset.fi; if (o[ty][id]) delete o[ty][id]; else o[ty][id] = 1; wrF(o); const on = !!o[ty][id]; b.classList.toggle('on', on); b.textContent = on ? '✓ Following' : '＋ Follow'; }); }
 
 /* ---------- pages ---------- */
 const head = (t, sub, on) => `<section class="page-h"><div class="wrap"><h1>${t}</h1><p>${sub}</p><nav class="in-sub">${[['', 'Latest'], ['news', 'Market News'], ['my', 'My Feed'], ['authors', 'Authors'], ['write', 'Write For Tickerwise']].map(x => `<a href="#/insights${x[0] ? '/' + x[0] : ''}" class="${on === x[0] ? 'on' : ''}">${x[1]}</a>`).join('')}</nav></div></section>`;
@@ -161,7 +161,7 @@ function latest() {
       <div class="in-filter">${kinds.map(k => `<button type="button" class="btn ${k === IK ? 'primary' : 'ghost'}" data-k="${esc(k)}" style="padding:5px 11px;font-size:13px">${esc(k)}</button>`).join('')}</div>
       <div class="in-l">${f.slice(0, N).map(item).join('') || '<p class="muted">No articles match.</p>'}</div>${f.length > N ? '<button type="button" class="btn ghost" id="in-more" style="margin-top:12px">Show more</button>' : ''}`)}${preview}`);
   $('#in-q').oninput = e => { IQ = e.target.value; clearTimeout(window.__inq); window.__inq = setTimeout(() => { const p = e.target.selectionStart; latest(); const i = $('#in-q'); i.focus(); i.setSelectionRange(p, p); }, 250); };
-  $$('#app [data-k]').forEach(b => b.onclick = () => { IK = b.dataset.k; N = 30; latest(); }); $$('[data-p]').forEach(b => b.onclick = () => { IP = b.dataset.p; N = 30; latest(); }); const m = $('#in-more'); if (m) m.onclick = () => { N += 30; latest(); };
+  $$('#app [data-k]').forEach(b => b.onclick = () => { IK = b.dataset.k; N = 30; latest(); }); $$('#app [data-p]').forEach(b => b.onclick = () => { IP = b.dataset.p; N = 30; latest(); }); const m = $('#in-more'); if (m) m.onclick = () => { N += 30; latest(); };
 }
 function article(id) {
   const L = library(), a = L.find(x => x.id === id); if (!a) { app.innerHTML = head('News &amp; Analysis', 'Article not found.', '') + wrap('<a class="btn ghost" href="#/insights">← All articles</a>'); return; }

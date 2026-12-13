@@ -197,7 +197,7 @@ window.addEventListener('hashchange', () => { setTimeout(tick, 60); setTimeout(t
         + C('#/pick5', '🏅', 'Contests', '', 'Pick 5 stocks, try to beat the S&P 500', `<div class="twm-ex">Example round</div><div class="twm-p5">${['NVDA', 'PLTR', 'MU', 'ANET', 'RKLB'].map(x => `<span>${x}</span>`).join('')}</div><div class="twm-vs"><div>Your Pick 5<i style="background:#00B86B;width:86%"></i>+4.2%</div><div>S&amp;P 500<i style="background:#CBD5E1;width:44%"></i>+1.9%</div></div>`, 'Weekly rounds, predictions, leagues', 'Join A Contest')
         + C('#/community', '💬', 'Community', '', 'Talk stocks with other investors', `<div class="twm-ex">Example discussion</div><div class="twm-bub"><small>Anyone holding MU into earnings?</small><small class="twm-me">Yes, the setup looks strong to me</small><small>Watching the guidance</small></div>`, 'Discussions, members and groups', 'Join The Conversation'); } };
   /* open: place the wide panel under the bar, kept inside the screen; fill rich panels */
-  const pos = d => { const p = d.querySelector('.mn.twm-mg'); if (!p) return; if (p.dataset.rich && !p.dataset.f) { try { p.innerHTML = RICH[p.dataset.rich](); p.dataset.f = 1; } catch (e) { if (window.console) console.error(e); } }
+  const pos = d => { const p = d.querySelector('.mn.twm-mg'); if (!p) return; if (p.dataset.rich && !p.dataset.twf) { try { p.innerHTML = RICH[p.dataset.rich](); p.dataset.twf = 1; } catch (e) { if (window.console) console.error(e); } }
     const hb = (document.querySelector('header.nav') || d).getBoundingClientRect(), r = d.getBoundingClientRect(), vw = document.documentElement.clientWidth, w = Math.min(p.offsetWidth || parseInt(p.style.width) || 900, vw - 24);
     p.style.top = Math.round(hb.bottom - 2) + 'px'; p.style.left = Math.round(Math.max(12, Math.min(r.left - 24, vw - w - 12))) + 'px'; };
   const st = document.createElement('style'); st.textContent = `#tw-nav2,#tw-wl,#tw-pf,#tw-up{display:none}
@@ -245,8 +245,8 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
     const h = $('header.nav .nav-in'); if (!h) return;
     let n = $('#tw-nav2', h);
     if (!n) { n = document.createElement('nav'); n.id = 'tw-nav2'; n.setAttribute('aria-label', 'Main'); const s = $('.nav-search', h); (s || h.lastChild).after(n); }
-    if (!n.dataset.b) { /* index.html ships this same markup so the header never flashes the old links; here it is (re)built from M and wired */
-      n.dataset.b = 1; n.innerHTML = M.map(m => typeof m[1] === 'string' ? `<a href="${m[0]}" data-h="${m[0]}">${m[1]}</a>` : `<div class="dd" data-mk="${m[0]}"><button type="button" aria-expanded="false">${m[0]} <i>▾</i></button>${PANEL(m)}</div>`).join('');
+    if (!n.dataset.twb) { /* index.html ships this same markup so the header never flashes the old links; here it is (re)built from M and wired */
+      n.dataset.twb = 1; delete n.dataset.b; n.innerHTML = M.map(m => typeof m[1] === 'string' ? `<a href="${m[0]}" data-h="${m[0]}">${m[1]}</a>` : `<div class="dd" data-mk="${m[0]}"><button type="button" aria-expanded="false">${m[0]} <i>▾</i></button>${PANEL(m)}</div>`).join('');
       const hov = window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches; n.querySelectorAll('.dd>button').forEach(b => b.onclick = e => { e.stopPropagation(); const d = b.parentNode, o = hov || !d.classList.contains('open'); n.querySelectorAll('.dd').forEach(x => { x.classList.remove('open'); x.firstChild.setAttribute('aria-expanded', 'false'); }); if (o) { d.classList.add('open'); pos(d); b.setAttribute('aria-expanded', 'true'); } });
       n.addEventListener('click', e => { if (e.target.closest('.mn a')) n.querySelectorAll('.dd').forEach(x => x.classList.remove('open')); });
       /* hover opens the menu too (Zev, Dec 1, 2026), on mouse/trackpad screens; click still works, and touch uses click */
