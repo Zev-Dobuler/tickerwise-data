@@ -192,7 +192,7 @@ function vizPlans(el) {
     { n: 'Premium', p: '$100', s: '/month', c: '#F5B84B', f: ['Everything in Pro', 'Unlimited AI research', '20-page deep dives', 'Portfolio X-Ray'] }];
   const rr = (x, a, b, w, h, r) => { x.beginPath(); x.moveTo(a + r, b); x.arcTo(a + w, b, a + w, b + h, r); x.arcTo(a + w, b + h, a, b + h, r); x.arcTo(a, b + h, a, b, r); x.arcTo(a, b, a + w, b, r); x.closePath(); };
   host(el, (x, w, h, t) => {
-    const pad = 14, gap = w < 520 ? 8 : 14, top = 30, cw = (w - pad * 2 - gap * 2) / 3, ch = h - top - 34, sm = cw < 150, per = 7, cyc = RM ? 1 : (t % per) / per;
+    const pad = 14, gap = w < 520 ? 8 : 14, top = 46, cw = (w - pad * 2 - gap * 2) / 3, ch = h - top - 34, sm = cw < 150, per = 7, cyc = RM ? 1 : (t % per) / per;
     const hl = RM ? 1 : Math.floor(t / per) % 3; /* one plan glows at a time */
     P.forEach((pl, i) => {
       const x0 = pad + i * (cw + gap), on = i === hl;
