@@ -65,7 +65,7 @@ function chips(r, P) {
   const C = (lab, val, sub, c) => `<div class="fs-chip"><small>${lab}</small><b>${val}</b>${sub ? `<i class="${c || ''}">${sub}</i>` : ''}</div>`;
   const vs = r.hasT ? 'vs 12 months before' : P === 'A' ? 'vs year before' : 'vs a year before';
   if (ST.s === 'is') return C('Revenue · ' + per, money(r.rev[i], 1), sgp(gro(r.rev[i], J.rev)) + ' ' + vs, cl(gro(r.rev[i], J.rev))) + C('Gross Margin', pct(r.gm[i]), nz(J.gm) ? (r.gm[i] - J.gm >= 0 ? '+' : '−') + Math.abs(r.gm[i] - J.gm).toFixed(1) + ' pts' : '', cl(r.gm[i] - J.gm)) + C('Net Income', money(r.ni[i], 2), sgp(gro(r.ni[i], J.ni)), cl(gro(r.ni[i], J.ni))) + C('Diluted EPS', nz(r.eps[i]) ? '$' + r.eps[i].toFixed(2) : '—', sgp(gro(r.eps[i], J.eps)), cl(gro(r.eps[i], J.eps)));
-  if (ST.s === 'bs') { const net = nz(r.cashinv[i]) ? r.cashinv[i] - (r.debt[i] || 0) : null, cr = r.ca[i] && r.cl[i] ? r.ca[i] / r.cl[i] : null; return C('Cash & Investments · ' + per, money(r.cashinv[i], 1)) + C('Total Debt', money(r.debt[i], 1)) + C(net >= 0 ? 'Net Cash' : 'Net Debt', money(Math.abs(net), 1), net >= 0 ? 'more cash than debt' : 'more debt than cash', net >= 0 ? 'fs-up' : 'fs-dn') + C('Current Ratio', nz(cr) ? cr.toFixed(1) + 'x' : '—', 'current assets ÷ current liabilities'); }
+  if (ST.s === 'bs') { const net = nz(r.cashinv[i]) ? r.cashinv[i] - (r.debt[i] || 0) : null, cr = r.ca[i] && r.cl[i] ? r.ca[i] / r.cl[i] : null; return C('Cash & Investments · ' + (r.E[i].startsWith('TTM') ? 'as of ' + dlong(r.E[i]) : per), money(r.cashinv[i], 1)) + C('Total Debt', money(r.debt[i], 1)) + C(net >= 0 ? 'Net Cash' : 'Net Debt', money(Math.abs(net), 1), net >= 0 ? 'more cash than debt' : 'more debt than cash', net >= 0 ? 'fs-up' : 'fs-dn') + C('Current Ratio', nz(cr) ? cr.toFixed(1) + 'x' : '—', 'current assets ÷ current liabilities'); }
   return C('Cash From Operations · ' + per, money(r.ocf[i], 1), sgp(gro(r.ocf[i], J.ocf)), cl(gro(r.ocf[i], J.ocf))) + C('Capital Spending', money(r.capex[i], 2)) + C('Free Cash Flow', money(r.fcf[i], 1), nz(r.rev[i]) && nz(r.fcf[i]) ? pct(r.fcf[i] / r.rev[i] * 100) + ' of revenue' : '', '') + C('Share Buybacks', money(r.buy[i], 2));
 }
 
@@ -90,7 +90,7 @@ function chartBS(r, P) {
   const A = [['Cash & short-term investments', r.cashinv[i], '#2F6BFF'], ['Receivables & inventory', (r.ar[i] || 0) + (r.inv[i] || 0), '#60A5FA'], ['Goodwill & intangibles (from acquisitions)', (r.gw[i] || 0) + (r.ia[i] || 0), '#CBD5E1'], ['Property, equipment & other', ta - (r.cashinv[i] || 0) - (r.ar[i] || 0) - (r.inv[i] || 0) - (r.gw[i] || 0) - (r.ia[i] || 0), '#94A3B8']];
   const Lb = [['Debt', r.debt[i] || 0, '#DC2626'], ['Other liabilities', (r.tl[i] || 0) - (r.debt[i] || 0), '#FCA5A5'], ["Shareholders' equity", r.eq[i], '#059669']];
   const box = (t, sub, arr) => `<div class="fs-card"><h4>${t}</h4><div class="fs-sub">${sub}</div><div class="fs-gauge">${arr.map(a => `<i style="width:${Math.max(0, a[1] / ta * 100).toFixed(1)}%;background:${a[2]}" title="${esc(a[0])}"></i>`).join('')}</div>${arr.map(a => `<div class="fs-mrow"><span><em style="background:${a[2]}"></em>${a[0]}</span><b>${money(a[1], 1)} <small>${pct(a[1] / ta * 100, 0)}</small></b></div>`).join('')}</div>`;
-  const per = plab(r.E[i], P);
+  const per = r.E[i].startsWith('TTM') ? 'As of ' + dlong(r.E[i]) : plab(r.E[i], P);
   return `<div class="fs-two">${box('What It Owns', `${per} · total assets ${money(ta, 1)}`, A)}${box('What It Owes, And What Belongs To Shareholders', per, Lb)}</div>`;
 }
 function chartCF(r, P) {
