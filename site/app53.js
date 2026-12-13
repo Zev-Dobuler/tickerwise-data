@@ -105,6 +105,7 @@ function draw() {
   R = R.filter(r => r.score > 0); R.forEach((r, i) => r.rk0 = i);
   const cc = {}, wc = {}; R.forEach(r => { const a = capK(r), b = wsK(r); if (a) cc[a] = (cc[a] || 0) + 1; if (b) wc[b] = (wc[b] || 0) + 1; });
   const ddb = $('#tr-dds'); if (ddb) ddb.innerHTML = ddHtml('cap', 'Market Cap', CAPB, cc) + ddHtml('ws', 'Tickerwise Score', WSB, wc);
+  { const p = $('.tr-ddp'); if (p) { const r = p.getBoundingClientRect(), W = document.documentElement.clientWidth; const dx = r.left < 8 ? 8 - r.left : r.right > W - 8 ? W - 8 - r.right : 0; if (dx) p.style.transform = `translateX(${dx}px)`; } }
   if (FL.cap.length < CAPB.length) R = R.filter(r => FL.cap.includes(capK(r)));
   if (FL.ws.length < WSB.length) R = R.filter(r => FL.ws.includes(wsK(r)));
   R = R.slice(0, 30); R.forEach((r, i) => r.rk = i + 1);
