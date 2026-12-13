@@ -107,3 +107,26 @@ up = os.path.join(OUT, 'uploaded.json'); done = json.load(open(up)) if os.path.e
 W('pending', sorted(t for t in (x['t'] for x in S) if t not in done))
 open(os.path.join(OUT, 's.css'), 'w').write(CSS)
 print('seo:', N, 'stocks +index,', len(json.load(open(os.path.join(OUT, 'pending.json')))), 'need a Wix shell,', 'indexable' if INDEX else 'noindex', AS)
+
+# Baked pages (Zev, Dec 14, 2026): the full page content is written into each /stocks/<t>.html so Google reads it without running
+# JavaScript. s.js still refreshes it in the browser. seo/pages.zip holds every page; the Wix upload (kit/seo_bake.js) reads that zip
+# from raw GitHub as an ExecuteWixAPI attachment, so the pages never pass through the chat. Same robots rule as the shells.
+import zipfile
+ROB = 'index, follow' if INDEX else 'noindex, nofollow'
+def bake(key, url, title, desc, body, ld=''):
+    ldt = f'<script type="application/ld+json">{ld}</script>' if ld else ''
+    return (f'<!doctype html><html lang="en" data-t="{key}"><head><meta name="robots" content="{ROB}"><meta charset="utf-8">'
+            f'<meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(title)}</title><meta name="description" content="{E(desc)}">'
+            f'<link rel="canonical" href="{url}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">'
+            f'<meta property="og:url" content="{url}"><meta property="og:type" content="website"><meta name="twitter:card" content="summary">'
+            f'<link rel="icon" href="{ICON}"><link rel="stylesheet" href="/stocks/s.css"><script src="/stocks/s.js" defer></script>{ldt}{WIX}</head>'
+            f'<body><header><a href="/">Ticker<span>wise</span></a></header><div class="w" id="tw">{body}</div>'
+            f'<footer>Tickerwise is for education and research only and is not investment advice. Scores are computed from public company financials and market data and can be wrong or out of date. Data as of <span data-asof>{AS}</span>.</footer></body></html>')
+zp = os.path.join(OUT, 'pages.zip')
+with zipfile.ZipFile(zp, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+    for s in S:
+        o = page(s); k = s['t'].lower()
+        z.writestr(f'stocks/{k}.html', bake(k, f'{SITE}/stocks/{k}.html', o['title'], o['desc'], o['body'], o['ld']))
+    ix = json.load(open(os.path.join(OUT, 'index.json')))
+    z.writestr('stocks/index.html', bake('index', f'{SITE}/stocks/', ix['title'], ix['desc'], ix['body']))
+print('baked:', len(S) + 1, 'pages ->', zp, os.path.getsize(zp), 'bytes')
