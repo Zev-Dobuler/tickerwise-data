@@ -143,13 +143,20 @@ function toolTiles() { const g = $('#app .tt-g'); if (!g || $('#r6-tt')) return;
   g.insertAdjacentHTML('beforeend', T.map(t => `<a class="tt-tool" href="${t[3]}">${t[4] ? '<em style="background:linear-gradient(90deg,#7C3AED,#2F6BFF);color:#fff">Upgraded Plan</em>' : '<em>New</em>'}<i>${t[0]}</i><b>${t[1]}</b><span>${t[2]}</span></a>`).join('')); }
 function aiTeaser(where) { if (!where || $('#r6-aiT')) return; const d = document.createElement('div'); d.id = 'r6-aiT'; d.className = 'r6-ai'; d.style.padding = '16px 18px'; d.innerHTML = `<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:space-between"><div><b style="font:800 17px 'Space Grotesk',sans-serif">✦ Tell us what you're looking for</b> ${UP}<div class="muted" style="font-size:13.5px;margin-top:2px">Describe your goal in plain words and Tickerwise AI finds the stocks.</div></div><a class="btn primary" href="#/ai-finder">Try AI Stock Finder</a></div>`; where.prepend(d); }
 
+/* Screener: "Tell us what you're looking for" in the purple banner slot where Earnings Preview used to be (Zev, Dec 14, 2026) */
+function scrFinder() { const v = $('#app .scr-views'); if (!v || $('#scr-aif')) return;
+  const lock = '<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
+  const d = document.createElement('div'); d.className = 'pro-t'; d.id = 'scr-aif';
+  d.innerHTML = `<div class="pro-ic">✦</div><div class="pro-tx"><b>Tell us what you're looking for<span class="pro-badge" style="display:inline-flex;margin-top:0">${lock} Upgraded Plan</span></b><span>Describe your goal in plain words and Tickerwise AI finds the stocks.</span></div><a class="pro-btn" href="#/ai-finder" style="text-decoration:none">Try AI Stock Finder</a>`;
+  v.before(d); }
+
 const PAGES = { 'target-tracker': targetTracker, 'ai-finder': aiFinder, 'risk-scan': riskScan };
 function route() { const p = location.hash.replace(/^#\/?/, '').split('#')[0].split('?')[0].split('/');
   if (PAGES[p[0]]) { $$('#navlinks a').forEach(a => a.classList.toggle('on', a.dataset.r === 'tools')); try { PAGES[p[0]](); } catch (e) { if (window.console) console.error(e); } window.scrollTo(0, 0); return; }
   let n = 0; const wait = (ok, fn) => { const go = () => { if (ok()) fn(); else if (n++ < 35) setTimeout(go, 200); }; setTimeout(go, 450); };
   if (false && p[0] === 'stock' && p[1] && p[2] === 'analysts') wait(() => $('.main') && !$('#r6-pt'), () => { const h = priceTargets(decodeURIComponent(p[1]).toUpperCase()); if (h) { const d = document.createElement('div'); d.innerHTML = h; const a = $('#r5-tm'); a ? a.before(d.firstChild) : $('.main').appendChild(d.firstChild); } });
   if (p[0] === 'tools') wait(() => $('#app .tt-g'), toolTiles);
-  if (p[0] === 'screener') wait(() => $('#app .sec .wrap'), () => aiTeaser($('#app .sec .wrap')));
+  if (p[0] === 'screener') wait(() => $('#app .scr-views'), scrFinder); /* Dec 14, 2026 (Zev): the AI Stock Finder is the screener's one purple banner */
 }
 window.addEventListener('hashchange', () => setTimeout(route, 85)); setTimeout(route, 95);
 window.TWR6 = { priceTargets, scan };
