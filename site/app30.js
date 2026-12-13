@@ -310,7 +310,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   const doGo = () => { let g = '', p = ''; try { g = sessionStorage.getItem('tw-go') || ''; p = sessionStorage.getItem('tw-pre') || ''; } catch (e) {} if (!g && !p) return; let k = 0;
     const iv = setInterval(() => { k++;
       if (g) { const lg = g.toLowerCase(), el = [...document.querySelectorAll('#app h2, #app h3, #app h4, #app .card-h b')].find(h => h.textContent.trim().toLowerCase().startsWith(lg));
-        if (el) { const c = el.closest('.card') || el; window.scrollTo({ top: Math.max(0, c.getBoundingClientRect().top + window.scrollY - 90), behavior: 'smooth' }); g = ''; try { sessionStorage.removeItem('tw-go'); } catch (e) {} } }
+        if (el) { const c = el.closest('.card') || el, jump = () => window.scrollTo(0, Math.max(0, c.getBoundingClientRect().top + window.scrollY - 90)); jump(); [400, 1000, 2000].forEach(ms => setTimeout(() => { const y = c.getBoundingClientRect().top; if (document.body.contains(c) && (y < 40 || y > 160)) jump(); }, ms)); g = ''; try { sessionStorage.removeItem('tw-go'); } catch (e) {} } }
       if (p) { const b = document.querySelector(`#s2 button[data-pre="${p.replace(/"/g, '')}"]`); if (b) { if (!b.classList.contains('on')) b.click(); p = ''; try { sessionStorage.removeItem('tw-pre'); } catch (e) {} } }
       if ((!g && !p) || k > 50) { clearInterval(iv); try { sessionStorage.removeItem('tw-go'); sessionStorage.removeItem('tw-pre'); } catch (e) {} } }, 200); };
   document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a[data-go], a[data-pre]'); if (!a) return;
