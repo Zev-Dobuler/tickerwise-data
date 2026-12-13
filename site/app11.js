@@ -182,7 +182,37 @@ function vizNet(el) {
   });
 }
 
-const VIZ = { pulse: vizPulse, heat: vizHeat, radar: vizRadar, candles: vizCandles, net: vizNet };
+
+/* ---------- banner 6: plans — the three plans, features lighting up one by one (replaces the retired replay chart on Plans, Zev Dec 14, 2026) ---------- */
+function vizPlans(el) {
+  const tip = tipOf(el);
+  const P = [
+    { n: 'Free', p: '$0', s: 'forever', c: '#00E38C', f: ['Scores + full stock pages', 'Screener', 'Paper Trading + leaderboard', 'Free articles'] },
+    { n: 'Pro', p: '$25', s: '/month', c: '#7FE3FF', f: ['Everything in Free', 'Social Trading + alerts', 'All Premium Insights', 'AI chat + 5-page reports'] },
+    { n: 'Premium', p: '$100', s: '/month', c: '#F5B84B', f: ['Everything in Pro', 'Unlimited AI research', '20-page deep dives', 'Portfolio X-Ray'] }];
+  const rr = (x, a, b, w, h, r) => { x.beginPath(); x.moveTo(a + r, b); x.arcTo(a + w, b, a + w, b + h, r); x.arcTo(a + w, b + h, a, b + h, r); x.arcTo(a, b + h, a, b, r); x.arcTo(a, b, a + w, b, r); x.closePath(); };
+  host(el, (x, w, h, t) => {
+    const pad = 14, gap = w < 520 ? 8 : 14, top = 30, cw = (w - pad * 2 - gap * 2) / 3, ch = h - top - 34, sm = cw < 150, per = 7, cyc = RM ? 1 : (t % per) / per;
+    const hl = RM ? 1 : Math.floor(t / per) % 3; /* one plan glows at a time */
+    P.forEach((pl, i) => {
+      const x0 = pad + i * (cw + gap), on = i === hl;
+      x.save(); rr(x, x0, top, cw, ch, 12); x.fillStyle = on ? 'rgba(255,255,255,.10)' : 'rgba(255,255,255,.05)'; x.fill();
+      x.lineWidth = on ? 2 : 1; x.strokeStyle = on ? pl.c : 'rgba(255,255,255,.12)'; x.stroke(); x.restore();
+      x.fillStyle = pl.c; x.font = `800 ${sm ? 12 : 14}px Inter`; x.fillText(pl.n.toUpperCase(), x0 + 12, top + 24);
+      x.fillStyle = '#fff'; x.font = `800 ${sm ? 20 : 28}px "Space Grotesk", Inter`; x.fillText(pl.p, x0 + 12, top + (sm ? 50 : 60));
+      const pw = x.measureText(pl.p).width; x.fillStyle = 'rgba(159,179,221,.9)'; x.font = `600 ${sm ? 10 : 12}px Inter`; x.fillText(pl.s, x0 + 16 + pw, top + (sm ? 50 : 60));
+      const fy = top + (sm ? 72 : 88), lh = sm ? 20 : 26, shown = on ? Math.min(pl.f.length, Math.floor(cyc * 1.6 * (pl.f.length + 1))) : pl.f.length;
+      pl.f.forEach((f, j) => {
+        const y = fy + j * lh; if (y > top + ch - 8) return; const lit = j < shown;
+        x.globalAlpha = lit ? 1 : .35; x.fillStyle = pl.c; x.font = `800 ${sm ? 11 : 13}px Inter`; x.fillText('✓', x0 + 12, y);
+        x.fillStyle = '#E6EDFB'; x.font = `600 ${sm ? 10 : 12.5}px Inter`;
+        let s = f; const maxw = cw - 34; while (x.measureText(s).width > maxw && s.length > 4) s = s.slice(0, -2); if (s !== f) s = s.replace(/\s*\S?$/, '') + '…';
+        x.fillText(s, x0 + 28, y); x.globalAlpha = 1; });
+    });
+    if (tip) tip.textContent = ['Free · research, Screener and Paper Trading', 'Pro · Social Trading, Premium Insights and AI chat', 'Premium · unlimited AI research and deep dives'][hl];
+  });
+}
+const VIZ = { pulse: vizPulse, heat: vizHeat, radar: vizRadar, candles: vizCandles, net: vizNet, plans: vizPlans };
 function banner(kind, eb, h3, p, stats, src) {
   return `<div class="tq-bn" data-tq="${kind}"><div class="tq-txt"><span class="tq-eb"><i class="tq-dot"></i>${eb}</span><h3>${h3}</h3><p>${p}</p><div class="tq-st">${stats.map(s => `<div><b data-count>${s[0]}</b><span>${s[1]}</span></div>`).join('')}</div></div><div class="tq-viz"><div class="tq-tip">Loading signals…</div><span class="tq-src">${src || 'Real daily closes · as of ' + asOf()}</span></div></div>`;
 }
@@ -200,7 +230,7 @@ function bannerFor(r) {
     themes: ['pulse', 'Theme momentum', 'Themes move together. <em>See who leads.</em>', 'The lines replay real 6-month price paths for the top performers in our themes, against the market.', [[new Set(S.map(s => s.th)).size, 'themes'], [S.length, 'stocks'], [pct(spx6), 'S&amp;P 6 months']]],
     compare: ['candles', 'Price action replay', 'Compare with <em>the full picture</em>.', 'A bar-by-bar replay of the last 60 sessions for the most-watched stocks, with the 50-day average.', [[S.length, 'stocks to compare'], ['60', 'sessions replayed'], ['50-day', 'moving average']]],
     insights: ['pulse', 'Research desk', 'Stories backed by <em>the numbers</em>.', 'Every article connects to live scores and real price history, so you can check the thesis yourself.', [[S.length, 'stocks covered'], [hiS, 'top-scored names'], [pct(spx6), 'S&amp;P 6 months']]],
-    plans: ['candles', 'Plans · start free', 'Practice free. <em>Upgrade when you are ready.</em>', (twOff('replay') ? 'Paper Trading is' : 'Paper Trading and Market Replay are') + ' free on every plan. Pro adds Social Trading and all Premium Insights; Premium adds unlimited AI research.', [['$0', 'Free forever'], ['$25', 'Pro per month'], ['$100', 'Premium per month']]],
+    plans: ['plans', 'Plans · start free', 'Practice free. <em>Upgrade when you are ready.</em>', (twOff('replay') ? 'Paper Trading is' : 'Paper Trading and Market Replay are') + ' free on every plan. Pro adds Social Trading and all Premium Insights; Premium adds unlimited AI research.', [['$0', 'Free forever'], ['$25', 'Pro per month'], ['$100', 'Premium per month']], 'Tickerwise plans · Paper Trading free on every plan'],
     social: ['net', 'Social network · Lead Traders', 'See who holds what, <em>and how it is working</em>.', 'Lines connect each Lead Trader to their largest positions. Every trade is at a real closing price.', [[L.length, 'Lead Traders'], [topL ? pct(topL.r12, 0) : '—', 'best 12-month return'], [L.reduce((a, m) => a + m.trades, 0), 'trades tracked']], 'Demo Lead Traders · real closing prices']
   }; return B[r];
 }
