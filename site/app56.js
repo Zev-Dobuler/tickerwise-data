@@ -38,7 +38,10 @@
     if (k === 'stock' && p[1]) return stock();
     if (k === 'home') return;
     const ai = $('#app #ai-box'); if (ai) bottom(ai);
-    if (k === 'theme') { const b = $('#app .pro-t'); if (b) bottom(b); }
+    if (k === 'theme') { /* hide the original (the base app re-adds it if it goes missing) and show one copy at the bottom */
+      const orig = $$('#app .pro-t:not(.tw-fr)'); orig.forEach((b, i) => { b.style.display = 'none'; if (i) b.remove(); });
+      let c = $('#app .pro-t.tw-fr'); if (!c && orig[0]) { c = orig[0].cloneNode(true); c.removeAttribute('id'); c.classList.add('tw-fr'); c.style.display = ''; }
+      if (c) bottom(c); }
   }
   new MutationObserver(() => { if (!t) t = setTimeout(run, 350); }).observe(app, { childList: true, subtree: true });
   window.addEventListener('hashchange', () => setTimeout(run, 400));
