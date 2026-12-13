@@ -5,7 +5,7 @@
 if (window.TWP55) return; window.TWP55 = 1;
 const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
 const PLAN = [['Learn', ['#/method', '#/glossary', '#/watchlist', '#/mobile-app', 'acct']], ['Company', ['#/feedback', '#/about', '#/contact', '#/careers']], ['Work With Us', ['#/advertise', '#/affiliates']], ['Legal', ['#/disclaimer', '#/terms', '#/privacy']]];
-const st = document.createElement('style'); st.textContent = `@media(min-width:901px){footer.foot .foot-in.tw-f5{grid-template-columns:minmax(0,1.5fr) repeat(5,minmax(0,1fr))!important;column-gap:22px}}footer.foot .foot-in.tw-f5>div{min-width:0}`; document.head.appendChild(st);
+const st = document.createElement('style'); st.textContent = `@media(min-width:901px){footer.foot .foot-in.tw-f5{grid-template-columns:minmax(0,1.5fr) repeat(5,minmax(0,1fr))!important;column-gap:22px}}footer.foot .foot-in.tw-f5>div{min-width:0}footer.foot a.tw-fb-gold{white-space:nowrap}`; document.head.appendChild(st);
 const key = a => /create account/i.test(a.textContent) ? 'acct' : a.getAttribute('href');
 function run() {
   const fi = $('footer.foot .foot-in'); if (!fi) return;
