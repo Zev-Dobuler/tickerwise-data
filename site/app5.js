@@ -85,7 +85,7 @@ const hcapDD = cnt => { const lbl = hcapAll() ? 'All' : !hmC.length ? 'None' : h
 const HCAP_CSS = `<style>.hcap{position:relative;display:inline-block}.hcap-b{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 14px;border:1.5px solid var(--line,#E2E8F0);border-radius:12px;background:#fff;font:600 14px Inter,sans-serif;color:#334155;cursor:pointer;white-space:nowrap}.hcap-b:hover{border-color:#94A3B8}.hcap-b.on{border-color:#6D4AFF;background:#F5F3FF;color:#4C1D95}.hcap-b b{font-weight:800}.hcap-ar{font-size:11px;color:#64748B}
 .hcap-p{position:absolute;z-index:50;top:calc(100% + 6px);left:0;min-width:250px;background:#fff;border:1.5px solid var(--line,#E2E8F0);border-radius:14px;box-shadow:0 12px 30px rgba(15,23,42,.14);padding:6px}
 .hcap-r{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:9px;cursor:pointer;font:600 14px Inter,sans-serif;color:#0F172A}.hcap-r:hover{background:#F1F5F9}.hcap-r input{width:17px;height:17px;accent-color:#6D4AFF;cursor:pointer;margin:0}.hcap-r small{display:block;font-weight:500;font-size:12px;color:#64748B}.hcap-r em{margin-left:auto;font-style:normal;font-size:12px;font-weight:700;color:#64748B;background:#F1F5F9;border-radius:999px;padding:2px 8px}.hcap-all{border-bottom:1px solid #EEF2F7;border-radius:9px 9px 0 0;margin-bottom:2px}
-@media(max-width:600px){.hcap-p{left:auto;right:0;min-width:230px}}</style>`;
+@media(max-width:600px){.hcap-p{min-width:230px;max-width:calc(100vw - 40px)}}</style>`;
 /* My Portfolio and My Watchlist on the heatmap (Zev, Dec 6, 2026): the visitor's own lists from this browser / their account (app14 sync), never the owner's Schwab data.
    Portfolio boxes are sized by the value held; watchlist boxes by market cap. */
 const hmMine = k => { try {
