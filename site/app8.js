@@ -267,7 +267,7 @@ function route() {
   if (p[0] === 'stock' && (!p[2] || p[2] === 'overview')) { try { stockBox(decodeURIComponent(p[1] || '').toUpperCase()); } catch (e) {} return; }
   if (p[0] !== 'insights') return; $$('#navlinks a').forEach(a => { if (a.dataset.r !== 'insights') a.classList.remove('on'); });
   try { if (p[1] === 'a' && p[2]) article(decodeURIComponent(p[2])); else if (p[1] === 'news') newsPage(); else if (p[1] === 'my') myFeed(); else if (p[1] === 'sponsored') spPage(); else if (p[1] === 's' && p[2]) spArticle(decodeURIComponent(p[2])); else if (p[1] === 'authors') authors(); else if (p[1] === 'write') write(); else latest(); } catch (e) { if (window.console) console.error(e); }
-  if (p[1] !== 'a') document.title = 'News & Analysis — Tickerwise'; window.scrollTo(0, 0);
+  if (p[1] !== 'a' && p[1] !== 's') document.title = 'News & Analysis — Tickerwise'; window.scrollTo(0, 0);
 }
 window.TWIN = { library, item, badge, AU, newsAll, nCard, cover };
 window.addEventListener('hashchange', route); route();
