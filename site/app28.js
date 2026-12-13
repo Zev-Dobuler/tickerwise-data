@@ -195,8 +195,13 @@ const css = `
 #s2 .s2-pills button.on{background:#0F172A;color:#fff;border-color:#0F172A}
 #s2 .s2-cols{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0 10px}
 #s2 .s2-cols span.l{font:700 12px 'Inter',sans-serif;color:#64748B}
-#s2 .s2-cols button[data-grp]{border:1px solid #CBD5E1;background:#fff;border-radius:8px;padding:4px 9px;font:600 12px 'Inter',sans-serif;cursor:pointer;color:#94A3B8;text-decoration:line-through}
-#s2 .s2-cols button[data-grp].on{color:#0F172A;text-decoration:none;border-color:#94A3B8;background:#F8FAFC}
+#s2 .s2-cols button[data-grp]{border:1px dashed #CBD5E1;background:#fff;border-radius:999px;padding:4px 11px 4px 9px;font:600 12px 'Inter',sans-serif;cursor:pointer;color:#64748B;display:inline-flex;align-items:center;gap:5px}
+#s2 .s2-cols button[data-grp]::before{content:'＋';font-weight:800;color:#94A3B8}
+#s2 .s2-cols button[data-grp]:hover{border-color:#2F6BFF;color:#2F6BFF}
+#s2 .s2-cols button[data-grp].on{color:#fff;border:1px solid #0B1B3F;background:#0B1B3F}
+#s2 .s2-cols button[data-grp].on::before{content:'✓';color:#4ADE80}
+#s2 .s2-cols button[data-grp].on:hover{background:#1E2F5C}
+#s2 .s2-cols button[data-cola]{border:0;background:none;padding:4px 4px;font:600 12px 'Inter',sans-serif;color:#2F6BFF;cursor:pointer}#s2 .s2-cols button[data-cola]:hover{text-decoration:underline}#s2 .s2-cols .s2-dot{color:#CBD5E1;font-size:12px}
 #s2 .s2-wrap{overflow:auto;max-height:min(62vh,560px);border:1px solid #E2E8F0;border-radius:14px;background:#fff}
 #s2 table{border-collapse:separate;border-spacing:0;font-size:13px;min-width:100%}
 #s2 th,#s2 td{padding:8px 10px;border-bottom:1px solid #F1F5F9;white-space:nowrap;text-align:right}
@@ -249,7 +254,7 @@ function view() {
       <button type="button" class="s2-btn${ST.open ? ' pri' : ''}" id="s2f" title="${ST.open ? 'Hide the extra filters' : 'Open more filters: valuation, growth, earnings, analysts, technicals and more'}"><span style="font-size:13px;margin-right:2px">⚙︎</span> ${ST.open ? 'Hide Filters' : 'More Filters'}${act ? ' (' + act + ')' : ''} ${ST.open ? '▴' : '▾'}</button>
       ${act ? clrAll() : ''}<span class="s2-cnt">Showing <b>${L.length}</b> of ${S.length}</span></div>
     ${ST.open ? panel() + `<div style="display:flex;justify-content:flex-end;align-items:center;gap:12px;margin:8px 2px 2px">${clrAll()}<span class="s2-cnt" style="margin-left:0">Showing <b>${L.length}</b> of ${S.length}</span></div>` : ''}
-    <div class="s2-cols"><span class="l">Columns:</span>${GROUPS.map(gn => `<button type="button" data-grp="${esc(gn)}" class="${ST.hide.includes(gn) ? '' : 'on'}">${esc(gn)}</button>`).join('')}
+    <div class="s2-cols"><span class="l">Show Columns:</span>${GROUPS.map(gn => `<button type="button" data-grp="${esc(gn)}" class="${ST.hide.includes(gn) ? '' : 'on'}" title="Click to ${ST.hide.includes(gn) ? 'show' : 'hide'} the ${esc(gn)} columns">${esc(gn)}</button>`).join('')}<button type="button" data-cola="all"${ST.hide.length ? '' : ' hidden'}>Show All</button>${ST.hide.length && ST.hide.length < GROUPS.length ? '<span class="s2-dot">·</span>' : ''}<button type="button" data-cola="none"${ST.hide.length >= GROUPS.length ? ' hidden' : ''}>Hide All</button>
       <span style="margin-left:auto;display:flex;gap:6px"><button type="button" class="s2-btn" style="height:30px;font-size:12px" data-paid="Saved screens" data-paid-sub="Save your filters and sorts as named screens, synced to your account on every device.">🔒 Save screen</button></span></div>
     <div class="s2-wrap"><table><thead><tr class="gr"><th></th>${grp.map(([n, k]) => `<th colspan="${k}">${esc(n)}</th>`).join('')}</tr><tr><th data-k="t">Stock ${arrow('t')}</th>${vis.map(c => `<th data-k="${c[0]}">${esc(c[1])}${arrow(c[0])}</th>`).join('')}</tr></thead>
     <tbody>${L.map(s => `<tr><td><a href="#/stock/${esc(s.t)}">${esc(s.t)}</a><small>${esc(s.n)}</small></td>${vis.map(c => `<td>${c[4](c[3](s), s)}</td>`).join('')}</tr>`).join('') || `<tr><td colspan="${vis.length + 1}" style="text-align:center;padding:30px" class="muted">No stocks pass every filter. Clear a filter to see more.</td></tr>`}</tbody></table></div>
@@ -274,6 +279,7 @@ function wire(box) {
     $$('input[type=checkbox]', d).forEach(cb => cb.onchange = () => { const k = d.dataset.k, i = +cb.dataset.i, a = ST.f[k] = ST.f[k] || []; if (cb.checked) { if (!a.includes(i)) a.push(i); } else ST.f[k] = a.filter(x => x !== i); draw(); }); });
   $$('[data-cons]', box).forEach(b => b.onclick = () => { const v = b.dataset.cons; ST.cons = ST.cons.includes(v) ? ST.cons.filter(x => x !== v) : ST.cons.concat(v); draw(); });
   $$('[data-acc]', box).forEach(b => b.onclick = () => { const v = b.dataset.acc; ST.acc = ST.acc.includes(v) ? ST.acc.filter(x => x !== v) : ST.acc.concat(v); draw(); });
+  $$('[data-cola]', box).forEach(b => b.onclick = () => { ST.hide = b.dataset.cola === 'all' ? [] : GROUPS.slice(); save(); draw(); });
   $$('[data-grp]', box).forEach(b => b.onclick = () => { const v = b.dataset.grp; ST.hide = ST.hide.includes(v) ? ST.hide.filter(x => x !== v) : ST.hide.concat(v); save(); draw(); });
   $$('thead tr:not(.gr) th[data-k]', box).forEach(th => th.onclick = e => { const k = th.dataset.k, d0 = LOWFIRST.includes(k) || k === 't' ? 1 : -1, i = ST.sort.findIndex(x => x[0] === k);
     if (e.shiftKey) { if (i >= 0) ST.sort[i][1] *= -1; else ST.sort.push([k, d0]); ST.sort = ST.sort.slice(-3); } else ST.sort = i === 0 && ST.sort.length === 1 ? [[k, -ST.sort[0][1]]] : [[k, d0]]; save(); draw(); });
