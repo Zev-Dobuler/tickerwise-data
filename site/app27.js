@@ -94,7 +94,7 @@ function put() {
   if (!$('#app section.hero')) return false;
   const hh = $('#app section.hero h1'), hl = $('#app section.hero p.lead');
   if (hh && !hh.dataset.tw) { hh.dataset.tw = 1; hh.innerHTML = 'Stop guessing.<br>Start <em>knowing</em>.'; }
-  if (hl && !hl.dataset.tw) { const n = Object.keys((window.TWX || {}).BY || {}).length; if (n) hl.dataset.tw = 1; /* honest count, not "every stock" (Zev, Dec 13, 2026) */
+  if (hl && !hl.dataset.twc) { const n = Object.keys((window.TWX || {}).BY || {}).length; if (n) hl.dataset.twc = 1; /* own flag: the base page already marks the lead data-tw */ /* honest count, not "every stock" (Zev, Dec 13, 2026) */
     hl.innerHTML = `<b style="color:#fff">Tickerwise</b> scores ${n ? n.toLocaleString('en-US') + ' ' : ''}leading US stocks and ETFs 1–10, the way the pros size up a stock. One score, five reasons, no noise.`; }
   if (!$('#tw-mn-css')) { const st = document.createElement('style'); st.id = 'tw-mn-css'; st.textContent = css; document.head.appendChild(st); }
   if (!$('#tw-mn') && (IX || TOPN)) { const sec = document.createElement('section'); sec.className = 'sec'; sec.id = 'tw-mn'; sec.style.paddingTop = '18px'; draw(sec); $('#app section.hero').after(sec); }
