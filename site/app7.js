@@ -184,7 +184,7 @@ async function discover() {
     ${sec('pp', 'Top Paper Traders', 'the best public portfolios in Paper Trading (virtual money)', pp)}
     <div class="mk-steps"><div><i>🔎</i><b>Discover</b><p>Lead Traders, superinvestors, members of Congress and the best paper traders, all in one place.</p></div><div><i>👀</i><b>See everything</b><p>Full holdings, cost per share, gains per share, every buy and sell, risk and win rate.</p></div><div><i>🔔</i><b>Get alerts</b><p>The moment someone you follow trades, you know: by email and on the site.</p></div><div><i>🧠</i><b>Decide yourself</b><p>Check each pick against Tickerwise scores. We never trade for you.</p></div></div>${preview}`;
   wire(); $('#so-q').oninput = e => { Q = e.target.value; clearTimeout(window.__soq); window.__soq = setTimeout(() => { const p = e.target.selectionStart; discover().then(() => { const i = $('#so-q'); if (i) { i.focus(); i.setSelectionRange(p, p); } }); }, 250); };
-  $$('[data-k]').forEach(b => b.onclick = e => { e.preventDefault(); K = b.dataset.k; discover(); }); $$('[data-s]').forEach(b => b.onclick = () => { LS = b.dataset.s; discover(); });
+  $$('#app [data-k]').forEach(b => b.onclick = e => { e.preventDefault(); K = b.dataset.k; discover(); }); $$('[data-s]').forEach(b => b.onclick = () => { LS = b.dataset.s; discover(); });
   $$('tr[data-go]').forEach(tr => tr.onclick = () => { location.hash = '#/social/t/' + tr.dataset.go; });
   if (/#so-top$/.test(location.hash)) { const e = $('#so-top'); if (e) e.scrollIntoView({ behavior: 'smooth' }); }
 }

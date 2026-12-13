@@ -125,7 +125,7 @@ function bind() {
   $$('.mw-tabs button').forEach(b => b.onclick = () => { TAB[b.dataset.id] = b.dataset.t; const w = D.W.find(x => x.id === b.dataset.id), el = $('#mw-' + w.id); const t = document.createElement('div'); t.innerHTML = card(w); el.replaceWith(t.firstElementChild); bind(); });
   $$('.mw-pro').forEach(d => d.ontoggle = () => { const id = d.closest('.mw-c').id.slice(3); OPEN[id + ':pro'] = d.open; });
   const go = id => { OPEN[id] = true; TAB[id] = TAB[id] || 'p'; render(); const el = $('#mw-' + id); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
-  $$('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go)); $$('.mw-dot').forEach(g => g.addEventListener('click', () => go(g.dataset.id)));
+  $$('#app [data-go]').forEach(b => b.onclick = () => go(b.dataset.go)); $$('.mw-dot').forEach(g => g.addEventListener('click', () => go(g.dataset.id)));
   $$('#mw-s button').forEach(b => b.onclick = () => { SORT = b.dataset.v; render(); });
   const all = v => { D.W.forEach(w => OPEN[w.id] = v); render(); }; $('#mw-all').onclick = () => all(true); $('#mw-none').onclick = () => all(false);
   $$('.mw-ml form').forEach(f => f.onsubmit = async e => { e.preventDefault(); const m = f.querySelector('.m'), em = f.e.value.trim();
