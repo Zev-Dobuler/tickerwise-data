@@ -63,10 +63,24 @@ function compute(per) {
   return R.sort((a, b) => b.score - a.score || (b.vr || 0) - (a.vr || 0));
 }
 let PER = 'today', DIR = 'all';
+/* Market cap and Tickerwise Score drop-downs (Zev, December 14th, 2026): tick any mix, default all. Sortable table columns. */
+const CAPB = [['mega', 'Mega Cap', '$200B+', 2e11, Infinity], ['large', 'Large Cap', '$10B–$200B', 1e10, 2e11], ['mid', 'Mid Cap', '$2B–$10B', 2e9, 1e10], ['small', 'Small Cap', '$300M–$2B', 3e8, 2e9], ['micro', 'Micro Cap', 'under $300M', 0, 3e8]];
+const WSB = [['s9', '9–10', 'top rated', 9, 10], ['s7', '7–8', 'strong', 7, 8], ['s5', '5–6', 'middle', 5, 6], ['s3', '3–4', 'weak', 3, 4], ['s1', '1–2', 'lowest rated', 1, 2]];
+const FL = { cap: CAPB.map(x => x[0]), ws: WSB.map(x => x[0]) }; let OPEN = '', SORT = { k: 'rank', d: 1 };
+const capOf = r => { const c = window.TWX && TWX.cap ? TWX.cap(r.t) : null; return c && c > 0 ? c : null; };
+const capK = r => { const c = capOf(r); if (!c) return null; const b = CAPB.find(x => c >= x[3] && c < x[4]); return b ? b[0] : null; };
+const wsK = r => { const w = r.s && r.s.ws; if (w == null || !isFinite(w)) return null; const b = WSB.find(x => Math.round(w) >= x[3] && Math.round(w) <= x[4]); return b ? b[0] : null; };
+const capFmt = c => !c ? '—' : c >= 1e12 ? '$' + (c / 1e12).toFixed(2) + 'T' : c >= 1e9 ? '$' + (c / 1e9).toLocaleString('en-US', { maximumFractionDigits: 1 }) + 'B' : '$' + Math.round(c / 1e6).toLocaleString('en-US') + 'M';
+const ddHtml = (id, lab, B, cnt) => { const sel = FL[id], all = sel.length === B.length, txt = all ? 'All' : !sel.length ? 'None' : sel.length <= 2 ? sel.map(k => B.find(x => x[0] === k)[1].replace(' Cap', '')).join(' + ') : sel.length + ' Picked';
+  return `<div class="tr-dd${OPEN === id ? ' open' : ''}" data-dd="${id}"><button type="button" class="tr-ddb${all ? '' : ' on'}">${lab}: <b>${txt}</b> <span>▾</span></button>${OPEN === id ? `<div class="tr-ddp"><label class="tr-ddr tr-dda"><input type="checkbox" data-all="${id}" ${all ? 'checked' : ''}><span>All</span></label>${B.map(x => `<label class="tr-ddr"><input type="checkbox" data-ck="${id}:${x[0]}" ${sel.includes(x[0]) ? 'checked' : ''}><span>${x[1]} <small>${x[2]}</small></span><em>${cnt[x[0]] || 0}</em></label>`).join('')}</div>` : ''}</div>`; };
 try { PER = localStorage.getItem('tw-tr-per') || 'today'; DIR = localStorage.getItem('tw-tr-dir') || 'all'; } catch (e) {}
 const css = `.tr-hero{background:radial-gradient(900px 300px at 90% -20%,rgba(255,122,24,.25),transparent 60%),linear-gradient(135deg,#0B1B3F,#1B2D63);color:#fff;padding:46px 0 52px}.tr-hero h1{margin:8px 0 10px;font:800 clamp(30px,4.6vw,46px)/1.08 'Space Grotesk',Inter,sans-serif;color:#fff;letter-spacing:-.02em}
 .tr-hero p{margin:0;max-width:700px;color:#C9D6F2;font-size:17px;line-height:1.6}.tr-tag{display:inline-flex;gap:8px;align-items:center;padding:5px 12px;border-radius:999px;background:rgba(255,122,24,.16);border:1px solid rgba(255,160,90,.45);color:#FFC08A;font:800 12px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase}
 .tr-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:-24px 0 18px;position:relative;z-index:2;background:#fff;border:1px solid #E6EBF3;border-radius:16px;padding:12px 14px;box-shadow:0 14px 32px -18px rgba(11,27,63,.35)}
+.tr-dd{position:relative;display:inline-block}.tr-ddb{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 13px;border:1.5px solid #E2E8F0;border-radius:12px;background:#fff;font:600 13.5px Inter,sans-serif;color:#334155;cursor:pointer;white-space:nowrap}.tr-ddb b{font-weight:800}.tr-ddb span{font-size:11px;color:#64748B}.tr-ddb:hover{border-color:#94A3B8}.tr-ddb.on{border-color:#6D4AFF;background:#F5F3FF;color:#4C1D95}
+.tr-ddp{position:absolute;z-index:60;top:calc(100% + 6px);left:0;min-width:240px;background:#fff;border:1.5px solid #E2E8F0;border-radius:14px;box-shadow:0 12px 30px rgba(15,23,42,.14);padding:6px}.tr-ddr{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:9px;cursor:pointer;font:600 14px Inter,sans-serif;color:#0F172A}.tr-ddr:hover{background:#F1F5F9}.tr-ddr input{width:17px;height:17px;accent-color:#6D4AFF;margin:0;cursor:pointer}.tr-ddr small{display:block;font-weight:500;font-size:12px;color:#64748B}.tr-ddr em{margin-left:auto;font-style:normal;font-size:12px;font-weight:700;color:#64748B;background:#F1F5F9;border-radius:999px;padding:2px 8px}.tr-dda{border-bottom:1px solid #EEF2F7;border-radius:9px 9px 0 0;margin-bottom:2px}
+.tr-t th[data-sk]{cursor:pointer;user-select:none;white-space:nowrap}.tr-t th[data-sk]:hover{color:#2F6BFF}.tr-t th .ar{font-size:10px;margin-left:3px;color:#2F6BFF}.tr-wsb{display:inline-grid;place-items:center;min-width:28px;height:24px;border-radius:7px;font:800 12.5px Inter,sans-serif;color:#fff}
+@media(max-width:620px){.tr-ddp{left:auto;right:0;min-width:220px}}
 .tr-seg{display:inline-flex;background:#F1F5F9;border-radius:12px;padding:3px;gap:2px}.tr-seg button{border:0;background:none;padding:8px 14px;border-radius:9px;font:700 13.5px Inter,sans-serif;color:#475569;cursor:pointer}.tr-seg button.on{background:#fff;color:#0B1B3F;box-shadow:0 1px 4px rgba(11,27,63,.12)}
 .tr-asof{font:600 13px Inter,sans-serif;color:#64748B}
 .tr-top{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:18px}.tr-tc{position:relative;display:block;background:#fff;border:1px solid #E6EBF3;border-radius:18px;padding:16px;text-decoration:none;color:inherit;box-shadow:0 6px 18px -12px rgba(11,27,63,.25);min-width:0;transition:transform .15s,box-shadow .15s}.tr-tc:hover{transform:translateY(-2px);box-shadow:0 14px 28px -14px rgba(11,27,63,.35)}
@@ -88,24 +102,34 @@ function draw() {
   const box = $('#tr-box'); if (!box) return;
   let R = compute(PER); const all = Object.keys(BY).length || R.length; /* same count as the rest of the site (Zev, Dec 13, 2026) */
   if (DIR === 'up') R = R.filter(r => r.ret > 0); else if (DIR === 'down') R = R.filter(r => r.ret < 0);
-  R = R.filter(r => r.score > 0).slice(0, 30);
+  R = R.filter(r => r.score > 0); R.forEach((r, i) => r.rk0 = i);
+  const cc = {}, wc = {}; R.forEach(r => { const a = capK(r), b = wsK(r); if (a) cc[a] = (cc[a] || 0) + 1; if (b) wc[b] = (wc[b] || 0) + 1; });
+  const ddb = $('#tr-dds'); if (ddb) ddb.innerHTML = ddHtml('cap', 'Market Cap', CAPB, cc) + ddHtml('ws', 'Tickerwise Score', WSB, wc);
+  if (FL.cap.length < CAPB.length) R = R.filter(r => FL.cap.includes(capK(r)));
+  if (FL.ws.length < WSB.length) R = R.filter(r => FL.ws.includes(wsK(r)));
+  R = R.slice(0, 30); R.forEach((r, i) => r.rk = i + 1);
   const lab = PER === 'week' ? 'this week' : 'today', moveLab = PER === 'week' ? 'Past 5 Sessions' : 'Today';
-  if (!R.length) { box.innerHTML = '<div class="card tr-empty">No stocks stand out in this view right now.</div>'; return; }
+  if (!R.length) { box.innerHTML = `<div class="card tr-empty">${FL.cap.length < CAPB.length || FL.ws.length < WSB.length ? 'No trending stocks match those filters. <a href="javascript:void 0" id="tr-clr">Clear the filters</a>' : 'No stocks stand out in this view right now.'}</div>`; const c = $('#tr-clr'); if (c) c.onclick = () => { FL.cap = CAPB.map(x => x[0]); FL.ws = WSB.map(x => x[0]); draw(); }; return; }
+  const SV = { rank: r => r.rk, stock: r => r.t, score: r => r.score, ws: r => r.s && r.s.ws, cap: r => capOf(r), ret: r => r.ret, vr: r => r.vr, z: r => r.z, act: r => r.an + r.ins + r.nm };
+  const T = R.slice().sort((a, b) => { const x = SV[SORT.k](a), y = SV[SORT.k](b); if (x == null && y == null) return a.rk - b.rk; if (x == null) return 1; if (y == null) return -1; return (typeof x === 'string' ? x.localeCompare(y) : x - y) * SORT.d || a.rk - b.rk; });
+  const wsCol = w => w == null ? '#94A3B8' : w >= 8 ? '#059669' : w >= 6 ? '#65A30D' : w >= 4 ? '#D97706' : '#DC2626';
+  const th = (k, lab, cls) => `<th data-sk="${k}" aria-sort="${SORT.k === k ? (SORT.d > 0 ? 'ascending' : 'descending') : 'none'}"${cls ? ` class="${cls}"` : ''}>${lab}${SORT.k === k ? `<span class="ar">${SORT.d > 0 ? '▲' : '▼'}</span>` : ''}</th>`;
   const top = R.slice(0, 3).map((r, i) => `<a class="tr-tc" href="#/stock/${encodeURIComponent(r.t)}"><span class="tr-rank">#${i + 1}</span><div class="tr-st">${logo(r.t)}<div><b>${esc(r.t)}</b><small>${esc(r.s.n || '')}</small></div></div>
       <div class="tr-sc"><span class="rg"><i style="width:${r.score}%"></i></span><b>${r.score}/100</b></div>
       <div class="tr-px"><span>$${r.p.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</span><span class="${r.ret >= 0 ? 'up' : 'dn'}">${pct(r.ret)} ${lab}</span></div>
       <div class="tr-why">${r.why.slice(0, 4).map(w => `<span class="${w[0]}">${esc(w[1])}</span>`).join('')}</div></a>`).join('');
-  const rows = R.map((r, i) => `<tr><td><b>${i + 1}</b></td><td><a href="#/stock/${encodeURIComponent(r.t)}">${logo(r.t)}<div><b>${esc(r.t)}</b><small>${esc(r.s.n || '')}</small></div></a></td>
-      <td><div class="sb"><i style="width:${Math.max(4, r.score * .6)}px"></i><b>${r.score}</b></div></td><td class="${r.ret >= 0 ? 'up' : 'dn'}">${pct(r.ret)}</td>
+  const rows = T.map(r => `<tr><td><b>${r.rk}</b></td><td><a href="#/stock/${encodeURIComponent(r.t)}">${logo(r.t)}<div><b>${esc(r.t)}</b><small>${esc(r.s.n || '')}</small></div></a></td>
+      <td><div class="sb"><i style="width:${Math.max(4, r.score * .6)}px"></i><b>${r.score}</b></div></td><td><span class="tr-wsb" style="background:${wsCol(r.s && r.s.ws)}">${r.s && r.s.ws != null ? r.s.ws : '—'}</span></td><td class="hide-m">${capFmt(capOf(r))}</td><td class="${r.ret >= 0 ? 'up' : 'dn'}">${pct(r.ret)}</td>
       <td class="hide-m">${r.vr ? r.vr.toFixed(1) + '×' : '—'}</td><td class="hide-m">${r.z ? r.z.toFixed(1) + '×' : '—'}</td><td class="hide-m">${r.an + r.ins + r.nm || '—'}</td>
       <td class="tr-wc"><div class="tr-why">${r.why.slice(0, 3).map(w => `<span class="${w[0]}">${esc(w[1])}</span>`).join('') || '<span>Steady</span>'}</div></td></tr>`).join('');
   box.innerHTML = `<div class="tr-top">${top}</div>
     <div class="card" style="padding:0;overflow:hidden"><div class="card-h" style="padding:16px 18px 0"><h3>Top ${R.length} Trending ${PER === 'week' ? 'This Week' : 'Today'}</h3><span>out of ${all.toLocaleString('en-US')} stocks we track</span></div>
-    <div class="tr-tw" style="border:0;border-radius:0;margin-top:10px"><table class="tr-t"><thead><tr><th>#</th><th>Stock</th><th>Trending Score</th><th>Move ${moveLab}</th><th class="hide-m">Volume Vs Normal</th><th class="hide-m">Move Vs Normal</th><th class="hide-m">Analyst, Insider &amp; News Items</th><th>Why It’s Trending</th></tr></thead><tbody>${rows}</tbody></table></div></div>`; }
+    <div class="tr-tw" style="border:0;border-radius:0;margin-top:10px"><table class="tr-t"><thead><tr>${th('rank', '#')}${th('stock', 'Stock')}${th('score', 'Trending Score')}${th('ws', 'Tickerwise Score')}${th('cap', 'Market Cap', 'hide-m')}${th('ret', 'Move ' + moveLab)}${th('vr', 'Volume Vs Normal', 'hide-m')}${th('z', 'Move Vs Normal', 'hide-m')}${th('act', 'Analyst, Insider &amp; News Items', 'hide-m')}<th>Why It’s Trending</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
+  $$('.tr-t th[data-sk]', box).forEach(h => h.onclick = () => { const k = h.dataset.sk; if (SORT.k === k) SORT.d = -SORT.d; else SORT = { k, d: k === 'rank' || k === 'stock' ? 1 : -1 }; const y = scrollY; draw(); scrollTo(0, y); }); }
 function render() {
   document.title = 'Trending Stocks — Tickerwise';
   app.innerHTML = `<section class="tr-hero"><div class="wrap"><span class="tr-tag">🔥 Trending Stocks</span><h1>What’s Getting Attention Right Now</h1><p>The stocks drawing unusual attention: trading far more shares than usual, moving more than they normally do, and showing up in analyst notes, insider filings and the news. Ranked by our Trending Score, 0 to 100.</p></div></section>
-    <section><div class="wrap"><div class="tr-bar"><div style="display:flex;gap:10px;flex-wrap:wrap"><div class="tr-seg" id="tr-per"><button data-v="today">Today</button><button data-v="week">This Week</button></div><div class="tr-seg" id="tr-dir"><button data-v="all">All</button><button data-v="up">▲ Trending Up</button><button data-v="down">▼ Trending Down</button></div></div><span class="tr-asof">Data as of ${esc(dLong(ASOF))}</span></div>
+    <section><div class="wrap"><div class="tr-bar"><div style="display:flex;gap:10px;flex-wrap:wrap"><div class="tr-seg" id="tr-per"><button data-v="today">Today</button><button data-v="week">This Week</button></div><div class="tr-seg" id="tr-dir"><button data-v="all">All</button><button data-v="up">▲ Trending Up</button><button data-v="down">▼ Trending Down</button></div><div id="tr-dds" style="display:flex;gap:10px;flex-wrap:wrap"></div></div><span class="tr-asof">Data as of ${esc(dLong(ASOF))}</span></div>
     <div id="tr-box"><div class="card tr-empty">Loading…</div></div>
     <div class="card" style="margin:18px 0 40px"><div class="card-h"><h3>How We Decide What’s Trending</h3><span>updated every trading day</span></div>
       <p style="margin:0 0 12px;color:#475569;line-height:1.6;font-size:14.5px">“Trending” means a stock is getting <b>unusual attention</b> compared with its own normal. Each stock is measured against itself, so a quiet stock that suddenly wakes up can outrank a giant that’s always busy.</p>
@@ -115,6 +139,10 @@ function render() {
   $$('#tr-per button').forEach(b => b.onclick = () => { PER = b.dataset.v; try { localStorage.setItem('tw-tr-per', PER); } catch (e) {} sync(); render(); });
   $$('#tr-dir button').forEach(b => b.onclick = () => { DIR = b.dataset.v; try { localStorage.setItem('tw-tr-dir', DIR); } catch (e) {} sync(); draw(); });
   sync(); tsReady.then(() => { if (on()) draw(); }); }
+document.addEventListener('click', e => { const dd = e.target.closest && e.target.closest('.tr-dd'); if (!dd) { if (OPEN) { OPEN = ''; draw(); } return; }
+  if (e.target.closest('.tr-ddb')) { OPEN = OPEN === dd.dataset.dd ? '' : dd.dataset.dd; draw(); } });
+document.addEventListener('change', e => { const x = e.target; if (!x.closest || !x.closest('.tr-dd')) return; const id = x.dataset.all || (x.dataset.ck || '').split(':')[0], B = id === 'cap' ? CAPB : WSB;
+  if (x.dataset.all) FL[id] = FL[id].length === B.length ? [] : B.map(b => b[0]); else { const k = x.dataset.ck.split(':')[1]; FL[id] = FL[id].includes(k) ? FL[id].filter(v => v !== k) : B.map(b => b[0]).filter(v => v === k || FL[id].includes(v)); } draw(); });
 const on = () => ROUTES.includes(location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0]);
 window.addEventListener('hashchange', () => { if (on()) { render(); window.scrollTo(0, 0); } });
 if (on()) render();
