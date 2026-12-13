@@ -4,7 +4,7 @@
 (function () {
 if (window.TWP55) return; window.TWP55 = 1;
 const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
-const PLAN = [['Learn', ['#/method', '#/glossary', '#/watchlist', '#/mobile-app', 'acct']], ['Company', ['#/feedback', '#/about', '#/contact', '#/careers']], ['Work With Us', ['#/advertise', '#/affiliates']], ['Legal', ['#/disclaimer', '#/terms', '#/privacy']]];
+const PLAN = [['Learn', ['#/method', '#/glossary', '#/watchlist', '#/mobile-app', 'acct']], ['Company', ['#/about', '#/contact', '#/careers', '#/feedback']], ['Work With Us', ['#/advertise', '#/affiliates']], ['Legal', ['#/disclaimer', '#/terms', '#/privacy']]];
 const st = document.createElement('style'); st.textContent = `@media(min-width:901px){footer.foot .foot-in.tw-f5{grid-template-columns:minmax(0,1.5fr) repeat(5,minmax(0,1fr))!important;column-gap:22px}}footer.foot .foot-in.tw-f5>div{min-width:0}.zs-irh{display:flex!important;align-items:center!important;justify-content:space-between;gap:12px}.zs-irh>b{min-width:0}.zs-irh .badge{flex:none;display:inline-flex!important;align-items:center;justify-content:center;white-space:nowrap;line-height:1.2;padding:6px 12px;text-align:center}footer.foot a.tw-fb-gold{white-space:nowrap;max-width:none!important;box-sizing:border-box}@media(max-width:600px){footer.foot a.tw-fb-gold{font-size:13.5px!important;padding:5px 10px!important;margin-left:-6px!important;gap:4px!important}}`; document.head.appendChild(st);
 const key = a => /create account/i.test(a.textContent) ? 'acct' : a.getAttribute('href');
 function run() {
