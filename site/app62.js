@@ -19,6 +19,11 @@
 /* Themes period row, Plans cards */
 #app .th-row{grid-template-columns:minmax(0,1fr)!important}
 #app .pl-g{grid-template-columns:minmax(0,1fr)!important}#app .pl{min-width:0;max-width:100%;box-sizing:border-box}
+/* stock header number boxes, Best Days grid, long buttons, Compare table */
+#app .kpis{grid-template-columns:repeat(2,minmax(0,1fr))!important}#app .kpi{min-width:0;overflow-wrap:break-word}
+#app .t37-fr{grid-template-columns:repeat(2,minmax(0,1fr))!important}#app .t37-fr>*{min-width:0}
+#app .btn{max-width:100%;white-space:normal;text-align:center;box-sizing:border-box}
+#app .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}#app .fchip{white-space:normal}
 /* wide tables keep their columns and swipe inside their card */
 #app .sg-b{overflow-x:auto;-webkit-overflow-scrolling:touch}
 }`;
