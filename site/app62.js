@@ -24,6 +24,7 @@
 #app .t37-fr{grid-template-columns:repeat(2,minmax(0,1fr))!important}#app .t37-fr>*{min-width:0}
 #app .btn{max-width:100%;white-space:normal;text-align:center;box-sizing:border-box}
 #app .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}#app .fchip{white-space:normal}
+#app #tz-poll>b{flex:1 1 100%!important;min-width:0}
 /* wide tables keep their columns and swipe inside their card */
 #app .sg-b{overflow-x:auto;-webkit-overflow-scrolling:touch}
 }`;
