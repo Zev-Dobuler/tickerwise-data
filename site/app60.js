@@ -21,7 +21,7 @@
   /* filters (same buckets as app59) */
   const CAPB = [['mega', 'Mega Cap', '$200B+', 2e11, Infinity], ['large', 'Large Cap', '$10B–$200B', 1e10, 2e11], ['mid', 'Mid Cap', '$2B–$10B', 2e9, 1e10], ['small', 'Small Cap', '$300M–$2B', 3e8, 2e9], ['micro', 'Micro Cap', 'under $300M', 0, 3e8]];
   const WSB = [['s9', '9–10', 'top rated', 9, 10], ['s7', '7–8', 'strong', 7, 8], ['s5', '5–6', 'middle', 5, 6], ['s3', '3–4', 'weak', 3, 4], ['s1', '1–2', 'lowest rated', 1, 2]];
-  const ST = { cap: CAPB.map(x => x[0]), ws: WSB.map(x => x[0]), n: 20, side: 'b', open: '', sort: { ins: { k: 'usd', dir: 'desc' }, inst: { k: 'h', dir: 'desc' }, sh: { k: 'p', dir: 'desc' }, run: { k: 'm', dir: 'asc' }, rs: { k: 'q', dir: 'desc' } } };
+  const ST = { cap: CAPB.map(x => x[0]), ws: WSB.map(x => x[0]), n: 20, side: 'b', open: '', sort: { ins: { k: 'net', dir: 'desc' }, inst: { k: 'h', dir: 'desc' }, sh: { k: 'p', dir: 'desc' }, run: { k: 'm', dir: 'asc' }, rs: { k: 'q', dir: 'desc' } } };
   const capK = s => { const c = capOf(s.t); if (!c) return null; const b = CAPB.find(x => c >= x[3] && c < x[4]); return b ? b[0] : null; };
   const wsK = s => { const w = s.ws; if (!nz(w)) return null; const r = Math.round(w), b = WSB.find(x => r >= x[3] && r <= x[4]); return b ? b[0] : null; };
   const pass = s => (ST.cap.length === CAPB.length || ST.cap.includes(capK(s))) && (ST.ws.length === WSB.length || ST.ws.includes(wsK(s)));
@@ -69,18 +69,27 @@
       const agg = R => { if (!R) return null; R = R.filter(r => (r[4] || '') >= c); if (!R.length) return null; const last = R.slice().sort((a, b) => (b[4] || '').localeCompare(a[4] || ''))[0];
         return { usd: R.reduce((x, r) => x + (+r[3] || 0), 0), n: R.length, ppl: new Set(R.map(r => String(r[0] || '').toLowerCase())).size, last: last[4], lastPx: last[5] }; };
       return { s, b: agg(I[7] || []), sl: I[8] ? agg(I[8]) : (I[2] ? { usd: +I[4] || 0, n: I[2], ppl: null, last: null } : null) }; }).filter(Boolean); }
-  const INS_COLS = side => [['usd', side === 'b' ? 'Bought' : 'Sold', '', r => `<span class="${side === 'b' ? 'iv-up' : 'iv-dn'}">${money(r[side].usd)}</span>`, r => r[side].usd], ['ppl', 'Insiders', '', r => r[side].ppl == null ? '—' : r[side].ppl, r => r[side].ppl],
-    ['n', side === 'b' ? 'Purchases' : 'Sales', '', r => r[side].n, r => r[side].n], ['last', 'Latest Trade', 'hm', r => r[side].last ? esc(dfmt(r[side].last)) : '—', r => r[side].last], ['px', 'Latest Price', 'hm', r => nz(r[side].lastPx) ? '$' + (+r[side].lastPx).toFixed(2) : '—', r => r[side].lastPx]];
+  /* Buying and Selling side by side (Zev, Dec 14, 2026): one row per stock; Net = dollars bought minus dollars sold (last 12 months).
+     Only trades the Form 4 feed marks as a buy or a sell count; option exercises, tax withholding, gifts and grants are left out (kit/bx.py side "O"). */
+  const v0 = (r, sd, k) => r[sd] ? r[sd][k] : null;
+  const INS_COLS = () => [['net', 'Net', '', r => { const v = r.net; return !nz(v) ? '—' : `<span class="${v > 0 ? 'iv-up' : v < 0 ? 'iv-dn' : ''}">${v > 0 ? '+' : ''}${money(v)}</span>`; }, r => r.net],
+    ['bu', 'Bought', '', r => r.b ? `<span class="iv-up">${money(r.b.usd)}</span>` : '—', r => v0(r, 'b', 'usd')], ['su', 'Sold', '', r => r.sl ? `<span class="iv-dn">${money(r.sl.usd)}</span>` : '—', r => v0(r, 'sl', 'usd')],
+    ['bp', 'Buyers', 'hm', r => v0(r, 'b', 'ppl') ?? '—', r => v0(r, 'b', 'ppl')], ['sp', 'Sellers', 'hm', r => v0(r, 'sl', 'ppl') ?? '—', r => v0(r, 'sl', 'ppl')],
+    ['bn', 'Purchases', 'hm', r => v0(r, 'b', 'n') ?? '—', r => v0(r, 'b', 'n')], ['sn', 'Sales', 'hm', r => v0(r, 'sl', 'n') ?? '—', r => v0(r, 'sl', 'n')],
+    ['last', 'Latest Trade', 'hm', r => r.last ? esc(dfmt(r.last)) : '—', r => r.last], ['px', 'Latest Price', 'hm', r => nz(r.lastPx) ? '$' + (+r.lastPx).toFixed(2) : '—', r => r.lastPx]];
 
   /* ---------- pages ---------- */
   const PG = {
-    'insider-trading': { t: 'Insider Trading', sub: 'Executives and directors buying and selling their own company’s stock over the last 12 months, from SEC Form 4 filings. Insiders sell for many reasons, but they buy for one.',
-      body: () => { const D = insiders(), side = ST.side, so = ST.sort.ins, by = ['usd', 'ppl', 'n'].includes(so.k) ? so.k : '';
-        const rows = D.filter(x => x[side] && x[side].n > 0), cols = INS_COLS(side).filter(c => c[0] !== 'px' || rows.some(r => nz(r[side].lastPx)));
+    'insider-trading': { t: 'Insider Trading', sub: 'Executives and directors buying and selling their own company’s stock over the last 12 months, from SEC Form 4 filings, side by side. Insiders sell for many reasons, but they buy for one.',
+      body: () => { const so = ST.sort.ins;
+        const rows = insiders().filter(x => (x.b && x.b.n > 0) || (x.sl && x.sl.n > 0)).map(x => { const L = [x.b, x.sl].filter(Boolean).sort((a, b) => String(b.last || '').localeCompare(String(a.last || '')))[0] || {};
+          return Object.assign(x, { net: (x.b ? x.b.usd : 0) - (x.sl ? x.sl.usd : 0), last: L.last || null, lastPx: L.lastPx }); });
+        const cols = INS_COLS().filter(c => c[0] !== 'px' || rows.some(r => nz(r.lastPx)));
         const inst = stocks().filter(pass).map(s => ({ s, h: (X()[s.t] || {}).h })).filter(r => r.h && nz(r.h[0]));
-        const shown = Math.min(rows.length, ST.n), lab = { usd: 'dollars', ppl: 'number of insiders', n: 'number of trades', ws: 'Tickerwise Score', cap: 'market cap', stk: 'ticker', last: 'latest trade', px: 'latest price' }[so.k] || 'dollars';
-        return bar() + card(side === 'b' ? 'Insider Buying' : 'Insider Selling', `${shown} of ${rows.length} stock${rows.length === 1 ? '' : 's'} · last 12 months · sorted by ${lab}`,
-            `<div class="iv-tabs">${seg('side', [['b', '🟢 Buying'], ['sl', '🔴 Selling']])}<div class="iv-seg" role="group">${[['usd', 'Most Dollars'], ['ppl', 'Most Insiders'], ['n', side === 'b' ? 'Most Purchases' : 'Most Sales']].map(o => `<button type="button" data-ivby="${o[0]}" class="${by === o[0] ? 'on' : ''}" aria-pressed="${by === o[0]}">${o[1]}</button>`).join('')}</div>${dirBtn('ins')}</div>${table('ins', cols, rows, 'insiders')}<p class="iv-note">Click any column header to sort by it; click again to flip. Click a row for every trade on the stock’s Insiders tab. Source: SEC Form 4 filings.</p>`)
+        const QS = [['net', 'desc', 'Net Buying'], ['bu', 'desc', 'Most Bought'], ['su', 'desc', 'Most Sold'], ['net', 'asc', 'Net Selling']];
+        const lab = { net: 'net buying', bu: 'dollars bought', su: 'dollars sold', bp: 'buyers', sp: 'sellers', bn: 'purchases', sn: 'sales', ws: 'Tickerwise Score', cap: 'market cap', stk: 'ticker', last: 'latest trade', px: 'latest price' }[so.k] || 'net';
+        return bar() + card('Insider Buying And Selling', `${Math.min(rows.length, ST.n)} of ${rows.length} stocks with insider trades · last 12 months · sorted by ${lab}${so.k === 'net' && so.dir === 'asc' ? ' (most net selling first)' : ''}`,
+            `<div class="iv-tabs"><div class="iv-seg" role="group">${QS.map(q => { const on = so.k === q[0] && so.dir === q[1]; return `<button type="button" data-ivq="${q[0]}:${q[1]}" class="${on ? 'on' : ''}" aria-pressed="${on}">${q[2]}</button>`; }).join('')}</div>${dirBtn('ins')}</div>${table('ins', cols, rows, 'insiders')}<p class="iv-note">Net = dollars bought minus dollars sold. Most stocks show net selling because insiders often sell on a schedule set months ahead or to pay taxes on stock pay; net buying is the rarer, stronger signal. Only open-market buys and sells count (no option exercises, tax withholding, gifts or grants). Click any column header to sort; click again to flip. Click a row for every trade. Source: SEC Form 4 filings.</p>`)
           + card('Most Institutional', 'share of the company held by funds and institutions', `<div class="iv-tabs">${dirBtn('inst')}</div>` + table('inst', [['h', 'Held By Institutions', '', r => r.h[0] > 100 ? '100%+' : pc(r.h[0], 0), r => r.h[0]]], inst, 'institutions') + '<p class="iv-note">Above 100% can happen when shares are lent out and counted twice; see the stock page.</p>'); } },
     'short-interest': { t: 'Short Interest', sub: 'The stocks investors are betting against the most: short interest as a share of the shares that trade (the float), how many days of normal volume it would take to buy them back, and the change since the last report.',
       body: () => { const S = stocks().filter(pass);
@@ -101,7 +110,7 @@
   const rer = id => { if (id === 'rs') { const y = scrollY, c = document.getElementById('iv-rs'); if (c) c.remove(); rsCard(); scrollTo(0, y); } else paint(key(), true); };
   app.addEventListener('keydown', e => { const th = e.target.closest && e.target.closest('[data-ivsort]'); if (th && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); const [id, k] = th.dataset.ivsort.split(':'); sortClick(id, k); } });
   app.addEventListener('click', e => { const th = e.target.closest('[data-ivsort]'); if (th) { const [id, k] = th.dataset.ivsort.split(':'); sortClick(id, k); return; }
-    const by = e.target.closest('[data-ivby]'); if (by) { ST.sort.ins = { k: by.dataset.ivby, dir: 'desc' }; ST.open = ''; paint(key(), true); return; }
+    const qq = e.target.closest('[data-ivq]'); if (qq) { const [k, d] = qq.dataset.ivq.split(':'); ST.sort.ins = { k, dir: d }; ST.open = ''; paint(key(), true); return; }
     const dr = e.target.closest('[data-ivdir]'); if (dr) { const so = ST.sort[dr.dataset.ivdir]; so.dir = so.dir === 'asc' ? 'desc' : 'asc'; ST.open = ''; rer(dr.dataset.ivdir); return; }
     const b = e.target.closest('[data-iv]'); if (b) { const [k, v] = b.dataset.iv.split(':'); ST[k] = k === 'n' ? +v : v; ST.open = ''; paint(key(), true); return; }
     const d = e.target.closest('.iv-dd'); if (d && e.target.closest('.iv-ddb')) { ST.open = ST.open === d.dataset.ivdd ? '' : d.dataset.ivdd; paint(key(), true); return; }
