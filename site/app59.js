@@ -84,6 +84,14 @@ function eqCols() {
 /* Stock page Valuation Multiples (Zev, December 14th, 2026): the 4 boxes in one row on desktop, 2 by 2 on tablet and phone; shorter 2-year label. */
 (() => { const s = document.createElement('style'); s.textContent = '.stat-grid.vm4{grid-template-columns:repeat(4,minmax(0,1fr))!important}.stat-grid.vm4 .stat{min-width:0}@media(max-width:900px){.stat-grid.vm4{grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:520px){.stat-grid.vm4 .stat b{font-size:20px}.stat-grid.vm4 .stat small{font-size:12px}}'; document.head.appendChild(s); })();
 function vm4() { $$('#app .card').forEach(c => { if (cardTitle(c) !== 'Valuation Multiples') return; const g = $('.stat-grid', c); if (!g || g.classList.contains('vm4')) return; g.classList.add('vm4'); $$('small', g).forEach(x => { if (/13 to 24 months out/.test(x.textContent)) x.textContent = x.textContent.replace('13 to 24 months out', '2 years out'); }); }); }
+/* Stock pages (Zev, December 14th, 2026): "Get Alerts" moves from a full-width banner in the tab body into the empty space in the header, under Watchlist / Compare. Saves a row on every tab. */
+(() => { const s = document.createElement('style'); s.textContent = '#app .sp-body .card.sp-alert{display:none!important}.tw-halert{display:flex;align-items:center;gap:14px;margin-top:16px;max-width:560px;padding:12px 14px 12px 16px;border-radius:14px;background:linear-gradient(120deg,#0B1B3F,#1E3A8A);color:#fff;box-shadow:0 8px 20px -14px rgba(11,27,63,.7)}.tw-halert i{font-style:normal;font-size:20px;flex:none}.tw-halert div{min-width:0;flex:1}.tw-halert b{display:block;font:700 15px \'Space Grotesk\',Inter,sans-serif}.tw-halert small{display:block;color:#C7D2FE;font-size:12.5px;line-height:1.35}.tw-halert button{flex:none;border:0;border-radius:10px;padding:9px 14px;font:700 13.5px Inter,sans-serif;color:#fff;background:linear-gradient(90deg,#00B86B,#0EA5E9);cursor:pointer;white-space:nowrap}.tw-halert button:hover{filter:brightness(1.08)}@media(max-width:520px){.tw-halert{gap:10px;padding:10px 12px}.tw-halert i{display:none}.tw-halert b{font-size:14px}.tw-halert small{font-size:12px}.tw-halert button{padding:8px 11px;font-size:12.5px}}'; document.head.appendChild(s); })();
+function hAlert() {
+  const m = location.hash.match(/^#\/stock\/([^/?#]+)/); if (!m) return; const hd = $('#app .sp-head-in'); if (!hd || $('.tw-halert', hd)) return; const left = hd.children[0]; if (!left) return;
+  const t = decodeURIComponent(m[1]).toUpperCase(), acts = [...left.children].find(c => c.querySelector && /Watchlist|Compare/.test(c.textContent) && !c.classList.contains('sp-id')); const box = document.createElement('div'); box.className = 'tw-halert';
+  box.innerHTML = `<i>🔔</i><div><b>Get Alerts For ${esc(t)}</b><small>Score changes, earnings dates and trend breaks, straight to your inbox.</small></div><button type="button" data-login="up">Sign Up Free</button>`;
+  if (acts) acts.after(box); else left.appendChild(box);
+}
 /* ---------- 2. Calendar-Year Returns: Average row ---------- */
 function cyAvg() {
   if (!/^#\/markets\/since2000/.test(location.hash)) return; const card = $$('#app .card').find(c => /^Calendar-Year Returns/.test(cardTitle(c))); if (!card) return;
@@ -93,7 +101,7 @@ function cyAvg() {
   const cells = NM.map(k => { const v = years.map(y => (Y[k] || {})[y]).filter(nz); if (!v.length) return '<td class="num">—</td>'; const a = v.reduce((x, y) => x + y, 0) / v.length; return `<td class="num"><b class="${a > 0 ? 'cy-up' : a < 0 ? 'cy-dn' : ''}">${sg(a)}</b><small>${v.length} years</small></td>`; });
   const tf = document.createElement('tfoot'); tf.innerHTML = `<tr class="cy-avg"><td><b>Average</b><small>${years[0]}–${years[years.length - 1]}, full years</small></td>${cells.join('')}</tr>`; tb.appendChild(tf);
 }
-let t = null; const go = () => { if (!t) t = setTimeout(() => { t = null; mount(); cyAvg(); eqCols(); vm4(); }, 120); };
+let t = null; const go = () => { if (!t) t = setTimeout(() => { t = null; mount(); cyAvg(); eqCols(); vm4(); hAlert(); }, 120); };
 const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true });
 addEventListener('hashchange', go); go();
 })();
