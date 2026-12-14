@@ -25,11 +25,11 @@
 #navac{min-width:400px;max-width:calc(100vw - 24px)}#navac a{display:flex;align-items:center;gap:8px}#navac a .nm{min-width:0;flex:1 1 auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#navac a .tw-sx+.badge{margin-left:0}
 #navac .tw-ach{display:flex;justify-content:space-between;align-items:center;padding:8px 12px 4px;font:700 11px Inter,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#64748B}#navac .tw-ach button{all:unset;cursor:pointer;font:600 12px Inter,sans-serif;letter-spacing:0;text-transform:none;color:#2F6BFF}
 @media(max-width:700px){#navac{min-width:0!important;max-width:calc(100vw - 24px)}#navac .tw-sx b{display:none}#navac a .nm{display:none}}
-.tw-wlp{position:fixed;z-index:1001;width:340px;background:#fff;border:1px solid var(--line,#E2E8F0);border-radius:16px;box-shadow:0 22px 50px -16px rgba(11,27,63,.35);padding:8px;display:none}.tw-wlp.open{display:block}
+.tw-wlp{position:fixed;z-index:1001;width:380px;max-height:calc(100vh - 90px);overflow-y:auto;background:#fff;border:1px solid var(--line,#E2E8F0);border-radius:16px;box-shadow:0 22px 50px -16px rgba(11,27,63,.35);padding:8px;display:none}.tw-wlp.open{display:block}
 .tw-wlp h6{margin:6px 8px 4px;font:700 11px Inter,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#64748B;display:flex;justify-content:space-between}.tw-wlp h6 a{font:600 12px Inter,sans-serif;letter-spacing:0;text-transform:none;color:#2F6BFF;text-decoration:none}
 .tw-wlp a.r{display:flex;align-items:center;gap:8px;padding:7px 8px;border-radius:10px;text-decoration:none;color:#0B1B3F}.tw-wlp a.r:hover,.tw-wlp a.r:focus-visible{background:#F1F5FB}.tw-wlp .tk{font:800 13.5px Inter,sans-serif;min-width:50px}.tw-wlp .nm{flex:1;min-width:0;font:500 12.5px Inter,sans-serif;color:#64748B;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .tw-wlp .tw-sx{display:inline-flex;gap:6px;font:600 12.5px Inter,sans-serif;white-space:nowrap}.tw-wlp .tw-sx i{font-style:normal;font-weight:800;font-size:12px;color:#64748B}.tw-wlp .tw-sx i.up{color:#00A35C}.tw-wlp .tw-sx i.dn{color:#E11D48}
-.tw-wlp .badge{font:800 11.5px Inter,sans-serif;padding:2px 7px;border-radius:7px}.tw-wlp .logo{display:none}.tw-wlp p{margin:6px 8px 8px;font:500 12.5px Inter,sans-serif;color:#64748B}
+.tw-wlp .wt{font:700 12px Inter,sans-serif;color:#475569;white-space:nowrap;min-width:44px;text-align:right}.tw-wlp .badge{font:800 11.5px Inter,sans-serif;padding:2px 7px;border-radius:7px}.tw-wlp .logo{display:none}.tw-wlp p{margin:6px 8px 8px;font:500 12.5px Inter,sans-serif;color:#64748B}
 .tw-crumb{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 6px;font:600 12.5px Inter,sans-serif;color:#64748B}.tw-crumb a{color:#475569;text-decoration:none}.tw-crumb a:hover{color:#2F6BFF;text-decoration:underline}.tw-crumb span[aria-current]{color:#0B1B3F}.tw-crumb i{font-style:normal;color:#CBD5E1}
 .sp-head .tw-crumb{margin:0 0 10px}
 .tw-skip{position:absolute;left:-9999px;top:8px;z-index:3000;background:#0B1B3F;color:#fff;padding:10px 14px;border-radius:10px;font:700 14px Inter,sans-serif;text-decoration:none}.tw-skip:focus{left:12px}
@@ -54,24 +54,37 @@
     new MutationObserver(() => { if (!ob) ob = setTimeout(() => { ob = 0; enrich(); }, 30); }).observe(ac, { childList: true }); return true; };
   if (!hook()) { const iv = setInterval(() => { if (hook()) clearInterval(iv); }, 500); setTimeout(() => clearInterval(iv), 20000); }
 
-  /* 2. ⭐ drop-down: top watchlist names + Recently Viewed (desktop hover / keyboard focus) */
+  /* 2. ⭐ and 💼 drop-downs (Zev, Dec 14, 2026): the top 10 stocks by weight, each with price, day move and score.
+     My Portfolio: weight = share of the portfolio's value (shares × last price). My Watchlist has no position sizes, so weight = market cap
+     (the same sizing the heatmap uses for My Watchlist). The ⭐ also lists up to 3 Recently Viewed stocks. Desktop hover / keyboard; a click still opens the page. */
   const fine = window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches;
-  let pop = null, pt = 0;
-  const paint = () => { const W = watch(), R = recent().filter(t => !W.slice(0, 5).includes(t));
-    const r2 = t => { const s = BY()[t] || {}, w = s.ws; return `<a class="r" href="#/stock/${esc(t)}"><span class="tk">${esc(t)}</span><span class="nm">${esc(s.n || '')}</span><span class="tw-sx"><b>${fmtP(price(t))}</b>${fmtD(day(t))}</span>${w != null ? `<span class="badge" style="background:${scol(w)}1A;color:${scol(w)}">${w}/10</span>` : ''}</a>`; };
-    pop.innerHTML = `<h6>My Watchlist <a href="#/watchlist">See all${W.length > 5 ? ' ' + W.length : ''} →</a></h6>${W.length ? W.slice(0, 5).map(r2).join('') : '<p>Tap the ☆ on any stock page to add it here.</p>'}`
-      + (R.length ? `<h6 style="margin-top:10px">Recently Viewed</h6>${R.slice(0, 5).map(r2).join('')}` : ''); };
-  const place = b => { const r = b.getBoundingClientRect(), vw = document.documentElement.clientWidth; pop.style.top = Math.round(r.bottom + 8) + 'px'; pop.style.left = Math.round(Math.max(12, Math.min(r.right - 340, vw - 352))) + 'px'; };
-  const openP = b => { clearTimeout(pt); if (!pop) { pop = document.createElement('div'); pop.className = 'tw-wlp'; pop.id = 'tw-wlp'; pop.setAttribute('role', 'menu'); pop.setAttribute('aria-label', 'My stocks'); document.body.appendChild(pop);
-      pop.addEventListener('mouseenter', () => clearTimeout(pt)); pop.addEventListener('mouseleave', () => closeP(250)); pop.addEventListener('click', e => { if (e.target.closest('a')) closeP(0); });
-      pop.addEventListener('keydown', e => { const L = $$('a', pop), i = L.indexOf(document.activeElement); if (e.key === 'ArrowDown') { e.preventDefault(); (L[i + 1] || L[0]).focus(); } else if (e.key === 'ArrowUp') { e.preventDefault(); (L[i - 1] || L[L.length - 1]).focus(); } else if (e.key === 'Escape') { closeP(0); const w = $('#tw-wl'); if (w) w.focus(); } });
-      pop.addEventListener('focusout', e => { if (!pop.contains(e.relatedTarget) && e.relatedTarget !== $('#tw-wl')) closeP(0); }); }
-    paint(); place(b); pop.classList.add('open'); b.setAttribute('aria-expanded', 'true'); };
-  const closeP = ms => { clearTimeout(pt); pt = setTimeout(() => { if (pop) pop.classList.remove('open'); const w = $('#tw-wl'); if (w) w.setAttribute('aria-expanded', 'false'); }, ms); };
-  const wire = () => { const w = $('#tw-wl'); if (!w || w.dataset.tw58) return; w.dataset.tw58 = 1; w.setAttribute('aria-haspopup', 'true'); w.setAttribute('aria-expanded', 'false'); w.setAttribute('aria-controls', 'tw-wlp');
-    if (fine) { w.addEventListener('mouseenter', () => { if (innerWidth > 980) openP(w); }); w.addEventListener('mouseleave', () => closeP(250)); }
-    w.addEventListener('keydown', e => { if ((e.key === 'ArrowDown' || e.key === ' ') && innerWidth > 980) { e.preventDefault(); openP(w); const a = pop && pop.querySelector('a'); if (a) a.focus(); } else if (e.key === 'Escape') closeP(0); }); };
-  window.addEventListener('hashchange', () => closeP(0)); window.addEventListener('scroll', () => { if (pop && pop.classList.contains('open')) closeP(0); }, { passive: true });
+  const cap = t => { try { return X().cap ? X().cap(t) : null; } catch (e) { return null; } };
+  const port = () => { try { const P = ls('tw_port', null); if (!P || !P.list || !P.list.length) return []; const pf = P.list.find(x => x.id === P.cur) || P.list[0], Q = {}, LP = {};
+      (pf.tx || []).slice().sort((a, b) => String(a.d).localeCompare(String(b.d))).forEach(x => { const t = String(x.t || '').toUpperCase(); if (!t) return; Q[t] = (Q[t] || 0) + (x.k === 's' ? -1 : 1) * (+x.q || 0); if (+x.p) LP[t] = +x.p; });
+      const H = Object.keys(Q).filter(t => Q[t] > 1e-9).map(t => { const px = price(t) || LP[t]; return { t, v: px ? Q[t] * px : 0 }; }).filter(x => x.v > 0), tot = H.reduce((a, b) => a + b.v, 0);
+      return H.map(x => ({ t: x.t, w: tot ? x.v / tot * 100 : null })).sort((a, b) => b.w - a.w); } catch (e) { return []; } };
+  const wlist = () => watch().map(t => ({ t, c: cap(t) || 0 })).sort((a, b) => b.c - a.c);
+  const capF = c => !c ? '' : c >= 1e12 ? '$' + (c / 1e12).toFixed(2) + 'T' : c >= 1e9 ? '$' + Math.round(c / 1e9) + 'B' : '$' + Math.round(c / 1e6) + 'M';
+  const r2 = (t, extra) => { const s = BY()[t] || {}, w = s.ws; return `<a class="r" href="#/stock/${esc(t)}" role="menuitem"><span class="tk">${esc(t)}</span><span class="nm">${esc(s.n || '')}</span>${extra != null ? `<span class="wt">${extra}</span>` : ''}<span class="tw-sx"><b>${fmtP(price(t))}</b>${fmtD(day(t))}</span>${w != null ? `<span class="badge" style="background:${scol(w)}1A;color:${scol(w)}">${w}/10</span>` : ''}</a>`; };
+  const KIND = {
+    wl: { btn: '#tw-wl', id: 'tw-wlp', label: 'My Watchlist', paint: () => { const W = wlist(), top = W.slice(0, 10).map(x => x.t), R = recent().filter(t => !top.includes(t)).slice(0, 3);
+        return `<h6>My Watchlist · by market cap <a href="#/watchlist">See all${W.length > 10 ? ' ' + W.length : ''} →</a></h6>${W.length ? W.slice(0, 10).map(x => r2(x.t, capF(x.c))).join('') : '<p>Tap the ☆ on any stock page to add it here.</p>'}`
+          + (R.length ? `<h6 style="margin-top:10px">Recently Viewed</h6>${R.map(t => r2(t)).join('')}` : ''); } },
+    pf: { btn: '#tw-pf', id: 'tw-pfp', label: 'My Portfolio', paint: () => { const H = port();
+        return `<h6>My Portfolio · by weight <a href="#/myportfolio">See all${H.length > 10 ? ' ' + H.length : ''} →</a></h6>${H.length ? H.slice(0, 10).map(x => r2(x.t, x.w != null ? x.w.toFixed(1) + '%' : '')).join('') : '<p>Add your holdings in My Portfolio to see them here.</p>'}`; } } };
+  const POP = {}, PT = {};
+  const closeP = (k, ms) => { const ks = k ? [k] : Object.keys(KIND); ks.forEach(k2 => { clearTimeout(PT[k2]); PT[k2] = setTimeout(() => { if (POP[k2]) POP[k2].classList.remove('open'); const b = $(KIND[k2].btn); if (b) b.setAttribute('aria-expanded', 'false'); }, ms); }); };
+  const openP = k => { const K = KIND[k], b = $(K.btn); if (!b) return; Object.keys(KIND).forEach(o => { if (o !== k) closeP(o, 0); }); clearTimeout(PT[k]); let p = POP[k];
+    if (!p) { p = POP[k] = document.createElement('div'); p.className = 'tw-wlp'; p.id = K.id; p.setAttribute('role', 'menu'); p.setAttribute('aria-label', K.label); document.body.appendChild(p);
+      p.addEventListener('mouseenter', () => clearTimeout(PT[k])); p.addEventListener('mouseleave', () => closeP(k, 250)); p.addEventListener('click', e => { if (e.target.closest('a')) closeP(k, 0); });
+      p.addEventListener('keydown', e => { const L = $$('a', p), i = L.indexOf(document.activeElement); if (e.key === 'ArrowDown') { e.preventDefault(); (L[i + 1] || L[0]).focus(); } else if (e.key === 'ArrowUp') { e.preventDefault(); (L[i - 1] || L[L.length - 1]).focus(); } else if (e.key === 'Escape') { closeP(k, 0); b.focus(); } });
+      p.addEventListener('focusout', e => { if (!p.contains(e.relatedTarget) && e.relatedTarget !== b) closeP(k, 0); }); }
+    p.innerHTML = K.paint(); const r = b.getBoundingClientRect(), vw = document.documentElement.clientWidth; p.style.top = Math.round(r.bottom + 8) + 'px'; p.style.left = Math.round(Math.max(12, Math.min(r.right - 380, vw - 392))) + 'px';
+    p.classList.add('open'); b.setAttribute('aria-expanded', 'true'); };
+  const wire = () => Object.keys(KIND).forEach(k => { const b = $(KIND[k].btn); if (!b || b.dataset.tw58) return; b.dataset.tw58 = 1; b.setAttribute('aria-haspopup', 'true'); b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-controls', KIND[k].id);
+    if (fine) { b.addEventListener('mouseenter', () => { if (innerWidth > 980) openP(k); }); b.addEventListener('mouseleave', () => closeP(k, 250)); }
+    b.addEventListener('keydown', e => { if ((e.key === 'ArrowDown' || e.key === ' ') && innerWidth > 980) { e.preventDefault(); openP(k); const a = POP[k] && POP[k].querySelector('a'); if (a) a.focus(); } else if (e.key === 'Escape') closeP(k, 0); }); });
+  window.addEventListener('hashchange', () => closeP(null, 0)); window.addEventListener('scroll', () => closeP(null, 0), { passive: true });
 
   /* 3. Breadcrumb on deep pages, using the menus to name the section */
   const NAMES = { stock: 'Stocks', markets: 'Markets', screener: 'Screener', insights: 'News', paper: 'Paper Trading', social: 'Social Trading', theme: 'Themes', investors: 'Famous Investors', community: 'Community' };
