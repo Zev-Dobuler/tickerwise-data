@@ -22,7 +22,7 @@
 
   const css = document.createElement('style'); css.id = 'tw-app58';
   css.textContent = `#navac .tw-sx{margin-left:auto;display:inline-flex;align-items:baseline;gap:6px;white-space:nowrap;font:600 12.5px Inter,sans-serif;color:#0B1B3F}#navac .tw-sx i{font-style:normal;font-weight:800;font-size:12px;color:#64748B}#navac .tw-sx i.up{color:#00A35C}#navac .tw-sx i.dn{color:#E11D48}
-#navac a{display:flex;align-items:center;gap:8px}#navac a .nm{min-width:0;flex:1 1 auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#navac a .tw-sx+.badge{margin-left:0}
+#navac{min-width:400px;max-width:calc(100vw - 24px)}#navac a{display:flex;align-items:center;gap:8px}#navac a .nm{min-width:0;flex:1 1 auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#navac a .tw-sx+.badge{margin-left:0}
 #navac .tw-ach{display:flex;justify-content:space-between;align-items:center;padding:8px 12px 4px;font:700 11px Inter,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#64748B}#navac .tw-ach button{all:unset;cursor:pointer;font:600 12px Inter,sans-serif;letter-spacing:0;text-transform:none;color:#2F6BFF}
 @media(max-width:520px){#navac .tw-sx b{display:none}}
 .tw-wlp{position:fixed;z-index:1001;width:340px;background:#fff;border:1px solid var(--line,#E2E8F0);border-radius:16px;box-shadow:0 22px 50px -16px rgba(11,27,63,.35);padding:8px;display:none}.tw-wlp.open{display:block}
@@ -79,14 +79,14 @@
   const group = h => { const a = $$('#tw-nav2 .dd[data-mk] a[href]').find(x => x.getAttribute('href') === h); return a ? a.closest('.dd').dataset.mk : ''; };
   const crumbs = () => { const raw = location.hash.replace(/^#\/?/, '').split(/[?#]/)[0], p = raw.split('/').filter(Boolean), k = p[0] || ''; if (!k) return null;
     const h = '#/' + p.slice(0, 2).join('/'), g = group(h) || group('#/' + k);
-    if (k === 'stock' && p[1]) { const t = decodeURIComponent(p[1]).toUpperCase(); const C = [['#/', 'Home'], ['#/screener', 'Stocks'], [p[2] ? '#/stock/' + t : '', t]]; if (p[2]) C.push(['', p[2].replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase())]); return C; }
+    if (k === 'stock') return null; /* stock pages already have their own breadcrumb (Home / sector / ticker) */
     if (p.length < 2 && !g) return null;
     const h1 = $('#app .page-h h1'), title = h1 ? h1.childNodes[0] && h1.childNodes[0].textContent.trim() || h1.textContent.trim() : '';
     const C = [['#/', 'Home']]; if (g) C.push(['', g]);
     if (p.length >= 2 && NAMES[k] && !(g && g === NAMES[k])) C.push([LAND[k] || '#/' + k, NAMES[k]]);
     if (title && (!C.length || C[C.length - 1][1] !== title)) C.push(['', title]); return C.length > 2 ? C : null; };
   const crumb = () => { const C = crumbs(); $$('.tw-crumb').forEach(e => { if (!C || e.dataset.k !== location.hash) e.remove(); }); if (!C) return;
-    const tgt = location.hash.startsWith('#/stock/') ? $('#app .sp-head .wrap, #app .sp-head') : $('#app .page-h .wrap'); if (!tgt || $('.tw-crumb', tgt)) return;
+    const tgt = $('#app .page-h .wrap'); if (!tgt || $('.tw-crumb', tgt)) return;
     const n = document.createElement('nav'); n.className = 'tw-crumb'; n.setAttribute('aria-label', 'Breadcrumb'); n.dataset.k = location.hash;
     n.innerHTML = C.map((c, i) => i === C.length - 1 ? `<span aria-current="page">${esc(c[1])}</span>` : c[0] ? `<a href="${c[0]}">${esc(c[1])}</a>` : `<span>${esc(c[1])}</span>`).join('<i aria-hidden="true">›</i>');
     tgt.prepend(n); };
