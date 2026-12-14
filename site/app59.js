@@ -72,6 +72,13 @@ document.addEventListener('change', e => { const x = e.target; if (!x.closest ||
 
 /* Search box: no purple focus outline (Zev, December 14th, 2026); the box keeps its own blue focus border. */
 (() => { const s = document.createElement('style'); s.textContent = '#navq:focus,#navq:focus-visible{outline:none!important;box-shadow:none!important}'; document.head.appendChild(s); })();
+/* Since 2000 › Scoreboard and Calendar-Year Returns (Zev, December 14th, 2026): equal-width columns; first column left-aligned (its header centred); every other column centred, all cells vertically centred. */
+function eqCols() {
+  if (!/^#\/markets\/since2000/.test(location.hash)) return;
+  $$('#app .card').filter(c => /^(Scoreboard|Calendar-Year Returns)/.test(cardTitle(c))).forEach(c => { const tb = $('table', c); if (!tb || tb.dataset.eq) return; tb.dataset.eq = 1; tb.classList.add('s2k-eq');
+    const n = (tb.querySelector('tr') || { children: [] }).children.length; if (!n) return; const cg = document.createElement('colgroup'); cg.innerHTML = Array.from({ length: n }, () => `<col style="width:${(100 / n).toFixed(3)}%">`).join(''); tb.insertBefore(cg, tb.firstChild); });
+}
+(() => { const s = document.createElement('style'); s.textContent = 'table.s2k-eq{table-layout:fixed;width:100%}table.s2k-eq th,table.s2k-eq td{text-align:center!important;vertical-align:middle!important}table.s2k-eq tr>td:first-child{text-align:left!important}table.s2k-eq tr>th:first-child{text-align:center!important}'; document.head.appendChild(s); })();
 /* ---------- 2. Calendar-Year Returns: Average row ---------- */
 function cyAvg() {
   if (!/^#\/markets\/since2000/.test(location.hash)) return; const card = $$('#app .card').find(c => /^Calendar-Year Returns/.test(cardTitle(c))); if (!card) return;
@@ -81,7 +88,7 @@ function cyAvg() {
   const cells = NM.map(k => { const v = years.map(y => (Y[k] || {})[y]).filter(nz); if (!v.length) return '<td class="num">—</td>'; const a = v.reduce((x, y) => x + y, 0) / v.length; return `<td class="num"><b class="${a > 0 ? 'cy-up' : a < 0 ? 'cy-dn' : ''}">${sg(a)}</b><small>${v.length} years</small></td>`; });
   const tf = document.createElement('tfoot'); tf.innerHTML = `<tr class="cy-avg"><td><b>Average</b><small>${years[0]}–${years[years.length - 1]}, full years</small></td>${cells.join('')}</tr>`; tb.appendChild(tf);
 }
-let t = null; const go = () => { if (!t) t = setTimeout(() => { t = null; mount(); cyAvg(); }, 120); };
+let t = null; const go = () => { if (!t) t = setTimeout(() => { t = null; mount(); cyAvg(); eqCols(); }, 120); };
 const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true });
 addEventListener('hashchange', go); go();
 })();
