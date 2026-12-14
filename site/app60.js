@@ -72,6 +72,9 @@
   function insiders() { const c = cut(); return stocks().filter(pass).map(s => { const I = (X()[s.t] || {}).i; if (!I) return null;
       const agg = R => { if (!R) return null; R = R.filter(r => (r[4] || '') >= c); if (!R.length) return null; const last = R.slice().sort((a, b) => (b[4] || '').localeCompare(a[4] || ''))[0];
         return { usd: R.reduce((x, r) => x + (+r[3] || 0), 0), n: R.length, ppl: new Set(R.map(r => String(r[0] || '').toLowerCase())).size, last: last[4], lastPx: last[5] }; };
+      /* full 12-month totals from the nightly scrape (i[9], kit/bx.py) beat the newest-30 rows when present */
+      const T = I[9], t12 = x => x ? { n: x[0], usd: x[1], ppl: x[2], last: x[3], lastPx: x[4] } : null;
+      if (T) return { s, b: T.b && T.b[0] ? t12(T.b) : null, sl: T.s && T.s[0] ? t12(T.s) : null };
       return { s, b: agg(I[7] || []), sl: I[8] ? agg(I[8]) : (I[2] ? { usd: +I[4] || 0, n: I[2], ppl: null, last: null } : null) }; }).filter(Boolean); }
   /* Buying and Selling side by side (Zev, Dec 14, 2026): one row per stock; Net = dollars bought minus dollars sold (last 12 months).
      Only trades the Form 4 feed marks as a buy or a sell count; option exercises, tax withholding, gifts and grants are left out (kit/bx.py side "O"). */

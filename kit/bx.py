@@ -51,7 +51,15 @@ def ins_pack(row):
         try: sh = abs(float(x[3] or 0)); v = float(x[6] or 0); return round(abs(v) / sh, 2) if sh and v else None
         except (TypeError, ValueError): return None
     R6 = lambda x: [x[0], x[1], x[2], x[4], x[5], pp(x)]
-    return [row.get('all'), buys, sells, M(bv), M(sv), [R6(x) for x in out[:5]], row.get('read'), [R6(x) for x in out if x[2] == 'B'], [R6(x) for x in out if x[2] == 'S']]  # i[8] = every sale (Ownership Signals counts sellers and sales; Zev, Dec 4, 2026)
+    # i[9] = 12-month totals from the FULL TipRanks list (sum12, written by the nightly scrape; Zev, Dec 14, 2026): the rows above are capped at the newest 30,
+    # so heavy sellers were undercounted. {'b'|'s': [count, $M, distinct insiders, last date, last price]} or None when the scrape didn't write it.
+    s12 = row.get('sum12') or {}
+    def T12(d):
+        if not d: return None
+        try: return [int(d.get('n') or 0), M(d.get('usd') or 0), int(d.get('ppl') or 0), d.get('last'), d.get('px')]
+        except (TypeError, ValueError): return None
+    S12 = {'b': T12(s12.get('b')), 's': T12(s12.get('s'))} if s12 else None
+    return [row.get('all'), buys, sells, M(bv), M(sv), [R6(x) for x in out[:5]], row.get('read'), [R6(x) for x in out if x[2] == 'B'], [R6(x) for x in out if x[2] == 'S'], S12]  # i[8] = every sale (Ownership Signals counts sellers and sales; Zev, Dec 4, 2026)
 for r in L('insiders'):
     if r['ticker'] in U: X[r['ticker']]['i'] = ins_pack(r)
 wx = L('wishx')
