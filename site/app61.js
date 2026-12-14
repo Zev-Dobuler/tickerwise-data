@@ -35,7 +35,7 @@
 @media(max-width:760px){.tw-tb{flex-wrap:nowrap;overflow-x:auto;gap:10px;margin:14px -16px 0;padding:0 16px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.tw-tb::-webkit-scrollbar{display:none}.tw-tbg{flex-wrap:nowrap}.tw-tbt{height:40px}}`;
   document.head.appendChild(css);
 
-  const paint = () => { const w = which(), ph = $('#app .page-h .wrap'); const old = $('#tw-tb');
+  const paint = () => { const w = which(), ph = $('#app .page-h .wrap') || $('#app .tr-hero .wrap'); const old = $('#tw-tb');
     if (!w || !ph) { if (old && (!ph || !ph.contains(old))) old.remove(); return; }
     if (old && ph.contains(old) && old.dataset.k === location.hash) return; if (old) old.remove();
     const G = groups()[w.mk]; const n = document.createElement('nav'); n.id = 'tw-tb'; n.className = 'tw-tb'; n.dataset.k = location.hash; n.setAttribute('aria-label', w.mk + ' sections');
