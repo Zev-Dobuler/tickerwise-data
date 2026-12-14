@@ -116,13 +116,18 @@ function chartCF(r, P) {
     g += `<rect x="${x}" y="${y1.toFixed(1)}" width="${w}" height="${Math.max(2, y2 - y1).toFixed(1)}" rx="4" fill="${s[3]}"/><text x="${x + w / 2}" y="${(y1 - 7).toFixed(1)}" text-anchor="middle" font-size="12.5" font-weight="800" fill="${s[3] === '#94A3B8' ? '#475569' : s[3]}">${val < 0 ? '−' : ''}${money(Math.abs(val), 2)}</text><text x="${x + w / 2}" y="${H - 12}" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">${s[0]}</text>`; });
   return `<svg viewBox="0 0 ${W} ${H}" class="fs-svg" font-family="Inter,sans-serif">${g}</svg>`;
 }
+const CIKN = c => String(+c);
+const furl = (d, acc) => `https://www.sec.gov/Archives/edgar/data/${CIKN(d.cik)}/${acc.replace(/-/g, '')}/${acc}-index.htm`;
 function table(r, P) {
+  const fl = ci => { const d = DATA.cur, acc = (d[P].acc || [])[ci]; if (!acc || ST.v !== '$') return ''; const form = P === 'A' ? '10-K' : ((d.Q.form || [])[ci] || '10-Q'); return `<a class="fs-fl" href="${furl(d, acc)}" target="_blank" rel="noopener" title="Open the ${form} on sec.gov">${form} ↗</a>`; };
   const E = r.E, d = DATA.cur, e4 = (d[P].r.e4 || []);
   const rows = ROWS[ST.s].filter(([k]) => { const a = k === 'fcf' ? r.fcf : r[k]; return a && a.some(nz); });
-  const head = `<tr><th>${SNAME[ST.s]} · ${ST.v === '%' ? (ST.s === 'bs' ? '% Of Total Assets' : '% Of Revenue') : ST.v === 'g' ? (P === 'A' ? 'Growth Vs Year Before' : 'Growth Vs Same Quarter A Year Before') : 'USD'}</th><th class="fs-tr">Trend</th>${E.map(e => `<th title="${e.startsWith('TTM') ? '12 months to ' + dlong(e) + ' (latest four quarters)' : (P === 'A' ? 'Fiscal year' : 'Quarter') + ' ended ' + dlong(e)}">${plab(e, P)}</th>`).join('')}</tr>`;
+  const head = `<tr><th>${SNAME[ST.s]} · ${ST.v === '%' ? (ST.s === 'bs' ? '% Of Total Assets' : '% Of Revenue') : ST.v === 'g' ? (P === 'A' ? 'Growth Vs Year Before' : 'Growth Vs Same Quarter A Year Before') : 'USD'}</th><th class="fs-tr">Trend</th>${E.map((e, ci) => `<th title="${e.startsWith('TTM') ? '12 months to ' + dlong(e) + ' (latest four quarters)' : (P === 'A' ? 'Fiscal year' : 'Quarter') + ' ended ' + dlong(e)}">${plab(e, P)}${fl(ci)}</th>`).join('')}</tr>`;
   const body = rows.map(([k, lab, kind, f]) => { const arr = k === 'capex' ? r.capexN : k === 'buy' ? r.buyN : r[k]; const col = kind === 'k' ? '#0B1B3F' : '#94A3B8';
     return `<tr class="fs-${kind}"><td>${esc(lab)}</td><td class="fs-tr">${kind === 'k' || k === 'eps' ? spark(arr, k === 'ni' ? '#059669' : k === 'op' ? '#0E7490' : k === 'rev' ? '#2F6BFF' : col) : ''}</td>${E.map((e, i) => { const x = disp(k, f, i, r); const yy = ST.v === '$' && kind === 'k' && k !== 'eq' && ST.s !== 'bs' ? gro(r[k] ? r[k][i] : arr[i], pvk(r, k, i)) : null; return `<td class="${x.c}">${x.t}${k === 'eps' && P === 'Q' && e4.includes(i) && ST.v === '$' ? '<sup>*</sup>' : ''}${nz(yy) ? `<span class="fs-yy ${cl(yy)}">${sgp(yy, 0)}</span>` : ''}</td>`; }).join('')}</tr>`; }).join('');
-  return `<div class="fs-tw"><table class="fs-t"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
+  const d0 = DATA.cur, P0 = P, li = (d0[P0].acc || []).length - 1, lacc = li >= 0 ? d0[P0].acc[li] : null, lform = P0 === 'A' ? '10-K' : ((d0.Q.form || [])[li] || '10-Q');
+  const tools = `<div class="fs-tools"><span class="fs-tl">${lacc ? `<a href="${furl(d0, lacc)}" target="_blank" rel="noopener">📄 View Latest Filing (${lform}, ${plab(d0[P0].end[li], P0)}) ↗</a><small>Every column links to its own filing on sec.gov, free.</small>` : ''}</span><button type="button" class="fs-dl" data-paid="Download financial statements" data-paid-sub="Download the full income statement, balance sheet and cash flow as Excel or a Tickerwise PDF, with every year and quarter.">⬇ Download Excel / PDF <span>🔒 Pro</span></button></div>`;
+  return tools + `<div class="fs-tw"><table class="fs-t"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
 }
 function render(box) {
   const d = DATA.cur, P = ST.p, r = series(d, P), last = r.E[r.n - 1];
@@ -151,6 +156,9 @@ const CSS = `#fs-box{margin-bottom:18px}#fs-box .card-h span{color:#64748B;font-
 .fs-t td:first-child,.fs-t th:first-child{text-align:left;position:sticky;left:0;background:#fff;z-index:1;min-width:200px;box-shadow:1px 0 0 #EEF2F7}.fs-t th:first-child{background:#F8FAFC}
 .fs-t tr.fs-k td{font-weight:700;color:#0B1B3F;background:#F5F8FF}.fs-t tr.fs-k td:first-child{background:#F5F8FF}.fs-t tr.fs-s td:first-child{padding-left:26px;color:#334155}
 .fs-tr{width:86px}.fs-sp{width:80px;height:22px;display:block;margin-left:auto}.fs-yy{display:block;font-size:11px;font-weight:600}.fs-t sup{color:#7C3AED;font-weight:800}
+.fs-fl{display:block;font:600 10.5px Inter,sans-serif;letter-spacing:0;text-transform:none;color:#2F6BFF;text-decoration:none;margin-top:2px}.fs-fl:hover{text-decoration:underline}
+.fs-tools{display:flex;justify-content:space-between;align-items:center;gap:10px 16px;flex-wrap:wrap;margin:0 0 10px}.fs-tl a{font:700 13.5px Inter,sans-serif;color:#2F6BFF;text-decoration:none}.fs-tl a:hover{text-decoration:underline}.fs-tl small{display:block;color:#64748B;font-size:12px;margin-top:2px}
+.fs-dl{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 14px;border:1.5px solid #0B1B3F;border-radius:12px;background:#fff;color:#0B1B3F;font:700 13.5px Inter,sans-serif;cursor:pointer;white-space:nowrap}.fs-dl:hover{background:#0B1B3F;color:#fff}.fs-dl span{font:800 11px Inter,sans-serif;background:#FEF3C7;color:#92400E;border-radius:999px;padding:2px 8px}
 .fs-src{font-size:12px;color:#64748B;margin:10px 0 0;line-height:1.5}
 @media(max-width:860px){.fs-chips{grid-template-columns:1fr 1fr}.fs-two{grid-template-columns:1fr}}
 .fs-sm{display:none}@media(max-width:520px){.fs-lg{display:none}.fs-sm{display:inline}#fs-box .card-h{flex-direction:column;align-items:flex-start;gap:2px}.fs-chip small{white-space:normal}.fs-t{font-size:12.5px}.fs-t td:first-child,.fs-t th:first-child{min-width:132px;white-space:normal}.fs-tr{display:none}.fs-chip b{font-size:18px}.fs-seg button{padding:7px 10px;font-size:12.5px}}`;
