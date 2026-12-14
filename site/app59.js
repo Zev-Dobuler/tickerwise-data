@@ -81,6 +81,9 @@ function eqCols() {
 (() => { const s = document.createElement('style'); s.textContent = 'table.s2k-eq{table-layout:fixed;width:100%}table.cy-tight tbody td{padding-top:6.25px!important;padding-bottom:6.25px!important;line-height:18px!important}table.cy-tight tbody td:not(:first-child),table.cy-tight tbody td:not(:first-child) b{font-size:12px!important}table.s2k-eq th,table.s2k-eq td{text-align:center!important;vertical-align:middle!important}table.s2k-eq tr>td:first-child{text-align:left!important}table.s2k-eq tr>th:first-child{text-align:left!important;vertical-align:middle!important}@media(max-width:600px){table.s2k-eq th,table.s2k-eq td{white-space:normal!important;overflow-wrap:break-word;font-size:12px!important;padding:8px 3px!important}table.s2k-eq th{font-size:10.5px!important;letter-spacing:.02em}table.s2k-eq td small,table.s2k-eq td .muted{display:block;font-size:10.5px}}'; document.head.appendChild(s); })();
 /* Stock page section tabs 20% shorter (Zev, December 14th, 2026): 44px → 35px. */
 (() => { const s = document.createElement('style'); s.textContent = '.tabs-box .tabs a{min-height:38.5px!important;padding-top:6.75px!important;padding-bottom:6.75px!important}'; document.head.appendChild(s); })();
+/* Stock page Valuation Multiples (Zev, December 14th, 2026): the 4 boxes in one row on desktop, 2 by 2 on tablet and phone; shorter 2-year label. */
+(() => { const s = document.createElement('style'); s.textContent = '.stat-grid.vm4{grid-template-columns:repeat(4,minmax(0,1fr))!important}.stat-grid.vm4 .stat{min-width:0}@media(max-width:900px){.stat-grid.vm4{grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:520px){.stat-grid.vm4 .stat b{font-size:20px}.stat-grid.vm4 .stat small{font-size:12px}}'; document.head.appendChild(s); })();
+function vm4() { $$('#app .card').forEach(c => { if (cardTitle(c) !== 'Valuation Multiples') return; const g = $('.stat-grid', c); if (!g || g.classList.contains('vm4')) return; g.classList.add('vm4'); $$('small', g).forEach(x => { if (/13 to 24 months out/.test(x.textContent)) x.textContent = x.textContent.replace('13 to 24 months out', '2 years out'); }); }); }
 /* ---------- 2. Calendar-Year Returns: Average row ---------- */
 function cyAvg() {
   if (!/^#\/markets\/since2000/.test(location.hash)) return; const card = $$('#app .card').find(c => /^Calendar-Year Returns/.test(cardTitle(c))); if (!card) return;
@@ -90,7 +93,7 @@ function cyAvg() {
   const cells = NM.map(k => { const v = years.map(y => (Y[k] || {})[y]).filter(nz); if (!v.length) return '<td class="num">—</td>'; const a = v.reduce((x, y) => x + y, 0) / v.length; return `<td class="num"><b class="${a > 0 ? 'cy-up' : a < 0 ? 'cy-dn' : ''}">${sg(a)}</b><small>${v.length} years</small></td>`; });
   const tf = document.createElement('tfoot'); tf.innerHTML = `<tr class="cy-avg"><td><b>Average</b><small>${years[0]}–${years[years.length - 1]}, full years</small></td>${cells.join('')}</tr>`; tb.appendChild(tf);
 }
-let t = null; const go = () => { if (!t) t = setTimeout(() => { t = null; mount(); cyAvg(); eqCols(); }, 120); };
+let t = null; const go = () => { if (!t) t = setTimeout(() => { t = null; mount(); cyAvg(); eqCols(); vm4(); }, 120); };
 const ap = document.getElementById('app'); if (ap) new MutationObserver(go).observe(ap, { childList: true, subtree: true });
 addEventListener('hashchange', go); go();
 })();
