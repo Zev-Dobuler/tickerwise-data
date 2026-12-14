@@ -42,10 +42,10 @@
 .iv-t{border-collapse:collapse;width:100%;font-size:13.5px}.iv-t th{font:700 11px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#64748B;background:#F8FAFC;padding:9px 8px;text-align:center;white-space:normal;line-height:1.25;border-bottom:1px solid #E5EAF3;vertical-align:middle}.iv-t th.l,.iv-t td.l{text-align:left}
 .iv-t td{padding:8px 8px;border-bottom:1px solid #EEF2F7;text-align:center;vertical-align:middle;white-space:nowrap}.iv-t tbody tr:nth-child(even) td{background:#F8FAFD}.iv-t tbody tr:hover td{background:#EAF1FF}.iv-t tbody tr{cursor:pointer}.iv-t th[data-ivsort]{cursor:pointer;user-select:none}.iv-t th[data-ivsort]:hover{color:#0B1B3F;background:#EEF3FB}.iv-t th.on{color:#0B1B3F;background:#EAF1FF}.iv-ar{font-style:normal;font-size:9px;margin-left:4px}.iv-dir{margin-left:0;border:1.5px solid #E2E8F0;background:#fff;border-radius:10px;padding:7px 12px;font:700 13px Inter,sans-serif;color:#334155;cursor:pointer;white-space:nowrap}.iv-dir:hover{border-color:#94A3B8}
 .iv-rk{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:7px;background:#EEF2F7;font:700 12px Inter,sans-serif;color:#334155}
-.iv-st{display:flex;align-items:center;gap:9px;min-width:0;text-decoration:none;color:inherit}.iv-st b{color:#0B1B3F;font-weight:800}.iv-st span{color:#64748B;font-size:12.5px;overflow:hidden;text-overflow:ellipsis;max-width:150px;display:inline-block;vertical-align:bottom}
+.iv-st{display:flex;align-items:center;gap:9px;min-width:0;text-decoration:none;color:inherit}.iv-st b{color:#0B1B3F;font-weight:800}.iv-st span{color:#64748B;font-size:12.5px;overflow:hidden;text-overflow:ellipsis;max-width:125px;display:inline-block;vertical-align:bottom}
 .iv-lg{flex:none;width:30px;height:30px;border-radius:9px;overflow:hidden;display:grid;place-items:center;color:#fff;font:800 10px Inter,sans-serif;background:linear-gradient(135deg,#2F6BFF,#00B3C7)}.iv-lg img{width:100%;height:100%;object-fit:contain;background:#fff}
 .iv-sc{display:inline-block;min-width:44px;padding:3px 8px;border-radius:999px;font:800 12.5px Inter,sans-serif}.iv-up{color:#047857;font-weight:800}.iv-dn{color:#B91C1C;font-weight:800}
-.iv-note{margin:10px 2px 0;font-size:12.5px;color:#64748B}
+.iv-t td.dt{white-space:normal;min-width:78px;max-width:96px;line-height:1.25}.iv-note{margin:10px 2px 0;font-size:12.5px;color:#64748B}
 @media(max-width:1250px){.iv-st span{max-width:110px}}@media(max-width:700px){.iv-cnt{margin-left:0;width:100%}.iv-st span{display:none}.iv-t .hm{display:none}}`;
   const css = () => { if (!$('#iv-css')) { const s = document.createElement('style'); s.id = 'iv-css'; s.textContent = CSS; document.head.appendChild(s); } };
   const stk = s => { const t = s.t; return `<a class="iv-st" href="#/stock/${esc(t)}"><span class="iv-lg"><img alt="" src="https://financialmodelingprep.com/image-stock/${esc(t)}.png" onerror="this.remove()">${esc(t.slice(0, 4))}</span><b>${esc(t)}</b><span>${esc(s.n || '')}</span></a>`; };
@@ -77,7 +77,7 @@
     ['bu', 'Bought', '', r => r.b ? `<span class="iv-up">${money(r.b.usd)}</span>` : '—', r => v0(r, 'b', 'usd')], ['su', 'Sold', '', r => r.sl ? `<span class="iv-dn">${money(r.sl.usd)}</span>` : '—', r => v0(r, 'sl', 'usd')],
     ['bp', 'Buyers', 'hm', r => v0(r, 'b', 'ppl') ?? '—', r => v0(r, 'b', 'ppl')], ['sp', 'Sellers', 'hm', r => v0(r, 'sl', 'ppl') ?? '—', r => v0(r, 'sl', 'ppl')],
     ['bn', 'Purchases', 'hm', r => v0(r, 'b', 'n') ?? '—', r => v0(r, 'b', 'n')], ['sn', 'Sales', 'hm', r => v0(r, 'sl', 'n') ?? '—', r => v0(r, 'sl', 'n')],
-    ['lb', 'Last Purchase', 'hm', r => r.b && r.b.last ? sd(r.b.last) : '—', r => v0(r, 'b', 'last')], ['ls', 'Last Sale', 'hm', r => r.sl && r.sl.last ? sd(r.sl.last) : '—', r => v0(r, 'sl', 'last')], ['px', 'Latest Price', 'hm', r => nz(r.lastPx) ? '$' + (+r.lastPx).toFixed(2) : '—', r => r.lastPx]];
+    ['lb', 'Last Purchase', 'hm dt', r => r.b && r.b.last ? sd(r.b.last) : '—', r => v0(r, 'b', 'last')], ['ls', 'Last Sale', 'hm dt', r => r.sl && r.sl.last ? sd(r.sl.last) : '—', r => v0(r, 'sl', 'last')], ['px', 'Latest Price', 'hm', r => nz(r.lastPx) ? '$' + (+r.lastPx).toFixed(2) : '—', r => r.lastPx]];
 
   /* ---------- pages ---------- */
   const PG = {
