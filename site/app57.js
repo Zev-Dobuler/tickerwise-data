@@ -83,12 +83,19 @@ function chartIS(r, P) {
   g += `<line x1="${L}" x2="${W - R}" y1="${y0}" y2="${y0}" stroke="#94A3B8"/>`;
   const pts = E.map((e, i) => nz(r.gm[i]) ? [L + cw * i + cw / 2, yg(r.gm[i])] : null).filter(Boolean);
   g += `<polyline points="${pts.map(p => p.map(v => v.toFixed(1)).join(',')).join(' ')}" fill="none" stroke="#F28C28" stroke-width="2.5"/>` + pts.map(p => `<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="3.5" fill="#fff" stroke="#F28C28" stroke-width="2"/>`).join('');
-  /* Numbers on the chart (Zev, Dec 14, 2026): revenue above each revenue bar, gross margin % by each line point (moved below the point if it would hit the revenue label) */
-  const fsz = n > 10 ? 10 : 11; let lab = '';
-  E.forEach((e, i) => { const cx = L + cw * i + cw / 2, v = r.rev[i]; let ry = null;
-    if (nz(v)) { const bx = cx - bw - 2; ry = Math.min(y(v), y0) - 5; lab += `<text x="${bx.toFixed(1)}" y="${ry.toFixed(1)}" text-anchor="middle" font-size="${fsz}" font-weight="800" fill="#1E4FD8" paint-order="stroke" stroke="#fff" stroke-width="3">${money(v, Math.abs(v) >= 1e11 ? 0 : 1)}</text>`; }
-    if (nz(r.gm[i])) { const py = yg(r.gm[i]); let gy = py - 9; if (ry != null && Math.abs(gy - ry) < 13) gy = py + 17;
-      lab += `<text x="${cx.toFixed(1)}" y="${gy.toFixed(1)}" text-anchor="middle" font-size="${fsz}" font-weight="800" fill="#C2410C" paint-order="stroke" stroke="#fff" stroke-width="3">${Math.round(r.gm[i])}%</text>`; } });
+  /* Numbers on the chart (Zev, Dec 14, 2026): revenue above each revenue bar; operating and net income above theirs in smaller, thinner type;
+     gross margin % by each line point, moved below the point when it would hit a bar label */
+  const fsz = n > 10 ? 10 : 11, ssz = n > 10 ? 8 : 9; let lab = '';
+  const T2 = (x, yv, sz, w, c, s) => `<text x="${x.toFixed(1)}" y="${yv.toFixed(1)}" text-anchor="middle" font-size="${sz}" font-weight="${w}" fill="${c}" paint-order="stroke" stroke="#fff" stroke-width="3">${s}</text>`;
+  const ty = v => v < 0 ? y(v) + ssz + 3 : y(v) - 4;
+  E.forEach((e, i) => { const cx = L + cw * i + cw / 2, v = r.rev[i], o = r.op[i], ni = r.ni[i]; const used = [];
+    if (nz(v)) { const ry = Math.min(y(v), y0) - 5; used.push(ry); lab += T2(cx - bw - 2, ry, fsz, 800, '#1E4FD8', money(v, Math.abs(v) >= 1e11 ? 0 : 1)); }
+    let oy = nz(o) ? ty(o) : null, ny = nz(ni) ? ty(ni) : null;
+    if (oy != null && ny != null && bw < 34 && Math.abs(oy - ny) < ssz + 2) { if (oy <= ny) oy = ny - ssz - 2; else ny = oy - ssz - 2; }
+    if (oy != null) { used.push(oy); lab += T2(cx, oy, ssz, 600, o < 0 ? '#B91C1C' : '#0E7490', money(o, Math.abs(o) >= 1e10 ? 0 : 1)); }
+    if (ny != null) { used.push(ny); lab += T2(cx + bw + 2, ny, ssz, 600, ni < 0 ? '#B91C1C' : '#047857', money(ni, Math.abs(ni) >= 1e10 ? 0 : 1)); }
+    if (nz(r.gm[i])) { const py = yg(r.gm[i]), hit = yy => used.some(u => Math.abs(u - yy) < 12); let gy = py - 9; if (hit(gy)) gy = py + 17; if (hit(gy)) gy = py - 21;
+      lab += T2(cx, gy, fsz, 800, '#C2410C', Math.round(r.gm[i]) + '%'); } });
   g += lab + hits;
   return `<div class="fs-leg"><span><i style="background:#2F6BFF"></i>Revenue</span><span><i style="background:#0E7490"></i>Operating Income</span><span><i style="background:#059669"></i>Net Income</span><span><i class="ln" style="background:#F28C28"></i>Gross Margin % (right axis)</span></div><svg viewBox="0 0 ${W} ${H}" class="fs-svg" font-family="Inter,sans-serif">${g}</svg>`;
 }
