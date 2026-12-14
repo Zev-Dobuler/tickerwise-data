@@ -80,7 +80,7 @@ function eqCols() {
 }
 (() => { const s = document.createElement('style'); s.textContent = 'table.s2k-eq{table-layout:fixed;width:100%}table.cy-tight tbody td{padding-top:6.25px!important;padding-bottom:6.25px!important;line-height:18px!important}table.cy-tight tbody td:not(:first-child),table.cy-tight tbody td:not(:first-child) b{font-size:12px!important}table.s2k-eq th,table.s2k-eq td{text-align:center!important;vertical-align:middle!important}table.s2k-eq tr>td:first-child{text-align:left!important}table.s2k-eq tr>th:first-child{text-align:left!important;vertical-align:middle!important}@media(max-width:600px){table.s2k-eq th,table.s2k-eq td{white-space:normal!important;overflow-wrap:break-word;font-size:12px!important;padding:8px 3px!important}table.s2k-eq th{font-size:10.5px!important;letter-spacing:.02em}table.s2k-eq td small,table.s2k-eq td .muted{display:block;font-size:10.5px}}'; document.head.appendChild(s); })();
 /* Stock page section tabs 20% shorter (Zev, December 14th, 2026): 44px → 35px. */
-(() => { const s = document.createElement('style'); s.textContent = '.tabs-box .tabs a{min-height:35px!important;padding-top:5px!important;padding-bottom:5px!important}'; document.head.appendChild(s); })();
+(() => { const s = document.createElement('style'); s.textContent = '.tabs-box .tabs a{min-height:38.5px!important;padding-top:6.75px!important;padding-bottom:6.75px!important}'; document.head.appendChild(s); })();
 /* ---------- 2. Calendar-Year Returns: Average row ---------- */
 function cyAvg() {
   if (!/^#\/markets\/since2000/.test(location.hash)) return; const card = $$('#app .card').find(c => /^Calendar-Year Returns/.test(cardTitle(c))); if (!card) return;
