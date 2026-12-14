@@ -70,6 +70,8 @@ document.addEventListener('click', e => { const d = e.target.closest && e.target
 document.addEventListener('change', e => { const x = e.target; if (!x.closest || !x.closest('.ow-dd')) return; const id = x.dataset.owall || (x.dataset.owck || '').split(':')[0], B = id === 'cap' ? CAPB : WSB;
   if (x.dataset.owall) FL[id] = FL[id].length === B.length ? [] : B.map(b => b[0]); else { const k = x.dataset.owck.split(':')[1]; FL[id] = FL[id].includes(k) ? FL[id].filter(v => v !== k) : B.map(b => b[0]).filter(v => v === k || FL[id].includes(v)); } apply(); });
 
+/* Search box: no purple focus outline (Zev, December 14th, 2026); the box keeps its own blue focus border. */
+(() => { const s = document.createElement('style'); s.textContent = '#navq:focus,#navq:focus-visible{outline:none!important;box-shadow:none!important}'; document.head.appendChild(s); })();
 /* ---------- 2. Calendar-Year Returns: Average row ---------- */
 function cyAvg() {
   if (!/^#\/markets\/since2000/.test(location.hash)) return; const card = $$('#app .card').find(c => /^Calendar-Year Returns/.test(cardTitle(c))); if (!card) return;
