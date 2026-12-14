@@ -658,3 +658,5 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
       const c = document.createElement('td'); c.className = 'num'; c.textContent = r && r[5] != null ? '$' + (+r[5]).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) : '—'; if (td[vi]) td[vi].before(c); }); };
   let k = 0; new MutationObserver(() => { if (!k) k = setTimeout(() => { k = 0; go(); }, 300); }).observe(document.getElementById('app'), { childList: true, subtree: true });
   window.addEventListener('hashchange', () => setTimeout(go, 500)); })();
+/* Compare: the winner's cell keeps its green highlight, without the green bar on its left edge (Zev, Dec 14, 2026). Restore: delete this block. */
+(function () { const s = document.createElement('style'); s.id = 'tw-cmp-nobar'; s.textContent = '#app .cmp-best{box-shadow:none!important;border-left:0!important}'; document.head.appendChild(s); })();
