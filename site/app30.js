@@ -640,3 +640,8 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
    It stays on stock Earnings tabs. Restore: delete this block. */
 (function () { if (document.getElementById('tw-scr-off')) return; const s = document.createElement('style'); s.id = 'tw-scr-off';
   s.textContent = '.scr-views ~ .pro-t[data-what="Earnings Preview"],.pro-t[data-what="Earnings Preview"]:has(~ .scr-views){display:none!important}'; document.head.appendChild(s); })();
+/* Market Regime & Recession Watch (Zev, Dec 14, 2026): the Unemployment Rate chart (with the Sahm Rule beside it) is the first thing on the page. Restore: delete this block. */
+(function () { const go = () => { if (!/^#\/markets\/regime/.test(location.hash)) return; const w = [...document.querySelectorAll('#app .sec .wrap')].find(e => e.offsetParent !== null); if (!w) return;
+  const row = [...w.children].find(c => [...c.querySelectorAll('h3,h4')].some(x => /^Unemployment Rate/.test(x.textContent.trim()))); if (row && w.firstElementChild !== row) w.prepend(row); };
+  let t = 0; new MutationObserver(() => { if (!t) t = setTimeout(() => { t = 0; go(); }, 250); }).observe(document.getElementById('app'), { childList: true, subtree: true });
+  window.addEventListener('hashchange', () => setTimeout(go, 400)); })();
