@@ -45,7 +45,7 @@
 .iv-st{display:flex;align-items:center;gap:9px;min-width:0;text-decoration:none;color:inherit}.iv-st b{color:#0B1B3F;font-weight:800}.iv-st .iv-nm{color:#64748B;font-size:12.5px;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1 1 auto;white-space:nowrap;display:block;vertical-align:bottom}
 .iv-lg{flex:none;width:30px;height:30px;border-radius:9px;overflow:hidden;display:grid;place-items:center;color:#fff;font:800 10px Inter,sans-serif;background:linear-gradient(135deg,#2F6BFF,#00B3C7)}.iv-lg img{width:100%;height:100%;object-fit:contain;background:#fff}
 .iv-sc{display:inline-block;min-width:44px;padding:3px 8px;border-radius:999px;font:800 12.5px Inter,sans-serif}.iv-up{color:#047857;font-weight:800}.iv-dn{color:#B91C1C;font-weight:800}
-.iv-t td.dt{white-space:normal;min-width:78px;max-width:96px;line-height:1.25}.iv-note{margin:10px 2px 0;font-size:12.5px;color:#64748B}
+.iv-t td.dt{white-space:normal;overflow-wrap:normal;word-break:normal;hyphens:none;font-size:12.5px;line-height:1.25}.iv-note{margin:10px 2px 0;font-size:12.5px;color:#64748B}
 @media(max-width:700px){.iv-t{table-layout:auto}.iv-t col.iv-c1{width:auto}.iv-t col.iv-ch{display:none}.iv-cnt{margin-left:0;width:100%}.iv-st .iv-nm{display:none}.iv-t .hm{display:none}}`;
   const css = () => { if (!$('#iv-css')) { const s = document.createElement('style'); s.id = 'iv-css'; s.textContent = CSS; document.head.appendChild(s); } };
   const stk = s => { const t = s.t; return `<a class="iv-st" href="#/stock/${esc(t)}"><span class="iv-lg"><img alt="" src="https://financialmodelingprep.com/image-stock/${esc(t)}.png" onerror="this.remove()">${esc(t.slice(0, 4))}</span><b>${esc(t)}</b><span class="iv-nm">${esc(s.n || '')}</span></a>`; };
