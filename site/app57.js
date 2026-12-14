@@ -82,7 +82,14 @@ function chartIS(r, P) {
     hits += `<rect class="hv" x="${L + cw * i}" y="${T}" width="${cw}" height="${H - T - B}" fill="transparent" data-c="${cl(gro(r.rev[i], pvk(r, 'rev', i))).replace('fs-up', 'up').replace('fs-dn', 'dn')}" data-tip="${esc([plab(e, P), '~' + (e.startsWith('TTM') ? '12 months to ' + dlong(e) : (P === 'A' ? 'Fiscal year' : 'Quarter') + ' ended ' + dlong(e)), 'Revenue: ' + money(r.rev[i]), 'Gross margin: ' + pct(r.gm[i]), 'Operating income: ' + money(r.op[i]) + ' (' + pct(r.om[i]) + ')', 'Net income: ' + money(r.ni[i]) + ' (' + pct(r.nm[i]) + ')', 'Diluted EPS: ' + (nz(r.eps[i]) ? '$' + r.eps[i].toFixed(2) : '—'), nz(gro(r.rev[i], pvk(r, 'rev', i))) ? '!Revenue growth: ' + sgp(gro(r.rev[i], pvk(r, 'rev', i))) : ''].filter(Boolean).join('|'))}"/>`; });
   g += `<line x1="${L}" x2="${W - R}" y1="${y0}" y2="${y0}" stroke="#94A3B8"/>`;
   const pts = E.map((e, i) => nz(r.gm[i]) ? [L + cw * i + cw / 2, yg(r.gm[i])] : null).filter(Boolean);
-  g += `<polyline points="${pts.map(p => p.map(v => v.toFixed(1)).join(',')).join(' ')}" fill="none" stroke="#F28C28" stroke-width="2.5"/>` + pts.map(p => `<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="3.5" fill="#fff" stroke="#F28C28" stroke-width="2"/>`).join(''); g += hits;
+  g += `<polyline points="${pts.map(p => p.map(v => v.toFixed(1)).join(',')).join(' ')}" fill="none" stroke="#F28C28" stroke-width="2.5"/>` + pts.map(p => `<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="3.5" fill="#fff" stroke="#F28C28" stroke-width="2"/>`).join('');
+  /* Numbers on the chart (Zev, Dec 14, 2026): revenue above each revenue bar, gross margin % by each line point (moved below the point if it would hit the revenue label) */
+  const fsz = n > 10 ? 10 : 11; let lab = '';
+  E.forEach((e, i) => { const cx = L + cw * i + cw / 2, v = r.rev[i]; let ry = null;
+    if (nz(v)) { const bx = cx - bw - 2; ry = Math.min(y(v), y0) - 5; lab += `<text x="${bx.toFixed(1)}" y="${ry.toFixed(1)}" text-anchor="middle" font-size="${fsz}" font-weight="800" fill="#1E4FD8" paint-order="stroke" stroke="#fff" stroke-width="3">${money(v, Math.abs(v) >= 1e11 ? 0 : 1)}</text>`; }
+    if (nz(r.gm[i])) { const py = yg(r.gm[i]); let gy = py - 9; if (ry != null && Math.abs(gy - ry) < 13) gy = py + 17;
+      lab += `<text x="${cx.toFixed(1)}" y="${gy.toFixed(1)}" text-anchor="middle" font-size="${fsz}" font-weight="800" fill="#C2410C" paint-order="stroke" stroke="#fff" stroke-width="3">${Math.round(r.gm[i])}%</text>`; } });
+  g += lab + hits;
   return `<div class="fs-leg"><span><i style="background:#2F6BFF"></i>Revenue</span><span><i style="background:#0E7490"></i>Operating Income</span><span><i style="background:#059669"></i>Net Income</span><span><i class="ln" style="background:#F28C28"></i>Gross Margin % (right axis)</span></div><svg viewBox="0 0 ${W} ${H}" class="fs-svg" font-family="Inter,sans-serif">${g}</svg>`;
 }
 function chartBS(r, P) {
