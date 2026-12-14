@@ -72,7 +72,7 @@
   /* Buying and Selling side by side (Zev, Dec 14, 2026): one row per stock; Net = dollars bought minus dollars sold (last 12 months).
      Only trades the Form 4 feed marks as a buy or a sell count; option exercises, tax withholding, gifts and grants are left out (kit/bx.py side "O"). */
   const v0 = (r, k0, k) => r[k0] ? r[k0][k] : null;
-  const MS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], sd = d => { const x = new Date(String(d).slice(0, 10) + 'T00:00:00Z'); return isNaN(x) ? esc(d) : MS[x.getUTCMonth()] + ' ' + x.getUTCDate() + ', ' + x.getUTCFullYear(); };
+  const MS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], sd = d => { const x = new Date(String(d).slice(0, 10) + 'T00:00:00Z'); if (isNaN(x)) return esc(d); const cy = +String((window.TW || {}).asof || new Date().toISOString()).slice(0, 4); return MS[x.getUTCMonth()] + ' ' + x.getUTCDate() + (x.getUTCFullYear() === cy ? '' : ', ' + x.getUTCFullYear()); }; /* the site date rule (Dec 12) writes these as "August 26th"; current-year dates drop the year */
   const INS_COLS = () => [['net', 'Net', '', r => { const v = r.net; return !nz(v) ? '—' : `<span class="${v > 0 ? 'iv-up' : v < 0 ? 'iv-dn' : ''}">${v > 0 ? '+' : ''}${money(v)}</span>`; }, r => r.net],
     ['bu', 'Bought', '', r => r.b ? `<span class="iv-up">${money(r.b.usd)}</span>` : '—', r => v0(r, 'b', 'usd')], ['su', 'Sold', '', r => r.sl ? `<span class="iv-dn">${money(r.sl.usd)}</span>` : '—', r => v0(r, 'sl', 'usd')],
     ['bp', 'Buyers', 'hm', r => v0(r, 'b', 'ppl') ?? '—', r => v0(r, 'b', 'ppl')], ['sp', 'Sellers', 'hm', r => v0(r, 'sl', 'ppl') ?? '—', r => v0(r, 'sl', 'ppl')],
