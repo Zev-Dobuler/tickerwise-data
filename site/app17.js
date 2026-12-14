@@ -515,7 +515,7 @@ function teasers(p) {
   else if (p === 'compare') h = lock('⚖️ AI "Make the Case": a written verdict on which stock is the better buy');
   else if (p === 'xray') h = lock('🧾 Tax-loss harvesting helper (needs a linked broker account)') + lock('🤖 AI portfolio coach');
   else if (p === 'paper') h = lock('🤖 AI portfolio coach: weekly review of your trades');
-  else if (p === 'markets') h = lock('🇮🇱 Tel Aviv Stock Exchange (TASE) stocks', 'need a licensed data feed and come with the upgraded plan.') + lock('🦄 Private-company valuations (SpaceX, OpenAI, Stripe…)', 'need a licensed data feed and come with the upgraded plan.');
+  else if (p === 'markets') h = /* TASE lock removed (Zev, Dec 14, 2026); restore: lock('🇮🇱 Tel Aviv Stock Exchange (TASE) stocks', 'need a licensed data feed and come with the upgraded plan.') + */ lock('🦄 Private-company valuations (SpaceX, OpenAI, Stripe…)', 'need a licensed data feed and come with the upgraded plan.');
   else if (p === 'dashboard') h = lock('💵 Dividend income planner (income by month, yield on cost)', 'needs dividend data and comes with the upgraded plan.');
   else if (p === 'tools') h = lock('🧩 Browser extension: see the Tickerwise Score on any website that mentions a ticker');
   if (!h) return; const el = document.createElement('div'); el.id = 'r2-tz'; el.style.cssText = 'display:flex;flex-direction:column;gap:10px;margin-top:22px;clear:both'; el.innerHTML = h; W.appendChild(el);
