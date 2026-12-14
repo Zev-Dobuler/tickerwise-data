@@ -645,3 +645,16 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   const row = [...w.children].find(c => [...c.querySelectorAll('h3,h4')].some(x => /^Unemployment Rate/.test(x.textContent.trim()))); if (row && w.firstElementChild !== row) w.prepend(row); };
   let t = 0; new MutationObserver(() => { if (!t) t = setTimeout(() => { t = 0; go(); }, 250); }).observe(document.getElementById('app'), { childList: true, subtree: true });
   window.addEventListener('hashchange', () => setTimeout(go, 400)); })();
+/* Insiders tab, "Latest Informative Transactions" (Zev, Dec 14, 2026): a Price column = price per share paid or received, from the Form 4
+   (value ÷ shares, row field [5] written by kit/bx.py every night). The column only appears once the data has prices. Restore: delete this block. */
+(function () { const MO = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const go = () => { const m = location.hash.match(/^#\/stock\/([^/?#]+)\/insiders/); if (!m) return; const t = decodeURIComponent(m[1]).toUpperCase();
+    const I = (((window.TW || {}).X || {})[t] || {}).i; if (!I || !I[5]) return; const rows = I[5].filter(r => r[5] != null); if (!rows.length) return;
+    const card = [...document.querySelectorAll('#app .card')].find(c => /Latest Informative Transactions/.test(c.textContent)); const tb = card && card.querySelector('table'); if (!tb || tb.dataset.twpx) return;
+    const hr = tb.querySelector('thead tr') || tb.querySelector('tr'); const ths = [...hr.children]; const vi = ths.findIndex(x => /^Value$/i.test(x.textContent.trim())); if (vi < 0) return; tb.dataset.twpx = 1;
+    const th = document.createElement('th'); th.className = 'num'; th.textContent = 'Price'; th.title = 'Price per share, from the Form 4 filing'; ths[vi].before(th);
+    [...tb.querySelectorAll('tbody tr')].forEach(tr => { const td = [...tr.children], nm = (tr.querySelector('b') || {}).textContent || '', dt = (td[0] || {}).textContent || '';
+      const r = I[5].find(x => x[0].toLowerCase() === nm.trim().toLowerCase().slice(0, 26) && x[4] && (() => { const d = new Date(x[4] + 'T00:00:00Z'); return dt.startsWith(MO[d.getUTCMonth()]) && new RegExp('\\b' + d.getUTCDate() + '(st|nd|rd|th)?\\b').test(dt) && dt.includes(String(d.getUTCFullYear())); })());
+      const c = document.createElement('td'); c.className = 'num'; c.textContent = r && r[5] != null ? '$' + (+r[5]).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) : '—'; if (td[vi]) td[vi].before(c); }); };
+  let k = 0; new MutationObserver(() => { if (!k) k = setTimeout(() => { k = 0; go(); }, 300); }).observe(document.getElementById('app'), { childList: true, subtree: true });
+  window.addEventListener('hashchange', () => setTimeout(go, 500)); })();

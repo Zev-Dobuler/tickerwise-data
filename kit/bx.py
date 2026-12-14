@@ -43,10 +43,15 @@ def ins_pack(row):
         side = 'B' if re.search(r'buy', act, re.I) else 'S' if re.search(r'sell', act, re.I) else 'O'
         if side == 'B': buys += 1; bv += t.get('value') or 0
         if side == 'S': sells += 1; sv += t.get('value') or 0
-        out.append([(t.get('name') or '').title()[:26], (t.get('role') or '').lstrip('* ')[:18], side, t.get('shares'), None if t.get('value') is None else round(t['value'] / 1e6, 3), t.get('date')])
+        out.append([(t.get('name') or '').title()[:26], (t.get('role') or '').lstrip('* ')[:18], side, t.get('shares'), None if t.get('value') is None else round(t['value'] / 1e6, 3), t.get('date'), t.get('value')])
     out.sort(key=lambda x: x[5] or '', reverse=True)
     # i[7] = every buy in the window (Insider Cluster Buys lists each buyer; Zev, Nov 24, 2026)
-    return [row.get('all'), buys, sells, M(bv), M(sv), [[x[0], x[1], x[2], x[4], x[5]] for x in out[:5]], row.get('read'), [[x[0], x[1], x[2], x[4], x[5]] for x in out if x[2] == 'B'], [[x[0], x[1], x[2], x[4], x[5]] for x in out if x[2] == 'S']]  # i[8] = every sale (Ownership Signals counts sellers and sales; Zev, Dec 4, 2026)
+    # row = [name, role, side, value $M, date, price per share] (Zev, Dec 14, 2026: price = value / shares, as reported on the Form 4; None if shares missing)
+    def pp(x):
+        try: sh = abs(float(x[3] or 0)); v = float(x[6] or 0); return round(abs(v) / sh, 2) if sh and v else None
+        except (TypeError, ValueError): return None
+    R6 = lambda x: [x[0], x[1], x[2], x[4], x[5], pp(x)]
+    return [row.get('all'), buys, sells, M(bv), M(sv), [R6(x) for x in out[:5]], row.get('read'), [R6(x) for x in out if x[2] == 'B'], [R6(x) for x in out if x[2] == 'S']]  # i[8] = every sale (Ownership Signals counts sellers and sales; Zev, Dec 4, 2026)
 for r in L('insiders'):
     if r['ticker'] in U: X[r['ticker']]['i'] = ins_pack(r)
 wx = L('wishx')
