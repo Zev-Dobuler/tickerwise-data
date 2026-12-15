@@ -9,14 +9,14 @@
   if (window.TW_APP61) return; window.TW_APP61 = 1;
   const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-  const NAME = { '#/markets': 'Overview', '#/markets/sentiment': 'Fear & Greed', '#/markets/breadth': 'Breadth', '#/market-worries': 'Risks & Worries', '#/markets/regime': 'Regime & Recession', '#/markets/valuation': 'Valuation', '#/rate-sensitivity': 'Rate Sensitivity',
+  const NAME = { '#/markets': 'Overview', '#/markets/sentiment': 'Fear & Greed', '#/markets/breadth': 'Breadth', '#/market-worries': 'Risks & Worries', '#/markets/valuation': 'Valuation', '#/rate-sensitivity': 'Rate Sensitivity',
     '#/markets/calendar': 'Calendar', '#/investors': 'Famous Investors', '#/breakouts': 'Breakouts', '#/xray': 'Portfolio Check', '#/short-interest': 'Short Interest', '#/highs-lows': 'Highs & Lows' };
   const ALIAS = { theme: '#/themes', investor: '#/investors' };
   let CACHE = null;
   const groups = () => { if (CACHE) return CACHE; const out = {};
     ['Markets', 'Research'].forEach(mk => { const d = $(`#tw-nav2 .dd[data-mk="${mk}"]`); if (!d) return; const seen = new Set(), G = [];
-      $$('.twm-mc', d).forEach(c => { const L = []; $$('a.twm-mi', c).forEach(a => { const h = a.getAttribute('href'); if (!h || seen.has(h)) return; seen.add(h);
-          L.push({ h, i: (a.querySelector('i') || {}).textContent || '', n: NAME[h] || ((a.querySelector('b') || {}).textContent || '').replace(/\s*🔒\s*/g, '').trim(), d: ((a.querySelector('small') || {}).textContent || '').trim() }); });
+      $$('.twm-mc', d).forEach(c => { const L = []; $$('a.twm-mi', c).forEach(a => { const h = a.getAttribute('href'), go = a.dataset.tgo || ''; if (!h || seen.has(h + '|' + go)) return; seen.add(h + '|' + go);
+          L.push({ h, go, i: (a.querySelector('i') || {}).textContent || '', n: (!go && NAME[h]) || ((a.querySelector('b') || {}).textContent || '').replace(/\s*🔒\s*/g, '').trim(), d: ((a.querySelector('small') || {}).textContent || '').trim() }); });
         if (L.length) G.push({ g: ((c.querySelector('h5') || {}).textContent || '').trim(), L }); });
       if (G.length) out[mk] = G; });
     if (out.Markets && out.Research) CACHE = out; return out; };
@@ -39,9 +39,16 @@
     if (!w || !ph) { if (old && (!ph || !ph.contains(old))) old.remove(); return; }
     if (old && ph.contains(old) && old.dataset.k === location.hash) return; if (old) old.remove();
     const G = groups()[w.mk]; const n = document.createElement('nav'); n.id = 'tw-tb'; n.className = 'tw-tb'; n.dataset.k = location.hash; n.setAttribute('aria-label', w.mk + ' sections');
-    n.innerHTML = G.map(g => `<div class="tw-tbg" role="group" aria-label="${esc(g.g)}"><span class="tw-tbl">${esc(g.g)}</span>${g.L.map(x => `<a class="tw-tbt${x.h === w.act ? ' on' : ''}" href="${x.h}" title="${esc(x.d)}"${x.h === w.act ? ' aria-current="page"' : ''}><i aria-hidden="true">${x.i}</i>${esc(x.n)}</a>`).join('')}</div>`).join('');
+    n.innerHTML = G.map(g => `<div class="tw-tbg" role="group" aria-label="${esc(g.g)}"><span class="tw-tbl">${esc(g.g)}</span>${g.L.map(x => { const on = x.h === w.act && !x.go; return `<a class="tw-tbt${on ? ' on' : ''}" href="${x.h}"${x.go ? ` data-tgo="${esc(x.go)}"` : ''} title="${esc(x.d)}"${on ? ' aria-current="page"' : ''}><i aria-hidden="true">${x.i}</i>${esc(x.n)}</a>`; }).join('')}</div>`).join('');
     ph.appendChild(n); ph.classList.add('tw-tb-on');
-    const a = n.querySelector('.tw-tbt.on'); if (a && n.scrollWidth > n.clientWidth) n.scrollLeft = Math.max(0, a.offsetLeft - 24); };
+    const a = n.querySelector('.tw-tbt.on'); if (a && n.scrollWidth > n.clientWidth) n.scrollLeft = Math.max(0, a.offsetLeft - 24); spy(); };
+  /* section tabs light up when their section is on screen (Zev, Dec 15, 2026: menu has Inflation Rate / Unemployment Rate / Recession Watch as separate links, so the tabs do too) */
+  const secOf = go => { const lg = go.toLowerCase(); const el = [...document.querySelectorAll('#app h2, #app h3, #app h4, #app .card-h b')].find(x => x.textContent.trim().toLowerCase().startsWith(lg)); return el ? (el.closest('.card') || el) : null; };
+  const spy = () => { const n = $('#tw-tb'); if (!n) return; const here = location.hash.split('?')[0]; const T = [...n.querySelectorAll('.tw-tbt')].filter(a => a.getAttribute('href') === here || (cur().two === a.getAttribute('href')));
+    if (!T.length) return; let best = T.find(a => !a.dataset.tgo) || null; let bestTop = -Infinity;
+    T.filter(a => a.dataset.tgo).forEach(a => { const s = secOf(a.dataset.tgo); if (!s) return; const r = s.getBoundingClientRect(); if (r.top < 200 && r.bottom > 120 && r.top > bestTop) { bestTop = r.top; best = a; } });
+    T.forEach(a => { const on = a === best; a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }); };
+  let sp = 0; window.addEventListener('scroll', () => { if (!sp) sp = requestAnimationFrame(() => { sp = 0; spy(); }); }, { passive: true });
   let t = 0; const app = document.getElementById('app');
   if (app) new MutationObserver(() => { if (!t) t = setTimeout(() => { t = 0; paint(); }, 200); }).observe(app, { childList: true, subtree: true });
   window.addEventListener('hashchange', () => setTimeout(paint, 250)); setTimeout(paint, 1200);
