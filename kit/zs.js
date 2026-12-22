@@ -10,7 +10,7 @@
         const d = new DOMParser().parseFromString(await r.text(), 'text/html');
         const B = [...d.querySelectorAll('.zr_rankbox')].map(x => { x.querySelectorAll('.tooltiptext').forEach(y => y.remove()); return x.textContent.replace(/\s+/g, ' ').trim(); });
         const st = B.find(s => /^Style Scores/.test(s)) || '', ir = B.find(s => /^Industry Rank/.test(s)) || '';
-        const g = n => (st.match(new RegExp('([A-F]) ' + n)) || [])[1] || null;
+        const g = n => (st.match(new RegExp('\\b([A-F]) ' + n)) || [])[1] || null;
         const m = ir.match(/(Top|Bottom) (\d+)% \((\d+) out of (\d+)\)/), ind = (ir.match(/Industry: (.+)$/) || [])[1] || null;
         const o = { v: g('Value'), g: g('Growth'), m: g('Momentum'), vgm: g('VGM'), ir: m ? +m[3] : null, irn: m ? +m[4] : null, ind: ind };
         if (Object.values(o).some(x => x != null)) out[t] = o;
