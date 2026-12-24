@@ -85,6 +85,7 @@ async function notifs() {
   Object.entries(jget('tw_thesis', {})).forEach(([t, x]) => { const h = window.TWR5 && window.TWR5.health ? window.TWR5.health(t, x) : null; if (h && h.st === 'br') N.push({ id: 'th:' + t + h.f[0], i: '🧭', t: `Thesis broken on ${t}: ${h.f[0]}`, h: '#/theses', d: td }); });
   jget('tw_pred_res', []).slice(-5).forEach(p => N.push({ id: 'pr:' + p.k, i: p.ok ? '🎯' : '❌', t: `Prediction ${p.ok ? 'correct' : 'missed'}: ${p.t} ${p.v === 'beat' ? 'beat' : 'miss'} (+${p.pts || 0} pts)`, h: '#/predict', d: p.d }));
   if (member()) { try { const mine = await q('CommunityPosts', { kind: { $eq: 'qa' }, nick: { $eq: nick() } }, 30); if (mine && mine.length) { const ans = await q('CommunityPosts', { kind: { $eq: 'ans' }, parent: { $in: mine.map(m => m._id) } }, 50); (ans || []).filter(a => a.nick !== nick()).forEach(a => N.push({ id: 'qa:' + a._id, i: '💬', t: `${a.nick} answered your question: “${String(a.text).slice(0, 70)}”`, h: '#/community', d: String(a._at || '').slice(0, 10) })); } } catch (e) {} }
+  try { if (window.TWAG) { await window.TWAG.check(); N.push(...window.TWAG.news()); } } catch (e) {} /* Agentic Alerts (app65) */
   return N.sort((a, b) => (b.d || '') < (a.d || '') ? -1 : 1);
 }
 let NC = []; async function bell() {
