@@ -1,0 +1,21 @@
+"""Everything the nightly debate writer may use, as plain text. Usage: python3 kit/debate_brief.py > /tmp/brief.txt
+AMD's fact sheet (debate_facts.py), NVIDIA's for comparison, the latest closes, the biggest one-day moves, and the debate now on the site.
+Prints STATUS: SAME (nothing to do) when the site's debate already uses the newest close."""
+import json, gzip, itertools, datetime, os, subprocess, tempfile
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'; T, PEER = 'AMD', 'NVDA'
+def brief():
+    with tempfile.TemporaryDirectory() as td:
+        subprocess.run(['python3', R + 'kit/debate_facts.py', td + '/f.json'], check=True, stdout=subprocess.DEVNULL); F = json.load(open(td + '/f.json'))
+    P = json.load(gzip.open(R + 'pub.json.gz'))['PX']; x = P['T'][T]; u = 10 ** x[0]; c = [v * u for v in itertools.accumulate(x[4])]
+    D = [datetime.date(1970, 1, 1) + datetime.timedelta(k) for k in P['cd'][-len(c):]]; mv = [(D[i], c[i], (c[i] / c[i - 1] - 1) * 100) for i in range(len(c) - 252, len(c))]
+    old = json.load(open(R + 'debate.json')) if os.path.exists(R + 'debate.json') else {}
+    L = [f"FACTS ON {T} (as of {F['asof']})", F['T'][T]['f'], '', 'LAST 15 CLOSES: ' + '; '.join(f'{d} ${p:.1f} ({m:+.1f}%)' for d, p, m in mv[-15:]),
+         'BIGGEST ONE-DAY MOVES, PAST YEAR: ' + '; '.join(f'{d} {m:+.1f}% to ${p:.1f}' for d, p, m in sorted(mv, key=lambda z: -abs(z[2]))[:10]), '', f'FACTS ON {PEER}, FOR COMPARISON ONLY', F['T'][PEER]['f']]
+    return F['asof'], '\n'.join(L), old, c[-1]
+if __name__ == '__main__':
+    a, b, old, p = brief()
+    print('STATUS: ' + ('SAME' if old.get('asof') == a else 'NEW')); print(b)
+    if old:
+        print(f"\nTHE DEBATE NOW ON THE SITE (as of {old['asof']}, close ${old['close']}; change since then {(p / old['close'] - 1) * 100:+.1f}%). Don't reuse its sentences:")
+        for k in ('duel', 'team'): print(k.upper() + ': ' + ' | '.join(t['w'] + ': ' + t['t'] for t in old[k]['turns']))
+        print('QUESTIONS: ' + ' | '.join(q['q'] for q in old['qa']))
