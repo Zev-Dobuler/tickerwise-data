@@ -46,7 +46,7 @@ const pc = 1, F = {
   up: { n: 'Upside To Analyst Target', g: 'Wall Street', pc, f: s => fv(s, 'Analyst Price Target %'), d: ['>=', 20], r: /upside|analyst( price)? targets?/, pre: 1 },
   sec: { n: 'Sector', g: 'Business', f: s => s.sec, d: ['=', ''], txt: 1 } };
 const OPS = { '>=': 'At Least', '<=': 'At Most', '>': 'Above', '<': 'Below', '=': 'Is' }, SECS = [...new Set(S.map(s => s.sec).filter(Boolean))].sort();
-const num = v => (Math.round(v * 100) / 100).toLocaleString('en-US', { maximumFractionDigits: 2 }), show = (k, v) => v == null ? 'No data' : F[k].txt ? v : k === 'cap' ? '$' + num(v) + 'B' : k === 'px' ? '$' + num(v) : num(Math.round(v * 10) / 10) + (F[k].pc ? '%' : k === 'fpe' || k === 'pe' || k === 'ps' ? 'x' : '');
+const num = v => (Math.round(v * 100) / 100).toLocaleString('en-US', { maximumFractionDigits: 2 }), show = (k, v) => v == null ? 'No data' : F[k].txt ? v : k === 'cap' ? '$' + num(v) + 'B' : k === 'px' ? '$' + v.toLocaleString('en-US', { minimumFractionDigits: v % 1 ? 2 : 0, maximumFractionDigits: 2 }) : num(Math.round(v * 10) / 10) + (F[k].pc ? '%' : k === 'fpe' || k === 'pe' || k === 'ps' ? 'x' : '');
 const pass = (s, l) => { const v = F[l.k].f(s); if (v == null) return null; const x = l.v; return l.op === '=' ? v === x : l.op === '>=' ? v >= x - 1e-9 : l.op === '<=' ? v <= x + 1e-9 : l.op === '>' ? v > x : v < x; };
 const good = L => L.filter(l => F[l.k] && (F[l.k].txt ? l.v : ok(l.v)));
 const say = l => l.k === 'ath' || l.k === 'h52' ? (l.op[0] === '<' ? `within ${num(l.v)}% of its ${l.k === 'ath' ? 'all-time' : '52-week'} high` : `at least ${num(l.v)}% below its ${l.k === 'ath' ? 'all-time' : '52-week'} high`) : l.k === 'sec' ? `in ${l.v}` : `${F[l.k].n.replace(/, \$ Billions|, \$$/, '')} ${OPS[l.op].toLowerCase()} ${show(l.k, l.v)}`;
@@ -126,6 +126,6 @@ async function render() { document.title = 'Agent Hunt — My Agents — Tickerw
   id('add').onclick = () => { const k = ['fpe', 'beats', 'ath', 'ws', 'rev', 'peg', 'om', 'up'].find(x => !D.L.some(l => l.k === x)) || 'rsi'; D.L.push({ k, op: F[k].d[0], v: F[k].d[1] }); layers(); results(); }; id('nm').oninput = e => { D.n = e.target.value; };
   id('save').onclick = () => { const A = get(), L = good(D.L), t = run(L).hit.map(s => s.t), n = (D.n || '').trim() || 'My Agent'; let a = A.find(x => x.id === D.id); if (!a) { if (A.length >= MAX) return say2(`You can keep ${MAX} agents. Delete one first.`); a = { id: Math.random().toString(36).slice(2, 9), on: true, c: TW.asof, log: [] }; A.unshift(a); } Object.assign(a, { n, L, last: { d: TW.asof, t } }); put(A); D = { id: null, n: '', L: L.map(l => ({ ...l })) }; mine(); layers(); say2(`“${n}” is working. ${t.length ? 'It starts with ' + t.length + (t.length === 1 ? ' match' : ' matches') + ' and will tell you about new ones.' : 'Nothing matches today. It will keep looking.'}`); }; }
 const on = () => TWMA.tab() === 'hunt';
-window.TWAG = { list: get, say: L => good(L).map(say), ready: hi, news, check, read, run };
+window.TWAG = { F, pass, show, list: get, say: L => good(L).map(say), ready: hi, news, check, read, run };
 window.addEventListener('hashchange', () => { if (on()) { render(); window.scrollTo(0, 0); } }); if (on()) render(); else if (get().length) setTimeout(check, 2500);
 })();
