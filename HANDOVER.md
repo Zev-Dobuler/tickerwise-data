@@ -208,6 +208,7 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
 - Limits: CAPE/P/E and GPR data start in 2000, CPI/LEI/claims/WALCL in 2000–2003, Fear & Greed ~2020, AAII 26 weeks, so those charts stop at 20Y or less.
 
 ## Dec 24, 2026: My Agents (#/my-agents, main menu link)
+- In the header, My Agents is a dropdown (array `M` in app30) with one link per tab, in the same order as the tabs; the phone menu section is built from the same list. **A new tab needs a line in both TWMA.T (app64) and `M` (app30).**
 - Hub for every agent feature, one tab each: Overview (app66), Team Debate and Bull Vs Bear (app64), Agent Hunt (app65). Add a tab in TWMA.T (app64). Old addresses forward.
 - **Bots** (app67, loaded before app64): one original robot per agent (`TWBOT.bot`) and page scenes (`TWBOT.scene`). A new agent needs a color in C and, if wanted, a hat, face or prop.
 - **Agent debates** (`#/my-agents/team-debate`, `#/my-agents/bull-vs-bear`, app64). Everyone gets a pre-written AMD sample (Bull Vs Bear, or a table picked from 10 agents) with sample questions; typing a question opens the Upgraded Plan pop-up. Rule (Zev): every turn answers the previous agent's point first, then makes its own case. Zev's login (member ID in app64, or the owner key) also shows "Open My Live Debate Room", a private Claude page that runs real debates on his own Claude account. That page is the lock; the button is only a shortcut.
