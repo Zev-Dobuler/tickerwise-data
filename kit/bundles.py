@@ -113,6 +113,13 @@ for _t, _o in F.items():
     for _k in ('EPS Growth', 'Revenue 1Y Growth', 'Revenue Forward 1Y CAGR', 'Y/Y Revenue Growth', 'Operating Margin', 'Net Profit Margin', 'Net Income 1Y Growth', 'Free Cash Flow Margin'):
         _a = _o.get(_k)
         if _a and isinstance(_a[0], (int, float)) and abs(_a[0]) <= 3: _a[0] = '%d%%' % round(_a[0])
+import bankrev
+for _r in rows:  # same rule as b1.py for the card number
+    try:
+        if _r[3] != 'Financials': continue
+        _h = [(int(q[0].split()[1]), q[0].split()[0], q[8]) for q in _r[7][11] if q[0] and q[8]]; _a = (F.get(_r[0]) or {}).get('Y/Y Revenue Growth')
+        if _a and isinstance(_a[0], (int, float)) and bankrev.bad(_a[0], _h): F[_r[0]].pop('Y/Y Revenue Growth')
+    except Exception as _e: print('bankrev', _r[0], _e)
 pub = {'asof': meta['asof'], 'sectors': meta['sectors'], 'RK': meta['RK'], 'R': rows, 'X': X, 'BENCH': xj['BENCH'], 'MK': MK, 'F': F}
 # Analyst forecast block (same TipRanks fields for every stock): target range, rating counts, latest actions
 _D = '/home/claude/tw2/data/'

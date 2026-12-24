@@ -1,3 +1,10 @@
+/* Bank and broker revenue (Zev, December 24th, 2026, JPM): the reported history holds revenue BEFORE interest costs, while Wall Street estimates are AFTER them,
+   so the two can't be compared (JPM looked like -27% expected sales; GS, MS and IBKR like -40% growth; SOFI like a 43% sales beat).
+   s.earn.gross = 1 marks such a stock. Its sales estimates in the history and any growth number built from both kinds are blanked. kit/bankrev.py does the same in the nightly job. */
+(function () { const TW = window.TW || {}, F = TW.F || {}, n = v => typeof v === 'number' && isFinite(v); ((window.TWX || {}).S || []).forEach(s => { const E = s.earn || {}, h = E.h || [], ex = ((E.x || {}).ird || [])[0]; if (s.sec !== 'Financials' || !h.length || !n(h[0].ra)) return;
+  const sur = h.filter(q => n(q.ra) && q.re > 0).map(q => q.ra / q.re - 1).sort((a, b) => a - b), med = sur.length ? sur[sur.length >> 1] : 0, none = !h.some(q => n(q.re)); if (!(none || med > .2 || (ex > 0 && ex / h[0].ra < .8))) return;
+  E.gross = 1; h.forEach(q => { q.re = null; q.rb = null; }); const o = h.find(q => q.q === String(h[0].q).replace(/\d{4}/, y => y - 1)), g = o && o.ra > 0 ? (h[0].ra / o.ra - 1) * 100 : null, a = (F[s.t] || {})['Y/Y Revenue Growth'];
+  if (g != null) { if (a && n(a[0]) && Math.abs(a[0] - g) > 25) delete F[s.t]['Y/Y Revenue Growth']; if (n(s.rg) && Math.abs(s.rg - g) > 25) s.rg = null; } }); })();
 /* Date style for the whole site (Zev, Dec 12, 2026): "July 5th, 2026".
    1. Written text always shows the year. 2. No relative words ("this year", "last month") in written text.
    3. Dates the site works out live may drop the year only when it is the current year. 4. Months alone: "February 2026"; quarters: "Q1 2027".
