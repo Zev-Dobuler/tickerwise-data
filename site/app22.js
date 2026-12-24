@@ -180,7 +180,7 @@ function etfFinder() { const E = NX.ETF || {}, W = jget('tw-watchlist', []).filt
   document.title = 'ETF Finder — Tickerwise'; }
 
 /* ================= PHONE TAB BAR + WEEKLY POLL + TEXT SIZE ================= */
-function tabbar() { if ($('.r5-tab')) return; const b = document.createElement('nav'); b.className = 'r5-tab'; b.setAttribute('aria-label', 'Quick navigation'); b.innerHTML = `<a href="#/" data-r="home"><i>🏠</i>Home</a><button type="button" id="r5-ts"><i>🔍</i>Search</button><a href="#/watchlist" data-r="watchlist"><i>☆</i>Watchlist</a><a href="#/paper" data-r="paper"><i>📈</i>Paper</a><a href="#/tools" data-r="tools"><i>🧰</i>Tools</a>`; document.body.appendChild(b);
+function tabbar() { if ($('.r5-tab')) return; const b = document.createElement('nav'); b.className = 'r5-tab'; b.setAttribute('aria-label', 'Quick navigation'); b.innerHTML = `<a href="#/" data-r="home"><i>🏠</i>Home</a><button type="button" id="r5-ts"><i>🔍</i>Search</button><a href="#/watchlist" data-r="watchlist"><i>⭐</i>Watchlist</a><a href="#/paper" data-r="paper"><i>📈</i>Paper</a><a href="#/tools" data-r="tools"><i>🧰</i>Tools</a>`; document.body.appendChild(b);
   $('#r5-ts').onclick = () => { if (window.TWR2 && window.TWR2.palette) window.TWR2.palette(); }; }
 function tabOn() { const k = location.hash.replace(/^#\/?/, '').split('/')[0] || 'home'; $$('.r5-tab [data-r]').forEach(a => a.classList.toggle('on', a.dataset.r === k)); }
 const wk = () => { const d = new Date(), j = new Date(Date.UTC(d.getUTCFullYear(), 0, 1)); return 'mkt-' + d.getUTCFullYear() + '-W' + String(Math.ceil(((d - j) / 864e5 + j.getUTCDay() + 1) / 7)).padStart(2, '0'); };
