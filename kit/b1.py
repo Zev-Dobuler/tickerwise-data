@@ -164,6 +164,9 @@ for t in tick:
     o['fq'] = fq[-12:]
     o['mg'] = {k: r1(v) for k, v in marg.items()}
     o['val'] = {k: r1(v) for k, v in val.items()}
+    if o['sec'] == 'Financials':  # growth that mixes revenue before and after interest costs (GS -42%): drop it, so the score falls back to the history's own growth
+        import bankrev
+        if bankrev.bad(num(rg), [(int(q['fy']), int(q['fp']), q['rev']) for q in sorted([q for q in (E.get('q8') or []) if q.get('d')], key=lambda q: q['d'], reverse=True) if q.get('rev') and q.get('fy') and q.get('fp')]): rg = None
     o['rg'] = r1(num(rg))
     g = gw.get(t)
     if g:
