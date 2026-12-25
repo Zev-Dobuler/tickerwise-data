@@ -241,4 +241,11 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
 - Nothing was removed: "More Numbers" opens the old stats, long cards show the first 360px with "Show All", and the cards in `FOLD` start closed. Famous Investors is a link to its tab.
 - The phone chart is drawn from `TW.PX`; 1D shows regular hours and ends on the official close. The base site adds 4px to all phone text, so sizes in the CSS are 4px smaller than they look.
 - Nvidia, 375x812: 27,756 px down to about 7,200; P/E 8,673 to 385; chart 2,830 to 610.
-- OPEN: the stored returns (30-Day, 90-Day, 1-Year) lag the prices by about two trading days (NVDA +8% against +12.6%; 59 of 147 stocks off by more than 3 points on 30 days). They come from the report's analytics step, so fix the report and the site together.
+- Returns: fixed December 25th, 2026, see "Returns And Price History".
+
+## Returns And Price History (December 25th, 2026)
+- `kit/rets.py` is the only place that calculates returns, vs Nasdaq 100, beta, correlation and volatility, for the site and the report. Rules are in its header.
+- What was wrong: wish-list returns ended two sessions early, holdings' returns started one session early, and November 23rd and 24th, 2026 were missing for about 115 stocks (bp.py fills a missing day with the day before). All 504 daily closes of all 168 stocks were replaced with Yahoo's exact closes.
+- Every night: `pullCL()` (kit/nx.js, step 0g) saves the exact closes of the last 30 sessions, `rets.py pre` repairs px.json and corrects the data files before the score is built, `rets.py post` writes pub.json.gz. It also handles stock splits and warns about a missing day.
+- The report shows the same numbers through its dataset `rets` (x.js reads it over analytics, wish and wishx). The nightly run must upload `data/rets.json` after run.sh.
+- `qqq.json` = daily closes of the Nasdaq 100 fund (QQQ).
