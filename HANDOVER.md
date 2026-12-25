@@ -234,3 +234,11 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
 - Activity Feed and Predictions: only real beat/miss calls on a covered stock are saved and shown (app20).
 - `kit/cents.py` (run.sh, before dow/ts) puts back exact closes from `hi.json`, because the nightly Yahoo price file still rounds to 4 digits.
 - Earnings dates never show once passed, by three safeguards: the nightly Yahoo pull (0f), `fixup.py` blanks passed dates and stops if one remains, and app5 hides a passed date in the visitor's browser even if the nightly run failed.
+
+## Stock Page On Phones (December 25th, 2026)
+
+- `site/app72.js`, 760px and narrower only; the computer layout is untouched. Order: price, score (tap "See Why" for the five reasons), sliding section buttons, five key numbers, chart, then the cards.
+- Nothing was removed: "More Numbers" opens the old stats, long cards show the first 360px with "Show All", and the cards in `FOLD` start closed. Famous Investors is a link to its tab.
+- The phone chart is drawn from `TW.PX`; 1D shows regular hours and ends on the official close. The base site adds 4px to all phone text, so sizes in the CSS are 4px smaller than they look.
+- Nvidia, 375x812: 27,756 px down to about 7,200; P/E 8,673 to 385; chart 2,830 to 610.
+- OPEN: the stored returns (30-Day, 90-Day, 1-Year) lag the prices by about two trading days (NVDA +8% against +12.6%; 59 of 147 stocks off by more than 3 points on 30 days). They come from the report's analytics step, so fix the report and the site together.

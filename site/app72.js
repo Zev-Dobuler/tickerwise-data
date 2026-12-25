@@ -6,7 +6,7 @@ if (window.TWPH) return; window.TWPH = 1;
 const X = window.TWX || {}, BY = X.BY || {}, TW = window.TW || {}, app = document.getElementById('app'), mq = window.matchMedia('(max-width:760px)'); if (!app) return;
 const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)], num = v => typeof v === 'number' && isFinite(v);
 const esc = X.esc || (s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])));
-const css = document.createElement('style'); css.textContent = `.ph-s,.ph-k,.ph-more{display:none}@media(max-width:760px){
+const css = document.createElement('style'); css.textContent = `.ph-s,.ph-k,.ph-row,.ph-more{display:none}@media(max-width:760px){
 .sp-head>.wrap{padding-top:12px!important}.sp-head .crumbs,.sp-head .tw-crumb,.sp-head .sp-tags,.sp-head .tw-halert,.sp-head .hd-pro{display:none!important}
 #app .sp-body .card.sp-alert{display:block!important}
 .sp-head .sp-head-in{display:block!important;position:relative;padding-top:0!important;padding-bottom:0!important;margin:0!important}
