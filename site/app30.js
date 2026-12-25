@@ -212,7 +212,9 @@ window.addEventListener('hashchange', () => { setTimeout(tick, 60); setTimeout(t
 @media(min-width:981px){header.nav #navlinks{display:none!important}
 header.nav .nav-search{order:2;flex:1 1 auto;max-width:300px;min-width:170px;margin-left:8px}
 header.nav #tw-nav2{order:3;display:flex;align-items:center;gap:2px;margin-left:auto}
-header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.nav .wrap.nav-in{max-width:1380px}
+header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.nav .wrap.nav-in{max-width:1380px}}
+@media(min-width:1311px) and (max-width:1499px){header.nav .brand>span:last-child{display:none}}@media(min-width:1500px){header.nav .wrap.nav-in{max-width:1480px}}
+@media(min-width:981px){
 #tw-nav2>a,#tw-nav2 .dd>button{color:var(--ink2,#334155);font:600 14px Inter,sans-serif;padding:8px 9px;border-radius:10px;border:0;background:none;cursor:pointer;white-space:nowrap;text-decoration:none;display:inline-flex;align-items:center;gap:4px}
 #tw-nav2>a:hover,#tw-nav2 .dd>button:hover,#tw-nav2 .dd.open>button{background:#F1F5FB}
 #tw-nav2 .on,#tw-nav2 .dd.on>button{color:var(--ink,#0B1B3F);background:#EEF3FB}
