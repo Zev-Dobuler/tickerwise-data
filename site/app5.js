@@ -5,6 +5,13 @@
   const sur = h.filter(q => n(q.ra) && q.re > 0).map(q => q.ra / q.re - 1).sort((a, b) => a - b), med = sur.length ? sur[sur.length >> 1] : 0, none = !h.some(q => n(q.re)); if (!(none || med > .2 || (ex > 0 && ex / h[0].ra < .8))) return;
   E.gross = 1; h.forEach(q => { q.re = null; q.rb = null; }); const o = h.find(q => q.q === String(h[0].q).replace(/\d{4}/, y => y - 1)), g = o && o.ra > 0 ? (h[0].ra / o.ra - 1) * 100 : null, a = (F[s.t] || {})['Y/Y Revenue Growth'];
   if (g != null) { if (a && n(a[0]) && Math.abs(a[0] - g) > 25) delete F[s.t]['Y/Y Revenue Growth']; if (n(s.rg) && Math.abs(s.rg - g) > 25) s.rg = null; } }); })();
+/* Accuracy rules (Zev, December 25th, 2026, the 8 errors from the site scan). Data side: kit/fixup.py.
+   1. A next-earnings date that has passed is never shown (E.due keeps it, for the Earnings Crew). Estimated dates carry "est." (erOf).
+   2. Risk Radar words must match the number: a high exposure without a written note says so, never "Limited direct exposure". */
+(function () { const NX = (window.TW || {}).NX || {}, est = new Set((NX.ER || {}).est || []), td = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+  ((window.TWX || {}).S || []).forEach(s => { const E = s.earn || (s.earn = {}); if (E.next && String(E.next).slice(0, 10) < td) { E.due = E.next; E.next = null; } E.est = E.next && est.has(s.t) ? 1 : 0;
+    const r = (s.risk || {}).r || {}; Object.keys(r).forEach(k => { const v = r[k]; if (!v || v.w || typeof v.e !== 'number') return; v.w = v.e >= 7 ? 'High exposure. We have no written note on this risk yet.' : v.e >= 4 ? 'Moderate exposure.' : 'Limited direct exposure.'; }); });
+  window.erOf = s => { const E = (s || {}).earn || {}; return E.next ? window.erFmt(E.next) + (E.est ? ' (est.)' : '') : ''; }; })();
 /* Date style for the whole site (Zev, Dec 12, 2026): "July 5th, 2026".
    1. Written text always shows the year. 2. No relative words ("this year", "last month") in written text.
    3. Dates the site works out live may drop the year only when it is the current year. 4. Months alone: "February 2026"; quarters: "Q1 2027".
@@ -38,10 +45,19 @@
     v: t => { const x = P[t]; return x && x[0] != null ? x[0] : null; },
     txt: (t, d = 1) => { const x = P[t]; return !x || x[0] == null ? '—' : x[0] > 0 ? x[0].toFixed(d) + 'x' : 'n/m'; },
     tip: t => { const x = P[t]; if (!x) return 'Forward P/E 2Y: price ÷ expected earnings 13 to 24 months out. No estimate for this stock.';
+      if (x[8] === 'mix') return 'Forward P/E 2Y: hidden. Its earnings estimates (Zacks) are a different kind from the ones behind this stock\'s Forward P/E, so the two can\'t be compared.';
       if (x[8] === 'nf') return 'Forward P/E 2Y: no analyst estimate yet for the year after ' + yr(x[5]) + '.';
       if (x[8] === 'few') return 'Forward P/E 2Y: hidden, fewer than 3 analysts estimate that far out (' + (x[1] || 0) + ').';
       return 'Forward P/E 2Y: price ÷ expected EPS 13 to 24 months out (' + yr(x[5]) + (x[6] ? ' and ' + yr(x[6]) : '') + ' blended), $' + x[2].toFixed(2) + ' a share. ' + x[1] + ' analysts, range $' + x[3].toFixed(2) + ' to $' + x[4].toFixed(2) + '. ' + (x[8] === 'neg' ? 'Losses expected, so n/m. ' : '') + 'Zacks consensus.'; } };
 })();
+/* The base pages live on Wix, so these labels are added after they draw (Zev, December 25th, 2026): "est." on estimated earnings dates, the beta period. */
+(function () { const app = document.getElementById('app'); if (!app) return; const BY = (window.TWX || {}).BY || {}; let q = false;
+  const go = () => { q = false; const m = /^#\/stock\/([^/?]+)/.exec(location.hash), s = m && BY[decodeURIComponent(m[1])], E = (s || {}).earn || {};
+    if (s) { app.querySelectorAll('.kpi,.stat').forEach(k => { if (k.dataset.ac) return; const l = k.querySelector('span'), b = k.querySelector('b'), t = l && l.textContent.trim(); if (!b) return;
+        if (t === 'Next earnings' && E.est && !/est/.test(k.textContent)) { k.dataset.ac = 1; b.insertAdjacentHTML('afterend', '<small>estimated</small>'); }
+        if (t === 'Beta') { k.dataset.ac = 1; const c = k.querySelector('small'); l.title = 'Monthly returns over the last 5 years against the S&P 500 (at least 3 years needed)'; if (typeof s.beta !== 'number') { if (c) c.textContent = 'needs 3 years of prices'; } else { l.textContent = 'Beta (5 Years)'; if (c && s.beta < 0) c.textContent = 'Tends to move against the market'; else if (c) c.textContent += ' (S&P 500)'; } } });
+      app.querySelectorAll('.card-h .badge').forEach(b => { if (E.est && !b.dataset.ac && /^Next report /.test(b.textContent)) { b.dataset.ac = 1; b.textContent = b.textContent.replace('Next report', 'Next report (est.)'); } }); } };
+  new MutationObserver(() => { if (!q) { q = true; requestAnimationFrame(go); } }).observe(app, { childList: true, subtree: true }); })();
 /* Next-earnings dates read "July 5th" (Zev, Nov 24, 2026); the year is added when it isn't the current year (date rule, Dec 12, 2026) */
 window.erFmt = d => /^\d{4}-\d\d-\d\d/.test(d || '') ? window.TWX.dfmtS(d) : (d || '');
 /* ---------- Tickerwise new features (Nov 22, 2026): Market Heatmap, Fair Value, Analyst Target History, Revenue by Segment & Geography, Seasonality,

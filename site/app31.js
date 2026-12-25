@@ -313,7 +313,7 @@ if (!window.__mvBound) { window.__mvBound = 1; window.addEventListener('resize',
 /* "Needs Attention" replaced by earnings only (Zev, Dec 7, 2026: "remove that section ... unless upcoming earnings in the next 14 days") */
 function attention(R) { const A = [];
   R.open.forEach(h => { const s = h.s || {}, de = daysTo((s.earn || {}).next);
-    if (de != null && de >= 0 && de <= 14) A.push([de, `<b><a href="#/stock/${esc(h.t)}/earnings">${esc(h.t)}</a></b> reports earnings ${de === 0 ? 'today' : de === 1 ? 'tomorrow' : 'in ' + de + ' days'} (${esc(erF(s.earn.next))}).`]); });
+    if (de != null && de >= 0 && de <= 14) A.push([de, `<b><a href="#/stock/${esc(h.t)}/earnings">${esc(h.t)}</a></b> reports earnings ${de === 0 ? 'today' : de === 1 ? 'tomorrow' : 'in ' + de + ' days'} (${esc(erOf(s))}).`]); });
   if (!A.length) return '';
   A.sort((a, b) => a[0] - b[0]);
   return card('Earnings In The Next 14 Days', A.length + ' stock' + (A.length === 1 ? '' : 's'), `<div class="mp-att">${A.map(a => `<div><span>📅</span><span>${a[1]}</span></div>`).join('')}</div>`); }
@@ -383,7 +383,7 @@ const FCOLS = [
   ['Earnings', 'l8', 'Beat Rate (8 Qtrs)', r => (r.s.earn || {}).l8, r => p0((r.s.earn || {}).l8), 1],
   ['Earnings', 'l4', 'Beat Rate (4 Qtrs)', r => (r.s.earn || {}).l4, r => p0((r.s.earn || {}).l4), 1],
   ['Earnings', 'stk', 'Beat Streak', r => (r.s.earn || {}).streak, r => nz((r.s.earn || {}).streak) ? r.s.earn.streak : '—', 1],
-  ['Earnings', 'er', 'Next Earnings', r => daysTo((r.s.earn || {}).next), r => { const d = daysTo((r.s.earn || {}).next); return d != null && d >= 0 ? `<span class="${d <= 14 ? 'mp-er' : ''}">${esc(erF(r.s.earn.next))}</span>` : '—'; }, 1],
+  ['Earnings', 'er', 'Next Earnings', r => daysTo((r.s.earn || {}).next), r => { const d = daysTo((r.s.earn || {}).next); return d != null && d >= 0 ? `<span class="${d <= 14 ? 'mp-er' : ''}">${esc(erOf(r.s))}</span>` : '—'; }, 1],
   ['Zacks Style', 'zv', 'Value', r => ZN[ZSV(r.t, 'v')] || null, r => ZSV(r.t, 'v') || '—', 1],
   ['Zacks Style', 'zg', 'Growth', r => ZN[ZSV(r.t, 'g')] || null, r => ZSV(r.t, 'g') || '—', 1],
   ['Zacks Style', 'zm', 'Momentum', r => ZN[ZSV(r.t, 'm')] || null, r => ZSV(r.t, 'm') || '—', 1],
@@ -477,7 +477,7 @@ function holdings(R) {
         <div><em>Gain</em><b class="${cl(h.un)}">${usd0(h.un)}</b></div><div><em>Gain %</em><b class="${cl(h.unP)}">${pct(h.unP)}</b></div>
         <div><em>Long-term</em><b class="${cl(h.unLT)}">${usd0(h.unLT)}</b></div><div><em>Short-term</em><b class="${cl(h.unST)}">${usd0(h.unST)}</b></div>
         <div><em>Score</em>${sc ? `<b class="mp-sc" style="background:${sc[0]};color:${sc[1]};min-width:0;padding:1px 7px">${s.ws}/10</b>` : '<b>—</b>'}</div><div><em>Upside</em><b class="${cl(up)}">${pct(up)}</b></div>
-        <div style="grid-column:1/-1"><em>Next earnings</em>${s.earn && s.earn.next && de != null && de >= 0 ? `<b class="${de <= 14 ? 'mp-er' : ''}">${esc(erF(s.earn.next))}</b>` : '<b>—</b>'}</div></div></a>`; }).join('')}</div>`;
+        <div style="grid-column:1/-1"><em>Next earnings</em>${s.earn && s.earn.next && de != null && de >= 0 ? `<b class="${de <= 14 ? 'mp-er' : ''}">${esc(erOf(s))}</b>` : '<b>—</b>'}</div></div></a>`; }).join('')}</div>`;
   const list = `<div class="mp-ls"><p class="mp-lsn">Chart: last month · dotted line = a month ago · pill = today</p>${L.map(h => { const s = h.s || {}, d = h.dayP;
     return `<a href="${s.t ? '#/stock/' + esc(h.t) : '#/myportfolio'}"><span class="mp-lst"><b>${esc(h.t)}</b><small>${esc(s.n || 'Not covered')}</small></span>${mpSpark(h.t)}<span class="mp-lsr"><b>${usd(h.px)}</b><em class="${d > 0 ? 'u' : d < 0 ? 'd' : 'z'}">${pct(d, 2)}</em><small>${usd0(h.val)}</small></span></a>`; }).join('')}</div>`;
   const CC = [['t', 'Stock'], ['spark', '1M'], ['px', 'Price'], ['dayP', 'Today'], ['val', 'Value'], ['unP', 'Gain %']];
@@ -489,7 +489,7 @@ function holdings(R) {
       <td class="${cl(h.dayP)}">${pct(h.dayP, 2)}</td><td><b>${usd0(h.val)}</b></td><td>${h.w != null ? h.w.toFixed(1) + '%' : '—'}</td><td class="${cl(h.un)}">${usd0(h.un)}</td><td class="${cl(h.unP)}">${pct(h.unP)}</td>
       <td>${h.px != null ? `<span class="${cl(h.unLT)}">${usd0(h.unLT)}</span> / <span class="${cl(h.unST)}">${usd0(h.unST)}</span><br><small>${(+h.ltQ.toFixed(2))} of ${(+h.q.toFixed(2))} shares held 1 year+</small>` : '—'}</td>
       <td>${sc ? `<span class="mp-sc" style="background:${sc[0]};color:${sc[1]}">${s.ws}/10</span>` : '—'}</td><td class="${cl(up)}">${pct(up)}</td>
-      <td>${s.earn && s.earn.next && de != null && de >= 0 ? `<span class="${de <= 14 ? 'mp-er' : ''}">${esc(erF(s.earn.next))}</span>` : '—'}</td></tr>`; }).join('')}</tbody></table></div>
+      <td>${s.earn && s.earn.next && de != null && de >= 0 ? `<span class="${de <= 14 ? 'mp-er' : ''}">${esc(erOf(s))}</span>` : '—'}</td></tr>`; }).join('')}</tbody></table></div>
     <p class="mp-note">Prices are the last close. Long-term = shares held more than one year (oldest shares count as sold first). Analyst Upside = average analyst price target vs the last close. Yellow = earnings within 14 days.</p></div>`; }
 
 function alloc(R) { const by = (f) => { const o = {}; R.open.forEach(h => { if (h.w == null) return; const k = f(h) || 'Other'; o[k] = (o[k] || 0) + h.w; }); return Object.entries(o).sort((a, b) => b[1] - a[1]); };
@@ -649,7 +649,7 @@ function wlViews() { if ((location.hash || '').split('?')[0] !== '#/watchlist') 
       <div><em>Analysts</em><b>${esc(A[7] || '—')}</b></div><div><em>1M</em><b>${sgn((s.ret || {}).r1m)}</b></div>
       <div><em>1Y</em><b>${sgn((s.ret || {}).r1y)}</b></div><div><em>Off high</em><b>${sgn((s.tech || {}).off)}</b></div>
       <div><em>Fwd P/E</em><b>${(s.val || {}).fpe > 0 ? s.val.fpe.toFixed(1) : 'n/m'}</b></div><div title="${esc(twFP2.tip(s.t))}"><em>Fwd P/E 2Y</em><b>${twFP2.txt(s.t).replace('x', '')}</b></div><div><em>Risk</em><b style="color:${riskCol(rk)}">${rk == null ? '—' : rk.toFixed(1) + '/10'}</b></div>
-      <div style="grid-column:1/-1"><em>Next earnings</em><b class="${d != null && d >= 0 && d <= 14 ? 'mp-er' : ''}">${d != null && d >= 0 ? esc(erF(s.earn.next)) : '—'}</b></div></div></a>`; }).join('');
+      <div style="grid-column:1/-1"><em>Next earnings</em><b class="${d != null && d >= 0 && d <= 14 ? 'mp-er' : ''}">${d != null && d >= 0 ? esc(erOf(s)) : '—'}</b></div></div></a>`; }).join('');
   wrap.classList.add('wl-orig'); host.setAttribute('data-view', V);
   wrap.insertAdjacentHTML('beforebegin', viewBar('tw_wl_view', V) + `<div class="ft-cards">${cardsH}</div><div class="ft-host">${ftable('wl')}</div>`); }
 window.addEventListener('hashchange', () => { [200, 700, 1500].forEach(ms => setTimeout(() => { wlSum(); wlViews(); }, ms)); });

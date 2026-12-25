@@ -449,7 +449,7 @@ function sotdStory(s) { const F = sotdFresh(); if (!F || F.t !== s.t) return '';
 function sotdHTML(s, full) {
   const P = s.P || {}, F = window.TWFI, own = F && F.OWN && F.OWN[s.t], A = (TW.AN || {})[s.t], E = s.earn || {}, l = last(s.t), pil = [['Momentum', P.m], ['Earnings', P.e], ['Growth', P.g], ['Profitability', P.p], ['Health', P.b]].sort((a, b) => (b[1] || 0) - (a[1] || 0));
   const lines = [`<b>${esc(s.n)}</b> scores <b>${s.ws}/10</b>, led by ${pil[0][0].toLowerCase()} (${pil[0][1]}) and ${pil[1][0].toLowerCase()} (${pil[1][1]}). Its weakest pillar is ${pil[4][0].toLowerCase()} (${pil[4][1]}).`];
-  if (nz(E.l8)) lines.push(`It beat earnings estimates in ${E.l8}% of the last 8 quarters${E.next ? `, and reports next on ${esc(erFmt(E.next))}` : ''}.`);
+  if (nz(E.l8)) lines.push(`It beat earnings estimates in ${E.l8}% of the last 8 quarters${E.next ? `, and ${E.est ? 'is expected to report' : 'reports'} next on ${esc(erFmt(E.next))}` : ''}.`);
   if (own && own.who.length) lines.push(`${own.who.length} famous investor${own.who.length === 1 ? '' : 's'} own it, including ${esc(own.who.slice(0, 2).map(m => m.name).join(' and '))}.`);
   if (A && nz(A[0]) && l) lines.push(`Analysts rate it ${esc(A[7])} with an average target of ${usd(A[0], 0)} (${pct((A[0] / l.c - 1) * 100, 0)} from here).`);
   if (s.ret && nz(s.ret.r1y)) lines.push(`The stock is ${pct(s.ret.r1y, 0)} over the past year${s.tech && nz(s.tech.off) ? ` and ${Math.abs(s.tech.off).toFixed(0)}% below its 52-week high` : ''}.`);
@@ -480,8 +480,8 @@ function mkt() { const n = ny(), close = HALF.includes(n.d) ? 13 * 60 : 16 * 60,
 const hm = m => Math.floor(m / 60) + 'h ' + String(m % 60).padStart(2, '0') + 'm';
 function statusBar() {
   let b = $('#r2-stat'); const hdr = $('header'); if (!hdr) return; if (!b) { b = document.createElement('div'); b.id = 'r2-stat'; b.className = 'r2-stat'; hdr.after(b); }
-  const k = mkt(), fg = MK.fg, sp = dayMove('SPY'), n = ny();
-  b.innerHTML = `<div class="wrap"><span><span class="dot" style="background:${k.c}${k.st === 'open' ? ';box-shadow:0 0 0 4px rgba(16,185,129,.25)' : ''}"></span><b>${k.txt}</b>${k.st === 'open' ? ` · closes in ${hm(k.left)}` : k.st === 'pre' ? ` · opens in ${hm(k.left)}` : ''}</span><span class="r2-hm">New York ${String(Math.floor(n.m / 60)).padStart(2, '0')}:${String(n.m % 60).padStart(2, '0')}</span>${sp ? `<span>S&P 500 last close <b class="${sp.ch >= 0 ? 'up' : 'dn'}" style="color:${sp.ch >= 0 ? '#34D399' : '#F87171'}">${pct(sp.ch)}</b></span>` : ''}${fg ? `<span class="r2-hm">Fear & Greed <b>${fg.s}</b> (${esc(fg.r)})</span>` : ''}<span class="sp"></span><a href="#/sotd" class="r2-hm">⭐ Stock of the Day</a><button id="r2-k" title="Search everything (Ctrl+K)">⌘K</button></div>`;
+  const k = mkt(), fg = MK.fg, sp = (x => x && x[0] === iso(lastD()) ? { ch: x[1], ix: 1 } : dayMove('SPY'))(NX.SPX), n = ny();
+  b.innerHTML = `<div class="wrap"><span><span class="dot" style="background:${k.c}${k.st === 'open' ? ';box-shadow:0 0 0 4px rgba(16,185,129,.25)' : ''}"></span><b>${k.txt}</b>${k.st === 'open' ? ` · closes in ${hm(k.left)}` : k.st === 'pre' ? ` · opens in ${hm(k.left)}` : ''}</span><span class="r2-hm">New York ${String(Math.floor(n.m / 60)).padStart(2, '0')}:${String(n.m % 60).padStart(2, '0')}</span>${sp ? `<span>S&P 500${sp.ix ? '' : ' (SPY fund)'} last close <b class="${sp.ch >= 0 ? 'up' : 'dn'}" style="color:${sp.ch >= 0 ? '#34D399' : '#F87171'}">${pct(sp.ch, 2)}</b></span>` : ''}${fg ? `<span class="r2-hm">Fear & Greed <b>${fg.s}</b> (${esc(fg.r)})</span>` : ''}<span class="sp"></span><a href="#/sotd" class="r2-hm">⭐ Stock of the Day</a><button id="r2-k" title="Search everything (Ctrl+K)">⌘K</button></div>`;
   $('#r2-k').onclick = palette;
 }
 document.documentElement.classList.remove('r2-dark');
