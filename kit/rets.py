@@ -52,7 +52,7 @@ def returns(c):
         i = bisect.bisect_right(ds, dnum(day)) - 1
         return (v[-1] / v[i] - 1) * 100 if i >= 0 and dnum(day) - ds[i] <= 7 else None
     yr = datetime.date(L.year - 1, 12, 31); ago = datetime.date(L.year - 1, L.month, min(L.day, 28) if L.month == 2 else L.day)
-    return dict(zip(KEYS, [None if x is None else round(x, 2) for x in (back(21), back(63), back(126), since(yr), since(ago))]))
+    return dict(zip(KEYS, [None if x is None else round(x, 6) for x in (back(21), back(63), back(126), since(yr), since(ago))]))
 
 def risk(c, b, n=126):
     ds = [d for d in sorted(c) if d in b]; ds = ds[-(n + 1):]
@@ -99,6 +99,8 @@ def main():
     elif MODE == 'pre': print('rets: no closes_raw.json, prices not repaired tonight')
     out, bench, asof, qs = build(px, nasdaq(px, raw.get('QQQ')))
     if MODE == 'pre':
+        r2 = lambda o: {k: round(v, 2) if k in KEYS and v is not None else v for k, v in o.items()}
+        out = {t: r2(o) for t, o in out.items()}; bench = {k: r2(v) for k, v in bench.items()}
         W(D + 'rets.json', [{'k': 'meta', 'as_of': asof, 'bench': bench, 'qqq_beta_spy': qs[0]}] + [dict(k='r', ticker=t, **o) for t, o in out.items()])
         f = D + 'analytics.json'
         if os.path.exists(f):
@@ -128,7 +130,7 @@ def main():
             n = [r1(o[k]) for k in KEYS] + [r1(o['r1y_vs_qqq'])]; ch += n != r[6]; r[6] = n
             x = pub['X'].setdefault(r[0], {}); b = x.get('rs') or [None] * 5
             x['rs'] = [n[:5], [r1(o[k + '_vs_qqq']) for k in KEYS], o.get('beta_qqq', b[2]), o.get('corr_qqq', b[3]), o.get('vol_ann', b[4])]
-        pub['BENCH'] = bench; pub['PX']['cd'], pub['PX']['cw'], pub['PX']['T'] = px['cd'], px['cw'], px['T']
+        pub['BENCH'] = {k: {i: r1(j, 2) for i, j in v.items()} for k, v in bench.items()}; pub['PX']['cd'], pub['PX']['cw'], pub['PX']['T'] = px['cd'], px['cw'], px['T']
         open(P, 'wb').write(gzip.compress(json.dumps(pub, separators=(',', ':'), ensure_ascii=False).encode(), mtime=0)); print('pub:', ch, 'of', len(pub['R']), 'stocks changed')
     print('rets', MODE, asof, 'NVDA', out.get('NVDA', {}).get('r1m'), 'QQQ', bench['QQQ'])
 if __name__ == '__main__': main()
