@@ -60,6 +60,10 @@ for t, x in (pub.get('FP2') or {}).items():
     if x[0] is None or not isinstance(f, (int, float)) or f <= 0 or not p or len(rows) < 2: continue
     w = max(0, min(12, (fy(rows[0][0]) - TD).days / 30.44)) / 12; e1 = rows[0][1] * w + rows[1][1] * (1 - w)
     if e1 <= 0 or not .8 <= f / (p / e1) <= 1.25: x[0] = None; x[8] = 'mix'; F[t]['Forward P/E 2Y'] = [None, None, None] + x[1:]; mix.append(t)
+# 5. Risk Radar words that match the number when a risk has no written note (the page used to say "Limited direct exposure" next to Exposure 9)
+for r in pub['R']:
+    for x in (r[13][2] if isinstance(r[13], list) and len(r[13]) > 2 and r[13][2] else []):
+        if len(x) > 3 and not x[3] and isinstance(x[1], (int, float)): x[3] = 'High exposure. We have no written note on this risk yet.' if x[1] >= 7 else 'Moderate exposure.' if x[1] >= 4 else 'Limited direct exposure.'
 # 4. S&P 500 index
 g = next((s for s in J('strip.json')['S'] if s[0] == '^GSPC'), None) if os.path.exists(os.path.join(R, 'strip.json')) else None
 NX['SPX'] = [g[4][:10], round((g[2] / g[3] - 1) * 100, 2), g[2]] if g else None
