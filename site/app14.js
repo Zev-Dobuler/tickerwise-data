@@ -7,7 +7,7 @@ if (window.TWA) return;
 const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
 const X = window.TWX || {}, { BY, esc, nz, dfmt } = X, app = $('#app'); if (!app) return;
 const CID = '5883ec70-a62e-4258-806c-af065b13f4c9', API = 'https://www.wixapis.com', MK = 'tw_member', PK = 'tw_pkce';
-const KEYS = ['tw-watchlist', 'tw_paper', 'tw_alerts', 'tw_journal', 'tw_replay', 'tw_streak', 'tw_inv_follow', 'tw_follow', 'tw_xray', 'tw_comm', 'tw_ps', 'tw_groups', 'tw_leagues', 'tw_orders', 'tw_opts', 'tw_dash', 'tw_votes', 'tw_thesis', 'tw_riskpf', 'tw_preds', 'tw_pred_res', 'tw_acad', 'tw_tdl', 'tw_pick5', 'tw_legend', 'tw_follow_m', 'tw_upv', 'tw_wl_at', 'tw_port', 'tw_port_at', 'tw_cols', 'tw_mp_view', 'tw_wl_view', 'tw_ins_follow', 'tw_agents', 'tw_agents_at', 'tw_guards', 'tw_guards_at', 'tw_second', 'tw_back'];
+const KEYS = ['tw-watchlist', 'tw_paper', 'tw_alerts', 'tw_journal', 'tw_replay', 'tw_streak', 'tw_inv_follow', 'tw_follow', 'tw_xray', 'tw_comm', 'tw_ps', 'tw_groups', 'tw_leagues', 'tw_orders', 'tw_opts', 'tw_dash', 'tw_votes', 'tw_thesis', 'tw_riskpf', 'tw_preds', 'tw_pred_res', 'tw_acad', 'tw_tdl', 'tw_pick5', 'tw_legend', 'tw_follow_m', 'tw_upv', 'tw_wl_at', 'tw_port', 'tw_port_at', 'tw_cols', 'tw_mp_view', 'tw_wl_view', 'tw_ins_follow', 'tw_agents', 'tw_agents_at', 'tw_guards', 'tw_guards_at', 'tw_second', 'tw_back', 'tw_strat', 'tw_strat_at'];
 const jget = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, jset = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 const b64u = buf => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const rand = n => b64u(crypto.getRandomValues(new Uint8Array(n)));
@@ -77,9 +77,9 @@ function merge(k, a, b) { // a = remote, b = local
 }
 /* Watchlist sync by newest change (Dec 3, 2026): the old union merge brought removed stocks back from the other device.
    First login merges the guest list into the account; after that the side changed most recently wins. */
-const AT = { 'tw-watchlist': 'tw_wl_at', tw_port: 'tw_port_at', tw_agents: 'tw_agents_at', tw_guards: 'tw_guards_at' }; /* My Portfolio (app31) syncs the same way */
+const AT = { 'tw-watchlist': 'tw_wl_at', tw_port: 'tw_port_at', tw_agents: 'tw_agents_at', tw_guards: 'tw_guards_at', tw_strat: 'tw_strat_at' }; /* My Portfolio (app31) syncs the same way */
 function mergeK(k, remote, first) { const r = remote[k], l = jget(k, null);
-  if (k === 'tw_wl_at' || k === 'tw_port_at' || k === 'tw_agents_at' || k === 'tw_guards_at') return Math.max(+r || 0, +l || 0) || null;
+  if (k === 'tw_wl_at' || k === 'tw_port_at' || k === 'tw_agents_at' || k === 'tw_guards_at' || k === 'tw_strat_at') return Math.max(+r || 0, +l || 0) || null;
   if (!AT[k]) return merge(k, r, l);
   if (r == null) return l; if (l == null) return r;
   if (first && (k === 'tw_agents' || k === 'tw_guards')) { const ids = new Set(l.map(x => x.id)); return l.concat(r.filter(x => !ids.has(x.id))); }

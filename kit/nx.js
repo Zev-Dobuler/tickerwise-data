@@ -48,6 +48,12 @@
        AFTER run.sh: the report must show the same numbers, so upload /home/claude/tw2/data/rets.json as rets.js and point datasets/rets source.url at it (ifVersion), and bump
        the 'analytics' and 'rets' rows in `updates`. The report page reads 'rets' over analytics, wish and wishx, so nothing else needs re-uploading. If run.sh printed
        "rets ... FAILED" or "a missing day", fix it (usually: run pullCL again) before calling the run done. A catch-up that re-runs run.sh does this step too.
+   (0h) STRATEGY LAB (Zev, December 25th, 2026; EVERY run, never skip, before run.sh): 23 paper strategies race each other from the December 31st, 2026 close, picking from every US stock
+       worth $10 billion or more. (a) `python3 kit/strat.py inputs /home/claude/tickerwise-data` prints one line of JavaScript; run it on a finance.yahoo.com tab. (b) Paste kit/strat.min.js
+       (kit/strat.js is the readable version) into the same tab and start it: window.pullStrat().catch(e => window.__err = String(e)). (c) Poll until window.__OUT is set (about 40 seconds, up to 4
+       minutes), then read window.__OUT with get_page_text (about 30,000 characters, one slice) and save it as /home/claude/tw2/data/strat_raw.json. run.sh does the rest and prints a "strat:" line.
+       The run of Wednesday, December 30th, 2026 is the critical one: its picks are bought at the December 31st close. If "strat" prints ERROR, FAILED or WARNING, run the pull again and then
+       `python3 kit/strat.py run /home/claude/tickerwise-data` before the push. Never edit or delete anything already in strat.json, and never change a rule once the race has started.
    (2) LATEST NEWS: write /home/claude/tw2/data/top_raw.json = {"read": "<NY trading date>", "A": [[headline, source name, source URL, unix time of the source's publication], ...]}
        with the 15 to 20 most market-moving US stories of the last 24 hours (markets, Fed and rates, economic data, big company news, earnings, deals),
        newest first, from this run's own research plus a few web searches. LEGAL RULES (Zev, Nov 22, 2026: only content we are allowed to use):
