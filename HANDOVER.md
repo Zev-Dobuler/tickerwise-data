@@ -21,7 +21,7 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
 | Live site | https://headless-zbqantyityr-zev798-1406.wix-site-host.com | Wix Headless |
 | Wix site | siteId / metaSiteId `b6de04ad-cf74-4ee9-98da-b29f1349e46e` | Dashboard: https://manage.wix.com/dashboard/b6de04ad-cf74-4ee9-98da-b29f1349e46e |
 | Code + nightly data | GitHub `Zev-Dobuler/tickerwise-data` (public) | This repo |
-| Wix-hosted base files | Uploaded to Wix (last index.html upload Dec 3, 2026: Markets menu + 💼 icon): `index.html`, `styles.css`, `app.js`, `app2.js`, `app3.js`, `app4.js`, `tw-load.js`, `robots.txt`, `sitemap.xml` | Not in this repo (see Section 9) |
+| Wix-hosted base files | Uploaded to Wix (last index.html upload Dec 25, 2026: phone logo screen): `index.html`, `styles.css`, `app.js`, `app2.js`, `app3.js`, `app4.js`, `tw-load.js`, `robots.txt`, `sitemap.xml` | Not in this repo (see Section 9) |
 | Source data | The Schwab report dashboard (a Claude artifact) | Its nightly run feeds Tickerwise |
 | Project docs (claude.ai project "Stocks") | `claude/tickerwise-retired-sections.md`, `claude/tickerwise-wishlist.md`, `claude/tickerwise-handover.md` (this file) | Retired sections and the feature wish list |
 
@@ -33,6 +33,8 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
    - `priv.bin`: portfolio data, encrypted. It opens only with the owner's key (see Section 6).
    - `site/bundle.js`: every add-on module, minified.
 3. Because the loader uses the latest commit, a `git push` goes live in about 1 minute. GitHub's API cache can lag, so wait and reload with `?v=<something new>`.
+
+**Phone logo screen (Zev, Dec 25, 2026).** On phones (width up to 760px) `index.html` shows the Tickerwise logo on white first, while the page loads behind it, like TipRanks. The code is `#tw-sp`: a style in the head plus the first element and script in the body; copies are in `archive/splash/`. It lifts when the add-on bundle has drawn the page, the height is steady and the first-screen pictures are in (at least 1 s; pictures are waited for up to 4 s; at most 10 s). If scripts fail completely, CSS removes it after 14 s. It only shows on a full page load, not when moving between pages. Any new `index.html` upload must keep it.
 
 ## 4. Repository Map
 
