@@ -96,7 +96,7 @@ for t, h in hist.items():
     # 4 significant digits of the LOWER of the peak and the cheapest recent close (Dec 5, 2026 fix: stocks that fell 95%+ or had big
     # reverse splits, e.g. MNTS from $102,000 split-adjusted to $1.92, were stored as $0 and 15 others at 3 digits, e.g. TTD $15.0 vs $14.97)
     rec = [x for x in dv if x and x > 0]
-    e = min(math.floor(math.log10(max(vals))), math.floor(math.log10(min(rec))) if rec else 99) - 3; u = 10 ** e
+    e = min(math.floor(math.log10(max(vals))), math.floor(math.log10(min(rec))) if rec else 99) - 3; e = min(e, -2); u = 10 ** e  # at least whole cents (Dec 25, 2026: NVDA showed $141.80 for a $141.83 close)
     def deltas(a):
         o = []; p = 0; last = None
         for x in a:
@@ -108,7 +108,7 @@ for t, h in hist.items():
     I = h.get('i')
     ii = None
     if I and I.get('p'):
-        ie = math.floor(math.log10(max(I['p']))) - 3; iu = 10 ** ie
+        ie = min(-2, math.floor(math.log10(max(I['p']))) - 3); iu = 10 ** ie
         ii = [I['d'], I['t'][0], ie, [ (I['t'][j] - I['t'][j - 1]) // 15 if j else 0 for j in range(len(I['t']))], deltas_i if False else None, I['prev']]
         q = [round(x / iu) for x in I['p']]; ii[4] = [q[0]] + [q[j] - q[j - 1] for j in range(1, len(q))]
     out['T'][t] = [e, len(wv), deltas(wv), len(dv), deltas(dv), vol, ii]

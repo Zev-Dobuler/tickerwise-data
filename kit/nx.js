@@ -39,6 +39,9 @@
        git add shares.json (run.sh does).
    (0d) FINE PRINT (Zev, December 25th, 2026): keep fineprint.json fresh. In the same sec.gov tab, follow kit/fineprint.js: check the 10 stocks in fineprint.json for a newer 10-K or 10-Q,
        rebuild only a stock that has one, and set "checked" to today. Most nights nothing changed. If anything fails, leave the file alone. run.sh commits it.
+   (0f) EARNINGS DATES (Zev, December 25th, 2026; every run): on a finance.yahoo.com tab run pullER() (block at the end) with window.TK set and save window.__OUT to
+       /home/claude/tw2/data/er_raw.json. run.sh (kit/fixup.py) then replaces the next-earnings dates and marks the estimated ones. If it fails, skip it: the repo's
+       erdates.json is used again and any date that has passed is blanked.
    (2) LATEST NEWS: write /home/claude/tw2/data/top_raw.json = {"read": "<NY trading date>", "A": [[headline, source name, source URL, unix time of the source's publication], ...]}
        with the 15 to 20 most market-moving US stories of the last 24 hours (markets, Fed and rates, economic data, big company news, earnings, deals),
        newest first, from this run's own research plus a few web searches. LEGAL RULES (Zev, Nov 22, 2026: only content we are allowed to use):
@@ -132,3 +135,10 @@ async function pullEPS() { window.__OUT = null; const out = {}, sleep = ms => ne
     const rows = r && r.data && r.data.yearlyForecast && r.data.yearlyForecast.rows; out[t] = rows ? rows.map(x => [x.fiscalEnd, x.consensusEPSForecast, x.lowEPSForecast, x.highEPSForecast, x.noOfEstimates]) : null; } catch (e) { out[t] = null; }
     await sleep(250); }
   window.__OUT = JSON.stringify({ asof: new Date().toISOString().slice(0, 10), src: 'Zacks consensus via Nasdaq.com', d: out }); return Object.keys(out).length; }
+
+/* (0f) Next earnings date and whether Yahoo marks it as an estimate. Run on a finance.yahoo.com tab. -> {read, src, T: {ticker: [YYYY-MM-DD, 1|0]}} */
+window.pullER = async () => { window.__OUT = null; const c = await (await fetch('https://query1.finance.yahoo.com/v1/test/getcrumb', { credentials: 'include' })).text(), T = {};
+  const D = s => new Date(s * 1000).toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+  for (let i = 0; i < TK.length; i += 50) { const r = await fetch('https://query1.finance.yahoo.com/v7/finance/quote?fields=earningsTimestampStart,isEarningsDateEstimate&symbols=' + TK.slice(i, i + 50).join(',') + '&crumb=' + encodeURIComponent(c), { credentials: 'include' });
+    if (r.ok) (await r.json()).quoteResponse.result.forEach(q => { if (q.earningsTimestampStart) T[q.symbol] = [D(q.earningsTimestampStart), q.isEarningsDateEstimate ? 1 : 0]; }); await sl(800); }
+  window.__OUT = JSON.stringify({ read: D(Date.now() / 1000), src: 'Yahoo Finance', T }); return Object.keys(T).length; };

@@ -222,3 +222,13 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
 - **Earnings Scorecard** (Earnings Crew, app70 `card`): the main Earnings Setups signals as colored boxes above the Before/After agents.
 - **Bank revenue rule** (December 24th, 2026): for JPM, BAC, GS, MS, SCHW, IBKR and SOFI the reported revenue history is before interest costs and the estimates are after, so never compare them. First block of app5 sets `s.earn.gross` and blanks the mixed numbers; `kit/bankrev.py` (used by b1.py and bundles.py) does it in the nightly job. A missing sales estimate (`h.re == null`) is never a beat.
 - **Agent Hunt** (since December 24th, 2026 no free-text box: step 1 = ready-made hunt cards or Build My Own, step 2 = rules, step 3 = put to work; agentic alerts; `#/my-agents/hunt`, app65; also linked from the Alerts page). Stacked rules checked against every covered stock when Tickerwise opens; plain-English reader with no AI call; values can't pass what a measure can be (`o` in F = drop-down scale such as beats 0–8, scores 1–10; `lo`/`hi` = limits on typed numbers; same controls in the Bodyguard); "30% from its all-time high" (also "less than 30% from") means DOWN 30% or more, so a $100 high alerts at $70 or lower; only "within", "near" or "less than 30% below" mean close to the high; new matches go to the bell. Saved in `tw_agents` (+ `tw_agents_at`), synced for members, newest change wins. Open to everyone for now, listed on Plans under Pro. `SHOW_PAID = false` in app65 hides TipRanks and Zacks before launch. No email yet (needs a backend).
+
+## Accuracy Rules (December 25th, 2026, the 8 errors from the site scan)
+
+- `kit/fixup.py` runs every night after `fpe2.py` and before `seo.py`. It sets next earnings dates from `erdates.json` (Yahoo Finance, pulled by `pullER()` in `kit/nx.js` step 0f), blanks any date that has passed, lists estimated dates in `NX.ER.est`, works out beta, hides Forward P/E 2Y where its earnings are a different kind, and stores the S&P 500 index move in `NX.SPX`.
+- Beta = 5 years of monthly returns against the S&P 500. Blank under 3 years of prices. The old one was 1 year against the Nasdaq 100.
+- Forward P/E 2Y is hidden when Zacks' own next-12-month P/E is more than 20% away from the site's Forward P/E (flag `mix`).
+- Prices are stored to at least whole cents (`kit/bp.py`).
+- `erOf(s)` in app5 = next earnings date with "(est.)" when it is an estimate. Use it instead of `erFmt(s.earn.next)` in new code. `s.earn.due` = a date that passed without new numbers yet.
+- Risk Radar: a risk without a written note gets words that match its number (app5).
+- Activity Feed and Predictions: only real beat/miss calls on a covered stock are saved and shown (app20).
