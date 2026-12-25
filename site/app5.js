@@ -56,7 +56,8 @@
     if (s) { app.querySelectorAll('.kpi,.stat').forEach(k => { if (k.dataset.ac) return; const l = k.querySelector('span'), b = k.querySelector('b'), t = l && l.textContent.trim().toLowerCase(); if (!b) return;
         if (t === 'next earnings' && E.est && !/est/.test(k.textContent)) { k.dataset.ac = 1; b.insertAdjacentHTML('afterend', '<small>estimated</small>'); }
         if (t === 'beta') { k.dataset.ac = 1; const c = k.querySelector('small'); l.title = 'Monthly returns over the last 5 years against the S&P 500 (at least 3 years needed)'; if (typeof s.beta !== 'number') { if (c) c.textContent = 'needs 3 years of prices'; } else { l.textContent = 'Beta (5 Years)'; if (c && s.beta < 0) c.textContent = 'Tends to move against the market'; else if (c) c.textContent += ' (S&P 500)'; } } });
-      app.querySelectorAll('.card-h .badge').forEach(b => { if (E.est && !b.dataset.ac && /^Next report /.test(b.textContent)) { b.dataset.ac = 1; b.textContent = b.textContent.replace('Next report', 'Next report (est.)'); } }); } };
+      app.querySelectorAll('.card-h .badge').forEach(b => { if (E.est && !b.dataset.ac && /^Next report /.test(b.textContent)) { b.dataset.ac = 1; b.textContent = b.textContent.replace('Next report', 'Next report (est.)'); } }); }
+    if (/^#\/markets\/calendar/.test(location.hash)) app.querySelectorAll('tr[data-n] .badge').forEach(b => { if (b.dataset.ac) return; b.dataset.ac = 1; const x = BY[b.closest('tr').dataset.n]; if (x && x.earn && x.earn.est && / · \d+d$/.test(b.textContent)) b.textContent += ' · est.'; }); };
   new MutationObserver(() => { if (!q) { q = true; setTimeout(go, 30); } }).observe(app, { childList: true, subtree: true }); go(); })();
 /* Next-earnings dates read "July 5th" (Zev, Nov 24, 2026); the year is added when it isn't the current year (date rule, Dec 12, 2026) */
 window.erFmt = d => /^\d{4}-\d\d-\d\d/.test(d || '') ? window.TWX.dfmtS(d) : (d || '');
