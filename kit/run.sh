@@ -31,6 +31,7 @@ cd "$R"
 [ -f /home/claude/tw2/data/hi_raw.json ] && python3 -c "import json;d=json.load(open('/home/claude/tw2/data/hi_raw.json'));assert len(d['H'])>=300;json.dump(d,open('hi.json','w'),separators=(',',':'))" || echo 'highs skipped: Distance From High keeps the previous data'
 [ -f /home/claude/tw2/data/strip_raw.json ] && python3 -c "import json;d=json.load(open('/home/claude/tw2/data/strip_raw.json'));assert len(d['S'])>=6 and all(len(r)==6 for r in d['S']);json.dump(d,open('strip.json','w'),separators=(',',':'))" || echo 'strip skipped: My Portfolio market strip keeps the previous data'
 [ -f /home/claude/tw2/data/lt_raw.json ] && python3 -c "import json,sys;d=json.load(open('/home/claude/tw2/data/lt_raw.json'));assert len(d['M'])>30 and len(d['T'])>300 and d.get('brl');json.dump(d,open('lt.json','w'),separators=(',',':'))" || echo "lt pull incomplete: lt.json keeps the previous data"
+python3 "$K/cents.py" "$R" || echo "cents failed: prices stay rounded to 4 digits"
 python3 "$K/dow.py" "$R" || echo "dow failed: Best Days & Months keeps the previous data"
 node "$K/ts.js" "$R" || echo "ts failed: Support & Resistance and Technical Breakouts keep the previous data"
 python3 "$K/league.py" "$R" || echo "league failed: the Agent League keeps last month's picks"
