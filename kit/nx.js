@@ -42,6 +42,12 @@
    (0f) EARNINGS DATES (Zev, December 25th, 2026; every run): on a finance.yahoo.com tab run pullER() (block at the end) with window.TK set and save window.__OUT to
        /home/claude/tw2/data/er_raw.json. run.sh (kit/fixup.py) then replaces the next-earnings dates and marks the estimated ones. If it fails, skip it: the repo's
        erdates.json is used again and any date that has passed is blanked.
+   (0g) EXACT CLOSES AND RETURNS (Zev, December 25th, 2026; every run, never skip): on the same finance.yahoo.com tab run pullCL() (block at the end) with window.TK set and
+       save window.__OUT to /home/claude/tw2/data/closes_raw.json BEFORE run.sh. kit/rets.py then repairs missing or rounded prices of the last 30 sessions and calculates every
+       1M/3M/6M/YTD/1Y return, "vs Nasdaq 100", beta and volatility for all stocks. These replace the numbers from any other script (analytics.py included).
+       AFTER run.sh: the report must show the same numbers, so upload /home/claude/tw2/data/rets.json as rets.js and point datasets/rets source.url at it (ifVersion), and bump
+       the 'analytics' and 'rets' rows in `updates`. The report page reads 'rets' over analytics, wish and wishx, so nothing else needs re-uploading. If run.sh printed
+       "rets ... FAILED" or "a missing day", fix it (usually: run pullCL again) before calling the run done. A catch-up that re-runs run.sh does this step too.
    (2) LATEST NEWS: write /home/claude/tw2/data/top_raw.json = {"read": "<NY trading date>", "A": [[headline, source name, source URL, unix time of the source's publication], ...]}
        with the 15 to 20 most market-moving US stories of the last 24 hours (markets, Fed and rates, economic data, big company news, earnings, deals),
        newest first, from this run's own research plus a few web searches. LEGAL RULES (Zev, Nov 22, 2026: only content we are allowed to use):
@@ -142,3 +148,12 @@ window.pullER = async () => { window.__OUT = null; const c = await (await fetch(
   for (let i = 0; i < TK.length; i += 50) { const r = await fetch('https://query1.finance.yahoo.com/v7/finance/quote?fields=earningsTimestampStart,isEarningsDateEstimate&symbols=' + TK.slice(i, i + 50).join(',') + '&crumb=' + encodeURIComponent(c), { credentials: 'include' });
     if (r.ok) (await r.json()).quoteResponse.result.forEach(q => { if (q.earningsTimestampStart) T[q.symbol] = [D(q.earningsTimestampStart), q.isEarningsDateEstimate ? 1 : 0]; }); await sl(800); }
   window.__OUT = JSON.stringify({ read: D(Date.now() / 1000), src: 'Yahoo Finance', T }); return Object.keys(T).length; };
+
+/* --- CL: finance.yahoo.com — exact official closes of the last 30 sessions for every stock plus QQQ -> closes_raw.json {d:[days since 1970], T:{ticker:[close|null,...]}}.
+   Drops today's bar while the US market is open. --- */
+window.pullCL = async () => { const T = [...new Set(TK.concat(['SPY', 'QQQ']))], Y = {}; window.__done = 0; window.__OUT = null; let i = 0;
+  const one = async t => { for (let k = 0; k < 4; k++) { try { const R = (await fetch('https://query1.finance.yahoo.com/v8/finance/chart/' + encodeURIComponent(t) + '?range=3mo&interval=1d').then(x => x.json())).chart.result[0], c = R.indicators.quote[0].close, p = R.meta.currentTradingPeriod && R.meta.currentTradingPeriod.regular;
+      const open = p && Date.now() / 1000 < p.end && Date.now() / 1000 > p.start; Y[t] = new Map((R.timestamp || []).map((s, j) => [Math.floor((s - 18000) / 86400), c[j]]).filter(z => z[1] != null && !(open && z[0] === Math.floor((p.start - 18000) / 86400)))); return; } catch (e) { await sl(1500 * (k + 1)); } } };
+  const w = async () => { while (i < T.length) { await one(T[i++]); window.__done++; } }; await Promise.all([w(), w(), w()]);
+  const d = [...Y.SPY.keys()].slice(-30), o = {}; for (const t in Y) o[t] = d.map(x => Y[t].has(x) ? +Y[t].get(x).toFixed(Y[t].get(x) < 1 ? 4 : 2) : null);
+  window.__OUT = JSON.stringify({ read: new Date().toISOString(), d, T: o, missing: T.filter(t => !Y[t]) }); };
