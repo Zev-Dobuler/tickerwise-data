@@ -43,7 +43,7 @@
     const G = groups()[w.mk]; const n = document.createElement('nav'); n.id = 'tw-tb'; n.className = 'tw-tb'; n.dataset.k = location.hash; n.setAttribute('aria-label', w.mk + ' sections');
     n.innerHTML = G.map(g => `<div class="tw-tbg" role="group" aria-label="${esc(g.g)}"><span class="tw-tbl">${esc(g.g)}</span>${g.L.map(x => { const on = x.h === w.act && !x.go; return `<a class="tw-tbt${on ? ' on' : ''}" href="${x.h}"${x.go ? ` data-tgo="${esc(x.go)}"` : ''} title="${esc(x.d)}"${on ? ' aria-current="page"' : ''}><i aria-hidden="true">${x.i}</i>${esc(x.n)}</a>`; }).join('')}</div>`).join('');
     ph.appendChild(n); ph.classList.add('tw-tb-on');
-    const a = n.querySelector('.tw-tbt.on'); if (a && n.scrollWidth > n.clientWidth) n.scrollLeft = Math.max(0, a.offsetLeft - 24); spy(); };
+    const a = n.querySelector('.tw-tbt.on'); if (a && n.scrollWidth > n.clientWidth) n.scrollLeft += a.getBoundingClientRect().left - n.getBoundingClientRect().left - 24; spy(); };
   /* section tabs light up when their section is on screen (Zev, Dec 15, 2026: menu has Inflation Rate / Unemployment Rate / Recession Watch as separate links, so the tabs do too) */
   const secOf = go => { const lg = go.toLowerCase(); const el = [...document.querySelectorAll('#app h2, #app h3, #app h4, #app .card-h b')].find(x => x.textContent.trim().toLowerCase().startsWith(lg)); return el ? (el.closest('.card') || el) : null; };
   const spy = () => { const n = $('#tw-tb'); if (!n) return; const here = location.hash.split('?')[0]; const T = [...n.querySelectorAll('.tw-tbt')].filter(a => a.getAttribute('href') === here || (cur().two === a.getAttribute('href')));
