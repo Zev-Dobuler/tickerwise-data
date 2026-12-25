@@ -253,7 +253,7 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
 - `qqq.json` = daily closes of the Nasdaq 100 fund (QQQ).
 
 ## Strategy Lab (#/strategies, app73; Zev, December 25th, 2026)
-- In the Trading menu, second after Paper Trading (Zev, December 25th, 2026; it was in Research for an hour). In one menu only, or both light up.
+- In the Trading menu, second after Paper Trading (Zev, December 25th, 2026; it was in Research for an hour). Not in the Research menu (both would light up), but it is a tab under Find Ideas on every Research page (app61).
 - 23 rule-based strategies, $100,000 of paper money each, all bought at the December 31st, 2026 close. They pick from every US-listed stock worth $10 billion or more (about 890 companies), not from our 168.
 - Every night: `kit/strat.js` (paste `kit/strat.min.js`) pulls the whole market on a Yahoo tab, applies the rules and returns picks and prices; `kit/strat.py run` (in run.sh) does the accounting and writes `strat.json`. Steps: kit/nx.js header, (0h). After editing strat.js, rebuild strat.min.js with terser.
 - Picks are chosen at one close and bought at the NEXT close. Weekly strategies decide after the first session of a week, monthly ones after the first session of a month, Fear Buyer any day. Missed nights catch up by themselves; a decision due on a missed night is taken on the next good one.
