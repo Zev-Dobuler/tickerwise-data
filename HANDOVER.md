@@ -232,3 +232,5 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
 - `erOf(s)` in app5 = next earnings date with "(est.)" when it is an estimate. Use it instead of `erFmt(s.earn.next)` in new code. `s.earn.due` = a date that passed without new numbers yet.
 - Risk Radar: a risk without a written note gets words that match its number (app5).
 - Activity Feed and Predictions: only real beat/miss calls on a covered stock are saved and shown (app20).
+- `kit/cents.py` (run.sh, before dow/ts) puts back exact closes from `hi.json`, because the nightly Yahoo price file still rounds to 4 digits.
+- Earnings dates never show once passed, by three safeguards: the nightly Yahoo pull (0f), `fixup.py` blanks passed dates and stops if one remains, and app5 hides a passed date in the visitor's browser even if the nightly run failed.
