@@ -37,6 +37,8 @@
        Skip 424B3/424B7 resale prospectuses (selling holders, no new money), shelf registrations (S-3, S-3ASR) and small revolver amendments; keep term loans of $1B+. Add
        new events (no duplicates; use the final prospectus, not the preliminary one), drop events older than 6 months, set asof to today. Never invent amounts or dates.
        git add shares.json (run.sh does).
+   (0d) FINE PRINT (Zev, December 25th, 2026): keep fineprint.json fresh. In the same sec.gov tab, follow kit/fineprint.js: check the 10 stocks in fineprint.json for a newer 10-K or 10-Q,
+       rebuild only a stock that has one, and set "checked" to today. Most nights nothing changed. If anything fails, leave the file alone. run.sh commits it.
    (2) LATEST NEWS: write /home/claude/tw2/data/top_raw.json = {"read": "<NY trading date>", "A": [[headline, source name, source URL, unix time of the source's publication], ...]}
        with the 15 to 20 most market-moving US stories of the last 24 hours (markets, Fed and rates, economic data, big company news, earnings, deals),
        newest first, from this run's own research plus a few web searches. LEGAL RULES (Zev, Nov 22, 2026: only content we are allowed to use):

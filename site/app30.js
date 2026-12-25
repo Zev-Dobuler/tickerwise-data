@@ -164,7 +164,7 @@ window.addEventListener('hashchange', () => { setTimeout(tick, 60); setTimeout(t
     ['#/compare', 'Compare'],
     ['My Agents', { w: 900, cols: [ /* Zev, Dec 24, 2026: one link per tab, same order as TWMA.T (app64). A new tab needs a line here too */
       ['Every Day', [L('#/my-agents', '🤖', 'Overview', 'Your whole team on one page'), L('#/my-agents/morning', '☕', 'Morning Report', 'What needs you today, if anything'), L('#/my-agents/bodyguard', '🛡️', 'Bodyguard', 'Warns you when a reason breaks')]],
-      ['Before You Act', [L('#/my-agents/hunt', '🕵️', 'Agent Hunt', 'Finds stocks that fit your rules'), L('#/my-agents/earnings', '🌙', 'Earnings Crew', 'Briefs you before and after reports'), L('#/my-agents/second-opinion', '✋', 'Second Opinion', 'Tries to talk you out of a trade')]],
+      ['Before You Act', [L('#/my-agents/hunt', '🕵️', 'Agent Hunt', 'Finds stocks that fit your rules'), L('#/my-agents/earnings', '🌙', 'Earnings Crew', 'Briefs you before and after reports'), L('#/my-agents/second-opinion', '✋', 'Second Opinion', 'Tries to talk you out of a trade'), L('#/my-agents/fine-print', '📜', 'Fine Print', 'What companies changed in their warnings')]],
       ['Watch Them Compete', [L('#/my-agents/league', '🏆', 'Agent League', 'Ten agents against the S&P 500'), L('#/my-agents/team-debate', '👥', 'Team Debate', 'Investor agents argue over a stock'), L('#/my-agents/bull-vs-bear', '⚔️', 'Bull Vs Bear', 'One for the stock, one against')]]] }],
     ['#/insights', 'News'], /* renamed from Insights (Zev, Dec 7, 2026) */
     ['Research', { w: 900, cols: [
