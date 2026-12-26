@@ -71,7 +71,7 @@
    (3) S&P 500 FORWARD P/E: from the newest FactSet Earnings Insight (the macro step already reads it) write /home/claude/tw2/data/spe_raw.json =
        {"v": forward 12-month P/E, "d": "<report date YYYY-MM-DD>", "a5": 5-year average, "a10": 10-year average, "src": "FactSet Earnings Insight, <Mon D, YYYY>"}.
        Use FactSet's exact published numbers; if the report can't be read, skip the file (the site keeps last week's numbers).
-   Cadence: SEA and DD (Yahoo, together) weekly, always in the first run of a new month and after any stock split; SI (Dataroma) and SEG (stockanalysis) weekly on Mondays; CG (Quiver), ETF (etfdb) and TH (MarketBeat) nightly; AUM (stockanalysis ETF pages, right after ETF) nightly. NEWS and CALL (Yahoo Finance) nightly. */
+   Cadence: dd.json gets every new close each night from kit/ddup.py inside run.sh (no pull needed; if it prints "run pullDD for" a ticker, run pullDD). The full SEA and DD pulls (Yahoo, together) weekly, always in the first run of a new month and after any stock split; SI (Dataroma) and SEG (stockanalysis) weekly on Mondays; CG (Quiver), ETF (etfdb) and TH (MarketBeat) nightly; AUM (stockanalysis ETF pages, right after ETF) nightly. NEWS and CALL (Yahoo Finance) nightly. */
 
 const sl = ms => new Promise(r => setTimeout(r, ms));
 const rows = (d, sel) => [...d.querySelectorAll(sel || 'table tr')].map(r => [...r.cells].map(c => c.textContent.replace(/\s+/g, ' ').trim()));
