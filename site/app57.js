@@ -90,9 +90,11 @@ function chartIS(r, P) {
   const T2 = (x, yv, sz, w, c, s) => `<text x="${x.toFixed(1)}" y="${yv.toFixed(1)}" text-anchor="middle" font-size="${sz}" font-weight="${w}" fill="${c}" paint-order="stroke" stroke="#fff" stroke-width="3">${s}</text>`;
   const ty = v => v < 0 ? y(v) + ssz + 3 : y(v) - 4;
   E.forEach((e, i) => { const cx = L + cw * i + cw / 2, v = r.rev[i], o = r.op[i], ni = r.ni[i]; const used = [];
-    if (nz(v)) { const ry = Math.min(y(v), y0) - 5; used.push(ry); lab += T2(cx - bw - 2, ry, fsz, 800, '#1E4FD8', money(v, Math.abs(v) >= 1e11 ? 0 : 1)); }
+    const ry0 = nz(v) ? Math.min(y(v), y0) - 5 : null;
+    const revLab = (o1, n1) => { if (!nz(v)) return; let ry = ry0; [o1, n1].filter(q => q != null).sort((a, b) => b - a).forEach(q => { if (Math.abs(ry - q) < fsz + 1) ry = q - fsz - 1; }); /* small bars: revenue goes above the other two labels */ used.push(ry); lab += T2(cx - bw - 2, ry, fsz, 800, '#1E4FD8', money(v, Math.abs(v) >= 1e11 ? 0 : 1)); };
     let oy = nz(o) ? ty(o) : null, ny = nz(ni) ? ty(ni) : null;
     if (oy != null && ny != null && bw < 34 && Math.abs(oy - ny) < ssz + 2) { if (oy <= ny) oy = ny - ssz - 2; else ny = oy - ssz - 2; }
+    revLab(oy, null);
     if (oy != null) { used.push(oy); lab += T2(cx, oy, ssz, 600, o < 0 ? '#B91C1C' : '#0E7490', money(o, Math.abs(o) >= 1e10 ? 0 : 1)); }
     if (ny != null) { used.push(ny); lab += T2(cx + bw + 2, ny, ssz, 600, ni < 0 ? '#B91C1C' : '#047857', money(ni, Math.abs(ni) >= 1e10 ? 0 : 1)); }
     if (nz(r.gm[i])) { const py = yg(r.gm[i]), hit = yy => used.some(u => Math.abs(u - yy) < 12); let gy = py - 9; if (hit(gy)) gy = py + 17; if (hit(gy)) gy = py - 21;
@@ -152,7 +154,7 @@ const CSS = `#fs-box{margin-bottom:18px}#fs-box .card-h span{color:#64748B;font-
 .fs-two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.fs-gauge{height:12px;border-radius:7px;background:#EEF2F7;overflow:hidden;display:flex;margin:4px 0 10px}.fs-gauge i{display:block;height:100%}
 .fs-mrow{display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:13.5px;border-bottom:1px solid #F1F5F9;padding:6px 0}.fs-mrow span{display:flex;align-items:center;gap:7px;min-width:0}.fs-mrow em{width:9px;height:9px;border-radius:3px;flex:none}.fs-mrow b{color:#0B1B3F;white-space:nowrap}.fs-mrow small{color:#64748B;font-weight:600;margin-left:4px}
 .fs-tw{overflow-x:auto;border:1.5px solid var(--line,#E5EAF3);border-radius:12px;background:#fff}
-.fs-t{border-collapse:collapse;width:100%;font-size:13.5px}.fs-t th,.fs-t td{padding:8px 12px;text-align:right;white-space:nowrap;border-bottom:1px solid #EEF2F7}
+.fs-t{border-collapse:collapse;width:100%;font-size:13.5px}.fs-t th,.fs-t td{padding:8px 10px;text-align:right;white-space:nowrap;border-bottom:1px solid #EEF2F7}
 .fs-t th{background:#F8FAFC;color:#64748B;font:700 11.5px Inter,sans-serif;letter-spacing:.03em;text-transform:uppercase}
 .fs-t td:first-child,.fs-t th:first-child{text-align:left;position:sticky;left:0;background:#fff;z-index:1;min-width:200px;box-shadow:1px 0 0 #EEF2F7}.fs-t th:first-child{background:#F8FAFC}
 .fs-t tr.fs-k td{font-weight:700;color:#0B1B3F;background:#F5F8FF}.fs-t tr.fs-k td:first-child{background:#F5F8FF}.fs-t tr.fs-s td:first-child{padding-left:26px;color:#334155}
