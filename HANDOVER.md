@@ -318,3 +318,22 @@ Numbers on both bars (stock and S&P 500), stepped apart when they would touch. P
 
 ## S&P 500 forward P/E every trading day (December 26th, 2026)
 Zev: "I would like this updated on a daily basis." FactSet publishes the forward P/E weekly. `kit/spe_daily.py` (run by run.sh right after nx.py) keeps FactSet's own value in nx.json SPE as `fv` / `fd` and sets `v` / `d` = FactSet's P/E x (latest S&P 500 close / S&P 500 close on FactSet's date), using tonight's dow_raw.json and the repo's dow.json. No new pull. A new weekly FactSet read (spe_raw.json) replaces SPE and resets the anchor. The chart (site/app26.js) shows the close date as "Today" and explains the method in its source line; every other page that reads SPE.v gets the daily value too.
+
+## SEC switch (SEC first; Zev, December 26th, 2026)
+Zev: "lean on SEC EDGAR data as much as possible because that's free ... whatever we can get from there, I'd rather get from them as opposed to Yahoo or TipRanks or anywhere else." SEC EDGAR (sec.gov, data.sec.gov) is free, official and allowed on the public site (credit "Source: SEC EDGAR filings"; never the SEC seal or logos; never "SEC"/"EDGAR" in a business name or domain; at most 10 requests a second). EPS estimates: Zacks consensus via Nasdaq.com (Zev, same day). Fiscal.ai stays only for revenue estimates past the next 2 quarters and for foreign filers.
+The scheduled runs keep each item on its current source until it is marked LIVE here, so the report and Tickerwise never mix sources for one number. Mark an item LIVE only after its build is checked side by side on every stock.
+
+| Item | Now from | Moves to | Status |
+|---|---|---|---|
+| Raised Capital, share sales (424B, 8-K 2.03/3.02) | SEC | SEC | LIVE |
+| Fine Print (10-K / 10-Q) | SEC | SEC | LIVE |
+| Quarterly results: revenue, net income, operating income, free cash flow (fincharts, wishx fc A rows) | Fiscal.ai | SEC XBRL companyfacts (Q4 = year minus 3 quarters) | building |
+| Balance sheet, goodwill, intangibles, deal cash, write-downs (goodwill dataset) | Fiscal.ai | SEC XBRL | building |
+| Operating / FCF / net margins, employees (fs, zx) | Fiscal.ai | SEC XBRL (+ Yahoo employees) | building |
+| Growth and margin card boxes from TipRanks earnings history | TipRanks | SEC actuals + estimates | proposed |
+| Shares outstanding, dilution, cash runway (fiscal dataset, capital) | Fiscal.ai / Yahoo | SEC XBRL (dei/us-gaap share counts) | building |
+| Insider trades (informative only) | TipRanks | SEC Form 4 (open-market P/S codes; 10b5-1 flag) | proposed |
+| Famous Investors 13F holdings | Dataroma | SEC 13F-HR | proposed |
+| Quarterly EPS estimates (fc E rows) | Fiscal.ai | Zacks via Nasdaq.com | building |
+| 5-year closes, intraday (fprices) | Fiscal.ai | Yahoo | building |
+Side-by-side check, Dec 26, 2026 (171 stocks, 3,288 quarterly numbers): 89.6% identical before mapping fixes; see the Stocks project doc claude/data-source-decisions.md.
