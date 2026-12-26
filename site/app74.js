@@ -110,7 +110,7 @@ function returns(m, t) {
   const el = document.createElement('p'); el.id = 'dk-ret'; el.className = 'muted'; el.textContent = long.length ? 'The bars for 3 and 5 years have their own scale, because those returns are much larger.' : ''; an.appendChild(el);
 }
 /* Financials: Full Statements (app57's box) on its own page, everything else under Revenue & Margins (Zev, December 26th, 2026). Without a statements file both pages show everything, so nothing can go missing */
-function finView(m, w) { if (!w.fin) return; const fs = $('#fs-box', m); [...m.children].forEach(c => cls(c, 'dk-off', w.fin === 'revenue' ? c === fs : !!fs && c !== fs)); }
+function finView(m, w) { if (!w.fin) return; const fs = $('#fs-box', m); [...m.children].forEach(c => cls(c, 'dk-off', w.fin === 'revenue' ? c === fs : !!fs && c !== fs && c.id !== 'ai-box' && !c.classList.contains('tw-fr'))); }
 /* Earnings is one page, no second row (Zev, December 26th, 2026): Post-Earnings Reactions moved to the bottom of it, with the latest earnings call above when the stock has one */
 function earn(m, t) { if ($('#dk-earn', m) || !window.TWR2 || !window.TWR2.reactions || !$('.card', m)) return; const px = X.pxSeries && X.pxSeries(t); if (!px || px.length < 9) return; const h = (window.TWCALLBOX ? window.TWCALLBOX(t) : '') + window.TWR2.reactions(t) + preview(t); if (!h) return;
   const el = document.createElement('div'); el.style.cssText = 'display:flex;flex-direction:column;gap:18px;order:99'; el.id = 'dk-earn'; el.innerHTML = h; m.appendChild(el);
