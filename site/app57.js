@@ -50,7 +50,7 @@ function series(d, P) {
   }
   derive(r); r.E = E; r.n = E.length; r.tp = tp; return r;
 }
-const pvk = (r, k, i) => r.hasT && i === r.n - 1 ? ((r.tp[k] || [])[0] ?? null) : ((r[k] || [])[i - lag(ST.p)] ?? null);
+const pvk = (r, k, i) => k === 'rev' && i < lag(ST.p) && (DATA.cur[ST.p].pr || []).length === lag(ST.p) ? DATA.cur[ST.p].pr[i] : r.hasT && i === r.n - 1 ? ((r.tp[k] || [])[0] ?? null) : ((r[k] || [])[i - lag(ST.p)] ?? null);
 const lag = P => P === 'A' ? 1 : 4;
 const disp = (k, f, i, r) => { /* displayed value for row k at period i under the current view */
   const raw = k === 'capex' ? r.capexN : k === 'buy' ? r.buyN : k === 'div' ? r.divN : r[k]; const v = raw ? raw[i] : null;
@@ -71,19 +71,22 @@ function chips(r, P) {
 }
 
 function chartIS(r, P) {
-  const E = r.E, n = r.n, W = 900, H = 250, L = window.innerWidth < 761 ? 68 : 52, R = 48, T = 18, B = 34, cw = (W - L - R) / n, bw = Math.min(30, cw / 3.6);
+  const N3 = window.TWNV && window.TWNV(DATA.cur.t); /* Nvidia first (Zev, December 26th, 2026): revenue growth and net profit margin lines. The lines get their own space above the bars, so no number sits on another */
+  const E = r.E, n = r.n, W = 900, H = N3 ? 400 : 250, L = window.innerWidth < 761 ? 68 : 52, R = N3 ? 14 : 48, T = N3 ? 216 : 18, B = 34, cw = (W - L - R) / n, bw = Math.min(30, cw / 3.6);
   const mx = Math.max(...r.rev.filter(nz)) * 1.12, mnv = Math.min(0, ...r.op.filter(nz), ...r.ni.filter(nz)), y = v => T + (mx - v) / (mx - mnv) * (H - T - B), y0 = y(0);
   const gmMax = 100, yg = v => T + (gmMax - v) / gmMax * (H - T - B);
   let g = '', hits = ''; const step = mx / 4; const ex = Math.pow(10, Math.floor(Math.log10(step))), st = Math.ceil(step / ex) * ex;
   for (let v = 0; v <= mx; v += st) g += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="#EEF2F7"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end" font-size="11" fill="#94A3B8">${money(v, v >= 1e10 || v === 0 ? 0 : 1)}</text>`;
-  [0, 25, 50, 75, 100].forEach(v => g += `<text x="${W - R + 6}" y="${yg(v) + 4}" font-size="11" fill="#C2410C" opacity=".75">${v}%</text>`);
+  if (!N3) [0, 25, 50, 75, 100].forEach(v => g += `<text x="${W - R + 6}" y="${yg(v) + 4}" font-size="11" fill="#C2410C" opacity=".75">${v}%</text>`);
   const bars = [['rev', '#2F6BFF'], ['op', '#0E7490'], ['ni', '#059669']];
   E.forEach((e, i) => { const cx = L + cw * i + cw / 2; bars.forEach(([k, c], b) => { const v = r[k][i]; if (!nz(v)) return; const x = cx + (b - 1) * (bw + 2) - bw / 2, yy = Math.min(y(v), y0), h = Math.max(1, Math.abs(y(v) - y0)); g += `<rect x="${x.toFixed(1)}" y="${yy.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="2" fill="${v < 0 ? '#DC2626' : c}"${e.startsWith('TTM') ? ' opacity=".55"' : ''}/>`; });
     g += `<text x="${cx}" y="${H - 12}" text-anchor="middle" font-size="${n > 10 ? 10.5 : 11.5}" font-weight="700" fill="#334155">${window.innerWidth < 761 && e.startsWith('TTM') ? 'Last 12M' : plab(e, P)}</text>`;
-    hits += `<rect class="hv" x="${L + cw * i}" y="${T}" width="${cw}" height="${H - T - B}" fill="transparent" data-c="${cl(gro(r.rev[i], pvk(r, 'rev', i))).replace('fs-up', 'up').replace('fs-dn', 'dn')}" data-tip="${esc([plab(e, P), '~' + (e.startsWith('TTM') ? '12 months to ' + dlong(e) : (P === 'A' ? 'Fiscal year' : 'Quarter') + ' ended ' + dlong(e)), 'Revenue: ' + money(r.rev[i]), 'Gross margin: ' + pct(r.gm[i]), 'Operating income: ' + money(r.op[i]) + ' (' + pct(r.om[i]) + ')', 'Net income: ' + money(r.ni[i]) + ' (' + pct(r.nm[i]) + ')', 'Diluted EPS: ' + (nz(r.eps[i]) ? '$' + r.eps[i].toFixed(2) : '—'), nz(gro(r.rev[i], pvk(r, 'rev', i))) ? '!Revenue growth: ' + sgp(gro(r.rev[i], pvk(r, 'rev', i))) : ''].filter(Boolean).join('|'))}"/>`; });
+    hits += `<rect class="hv" x="${L + cw * i}" y="${N3 ? 4 : T}" width="${cw}" height="${H - (N3 ? 4 : T) - B}" fill="transparent" data-c="${cl(gro(r.rev[i], pvk(r, 'rev', i))).replace('fs-up', 'up').replace('fs-dn', 'dn')}" data-tip="${esc([plab(e, P), '~' + (e.startsWith('TTM') ? '12 months to ' + dlong(e) : (P === 'A' ? 'Fiscal year' : 'Quarter') + ' ended ' + dlong(e)), 'Revenue: ' + money(r.rev[i]), 'Gross margin: ' + pct(r.gm[i]), 'Operating income: ' + money(r.op[i]) + ' (' + pct(r.om[i]) + ')', 'Net income: ' + money(r.ni[i]), 'Net profit margin: ' + pct(r.nm[i]), 'Diluted EPS: ' + (nz(r.eps[i]) ? '$' + r.eps[i].toFixed(2) : '—'), nz(gro(r.rev[i], pvk(r, 'rev', i))) ? '!Revenue growth: ' + sgp(gro(r.rev[i], pvk(r, 'rev', i))) : ''].filter(Boolean).join('|'))}"/>`; });
   g += `<line x1="${L}" x2="${W - R}" y1="${y0}" y2="${y0}" stroke="#94A3B8"/>`;
+  if (!N3) {
   const pts = E.map((e, i) => nz(r.gm[i]) ? [L + cw * i + cw / 2, yg(r.gm[i])] : null).filter(Boolean);
   g += `<polyline points="${pts.map(p => p.map(v => v.toFixed(1)).join(',')).join(' ')}" fill="none" stroke="#F28C28" stroke-width="2.5"/>` + pts.map(p => `<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="3.5" fill="#fff" stroke="#F28C28" stroke-width="2"/>`).join('');
+  }
   /* Numbers on the chart (Zev, Dec 14, 2026): revenue above each revenue bar; operating and net income above theirs in smaller, thinner type;
      gross margin % by each line point, moved below the point when it would hit a bar label */
   const fsz = n > 10 ? 10 : 11, ssz = n > 10 ? 8 : 9; let lab = '';
@@ -97,10 +100,21 @@ function chartIS(r, P) {
     revLab(oy, null);
     if (oy != null) { used.push(oy); lab += T2(cx, oy, ssz, 600, o < 0 ? '#B91C1C' : '#0E7490', money(o, Math.abs(o) >= 1e10 ? 0 : 1)); }
     if (ny != null) { used.push(ny); lab += T2(cx + bw + 2, ny, ssz, 600, ni < 0 ? '#B91C1C' : '#047857', money(ni, Math.abs(ni) >= 1e10 ? 0 : 1)); }
-    if (nz(r.gm[i])) { const py = yg(r.gm[i]), hit = yy => used.some(u => Math.abs(u - yy) < 12); let gy = py - 9; if (hit(gy)) gy = py + 17; if (hit(gy)) gy = py - 21;
+    if (!N3 && nz(r.gm[i])) { const py = yg(r.gm[i]), hit = yy => used.some(u => Math.abs(u - yy) < 12); let gy = py - 9; if (hit(gy)) gy = py + 17; if (hit(gy)) gy = py - 21;
       lab += T2(cx, gy, fsz, 800, '#C2410C', Math.round(r.gm[i]) + '%'); } });
+  if (N3) {
+    const gr = E.map((e, i) => gro(r.rev[i], pvk(r, 'rev', i))), cap = (v, a, b) => Math.max(a, Math.min(b, v)), CX = i => L + cw * i + cw / 2;
+    /* one line in its own band: values beyond the limits are drawn at the edge, the number stays real */
+    const line = (arr, a, b, y1, y2, c, up, f) => { const Y = v => y2 - (cap(v, a, b) - a) / ((b - a) || 1) * (y2 - y1), p = arr.map((v, i) => nz(v) ? [CX(i), Y(v), v] : null).filter(Boolean); if (!p.length) return;
+      g += `<polyline points="${p.map(q => q[0].toFixed(1) + ',' + q[1].toFixed(1)).join(' ')}" fill="none" stroke="${c}" stroke-width="2.5" stroke-linejoin="round"/>` + p.map(q => `<circle cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" r="3.5" fill="#fff" stroke="${c}" stroke-width="2"/>`).join('');
+      p.forEach(q => { lab += T2(q[0], q[1] + (up ? -9 : 17), fsz, 800, q[2] < 0 ? '#B91C1C' : c, f(q[2])); }); };
+    const lim = (A, lo, hi) => { const v = A.filter(nz).map(x => cap(x, lo, hi)); return v.length ? [Math.min(...v), Math.max(...v)] : [0, 1]; };
+    const [ga, gb] = lim(gr, -100, 300), [ma, mb] = lim(r.gm.concat(r.nm), -100, 100), ttl = (t, y, c) => `<text x="4" y="${y}" font-size="11.5" font-weight="800" fill="${c}">${t}</text>`;
+    g += `<line x1="0" x2="${W}" y1="90" y2="90" stroke="#E2E8F0"/><line x1="0" x2="${W}" y1="${T - 18}" y2="${T - 18}" stroke="#E2E8F0"/>` + ttl('Revenue Growth', 12, '#7C3AED') + ttl('Margins', 106, '#334155');
+    line(gr, ga, gb, 34, 78, '#7C3AED', 1, v => sgp(v, 0)); line(r.gm, ma, mb, 122, 172, '#C2410C', 1, v => pct(v, 0)); line(r.nm, ma, mb, 122, 172, '#DB2777', 0, v => pct(v, 0));
+  }
   g += lab + hits;
-  return `<div class="fs-leg"><span><i style="background:#2F6BFF"></i>Revenue</span><span><i style="background:#0E7490"></i>Operating Income</span><span><i style="background:#059669"></i>Net Income</span><span><i class="ln" style="background:#F28C28"></i>Gross Margin % (right axis)</span></div><div class="fs-sc"><svg viewBox="0 0 ${W} ${H}" class="fs-svg" font-family="Inter,sans-serif">${g}</svg></div>`;
+  return `<div class="fs-leg"><span><i style="background:#2F6BFF"></i>Revenue</span><span><i style="background:#0E7490"></i>Operating Income</span><span><i style="background:#059669"></i>Net Income</span>${N3 ? `<span><i class="ln" style="background:#7C3AED"></i>Revenue Growth ${P === 'A' ? 'Vs The Year Before' : 'Vs A Year Before'}</span><span><i class="ln" style="background:#C2410C"></i>Gross Margin %</span><span><i class="ln" style="background:#DB2777"></i>Net Profit Margin %</span>` : '<span><i class="ln" style="background:#F28C28"></i>Gross Margin % (right axis)</span>'}</div><div class="fs-sc"><svg viewBox="0 0 ${W} ${H}" class="fs-svg" font-family="Inter,sans-serif">${g}</svg></div>`;
 }
 function chartBS(r, P) {
   const i = r.n - 1, ta = r.ta[i]; if (!ta) return '';
@@ -135,7 +149,7 @@ function table(r, P) {
 function render(box) {
   const d = DATA.cur, P = ST.p, r = series(d, P), last = r.E[r.n - 1];
   const seg = (k, opts) => `<div class="fs-seg">${opts.map(o => `<button type="button" data-fs="${k}:${o[0]}" class="${ST[k] === o[0] ? 'on' : ''}">${o[1]}</button>`).join('')}</div>`;
-  const vis = ST.s === 'is' ? `<div class="fs-card"><h4>Revenue, Profit And Margins</h4><div class="fs-sub">${P === 'A' ? 'Fiscal years' + (odd() ? ' ending in ' + fyM() : '') : 'Calendar quarters'} · bars in dollars, line is gross margin</div>${chartIS(r, P)}</div>` : ST.s === 'bs' ? chartBS(r, P) : `<div class="fs-card"><h4>Where The Cash Went · ${plab(last, P)}</h4><div class="fs-sub">From the cash the business made to what was left after investment${r.div ? ', buybacks and dividends' : ' and buybacks'}</div>${chartCF(r, P)}</div>`;
+  const vis = ST.s === 'is' ? `<div class="fs-card"><h4>Revenue, Profit And Margins</h4><div class="fs-sub">${P === 'A' ? 'Fiscal years' + (odd() ? ' ending in ' + fyM() : '') : 'Calendar quarters'} · bars in dollars, ${window.TWNV && window.TWNV(d.t) ? 'lines in percent' : 'line is gross margin'}</div>${chartIS(r, P)}</div>` : ST.s === 'bs' ? chartBS(r, P) : `<div class="fs-card"><h4>Where The Cash Went · ${plab(last, P)}</h4><div class="fs-sub">From the cash the business made to what was left after investment${r.div ? ', buybacks and dividends' : ' and buybacks'}</div>${chartCF(r, P)}</div>`;
   box.innerHTML = `<div class="card-h"><h3>Full Financial Statements</h3><span>${d.name} · from SEC filings</span></div>
     <div class="fs-bar">${seg('s', [['is', '<span class="fs-lg">Income Statement</span><span class="fs-sm">Income</span>'], ['bs', '<span class="fs-lg">Balance Sheet</span><span class="fs-sm">Balance</span>'], ['cf', 'Cash Flow']])}<div class="fs-bar2">${seg('p', [['A', 'Annual'], ['Q', 'Quarterly']])}${seg('v', [['$', '$'], ['%', ST.s === 'bs' ? '% Of Assets' : '% Of Revenue'], ['g', 'Growth']])}</div></div>
     <div class="fs-chips">${chips(r, P)}</div>${vis}${table(r, P)}
