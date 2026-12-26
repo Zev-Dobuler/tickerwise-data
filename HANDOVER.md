@@ -253,6 +253,9 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
 - The report shows the same numbers through its dataset `rets` (x.js reads it over analytics, wish and wishx). The nightly run must upload `data/rets.json` after run.sh.
 - `qqq.json` = daily closes of the Nasdaq 100 fund (QQQ).
 
+## Seasonality and Crashes & Recoveries filters (December 26th, 2026)
+Technicals tab, every stock. Seasonality has a period dropdown (app5.js, data sea.json: every month's return) and equal bars for the stock and the S&P 500. Crashes & Recoveries has a period and a drop-size dropdown (app19.js, data dd.json: every drop of 5% or more over 12 years; the days since the last pull are added in the browser). Both files are pulled weekly (kit/nx.js pullSEA and pullDD) and written by kit/nx.py. Pages load them only on the Technicals tab.
+
 ## Score Record, the proof page (December 26th, 2026)
 `#/score-record` (site/app75.js, data rec.json, kit/rec.py inside run.sh). A stock counts toward a score only on the days it has it, from the close that published it to the next one. Official from January 1st, 2027 (December 31st, 2026 closes); November 20th to December 31st, 2026 shown apart as early weeks. Never edit a past day. In the menu under Research, Find Ideas; linked from the score box and the method page.
 

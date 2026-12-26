@@ -71,19 +71,30 @@
    (3) S&P 500 FORWARD P/E: from the newest FactSet Earnings Insight (the macro step already reads it) write /home/claude/tw2/data/spe_raw.json =
        {"v": forward 12-month P/E, "d": "<report date YYYY-MM-DD>", "a5": 5-year average, "a10": 10-year average, "src": "FactSet Earnings Insight, <Mon D, YYYY>"}.
        Use FactSet's exact published numbers; if the report can't be read, skip the file (the site keeps last week's numbers).
-   Cadence: SEA (Yahoo) weekly; SI (Dataroma) and SEG (stockanalysis) weekly on Mondays; CG (Quiver), ETF (etfdb) and TH (MarketBeat) nightly; AUM (stockanalysis ETF pages, right after ETF) nightly. NEWS and CALL (Yahoo Finance) nightly. */
+   Cadence: SEA and DD (Yahoo, together) weekly, always in the first run of a new month and after any stock split; SI (Dataroma) and SEG (stockanalysis) weekly on Mondays; CG (Quiver), ETF (etfdb) and TH (MarketBeat) nightly; AUM (stockanalysis ETF pages, right after ETF) nightly. NEWS and CALL (Yahoo Finance) nightly. */
 
 const sl = ms => new Promise(r => setTimeout(r, ms));
 const rows = (d, sel) => [...d.querySelectorAll(sel || 'table tr')].map(r => [...r.cells].map(c => c.textContent.replace(/\s+/g, ' ').trim()));
 const getDoc = async (u, tries) => { for (let k = 0; k < (tries || 5); k++) { const r = await fetch(u); if (r.status === 429 || r.status >= 500) { await sl(20000 * (k + 1)); continue; } if (r.status !== 200) return null; return new DOMParser().parseFromString(await r.text(), 'text/html'); } return null; };
 
-/* --- SEA: finance.yahoo.com — 10y monthly closes -> [exchange, type, years, 12 x [avg %, % of years up, years] | null, first month]. Include '^GSPC'. --- */
-window.pullSEA = async () => { const o = {}; window.__done = 0; const cur = new Date().toISOString().slice(0, 7);
-  for (const t of TK.concat(['^GSPC'])) { try { const R = (await fetch('https://query1.finance.yahoo.com/v8/finance/chart/' + encodeURIComponent(t) + '?range=10y&interval=1mo').then(x => x.json())).chart.result[0];
-      const c = (R.indicators.adjclose && R.indicators.adjclose[0].adjclose) || R.indicators.quote[0].close, m = (R.timestamp || []).map((s, i) => [new Date(s * 1000).toISOString().slice(0, 7), c[i]]).filter(x => x[1] != null);
-      const B = Array.from({ length: 12 }, () => []); for (let i = 1; i < m.length; i++) { if (m[i][0] >= cur) continue; B[+m[i][0].slice(5, 7) - 1].push((m[i][1] / m[i - 1][1] - 1) * 100); }
-      o[t] = [R.meta.exchangeName, R.meta.instrumentType, Math.max(...B.map(b => b.length)), B.map(b => b.length ? [+(b.reduce((a, x) => a + x, 0) / b.length).toFixed(1), Math.round(b.filter(x => x > 0).length / b.length * 100), b.length] : null), m.length ? m[0][0] : null];
-    } catch (e) {} window.__done++; } window.__OUT = JSON.stringify(o); };
+/* --- SEA: finance.yahoo.com — monthly closes -> [exchange, type, years, 12 x [avg %, % of years up, years] over the last 10 finished ones | null, first month, [first month, [return of every finished month x 10]]].
+   Include '^GSPC'. kit/nx.py moves the last item to sea.json (the period dropdown, Zev, December 26th, 2026). About 122 months are read so that every calendar month has 10 finished ones. --- */
+window.pullSEA = async () => { const o = {}; window.__done = 0; const N = new Date(), cur = N.toISOString().slice(0, 7), p1 = Date.UTC(N.getUTCFullYear() - 10, N.getUTCMonth() - 2, 1) / 1000, p2 = Math.floor(N / 1000);
+  const L = TK.concat(['^GSPC']); let q = 0; const one = async () => { while (q < L.length) { const t = L[q++]; for (let k = 0; k < 3 && !o[t]; k++) { try { const R = (await fetch('https://query1.finance.yahoo.com/v8/finance/chart/' + encodeURIComponent(t) + '?period1=' + p1 + '&period2=' + p2 + '&interval=1mo').then(x => x.json())).chart.result[0];
+      const c = (R.indicators.adjclose && R.indicators.adjclose[0].adjclose) || R.indicators.quote[0].close, m = (R.timestamp || []).map((s, i) => [new Date(s * 1000).toISOString().slice(0, 7), c[i]]).filter(x => x[1] != null && x[0] < cur);
+      const B = Array.from({ length: 12 }, () => []), Z = [], nx = a => { const [y, n] = a.split('-').map(Number); return n === 12 ? y + 1 + '-01' : y + '-' + String(n + 1).padStart(2, '0'); }; let ok = 1; for (let i = 1; i < m.length; i++) { if (m[i][0] !== nx(m[i - 1][0])) { ok = 0; continue; } const r = (m[i][1] / m[i - 1][1] - 1) * 100; B[+m[i][0].slice(5, 7) - 1].push(r); Z.push(Math.round(r * 10)); }
+      const T = B.map(b => b.slice(-10)); o[t] = [R.meta.exchangeName, R.meta.instrumentType, Math.max(...T.map(b => b.length)), T.map(b => b.length ? [+(b.reduce((a, x) => a + x, 0) / b.length).toFixed(1), Math.round(b.filter(x => x > 0).length / b.length * 100), b.length] : null), m.length ? m[0][0] : null, ok && Z.length ? [m[1][0], Z] : null];
+    } catch (e) { await new Promise(r => setTimeout(r, 600)); } } window.__done++; } }; await Promise.all([one(), one(), one(), one()]); window.__OUT = JSON.stringify(o); };
+
+/* --- DD: finance.yahoo.com — every drop of 5% or more on daily closes over 12 years (Crashes & Recoveries, Zev, December 26th, 2026). Weekly, right after SEA, on the same tab; put window.__OUT into nx_new.json as DD.
+   {ticker: [first day, [[peak day, drop % x 10, days to the bottom, days until back at the peak or 0]], [peak day, peak close, bottom day or 0, bottom close, last day read]]}. kit/nx.py writes dd.json. --- */
+window.pullDD = async () => { const o = {}; window.__done = 0; const N = new Date(), p1 = Math.floor(Date.UTC(N.getUTCFullYear() - 12, N.getUTCMonth(), 1) / 1000), p2 = Math.floor(N / 1000);
+  const ny = new Date(N.toLocaleString('en-US', { timeZone: 'America/New_York' })), open = ny.getHours() * 60 + ny.getMinutes() < 975, td = Math.round(Date.UTC(ny.getFullYear(), ny.getMonth(), ny.getDate()) / 864e5);
+  const L = TK.concat(['^GSPC']); let q = 0; const one = async () => { while (q < L.length) { const t = L[q++]; for (let k = 0; k < 3 && !o[t]; k++) { try { const R = (await fetch('https://query1.finance.yahoo.com/v8/finance/chart/' + encodeURIComponent(t) + '?period1=' + p1 + '&period2=' + p2 + '&interval=1d').then(x => x.json())).chart.result[0], c = R.indicators.quote[0].close;
+      const z = (R.timestamp || []).map((s, i) => [Math.floor(s / 86400), c[i]]).filter(x => x[1] != null && !(x[0] === td && open)); let pk = z[0], lo = null; const E = [], add = r => { const d = lo ? (1 - lo[1] / pk[1]) * 100 : 0; if (d >= 4.95) E.push([pk[0], Math.round(d * 10), lo[0] - pk[0], r ? r - pk[0] : 0]); };
+      for (const p of z) { if (p[1] >= pk[1]) { add(p[0]); pk = p; lo = null; } else if (!lo || p[1] < lo[1]) lo = p; } const l = z[z.length - 1], r4 = v => +v.toPrecision(7);
+      o[t] = [z[0][0], E, [pk[0], r4(pk[1]), lo ? lo[0] : 0, lo ? r4(lo[1]) : 0, l[0]]];
+    } catch (e) { await new Promise(r => setTimeout(r, 600)); } } window.__done++; } }; await Promise.all([one(), one(), one(), one()]); window.__OUT = JSON.stringify(o); };
 
 /* --- SEG: stockanalysis.com — revenue by segment and by geography, up to 8 report periods, values in $M. Throttled (the site rate-limits). --- */
 window.pullSEG = async () => { const o = {}; window.__done = 0;
