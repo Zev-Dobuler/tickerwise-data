@@ -364,6 +364,7 @@ document.addEventListener('change', async e => { const q = e.target.closest && e
 /* ===== 6. Superinvestors & Congress (Institutions and Insiders tabs) ===== */
 const actCls = a => /^(Buy|Add)/i.test(a) ? 'up' : /^(Reduce|Sell)/i.test(a) ? 'dn' : '';
 function superInv(s) {
+  if (window.TWNV && window.TWNV(s.t)) return ''; /* merged into Famous Investors (app12 famousTab; Zev, December 26th, 2026) */
   const D = (NX.SI || {})[s.t]; if (!D) return '';
   const [n, pct, hp, R] = D, buys = R.filter(r => /^(Buy|Add)/i.test(r[2])).length, sells = R.filter(r => /^Reduce/i.test(r[2])).length;
   const body = !n ? `<p class="muted" style="margin:6px 0 0">None of the ~80 well-known value and growth investors tracked by Dataroma reported owning ${esc(s.t)} in their latest 13F filing.</p>`
