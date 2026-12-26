@@ -284,3 +284,6 @@ Zev wants it daily. `kit/ddup.py` (run.sh) adds each new close to dd.json every 
 
 ### Insider signal wording (December 26th, 2026)
 app74 insNote(), every stock and phones: the signal box explains that only informative buys and sells count and why the others are left out. It replaces the plain note above the card (.ins-only in app2.js on the Wix page, hidden).
+
+### Nvidia layout on phones too (December 26th, 2026)
+Zev's standing rule: every change also on the phone. app74 phone() gives NVDA phones the same ten tabs (5 by 2), second row and moved cards; app72 still draws the phone header, chart and folding, and leaves moved-card tabs unfolded. HAS() now decides both. Zev wants to be asked about all stocks in every reply until he says yes; he is going through the tabs first.
