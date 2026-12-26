@@ -1,0 +1,16 @@
+/* (0i) VALUATION INPUTS (Zev, December 26th, 2026; every run). Run on a finance.yahoo.com tab with window.TK set -> yv_raw.json {read, src, T: {ticker: row}}.
+   Everything P/E, Forward P/E, P/S, Forward P/S, both Compressions, EPS Growth, PEG, Market Cap and revenue forecasts are calculated from (kit/yv.py puts the rows
+   into the report's `yv` dataset and the site). Funds are skipped. About 30 seconds. */
+window.pullYV = async () => { window.__OUT = null; window.__done = 0; const H = 'https://query1.finance.yahoo.com', o = { credentials: 'include' }, sl = m => new Promise(r => setTimeout(r, m)), cr = encodeURIComponent(await (await fetch(H + '/v1/test/getcrumb', o)).text());
+  const v = x => x && typeof x === 'object' ? ('raw' in x ? x.raw : null) : x ?? null, D = s => s ? new Date(s * 1000).toISOString().slice(0, 10) : null, T = {}, Q = {}, miss = [], F = [];
+  for (let i = 0; i < TK.length; i += 50) { const r = await fetch(H + '/v7/finance/quote?symbols=' + TK.slice(i, i + 50).join(',') + '&crumb=' + cr, o).then(x => x.json()); r.quoteResponse.result.forEach(q => Q[q.symbol] = q); await sl(300); }
+  let i = 0; const one = async () => { while (i < TK.length) { const t = TK[i++], q = Q[t]; if (q && q.quoteType !== 'EQUITY') { F.push(t); window.__done++; continue; } let ok = 0;
+      for (let k = 0; k < 4 && !ok; k++) { try { const j = await fetch(H + '/v10/finance/quoteSummary/' + encodeURIComponent(t) + '?modules=defaultKeyStatistics,financialData,earningsTrend,earningsHistory,price&crumb=' + cr, o).then(x => x.json()), m = j.quoteSummary.result[0], s = m.defaultKeyStatistics || {}, f = m.financialData || {}, P = Object.fromEntries((m.earningsTrend && m.earningsTrend.trend || []).map(x => [x.period, x])), a = P['0y'] || {}, b = P['+1y'] || {}, c = P['0q'] || {}, E = x => x.earningsEstimate || {}, R = x => x.revenueEstimate || {}, h = (m.earningsHistory && m.earningsHistory.history || []).map(x => v(x.epsActual));
+          const fc = f.financialCurrency || null, cu = m.price && m.price.currency || null;
+          T[t] = { fy_end: a.endDate || null, fy0: (a.endDate || '').slice(0, 4), fy1: (b.endDate || '').slice(0, 4), eps0: v(E(a).avg), eps0_n: v(E(a).numberOfAnalysts), eps1: v(E(b).avg), eps1_n: v(E(b).numberOfAnalysts), rev0: v(R(a).avg), rev0_n: v(R(a).numberOfAnalysts), rev1: v(R(b).avg), rev1_n: v(R(b).numberOfAnalysts),
+            ttm_eps: v(s.trailingEps) ?? (q && q.epsTrailingTwelveMonths) ?? null, ttm_rev: v(f.totalRevenue), shares: v(s.impliedSharesOutstanding) || v(s.sharesOutstanding), mrq: D(v(s.mostRecentQuarter)), ttm_adj_eps: h.length === 4 && h.every(x => x != null) ? +h.reduce((x, y) => x + y, 0).toFixed(4) : null,
+            cq_eps: v(E(c).avg), cq_ya: v(E(c).yearAgoEps), cq_n: v(E(c).numberOfAnalysts), cq_label: c.endDate || null, y_eps: q ? q.epsTrailingTwelveMonths ?? null : null, y_pe: q && q.trailingPE || null, ...(fc && cu && fc !== cu ? { fx: 1, fcur: fc, cur: cu } : {}) }; ok = 1;
+        } catch (e) { await sl(700 * (k + 1)); } }
+      if (!ok) miss.push(t); window.__done++; await sl(120); } };
+  await Promise.all([one(), one(), one(), one()]);
+  window.__OUT = JSON.stringify({ read: new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' }), src: 'Yahoo Finance', funds: F, miss, T }); return Object.keys(T).length + ' rows, missing ' + miss.join(','); };

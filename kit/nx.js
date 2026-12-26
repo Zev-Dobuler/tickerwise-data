@@ -54,6 +54,11 @@
        minutes), then read window.__OUT with get_page_text (about 30,000 characters, one slice) and save it as /home/claude/tw2/data/strat_raw.json. run.sh does the rest and prints a "strat:" line.
        The run of Wednesday, December 30th, 2026 is the critical one: its picks are bought at the December 31st close. If "strat" prints ERROR, FAILED or WARNING, run the pull again and then
        `python3 kit/strat.py run /home/claude/tickerwise-data` before the push. Never edit or delete anything already in strat.json, and never change a rule once the race has started.
+   (0i) VALUATION INPUTS (Zev, December 26th, 2026; EVERY run, never skip, before run.sh): P/E, P/S, both forward multiples, both Compressions, EPS Growth, PEG, Market Cap and the revenue
+       forecast all come from this one pull. On the same finance.yahoo.com tab paste kit/yv.js, run window.pullYV().catch(e => window.__err = String(e)), poll until window.__OUT is set (about 30
+       seconds), read it with get_page_text (about 51,000 characters, two slices) and save it as /home/claude/tw2/data/yv_raw.json. run.sh does the rest. AFTER run.sh: upload
+       /home/claude/tw2/data/yv.json to the report as yv.js, point datasets/yv source.url at it (ifVersion) and bump the 'yv' row in `updates`; the report page reads 'yv' over the k:'yv' rows
+       in erscore and wishx, so those need no re-upload. If run.sh prints "yv ERROR" or "yv ... FAILED", run the pull again and repeat before calling the run done. A catch-up does this step too.
    (2) LATEST NEWS: write /home/claude/tw2/data/top_raw.json = {"read": "<NY trading date>", "A": [[headline, source name, source URL, unix time of the source's publication], ...]}
        with the 15 to 20 most market-moving US stories of the last 24 hours (markets, Fed and rates, economic data, big company news, earnings, deals),
        newest first, from this run's own research plus a few web searches. LEGAL RULES (Zev, Nov 22, 2026: only content we are allowed to use):

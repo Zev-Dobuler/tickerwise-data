@@ -14,6 +14,7 @@ python3 wh.py
 [ -f /home/claude/tw2/data/spe_raw.json ] && python3 -c "import json,os;D='/home/claude/tw2/data/';p=D+'nx_new.json';n=json.load(open(p)) if os.path.exists(p) else {};n['SPE']=json.load(open(D+'spe_raw.json'));json.dump(n,open(p,'w'),separators=(',',':'))"
 [ -f /home/claude/tw2/data/nx_new.json ] && python3 nx.py
 [ -f /home/claude/tools/node_modules/d3/dist/d3.min.js ] || npm i -s --prefix /home/claude/tools d3@7.9.0 >/dev/null 2>&1
+python3 "$K/yv.py" pre "$R" || echo "yv pre FAILED: P/E and the other valuation numbers may use old earnings, fix before publishing"
 node "$K/cardov.js" || echo 'cardov failed: card numbers left blank (no Excel fallback)'
 python3 qh.py
 python3 b1.py > /dev/null; python3 pk.py > /dev/null; python3 bx.py > /dev/null; python3 bm.py > /dev/null; python3 report.py > /dev/null
@@ -34,13 +35,14 @@ cd "$R"
 [ -f /home/claude/tw2/data/lt_raw.json ] && python3 -c "import json,sys;d=json.load(open('/home/claude/tw2/data/lt_raw.json'));assert len(d['M'])>30 and len(d['T'])>300 and d.get('brl');json.dump(d,open('lt.json','w'),separators=(',',':'))" || echo "lt pull incomplete: lt.json keeps the previous data"
 python3 "$K/cents.py" "$R" || echo "cents failed: prices stay rounded to 4 digits"
 python3 "$K/rets.py" post "$R" || echo "rets post FAILED: returns on the site may be old, fix before publishing"
+python3 "$K/yv.py" post "$R" || echo "yv post FAILED: P/E and the other valuation numbers may be old, fix before publishing"
 python3 "$K/dow.py" "$R" || echo "dow failed: Best Days & Months keeps the previous data"
 node "$K/ts.js" "$R" || echo "ts failed: Support & Resistance and Technical Breakouts keep the previous data"
 python3 "$K/strat.py" run "$R" || echo "strat FAILED: the Strategy Lab keeps yesterday's numbers; the next good night catches up. Fix before calling the run done"
 python3 "$K/fpe2.py" "$R" || echo "fpe2 failed: Forward P/E 2Y keeps the previous data"
 python3 "$K/fixup.py" "$R" || echo "fixup failed: check earnings dates, beta and Forward P/E 2Y by hand"
 python3 "$K/seo.py" "$R/pub.json.gz" "$R/seo" || echo "seo failed: Google stock pages keep the previous data"
-git -c user.email=noreply@anthropic.com -c user.name=Claude add pub.json.gz priv.bin px.json scores_hist.json $( [ -f strip.json ] && echo strip.json ) $( [ -f strat.json ] && echo strat.json ) $( [ -f hi.json ] && echo hi.json ) $( [ -f ts.json ] && echo ts.json ) $( [ -d tsd ] && echo tsd ) $( [ -f shares.json ] && echo shares.json ) $( [ -f fineprint.json ] && echo fineprint.json ) $( [ -f sotd.json ] && echo sotd.json ) $( [ -f qqq.json ] && echo qqq.json ) $( [ -f erdates.json ] && echo erdates.json ) $( [ -f dow.json ] && echo dow.json ) $( [ -f eps_fy.json ] && echo eps_fy.json ) $( [ -f mk2.json ] && echo mk2.json ) $( [ -f qs.json ] && echo qs.json ) $( [ -f bb.json ] && echo bb.json ) $( [ -f zs.json ] && echo zs.json ) $( [ -f wh.json ] && echo wh.json ) $( [ -f qh.json ] && echo qh.json ) $( [ -f nx.json ] && echo nx.json ) $( [ -f lt.json ] && echo lt.json ) $( [ -d seo ] && echo seo )
+git -c user.email=noreply@anthropic.com -c user.name=Claude add pub.json.gz priv.bin px.json scores_hist.json $( [ -f strip.json ] && echo strip.json ) $( [ -f strat.json ] && echo strat.json ) $( [ -f hi.json ] && echo hi.json ) $( [ -f ts.json ] && echo ts.json ) $( [ -d tsd ] && echo tsd ) $( [ -f shares.json ] && echo shares.json ) $( [ -f fineprint.json ] && echo fineprint.json ) $( [ -f sotd.json ] && echo sotd.json ) $( [ -f qqq.json ] && echo qqq.json ) $( [ -f erdates.json ] && echo erdates.json ) $( [ -f yv.json ] && echo yv.json ) $( [ -f dow.json ] && echo dow.json ) $( [ -f eps_fy.json ] && echo eps_fy.json ) $( [ -f mk2.json ] && echo mk2.json ) $( [ -f qs.json ] && echo qs.json ) $( [ -f bb.json ] && echo bb.json ) $( [ -f zs.json ] && echo zs.json ) $( [ -f wh.json ] && echo wh.json ) $( [ -f qh.json ] && echo qh.json ) $( [ -f nx.json ] && echo nx.json ) $( [ -f lt.json ] && echo lt.json ) $( [ -d seo ] && echo seo )
 git -c user.email=noreply@anthropic.com -c user.name=Claude commit -qm "Data: $(date -u +%Y-%m-%d)" || { echo "no change"; exit 0; }
 git -c push.negotiate=true push origin HEAD
 echo "pushed $(git rev-parse --short HEAD)"
