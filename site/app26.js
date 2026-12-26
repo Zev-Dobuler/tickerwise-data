@@ -1,10 +1,10 @@
 /* Tickerwise app26: S&P 500 Forward P/E, today vs history (home page).
-   Source: FactSet Earnings Insight. Update TODAY (+ date) each week from the newest report; the rest change slowly. */
+   Source: FactSet Earnings Insight. TODAY comes from nx.json SPE: kit/spe_daily.py moves FactSet's weekly value with the daily S&P 500 close (SPE.fd = FactSet's report date); the rest change slowly. */
 (function () {
 if (window.TWSPE) return;
 const $ = (s, r) => (r || document).querySelector(s), app = $('#app'); if (!app) return;
 const SPE = ((window.TW || {}).NX || {}).SPE, MO = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], fd = s => { const p = (s || '').split('-'); return p.length === 3 ? MO[+p[1] - 1] + ' ' + +p[2] + ', ' + p[0] : s; };
-const TODAY = SPE && SPE.v ? { v: +SPE.v, d: fd(SPE.d), a5: +SPE.a5 || 19.8, a10: +SPE.a10 || 19.1 } : { v: 17.1, d: 'Nov 20, 2026', a5: 19.8, a10: 19.1 };
+const TODAY = SPE && SPE.v ? { v: +SPE.v, d: fd(SPE.d), fd: fd(SPE.fd || SPE.d), a5: +SPE.a5 || 19.8, a10: +SPE.a10 || 19.1 } : { v: 17.1, d: 'Nov 20, 2026', a5: 19.8, a10: 19.1 };
 try { const MK = window.TW.MK; if (SPE && MK && MK.val && MK.val.cur && MK.val.cur.sp500) MK.val.cur.sp500.forward = TODAY.v; } catch (e) {}
 /* [group, label line 1, label line 2, avg P/E, note] */
 const D = [
@@ -74,7 +74,7 @@ function build() {
     <div class="pe-g pe-x">${xs}</div>
     <div class="pe-g pe-grp"><div style="border-color:#F28C28;color:#C2410C">Now</div><div style="grid-column:span 5;border-color:#2F6BFF;color:#2F6BFF">Average over the last…</div><div></div><div style="grid-column:span 5;border-color:#0EA5A0;color:#0E7490">Average during…</div></div>
     <p class="muted" style="font-size:12px;margin:8px 0 0">Under each column: how today compares. <span class="up">Green</span> = today is cheaper than that time frame, <span class="dn">red</span> = pricier.</p>
-    <p class="pe-src">Source: <a href="https://www.factset.com/earningsinsight" target="_blank" rel="noopener">FactSet Earnings Insight</a>. Today, 5- and 10-year averages: ${TODAY.d} report. 15-, 20- and 25-year averages and the 2008 low: FactSet, as of Nov 5, 2026. 2016–20 and 2021–25: FactSet's 5-year averages in its Dec 18, 2020 and Dec 12, 2025 reports. 2011–15 and 2007–11 are worked out from FactSet's 5- and 10-year averages (Dec 2020 and Dec 2016 reports). 2002–06 is worked out from the 20- and 25-year averages, so it is approximate (±0.5).</p>
+    <p class="pe-src">Source: <a href="https://www.factset.com/earningsinsight" target="_blank" rel="noopener">FactSet Earnings Insight</a>. ${TODAY.fd && TODAY.fd !== TODAY.d ? 'Today: the S&amp;P 500 close on ' + TODAY.d + ' divided by FactSet’s forward 12-month earnings from its ' + TODAY.fd + ' report (updated every trading day). 5- and 10-year averages: ' + TODAY.fd + ' report.' : 'Today, 5- and 10-year averages: ' + TODAY.d + ' report.'} 15-, 20- and 25-year averages and the 2008 low: FactSet, as of Nov 5, 2026. 2016–20 and 2021–25: FactSet's 5-year averages in its Dec 18, 2020 and Dec 12, 2025 reports. 2011–15 and 2007–11 are worked out from FactSet's 5- and 10-year averages (Dec 2020 and Dec 2016 reports). 2002–06 is worked out from the 20- and 25-year averages, so it is approximate (±0.5).</p>
   </div></div>`;
   return sec;
 }

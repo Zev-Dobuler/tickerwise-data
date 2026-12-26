@@ -13,6 +13,7 @@ python3 wh.py
 [ -f /home/claude/tw2/data/top_raw.json ] && python3 top.py
 [ -f /home/claude/tw2/data/spe_raw.json ] && python3 -c "import json,os;D='/home/claude/tw2/data/';p=D+'nx_new.json';n=json.load(open(p)) if os.path.exists(p) else {};n['SPE']=json.load(open(D+'spe_raw.json'));json.dump(n,open(p,'w'),separators=(',',':'))"
 [ -f /home/claude/tw2/data/nx_new.json ] && python3 nx.py
+python3 "$K/spe_daily.py" "$R" || echo "spe_daily failed: the S&P 500 forward P/E keeps FactSet's weekly value"
 [ -f /home/claude/tools/node_modules/d3/dist/d3.min.js ] || npm i -s --prefix /home/claude/tools d3@7.9.0 >/dev/null 2>&1
 python3 "$K/yv.py" pre "$R" || echo "yv pre FAILED: P/E and the other valuation numbers may use old earnings, fix before publishing"
 node "$K/cardov.js" || echo 'cardov failed: card numbers left blank (no Excel fallback)'
