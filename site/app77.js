@@ -14,7 +14,7 @@ const mid = e => { const b = e.getBoundingClientRect(); return [b.left + b.width
 /* columns side by side, or points spread around (radar, map)? */
 const cols = T => { const x = T.map(e => mid(e)[0]).sort((a, b) => a - b); let same = 0; for (let i = 1; i < x.length; i++) if (x[i] - x[i - 1] < 2) same++; return T.length > 1 && same < T.length * .3; };
 let cur = null;
-function wipe() { if (!cur) return; const o = cur; $$('.tc-l', o).forEach(e => e.remove()); cur = null; /* tell the old chart the mouse has left, so its own pop-up closes */
+function wipe() { if (!cur) return; const o = cur; $$('.tc-l', o).forEach(e => e.remove()); $$('.p5-tt,.p5-hv').forEach(e => { e.style.display = 'none'; }); cur = null; /* tell the old chart the mouse has left, so its own pop-up closes */
   const all = [o, ...$$('rect,g', o).slice(-6)]; for (let p = o.parentElement, i = 0; p && i < 4; p = p.parentElement, i++) all.push(p); all.forEach(e => ['pointerleave', 'mouseleave'].forEach(n => e.dispatchEvent(n[0] === 'p' ? new PointerEvent(n) : new MouseEvent(n)))); }
 function mark(svg, el) { $$('.tc-l', svg).forEach(e => e.remove()); const m = svg.getScreenCTM(); if (!m || !m.a) return; const vb = svg.viewBox.baseVal, H = (vb && vb.height) || svg.clientHeight, X = (mid(el)[0] - m.e) / m.a, sx = Math.abs(m.a), sy = Math.abs(m.d), g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'tc-l');
   const b = el.getBoundingClientRect(), r = svg.getBoundingClientRect(), y1 = b.height > r.height * .5 ? (b.top - m.f) / m.d : 0, y2 = b.height > r.height * .5 ? (b.bottom - m.f) / m.d : H;
