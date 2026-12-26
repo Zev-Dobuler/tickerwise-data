@@ -27,6 +27,7 @@ window.pullFIN = async (t, name, splits, fix) => { /* fix = numbers a filing sho
     if (P === 'Q') { r.e4 = []; E.forEach((e, i) => { if (FL.ni.A[e] == null) return; if (r.sh[i] == null) r.sh[i] = FL.sh.A[e] ?? null; if (r.eps[i] == null && r.sh[i]) { r.eps[i] = Math.round(r.ni[i] / r.sh[i] * 100) / 100; r.e4.push(i); } }); }
     r.eps = r.eps.map(v => v == null ? v : Math.round(v * 100) / 100); r.sh = r.sh.map(v => v == null ? v : Math.round(v)); r.tl = r.ta.map((v, i) => v != null && r.eq[i] != null ? v - r.eq[i] : null);
     Object.keys(r).forEach(k => { if (k !== 'e4' && r[k].every(v => v == null)) delete r[k]; });
-    const o = { end: E, r, acc: E.map(e => (filing[e] || {}).accn || null) }; if (P === 'Q') o.form = E.map(e => (filing[e] || {}).form || '10-Q'); return o; };
+    /* pr = revenue of the periods just before the table (1 year, 4 quarters), so the first columns have growth too */
+    const before = Object.keys(FL.rev[P]).sort().filter(e => e < E[0]).slice(P === 'A' ? -1 : -4), o = { end: E, pr: before.map(e => FL.rev[P][e]), r, acc: E.map(e => (filing[e] || {}).accn || null) }; if (P === 'Q') o.form = E.map(e => (filing[e] || {}).form || '10-Q'); return o; };
   return { t, name, cik, read: new Date().toISOString().slice(0, 10), src: 'SEC EDGAR company facts (10-K and 10-Q XBRL)', splits: splits || [], A: make(Ae, 'A'), Q: make(Qe, 'Q') };
 };
