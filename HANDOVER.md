@@ -295,3 +295,6 @@ Zev's standing rule: every change also on the phone. app74 phone() gives NVDA ph
 Wix refused reads ("WDE0014 requests per minute exceeded"). The old app14 pull() treated that as "nothing saved" and push() created a new, nearly empty MemberSync record; the phone then loaded that one. No trades were lost (Schwab portfolio, 33 trades, in the older records). app14 now: refused read = stop and retry, no writing before a good read, best record wins, an empty device never replaces a filled account. Test: /tmp/synctest.js style stub (six cases). Zev has dozens of duplicate MemberSync records from this; delete only with his yes, keep the newest full one.
 
 Market bar look (Zev, December 26th, 2026): navy like the home page, status line on top, graph on its own row, clear lines between markets. The white compact version is commit 8fa9a88.
+
+## Charts answer to a finger (December 26th, 2026)
+Zev's rule: every chart, table and graph shows its numbers where you touch, with a moving line, on phones too. `site/app77.js` does it for all charts: a new chart only needs `data-tip` columns or a normal mousemove handler. tall() redraws small column charts taller on phones.
