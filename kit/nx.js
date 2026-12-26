@@ -59,6 +59,8 @@
        seconds), read it with get_page_text (about 51,000 characters, two slices) and save it as /home/claude/tw2/data/yv_raw.json. run.sh does the rest. AFTER run.sh: upload
        /home/claude/tw2/data/yv.json to the report as yv.js, point datasets/yv source.url at it (ifVersion) and bump the 'yv' row in `updates`; the report page reads 'yv' over the k:'yv' rows
        in erscore and wishx, so those need no re-upload. If run.sh prints "yv ERROR" or "yv ... FAILED", run the pull again and repeat before calling the run done. A catch-up does this step too.
+   (0j) SCORE RECORD (Zev, December 26th, 2026; every run, automatic): run.sh runs kit/rec.py, which adds the day to rec.json (page #/score-record), and prints a "rec:" line. If it prints
+       "rec ERROR" or "rec FAILED", fix the prices (step 0g) and run `python3 kit/rec.py /home/claude/tickerwise-data` before the push. Never edit or delete a past day in rec.json or scores_hist.json.
    (2) LATEST NEWS: write /home/claude/tw2/data/top_raw.json = {"read": "<NY trading date>", "A": [[headline, source name, source URL, unix time of the source's publication], ...]}
        with the 15 to 20 most market-moving US stories of the last 24 hours (markets, Fed and rates, economic data, big company news, earnings, deals),
        newest first, from this run's own research plus a few web searches. LEGAL RULES (Zev, Nov 22, 2026: only content we are allowed to use):
