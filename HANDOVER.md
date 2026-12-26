@@ -253,6 +253,9 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
 - The report shows the same numbers through its dataset `rets` (x.js reads it over analytics, wish and wishx). The nightly run must upload `data/rets.json` after run.sh.
 - `qqq.json` = daily closes of the Nasdaq 100 fund (QQQ).
 
+## Score Record, the proof page (December 26th, 2026)
+`#/score-record` (site/app75.js, data rec.json, kit/rec.py inside run.sh). A stock counts toward a score only on the days it has it, from the close that published it to the next one. Official from January 1st, 2027 (December 31st, 2026 closes); November 20th to December 31st, 2026 shown apart as early weeks. Never edit a past day. In the menu under Research, Find Ideas; linked from the score box and the method page.
+
 ## Computer stock page, new order: trial on NVDA only (December 26th, 2026)
 `site/app74.js`, 761px and wider. HAS() at the top decides which stocks get it (now only NVDA; return true = every stock). Nothing is deleted: 16 section buttons became 9 tabs with a second row, and Overview cards that moved are shown at `#/stock/NVDA/overview/<returns|quarters|valuation|peers|headlines|view>`. VIEW in the file says which card shows where; an unlisted card falls to the bottom of the Overview. Phones keep app72.
 
