@@ -347,5 +347,12 @@ Side-by-side check, Dec 26, 2026 (171 stocks, 3,288 quarterly numbers): 89.6% id
 - `kit/sec.py` -> /home/claude/tw2/data/sec.json: per ticker the last 9 quarters (label = quarter-end month, e.g. "Sep 26"), EPS estimate quarters, last-4-quarter margins, balance sheet with goodwill weight and growth, deal cash and write-downs, share counts.
 - Choices: banks and brokers use revenue after interest costs (what estimates use); net income = NetIncomeLoss (attributable to the company); revenue = contract revenue first, then Revenues.
 
+## Full Financial Statements (December 26th, 2026)
+`site/app57.js` draws them for the tickers in `FIN_T` (AMD, NVDA), from `fin/<TICKER>.json`. `kit/fin.js` builds that file for any US filer on a www.sec.gov tab: `pullFIN('NVDA', 'NVIDIA', splits, fix)`. Splits restate old shares and EPS. `fix` holds numbers a filing shows only under the company's own label (Nvidia's capital spending before fiscal 2022, read from the 10-Ks). Check after a build: quarters add up to the year, revenue - cost = gross profit, net income / shares = EPS, cash + investments + receivables + inventory fit in current assets.
+Quarters are named by the calendar (the quarter that holds most of the days). Refresh a stock's file after each new 10-Q or 10-K: this is NOT in the nightly run yet; add it when every stock has the page.
+On Nvidia the Financials tab has five pages: Full Statements (`financials`), Revenue & Margins (`financials/revenue`), Long-Term Quality, Cash & Dilution, Goodwill & Deals. app74 `finView()` splits them; without a statements file both first pages show everything.
+The key numbers row (P/E, target, next earnings ... More Numbers) shows on every Nvidia tab on computers.
+Latest Earnings Call (app8 `callBox`): shown only when the headline names the company. Yahoo tags stocks that are only mentioned.
+
 ## Nightly cadence from Monday, December 28th, 2026 (Zev, December 26th, 2026)
 598 stocks: the S&P 500 plus our non-S&P names. Holdings get everything written daily. Everyone else: numbers only Monday to Thursday, all writing on Friday (spread over the weekend), plus same-night writing for a non-holding that reported earnings, moved 5% or more, or had an analyst rating change. Friday only for everyone: Stock Risk, Raised Capital, Goodwill & Acquisitions, Bull vs Bear, What's Happening, revenue segments, seasonality, crashes and recoveries, long-term returns, Congress trades, ETFs, MarketBeat target history, Zacks Style Scores and Industry Rank, ownership and institutions, ETF net assets.

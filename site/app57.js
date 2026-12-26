@@ -71,7 +71,7 @@ function chips(r, P) {
 }
 
 function chartIS(r, P) {
-  const E = r.E, n = r.n, W = 900, H = 250, L = 52, R = 48, T = 18, B = 34, cw = (W - L - R) / n, bw = Math.min(30, cw / 3.6);
+  const E = r.E, n = r.n, W = 900, H = 250, L = window.innerWidth < 761 ? 68 : 52, R = 48, T = 18, B = 34, cw = (W - L - R) / n, bw = Math.min(30, cw / 3.6);
   const mx = Math.max(...r.rev.filter(nz)) * 1.12, mnv = Math.min(0, ...r.op.filter(nz), ...r.ni.filter(nz)), y = v => T + (mx - v) / (mx - mnv) * (H - T - B), y0 = y(0);
   const gmMax = 100, yg = v => T + (gmMax - v) / gmMax * (H - T - B);
   let g = '', hits = ''; const step = mx / 4; const ex = Math.pow(10, Math.floor(Math.log10(step))), st = Math.ceil(step / ex) * ex;
@@ -79,7 +79,7 @@ function chartIS(r, P) {
   [0, 25, 50, 75, 100].forEach(v => g += `<text x="${W - R + 6}" y="${yg(v) + 4}" font-size="11" fill="#C2410C" opacity=".75">${v}%</text>`);
   const bars = [['rev', '#2F6BFF'], ['op', '#0E7490'], ['ni', '#059669']];
   E.forEach((e, i) => { const cx = L + cw * i + cw / 2; bars.forEach(([k, c], b) => { const v = r[k][i]; if (!nz(v)) return; const x = cx + (b - 1) * (bw + 2) - bw / 2, yy = Math.min(y(v), y0), h = Math.max(1, Math.abs(y(v) - y0)); g += `<rect x="${x.toFixed(1)}" y="${yy.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="2" fill="${v < 0 ? '#DC2626' : c}"${e.startsWith('TTM') ? ' opacity=".55"' : ''}/>`; });
-    g += `<text x="${cx}" y="${H - 12}" text-anchor="middle" font-size="${n > 10 ? 10.5 : 11.5}" font-weight="700" fill="#334155">${plab(e, P)}</text>`;
+    g += `<text x="${cx}" y="${H - 12}" text-anchor="middle" font-size="${n > 10 ? 10.5 : 11.5}" font-weight="700" fill="#334155">${window.innerWidth < 761 && e.startsWith('TTM') ? 'Last 12M' : plab(e, P)}</text>`;
     hits += `<rect class="hv" x="${L + cw * i}" y="${T}" width="${cw}" height="${H - T - B}" fill="transparent" data-c="${cl(gro(r.rev[i], pvk(r, 'rev', i))).replace('fs-up', 'up').replace('fs-dn', 'dn')}" data-tip="${esc([plab(e, P), '~' + (e.startsWith('TTM') ? '12 months to ' + dlong(e) : (P === 'A' ? 'Fiscal year' : 'Quarter') + ' ended ' + dlong(e)), 'Revenue: ' + money(r.rev[i]), 'Gross margin: ' + pct(r.gm[i]), 'Operating income: ' + money(r.op[i]) + ' (' + pct(r.om[i]) + ')', 'Net income: ' + money(r.ni[i]) + ' (' + pct(r.nm[i]) + ')', 'Diluted EPS: ' + (nz(r.eps[i]) ? '$' + r.eps[i].toFixed(2) : '—'), nz(gro(r.rev[i], pvk(r, 'rev', i))) ? '!Revenue growth: ' + sgp(gro(r.rev[i], pvk(r, 'rev', i))) : ''].filter(Boolean).join('|'))}"/>`; });
   g += `<line x1="${L}" x2="${W - R}" y1="${y0}" y2="${y0}" stroke="#94A3B8"/>`;
   const pts = E.map((e, i) => nz(r.gm[i]) ? [L + cw * i + cw / 2, yg(r.gm[i])] : null).filter(Boolean);
