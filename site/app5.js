@@ -310,26 +310,44 @@ function segments(s) {
 }
 
 /* ===== 5. Seasonality (Technicals tab) ===== */
-function seasonality(s) {
-  const A = (NX.SEA || {})[s.t], B = (NX.SEA || {})['^GSPC']; if (!A || !A[3]) return '';
-  const M = A[3], SP = B ? B[3] : [], yrs = A[2], cur = new Date(TW.asof + 'T12:00:00Z').getUTCMonth(), nxt = (cur + 1) % 12;
-  const W = 900, H = 230, pl = 46, pr = 14, pt = 18, pb = 40, iw = W - pl - pr, ih = H - pt - pb, bw = iw / 12;
-  const vs = M.concat(SP).filter(Boolean).map(m => m[0]), mx = Math.max(2, ...vs) * 1.18, mn = Math.min(-2, ...vs) * 1.45, Y = v => pt + ih - (v - mn) / ((mx - mn) || 1) * ih;
-  let g = `<line x1="${pl}" x2="${W - pr}" y1="${Y(0)}" y2="${Y(0)}" stroke="#94A3B8"/>`; [mn, mx].forEach(v => { g += `<text x="${pl - 6}" y="${Y(v) + 4}" text-anchor="end" font-size="11" fill="#94A3B8">${sg(v, 0)}</text>`; });
-  M.forEach((m, i) => { const x = pl + i * bw, on = i === cur || i === nxt;
+/* Period dropdown and equal bars (Zev, December 26th, 2026). The 10-year averages come from NX.SEA; every single month comes from sea.json, loaded only here. "Last N years" = the last N finished
+   ones of each calendar month. Year to date and last year are single years: what happened, not an average. Months of this year that aren't in sea.json yet are worked out from our own closes. */
+let SEAZ = null, SEAP = '10'; const seaLoad = () => SEAZ || (SEAZ = fetch((window.TW_BASE || 'https://raw.githubusercontent.com/Zev-Dobuler/tickerwise-data/main/') + 'sea.json?h=' + Math.floor(Date.now() / 36e5), { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null).then(j => { if (!j) SEAZ = null; else SEAZ.J = j; return j; }));
+const seaRow = (t, p) => { /* 12 x [return, % of years up, years, still running] or null */
+  const Z = SEAZ && SEAZ.J, z = Z && Z.T[t], A = (NX.SEA || {})[t]; if (p === '10' || !z) return A ? A[3] : null;
+  const [y0, m0] = z[0].split('-').map(Number), L = z[1].map((v, i) => { const k = (y0 * 12 + m0 - 1) + i; return [Math.floor(k / 12), k % 12, v / 10]; }), Y = +TW.asof.slice(0, 4), cm = +TW.asof.slice(5, 7) - 1;
+  if (p === 'ytd' || p === 'ly') { const y = p === 'ytd' ? Y : Y - 1, o = Array(12).fill(null); L.forEach(x => { if (x[0] === y) o[x[1]] = [x[2], x[2] > 0 ? 100 : 0, 1]; });
+    if (p === 'ytd') { const P = pxSeries(t === '^GSPC' ? 'SPY' : t) || [], end = (yy, mm) => { const lim = Date.UTC(yy, mm + 1, 1) / 864e5; let r = null; for (const q of P) { if (q.d < lim) r = q; else break; } return r; }; for (let m = 0; m <= cm; m++) if (!o[m] || m === cm) { const a = end(m ? Y : Y - 1, m ? m - 1 : 11), b = end(Y, m); if (a && b && b.d > a.d) { const v = (b.c / a.c - 1) * 100; o[m] = [v, v > 0 ? 100 : 0, 1, m === cm]; } } }
+    return o; }
+  const n = +p; return MON.map((_, m) => { const q = L.filter(x => x[1] === m).slice(-n).map(x => x[2]); return q.length ? [q.reduce((a, b) => a + b, 0) / q.length, Math.round(q.filter(v => v > 0).length / q.length * 100), q.length] : null; });
+};
+function seaBody(s, p) {
+  const A = (NX.SEA || {})[s.t], one = p === 'ytd' || p === 'ly', M = seaRow(s.t, p) || [], SP = seaRow('^GSPC', p) || [], cur = new Date(TW.asof + 'T12:00:00Z').getUTCMonth(), nxt = (cur + 1) % 12, Y = +TW.asof.slice(0, 4), yr = p === 'ytd' ? Y : Y - 1, N = Math.max(0, ...M.filter(Boolean).map(m => m[2]));
+  if (!M.some(Boolean)) return `<p class="sg-warn">${esc(s.t)} has no finished months in this period.</p>`;
+  const W = 900, H = 230, pl = 46, pr = 14, pt = 18, pb = 40, iw = W - pl - pr, ih = H - pt - pb, bw = iw / 12, w = bw * 0.34, x1 = bw * 0.14, x2 = bw * 0.52;
+  const vs = M.concat(SP).filter(Boolean).map(m => m[0]), mx = Math.max(2, ...vs) * 1.18, mn = Math.min(-2, ...vs) * 1.45, yy = v => pt + ih - (v - mn) / ((mx - mn) || 1) * ih, wd = one ? 'was ' : 'average ';
+  let g = `<line x1="${pl}" x2="${W - pr}" y1="${yy(0)}" y2="${yy(0)}" stroke="#94A3B8"/>`; [mn, mx].forEach(v => { g += `<text x="${pl - 6}" y="${yy(v) + 4}" text-anchor="end" font-size="11" fill="#94A3B8">${sg(v, 0)}</text>`; });
+  MON.forEach((mo, i) => { const m = M[i], sp = SP[i], x = pl + i * bw, on = p !== 'ly' && (i === cur || (!one && i === nxt)), tip = (n, r) => `${mo}${one ? ' ' + yr : ''}|${n}: ${wd}${sg(r[0], 1)}${one ? (r[3] ? ' so far' : '') : `, up in ${r[1]}% of ${r[2]} year${r[2] === 1 ? '' : 's'}`}`;
     if (on) g += `<rect x="${x + 2}" y="${pt}" width="${bw - 4}" height="${ih}" fill="${i === cur ? '#FFF7E0' : '#EEF4FF'}"/>`;
-    if (m) { const y0 = Y(0), y1 = Y(m[0]); g += `<rect class="hv" x="${x + bw * 0.2}" y="${Math.min(y0, y1)}" width="${bw * 0.42}" height="${Math.max(1, Math.abs(y1 - y0))}" rx="3" fill="${m[0] >= 0 ? '#00B86B' : '#F0324F'}" data-tip="${esc(MON[i] + '|' + s.t + ': average ' + sg(m[0], 1) + ', up in ' + m[1] + '% of ' + m[2] + ' years')}"/>`;
-      g += `<text x="${x + bw * 0.41}" y="${m[0] >= 0 ? y1 - 5 : y1 + 13}" text-anchor="middle" font-size="10.5" font-weight="700" fill="${m[0] >= 0 ? '#00995A' : '#D72B45'}">${sg(m[0], 1)}</text>`; }
-    const sp = SP[i]; if (sp) { const y0 = Y(0), y1 = Y(sp[0]); g += `<rect class="hv" x="${x + bw * 0.64}" y="${Math.min(y0, y1)}" width="${bw * 0.18}" height="${Math.max(1, Math.abs(y1 - y0))}" rx="2" fill="#94A3B8" data-tip="${esc(MON[i] + '|S&P 500: average ' + sg(sp[0], 1) + ', up in ' + sp[1] + '% of ' + sp[2] + ' years')}"/>`; }
-    g += `<text x="${x + bw / 2}" y="${H - 22}" text-anchor="middle" font-size="11.5" font-weight="${on ? 800 : 600}" fill="${on ? '#0B1B3F' : '#64748B'}">${MON[i]}</text>${m ? `<text x="${x + bw / 2}" y="${H - 8}" text-anchor="middle" font-size="10" fill="#94A3B8">${m[1]}% up</text>` : ''}`; });
-  const ok = M.map((m, i) => [m, i]).filter(x => x[0]), best = ok.slice().sort((a, b) => b[0][0] - a[0][0]), c = M[cur], n = M[nxt];
-  const k = `<div class="th-k"><div><span>Best month</span><b class="up">${best.length ? MON[best[0][1]] + ' ' + sg(best[0][0][0], 1) : '—'}</b></div><div><span>Worst month</span><b class="dn">${best.length ? MON[best[best.length - 1][1]] + ' ' + sg(best[best.length - 1][0][0], 1) : '—'}</b></div>
-    <div><span>This month (${MON[cur]})</span><b class="${cls(c && c[0])}">${c ? sg(c[0], 1) : '—'}</b><small>${c ? 'up in ' + Math.round(c[1] * c[2] / 100) + ' of ' + c[2] + ' years' : ''}</small></div><div><span>Next month (${MON[nxt]})</span><b class="${cls(n && n[0])}">${n ? sg(n[0], 1) : '—'}</b><small>${n ? 'up in ' + Math.round(n[1] * n[2] / 100) + ' of ' + n[2] + ' years' : ''}</small></div></div>`;
-  return card('Seasonality', `average return by calendar month · ${yrs} year${yrs === 1 ? '' : 's'} of history`,
-    `${yrs < 4 ? `<p class="sg-warn">Only ${yrs} year${yrs === 1 ? '' : 's'} of history, so these averages can be driven by one or two big months. Treat with caution.</p>` : ''}${k}
-    <div class="chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Seasonality">${g}</svg></div><div class="legend"><span><i style="background:#00B86B"></i>${esc(s.t)} average month (green up, red down)</span><span><i style="background:#94A3B8"></i>S&amp;P 500 average month</span><span><i style="background:#FFF7E0;border:1px solid #F2D27A"></i>This month</span><span><i style="background:#EEF4FF;border:1px solid #BFD3FF"></i>Next month</span></div>
-    ${src('Month-by-month price changes over up to 10 years (Yahoo Finance, adjusted for splits and dividends). Past seasonality does not guarantee future returns', ND.SEA)}`, 'sea-' + s.t);
+    const bar = (r, bx, fill, n) => { const a = yy(0), b = yy(r[0]); g += `<rect class="hv" x="${x + bx}" y="${Math.min(a, b)}" width="${w}" height="${Math.max(1, Math.abs(b - a))}" rx="3" fill="${fill}" data-tip="${esc(tip(n, r))}"/>`; };
+    if (sp) bar(sp, x2, '#94A3B8', 'S&P 500');
+    if (m) { bar(m, x1, m[0] >= 0 ? '#00B86B' : '#F0324F', s.t); const b = yy(m[0]); g += `<text x="${x + x1 + w}" y="${m[0] >= 0 ? b - 5 : b + 13}" text-anchor="end" font-size="10.5" font-weight="700" fill="${m[0] >= 0 ? '#00995A' : '#D72B45'}">${sg(m[0], 1)}</text>`; }
+    g += `<text x="${x + bw / 2}" y="${H - 22}" text-anchor="middle" font-size="11.5" font-weight="${on ? 800 : 600}" fill="${on ? '#0B1B3F' : '#64748B'}">${mo}</text>${m && !one ? `<text x="${x + bw / 2}" y="${H - 8}" text-anchor="middle" font-size="10" fill="#94A3B8">${m[1]}% up</text>` : m && m[3] ? `<text x="${x + bw / 2}" y="${H - 8}" text-anchor="middle" font-size="10" fill="#94A3B8">so far</text>` : ''}`; });
+  const ok = M.map((m, i) => [m, i]).filter(x => x[0]).sort((a, b) => b[0][0] - a[0][0]), B = ok[0], Q = ok[ok.length - 1], c = M[cur], n = M[nxt], box = (l, v, k, sm) => `<div><span>${l}</span><b class="${k}">${v}</b>${sm ? `<small>${sm}</small>` : ''}</div>`, upn = m => `up in ${Math.round(m[1] * m[2] / 100)} of ${m[2]} year${m[2] === 1 ? '' : 's'}`;
+  const ups = ok.filter(x => x[0][0] > 0).length, both = MON.map((_, i) => i).filter(i => M[i] && SP[i]), beat = both.filter(i => M[i][0] > SP[i][0]).length;
+  const k = `<div class="th-k">${box('Best month', MON[B[1]] + ' ' + sg(B[0][0], 1), cls(B[0][0]))}${box('Worst month', MON[Q[1]] + ' ' + sg(Q[0][0], 1), cls(Q[0][0]))}${one ? box('Months up', ups + ' of ' + ok.length, '', p === 'ytd' ? 'this month is still running' : '') + box('Beat the S&amp;P 500 in', beat + ' of ' + both.length + ' months', '')
+    : box(`This month (${MON[cur]})`, c ? sg(c[0], 1) : '—', cls(c && c[0]), c ? upn(c) : '') + box(`Next month (${MON[nxt]})`, n ? sg(n[0], 1) : '—', cls(n && n[0]), n ? upn(n) : '')}</div>`;
+  const warn = one ? `This is what happened in ${yr}, month by month. One year doesn’t show a pattern.` : N < 4 ? `Each bar averages only ${N} year${N === 1 ? '' : 's'}, so one big month can drive it. Treat with caution.` : '';
+  return `${warn ? `<p class="sg-warn">${warn}</p>` : ''}${k}
+    <div class="chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Seasonality">${g}</svg></div><div class="legend"><span><i style="background:#00B86B"></i>${esc(s.t)} ${one ? 'in ' + yr : 'average month'} (green up, red down)</span><span><i style="background:#94A3B8"></i>S&amp;P 500 ${one ? 'in ' + yr : 'average month'}</span>${p === 'ly' ? '' : '<span><i style="background:#FFF7E0;border:1px solid #F2D27A"></i>This month</span>'}${one ? '' : '<span><i style="background:#EEF4FF;border:1px solid #BFD3FF"></i>Next month</span>'}</div>
+    ${src(`Month-by-month price changes (Yahoo Finance, adjusted for splits and dividends)${p === 'ytd' ? '; this month runs through the latest close, without dividends' : ''}. Past seasonality does not guarantee future returns`, ND.SEA)}`;
 }
+function seasonality(s) {
+  const A = (NX.SEA || {})[s.t]; if (!A || !A[3] || !A[3].some(Boolean)) return ''; const y = A[2], Y = +TW.asof.slice(0, 4), first = +String(A[4] || '').slice(0, 4), O = [['ytd', `Year To Date (${Y})`, 1], ['ly', `Last Year (${Y - 1})`, first < Y], ['2', 'Last 2 Years', y >= 2], ['3', 'Last 3 Years', y >= 3], ['5', 'Last 5 Years', y >= 5], ['10', y >= 10 ? 'Last 10 Years' : y === 1 ? 'All History' : `All ${y} Years`, 1]].filter(o => o[2] && !(o[0] === String(y) && y < 10)), p = O.some(o => o[0] === SEAP) ? SEAP : '10';
+  setTimeout(seaLoad, 0); return card('Seasonality', `<label class="sea-l">Period <select data-sea="${esc(s.t)}">${O.map(o => `<option value="${o[0]}"${o[0] === p ? ' selected' : ''}>${o[1]}</option>`).join('')}</select></label>`, `<div class="sea-b">${seaBody(s, SEAZ && SEAZ.J ? p : '10')}</div>`, 'sea-' + s.t);
+}
+document.addEventListener('change', async e => { const q = e.target.closest && e.target.closest('select[data-sea]'); if (!q) return; SEAP = q.value; const s = BY[q.dataset.sea], b = q.closest('.card').querySelector('.sea-b'); if (!s || !b) return; if (SEAP !== '10' && !await seaLoad()) { b.innerHTML = '<p class="sg-warn">This period couldn’t be loaded right now. Please try again in a minute.</p>'; return; } if (q.value === SEAP) b.innerHTML = seaBody(s, SEAP); });
+{ const c = document.createElement('style'); c.textContent = '.sea-l{display:inline-flex;align-items:center;gap:8px;font:600 14px Inter,sans-serif;color:#475569}.sea-l select{font:700 15px Inter,sans-serif;color:#0B1B3F;background:#fff;border:2px solid #C7D6FF;border-radius:12px;padding:8px 12px;min-height:42px;cursor:pointer}.sea-l select:hover{border-color:#2F6BFF}@media(max-width:760px){.sea-l select{font-size:12px;padding:6px 8px}}'; document.head.appendChild(c); }
 
 /* ===== 6. Superinvestors & Congress (Institutions and Insiders tabs) ===== */
 const actCls = a => /^(Buy|Add)/i.test(a) ? 'up' : /^(Reduce|Sell)/i.test(a) ? 'dn' : '';
