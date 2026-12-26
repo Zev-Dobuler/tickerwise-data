@@ -278,3 +278,9 @@ P/E, P/S, forward multiples, both Compressions, EPS Growth, PEG, Market Cap and 
 
 ### Nvidia returns, one place (December 26th, 2026)
 Zev's yes: on NVDA (computer layout only) the Returns box is hidden in Technicals, and the Performance bars moved into the NVDA column of Relative Strength Vs The Market (app74 returns() and noReturns()). Phones and other stocks unchanged. app74 ords() fixes "21th" on every stock.
+
+### Crashes & Recoveries daily (December 26th, 2026)
+Zev wants it daily. `kit/ddup.py` (run.sh) adds each new close to dd.json every night from prices already read, S&P 500 included; the full 12-year pull stays weekly as a check and after splits.
+
+### Insider signal wording (December 26th, 2026)
+app74 insNote(), every stock and phones: the signal box explains that only informative buys and sells count and why the others are left out. It replaces the plain note above the card (.ins-only in app2.js on the Wix page, hidden).
