@@ -135,3 +135,14 @@
   const app = document.getElementById('app'); if (app) new MutationObserver(() => { if (!t0) t0 = setTimeout(run, 300); }).observe(app, { childList: true, subtree: true });
   window.addEventListener('hashchange', () => setTimeout(run, 450)); setTimeout(run, 1200); setTimeout(run, 3000);
 })();
+;/* Browsers put the saved login email in the stock search (Zev, December 26th, 2026). Cause: the old hidden sign-up form (#mform in index.html, unused since the Wix login) has a password box, so the search looked like its user name box.
+   The password box becomes a plain one, the searches say what they are, and an email that nobody typed is cleared. */
+(function () {
+if (window.TWNOFILL) return; window.TWNOFILL = 1; const IDS = ['navq', 'heroq', 'cq'], typed = new WeakSet(), MAIL = /^\s*[^\s@]+@[^\s@]+\.[^\s@]+\s*$/;
+document.addEventListener('beforeinput', e => { if (e.isTrusted && e.target && IDS.includes(e.target.id) && e.inputType !== 'insertReplacementText') typed.add(e.target); }, true);
+function tidy() { document.querySelectorAll('#mform input[type=password]').forEach(p => { p.value = ''; p.type = 'text'; p.autocomplete = 'off'; p.disabled = true; }); document.querySelectorAll('#mform input[type=email]').forEach(p => { p.value = ''; p.type = 'text'; p.autocomplete = 'off'; });
+  IDS.forEach(id => { const i = document.getElementById(id); if (!i) return; if (!i.name) { i.name = 'stock-search'; i.setAttribute('inputmode', 'search'); i.setAttribute('data-1p-ignore', ''); i.setAttribute('data-lpignore', 'true'); i.setAttribute('data-form-type', 'other'); }
+    if (!i.value) typed.delete(i); else if (!typed.has(i) && MAIL.test(i.value)) { i.value = ''; i.dispatchEvent(new Event('input', { bubbles: true })); } }); }
+tidy(); let n = 0; const t = setInterval(() => { tidy(); if (++n > 60) clearInterval(t); }, 250);
+['focusin', 'input', 'change', 'pointerdown'].forEach(k => document.addEventListener(k, () => setTimeout(tidy, 0), true)); ['pageshow', 'hashchange', 'focus'].forEach(k => window.addEventListener(k, () => { tidy(); setTimeout(tidy, 400); }));
+})();
