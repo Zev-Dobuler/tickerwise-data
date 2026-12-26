@@ -641,7 +641,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
       const nl = parseFloat(cs.left) + (L - r.left) / sx; if (isFinite(nl)) { el.style.right = 'auto'; el.style.left = nl + 'px'; }
       if (cs.position === 'fixed') { let T = cy + 16; if (T + r.height > vh - 8) T = cy - r.height - 16; T = Math.max(8, Math.min(T, vh - r.height - 8)); const nt = parseFloat(cs.top) + (T - r.top) / sy; if (isFinite(nt)) { el.style.bottom = 'auto'; el.style.top = nt + 'px'; } }
       else { const r2 = el.getBoundingClientRect(); if (r2.bottom > vh - 8) { const nt = parseFloat(cs.top) - (r2.bottom - vh + 8) / sy; if (isFinite(nt)) el.style.top = nt + 'px'; } } }); };
-  const on = ev => { ev0 = ev; if (!q) { q = 1; setTimeout(() => { place(); requestAnimationFrame(() => { const k = q; place(); q = k; }); }, 0); } };
+  const on = ev => { if (ev.tc || Date.now() - (window.__tcT || 0) < 1500) return; /* a finger on a chart: app77 places the pop-up */ ev0 = ev; if (!q) { q = 1; setTimeout(() => { place(); requestAnimationFrame(() => { const k = q; place(); q = k; }); }, 0); } };
   window.addEventListener('pointermove', on); window.addEventListener('mousemove', on); window.addEventListener('click', on);
 })();
 
