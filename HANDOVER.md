@@ -331,7 +331,7 @@ The scheduled runs keep each item on its current source until it is marked LIVE 
 |---|---|---|---|
 | Raised Capital, share sales (424B, 8-K 2.03/3.02) | SEC | SEC | LIVE |
 | Fine Print (10-K / 10-Q) | SEC | SEC | LIVE |
-| Quarterly results: revenue, net income, operating income, free cash flow (fincharts, wishx fc A rows) | Fiscal.ai | SEC XBRL companyfacts (Q4 = year minus 3 quarters) | building |
+| Quarterly results: revenue, net income, operating income, free cash flow (fincharts, wishx fc A rows) | Fiscal.ai | SEC XBRL companyfacts via kit/sec.js + kit/sec.py (Q4 = year minus 3 quarters) | building (kit written Dec 26; test on 23 hard cases: 82% exact vs Fiscal.ai excluding bank revenue; open: KO duplicate quarter, LHX Q4 not rebuilt, CEG / AVAV / APLD gaps) |
 | Balance sheet, goodwill, intangibles, deal cash, write-downs (goodwill dataset) | Fiscal.ai | SEC XBRL | building |
 | Operating / FCF / net margins, employees (fs, zx) | Fiscal.ai | SEC XBRL (+ Yahoo employees) | building |
 | Growth and margin card boxes from TipRanks earnings history | TipRanks | SEC actuals + estimates | proposed |
@@ -341,3 +341,11 @@ The scheduled runs keep each item on its current source until it is marked LIVE 
 | Quarterly EPS estimates (fc E rows) | Fiscal.ai | Zacks via Nasdaq.com | building |
 | 5-year closes, intraday (fprices) | Fiscal.ai | Yahoo | building |
 Side-by-side check, Dec 26, 2026 (171 stocks, 3,288 quarterly numbers): 89.6% identical before mapping fixes; see the Stocks project doc claude/data-source-decisions.md.
+
+### Kit (December 26th, 2026)
+- `kit/sec.js`: `pullSEC()` on a www.sec.gov tab (window.STK = tickers) -> sec_raw.json; `pullNQ()` on a www.nasdaq.com tab -> nq_raw.json (Zacks quarterly EPS consensus).
+- `kit/sec.py` -> /home/claude/tw2/data/sec.json: per ticker the last 9 quarters (label = quarter-end month, e.g. "Sep 26"), EPS estimate quarters, last-4-quarter margins, balance sheet with goodwill weight and growth, deal cash and write-downs, share counts.
+- Choices: banks and brokers use revenue after interest costs (what estimates use); net income = NetIncomeLoss (attributable to the company); revenue = contract revenue first, then Revenues.
+
+## Nightly cadence from Monday, December 28th, 2026 (Zev, December 26th, 2026)
+598 stocks: the S&P 500 plus our non-S&P names. Holdings get everything written daily. Everyone else: numbers only Monday to Thursday, all writing on Friday (spread over the weekend), plus same-night writing for a non-holding that reported earnings, moved 5% or more, or had an analyst rating change. Friday only for everyone: Stock Risk, Raised Capital, Goodwill & Acquisitions, Bull vs Bear, What's Happening, revenue segments, seasonality, crashes and recoveries, long-term returns, Congress trades, ETFs, MarketBeat target history, Zacks Style Scores and Industry Rank, ownership and institutions, ETF net assets.
