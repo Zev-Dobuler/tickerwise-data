@@ -304,3 +304,6 @@ Relative Strength Vs The Market (app74 `returns()`): one table with 1 month to 5
 
 ## Wish-list data in parts (December 26th, 2026)
 The report's `wishx` dataset (every wish-list stock's card data, ~30 KB per ticker) passed the artifact tools' 4,194,304-byte read limit on Dec 25 (4.5 MB), so no later session could read it back. It is now stored in parts: `kit/wxparts.py split wishx.json OUT` cuts the alphabetized tickers into as many parts as needed (each ≤ 2.5 MB, about equal size; 2 parts today, about 7–8 with the S&P 500 added). Part 1 keeps the id `wishx` and carries a table-of-contents row `{k:'parts', ids:[…]}`; the others are `wishx2`, `wishx3`, … The report page joins them (`__wxParts` at the top of `files/x.js`), and `kit/prep.py` joins them into `data/wishx.json` before anything else reads it, so no other kit script changed. Never publish wishx as one file again; split it before uploading and point `datasets/<part id>` at each part.
+
+## Chart pop-ups on phones (December 26th, 2026)
+Rule: on a touch, every chart's pop-up sits fully above the chart (below only when there is no room). app77 `lift()` does it for .tw-tip and `own()` for charts with their own pop-up; a new chart with its own pop-up must add its class to OWN. The Last 12 Months chart (app36 techChartSVG) is drawn at phone size on phones.
