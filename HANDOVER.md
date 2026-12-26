@@ -287,3 +287,6 @@ app74 insNote(), every stock and phones: the signal box explains that only infor
 
 ### Nvidia layout on phones too (December 26th, 2026)
 Zev's standing rule: every change also on the phone. app74 phone() gives NVDA phones the same ten tabs (5 by 2), second row and moved cards; app72 still draws the phone header, chart and folding, and leaves moved-card tabs unfolded. HAS() now decides both. Zev wants to be asked about all stocks in every reply until he says yes; he is going through the tabs first.
+
+## Market bar on every page (December 26th, 2026)
+`site/app76.js`. Computers: nine markets with day charts; phones: S&P 500, Dow Jones, Nasdaq. Data strip.json (nightly). It hides the dark status line, the moving tickers and the My Portfolio / My Watchlist strip, and moves "168 stocks scored" under the home search box. Zev may ask to go back: set `ON = false` in app76.js. Version before it: commit 2b3fcb3. Same day, app27.js: the TICKERWISE SCORE label never covers other words (hits(), place(), fit()).
