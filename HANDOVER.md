@@ -310,3 +310,8 @@ Rule: on a touch, every chart's pop-up sits fully above the chart (below only wh
 
 ## Seasonality (December 26th, 2026)
 Numbers on both bars (stock and S&P 500), stepped apart when they would touch. Phones: drawn 950 px wide with a draggable slider: app77 `slider()` adds one under ANY chart wider than the phone.
+
+## Financials and Earnings charts (December 26th, 2026)
+- `site/app78.js` redraws the base site's Quarterly Revenue chart: growth, net margin and revenue bands, a number on every dot and bar. Its `FILL` list holds Q3 2026 net margin and growth for 59 stocks whose feed (`fincharts`, field npm) had no net income yet, read from stockanalysis.com's quarterly income statement. It is used only where the feed is empty; add the next quarter the same way if npm is still missing.
+- `site/app77.js` `pair()`: Actual Vs Estimate shows Revenue and EPS together. Report History keeps its buttons.
+- NX.SEG numbers are 12-month totals, not quarters. `mixChk()` in app5 warns when the source's parts differ from the company's own 12-month revenue by 5% or more (Nvidia by region, Intel by segment).
