@@ -69,6 +69,11 @@ def nasdaq(px, raw):
     est = []; tq = closes(px, 'TQQQ') if 'TQQQ' in px['T'] else {}
     for p, d in zip(px['cd'], px['cd'][1:]):
         if d not in Q and p in Q and p in tq and d in tq: Q[d] = round(Q[p] * (1 + (tq[d] / tq[p] - 1) / 3), 2); est.append(iso(d))
+    # qw.json = older weekly closes for the 3 and 5-year rows (Relative Strength); days leaving the daily window move there
+    wf = os.path.join(R, 'qw.json')
+    if os.path.exists(wf):
+        o = dict(J(wf)['c']); n = len(o); o.update({d: Q[d] for d in px['cw'] if d not in o and d in Q}); keep = [[d, o[d]] for d in sorted(o)]
+        if len(o) != n: W(wf, {'c': keep})
     Q = {d: c for d, c in Q.items() if d >= px['cd'][0] and d <= px['cd'][-1]}
     if px['cd'][-1] not in Q: raise SystemExit('rets: no Nasdaq 100 close for ' + iso(px['cd'][-1]))
     if est: print('rets: Nasdaq 100 estimated for', est)
