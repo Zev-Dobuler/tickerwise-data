@@ -14,7 +14,7 @@ const esc = X.esc || (s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({
 const TABS = [['Overview', [['Overview', '']]],
   ['Chart & Trend', [['Technicals', 'technicals', 'Support, trend and seasonality'], ['Relative Strength & Returns', 'strength', 'Against the market and similar stocks']]],
   ['Earnings', [['Earnings Record', 'earnings', 'Beats, misses and price moves after'], ['Quarter By Quarter', 'overview/quarters', 'Results over time and the latest call']]],
-  ['Financials', [['Full Statements', 'financials', 'Income, balance sheet, cash'], ['Revenue & Margins', 'financials/revenue', 'What it sells and keeps'], ['Long-Term Quality', 'quality', 'Growth and returns over years'], ['Cash & Dilution', 'cash', 'Cash left and new shares'], ['Goodwill & Deals', 'goodwill', 'What it paid for other companies']]],
+  ['Financials', [['Full Statements', 'financials', 'Every line, every year'], ['Revenue & Margins', 'financials/revenue', 'What it sells'], ['Long-Term Quality', 'quality', 'Growth over years'], ['Cash & Dilution', 'cash', 'Cash and shares'], ['Goodwill & Deals', 'goodwill', 'Past acquisitions']]],
   ['Valuation', [['Fair Value & Multiples', 'overview/valuation', 'Is the price cheap or expensive?'], ['Compare With Similar Stocks', 'overview/peers', 'Side by side with its peers']]],
   ['Analysts', [['Analysts', 'analysts']]],
   ['Owners', [['Famous Investors', 'famous', 'Which legends own it'], ['Institutions', 'institutions', 'Big funds and ETFs'], ['Insiders', 'insiders', 'Executives and Congress'], ['Short Interest', 'short', 'Who bets against it']]],
