@@ -541,5 +541,5 @@ window.addEventListener('hashchange', () => setTimeout(route, 70));
 setInterval(() => { if (document.visibilityState === 'visible') statusBar(); }, 30000);
 const _set = Storage.prototype.setItem; Storage.prototype.setItem = function (k, v) { _set.call(this, k, v); if (k === 'tw-watchlist' && this === window.localStorage) { clearTimeout(window.__r2w); window.__r2w = setTimeout(syncWatchers, 3000); } };
 setTimeout(route, 80); setTimeout(syncWatchers, 6000);
-window.TWR2 = { palette, share, ics, whyMoving, sotdPick, eli };
+window.TWR2 = { reactions, palette, share, ics, whyMoving, sotdPick, eli };
 })();

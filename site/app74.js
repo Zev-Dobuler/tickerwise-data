@@ -13,7 +13,7 @@ const esc = X.esc || (s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({
 /* [tab, [[second-row name, address after the ticker, what's inside], ...]] */
 const TABS = [['Overview', [['Overview', '']]],
   ['Chart & Trend', [['Technicals', 'technicals', 'Support, trend and seasonality'], ['Relative Strength & Returns', 'strength', 'Against the market and similar stocks']]],
-  ['Earnings', [['Earnings Record', 'earnings', 'Beats, misses and price moves after'], ['Quarter By Quarter', 'overview/quarters', 'Results over time and the latest call']]],
+  ['Earnings', [['Earnings', 'earnings']]],
   ['Financials', [['Full Statements', 'financials', 'Every line, every year'], ['Revenue & Margins', 'financials/revenue', 'What it sells'], ['Long-Term Quality', 'quality', 'Growth over years'], ['Cash & Dilution', 'cash', 'Cash and shares'], ['Goodwill & Deals', 'goodwill', 'Past acquisitions']]],
   ['Valuation', [['Fair Value & Multiples', 'overview/valuation', 'Is the price cheap or expensive?'], ['Compare With Similar Stocks', 'overview/peers', 'Side by side with its peers']]],
   ['Analysts', [['Analysts', 'analysts']]],
@@ -32,7 +32,7 @@ const icon = k => { const c = IC[k]; return c ? `<i aria-hidden="true" style="ba
 /* which Overview card shows where: [view ('' = Overview), pattern on "id|title", order] */
 const VIEW = [['', /^r2-wch\|/, 1], ['', /^ptl\|/, 10], ['', /^ovm-moves\|/, 30], ['', /\|(What's Happening|Why Is It Moving)/i, 31], ['', /\|Bull Case/i, 40], ['', /^r2-deb\|/, 41], ['', /\|Tickerwise Take/i, 12], ['', /\|Report Card/i, 50], ['', /^r2-etf\|/, 61],
   ['x', /^ovm-returns\|/, 1], ['x', /\|Returns Vs/i, 2], ['x', /\|Performance/i, 3], /* x = drawn again by returns() on the Relative Strength page */
-  ['quarters', /\|Quarterly Results/i, 1], ['quarters', /^r2-rx\|/, 2], ['quarters', /^(in-call|ecall-)/, 3], ['quarters', /\|Earnings Preview/i, 4],
+  ['x', /\|Quarterly Results/i, 4], ['x', /^r2-rx\|/, 5], ['x', /^(in-call|ecall-)/, 6], ['x', /\|Earnings Preview/i, 7], /* Quarterly Results is gone (Full Statements shows every quarter); the other two are drawn on the Earnings page by earn() */
   ['valuation', /^fv-/, 1], ['valuation', /\|Valuation & Cash Flow/i, 2], ['valuation', /\|Scores & Fundamentals/i, 3], ['valuation', /\|Zacks Style/i, 4],
   ['peers', /^peer-/, 1], ['peers', /^r3-peer\|/, 2], ['headlines', /^in-news\|/, 1], ['headlines', /^in-stock\|/, 2], ['view', /^r5-th\|/, 1], ['view', /^cm-teaser\|/, 2],
   ['', /^r3-ad\|/, 92], ['', /^ai-box\|/, 93], ['', /^r3-noprint\|/, 94]];
@@ -111,10 +111,12 @@ function returns(m, t) {
 }
 /* Financials: Full Statements (app57's box) on its own page, everything else under Revenue & Margins (Zev, December 26th, 2026). Without a statements file both pages show everything, so nothing can go missing */
 function finView(m, w) { if (!w.fin) return; const fs = $('#fs-box', m); [...m.children].forEach(c => cls(c, 'dk-off', w.fin === 'revenue' ? c === fs : !!fs && c !== fs)); }
+/* Earnings is one page, no second row (Zev, December 26th, 2026): Post-Earnings Reactions moved to the bottom of it, with the latest earnings call above when the stock has one */
+function earn(m, t) { if ($('#r2-rx', m) || !window.TWR2 || !window.TWR2.reactions || !$('.card', m)) return; const h = window.TWR2.reactions(t); if (!h) return; const el = document.createElement('div'); el.style.cssText = 'display:flex;flex-direction:column;gap:18px;order:99'; el.id = 'dk-earn'; el.innerHTML = (window.TWCALLBOX ? window.TWCALLBOX(t) : '') + h; m.appendChild(el); }
 /* the plain Returns box in Technicals repeats the same five numbers */
 function noReturns(m) { [...m.children].forEach(c => { if (c.classList.contains('card') && (($('h3', c) || {}).textContent || '').trim() === 'Returns') cls(c, 'dk-off', 1); }); }
 function body(w) {
-  const m = $('.sp-body>.main', app), hd = $('.sp-head', app); if (!m) return; cls(m, 'dkm', w.ov); cls(m, 'dkm-ov', w.ov && !w.v); if (!w.ov) { if (w.a === 'strength') returns(m, w.t); if (w.a === 'technicals') noReturns(m); finView(m, w); return; }
+  const m = $('.sp-body>.main', app), hd = $('.sp-head', app); if (!m) return; cls(m, 'dkm', w.ov); cls(m, 'dkm-ov', w.ov && !w.v); if (!w.ov) { if (w.a === 'strength') returns(m, w.t); if (w.a === 'technicals') noReturns(m); if (w.a === 'earnings') earn(m, w.t); finView(m, w); return; }
     const flat = []; (function walk(el) { [...el.children].forEach(k => k.dataset.ovo === 'w' ? walk(k) : flat.push(k)); })(m); if (!$('#ptl', m)) return;
   let side = $('.dk-side', m); if (!side) { side = document.createElement('div'); side.className = 'dk-side'; m.prepend(side); } const sc = $('.sp-score', hd); if (sc) side.prepend(sc); const fi = $('.sp-head #fi-sb', app); if (fi) side.appendChild(fi); const al = $(':scope>.sp-alert', side); if (al && side.lastElementChild !== al) side.appendChild(al);
   let last = 95; flat.forEach(k => { if (k === side) { cls(k, 'dk-off', w.v); return; } const key = k.classList.contains('sp-alert') ? 'sp-alert' : k.id || String(k.className || '').split(' ')[0], ht = ((k.querySelector('.card-h h3') || k.querySelector('h3') || k.querySelector('.card-h') || k).textContent || '').replace(/\s+/g, ' ').trim();
@@ -124,7 +126,7 @@ function body(w) {
 /* phones: same tabs and the same cards behind each tab; app72 keeps drawing the header, the chart and the folding (Zev's standing rule: every change also on the phone) */
 function phone(w, hd) {
   const tb = $('.tabs-box', hd), m = $('.sp-body>.main', app); if (!tb || !m) return; cls(hd, 'dp', 1); cls(m, 'dkp', 1); cls(m, 'dkp-v', w.ov && w.v); tabs(w, tb, w.ov && !w.v);
-  if (!w.ov) { finView(m, w); if (w.a === 'technicals') noReturns(m); if (w.a === 'strength') { returns(m, w.t); const an = [...m.children].find(c => $('table.tw td[data-dk]', c)); if (an && !$('.dp-l', an)) { const T = $('.tbl-wrap', an), L = document.createElement('div'), H = [...$$('thead th', T)].map(x => x.textContent.trim()); L.className = 'dp-l'; cls(T, 'dp-tb', 1);
+  if (!w.ov) { finView(m, w); if (w.a === 'earnings') earn(m, w.t); if (w.a === 'technicals') noReturns(m); if (w.a === 'strength') { returns(m, w.t); const an = [...m.children].find(c => $('table.tw td[data-dk]', c)); if (an && !$('.dp-l', an)) { const T = $('.tbl-wrap', an), L = document.createElement('div'), H = [...$$('thead th', T)].map(x => x.textContent.trim()); L.className = 'dp-l'; cls(T, 'dp-tb', 1);
     L.innerHTML = $$('tbody tr', T).map(tr => { const x = [...tr.cells], v = i => x[i].textContent.trim(), k = i => /^[−-]/.test(v(i)) ? 'dn' : 'up', cmp = i => `<div>${esc(H[i].replace('Nasdaq 100', 'Nasdaq'))} <b class="${k(i)}">${esc(v(i))}</b><br>${x[i + 2].innerHTML}</div>`; const pb = $('.dk-pb', x[1]), i = pb && $('i', pb);
       return `<div class="dp-r"><div class="a"><b>${esc(v(0))}</b><b class="${k(1)}">${esc(v(1))}</b></div>${i ? `<span class="dk-pb">${i.outerHTML}</span>` : ''}<div class="c">${cmp(2)}${cmp(3)}</div></div>`; }).join(''); T.after(L); } } return; }
   const flat = []; (function walk(el) { [...el.children].forEach(k => k.dataset.ovo === 'w' ? walk(k) : flat.push(k)); })(m);
@@ -134,6 +136,7 @@ function phone(w, hd) {
 let was = '';
 function tick() {
   if (/^#\/stock\/NVDA\/overview\/returns/i.test(location.hash)) { location.replace(location.hash.replace(/overview\/returns/, 'strength')); return; }
+  if (/^#\/stock\/NVDA\/overview\/quarters/i.test(location.hash)) { location.replace(location.hash.replace(/overview\/quarters/, 'earnings')); return; }
   const w = where(), s = w && BY[w.t], hd = $('.sp-head', app); if (!s || !hd || !HAS(w.t) || !mq.matches) { if ($('.dk,.dkm', app)) restore(); if (s && hd && HAS(w.t)) phone(w, hd); return; }
   if (hd.classList.contains('dp')) { hd.classList.remove('dp'); const m = $('.dkp', app); if (m) m.classList.remove('dkp', 'dkp-v'); }
   head(w, s); body(w); const k = w.t + w.a + w.v; if (k !== was) { was = k; setTimeout(() => window.dispatchEvent(new Event('resize')), 60); }

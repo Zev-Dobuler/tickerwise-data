@@ -262,9 +262,10 @@ Technicals tab, every stock. Seasonality has a period dropdown (app5.js, data se
 ## Nvidia first (Zev, December 26th, 2026)
 Zev is giving many changes for the Nvidia page. Make them on Nvidia only, behind `window.TWNV(t)` (app19.js). When he approves Nvidia, make TWNV return true, and HAS in app74.js too, so every stock gets them; then check a bank, a fund and a loss-making company.
 1. Financials: the bottom card, Revenue By Segment (bar, table and two lines), is gone; Where The Revenue Comes From stays.
+2. Earnings is one page without a second row of tabs. Quarter By Quarter is gone: Quarterly Results repeats Financials, Full Statements; Post-Earnings Reactions (and Latest Earnings Call, for stocks that have one) moved to the bottom of Earnings (app74 `earn()`). The old address goes to Earnings.
 
 ## Computer stock page, new order: trial on NVDA only (December 26th, 2026)
-`site/app74.js`, 761px and wider. HAS() at the top decides which stocks get it (now only NVDA; return true = every stock). Nothing is deleted: 16 section buttons became 10 tabs with a second row, and Overview cards that moved are shown at `#/stock/NVDA/overview/<quarters|valuation|peers|headlines|view>`. VIEW in the file says which card shows where; an unlisted card falls to the bottom of the Overview. Phones keep app72.
+`site/app74.js`, 761px and wider. HAS() at the top decides which stocks get it (now only NVDA; return true = every stock). Nothing is deleted: 16 section buttons became 10 tabs with a second row, and Overview cards that moved are shown at `#/stock/NVDA/overview/<valuation|peers|headlines|view>`. VIEW in the file says which card shows where; an unlisted card falls to the bottom of the Overview. Phones keep app72.
 
 ## Valuation inputs: P/E and everything like it (December 26th, 2026)
 P/E, P/S, forward multiples, both Compressions, EPS Growth, PEG, Market Cap and Rev Forward 1Y CAGR had been using earnings, estimates and share counts read once, on November 18th, 2026. Now `kit/yv.js` (nx.js step 0i) reads them from Yahoo for every stock on every run and `kit/yv.py` puts them on the site (`pre`, `post` in run.sh) and into the report (dataset `yv`, read by x.js). A P/E whose quarter is older than the latest report is left blank. "yv ERROR" in the run.sh output means: pull again.
