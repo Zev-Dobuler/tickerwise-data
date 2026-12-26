@@ -253,6 +253,9 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
 - The report shows the same numbers through its dataset `rets` (x.js reads it over analytics, wish and wishx). The nightly run must upload `data/rets.json` after run.sh.
 - `qqq.json` = daily closes of the Nasdaq 100 fund (QQQ).
 
+## Computer stock page, new order: trial on NVDA only (December 26th, 2026)
+`site/app74.js`, 761px and wider. HAS() at the top decides which stocks get it (now only NVDA; return true = every stock). Nothing is deleted: 16 section buttons became 9 tabs with a second row, and Overview cards that moved are shown at `#/stock/NVDA/overview/<returns|quarters|valuation|peers|headlines|view>`. VIEW in the file says which card shows where; an unlisted card falls to the bottom of the Overview. Phones keep app72.
+
 ## Valuation inputs: P/E and everything like it (December 26th, 2026)
 P/E, P/S, forward multiples, both Compressions, EPS Growth, PEG, Market Cap and Rev Forward 1Y CAGR had been using earnings, estimates and share counts read once, on November 18th, 2026. Now `kit/yv.js` (nx.js step 0i) reads them from Yahoo for every stock on every run and `kit/yv.py` puts them on the site (`pre`, `post` in run.sh) and into the report (dataset `yv`, read by x.js). A P/E whose quarter is older than the latest report is left blank. "yv ERROR" in the run.sh output means: pull again.
 
