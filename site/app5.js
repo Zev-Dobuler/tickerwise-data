@@ -324,7 +324,7 @@ const seaRow = (t, p) => { /* 12 x [return, % of years up, years, still running]
 function seaBody(s, p) {
   const A = (NX.SEA || {})[s.t], one = p === 'ytd' || p === 'ly', M = seaRow(s.t, p) || [], SP = seaRow('^GSPC', p) || [], cur = new Date(TW.asof + 'T12:00:00Z').getUTCMonth(), nxt = (cur + 1) % 12, Y = +TW.asof.slice(0, 4), yr = p === 'ytd' ? Y : Y - 1, N = Math.max(0, ...M.filter(Boolean).map(m => m[2]));
   if (!M.some(Boolean)) return `<p class="sg-warn">${esc(s.t)} has no finished months in this period.</p>`;
-  /* phones: more room under the bars (Zev, Dec 26, 2026) */ const ph = innerWidth <= 760, W = ph ? 1260 : 900, H = ph ? 286 : 230, pl = ph ? 58 : 46, pr = 14, pt = ph ? 24 : 18, pb = ph ? 82 : 40, iw = W - pl - pr, ih = H - pt - pb, bw = iw / 12, w = bw * 0.3, x1 = bw * 0.12, x2 = bw * 0.58;
+  /* phones: more room under the bars (Zev, Dec 26, 2026) */ const ph = innerWidth <= 760, W = ph ? 1260 : 900, H = ph ? 308 : 230, pl = ph ? 58 : 46, pr = 14, pt = ph ? 28 : 18, pb = ph ? 100 : 40, iw = W - pl - pr, ih = H - pt - pb, bw = iw / 12, w = bw * 0.3, x1 = bw * 0.12, x2 = bw * 0.58;
   const vs = M.concat(SP).filter(Boolean).map(m => m[0]), mx = Math.max(2, ...vs) * 1.18, mn = Math.min(-2, ...vs) * 1.45, yy = v => pt + ih - (v - mn) / ((mx - mn) || 1) * ih, wd = one ? 'was ' : 'average ';
   let g = `<line x1="${pl}" x2="${W - pr}" y1="${yy(0)}" y2="${yy(0)}" stroke="#94A3B8"/>`; [mn, mx].forEach(v => { g += `<text x="${pl - 6}" y="${yy(v) + 4}" text-anchor="end" font-size="11" fill="#94A3B8">${sg(v, 0)}</text>`; });
   MON.forEach((mo, i) => { const m = M[i], sp = SP[i], x = pl + i * bw, on = p !== 'ly' && (i === cur || (!one && i === nxt)), tip = (n, r) => `${mo}${one ? ' ' + yr : ''}|${n}: ${wd}${sg(r[0], 1)}${one ? (r[3] ? ' so far' : '') : `, up in ${r[1]}% of ${r[2]} year${r[2] === 1 ? '' : 's'}`}`;
@@ -332,7 +332,7 @@ function seaBody(s, p) {
     const bar = (r, bx, fill, n) => { const a = yy(0), b = yy(r[0]); g += `<rect class="hv" x="${x + bx}" y="${Math.min(a, b)}" width="${w}" height="${Math.max(1, Math.abs(b - a))}" rx="3" fill="${fill}" data-tip="${esc(tip(n, r))}"/>`; };
     if (sp) bar(sp, x2, '#94A3B8', 'S&P 500'); if (m) bar(m, x1, m[0] >= 0 ? '#00B86B' : '#F0324F', s.t);
     /* a number on every bar, ours and the S&P 500's (Zev, Dec 26, 2026); when the two would touch, the outer one steps further out */
-    const ly = r => r[0] >= 0 ? yy(r[0]) - 6 : yy(r[0]) + (ph ? 18 : 13), st = ph ? 17 : 13; let a1 = m ? ly(m) : null, a2 = sp ? ly(sp) : null;
+    const ly = r => r[0] >= 0 ? yy(r[0]) - 6 : yy(r[0]) + (ph ? 18 : 13), st = ph ? 20 : 13; let a1 = m ? ly(m) : null, a2 = sp ? ly(sp) : null;
     if (m && sp && Math.abs(a1 - a2) < st) { const up = m[0] >= 0, up2 = sp[0] >= 0; if (up && up2) { if (a1 <= a2) a1 = a2 - st; else a2 = a1 - st; } else if (!up && !up2) { if (a1 >= a2) a1 = a2 + st; else a2 = a1 + st; } }
     const lab = (r, bx, y, f) => { g += `<text x="${x + bx + w / 2}" y="${y}" text-anchor="middle" font-size="10.5" font-weight="700" fill="${f}">${sg(r[0], 1)}</text>`; };
     if (sp) lab(sp, x2, a2, '#64748B'); if (m) lab(m, x1, a1, m[0] >= 0 ? '#00995A' : '#D72B45');
