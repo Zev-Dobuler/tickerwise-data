@@ -298,3 +298,6 @@ Market bar look (Zev, December 26th, 2026): navy like the home page, status line
 
 ## Charts answer to a finger (December 26th, 2026)
 Zev's rule: every chart, table and graph shows its numbers where you touch, with a moving line, on phones too. `site/app77.js` does it for all charts: a new chart only needs `data-tip` columns or a normal mousemove handler. tall() redraws small column charts taller on phones.
+
+## Nvidia returns table (December 26th, 2026)
+Relative Strength Vs The Market (app74 `returns()`): one table with 1 month to 5 years, "Beat by" / "Trailed by" words instead of pink cells. The four Returns Vs The S&P 500 boxes are gone on the Nvidia layout only (other stocks keep them until the layout is rolled out; before: commit 512a9ff). Nasdaq 100 history = qw.json (weekly closes from November 22nd, 2021, one-time Yahoo pull; rets.py moves days there as they leave the daily window) + qqq.json.
