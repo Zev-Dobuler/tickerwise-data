@@ -84,17 +84,17 @@ function fold(main) {
 function walk(el) {
   if (el.id === 'ptl' || (el.style.display === 'none') || !el.firstElementChild) return;
   const hd = $(':scope>.card-h', el) || (el.id === 'ai-box' ? el.firstElementChild : null), ti = ((hd && ($('h3', hd) || hd)) || el).textContent.replace(/\s+/g, ' ').trim(), key = ti.slice(0, 28), f = hd && FOLD.some(r => r.test(ti));
-  if (f) { if (!el.classList.contains('ph-fold')) { el.classList.add('ph-fold'); hd.classList.add('ph-hd'); hd.addEventListener('click', e => { if (!mq.matches || e.target.closest('a,button,select,input') || !el.classList.contains('ph-fold')) return; ST[key] = !ST[key]; el.classList.toggle('ph-shut', !ST[key]); window.dispatchEvent(new Event('resize')); }); } el.classList.toggle('ph-shut', !ST[key]); return; }
+  if (f) { if (!el.classList.contains('ph-fold')) { el.classList.add('ph-fold'); hd.classList.add('ph-hd'); if (!hd.dataset.phl) hd.dataset.phl = 1, hd.addEventListener('click', e => { if (!mq.matches || e.target.closest('a,button,select,input') || !el.classList.contains('ph-fold')) return; ST[key] = !ST[key]; el.classList.toggle('ph-shut', !ST[key]); window.dispatchEvent(new Event('resize')); }); } el.classList.toggle('ph-shut', !ST[key]); return; }
   if (el.classList.contains('ph-long') || el.scrollHeight > 520) { el.classList.add('ph-long'); let b = $(':scope>.ph-btn', el); if (!b) { b = document.createElement('button'); b.type = 'button'; b.className = 'ph-btn'; el.appendChild(b); b.onclick = () => { ST[key] = !ST[key]; const y = el.getBoundingClientRect().top; walk(el); if (!ST[key] && y < 0) el.scrollIntoView({ block: 'start' }); }; } else if (el.lastElementChild !== b) el.appendChild(b); put(b, ST[key] ? 'Show Less ▴' : 'Show All ▾'); el.classList.toggle('ph-clip', !ST[key]); }
 }
 let lastT = '';
 function tick() {
-  const m = /^#\/stock\/([^/?#]+)(?:\/([^/?#]+))?/.exec(location.hash), t = m && decodeURIComponent(m[1]).toUpperCase(), s = t && BY[t], sec = $('.sp-head', app); if (!s || !sec) return;
-  const ov = !m[2] || m[2] === 'overview'; if (t !== lastT) { Object.keys(ST).forEach(k => delete ST[k]); lastT = t; }
+  const m = /^#\/stock\/([^/?#]+)(?:\/([^/?#]+))?(?:\/([^/?#]+))?/.exec(location.hash), t = m && decodeURIComponent(m[1]).toUpperCase(), s = t && BY[t], sec = $('.sp-head', app); if (!s || !sec) return;
+  const sub = !!(m[2] === 'overview' && m[3] && window.TWDKH && window.TWDKH(t)) /* a tab of app74 that shows moved Overview cards: open, never folded */, ov = (!m[2] || m[2] === 'overview') && !sub; if (t !== lastT) { Object.keys(ST).forEach(k => delete ST[k]); lastT = t; }
   sec.classList.toggle('ph-ov', ov); sec.classList.toggle('ph-open', !!ST.score); sec.classList.toggle('ph-all', !!ST.all);
   if (!mq.matches) { $$('.ph-shut,.ph-clip', app).forEach(e => e.classList.remove('ph-shut', 'ph-clip')); return; }
   head(t, s); const on = $('.tabs-box .tabs a.on', sec), nav = on && on.parentElement; if (nav && nav.dataset.ph !== location.hash) { nav.dataset.ph = location.hash; nav.scrollLeft = Math.max(0, on.offsetLeft - nav.offsetLeft - 60); }
-  const main = $('.sp-body>.main', app); if (main && ov) { chart(t); fold(main); }
+  const main = $('.sp-body>.main', app); if (main && ov) { chart(t); fold(main); } if (main && sub) $$('.ph-fold,.ph-long', main).forEach(e => { e.classList.remove('ph-fold', 'ph-shut', 'ph-long', 'ph-clip'); $$(':scope>.ph-btn', e).forEach(b => b.remove()); });
 }
 const safe = () => { try { tick(); } catch (e) { if (window.console) console.error('app72', e); } };
 let q = 0; new MutationObserver(() => { if (q) return; q = 1; setTimeout(() => { q = 0; safe(); }, 120); }).observe(app, { childList: true, subtree: true });

@@ -1,12 +1,12 @@
 /* Tickerwise app74: the stock page on computers, new order (Zev, December 26th, 2026: "Do it just for NVIDIA").
    TRIAL ON NVDA ONLY: see HAS below. To roll out to every stock make HAS return true; to go back make it return false.
-   761px and wider only; the phone layout (app72) is untouched. Nothing is deleted: the same cards and pages, in a new order.
+   Computers get the full layout. Phones get the same ten tabs, second row and moved cards (phone(), December 26th, 2026) but keep app72's own header, chart and folding. Nothing is deleted: the same cards and pages, in a new order.
    Name and price, one row of tabs, key numbers, then chart beside score. The 16 section buttons became 10 tabs, some with a second row of bigger buttons.
    Overview cards that moved into a tab are still drawn by the Overview; the address #/stock/NVDA/overview/<view> picks which ones show.
    A card nobody listed in VIEW falls to the bottom of the Overview, so a new card can never disappear. */
 (function () {
 if (window.TWDK) return; window.TWDK = 1;
-const HAS = t => t === 'NVDA';
+const HAS = window.TWDKH = t => t === 'NVDA';
 const X = window.TWX || {}, BY = X.BY || {}, TW = window.TW || {}, app = document.getElementById('app'), mq = window.matchMedia('(min-width:761px)'); if (!app) return;
 const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)], num = v => typeof v === 'number' && isFinite(v);
 const esc = X.esc || (s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])));
@@ -54,7 +54,14 @@ const css = document.createElement('style'); css.textContent = `.sp-body>.main>.
 .dkm.dkm-ov>#ptl{align-self:stretch}.dkm-ov #ptl>.card-h{display:none!important}.dkm-ov #ptl .ptl-bar{gap:5px!important}.dkm-ov #ptl .ptl-bar button,.dkm-ov #ptl .ptl-cb{padding:3px 8px!important;font-size:12px!important;gap:4px!important}.dkm-ov #ptl .ptl-cb input{width:13px;height:13px}
 .dkm.dkm-ov #fi-sb{margin:0!important}}
 @media(min-width:761px) and (max-width:1099px){.dk .dk-sub:not(:empty){grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr))}.dkm.dkm-ov>#ptl,.dkm.dkm-ov>.dk-side,.dkm.dkm-ov>.dk-take{grid-column:1/-1!important;grid-row:auto}.dk .dk-tabs{gap:5px}.dk .dk-tabs a{font-size:12px;border-radius:13px}@media(max-width:960px){.dk .dk-tabs{grid-template-columns:repeat(5,minmax(0,1fr))}.dk .dk-tabs a{font-size:14px;min-height:60px}.dk .dk-tabs.has a.on::after{display:none}}.dk.dk-ov .dk-k{grid-template-columns:repeat(4,minmax(0,1fr))}.dk-k>:nth-child(5){border-left:0}.dk-k>:nth-child(n+5){border-top:1.5px solid var(--line,#E2E8F0)}.dk-k button{border-top-width:1.5px;border-radius:0 0 12px 0}}
-@media(max-width:760px){.sp-body #fi-sb{display:none!important}}`; document.head.appendChild(css);
+@media(max-width:760px){.sp-body #fi-sb{display:none!important}
+.dkp .dk-off{display:none!important}.dkp.dkp-v [style*="--dk"]{order:var(--dk)!important}
+.sp-head.dp .tabs-box{margin:12px 0 0!important}.sp-head.dp .tabs-box>nav.tabs{display:none!important}
+.dp .dk-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.dp .dk-tabs a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:0;min-height:56px;box-sizing:border-box;padding:5px 1px 4px;border:1.5px solid #DCE4F2;border-radius:12px;background:var(--card,#fff);font:700 8px/1.15 'Space Grotesk',Inter,sans-serif;letter-spacing:-.03em;white-space:nowrap;color:#0B1B3F;text-decoration:none}.dp .dk-tabs a.on{background:#0B1B3F;border-color:#0B1B3F;color:#fff}
+.dp .dk-tabs i,.dp .dk-sub i{display:grid;place-items:center;flex:none;width:22px;height:22px;border-radius:7px}.dp .dk-tabs svg,.dp .dk-sub svg{display:block;width:14px;height:14px}
+.dp .dk-sub:not(:empty){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}.dp .dk-sub a{display:flex;align-items:center;gap:8px;min-width:0;min-height:46px;box-sizing:border-box;padding:6px 8px;border:1.5px solid #C7D6FF;border-radius:12px;background:#F2F6FF;color:#0B1B3F;text-decoration:none}.dp .dk-sub span{min-width:0}.dp .dk-sub b{display:block;font:700 10px/1.2 'Space Grotesk',Inter,sans-serif;letter-spacing:-.015em}.dp .dk-sub small{display:none}.dp .dk-sub a.on{background:#2F6BFF;border-color:#2F6BFF;color:#fff}.dp .dk-sub a.on i{box-shadow:0 0 0 2px #fff}
+.dp-tb{display:none!important}.dp-r{padding:11px 0;border-top:1.5px solid var(--line,#E2E8F0)}.dp-r:first-child{border-top:0;padding-top:0}.dp-r .a{display:flex;justify-content:space-between;align-items:baseline;font:700 11.5px Inter,sans-serif}.dp-r .a b:last-child{font-size:13px}.dp-r .dk-pb{min-width:0;margin:7px 0 8px}.dp-r .c{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.dp-r .c div{min-width:0;padding:6px 8px;border-radius:10px;background:#F6F9FE;font:600 9px/1.45 Inter,sans-serif;color:#51607A}.dp-r .c b{font-size:10px}}
+@media(min-width:761px){.dp-l{display:none!important}}`; document.head.appendChild(css);
 
 const put = (el, h) => { if (el.dataset.h !== h) { el.dataset.h = h; el.innerHTML = h; } }, cls = (el, c, on) => { if (el.classList.contains(c) !== !!on) el.classList.toggle(c, !!on); };
 const pc = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(0) + '%', xx = v => !num(v) ? '—' : v <= 0 ? 'Loss' : v >= 100 ? Math.round(v).toLocaleString('en-US') + 'x' : v.toFixed(1) + 'x', col = v => /^−|^-|^Down/.test(v) ? '#B91C1C' : /^\+|^Up/.test(v) ? '#047857' : 'inherit';
@@ -65,12 +72,17 @@ function restore() { const dr = $('#dk-ret', app); if (dr) dr.remove(); $$('td[d
   if (side) { const sc = $('.sp-score', side); if (sc && inn) inn.appendChild(sc); if (m) [...side.children].forEach(c => m.appendChild(c)); side.remove(); } if (fi && tb) tb.after(fi);
   if (m) { m.classList.remove('dkm', 'dkm-ov'); $$('.dk-off,.dk-take', m).forEach(e => e.classList.remove('dk-off', 'dk-take')); $$('[style*="--dk"]', m).forEach(e => e.style.removeProperty('--dk')); }
 }
-function head(w, s) {
-  const hd = $('.sp-head', app), tb = $('.tabs-box', hd); if (!tb) return; cls(hd, 'dk', 1); const home = w.ov && !w.v; cls(hd, 'dk-ov', home); cls(hd, 'dk-all', all);
-  const act = $$('.sp-head-in>div:first-child>div', hd).find(d => $('.star', d) && !d.classList.contains('sp-id')); if (act) cls(act, 'dk-act', 1);
+/* the ten tabs and their second row, same on computers and phones */
+function tabs(w, tb, home) {
   let nav = $('.dk-tabs', tb), sub = $('.dk-sub', tb); if (!nav) { nav = document.createElement('nav'); nav.className = 'dk-tabs'; nav.setAttribute('aria-label', w.t + ' sections'); sub = document.createElement('nav'); sub.className = 'dk-sub'; sub.setAttribute('aria-label', 'More in this section'); tb.append(nav, sub); }
   const cur = home ? '' : w.ov ? 'overview/' + w.v : w.a, g = TABS.find(x => x[1].some(y => y[1] === cur)), u = p => '#/stock/' + encodeURIComponent(w.t) + (p ? '/' + p : ''), on = b => b ? ' class="on" aria-current="page"' : '';
   put(nav, TABS.map(x => `<a href="${u(x[1][0][1])}"${on(x === g)}>${icon(x[0])}<span>${esc(x[0])}</span></a>`).join('')); cls(nav, 'has', g && g[1].length > 1); put(sub, g && g[1].length > 1 ? g[1].map(y => `<a href="${u(y[1])}"${on(y[1] === cur)}>${icon(y[1])}<span><b>${esc(y[0])}</b><small>${esc(y[2])}</small></span></a>`).join('') : '');
+  return u;
+}
+function head(w, s) {
+  const hd = $('.sp-head', app), tb = $('.tabs-box', hd); if (!tb) return; cls(hd, 'dk', 1); const home = w.ov && !w.v; cls(hd, 'dk-ov', home); cls(hd, 'dk-all', all);
+  const act = $$('.sp-head-in>div:first-child>div', hd).find(d => $('.star', d) && !d.classList.contains('sp-id')); if (act) cls(act, 'dk-act', 1);
+  const u = tabs(w, tb, home);
   const inn = $('.sp-head-in', hd), sc = $('.sp-score', app); let ch = $('.dk-chip', hd); if (inn && !ch) { ch = document.createElement('a'); ch.className = 'dk-chip'; inn.appendChild(ch); } if (ch && sc) { ch.href = u(''); const rt = $('.rt', sc), n = ($('.ring .v b', sc) || {}).textContent || '—'; put(ch, `Score <b style="color:${esc(rt ? rt.style.color : '#0B1B3F')}">${esc(n)}/10</b> ${esc(rt ? rt.textContent : '')}`); }
   if (!home) return; let k = $('.dk-k', hd); if (!k) { k = document.createElement('div'); k.className = 'dk-k'; tb.after(k); k.addEventListener('click', e => { if (e.target.closest('button')) { all = !all; tick(); } }); }
   const F = (TW.F || {})[w.t] || {}, f = n => (F[n] || [])[0], A = (TW.AN || {})[w.t], up = f('Analyst Price Target %'), kp = re => { const x = $$('.k1 .kpi', hd).find(e => re.test(($('span', e) || {}).textContent)); return x && $('b', x) ? $('b', x).textContent.trim() : '—'; };
@@ -99,10 +111,21 @@ function body(w) {
     if (key === 'fi-sb' || key === 'sp-alert') { side.appendChild(k); return; } if (/^Tickerwise Take/i.test(ht)) cls(k, 'dk-take', 1);
     const r = VIEW.find(x => x[1].test(key + '|' + ht)), v = r ? r[0] : '', o = String(r ? r[2] : last); cls(k, 'dk-off', v !== w.v); if (k.style.getPropertyValue('--dk') !== o) k.style.setProperty('--dk', o); });
 }
+/* phones: same tabs and the same cards behind each tab; app72 keeps drawing the header, the chart and the folding (Zev's standing rule: every change also on the phone) */
+function phone(w, hd) {
+  const tb = $('.tabs-box', hd), m = $('.sp-body>.main', app); if (!tb || !m) return; cls(hd, 'dp', 1); cls(m, 'dkp', 1); cls(m, 'dkp-v', w.ov && w.v); tabs(w, tb, w.ov && !w.v);
+  if (!w.ov) { if (w.a === 'technicals') noReturns(m); if (w.a === 'strength') { returns(m, w.t); const an = [...m.children].find(c => $('table.tw td[data-dk]', c)); if (an && !$('.dp-l', an)) { const T = $('.tbl-wrap', an), L = document.createElement('div'), H = [...$$('thead th', T)].map(x => x.textContent.trim()); L.className = 'dp-l'; cls(T, 'dp-tb', 1);
+    L.innerHTML = $$('tbody tr', T).map(tr => { const x = [...tr.cells], v = i => x[i].textContent.trim(), k = i => /^[−-]/.test(v(i)) ? 'dn' : 'up', cmp = i => `<div>${esc(H[i])} <b class="${k(i)}">${esc(v(i))}</b><br>${/^[−-]/.test(v(i + 2)) ? 'Trailed' : 'Beat'} by <b class="${k(i + 2)}">${esc(v(i + 2).replace(/^[−+-]|%$/g, ''))} pts</b></div>`; const pb = $('.dk-pb', x[1]), i = pb && $('i', pb);
+      return `<div class="dp-r"><div class="a"><b>${esc(v(0))}</b><b class="${k(1)}">${esc(v(1))}</b></div>${i ? `<span class="dk-pb">${i.outerHTML}</span>` : ''}<div class="c">${cmp(2)}${cmp(3)}</div></div>`; }).join(''); T.after(L); } } return; }
+  const flat = []; (function walk(el) { [...el.children].forEach(k => k.dataset.ovo === 'w' ? walk(k) : flat.push(k)); })(m);
+  let last = 95; flat.forEach(k => { const key = k.classList.contains('sp-alert') ? 'sp-alert' : k.id || String(k.className || '').split(' ')[0], ht = ((k.querySelector('.card-h h3') || k.querySelector('h3') || k.querySelector('.card-h') || k).textContent || '').replace(/\s+/g, ' ').trim();
+    const r = VIEW.find(x => x[1].test(key + '|' + ht)), v = r ? r[0] : ''; cls(k, 'dk-off', v !== w.v); if (w.v) { const o = String(r ? r[2] : last); if (k.style.getPropertyValue('--dk') !== o) k.style.setProperty('--dk', o); } else if (k.style.getPropertyValue('--dk')) k.style.removeProperty('--dk'); });
+}
 let was = '';
 function tick() {
   if (/^#\/stock\/NVDA\/overview\/returns/i.test(location.hash)) { location.replace(location.hash.replace(/overview\/returns/, 'strength')); return; }
-  const w = where(), s = w && BY[w.t], hd = $('.sp-head', app); if (!s || !hd || !HAS(w.t) || !mq.matches) { if ($('.dk,.dkm', app)) restore(); return; }
+  const w = where(), s = w && BY[w.t], hd = $('.sp-head', app); if (!s || !hd || !HAS(w.t) || !mq.matches) { if ($('.dk,.dkm', app)) restore(); if (s && hd && HAS(w.t)) phone(w, hd); return; }
+  if (hd.classList.contains('dp')) { hd.classList.remove('dp'); const m = $('.dkp', app); if (m) m.classList.remove('dkp', 'dkp-v'); }
   head(w, s); body(w); const k = w.t + w.a + w.v; if (k !== was) { was = k; setTimeout(() => window.dispatchEvent(new Event('resize')), 60); }
 }
 /* Strength Rank said "21th" on every stock; the box is drawn by app.js, which is not in this repo */
