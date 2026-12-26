@@ -307,3 +307,6 @@ The report's `wishx` dataset (every wish-list stock's card data, ~30 KB per tick
 
 ## Chart pop-ups on phones (December 26th, 2026)
 Rule: on a touch, every chart's pop-up sits fully above the chart (below only when there is no room). app77 `lift()` does it for .tw-tip and `own()` for charts with their own pop-up; a new chart with its own pop-up must add its class to OWN. The Last 12 Months chart (app36 techChartSVG) is drawn at phone size on phones.
+
+## Seasonality (December 26th, 2026)
+Numbers on both bars (stock and S&P 500), stepped apart when they would touch. Phones: drawn 950 px wide with a draggable slider: app77 `slider()` adds one under ANY chart wider than the phone.
