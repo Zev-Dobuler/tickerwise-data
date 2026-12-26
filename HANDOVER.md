@@ -275,3 +275,6 @@ P/E, P/S, forward multiples, both Compressions, EPS Growth, PEG, Market Cap and 
 - **No Tickerwise Score in it for now** (Zev: we only score 168 stocks). When every stock has a score, remind him: pre-launch checklist, item 26.
 - Follow = `tw_strat` {key: {d: day}} (+ `tw_strat_at`, newest change wins), free account needed. The follower's value is worked out from the strategy's own curve.
 - Rehearsed with a made-up year (missed nights, a stock split, blank prices, a thin pull). The first real start is the run of December 31st, 2026, using the picks saved on December 30th.
+
+### Nvidia returns, one place (December 26th, 2026)
+Zev's yes: on NVDA (computer layout only) the Returns box is hidden in Technicals, and the Performance bars moved into the NVDA column of Relative Strength Vs The Market (app74 returns() and noReturns()). Phones and other stocks unchanged. app74 ords() fixes "21th" on every stock.
