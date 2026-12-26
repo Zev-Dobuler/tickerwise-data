@@ -63,7 +63,16 @@ function logout() { localStorage.removeItem(MK); refreshUI(); toast('You are log
 /* ---------- sync (one private item per member) ---------- */
 let ITEM = null, pushing = 0, lastSync = jget('tw_sync_at', null);
 const mh = async () => ({ 'Content-Type': 'application/json', Authorization: await mtoken() });
-async function pull() { const r = await fetch(API + '/wix-data/v2/items/query', { method: 'POST', headers: await mh(), body: JSON.stringify({ dataCollectionId: 'MemberSync', query: { cursorPaging: { limit: 5 } } }) }).then(x => x.json()); const it = (r.dataItems || [])[0]; ITEM = it ? it.id : null; return it ? (it.data.data || {}) : null; }
+/* Fixed December 26th, 2026: Zev logged in on his phone and My Portfolio was empty. Wix had refused the read ("requests per minute exceeded"), the old code took that
+   for "nothing saved yet" and created a NEW, nearly empty record; the next login then picked that one. Rules since then:
+   1. a failed read throws: nothing is merged, created or saved;  2. push() never runs before a good read on this page (READ);
+   3. with several records, the fullest and newest one wins, never simply the first;  4. an empty device can never replace a filled account (first merge until tw_sync_ok). */
+let READ = false; const good = x => Object.keys((x.data || {}).data || {}).length, stampOf = x => Math.max(0, ...['tw_port_at', 'tw_wl_at', 'tw_agents_at', 'tw_guards_at', 'tw_strat_at'].map(k => +((x.data || {}).data || {})[k] || 0)), upd = x => { const u = (x.data || {})._updatedDate; return +new Date((u && u.$date) || u || 0) || 0; };
+async function ask(limit) { const h = await mh(); if (!h.Authorization) throw new Error('sync: no token'); let res;
+  for (let k = 0; k < 4; k++) { res = await fetch(API + '/wix-data/v2/items/query', { method: 'POST', headers: h, body: JSON.stringify({ dataCollectionId: 'MemberSync', query: { sort: [{ fieldName: '_updatedDate', order: 'DESC' }], paging: { limit } } }) }); if (res.ok) break; if (res.status !== 429 && res.status < 500) break; await nap(3000 * (k + 1)); }
+  if (!res.ok) throw new Error('sync: read refused ' + res.status); const j = await res.json(); if (!Array.isArray(j.dataItems)) throw new Error('sync: no list'); return j.dataItems; }
+async function pull() { let L = await ask(12); if (L.length === 12 && !L.some(x => good(x) > 5)) L = await ask(100);
+  L.sort((a, b) => stampOf(b) - stampOf(a) || good(b) - good(a) || upd(b) - upd(a)); const it = L[0]; ITEM = it ? it.id : null; READ = true; return it ? (it.data.data || {}) : null; }
 function merge(k, a, b) { // a = remote, b = local
   if (a == null) return b; if (b == null) return a;
   if (k === 'tw-watchlist') return [...new Set(a.concat(b))];
@@ -82,18 +91,20 @@ function mergeK(k, remote, first) { const r = remote[k], l = jget(k, null);
   if (k === 'tw_wl_at' || k === 'tw_port_at' || k === 'tw_agents_at' || k === 'tw_guards_at' || k === 'tw_strat_at') return Math.max(+r || 0, +l || 0) || null;
   if (!AT[k]) return merge(k, r, l);
   if (r == null) return l; if (l == null) return r;
+  if (k === 'tw_port' && !(l.list || []).some(p => (p.tx || []).length) && (r.list || []).some(p => (p.tx || []).length) && !(+jget('tw_port_at', 0) > (+remote.tw_port_at || 0) && !first)) return r;
   if (first && (k === 'tw_agents' || k === 'tw_guards')) { const ids = new Set(l.map(x => x.id)); return l.concat(r.filter(x => !ids.has(x.id))); }
   if (first) { if (k === 'tw-watchlist') return [...new Set(r.concat(l))];
     const L = {}; (r.list || []).concat(l.list || []).forEach(P => { const ex = L[P.id]; if (!ex) { L[P.id] = JSON.parse(JSON.stringify(P)); return; }
       ['tx', 'div'].forEach(f => { const ids = new Set((ex[f] || []).map(x => x.id)); ex[f] = (ex[f] || []).concat((P[f] || []).filter(x => !ids.has(x.id))); }); });
     return Object.assign({}, r, { list: Object.values(L) }); }
   return (+remote[AT[k]] || 0) > (+jget(AT[k], 0) || 0) ? r : l; }
-async function push() { if (!M()) return; const data = {}; KEYS.forEach(k => { const v = jget(k, null); if (v != null) data[k] = v; });
+async function push() { if (!M() || !READ) return; const data = {}; KEYS.forEach(k => { const v = jget(k, null); if (v != null) data[k] = v; });
   const item = { nick: M().nick || '', data }, h = await mh(); if (!h.Authorization) return;
   const r = ITEM ? await fetch(API + '/wix-data/v2/items/' + ITEM, { method: 'PUT', headers: h, body: JSON.stringify({ dataCollectionId: 'MemberSync', dataItem: { id: ITEM, data: item } }) })
     : await fetch(API + '/wix-data/v2/items', { method: 'POST', headers: h, body: JSON.stringify({ dataCollectionId: 'MemberSync', dataItem: { data: item } }) });
   if (r.ok) { const j = await r.json().catch(() => ({})); if (j.dataItem) ITEM = j.dataItem.id; lastSync = new Date().toISOString(); jset('tw_sync_at', lastSync); } }
-async function sync(first) { if (!M()) return; try { const remote = await pull(); if (remote) KEYS.forEach(k => { const v = mergeK(k, remote, first); if (v != null) { SKIP = 1; jset(k, v); SKIP = 0; } }); await push(); } catch (e) { if (window.console) console.error(e); } }
+let BUSY = null; const sync = first => BUSY || (BUSY = sync1(first).finally(() => { BUSY = null; })); /* one at a time */
+async function sync1(first) { if (!M()) return false; try { const remote = await pull(); if (!jget('tw_sync_ok', 0)) first = true; if (remote) KEYS.forEach(k => { const v = mergeK(k, remote, first); if (v != null) { SKIP = 1; jset(k, v); SKIP = 0; } }); jset('tw_sync_ok', 1); await push(); return true; } catch (e) { if (window.console) console.warn(e); return false; } }
 let SKIP = 0, T = null; const _set = Storage.prototype.setItem;
 /* Watchlist limits (Zev, Dec 3, 2026): 3 stocks without an account (saved in this browser only), 100 on a free account,
    unlimited on Pro/Premium (window.TW_PLAN, once paid plans exist). A blocked add shows the sign-up / upgrade pop-up. */
@@ -128,7 +139,7 @@ function wlPop(lim) { if ($('.ta-ov.wl')) return; const g = !M(), o = document.c
   $$('[data-go]', o).forEach(b => b.onclick = () => { b.textContent = 'Opening Secure Login…'; login(b.dataset.go); });
   const pl = $('[data-plans]', o); if (pl) pl.onclick = () => { o.remove(); location.hash = '#/plans'; location.reload(); };
   const st = $('#star'); if (st) { st.classList.remove('on'); st.textContent = '☆ Add to watchlist'; } }
-Storage.prototype.setItem = function (k, v) { const wl = k === 'tw-watchlist' && !SKIP && this === window.localStorage; if (wl && wlBlock(v)) return; _set.call(this, k, v); if (wl) _set.call(this, 'tw_wl_at', String(Date.now())); if (k === 'tw_port' && !SKIP && this === window.localStorage) _set.call(this, 'tw_port_at', String(Date.now())); if (!SKIP && this === window.localStorage && KEYS.includes(k) && M()) { clearTimeout(T); T = setTimeout(() => push().catch(() => {}), 2500); } };
+Storage.prototype.setItem = function (k, v) { const wl = k === 'tw-watchlist' && !SKIP && this === window.localStorage; if (wl && wlBlock(v)) return; _set.call(this, k, v); if (wl) _set.call(this, 'tw_wl_at', String(Date.now())); if (k === 'tw_port' && !SKIP && this === window.localStorage) _set.call(this, 'tw_port_at', String(Date.now())); if (!SKIP && this === window.localStorage && KEYS.includes(k) && M() && READ) { clearTimeout(T); T = setTimeout(() => push().catch(() => {}), 2500); } };
 
 /* ---------- referrals: ?ref= or #/r/CODE ---------- */
 const myCode = () => { const m = M(); if (!m || !m.id) return ''; let h = 0; for (const c of m.id) h = (h * 33 + c.charCodeAt(0)) >>> 0; return (m.nick || 'tw').replace(/[^A-Za-z]/g, '').slice(0, 6).toUpperCase() + h.toString(36).slice(0, 4).toUpperCase(); };
@@ -164,7 +175,7 @@ const agents = () => { const on = k => { const a = jget(k, []); return Array.isA
 function menu(anchor) { const was = $('.ta-menu'); if (was) { was.__x(); return; } const m = M(), r = anchor.getBoundingClientRect(), d = document.createElement('div'); d.className = 'ta-menu'; d.style.top = (r.bottom + 6) + 'px'; d.style.right = Math.max(8, innerWidth - r.right) + 'px';
   d.innerHTML = `<div style="padding:8px 12px 10px;border-bottom:1px solid var(--line);margin-bottom:4px"><b>${esc(m.nick || 'Member')}</b><div class="muted" style="font-size:12px">${esc(m.email || '')}</div></div><a href="#/account">👤 My Account</a><a href="#/my-agents" class="ta-ag"><span>🤖 My Agents</span>${agents()}</a><a href="#/watchlist">⭐ Watchlist</a><a href="#/paper">📈 Paper Trading</a><a href="#/alerts">🔔 Alerts</a><button data-sync>🔄 Sync Now</button><button data-out>↩ Log Out</button>`;
   document.body.appendChild(d); const shut = () => { d.remove(); document.removeEventListener('click', close, true); document.removeEventListener('keydown', key, true); anchor.setAttribute('aria-expanded', 'false'); }, close = e => { if (!d.contains(e.target)) shut(); }, key = e => { if (e.key === 'Escape') { shut(); anchor.focus(); } }; d.__x = shut; anchor.setAttribute('aria-expanded', 'true'); document.addEventListener('keydown', key, true); $$('a', d).forEach(a => a.addEventListener('click', () => setTimeout(shut, 0))); setTimeout(() => document.addEventListener('click', close, true), 0);
-  $('[data-out]', d).onclick = () => { shut(); logout(); }; $('[data-sync]', d).onclick = async () => { shut(); await sync(); toast('✓ Synced'); }; }
+  $('[data-out]', d).onclick = () => { shut(); logout(); }; $('[data-sync]', d).onclick = async () => { shut(); toast(await sync() ? '✓ Synced' : 'Our server is busy. Your data is safe; please try again in a minute.'); }; }
 const av = m => `<span class="ta-av">${m.photo ? `<img src="${esc(m.photo)}" alt="">` : esc((m.nick || 'M').slice(0, 1).toUpperCase())}</span>`;
 function refreshUI() { const m = M(); $$('#tw-in').forEach(b => { if (b.closest('.tw-lock') || b.style.display === 'none') return; if (m) { if (!b.__mem) { b.__mem = 1; b.dataset.label = b.textContent; } const h = `<span class="ta-chip" title="${esc(m.nick || "My Account")}">${av(m)}</span>`; if (b.__h !== h || !b.querySelector('.ta-chip')) { b.innerHTML = b.__h = h; b.setAttribute('aria-label', 'My Account menu'); b.setAttribute('aria-haspopup', 'true'); } /* only when it changed: rewriting it re-fired the header watcher every 200 ms, and a click on the picture was lost whenever the picture was swapped mid-click (Zev, December 24th, 2026) */ } else if (b.__mem) { b.__mem = 0; b.textContent = b.dataset.label || 'Log In'; } }); }
 window.addEventListener('click', e => {
@@ -184,7 +195,7 @@ function account() {
     <div class="card"><div class="card-h"><h3>Upgraded Plan Features</h3><span class="tw-up">Upgraded Plan</span></div><p style="margin:0;line-height:1.6">Email and phone alerts, the daily briefing by email, AI research chat and broker linking require the upgraded plan.</p></div>
   </div></section>`;
   $('#ta-cp').onclick = () => { const i = $('#ta-rl'); i.select(); try { navigator.clipboard.writeText(i.value); } catch (e) { document.execCommand('copy'); } toast('✓ Link copied'); };
-  $('#ta-sy').onclick = async () => { await sync(); account(); toast('✓ Synced'); }; $('#ta-lo').onclick = logout; document.title = 'Your Account — Tickerwise';
+  $('#ta-sy').onclick = async () => { const ok = await sync(); account(); toast(ok ? '✓ Synced' : 'Our server is busy. Your data is safe; please try again in a minute.'); }; $('#ta-lo').onclick = logout; document.title = 'Your Account — Tickerwise';
 }
 
 /* ---------- score history on the stock Report Card ---------- */
@@ -219,6 +230,9 @@ function route() { refreshUI(); const p = location.hash.replace(/^#\/?/, '').spl
 new MutationObserver(() => refreshUI()).observe(document.body, { childList: true, subtree: false });
 let pend = 0; new MutationObserver(() => { if (pend) return; pend = 1; setTimeout(() => { pend = 0; refreshUI(); }, 200); }).observe($('header') || document.body, { childList: true, subtree: true });
 window.addEventListener('hashchange', () => { if (/^#\/?(code|error)=/.test(location.hash)) { callback(); return; } setTimeout(route, 50); });
-callback().then(done => { if (done) return; route(); if (M()) { sync(); setInterval(() => { if (document.visibilityState === 'visible') sync(); }, 5 * 60 * 1000); } });
+callback().then(done => { if (done) return; route(); if (M()) { const was = localStorage.getItem('tw_port') + '|' + localStorage.getItem('tw-watchlist'); let n = 0;
+    const go = async () => { const ok = await sync(); if (!ok) { if (M() && n++ < 8) setTimeout(go, 15000 + n * 5000); return; } /* Wix was busy: keep trying, nothing is overwritten meanwhile */
+      if (localStorage.getItem('tw_port') + '|' + localStorage.getItem('tw-watchlist') !== was && /^#\/(myportfolio|watchlist)/.test(location.hash)) location.reload(); }; go();
+    setInterval(() => { if (document.visibilityState === 'visible') sync(); }, 5 * 60 * 1000); } });
 window.TWA = { member: M, token: mtoken, login, logout, sync, push, hist, toast, limitPop, limits: { guest: WL_GUEST, free: WL_FREE }, paid: () => /pro|premium/i.test(window.TW_PLAN || '') };
 })();
