@@ -290,3 +290,6 @@ Zev's standing rule: every change also on the phone. app74 phone() gives NVDA ph
 
 ## Market bar on every page (December 26th, 2026)
 `site/app76.js`. Computers: nine markets with day charts; phones: S&P 500, Dow Jones, Nasdaq. Data strip.json (nightly). It hides the dark status line, the moving tickers and the My Portfolio / My Watchlist strip, and moves "168 stocks scored" under the home search box. Zev may ask to go back: set `ON = false` in app76.js. Version before it: commit 2b3fcb3. Same day, app27.js: the TICKERWISE SCORE label never covers other words (hits(), place(), fit()).
+
+## Account sync: portfolio looked empty after a login (December 26th, 2026)
+Wix refused reads ("WDE0014 requests per minute exceeded"). The old app14 pull() treated that as "nothing saved" and push() created a new, nearly empty MemberSync record; the phone then loaded that one. No trades were lost (Schwab portfolio, 33 trades, in the older records). app14 now: refused read = stop and retry, no writing before a good read, best record wins, an empty device never replaces a filled account. Test: /tmp/synctest.js style stub (six cases). Zev has dozens of duplicate MemberSync records from this; delete only with his yes, keep the newest full one.
