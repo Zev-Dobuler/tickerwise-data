@@ -253,6 +253,9 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
 - The report shows the same numbers through its dataset `rets` (x.js reads it over analytics, wish and wishx). The nightly run must upload `data/rets.json` after run.sh.
 - `qqq.json` = daily closes of the Nasdaq 100 fund (QQQ).
 
+## Valuation inputs: P/E and everything like it (December 26th, 2026)
+P/E, P/S, forward multiples, both Compressions, EPS Growth, PEG, Market Cap and Rev Forward 1Y CAGR had been using earnings, estimates and share counts read once, on November 18th, 2026. Now `kit/yv.js` (nx.js step 0i) reads them from Yahoo for every stock on every run and `kit/yv.py` puts them on the site (`pre`, `post` in run.sh) and into the report (dataset `yv`, read by x.js). A P/E whose quarter is older than the latest report is left blank. "yv ERROR" in the run.sh output means: pull again.
+
 ## Strategy Lab (#/strategies, app73; Zev, December 25th, 2026)
 - In the Trading menu, second after Paper Trading (Zev, December 25th, 2026; it was in Research for an hour). Not in the Research menu (both would light up), but it is a tab under Find Ideas on every Research page (app61).
 - 23 rule-based strategies, $100,000 of paper money each, all bought at the December 31st, 2026 close. The page calls this a **January 1st, 2027** start (Zev; the market is closed that day). In strat.json the first day stays December 31st. They pick from every US-listed stock worth $10 billion or more (about 890 companies), not from our 168.
