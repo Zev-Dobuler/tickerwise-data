@@ -35,6 +35,7 @@
 .tw-skip{position:absolute;left:-9999px;top:8px;z-index:3000;background:#0B1B3F;color:#fff;padding:10px 14px;border-radius:10px;font:700 14px Inter,sans-serif;text-decoration:none}.tw-skip:focus{left:12px}
 #tw-nav2 a:focus-visible,#tw-nav2 button:focus-visible,#tw-wl:focus-visible,#tw-pf:focus-visible,#navq:focus-visible,#navlinks a:focus-visible,#navlinks .nl-h:focus-visible,.tw-crumb a:focus-visible{outline:3px solid #7C3AED;outline-offset:2px;border-radius:10px}
 @media(max-width:980px){#navlinks a[data-g].sh{min-height:52px;padding:10px 16px!important}#navlinks a[data-g] .pi{width:34px!important;height:34px!important;font-size:16px!important}#navlinks .nl-h{min-height:50px;padding:14px 16px!important}#navlinks>a:not([data-g]){min-height:48px;display:flex!important;align-items:center}}`;
+  css.textContent += '@media(max-width:720px){#navac{left:-50px!important;right:-54px!important;width:auto!important;max-width:none!important}}';
   document.head.appendChild(css);
 
   /* Recently Viewed: remember stock pages as they are opened */
@@ -51,6 +52,9 @@
     q.setAttribute('aria-label', 'Search stocks and themes'); q.setAttribute('aria-controls', 'navac'); q.setAttribute('aria-autocomplete', 'list');
     q.addEventListener('focus', () => setTimeout(empty, 30)); q.addEventListener('input', () => setTimeout(() => { empty(); enrich(); }, 30));
     ac.addEventListener('mousedown', e => { if (e.target.closest('[data-twclr]')) { e.preventDefault(); try { localStorage.removeItem('tw-recent'); } catch (x) {} ac.classList.remove('show'); ac.innerHTML = ''; } });
+    /* a tapped result opens its page, so the list closes (Zev, Dec 26, 2026: it stayed open over the page). Links made here have no handler in app.js pick() */
+    const shut = () => { ac.classList.remove('show'); q.value = ''; q.blur(); };
+    ac.addEventListener('click', e => { if (e.target.closest('a')) setTimeout(shut, 0); }); window.addEventListener('hashchange', shut);
     new MutationObserver(() => { if (!ob) ob = setTimeout(() => { ob = 0; enrich(); }, 30); }).observe(ac, { childList: true }); return true; };
   if (!hook()) { const iv = setInterval(() => { if (hook()) clearInterval(iv); }, 500); setTimeout(() => clearInterval(iv), 20000); }
 
