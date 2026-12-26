@@ -264,6 +264,7 @@ Zev is giving many changes for the Nvidia page. Make them on Nvidia only, behind
 1. Financials: the bottom card, Revenue By Segment (bar, table and two lines), is gone; Where The Revenue Comes From stays.
 2. Earnings is one page without a second row of tabs. Quarter By Quarter is gone: Quarterly Results repeats Financials, Full Statements; Post-Earnings Reactions (and Latest Earnings Call, for stocks that have one) moved to the bottom of Earnings (app74 `earn()`). The old address goes to Earnings.
 3. Earnings Preview sits under Post-Earnings Reactions and opens in place (app74 `preview()`, parts from app19 `pvParts()`), with beat-or-miss calls inside it from 3 weeks before the report. The #/preview pages stay for the Earnings Previews list.
+4. Short Interest: Squeeze Check sits between Short Interest and Short Interest Across Our Coverage. On every tab The Full Report banner is at the bottom, right above Ask AI.
 
 ## Computer stock page, new order: trial on NVDA only (December 26th, 2026)
 `site/app74.js`, 761px and wider. HAS() at the top decides which stocks get it (now only NVDA; return true = every stock). Nothing is deleted: 16 section buttons became 10 tabs with a second row, and Overview cards that moved are shown at `#/stock/NVDA/overview/<valuation|peers|headlines|view>`. VIEW in the file says which card shows where; an unlisted card falls to the bottom of the Overview. Phones keep app72.
