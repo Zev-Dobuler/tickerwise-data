@@ -3,7 +3,7 @@
    Views: Income Statement / Balance Sheet / Cash Flow · Annual / Quarterly · $ / % (of revenue, or of total assets on the balance sheet) / Growth (vs the year before, or the same quarter a year before). */
 (function () {
 if (window.TWP57) return; window.TWP57 = 1;
-const FIN_T = ['AMD']; /* tickers with a statements file; widen after Zev approves */
+const FIN_T = ['AMD', 'NVDA']; /* tickers with a statements file, built by kit/fin.js. Every other stock follows once Zev approves Nvidia (December 26th, 2026) */
 const BASE = 'https://raw.githubusercontent.com/Zev-Dobuler/tickerwise-data/main/fin/';
 const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
 const DATA = {}, ST = { s: 'is', p: 'A', v: '$' };
@@ -12,7 +12,8 @@ const nz = v => v != null && isFinite(v);
 const MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const ord = d => d + (d % 10 === 1 && d !== 11 ? 'st' : d % 10 === 2 && d !== 12 ? 'nd' : d % 10 === 3 && d !== 13 ? 'rd' : 'th');
 const dlong = s => { if (s.startsWith('TTM')) s = s.slice(4); const [y, m, d] = s.split('-').map(Number); return `${MON[m - 1]} ${ord(d)}, ${y}`; };
-const plab = (s, P) => { if (s.startsWith('TTM')) return 'Last 12 Mo.'; const [y, m] = s.split('-').map(Number); return P === 'A' ? 'FY ' + y : `Q${Math.ceil(m / 3)} ${y}`; };
+const plab = (s, P) => { if (s.startsWith('TTM')) return 'Last 12 Mo.'; const [y, m] = s.split('-').map(Number); return P === 'A' ? 'FY ' + y : (() => { const x = new Date(Date.UTC(y, m - 1, +s.split('-')[2]) - 45 * 864e5); return `Q${Math.ceil((x.getUTCMonth() + 1) / 3)} ${x.getUTCFullYear()}`; })(); }; /* calendar quarter that holds most of the period: Nvidia's quarter to October 25th is Q3, like the rest of the page */
+const fyM = () => MON[+DATA.cur.A.end[DATA.cur.A.end.length - 1].split('-')[1] - 1], odd = () => fyM() !== 'December';
 const money = (v, dp) => { if (!nz(v)) return '—'; const a = Math.abs(v), s = v < 0 ? '−' : ''; if (a >= 1e9) return s + '$' + (a / 1e9).toLocaleString('en-US', { minimumFractionDigits: dp == null ? 2 : dp, maximumFractionDigits: dp == null ? 2 : dp }) + 'B'; if (a >= 1e6) return s + '$' + Math.round(a / 1e6).toLocaleString('en-US') + 'M'; return s + '$' + Math.round(a).toLocaleString('en-US'); };
 const cnt = v => !nz(v) ? '—' : (v / 1e9).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + 'B';
 const pct = (v, dp = 1) => !nz(v) ? '—' : (v < 0 ? '−' : '') + Math.abs(v).toLocaleString('en-US', { minimumFractionDigits: dp, maximumFractionDigits: dp }) + '%';
@@ -23,14 +24,14 @@ const gro = (a, b) => nz(a) && nz(b) && b !== 0 ? (a - b) / Math.abs(b) * 100 : 
 const ROWS = {
   is: [['rev', 'Revenue', 'k'], ['cogs', 'Cost Of Revenue', 's'], ['gp', 'Gross Profit', 'k'], ['rd', 'Research & Development', 's'], ['sga', 'Selling, General & Admin', 's'], ['amort', 'Amortization Of Acquired Intangibles', 's'], ['op', 'Operating Income', 'k'], ['pre', 'Income Before Taxes', 's'], ['tax', 'Income Tax', 's'], ['ni', 'Net Income', 'k'], ['eps', 'Diluted EPS', 's', 'e'], ['sh', 'Diluted Shares', 's', 'n']],
   bs: [['cash', 'Cash & Equivalents', 's'], ['sti', 'Short-Term Investments', 's'], ['ar', 'Accounts Receivable', 's'], ['inv', 'Inventory', 's'], ['ca', 'Total Current Assets', 'k'], ['ppe', 'Property & Equipment', 's'], ['gw', 'Goodwill', 's'], ['ia', 'Intangible Assets', 's'], ['ta', 'Total Assets', 'k'], ['ap', 'Accounts Payable', 's'], ['cl', 'Total Current Liabilities', 'k'], ['std', 'Short-Term Debt', 's'], ['ltd', 'Long-Term Debt', 's'], ['tl', 'Total Liabilities', 'k'], ['eq', "Shareholders' Equity", 'k']],
-  cf: [['ocf', 'Cash From Operations', 'k'], ['sbc', 'Stock-Based Pay (Added Back)', 's'], ['capex', 'Capital Spending', 's'], ['fcf', 'Free Cash Flow', 'k'], ['icf', 'Cash From Investing', 's'], ['fin', 'Cash From Financing', 's'], ['buy', 'Share Buybacks', 's']]
+  cf: [['ocf', 'Cash From Operations', 'k'], ['sbc', 'Stock-Based Pay (Added Back)', 's'], ['capex', 'Capital Spending', 's'], ['fcf', 'Free Cash Flow', 'k'], ['icf', 'Cash From Investing', 's'], ['fin', 'Cash From Financing', 's'], ['buy', 'Share Buybacks', 's'], ['div', 'Dividends Paid', 's']]
 };
 const SNAME = { is: 'Income Statement', bs: 'Balance Sheet', cf: 'Cash Flow' };
 
 const INST = ['cash', 'sti', 'ar', 'inv', 'ca', 'ppe', 'gw', 'ia', 'ta', 'ap', 'cl', 'ltd', 'std', 'tl', 'eq', 'sh'];
 function derive(r) {
   r.fcf = r.ocf.map((v, i) => nz(v) && nz(r.capex[i]) ? v - r.capex[i] : null);
-  r.capexN = r.capex.map(v => nz(v) ? -v : null); r.buyN = (r.buy || []).map(v => nz(v) ? -v : null);
+  r.capexN = r.capex.map(v => nz(v) ? -v : null); r.buyN = (r.buy || []).map(v => nz(v) ? -v : null); if (r.div) r.divN = r.div.map(v => nz(v) ? -v : null);
   r.cashinv = r.cash.map((v, i) => nz(v) ? v + (r.sti[i] || 0) : null);
   r.debt = r.ltd.map((v, i) => nz(v) || nz(r.std[i]) ? (v || 0) + (r.std[i] || 0) : null);
   r.gm = r.gp.map((v, i) => nz(v) && r.rev[i] ? v / r.rev[i] * 100 : null);
@@ -52,7 +53,7 @@ function series(d, P) {
 const pvk = (r, k, i) => r.hasT && i === r.n - 1 ? ((r.tp[k] || [])[0] ?? null) : ((r[k] || [])[i - lag(ST.p)] ?? null);
 const lag = P => P === 'A' ? 1 : 4;
 const disp = (k, f, i, r) => { /* displayed value for row k at period i under the current view */
-  const raw = k === 'capex' ? r.capexN : k === 'buy' ? r.buyN : r[k]; const v = raw ? raw[i] : null;
+  const raw = k === 'capex' ? r.capexN : k === 'buy' ? r.buyN : k === 'div' ? r.divN : r[k]; const v = raw ? raw[i] : null;
   if (ST.v === 'g') { const pos = r[k] || raw, g = pos ? gro(pos[i], pvk(r, k, i)) : null; return { t: sgp(g), c: cl(['capex', 'cogs', 'rd', 'sga', 'amort', 'tax', 'sh', 'ap', 'cl', 'std', 'ltd', 'tl'].includes(k) ? -g : g) }; }
   if (ST.v === '%' && f !== 'e' && f !== 'n') { const base = ST.s === 'bs' ? r.ta[i] : r.rev[i]; return { t: nz(v) && base ? pct(v / base * 100) : '—', c: '' }; }
   return { t: f === 'e' ? (nz(v) ? (v < 0 ? '−$' : '$') + Math.abs(v).toFixed(2) : '—') : f === 'n' ? cnt(v) : money(v), c: nz(v) && v < 0 ? 'fs-neg' : '' };
@@ -108,9 +109,9 @@ function chartBS(r, P) {
   return `<div class="fs-two">${box('What It Owns', `${per} · total assets ${money(ta, 1)}`, A)}${box('What It Owes, And What Belongs To Shareholders', per, Lb)}</div>`;
 }
 function chartCF(r, P) {
-  const i = r.n - 1, ocf = r.ocf[i], cx = r.capex[i] || 0, fcf = r.fcf[i], buy = r.buy[i] || 0, kept = nz(fcf) ? fcf - buy : null; if (!nz(ocf)) return '';
+  const i = r.n - 1, ocf = r.ocf[i], cx = r.capex[i] || 0, fcf = r.fcf[i], buy = r.buy[i] || 0, div = r.div ? r.div[i] || 0 : 0, kept = nz(fcf) ? fcf - buy - div : null; if (!nz(ocf)) return '';
   const W = 900, H = 220, T = 26, B = 36, mx = Math.max(ocf, fcf || 0, 1), y = v => T + (mx - v) / mx * (H - T - B);
-  const step = [['Cash From Operations', 0, ocf, '#2F6BFF'], ['Capital Spending', fcf, ocf, '#DC2626', -cx], ['Free Cash Flow', 0, fcf, '#059669'], ['Share Buybacks', kept, fcf, '#F28C28', -buy], ['Left Over', Math.min(0, kept), Math.max(0, kept), '#94A3B8', kept]];
+  const step = [['Cash From Operations', 0, ocf, '#2F6BFF'], ['Capital Spending', fcf, ocf, '#DC2626', -cx], ['Free Cash Flow', 0, fcf, '#059669'], ['Share Buybacks', kept + div, fcf, '#F28C28', -buy], ...(r.div ? [['Dividends', kept, kept + div, '#A855F7', -div]] : []), ['Left Over', Math.min(0, kept), Math.max(0, kept), '#94A3B8', kept]];
   const cw = W / step.length; let g = '';
   step.forEach((s, k) => { const x = cw * k + cw * 0.18, w = cw * 0.64, y1 = y(Math.max(s[1], s[2])), y2 = y(Math.min(s[1], s[2])); const val = s[4] != null ? s[4] : s[2] - s[1];
     g += `<rect x="${x}" y="${y1.toFixed(1)}" width="${w}" height="${Math.max(2, y2 - y1).toFixed(1)}" rx="4" fill="${s[3]}"/><text x="${x + w / 2}" y="${(y1 - 7).toFixed(1)}" text-anchor="middle" font-size="12.5" font-weight="800" fill="${s[3] === '#94A3B8' ? '#475569' : s[3]}">${val < 0 ? '−' : ''}${money(Math.abs(val), 2)}</text><text x="${x + w / 2}" y="${H - 12}" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">${s[0]}</text>`; });
@@ -123,7 +124,7 @@ function table(r, P) {
   const E = r.E, d = DATA.cur, e4 = (d[P].r.e4 || []);
   const rows = ROWS[ST.s].filter(([k]) => { const a = k === 'fcf' ? r.fcf : r[k]; return a && a.some(nz); });
   const head = `<tr><th>${SNAME[ST.s]} · ${ST.v === '%' ? (ST.s === 'bs' ? '% Of Total Assets' : '% Of Revenue') : ST.v === 'g' ? (P === 'A' ? 'Growth Vs Year Before' : 'Growth Vs Same Quarter A Year Before') : 'USD'}</th><th class="fs-tr">Trend</th>${E.map((e, ci) => `<th title="${e.startsWith('TTM') ? '12 months to ' + dlong(e) + ' (latest four quarters)' : (P === 'A' ? 'Fiscal year' : 'Quarter') + ' ended ' + dlong(e)}">${plab(e, P)}${fl(ci)}</th>`).join('')}</tr>`;
-  const body = rows.map(([k, lab, kind, f]) => { const arr = k === 'capex' ? r.capexN : k === 'buy' ? r.buyN : r[k]; const col = kind === 'k' ? '#0B1B3F' : '#94A3B8';
+  const body = rows.map(([k, lab, kind, f]) => { const arr = k === 'capex' ? r.capexN : k === 'buy' ? r.buyN : k === 'div' ? r.divN : r[k]; const col = kind === 'k' ? '#0B1B3F' : '#94A3B8';
     return `<tr class="fs-${kind}"><td>${esc(lab)}</td><td class="fs-tr">${kind === 'k' || k === 'eps' ? spark(arr, k === 'ni' ? '#059669' : k === 'op' ? '#0E7490' : k === 'rev' ? '#2F6BFF' : col) : ''}</td>${E.map((e, i) => { const x = disp(k, f, i, r); const yy = ST.v === '$' && kind === 'k' && k !== 'eq' && ST.s !== 'bs' ? gro(r[k] ? r[k][i] : arr[i], pvk(r, k, i)) : null; return `<td class="${x.c}">${x.t}${k === 'eps' && P === 'Q' && e4.includes(i) && ST.v === '$' ? '<sup>*</sup>' : ''}${nz(yy) ? `<span class="fs-yy ${cl(yy)}">${sgp(yy, 0)}</span>` : ''}</td>`; }).join('')}</tr>`; }).join('');
   const d0 = DATA.cur, P0 = P, li = (d0[P0].acc || []).length - 1, lacc = li >= 0 ? d0[P0].acc[li] : null, lform = P0 === 'A' ? '10-K' : ((d0.Q.form || [])[li] || '10-Q');
   const tools = `<div class="fs-tools"><span class="fs-tl">${lacc ? `<a href="${furl(d0, lacc)}" target="_blank" rel="noopener">📄 View Latest Filing (${lform}, ${plab(d0[P0].end[li], P0)}) ↗</a><small>Every column links to its own filing on sec.gov, free.</small>` : ''}</span><button type="button" class="fs-dl" data-paid="Download financial statements" data-paid-sub="Download the full income statement, balance sheet and cash flow as Excel or a Tickerwise PDF, with every year and quarter.">⬇ Download Excel / PDF <span>🔒 Pro</span></button></div>`;
@@ -132,11 +133,11 @@ function table(r, P) {
 function render(box) {
   const d = DATA.cur, P = ST.p, r = series(d, P), last = r.E[r.n - 1];
   const seg = (k, opts) => `<div class="fs-seg">${opts.map(o => `<button type="button" data-fs="${k}:${o[0]}" class="${ST[k] === o[0] ? 'on' : ''}">${o[1]}</button>`).join('')}</div>`;
-  const vis = ST.s === 'is' ? `<div class="fs-card"><h4>Revenue, Profit And Margins</h4><div class="fs-sub">${P === 'A' ? 'Fiscal years' : 'Quarters'} · bars in dollars, line is gross margin</div>${chartIS(r, P)}</div>` : ST.s === 'bs' ? chartBS(r, P) : `<div class="fs-card"><h4>Where The Cash Went · ${plab(last, P)}</h4><div class="fs-sub">From the cash the business made to what was left after investment and buybacks</div>${chartCF(r, P)}</div>`;
+  const vis = ST.s === 'is' ? `<div class="fs-card"><h4>Revenue, Profit And Margins</h4><div class="fs-sub">${P === 'A' ? 'Fiscal years' + (odd() ? ' ending in ' + fyM() : '') : 'Calendar quarters'} · bars in dollars, line is gross margin</div>${chartIS(r, P)}</div>` : ST.s === 'bs' ? chartBS(r, P) : `<div class="fs-card"><h4>Where The Cash Went · ${plab(last, P)}</h4><div class="fs-sub">From the cash the business made to what was left after investment${r.div ? ', buybacks and dividends' : ' and buybacks'}</div>${chartCF(r, P)}</div>`;
   box.innerHTML = `<div class="card-h"><h3>Full Financial Statements</h3><span>${d.name} · from SEC filings</span></div>
     <div class="fs-bar">${seg('s', [['is', '<span class="fs-lg">Income Statement</span><span class="fs-sm">Income</span>'], ['bs', '<span class="fs-lg">Balance Sheet</span><span class="fs-sm">Balance</span>'], ['cf', 'Cash Flow']])}<div class="fs-bar2">${seg('p', [['A', 'Annual'], ['Q', 'Quarterly']])}${seg('v', [['$', '$'], ['%', ST.s === 'bs' ? '% Of Assets' : '% Of Revenue'], ['g', 'Growth']])}</div></div>
     <div class="fs-chips">${chips(r, P)}</div>${vis}${table(r, P)}
-    <p class="fs-src">Source: SEC EDGAR, ${d.name}'s 10-K (annual) and 10-Q (quarterly) filings, as reported (GAAP). ${r.hasT ? `Last 12 Mo. = the latest four quarters, to ${dlong(last)} (balance sheet: as of that date); the next annual report covers the fiscal year ending in December. ` : `Latest: ${P === 'A' ? 'fiscal year' : 'quarter'} ended ${dlong(last)}. `} ${ST.s === 'cf' ? 'Free cash flow = cash from operations minus capital spending. ' : ''}${ST.s === 'bs' ? 'Total liabilities = total assets minus shareholders’ equity. ' : ''}${P === 'Q' && ST.s === 'is' ? 'Fourth-quarter figures = full year minus the first three quarters; * fourth-quarter EPS is net income ÷ full-year diluted shares. ' : ''}${ST.s === 'cf' && P === 'Q' ? 'Quarterly cash flows are worked out from the year-to-date totals in each filing. ' : ''}Read ${dlong(d.read)}.</p>`;
+    <p class="fs-src">Source: SEC EDGAR, ${d.name}'s 10-K (annual) and 10-Q (quarterly) filings, as reported (GAAP). ${r.hasT ? `Last 12 Mo. = the latest four quarters, to ${dlong(last)} (balance sheet: as of that date); the next annual report covers the fiscal year ending in ${fyM()}. ` : `Latest: ${P === 'A' ? 'fiscal year' : 'quarter'} ended ${dlong(last)}. `} ${ST.s === 'cf' ? 'Free cash flow = cash from operations minus capital spending. ' : ''}${ST.s === 'bs' ? 'Total liabilities = total assets minus shareholders’ equity. ' : ''}${P === 'Q' && ST.s === 'is' ? 'Fourth-quarter figures = full year minus the first three quarters; * fourth-quarter EPS is net income ÷ full-year diluted shares. ' : ''}${ST.s === 'cf' && P === 'Q' ? 'Quarterly cash flows are worked out from the year-to-date totals in each filing. ' : ''}${(d.splits || []).length ? `Shares and EPS are restated for the stock splits of ${d.splits.map(x => dlong(x[0]) + ' (' + x[1] + ' for 1)').join(' and ')}. ` : ''}${P === 'Q' && odd() ? `Quarters are named by the calendar; ${d.name}'s own fiscal year ends in ${fyM()}. ` : ''}Read ${dlong(d.read)}.</p>`;
   $$('[data-fs]', box).forEach(b => b.onclick = () => { const [k, v] = b.dataset.fs.split(':'); ST[k] = v; render(box); });
   const tw = $('.fs-tw', box); if (tw) tw.scrollLeft = tw.scrollWidth;
 }
