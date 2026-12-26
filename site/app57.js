@@ -114,7 +114,7 @@ function chartIS(r, P) {
     line(gr, ga, gb, 34, 78, '#7C3AED', 1, v => sgp(v, 0)); line(r.gm, ma, mb, 122, 172, '#C2410C', 1, v => pct(v, 0)); line(r.nm, ma, mb, 122, 172, '#DB2777', 0, v => pct(v, 0));
   }
   g += lab + hits;
-  return `<div class="fs-leg"><span><i style="background:#2F6BFF"></i>Revenue</span><span><i style="background:#0E7490"></i>Operating Income</span><span><i style="background:#059669"></i>Net Income</span>${N3 ? `<span><i class="ln" style="background:#7C3AED"></i>Revenue Growth ${P === 'A' ? 'Vs The Year Before' : 'Vs A Year Before'}</span><span><i class="ln" style="background:#C2410C"></i>Gross Margin %</span><span><i class="ln" style="background:#DB2777"></i>Net Profit Margin %</span>` : '<span><i class="ln" style="background:#F28C28"></i>Gross Margin % (right axis)</span>'}</div><div class="fs-sc"><svg viewBox="0 0 ${W} ${H}" class="fs-svg" font-family="Inter,sans-serif">${g}</svg></div>`;
+  return `<div class="fs-leg"><span><i style="background:#2F6BFF"></i>Revenue</span><span><i style="background:#0E7490"></i>Operating Income</span><span><i style="background:#059669"></i>Net Income</span>${N3 ? `<span><i class="ln" style="background:#7C3AED"></i>Revenue Growth %</span><span><i class="ln" style="background:#C2410C"></i>Gross Margin %</span><span><i class="ln" style="background:#DB2777"></i>Net Profit Margin %</span>` : '<span><i class="ln" style="background:#F28C28"></i>Gross Margin % (right axis)</span>'}</div><div class="fs-sc"><svg viewBox="0 0 ${W} ${H}" class="fs-svg" font-family="Inter,sans-serif">${g}</svg></div>`;
 }
 function chartBS(r, P) {
   const i = r.n - 1, ta = r.ta[i]; if (!ta) return '';
