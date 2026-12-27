@@ -414,3 +414,6 @@ My Portfolio > Holdings and My Watchlist > Stocks: Compact, Table and All Column
 
 ## Broken words in the data (kit/clean.py, December 27th, 2026)
 TipRanks sent "void 0" as the rating of TQQQ and NASA and the site showed it. `kit/clean.py` runs every night in run.sh and removes void 0, undefined, NaN and similar, so a dash shows. Funds show a dash, never 0, under Analysts.
+
+## Column explanations open above the table (app30.js column help, December 27th, 2026)
+One box for every `th` on the site, always above the header row, over its own column, never over numbers. A `title` on a `th` is moved into the same box automatically.
