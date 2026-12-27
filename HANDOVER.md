@@ -399,5 +399,5 @@ Chrome filled Zev's email into the stock search for a second on every refresh. C
 ## Number boxes centered everywhere (app81.js, December 27th, 2026)
 Zev wants the title and the number centered in every number box on the site; the small line under it is centered too. `SEL` in app81 lists the row classes. A new kind of number box must be added there. Left out on purpose: stock cards, heat map tiles, lists, tables, boxes with charts or several rows.
 
-## Blue brand strip above the menu: TRIAL (December 27th, 2026)
-Zev's idea: the home page's blue as a thin strip (6px, phones 5px) on top of the header on every page except home. For now only Nvidia, Markets pages and My Watchlist (`BRAND` in app76.js) until he decides.
+## Blue brand strip above the menu (December 27th, 2026)
+Zev's idea, approved for every page except home: the home page's blue as a thin strip (6px, phones 5px) painted inside the top of the header. `BRAND` and `body.tw-brand` in app76.js. Home stays without it because it is already blue.

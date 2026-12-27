@@ -43,9 +43,9 @@ fetch((window.TW_BASE || 'https://raw.githubusercontent.com/Zev-Dobuler/tickerwi
 
 /* home page: "168 stocks scored" moves from the top to a small line under the search box, and is no longer said three times */
 function look(h) { bar.classList.toggle('hm', !!h); }
-/* Brand strip: a thin blue line above the menu links, in the home page's colors (Zev's idea, December 27th, 2026). TRIAL on three pages for him to look at; never on the home page (already blue there).
-   It is painted inside the header, so no height, menu or sticky position changes. All pages: make BRAND return true for everything except home. Off: make it return false. */
-const BRAND = h => /^#\/(stock\/NVDA|markets|watchlist)(\/|\?|$)/i.test(h);
+/* Brand strip: a thin blue line above the menu links, in the home page's colors (Zev's idea, December 27th, 2026). Never on the home page (already blue there).
+   It is painted inside the header, so no height, menu or sticky position changes. Off: make BRAND return false. */
+const BRAND = h => !/^#?\/?(home)?\/?(\?.*)?$/i.test(h); /* every page except home (approved December 27th, 2026) */
 const brand = () => document.body.classList.toggle('tw-brand', BRAND(location.hash || '#/')); brand(); window.addEventListener('hashchange', brand);
 function hero() { const h = $('.hero', app); look(h); if (!h || h.dataset.mk) return; const e = $('.eyebrow', h), s = $('.chips', h) || $('.big-search', h), l = $('p.lead', h); if (!e || !s) return; h.dataset.mk = 1; const d = document.createElement('div'); d.className = 'mkb-ln'; d.innerHTML = '<i></i><span>' + esc(e.textContent.trim()) + '</span>'; s.after(d);
   const fix = () => { if (!l) return; const w = document.createTreeWalker(l, NodeFilter.SHOW_TEXT); let n; while ((n = w.nextNode())) if (/\d+\s+leading/.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace(/\d[\d,]*\s+leading/, 'leading'); }; fix(); [400, 1500, 3000, 6000].forEach(ms => setTimeout(fix, ms)); const x = [...h.querySelectorAll('.hero-stats>div')].find(y => /Stocks covered/i.test(y.textContent)); if (x) x.classList.add('mk-no'); }
