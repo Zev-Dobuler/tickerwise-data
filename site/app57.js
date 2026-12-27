@@ -134,6 +134,7 @@ function chartCF(r, P) {
   return `<div class="fs-sc"><svg viewBox="0 0 ${W} ${H}" class="fs-svg" font-family="Inter,sans-serif">${g}</svg></div>`;
 }
 const CIKN = c => String(+c);
+const seg = (k, opts) => `<div class="fs-seg">${opts.map(o => `<button type="button" data-fs="${k}:${o[0]}" class="${ST[k] === o[0] ? 'on' : ''}">${o[1]}</button>`).join('')}</div>`;
 const furl = (d, acc) => `https://www.sec.gov/Archives/edgar/data/${CIKN(d.cik)}/${acc.replace(/-/g, '')}/${acc}-index.htm`;
 function table(r, P) {
   const fl = ci => { const d = DATA.cur, acc = (d[P].acc || [])[ci]; if (!acc || ST.v !== '$') return ''; const form = P === 'A' ? '10-K' : ((d.Q.form || [])[ci] || '10-Q'); return `<a class="fs-fl" href="${furl(d, acc)}" target="_blank" rel="noopener" title="Open the ${form} on sec.gov">${form} ↗</a>`; };
@@ -143,7 +144,6 @@ function table(r, P) {
   const body = rows.map(([k, lab, kind, f]) => { const arr = k === 'capex' ? r.capexN : k === 'buy' ? r.buyN : k === 'div' ? r.divN : r[k]; const col = kind === 'k' ? '#0B1B3F' : '#94A3B8';
     return `<tr class="fs-${kind}"><td>${esc(lab)}</td><td class="fs-tr">${kind === 'k' || k === 'eps' ? spark(arr, k === 'ni' ? '#059669' : k === 'op' ? '#0E7490' : k === 'rev' ? '#2F6BFF' : col) : ''}</td>${E.map((e, i) => { const x = disp(k, f, i, r); const yy = ST.v === '$' && kind === 'k' && k !== 'eq' && ST.s !== 'bs' ? gro(r[k] ? r[k][i] : arr[i], pvk(r, k, i)) : null; return `<td class="${x.c}">${x.t}${k === 'eps' && P === 'Q' && e4.includes(i) && ST.v === '$' ? '<sup>*</sup>' : ''}${nz(yy) ? `<span class="fs-yy ${cl(yy)}">${sgp(yy, 0)}</span>` : ''}</td>`; }).join('')}</tr>`; }).join('');
   const d0 = DATA.cur, P0 = P, li = (d0[P0].acc || []).length - 1, lacc = li >= 0 ? d0[P0].acc[li] : null, lform = P0 === 'A' ? '10-K' : ((d0.Q.form || [])[li] || '10-Q');
-  const seg = (k, opts) => `<div class="fs-seg">${opts.map(o => `<button type="button" data-fs="${k}:${o[0]}" class="${ST[k] === o[0] ? 'on' : ''}">${o[1]}</button>`).join('')}</div>`;
   const tools = `<div class="fs-tools"><span class="fs-tl">${lacc ? `<a href="${furl(d0, lacc)}" target="_blank" rel="noopener">📄 View Latest Filing (${lform}, ${plab(d0[P0].end[li], P0)}) ↗</a><small>Every column links to its own filing on sec.gov, free.</small>` : ''}</span><span class="fs-vw">${seg('v', [['$', '$'], ['%', ST.s === 'bs' ? '% Of Assets' : '% Of Revenue'], ['g', 'Growth']])}</span><button type="button" class="fs-dl" data-paid="Download financial statements" data-paid-sub="Download the full income statement, balance sheet and cash flow as Excel or a Tickerwise PDF, with every year and quarter.">⬇ Download Excel / PDF <span>🔒 Pro</span></button></div>`;
   return tools + `<div class="fs-tw"><table class="fs-t"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
 }
