@@ -20,7 +20,8 @@ const css = document.createElement('style'); css.textContent = `#r2-stat,#tape,#
 body.tz-embed #mkb,body.dl-bc #mkb{display:none!important}@media print{#mkb{display:none!important}}
 /* Stronger links, quieter strip, computers only (Zev, December 27th, 2026, option 3 of 4): the white strip's numbers were bolder than the menu links. Delete this block to undo. */
 @media(min-width:981px){#tw-nav2>a,#tw-nav2 .dd>button{color:#0B1B3F!important;font-weight:700!important}header.nav{box-shadow:0 3px 12px rgba(11,27,63,.10)!important}#mkb .p{font-size:14px!important;font-weight:600!important;color:#334155!important}}
-@media(min-width:1240px) and (max-width:1320px){#tw-nav2>a,#tw-nav2 .dd>button{font-size:14px!important}}@media(min-width:1321px){#tw-nav2>a,#tw-nav2 .dd>button{font-size:15px!important}}`; document.head.appendChild(css);
+@media(min-width:981px) and (max-width:1060px){#tw-nav2>a,#tw-nav2 .dd>button{padding:7px 4px!important}}@media(min-width:1240px) and (max-width:1320px){#tw-nav2>a,#tw-nav2 .dd>button{font-size:14px!important;padding:7px 5px!important}}
+@media(min-width:1321px) and (max-width:1439px){#tw-nav2>a,#tw-nav2 .dd>button{font-size:14px!important;padding:8px 5px!important}header.nav .nav-search{min-width:110px!important}}@media(min-width:1440px) and (max-width:1559px){#tw-nav2>a,#tw-nav2 .dd>button{font-size:14.5px!important;padding:8px 6px!important}}@media(min-width:1560px){#tw-nav2>a,#tw-nav2 .dd>button{font-size:15px!important;padding:8px!important}}`; document.head.appendChild(css);
 
 const bar = document.createElement('section'); bar.id = 'mkb'; bar.className = 'b5'; bar.setAttribute('aria-label', 'Markets'); bar.innerHTML = '<div class="s"><div class="wrap"></div></div><div class="wrap g"></div>'; hdr.after(bar);
 const NAME = { '^DJI': 'Dow', '^TNX': '10-Yr Bond' }, ORDER = ['^GSPC', '^DJI', '^IXIC', '^RUT', 'GC=F', '^VIX', '^TNX', 'BTC-USD', 'CL=F'];
