@@ -335,21 +335,41 @@ The scheduled runs keep each item on its current source until it is marked LIVE 
 |---|---|---|---|
 | Raised Capital, share sales (424B, 8-K 2.03/3.02) | SEC | SEC | LIVE |
 | Fine Print (10-K / 10-Q) | SEC | SEC | LIVE |
-| Quarterly results: revenue, net income, operating income, free cash flow (fincharts, wishx fc A rows) | Fiscal.ai | SEC XBRL companyfacts via kit/sec.js + kit/sec.py (Q4 = year minus 3 quarters) | building (kit written Dec 26; test on 23 hard cases: 82% exact vs Fiscal.ai excluding bank revenue; open: KO duplicate quarter, LHX Q4 not rebuilt, CEG / AVAV / APLD gaps) |
-| Balance sheet, goodwill, intangibles, deal cash, write-downs (goodwill dataset) | Fiscal.ai | SEC XBRL | building |
-| Operating / FCF / net margins, employees (fs, zx) | Fiscal.ai | SEC XBRL (+ Yahoo employees) | building |
+| Quarterly results: revenue, net income, operating income, free cash flow (fincharts, wishx fc A rows) | SEC | SEC XBRL companyfacts via kit/sec.js + kit/sec.py + kit/secwx.py | LIVE (Dec 27, 2026: 335 stocks; kept on the old source: foreign filers ANT BZUN CCJ DPRO ESLT NIO SHOP XPEV MNDY NBIS; SEC companyfacts stale (latest quarter over 150 days old, SEC API lag) AEP C CEG D DLR DUK ETR EXC NEE PLD SO SRE WMB (PEG PCG too, not built yet); VMRK has no 10-Q yet) |
+| Balance sheet, goodwill, intangibles, deal cash, write-downs (goodwill dataset) | SEC | SEC XBRL | LIVE (Dec 27: 209 rows updated, 124 new; BMNR and NFLX kept as built by hand) |
+| Operating / FCF / net / gross margins, employees (fs, zx) | SEC + Yahoo | SEC XBRL last 4 quarters (+ Yahoo employees) | LIVE (a margin the filings lack, e.g. insurers' FCF, keeps its Fiscal.ai value and fs.src says so) |
 | Growth and margin card boxes from TipRanks earnings history | TipRanks | SEC actuals + estimates | proposed |
-| Shares outstanding, dilution, cash runway (fiscal dataset, capital) | Fiscal.ai / Yahoo | SEC XBRL (dei/us-gaap share counts) | building |
+| Shares outstanding, dilution, cash runway (fiscal dataset, capital) | SEC (shares) | SEC XBRL (dei cover-page shares, diluted shares) | LIVE for shares and dilution (282 stocks); cash runway still Fiscal.ai / Yahoo |
 | Insider trades (informative only) | TipRanks | SEC Form 4 (open-market P/S codes; 10b5-1 flag) | proposed |
 | Famous Investors 13F holdings | Dataroma | SEC 13F-HR | proposed |
-| Quarterly EPS estimates (fc E rows) | Fiscal.ai | Zacks via Nasdaq.com | building |
+| Quarterly EPS estimates (fc E rows) | Zacks via Nasdaq.com | Zacks via Nasdaq.com (ni = EPS x latest SEC diluted shares; revenue estimate: Fiscal.ai where present, else Yahoo current and next quarter) | LIVE (Dec 27: 380 stocks; BRK-B has none; quarters over 4x the median of the others and over $1 are dropped as data slips, e.g. BSX Jun 2027) |
 | 5-year closes, intraday (fprices) | Fiscal.ai | Yahoo | building |
 Side-by-side check, Dec 26, 2026 (171 stocks, 3,288 quarterly numbers): 89.6% identical before mapping fixes; see the Stocks project doc claude/data-source-decisions.md.
 
-### Kit (December 26th, 2026)
-- `kit/sec.js`: `pullSEC()` on a www.sec.gov tab (window.STK = tickers) -> sec_raw.json; `pullNQ()` on a www.nasdaq.com tab -> nq_raw.json (Zacks quarterly EPS consensus).
-- `kit/sec.py` -> /home/claude/tw2/data/sec.json: per ticker the last 9 quarters (label = quarter-end month, e.g. "Sep 26"), EPS estimate quarters, last-4-quarter margins, balance sheet with goodwill weight and growth, deal cash and write-downs, share counts.
-- Choices: banks and brokers use revenue after interest costs (what estimates use); net income = NetIncomeLoss (attributable to the company); revenue = contract revenue first, then Revenues.
+### Check, December 27th, 2026 (kit/sec_check.py, every stock with stored Fiscal.ai numbers)
+294 stocks, 7,057 numbers: 89.4% within 1%. 128 stocks match on every number; every other stock has a written reason below.
+| Dataset:field | Within 1% |
+|---|---|
+| fincharts rev / ni / op / fcf / gm | 91.4% / 84.3% / 97.7% / 92.5% / 98.6% |
+| wishx fc rev / ni | 86.7% / 93.6% |
+| fs op / net / fcf / gross (Fiscal.ai last-12-month statistics, period-aligned) | 76.9% / 72.4% / 71.9% / 81.2% |
+| goodwill gw / ia / ta / eq | 96.3% / 92.4% / 99.5% / 88.8% |
+Reasons (deliberate choices or verified filings):
+- Banks and brokers (JPM BAC GS MS SCHW IBKR SOFI, RKT): revenue after interest costs, what the estimates use.
+- Net income = NetIncomeLoss (attributable to the company); Fiscal.ai sometimes shows income including minority interests or continuing operations (BA, ONDS: differences we have not traced line by line).
+- FCF = operating cash flow - capital spending exactly as filed; Fiscal.ai's FCF adds/excludes items (AVAV, AMPX, AMD Jun 2025, ACHR).
+- Wish-list fc rows before the switch were TipRanks revenue / net income, which use company-adjusted or differently-dated quarters (COST 12/16-week quarters, MET total revenue, LUNR, COIN, IREN).
+- fs: Fiscal.ai's statistics are trailing-12-month as of their own read date and definitions (adjusted operating income for some); SEC uses the last 4 filed quarters.
+- Goodwill/intangibles: Fiscal.ai merges some intangibles (RKT servicing rights, ISRG, WELL, TTWO, SOFI, SMR) or uses total equity incl. minority interests (MCK, LNG, PM, MPC, SPGI, MMM, BLK, BMNR); JPM goodwill as filed $52.7B.
+- Verified against the filings: KO's Q3 2026 revenue equals Q2 ($13,380M both, 10-Q); LHX Q4 (Jan 2026) = full year minus 3 quarters (10-K tags the year with Q4 dates); APLD May 2025 / May 2026 quarters missing (no annual facts in the filings); INFQ Mar 2026 revenue $9.91M per the Aug 18, 2026 filing (Fiscal.ai $9.0M); RCAT changed its fiscal year, so the filing's recast Jul-Sep 2024 quarter differs from Fiscal.ai's old one.
+- Stale or foreign: see the table above.
+
+### Kit (December 26th-27th, 2026)
+- `kit/sec.js` on a www.sec.gov tab: `window.STK = [tickers]; pullSEC()` (raw facts stay in window.__RAW), `buildSEC()` -> window.__B, then `exportSEC(list)` in 44,000-character chunks read with get_page_text (the whole __OUT is 2.7 MB) -> `kit/secx.py sec <export> sec_raw.json`. `pullNQ()` on a www.nasdaq.com tab -> nq_raw.json (Zacks quarterly EPS consensus); Yahoo employees and next-2-quarter revenue estimates -> ye_raw.json.
+- `kit/sec.py` -> /home/claude/tw2/data/sec.json (a copy is committed as `sec.json` in this repo, read Dec 27, 2026, 381 companies): per ticker the last 13 quarters (label = quarter-end month), Zacks EPS estimate quarters, last-4-quarter margins, balance sheet, goodwill trend, deal cash, write-downs, share counts; `stale` = latest quarter over 150 days old.
+- `kit/sec_check.py DIR` compares sec.json with stored numbers; `kit/secwx.py DIR` writes sec.json into fincharts, wishx (joined), goodwill, fiscal, capital, erscore. Build batches: after writing a new stock's wishx t/ta rows, pull it with sec.js and run secwx.py `--only` for it.
+- Rules (header of kit/sec.js): direct 3-month facts, year-to-date differences as of the same filing, Q4 = year - 3 quarters; quarter-ends within 10 days merge; facts 50x off another filing of the same period are dropped (ANET); full year tagged as a quarter rebuilt only at fiscal-year end (LHX; QBTS kept); revenue never negative; the largest current revenue tag wins (MET); utilities' RegulatedAndUnregulatedOperatingRevenue (XEL); banks use revenue after interest costs; net income = NetIncomeLoss; SYY uses CIK 96021.
+- Report page (Dec 27): card notes name the source per row (m.js SRCN / FSN), the quarterly chart caption reads "Quarterly Results (SEC EDGAR Filings) And EPS Estimates (Zacks)" for SEC rows (index.html), Data & Methodology lists SEC EDGAR.
 
 ## Full Financial Statements (December 26th, 2026)
 `site/app57.js` draws them for the tickers in `FIN_T` (AMD, NVDA), from `fin/<TICKER>.json`. `kit/fin.js` builds that file for any US filer on a www.sec.gov tab: `pullFIN('NVDA', 'NVIDIA', splits, fix)`. Splits restate old shares and EPS. `fix` holds numbers a filing shows only under the company's own label (Nvidia's capital spending before fiscal 2022, read from the 10-Ks). Check after a build: quarters add up to the year, revenue - cost = gross profit, net income / shares = EPS, cash + investments + receivables + inventory fit in current assets.
