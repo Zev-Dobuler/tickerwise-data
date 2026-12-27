@@ -408,3 +408,6 @@ Zev's idea, approved for every page except home: the home page's blue as a thin 
 
 ## Customize Columns: drag and drop (December 27th, 2026)
 The up and down arrows were replaced by a six-dot handle (app31 `dragList()`), used by My Portfolio and My Watchlist, which share the one window (`colModal()`). Mouse, finger and arrow keys work; the window scrolls by itself near the edges. Any new reorder list should use the same function.
+
+## Tables locked at 12 rows (app82.js, December 27th, 2026)
+My Portfolio > Holdings and My Watchlist > Stocks: Compact, Table and All Columns show 12 stocks at a time and scroll inside, with the header and the first column frozen. On short screens the table stops at the screen height so the sideways bar stays in view. `ROWS` = 12, `ON = false` undoes it.
