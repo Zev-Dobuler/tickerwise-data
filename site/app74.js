@@ -30,7 +30,7 @@ const IC = { 'Overview': ['#4F7CFF', '#1E4FE0', 'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6
   'overview/headlines': ['#FF9A5A', '#E2530B', 'M4 5h13v14H5.5A1.5 1.5 0 0 1 4 17.5zM17 9h3.5v8.5A1.5 1.5 0 0 1 19 19M7.5 9h6M7.5 12.5h6M7.5 16h4'], news: ['#A878FF', '#6D28D9', 'M4 20l1-4.5L16 4.5 19.5 8 8.5 19zM14 6.5l3.5 3.5'], 'overview/view': ['#12C4DB', '#0284A8', 'M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z'], community: ['#FF7AB8', '#DB2777', 'M4 5h16v11h-9l-5 4v-4H4z'] };
 const icon = k => { const c = IC[k]; return c ? `<i aria-hidden="true" style="background:linear-gradient(145deg,${c[0]},${c[1]})"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="${c[2]}"/></svg></i>` : ''; };
 /* which Overview card shows where: [view ('' = Overview), pattern on "id|title", order] */
-const VIEW = [['', /^r2-wch\|/, 1], ['', /^ptl\|/, 10], ['', /^ovm-moves\|/, 30], ['', /\|(What's Happening|Why Is It Moving)/i, 31], ['', /\|Bull Case/i, 40], ['', /^r2-deb\|/, 41], ['', /\|Tickerwise Take/i, 12], ['', /\|Report Card/i, 50], ['', /^r2-etf\|/, 61],
+const VIEW = [['', /^r2-wch\|/, 1], ['', /^ptl\|/, 10], ['', /^ovm-moves\|/, 30], ['', /\|(What's Happening|Why Is It Moving)/i, 31], ['', /\|Bull Case/i, 40], ['', /^r2-deb\|/, 41], ['', /\|Tickerwise Take/i, 12], ['', /\|Report Card/i, 50], ['x', /^r2-etf\|/, 61] /* full list is in Owners > Institutions (Zev approved, December 27th, 2026) */,
   ['x', /^ovm-returns\|/, 1], ['x', /\|Returns Vs/i, 2], ['x', /\|Performance/i, 3], /* x = drawn again by returns() on the Relative Strength page */
   ['x', /\|Quarterly Results/i, 4], ['x', /^r2-rx\|/, 5], ['x', /^(in-call|ecall-)/, 6], ['x', /\|Earnings Preview/i, 7], /* Quarterly Results is gone (Full Statements shows every quarter); the other two are drawn on the Earnings page by earn() */
   ['valuation', /^fv-/, 1], ['valuation', /\|Valuation & Cash Flow/i, 2], ['valuation', /\|Scores & Fundamentals/i, 3], ['valuation', /\|Zacks Style/i, 4],
@@ -159,7 +159,11 @@ function insNote() { const v = $('.ins-v', app); if (!v || v.dataset.dk) return;
   $$('.ins-only', app).forEach(e => { e.style.display = 'none'; });
   v.insertAdjacentHTML('afterend', '<div class="ins-why"><b>We Count Only Informative Buys And Sells</b><p>These are trades an insider chose to make, so they can point to a bullish or bearish view of the stock.</p><p><strong>Left out:</strong> sales under pre-scheduled 10b5-1 plans, automatic sales to cover taxes, option exercises, stock grants and gifts. These are usually scheduled in advance or part of an insider\u2019s pay, so they are not a reliable sign of sentiment either way.</p></div>'); }
 { const c = document.createElement('style'); c.textContent = '.ins-why{margin:12px 0 16px;padding:14px 18px;border-radius:14px;background:#EFF4FF;border-left:5px solid #2F6BFF;color:#0B1B3F}.ins-why>b{display:block;font:700 17px/1.3 "Space Grotesk",Inter,sans-serif;margin-bottom:4px}.ins-why p{margin:4px 0 0;font-size:15px;line-height:1.5}'; document.head.appendChild(c); }
-const safe = () => { try { ords(); insNote(); tick(); } catch (e) { if (window.console) console.error('app74', e); } };
+/* repeats Zev approved removing (December 27th, 2026): on Revenue & Margins, the quarterly chart and Valuation Multiples (both are in the Valuation tab and Full Statements). Empty GONE to bring them back */
+const GONE = /^(Quarterly Revenue|Valuation Multiples)/i;
+{ const c = document.createElement('style'); c.textContent = '#app .dk-gone{display:none!important}'; document.head.appendChild(c); }
+function gone() { const w = where(), on = !!w && HAS(w.t) && w.a === 'financials'; if (!on && !$('.dk-gone', app)) return; $$('.card>.card-h h3', app).forEach(h => cls(h.closest('.card'), 'dk-gone', on && GONE.test(h.textContent.trim()))); }
+const safe = () => { try { ords(); insNote(); gone(); tick(); } catch (e) { if (window.console) console.error('app74', e); } };
 let q = 0; new MutationObserver(() => { if (q) return; q = 1; setTimeout(() => { q = 0; safe(); }, 60); }).observe(app, { childList: true, subtree: true });
 window.addEventListener('hashchange', () => { setTimeout(safe, 0); setTimeout(safe, 500); }); if (mq.addEventListener) mq.addEventListener('change', safe); safe();
 })();
