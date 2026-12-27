@@ -21,7 +21,7 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
 | Live site | https://headless-zbqantyityr-zev798-1406.wix-site-host.com | Wix Headless |
 | Wix site | siteId / metaSiteId `b6de04ad-cf74-4ee9-98da-b29f1349e46e` | Dashboard: https://manage.wix.com/dashboard/b6de04ad-cf74-4ee9-98da-b29f1349e46e |
 | Code + nightly data | GitHub `Zev-Dobuler/tickerwise-data` (public) | This repo |
-| Wix-hosted base files | Uploaded to Wix (last index.html upload Dec 25, 2026: phone logo screen): `index.html`, `styles.css`, `app.js`, `app2.js`, `app3.js`, `app4.js`, `tw-load.js`, `robots.txt`, `sitemap.xml` | Not in this repo (see Section 9) |
+| Wix-hosted base files | Uploaded to Wix (last index.html upload Dec 27, 2026: no login boxes; copy in archive/index-html/index-live.html): `index.html`, `styles.css`, `app.js`, `app2.js`, `app3.js`, `app4.js`, `tw-load.js`, `robots.txt`, `sitemap.xml` | Not in this repo (see Section 9) |
 | Source data | The Schwab report dashboard (a Claude artifact) | Its nightly run feeds Tickerwise |
 | Project docs (claude.ai project "Stocks") | `claude/tickerwise-retired-sections.md`, `claude/tickerwise-wishlist.md`, `claude/tickerwise-handover.md` (this file) | Retired sections and the feature wish list |
 
@@ -392,3 +392,6 @@ Watchlist Edit: changes save at once; the page reloads once on leaving Edit, bec
 
 ## Stronger top links (December 27th, 2026)
 Zev felt the menu links stopped popping once the strip turned white. He picked option 3 of 4: links navy, bold, 15px from 1560px wide, 14 to 14.5px at 1240 to 1559, unchanged size below (bigger pushes the Upgrade button off the row), soft shadow under the header, strip numbers 14px gray. Computers only (981px and wider). Rejected for now: a blue line only; option 3 plus a blue line and a light blue strip (#2F6BFF 2px line, strip #F3F6FC). Before: `archive/market-bar/app76-whitestrip-before-stronger-links.js`.
+
+## Saved login in the search box (December 27th, 2026)
+Chrome filled Zev's email into the stock search for a second on every refresh. Cause: the old preview sign-up form in Wix's `index.html` still had an email and a password box, so the browser took `#navq` for the user name. app58 only cleaned up after loading. Now both boxes are gone from `index.html` (the form shell stays: app.js needs `#mform`, `#fname`, `#msubmit`, `#demonote`). Never put a password box back in `index.html`. The full live file is kept in `archive/index-html/index-live.html` (without the `wix-site-script` line, which Wix adds itself; strip it before any upload); update that copy with every upload.
