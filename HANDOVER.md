@@ -405,3 +405,6 @@ Zev wants the title and the number centered in every number box on the site; the
 
 ## Blue brand strip above the menu (December 27th, 2026)
 Zev's idea, approved for every page except home: the home page's blue as a thin strip (6px, phones 5px) painted inside the top of the header. `BRAND` and `body.tw-brand` in app76.js. Home stays without it because it is already blue.
+
+## Customize Columns: drag and drop (December 27th, 2026)
+The up and down arrows were replaced by a six-dot handle (app31 `dragList()`), used by My Portfolio and My Watchlist, which share the one window (`colModal()`). Mouse, finger and arrow keys work; the window scrolls by itself near the edges. Any new reorder list should use the same function.
