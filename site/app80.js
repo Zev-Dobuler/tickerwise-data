@@ -61,7 +61,14 @@ const edit = W => card('wq-ed', 'Add A Stock', '', `<div class="wq-add"><input i
 function hits(q) { const b = $('#wq-hit'); if (!b) return; q = q.trim().toUpperCase().replace(/^\$/, ''); const W = rd(); if (!q) { b.innerHTML = ''; return; }
   const L = S.filter(s => s.t.toUpperCase().startsWith(q) || (s.n || '').toUpperCase().includes(q)).sort((a, c) => (c.t === q) - (a.t === q) || c.t.startsWith(q) - a.t.startsWith(q) || a.t.length - c.t.length).slice(0, 6);
   b.innerHTML = L.length ? L.map(s => `<div class="wq-row"><span><b>${esc(s.t)}</b>${esc(s.n || '')}</span>${W.includes(s.t) ? '<em style="font:600 10px Inter,sans-serif;color:#64748B">On your list</em>' : `<button type="button" class="a" data-wqa="${esc(s.t)}">+ Add</button>`}</div>`).join('') : '<p class="wq-msg">We don\'t cover that one yet.</p>'; }
-function save(N, m, un) { const before = localStorage.getItem('tw-watchlist'); localStorage.setItem('tw-watchlist', JSON.stringify(N)); if (localStorage.getItem('tw-watchlist') === before) return; msg = m; undo = un; const y = window.scrollY; window.dispatchEvent(new HashChangeEvent('hashchange')); let n = 0; const go = setInterval(() => { if ($('#wq-rm') && app.classList.contains('mqp')) { clearInterval(go); setTimeout(() => window.scrollTo(0, y), 60); } else if (n++ > 60) clearInterval(go); }, 80); }
+/* app.js keeps its own copy of the list from page load, so a star tapped after an edit would save the old list again. Edits are therefore saved at once and shown in place,
+   and the page reloads once when he leaves Edit (another button, another page). The reload is safe for accounts: app14 keeps the newest list and saves it. */
+let dirty = false;
+function save(N, m, un) { const before = localStorage.getItem('tw-watchlist'), v = JSON.stringify(N); if (v === before) return; localStorage.setItem('tw-watchlist', v); if (localStorage.getItem('tw-watchlist') !== v) return; msg = m; undo = un; dirty = true;
+  const W = list(), t = document.createElement('div'), sv = ($('#wq-sv') || {}).innerHTML || ''; t.innerHTML = edit(W); const n = t.children[1], o = $('#wq-rm'); if (o) o.replaceWith(n); const x = $('#wq-sv'); if (x) x.innerHTML = sv.replace(/\d+ stocks?/, W.length + ' stock' + (W.length === 1 ? '' : 's')); const q = $('#wq-in'); if (q) hits(q.value); }
+document.addEventListener('click', e => { if (!dirty) return; const b = e.target.closest && e.target.closest('#app [data-mt]'); if (!b || b.dataset.mt === 'tool') return; e.preventDefault(); e.stopPropagation(); try { sessionStorage.setItem('tw_wq_tab', b.dataset.mt); } catch (x) {} dirty = false; location.reload(); }, true);
+window.addEventListener('hashchange', () => { if (dirty) { dirty = false; location.reload(); } });
+let start = ''; try { start = sessionStorage.getItem('tw_wq_tab') || ''; sessionStorage.removeItem('tw_wq_tab'); } catch (e) {}
 app.addEventListener('input', e => { if (e.target.id === 'wq-in') hits(e.target.value); });
 app.addEventListener('change', e => { if (e.target.id === 'wq-sort') { sort = [e.target.value, ['t', 'er'].includes(e.target.value) ? 1 : -1]; drawList(); } });
 app.addEventListener('click', e => { const g = k => { const b = e.target.closest(`[data-${k}]`); return b && b.getAttribute('data-' + k); }; let v;
@@ -71,7 +78,7 @@ app.addEventListener('click', e => { const g = k => { const b = e.target.closest
   else if (v = g('wqx')) { const W = rd(); save(W.filter(t => t !== v), `${esc(v)} was removed. <button type="button" data-wqu="1">Undo</button>`, W); }
   else if (g('wqu') && undo) save(undo, 'Your list is back to how it was.', null); });
 /* ---- prepare the page once per list; false = not ready or empty ---- */
-function prep() { const W = list(), w = $('#app>.sec>.wrap'); if (!W.length || !w) return false; if ($('#wq-st', w)) return true;
+function prep() { const W = list(), w = $('#app>.sec>.wrap'); if (!w) return false; if ($('#wq-st', w)) return true; if (!W.length) return false;
   const ws = $('#dl-ws'), vb = $('.ft-vb[data-vk="tw_wl_view"]', w); if (!ws || !$('[data-twx]', ws) || !vb) return false;
   const k = W.join(); if (AN.k !== k && window.TWMPW) AN = { k, h: window.TWMPW(W) };
   let V = ''; try { V = localStorage.getItem('tw_wl_view') || ''; } catch (e) {} if (!['list', 'cards', 'compact', 'table', 'full'].includes(V)) V = 'list';
@@ -82,9 +89,9 @@ function prep() { const W = list(), w = $('#app>.sec>.wrap'); if (!W.length || !
   w.prepend(ws); ws.classList.add('mq-kp'); w.insertAdjacentHTML('beforeend', moved(W) + bench(W) + AN.h[0] + offHigh(W) + AN.h[1] + earn(W) + edit(W)); drawList();
   const hp = $('#app .page-h p'), sv = $('#wq-sv'); if (hp && sv) sv.innerHTML = hp.innerHTML; const a = $('#ai-box', w); if (a) w.append(a); return true; }
 /* what app79 needs to know about this page */
-window.TWWLP = { prep, kp: w => $('#dl-ws', w),
+window.TWWLP = { prep, first: () => { const t = start || 'sum'; start = ''; return t; }, kp: w => $('#dl-ws', w),
   hero: (w, more) => { const W = list(), d = avg(W.map(dayPx)), up = avg(W.map(anUp)), rk = avg(W.map(t => riskOf({ s: BY[t] }))), sc = avg(W.map(t => BY[t].ws)), n = W.filter(t => dayPx(t) > 0).length;
-    return `<div class="a"><span>My Watchlist · ${W.length} stock${W.length === 1 ? '' : 's'}</span><button type="button" data-mt="tool">Edit List</button></div><div class="v ${cl(d)}">${pct(d, 2)}</div><div class="d">average today · ${n} of ${W.length} up</div>
+    return `<div class="a"><span>My Watchlist · ${W.length} stock${W.length === 1 ? '' : 's'}</span><button type="button" data-mt="tool">Edit List</button></div><div class="v ${cl(d)}">${W.length ? pct(d, 2) : 'Empty'}</div><div class="d">average today · ${n} of ${W.length} up</div>
     <div class="g"><div><span>Average Score</span><b>${sc == null ? '—' : sc.toFixed(1) + '/10'}</b><small>of your stocks</small></div><div><span>Analyst Upside</span><b class="${cl(up)}">${pct(up)}</b><small>to targets</small></div><div><span>Risk</span><b>${rk == null ? '—' : rk.toFixed(1) + '/10'}</b><small>${riskLab(rk)}</small></div></div>
     <div class="b"><button type="button" data-mq="more">${more ? 'Fewer Numbers ▴' : 'More Numbers ▾'}</button><button type="button" data-mq="add">+ Add A Stock</button></div>`; },
   MAP: [[/^What Moved/, 'sum', 1], [/^Your Watchlist vs/i, 'sum', 2], [/^Watchlist Scorecard/, 'sum', 3], [/^Your Stocks$/, 'hold', 1], [/^Distance From High/, 'hold', 2, 1],
