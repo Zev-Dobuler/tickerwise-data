@@ -395,3 +395,9 @@ Zev felt the menu links stopped popping once the strip turned white. He picked o
 
 ## Saved login in the search box (December 27th, 2026)
 Chrome filled Zev's email into the stock search for a second on every refresh. Cause: the old preview sign-up form in Wix's `index.html` still had an email and a password box, so the browser took `#navq` for the user name. app58 only cleaned up after loading. Now both boxes are gone from `index.html` (the form shell stays: app.js needs `#mform`, `#fname`, `#msubmit`, `#demonote`). Never put a password box back in `index.html`. The full live file is kept in `archive/index-html/index-live.html` (without the `wix-site-script` line, which Wix adds itself; strip it before any upload); update that copy with every upload.
+
+## Number boxes centered everywhere (app81.js, December 27th, 2026)
+Zev wants the title and the number centered in every number box on the site; the small line under it is centered too. `SEL` in app81 lists the row classes. A new kind of number box must be added there. Left out on purpose: stock cards, heat map tiles, lists, tables, boxes with charts or several rows.
+
+## Blue brand strip above the menu: TRIAL (December 27th, 2026)
+Zev's idea: the home page's blue as a thin strip (6px, phones 5px) on top of the header on every page except home. For now only Nvidia, Markets pages and My Watchlist (`BRAND` in app76.js) until he decides.
