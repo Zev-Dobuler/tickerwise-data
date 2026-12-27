@@ -1,8 +1,8 @@
-/* Tickerwise app82: holdings and watchlist tables show 12 stocks at a time (Zev, December 27th, 2026: "lock both tables at 12 rows", header and first column frozen).
+/* Tickerwise app82: holdings and watchlist tables show 10 stocks at a time (Zev, December 27th, 2026: first 12, then "change to 10", header and first column frozen).
    Works on every table view of My Portfolio (#mp-hold) and My Watchlist (#wq-st): Compact, Table, All Columns. The height is measured from the real rows, so it stays right if a row gets taller.
-   On a screen too short for 12 rows the table stops at the screen, so its sideways scroll bar is always in view. ROWS changes the number; ON = false brings the full-length tables back. */
+   On a screen too short for 10 rows the table stops at the screen, so its sideways scroll bar is always in view. ROWS changes the number; ON = false brings the full-length tables back. */
 (function () {
-const ON = true, ROWS = 12; if (!ON || window.TWLK) return; window.TWLK = 1;
+const ON = true, ROWS = 10; if (!ON || window.TWLK) return; window.TWLK = 1;
 const app = document.getElementById('app'); if (!app) return; const SEL = ['mp-cp', 'mp-tw', 'ft-w', 'tbl-wrap'].flatMap(c => ['#mp-hold .' + c, '#wq-st .' + c]).join(',');
 const T = SEL.split(',').map(s => s + '.tw-lk').join(','), all = x => T.split(',').map(s => s + ' ' + x).join(',');
 const css = document.createElement('style'); css.textContent = `
