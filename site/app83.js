@@ -3,7 +3,7 @@
    Dark cards get a light red. Left alone: numbers already red, colored tiles (heat maps, where red text would vanish on a red tile), chart drawings, form fields. ON = false turns it off. */
 (function () {
 const ON = true; if (!ON || window.TWNEG) return; window.TWNEG = 1;
-const css = document.createElement('style'); css.textContent = '.tw-neg{color:#C81E1E!important}.tw-neg.d{color:#FCA5A5!important}.tw-neg *:not(svg):not(svg *):not(.tw-neg){color:inherit!important}'; document.head.appendChild(css);
+const css = document.createElement('style'); css.textContent = 'html body .tw-neg.tw-neg.tw-neg{color:#C81E1E!important}html body .tw-neg.tw-neg.tw-neg.d{color:#FCA5A5!important}.tw-neg *:not(svg):not(svg *):not(.tw-neg){color:inherit!important}'; document.head.appendChild(css);
 const U = '(?:\\s?(?:%|x|K|M|B|T|bn|pts?|points?|bps|pp)(?![A-Za-z]))?', N = '\\$?(?:\\d[\\d,]*(?:\\.\\d+)?|\\.\\d+)' + U;
 const ALONE = new RegExp('^[\\u2212\\u2013-]\\s?' + N + '$'), PAREN = new RegExp('^\\(' + N + '\\)$'), IN = new RegExp('(^|[\\s(\\[:/·|,~≈])(\\u2212\\s?' + N + '|-(?=\\$|[\\d,.]+\\s?%)' + N + ')', 'g'), HAS = /[\u2212\u2013-]\s?\$?\.?\d|^\s*\(\$?\d/;
 const SKIP = 'svg,script,style,noscript,input,textarea,select,option,button,code,pre,[contenteditable],.tw-neg,.twpc,header.nav';
