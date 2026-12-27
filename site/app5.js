@@ -40,6 +40,9 @@
    price ÷ expected EPS 13-24 months out (same blend as Forward P/E, one year later). Zacks consensus via Nasdaq.com, kit/fpe2.py. */
 (function () { const TW = window.TW || {}, F = TW.F || {}, P = {}; Object.keys(F).forEach(t => { const a = F[t]['Forward P/E 2Y']; if (a) P[t] = [a[0]].concat(a.slice(3)); });
   (TW.stocks || []).forEach(s => { s.val = s.val || {}; const x = P[s.t]; s.val.fpe2 = x && x[0] != null ? x[0] : null; });
+  /* P/E next to every Forward P/E (Zev, December 27th, 2026: "no table on the website that has a forward PE that does not have a PE also"). s.val.pe = P/E over the last 4 quarters; none = losses (n/m) or a fund (a dash) */
+  (TW.stocks || []).forEach(s => { const a = (F[s.t] || {})['P/E'], v = a ? +a[0] : NaN; s.val.pe = isFinite(v) && v > 0 ? v : null; });
+  window.twPE = { v: s => (s && s.val && s.val.pe) || null, txt: (s, d = 1, x = '') => { const v = s && s.val && s.val.pe; return v ? v.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d }) + x : s && ((s.val || {}).fpe != null || (s.mg || {}).net != null) ? 'n/m' : '—'; } };
   const yr = s => s ? 'FY' + String(s).slice(-4) : '';
   window.twFP2 = {
     v: t => { const x = P[t]; return x && x[0] != null ? x[0] : null; },

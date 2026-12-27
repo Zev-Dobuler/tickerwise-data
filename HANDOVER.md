@@ -420,3 +420,6 @@ One box for every `th` on the site, always above the header row, over its own co
 
 ## Negative numbers are always red (app83.js, December 27th, 2026)
 Every negative number in every table, card and sentence turns red by itself (light red on dark cards). Colored tiles and chart drawings are left alone. `ON = false` turns it off.
+
+## P/E beside every Forward P/E (December 27th, 2026)
+Rule from Zev: no table with a Forward P/E may miss P/E. `window.twPE` (app5) gives the value and text (n/m = losses, dash = fund). In: All Columns, the base table (watchlist Table, theme pages; app38), Compare breakdown (app25), Peer Table (app19), Interest Rate Sensitivity (app63), Valuation And Growth boxes (app32). A new column joins a saved column order next to its neighbor (`slot()` in app31).

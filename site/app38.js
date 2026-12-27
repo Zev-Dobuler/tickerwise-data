@@ -27,14 +27,19 @@ function tiles() {
     d.innerHTML = `<span>Forward P/E 2Y</span><b>${esc(FP.txt(t))}</b><small>price ÷ earnings 13 to 24 months out</small>`; el.after(d); });
 }
 /* base screener table (theme pages and any other page that uses it): new column right of "Fwd P/E", sortable */
-const BT = { dir: 1 };
+const BT = { dir: 1, pe: 1 }, BY5 = t => ((window.TWX || {}).BY || {})[t];
+function sortPE(tb) { const b = $('tbody', tb), k = r => twPE.v(BY5(r.dataset.t)); $$('tr[data-t]', b).sort((x, y) => { const p = k(x), q = k(y); return p == null ? (q == null ? 0 : 1) : q == null ? -1 : (p - q) * BT.pe; }).forEach(r => b.appendChild(r)); $$('thead th .ar', tb).forEach(a => { a.textContent = ''; }); $('th[data-k="pe0"] .ar', tb).textContent = BT.pe > 0 ? '▲' : '▼'; }
 function baseTable() {
   $$('table.tw').forEach(tb => {
     const hr = $('thead tr', tb); if (!hr) return; const ths = $$('th', hr), i = ths.findIndex(th => th.dataset.k === 'fpe'); if (i < 0) return;
+    /* P/E left of Fwd P/E, sortable (Zev, December 27th, 2026) */
+    let th0 = $('th[data-k="pe0"]', hr); const had = !!th0;
+    if (!th0) { th0 = document.createElement('th'); th0.dataset.k = 'pe0'; th0.className = ths[i].className; th0.innerHTML = 'P/E <span class="ar"></span>'; ths[i].before(th0); th0.onclick = e => { e.stopPropagation(); BT.pe = th0.dataset.on ? -BT.pe : 1; th0.dataset.on = '1'; sortPE(tb); }; }
+    const at = had ? i - 1 : i; $$('tbody tr[data-t]', tb).forEach(tr => { if ($('td.pe0', tr)) return; const td = tr.children[at]; if (!td) return; const c = document.createElement('td'); c.className = td.className + ' pe0'; c.textContent = twPE.txt(BY5(tr.dataset.t)); td.before(c); });
     let th2 = $('th[data-k="fpe2"]', hr);
     if (!th2) { th2 = document.createElement('th'); th2.dataset.k = 'fpe2'; th2.className = ths[i].className; th2.title = 'Price ÷ expected earnings 13 to 24 months out'; th2.innerHTML = 'Fwd P/E 2Y <span class="ar"></span>'; ths[i].after(th2);
       th2.onclick = e => { e.stopPropagation(); BT.dir = th2.dataset.on ? -BT.dir : 1; th2.dataset.on = '1'; sortRows(tb); }; }
-    $$('tbody tr[data-t]', tb).forEach(tr => { if ($('td.fp2', tr)) return; const td = tr.children[i]; if (!td) return; const t = tr.dataset.t, c = document.createElement('td');
+    $$('tbody tr[data-t]', tb).forEach(tr => { if ($('td.fp2', tr)) return; const td = tr.children[at + 1]; if (!td) return; const t = tr.dataset.t, c = document.createElement('td');
       c.className = td.className + ' fp2'; c.title = FP.tip(t); const v = v2(t); c.textContent = v == null ? '—' : v > 0 ? v.toFixed(1) : 'n/m'; td.after(c); });
   });
 }

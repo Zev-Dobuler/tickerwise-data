@@ -377,6 +377,7 @@ const FCOLS = [
   ['Growth & Margins', 'om', 'Operating Margin', r => (r.s.mg || {}).op, r => p0((r.s.mg || {}).op), 1],
   ['Growth & Margins', 'nm', 'Net Margin', r => (r.s.mg || {}).net, r => p0((r.s.mg || {}).net), 1],
   ['Growth & Margins', 'fm', 'FCF Margin', r => (r.s.mg || {}).fcf, r => p0((r.s.mg || {}).fcf), 1],
+  ['Valuation', 'pe', 'P/E', r => twPE.v(r.s), r => twPE.txt(r.s), 1],
   ['Valuation', 'fpe', 'Forward P/E', r => (r.s.val || {}).fpe > 0 ? r.s.val.fpe : null, r => (r.s.val || {}).fpe > 0 ? r.s.val.fpe.toFixed(1) : 'n/m', 1],
   ['Valuation', 'fpe2', 'Forward P/E 2Y', r => (r.s.val || {}).fpe2 > 0 ? r.s.val.fpe2 : null, r => (r.s.val || {}).fpe2 > 0 ? r.s.val.fpe2.toFixed(1) : nz((r.s.val || {}).fpe2) ? 'n/m' : '—', 1],
   ['Valuation', 'ps', 'P/S', r => (r.s.val || {}).ps, r => nz((r.s.val || {}).ps) ? r.s.val.ps.toFixed(1) : '—', 1],
@@ -395,12 +396,14 @@ const FCOLS = [
   ['About', 'th', 'Theme', r => r.s.th, r => esc(r.s.th || '—')],
   ['About', 'sec', 'Sector', r => r.s.sec, r => esc(r.s.sec || '—')]];
 const FT = {};
+/* a column added after a member saved an order goes next to its neighbor, not to the far right */
+const slot = (out, all, k) => { const i = all.indexOf(k); for (let j = i + 1; j < all.length; j++) { const at = out.indexOf(all[j]); if (at >= 0) { out.splice(at, 0, k); return; } } out.push(k); };
 /* Custom columns (Zev, Dec 3, 2026): members choose which columns show and in what order; saved as tw_cols and synced to their account. Default = every column. */
 const colPref = () => { try { return JSON.parse(localStorage.getItem('tw_cols') || 'null') || null; } catch (e) { return null; } };
 function colsFor(pos) { const all = FCOLS.filter(c => pos || c[0] !== 'Position'), P = colPref(); if (!P || !window.TWA || !TWA.member || !TWA.member()) return all;
   const by = {}; all.forEach(c => { by[c[1]] = c; }); const seen = {}, out = [];
-  (P.o || []).forEach(k => { if (by[k] && !seen[k]) { seen[k] = 1; out.push(by[k]); } }); all.forEach(c => { if (!seen[c[1]]) out.push(c); });
-  const hid = new Set(P.h || []); return out.filter(c => !hid.has(c[1])); }
+  (P.o || []).forEach(k => { if (by[k] && !seen[k]) { seen[k] = 1; out.push(k); } }); const ids = all.map(c => c[1]); ids.forEach(k => { if (!seen[k]) slot(out, ids, k); });
+  const hid = new Set(P.h || []); return out.filter(k => !hid.has(k)).map(k => by[k]); }
 /* drag and drop with the six dots (Zev, December 27th, 2026; it had up and down arrows). The dragged line stays in the page and its neighbours move around it, so a finger never loses it. Near the top or bottom edge the window scrolls by itself. */
 function dragList(box, ol, done) { const keys = () => [...ol.children].map(l => l.dataset.k), calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
   const slide = (el, d) => { if (!calm && el.animate) el.animate([{ transform: `translateY(${d}px)` }, { transform: 'none' }], { duration: 140, easing: 'ease-out' }); };
@@ -418,7 +421,7 @@ function colModal() { const m = window.TWA && TWA.member && TWA.member();
   const md = o.firstChild, close = () => o.remove(); o.addEventListener('click', e => { if (e.target === o && !(Date.now() - (+md.dataset.dg || 0) < 400)) close(); }); /* letting go of a dragged line outside the window must not close it */
   if (!m) { md.innerHTML = `<h3>Customize Your Columns</h3><p>Create a free account to pick which columns you see and put them in your own order. Your layout is saved to your account on every device.</p><div class="ft-mb"><button type="button" class="ft-pri" data-login="up">Create Free Account</button><button type="button" data-login="in">Log In</button><button type="button" class="ft-x">Not now</button></div>`; md.querySelector('.ft-x').onclick = close; md.querySelectorAll('[data-login]').forEach(b => b.addEventListener('click', () => setTimeout(close, 50))); return; }
   const P = colPref() || {}, all = FCOLS.slice(), by = {}; all.forEach(c => { by[c[1]] = c; });
-  let order = []; const seen = {}; (P.o || []).forEach(k => { if (by[k] && !seen[k]) { seen[k] = 1; order.push(k); } }); all.forEach(c => { if (!seen[c[1]]) order.push(c[1]); });
+  let order = []; const seen = {}; (P.o || []).forEach(k => { if (by[k] && !seen[k]) { seen[k] = 1; order.push(k); } }); { const ids = all.map(c => c[1]); ids.forEach(k => { if (!seen[k]) slot(order, ids, k); }); }
   let hid = new Set(P.h || []);
   const draw = () => { const y0 = md.scrollTop; md.innerHTML = `<h3>Customize Your Columns</h3><p>Tick the columns you want. To move one, press the dots and drag it. Position columns only show on My Portfolio. ${order.length - hid.size} of ${order.length} showing.</p>
     <div class="ft-mq"><button type="button" data-a="all">Show all</button><button type="button" data-a="none">Hide all</button><button type="button" data-a="reset">Reset to default</button></div>
@@ -438,7 +441,7 @@ function ftable(id) { const T = FT[id]; if (!T) return ''; const pos = T.rows.so
   const ar = k => sk === k ? (sd > 0 ? ' ▲' : ' ▼') : '';
   return `<div class="ft-tb"><button type="button" class="ft-cust">⚙ Customize Columns</button><span>${C.length} columns · scroll sideways for more</span></div><div class="ft-w"><table class="ft" data-ft="${id}"><thead><tr class="ft-g"><th></th>${groups.map(g => `<th colspan="${g[1]}">${g[0]}</th>`).join('')}</tr><tr><th data-k="t">Stock${ar('t')}</th>${C.map(c => `<th data-k="${c[1]}">${c[2]}${ar(c[1])}</th>`).join('')}</tr></thead><tbody>${L.map(r => `<tr><td>${r.s.t ? `<a href="#/stock/${esc(r.t)}"><b>${esc(r.t)}</b></a>` : `<b>${esc(r.t)}</b>`}<small>${esc(r.s.n || '')}</small></td>${C.map(c => `<td>${c[4](r)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="mp-note">Tap any column heading to sort. Prices are the last close. Zacks Rank: 1 = Strong Buy, 5 = Strong Sell. Risk: 1 = low, 10 = high, across 12 risks. Yellow = earnings within 14 days.</p>`; }
 document.addEventListener('click', e => { const th = e.target.closest && e.target.closest('.ft th[data-k]'); if (!th) return; const tb = th.closest('.ft'), id = tb.dataset.ft, T = FT[id]; if (!T) return; const k = th.dataset.k;
-  T.sort = T.sort[0] === k ? [k, -T.sort[1]] : [k, ['t', 'zk', 'fpe', 'fpe2', 'ps', 'peg', 'rsi', 'er', 'zir', 'rk', 'trk'].includes(k) ? 1 : -1]; const w = tb.closest('.ft-host'); if (!w) return; const sc = w.querySelector('.ft-w'), sl = sc ? sc.scrollLeft : 0, y = window.scrollY; w.innerHTML = ftable(id); const sc2 = w.querySelector('.ft-w'); if (sc2) sc2.scrollLeft = sl; window.scrollTo(window.scrollX, y); }); /* sorting keeps the sideways and page scroll position (Zev, Dec 3, 2026) */
+  T.sort = T.sort[0] === k ? [k, -T.sort[1]] : [k, ['t', 'zk', 'pe', 'fpe', 'fpe2', 'ps', 'peg', 'rsi', 'er', 'zir', 'rk', 'trk'].includes(k) ? 1 : -1]; const w = tb.closest('.ft-host'); if (!w) return; const sc = w.querySelector('.ft-w'), sl = sc ? sc.scrollLeft : 0, y = window.scrollY; w.innerHTML = ftable(id); const sc2 = w.querySelector('.ft-w'); if (sc2) sc2.scrollLeft = sl; window.scrollTo(window.scrollX, y); }); /* sorting keeps the sideways and page scroll position (Zev, Dec 3, 2026) */
 const VIEWS = [['cards', 'Cards'], ['table', 'Table'], ['full', 'All Columns']];
 const VIEWS_MP = [['list', 'List'], ['cards', 'Cards'], ['compact', 'Compact'], ['table', 'Table'], ['full', 'All Columns']]; /* List and Compact added for phones (Zev, Dec 8, 2026) */
 const viewBar = (key, cur, V = key === 'tw_mp_view' ? VIEWS_MP : VIEWS) => `<div class="ft-vb" data-vk="${key}" role="group" aria-label="Choose view"><span>View</span>${V.map(v => `<button type="button" data-v="${v[0]}" class="${cur === v[0] ? 'on' : ''}">${v[1]}</button>`).join('')}</div>`;
