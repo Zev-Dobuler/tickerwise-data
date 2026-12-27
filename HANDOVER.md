@@ -417,3 +417,6 @@ TipRanks sent "void 0" as the rating of TQQQ and NASA and the site showed it. `k
 
 ## Column explanations open above the table (app30.js column help, December 27th, 2026)
 One box for every `th` on the site, always above the header row, over its own column, never over numbers. A `title` on a `th` is moved into the same box automatically.
+
+## Negative numbers are always red (app83.js, December 27th, 2026)
+Every negative number in every table, card and sentence turns red by itself (light red on dark cards). Colored tiles and chart drawings are left alone. `ON = false` turns it off.
