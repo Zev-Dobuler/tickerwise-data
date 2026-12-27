@@ -110,7 +110,7 @@ const E = {
   mvup: ['How many of the last 8 reports were followed by a rise.', 'Reaction days that closed up ÷ reports.']
 };
 const css = document.createElement('style'); css.textContent = `
-.tw-htip{position:fixed;z-index:9999;max-width:min(320px,calc(100vw - 16px));background:#0B1B3F;color:#fff;border-radius:10px;padding:9px 12px;font:500 12.5px/1.5 Inter,sans-serif;box-shadow:0 8px 22px rgba(11,27,63,.28);pointer-events:none;display:none;text-transform:none;letter-spacing:0;text-align:left;white-space:normal}
+.tw-htip{position:fixed;z-index:9999;width:max-content;max-width:min(320px,calc(100vw - 16px));background:#0B1B3F;color:#fff;border-radius:10px;padding:9px 12px;font:500 12.5px/1.5 Inter,sans-serif;box-shadow:0 8px 22px rgba(11,27,63,.28);pointer-events:none;display:none;text-transform:none;letter-spacing:0;text-align:left;white-space:normal}
 .tw-htip b{display:block;font:800 13px Inter,sans-serif;margin-bottom:3px;color:#FCD34D}.tw-htip i{display:block;font-style:normal;color:#CBD5E1;margin-top:4px}
 #s2 thead th[data-k],#es-t thead th[data-k]{cursor:pointer}
 @media(max-width:760px){#app select{max-width:100%}}
