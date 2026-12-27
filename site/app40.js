@@ -128,7 +128,7 @@ function show(th, x, y) {
   /* always above the header and above the whole table, never on the numbers (Zev, December 27th, 2026): same rule as .ch-tip in app30 */
   tip.style.left = '0px'; tip.style.maxWidth = '';
   const r = th.getBoundingClientRect(), hd = th.closest('thead') || th.parentElement, top = Math.min(r.top, hd.getBoundingClientRect().top), vw = document.documentElement.clientWidth;
-  if (top - tip.offsetHeight - 8 < 4) tip.style.maxWidth = 'min(680px,calc(100vw - 16px))';
+  if (top - tip.offsetHeight - 8 < 4) tip.style.maxWidth = 'min(1100px,calc(100vw - 16px))';
   const w = tip.offsetWidth, h = tip.offsetHeight;
   tip.style.left = Math.max(8, Math.min(vw - w - 10, r.left + r.width / 2 - w / 2)) + 'px'; tip.style.top = Math.max(4, Math.min(top - h - 8, r.bottom - h)) + 'px';
 }
