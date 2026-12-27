@@ -408,7 +408,7 @@ function savedBar() {
     if (a) { e.preventDefault(); const c = rdS()[+a.dataset.i]; if (!c) return; ['q', 'sec', 'min', 'sort', 'dir', 'trend'].forEach(k => { if (k in c) SCR[k] = c[k]; });
       if (location.hash === c.h || (!c.h && /^#\/screener\/?$/.test(location.hash))) window.dispatchEvent(new HashChangeEvent('hashchange')); else location.hash = c.h || '#/screener'; } };
 }
-function watchPro() { const w = $('#app > section.sec .wrap'); if (!w || $('#wl-pro')) return; w.insertAdjacentHTML('afterbegin', pro('Watchlist Alerts', 'Watchlist Alerts', 'Email alerts for every stock on your watchlist: score changes, analyst upgrades and downgrades, earnings dates, and price moves past the levels you set.', 'Turn On Alerts', 'wl-pro')); }
+function watchPro() { const w = $('#app > section.sec .wrap'); if (!w || $('#wl-pro')) return; /* below the table, not above it (Zev, December 27th, 2026) */ const tb = w.querySelector(':scope>.tbl-wrap'), nt = tb && tb.nextElementSibling; (nt && nt.matches('p') ? nt : tb || w).insertAdjacentHTML(tb ? 'afterend' : 'afterbegin', pro('Watchlist Alerts', 'Watchlist Alerts', 'Email alerts for every stock on your watchlist: score changes, analyst upgrades and downgrades, earnings dates, and price moves past the levels you set.', 'Turn On Alerts', 'wl-pro')); }
 
 /* ===== 9. Pro banners for AI features ===== */
 function callPro(t, where, pos) { if (!where || $('#ecall-' + t)) return; where.insertAdjacentHTML(pos || 'afterend', pro('Earnings Call Highlights', 'Earnings Call Highlights: ' + esc(t), `The latest ${esc(t)} earnings call in 5 bullets: guidance, management's tone, the number that mattered, what analysts pushed on, and what management avoided.`, 'Read the Highlights', 'ecall-' + t)); }
