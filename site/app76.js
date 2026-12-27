@@ -18,6 +18,7 @@ const css = document.createElement('style'); css.textContent = `#r2-stat,#tape,#
 /* white strip on every page (Zev, December 26th, 2026). Other looks: archive/market-bar/ */
 #mkb.b5{background:#fff;color:#0B1B3F;border-bottom:1px solid #DCE3F0}#mkb.b5.hm{border-bottom:0}#mkb.b5 .s{border-bottom-color:#E5EAF3}#mkb.b5 .s .wrap,#mkb.b5 .n,#mkb.b5 .fl{color:#5B6B8C}#mkb.b5 .s b,#mkb.b5 .s a:hover,#mkb.b5 .c:hover .n{color:#0B1B3F}#mkb.b5 .c{border-left-color:#D5DEEE}#mkb.b5 .up{color:#00875A}#mkb.b5 .dn{color:#C81E3A}#mkb.b5 button{color:#0B1B3F;border-color:#B8C5DE}#mkb.b5 [stroke="#34D399"]{stroke:#00A86B}#mkb.b5 [stop-color="#34D399"]{stop-color:#00B86B}#mkb.b5 [stroke="#F87171"]{stroke:#E11D48}#mkb.b5 [stroke="#B9C6E4"]{stroke:#7B8BB0}#mkb.b5 [stop-color="#B9C6E4"]{stop-color:#7B8BB0}
 body.tz-embed #mkb,body.dl-bc #mkb{display:none!important}@media print{#mkb{display:none!important}}
+body.tw-brand header.nav{background-image:linear-gradient(90deg,#0B1B3F 0%,#1B2F6E 34%,#3B3FB0 62%,#2F6BFF 84%,#2B8AE0 100%)!important;background-size:100% 6px!important;background-repeat:no-repeat!important;background-position:0 0!important}@media(max-width:760px){body.tw-brand header.nav{background-size:100% 5px!important}}
 /* Stronger links, quieter strip, computers only (Zev, December 27th, 2026, option 3 of 4): the white strip's numbers were bolder than the menu links. Delete this block to undo. */
 @media(min-width:981px){#tw-nav2>a,#tw-nav2 .dd>button{color:#0B1B3F!important;font-weight:700!important}header.nav{box-shadow:0 3px 12px rgba(11,27,63,.10)!important}#mkb .p{font-size:14px!important;font-weight:600!important;color:#334155!important}}
 @media(min-width:981px) and (max-width:1060px){#tw-nav2>a,#tw-nav2 .dd>button{padding:7px 4px!important}}@media(min-width:1240px) and (max-width:1320px){#tw-nav2>a,#tw-nav2 .dd>button{font-size:14px!important;padding:7px 5px!important}}
@@ -42,6 +43,10 @@ fetch((window.TW_BASE || 'https://raw.githubusercontent.com/Zev-Dobuler/tickerwi
 
 /* home page: "168 stocks scored" moves from the top to a small line under the search box, and is no longer said three times */
 function look(h) { bar.classList.toggle('hm', !!h); }
+/* Brand strip: a thin blue line above the menu links, in the home page's colors (Zev's idea, December 27th, 2026). TRIAL on three pages for him to look at; never on the home page (already blue there).
+   It is painted inside the header, so no height, menu or sticky position changes. All pages: make BRAND return true for everything except home. Off: make it return false. */
+const BRAND = h => /^#\/(stock\/NVDA|markets|watchlist)(\/|\?|$)/i.test(h);
+const brand = () => document.body.classList.toggle('tw-brand', BRAND(location.hash || '#/')); brand(); window.addEventListener('hashchange', brand);
 function hero() { const h = $('.hero', app); look(h); if (!h || h.dataset.mk) return; const e = $('.eyebrow', h), s = $('.chips', h) || $('.big-search', h), l = $('p.lead', h); if (!e || !s) return; h.dataset.mk = 1; const d = document.createElement('div'); d.className = 'mkb-ln'; d.innerHTML = '<i></i><span>' + esc(e.textContent.trim()) + '</span>'; s.after(d);
   const fix = () => { if (!l) return; const w = document.createTreeWalker(l, NodeFilter.SHOW_TEXT); let n; while ((n = w.nextNode())) if (/\d+\s+leading/.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace(/\d[\d,]*\s+leading/, 'leading'); }; fix(); [400, 1500, 3000, 6000].forEach(ms => setTimeout(fix, ms)); const x = [...h.querySelectorAll('.hero-stats>div')].find(y => /Stocks covered/i.test(y.textContent)); if (x) x.classList.add('mk-no'); }
 new MutationObserver(hero).observe(app, { childList: true, subtree: true }); hero();
