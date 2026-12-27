@@ -637,18 +637,29 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   /* column-header explanations (.ch-tip, .tw-htip) keep their own place above the table; this used to drag them down to the mouse (Zev, December 27th, 2026) */
   const isTip = el => !el.closest('.mx,.ch-tip,.tw-htip') && (el.textContent || '').trim().length > 0;
   let ev0 = null, q = 0;
+  /* Above the chart, never on its lines or bars (Zev, December 27th, 2026: "it would be helpful if the pop-up was higher up on top and not blocking the actual lines or bars"). Room above: above; else below; else the top corner away from the mouse.
+     rootOf() = what must stay uncovered: the whole drawing, or a group of bars made of HTML. Very tall pictures (heat maps) keep the pop-up by the mouse. Back to the old way: UP = false. */
+  const UP = true, box = e => e.getBoundingClientRect();
+  const rootOf = tg => { if (!UP || !tg || innerWidth <= 760 || tg.closest('header,nav,.mx,.ph-ch')) return null; let s = tg.closest('svg,canvas'); while (s && s.ownerSVGElement) s = s.ownerSVGElement; if (s) { const b = box(s); if (b.height > 560) return null; if (b.width > 40 && b.height > 14) return s; }
+    const d = tg.closest('[data-tip]'); if (!d) return null; let p = d.parentElement; for (let i = 0; p && i < 4 && !p.matches('#app,.card,section,tbody,table'); i++, p = p.parentElement) if (p.querySelectorAll('[data-tip]').length > 2) return box(p).height <= 340 ? p : d; return d; };
+  const lift = (el, cs, root, cx, sx, sy) => { const r = box(el), R = box(root), hd = document.querySelector('header'), hb = hd && getComputedStyle(hd).position !== 'static' ? box(hd).bottom : 0, vw = document.documentElement.clientWidth, vh = innerHeight; let lo = Math.max(4, hb + 4); const card = root.closest('.card'), C = card ? box(card) : null;
+    if (cs.position === 'absolute') for (let p = el.parentElement; p && p !== document.body; p = p.parentElement) { if (getComputedStyle(p).overflowY !== 'visible') lo = Math.max(lo, box(p).top + 2); if (p === el.offsetParent && getComputedStyle(p).position === 'fixed') break; }
+    let T = R.top - r.height - 10, L = cx - r.width / 2; if (T < lo) { if (R.bottom + 10 + r.height < vh - 6 && cs.position === 'fixed') T = R.bottom + 10; else { T = lo; L = cx > (R.left + R.right) / 2 ? Math.min(cx - r.width - 24, R.left + R.width * .5 - r.width) : Math.max(cx + 24, R.left + R.width * .5); } }
+    const a = C && C.width > r.width + 16 ? Math.max(8, C.left + 6) : 8, b = C && C.width > r.width + 16 ? Math.min(vw - 8, C.right - 6) : vw - 8; L = Math.max(a, Math.min(L, b - r.width));
+    const nl = parseFloat(cs.left) + (L - r.left) / sx, nt = parseFloat(cs.top) + (T - r.top) / sy; if (isFinite(nl)) { el.style.right = 'auto'; el.style.left = nl + 'px'; } if (isFinite(nt)) { el.style.bottom = 'auto'; el.style.top = nt + 'px'; } if (cs.position === 'absolute' && !(+cs.zIndex >= 40)) el.style.zIndex = 40; };
   const place = () => { q = 0; const ev = ev0; if (!ev) return; const vw = document.documentElement.clientWidth, vh = innerHeight, cx = ev.clientX, cy = ev.clientY;
     const tg = ev.target && ev.target.closest ? ev.target : null, chart = tg ? tg.closest('svg, canvas, [data-lc], .card, .bx, .hm') : null, B = chart ? chart.getBoundingClientRect() : { left: 0, right: vw };
-    const right = cx > (B.left + B.right) / 2;
+    const right = cx > (B.left + B.right) / 2; const root = rootOf(tg);
     let L0; try { L0 = document.querySelectorAll(sel()); } catch (e) { L0 = document.querySelectorAll('[class*="tip"]'); }
     L0.forEach(el => { if (!isTip(el)) return; const cs = getComputedStyle(el); if (cs.display === 'none' || cs.visibility === 'hidden' || +cs.opacity === 0) return;
       if ((cs.position !== 'fixed' && cs.position !== 'absolute') || cs.pointerEvents !== 'none') return; const r = el.getBoundingClientRect(); if (!r.width) return;
       const sx = r.width / (el.offsetWidth || r.width) || 1, sy = r.height / (el.offsetHeight || r.height) || 1;
+      if (root) { lift(el, cs, root, cx, sx, sy); return; }
       let L = right ? cx - r.width - 14 : cx + 14; L = Math.max(8, Math.min(L, vw - r.width - 8));
       const nl = parseFloat(cs.left) + (L - r.left) / sx; if (isFinite(nl)) { el.style.right = 'auto'; el.style.left = nl + 'px'; }
       if (cs.position === 'fixed') { let T = cy + 16; if (T + r.height > vh - 8) T = cy - r.height - 16; T = Math.max(8, Math.min(T, vh - r.height - 8)); const nt = parseFloat(cs.top) + (T - r.top) / sy; if (isFinite(nt)) { el.style.bottom = 'auto'; el.style.top = nt + 'px'; } }
       else { const r2 = el.getBoundingClientRect(); if (r2.bottom > vh - 8) { const nt = parseFloat(cs.top) - (r2.bottom - vh + 8) / sy; if (isFinite(nt)) el.style.top = nt + 'px'; } } }); };
-  const on = ev => { if (ev.tc || Date.now() - (window.__tcT || 0) < 1500) return; /* a finger on a chart: app77 places the pop-up */ ev0 = ev; if (!q) { q = 1; setTimeout(() => { place(); requestAnimationFrame(() => { const k = q; place(); q = k; }); }, 0); } };
+  const on = ev => { if (ev.tc || Date.now() - (window.__tcT || 0) < 1500) return; /* a finger on a chart: app77 places the pop-up */ ev0 = ev; { const k = q; place(); q = k; } /* at once, so it is never painted at the mouse first */ if (!q) { q = 1; setTimeout(() => { place(); requestAnimationFrame(() => { const k = q; place(); q = k; }); }, 0); } };
   window.addEventListener('pointermove', on); window.addEventListener('mousemove', on); window.addEventListener('click', on);
 })();
 
