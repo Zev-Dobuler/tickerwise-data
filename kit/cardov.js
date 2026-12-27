@@ -37,7 +37,7 @@ const FIELDS = ['Zev Score', 'Zacks Score', 'Smart Score', 'Analyst Consensus', 
 (async () => {
   const { chromium } = require('playwright'); const b = await chromium.launch(); const p = await b.newPage(); const err = [];
   p.on('pageerror', e => err.push(e.message)); await p.route('**/*', r => r.request().url().startsWith('file:') ? r.continue() : r.abort());
-  await p.goto('file://' + tmp); await p.waitForFunction(() => window.__cardOv && window.__valOv && window.__zevScore, null, { timeout: 60000 });
+  await p.goto('file://' + tmp, { timeout: 180000 }); await p.waitForFunction(() => window.__cardOv && window.__valOv && window.__zevScore, null, { timeout: 60000 });
   const out = await p.evaluate(([T, FL]) => { const F = {}, VAL = ['P/E', 'Forward P/E', 'P/S', 'Forward P/S', 'P/E Growth', 'EPS Growth', 'P/S Compression'];
     T.forEach(t => { const o = {}; FL.forEach(f => { let r = null; try { r = VAL.includes(f) ? window.__valOv(t, f) : window.__cardOv(t, f); } catch (e) {}
         if (r && (r.v != null || (r.txt && r.txt !== '—'))) o[f] = [r.v != null && isFinite(r.v) ? Math.round(r.v * 100) / 100 : null, r.txt || null]; });
