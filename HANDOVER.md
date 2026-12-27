@@ -411,3 +411,6 @@ The up and down arrows were replaced by a six-dot handle (app31 `dragList()`), u
 
 ## Tables locked at 10 rows (app82.js, December 27th, 2026)
 My Portfolio > Holdings and My Watchlist > Stocks: Compact, Table and All Columns show 10 stocks at a time (first 12, changed the same day) and scroll inside, with the header and the first column frozen. On short screens the table stops at the screen height so the sideways bar stays in view. `ROWS` = 10, `ON = false` undoes it.
+
+## Broken words in the data (kit/clean.py, December 27th, 2026)
+TipRanks sent "void 0" as the rating of TQQQ and NASA and the site showed it. `kit/clean.py` runs every night in run.sh and removes void 0, undefined, NaN and similar, so a dash shows. Funds show a dash, never 0, under Analysts.
