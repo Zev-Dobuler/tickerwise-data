@@ -634,7 +634,8 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
     for (const s of document.styleSheets) { let rs; try { rs = s.cssRules; } catch (e) { continue; } for (const r of rs) { const st = r.style; if (!st || !r.selectorText) continue;
       if (st.pointerEvents === 'none' && /absolute|fixed/.test(st.position) && (st.display === 'none' || st.opacity === '0' || st.visibility === 'hidden')) S.add(r.selectorText); } }
     return SEL = [...S].join(','); };
-  const isTip = el => !el.closest('.mx') && (el.textContent || '').trim().length > 0;
+  /* column-header explanations (.ch-tip, .tw-htip) keep their own place above the table; this used to drag them down to the mouse (Zev, December 27th, 2026) */
+  const isTip = el => !el.closest('.mx,.ch-tip,.tw-htip') && (el.textContent || '').trim().length > 0;
   let ev0 = null, q = 0;
   const place = () => { q = 0; const ev = ev0; if (!ev) return; const vw = document.documentElement.clientWidth, vh = innerHeight, cx = ev.clientX, cy = ev.clientY;
     const tg = ev.target && ev.target.closest ? ev.target : null, chart = tg ? tg.closest('svg, canvas, [data-lc], .card, .bx, .hm') : null, B = chart ? chart.getBoundingClientRect() : { left: 0, right: vw };
