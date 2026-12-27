@@ -14,7 +14,7 @@
    QBTS's genuine $15.0M Q1 2025 stays); revenue never negative; among current revenue tags the largest total wins (MET: Revenues, not contract revenue);
    banks/brokers use revenue after interest costs (RevenuesNetOfInterestExpense, else net interest income + noninterest income); net income = NetIncomeLoss.
    CIK overrides in window.SEC_CIK (SYY's new holding company has no financials, so SYY uses CIK 96021). Per-company tag choices: window.SEC_FIX. */
-window.SEC_TAGS = ['RevenueFromContractWithCustomerExcludingAssessedTax', 'RevenueFromContractWithCustomerIncludingAssessedTax', 'Revenues', 'SalesRevenueNet', 'RevenuesNetOfInterestExpense',
+window.SEC_TAGS = ['RevenueFromContractWithCustomerExcludingAssessedTax', 'RevenueFromContractWithCustomerIncludingAssessedTax', 'Revenues', 'SalesRevenueNet', 'RegulatedAndUnregulatedOperatingRevenue', 'RevenuesNetOfInterestExpense',
   'InterestIncomeExpenseNet', 'NoninterestIncome', 'NetIncomeLoss', 'NetIncomeLossAvailableToCommonStockholdersBasic', 'ProfitLoss', 'OperatingIncomeLoss', 'GrossProfit', 'CostOfRevenue',
   'CostOfGoodsAndServicesSold', 'NetCashProvidedByUsedInOperatingActivities', 'NetCashProvidedByUsedInOperatingActivitiesContinuingOperations', 'PaymentsToAcquirePropertyPlantAndEquipment', 'PaymentsToAcquireProductiveAssets',
   'PaymentsToAcquireBusinessesNetOfCashAcquired', 'GoodwillImpairmentLoss', 'ImpairmentOfIntangibleAssetsExcludingGoodwill', 'ImpairmentOfIntangibleAssetsFinitelived',
@@ -105,7 +105,7 @@ window.buildSEC = (only) => {
     const m = {}; out.forEach(f => m[f[1]] = Math.round(f[2] / 1e4) / 100); const o = Object.entries(m).sort(); return o.length ? o : null; };
   const out = {};
   Object.entries(window.__RAW).forEach(([t, R]) => { if (only && !only.includes(t)) return; const G = R.G, fx = FIX[t] || {};
-    const revTags = fx.rev || (BANK.has(t) ? ['RevenuesNetOfInterestExpense'] : ['RevenueFromContractWithCustomerExcludingAssessedTax', 'RevenueFromContractWithCustomerIncludingAssessedTax', 'Revenues', 'SalesRevenueNet']);
+    const revTags = fx.rev || (BANK.has(t) ? ['RevenuesNetOfInterestExpense'] : ['RevenueFromContractWithCustomerExcludingAssessedTax', 'RevenueFromContractWithCustomerIncludingAssessedTax', 'Revenues', 'SalesRevenueNet', 'RegulatedAndUnregulatedOperatingRevenue']); /* utilities such as XEL tag only RegulatedAndUnregulatedOperatingRevenue */
     let [rev, rt, rf] = series(G, revTags, 1, !fx.rev);
     if (BANK.has(t) && !fx.rev) { const nii = sumQ(quarters(G.InterestIncomeExpenseNet), quarters(G.NoninterestIncome, 0));
       if (nii && fresh(nii) > fresh(rev)) { rev = nii; rt = 'InterestIncomeExpenseNet+NoninterestIncome'; rf = 0; }
