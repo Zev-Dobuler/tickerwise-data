@@ -294,6 +294,10 @@ function mount() {
 }
 let n = 0, tm = 0; const kick = () => { clearTimeout(tm); n = 0; const go = () => { if (!mount() && n++ < 30) tm = setTimeout(go, 200); }; tm = setTimeout(go, 150); };
 window.addEventListener('hashchange', kick); kick();
+/* No flash of the old screener (Zev, December 27th, 2026): swap it before the browser paints (end of the bundle, and the moment the base page draws it), and never show its "Screen Alerts" banner. kick() stays as the backup. */
+{ const st = document.createElement('style'); st.textContent = '#scr-pro,#scr-saved{display:none!important}'; document.head.appendChild(st);
+  const now = () => { if (/^#\/screener\/?$/.test(location.hash) && $('#app #tb') && !$('#s2')) try { mount(); } catch (e) { if (window.console) console.error(e); } };
+  Promise.resolve().then(now); new MutationObserver(now).observe($('#app'), { childList: true, subtree: true }); }
 document.addEventListener('click', e => { if (!e.target.closest('details.s2-dd')) $$('#s2 details.s2-dd[open]').forEach(d => { d.open = false; }); });
 window.TWSCR2 = { C, PRE, ST };
 })();
