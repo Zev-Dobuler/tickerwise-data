@@ -430,3 +430,4 @@ Rule from Zev: no table with a Forward P/E may miss P/E. `window.twPE` (app5) gi
 
 - **Chart pop-ups above the chart (December 27th, 2026):** `place()` in app30 now calls `lift()`: the pop-up sits above the whole drawing; no room = below it; else the top corner away from the mouse. Heat maps over 560 px keep it by the mouse. `UP = false` = old way.
 - **Cash On Hand & Runway** (`site/app84.js`): Nvidia only until Zev approves; money-losing preview at `/?cash=1#/stock/IONQ/cash`. Data from `fin/<T>.json`, preview from `fin/cash/IONQ.json`. Counts cash, not net income. For the rollout: add `lti` (LongTermInvestments, only when they are securities that can be sold) to kit/fin.js.
+- **Goodwill & Deals in depth** (`site/app85.js`): Nvidia only until Zev approves; money-losing preview at `/?cash=1#/stock/IONQ/goodwill`. Deals are read by hand from the filings into `fin/deals/<T>.json`. The three old cards are hidden there.
