@@ -62,6 +62,7 @@ const sharesOn = (P, t, d, skipId) => P.tx.filter(x => x.t === t && x.d <= d && 
 /* ---------- styles ---------- */
 const css = document.createElement('style'); css.textContent = `
 .mp-k{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.mp-k>div{background:#fff;border:1.5px solid var(--line,#E2E8F0);border-radius:14px;padding:12px 14px;min-width:0}
+@media(min-width:981px){.mp-k.mp-k7{grid-template-columns:repeat(7,minmax(0,1fr))}}@media(min-width:981px) and (max-width:1199px){.mp-k.mp-k7>div{padding:11px 10px}.mp-k.mp-k7 b{font-size:17px}}@media(max-width:760px){.mp-k.mp-k7>div:last-child:nth-child(odd){grid-column:1/-1}}
 .mp-k span{display:block;font-size:12px;color:#64748B;font-weight:600}.mp-k b{display:block;font:800 21px 'Space Grotesk',sans-serif;margin-top:2px;overflow-wrap:anywhere}.mp-k small{display:block;font-size:12px;color:#64748B;margin-top:2px}
 .mp-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.mp-bar select,.mp-f input,.mp-f select,.mp-ta{font:500 14px Inter,sans-serif;padding:9px 11px;border:1.5px solid var(--line,#E2E8F0);border-radius:10px;background:#fff;min-width:0}
 .mp-btn{cursor:pointer;border:0;border-radius:10px;padding:10px 14px;font:700 14px Inter,sans-serif;background:linear-gradient(90deg,#00C176,#0EA5E9);color:#fff;white-space:nowrap}.mp-btn.g{background:#fff;color:#0B1B3F;border:1.5px solid var(--line,#E2E8F0)}.mp-btn.s{padding:6px 10px;font-size:12.5px}
@@ -164,15 +165,15 @@ function page() {
   /* Portfolio Upside and Portfolio Risk, both weighted by value (Zev, Dec 3, 2026) */
   const wsum = f => { let a = 0, w = 0; R.open.forEach(h => { const v = f(h); if (v != null && isFinite(v) && h.val) { a += v * h.val; w += h.val; } }); return w ? { v: a / w, cov: R.tot ? w / R.tot * 100 : 0 } : null; };
   const upW = wsum(upside), rkW = wsum(riskOf), btW = wsum(h => nz((h.s || {}).beta) ? h.s.beta : null);
-  const kp = `<div class="mp-k">
+  /* the Dividends (Entered) box left this row so all seven fit on one line (Zev, December 27th, 2026); the Dividends card further down stays */
+  const kp = `<div class="mp-k mp-k7">
     <div><span>Portfolio Value</span><b>${usd0(R.tot)}</b><small>${R.open.length} holding${R.open.length === 1 ? '' : 's'} at last close</small></div>
     <div><span>Today</span><b class="${cl(R.day)}">${usd0(R.day)}</b><small>${pct(R.tot - R.day ? R.day / (R.tot - R.day) * 100 : null, 2)}</small></div>
     <div><span>Unrealized Gain</span><b class="${cl(R.tot - R.cost)}">${usd0(R.tot - R.cost)}</b><small>${pct(unP)} on ${usd0(R.cost)} cost</small></div>
     <div><span>Realized Gain</span><b class="${cl(R.real)}">${usd0(R.real)}</b><small>long-term ${usd0(R.realLT)} · short-term ${usd0(R.realST)}</small></div>
-    <div><span>Dividends (Entered)</span><b>${usd0(R.divT)}</b><small>added by hand</small></div>
     <div><span>Total Return</span><b class="${cl(totRet)}">${usd0(totRet)}</b><small>unrealized + realized + dividends</small></div>
     <div title="Each stock's upside to its average analyst price target, weighted by how much of your portfolio it is."><span>Portfolio Upside</span><b class="${cl(upW && upW.v)}">${upW ? pct(upW.v) : '—'}</b><small>${upW ? 'to analyst targets, value-weighted' + (upW.cov < 99 ? ' (' + Math.round(upW.cov) + '% of value has targets)' : '') : 'no analyst targets yet'}</small></div>
-    <div title="Average exposure to the 12 risks on each stock's risk radar (1 = low, 10 = high), weighted by value. Beta is also value-weighted (the market = 1.00)."><span>Portfolio Risk</span><b style="color:${riskCol(rkW && rkW.v)}">${rkW ? rkW.v.toFixed(1) + '/10 · ' + riskLab(rkW.v) : '—'}</b><small>value-weighted${btW ? ' · beta ' + btW.v.toFixed(2) : ''}</small></div></div>`;
+    <div title="Average exposure to the 12 risks on each stock's risk radar (1 = low, 10 = high), weighted by value. Beta is also value-weighted (the market = 1.00)."><span>Portfolio Risk</span><b style="color:${riskCol(rkW && rkW.v)}">${rkW ? rkW.v.toFixed(1) + '/10' : '—'}</b><small>${rkW ? riskLab(rkW.v) + ' · ' : ''}value-weighted${btW ? ' · beta ' + btW.v.toFixed(2) : ''}</small></div></div>`;
   const empty = !P.tx.length;
   app.innerHTML = head('My Portfolio', 'The stocks you actually own: every buy and sell, your real gains, how you compare with the S&P 500, and what needs your attention. Separate from your Watchlist (stocks you follow) and Paper Trading (practice money).', sel) + wrapS(`
     <div id="mp-strip"></div>
