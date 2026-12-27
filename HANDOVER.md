@@ -361,3 +361,7 @@ Latest Earnings Call (app8 `callBox`): shown only when the headline names the co
 
 ## Nightly cadence from Monday, December 28th, 2026 (Zev, December 26th, 2026)
 598 stocks: the S&P 500 plus our non-S&P names. Holdings get everything written daily. Everyone else: numbers only Monday to Thursday, all writing on Friday (spread over the weekend), plus same-night writing for a non-holding that reported earnings, moved 5% or more, or had an analyst rating change. Friday only for everyone: Stock Risk, Raised Capital, Goodwill & Acquisitions, Bull vs Bear, What's Happening, revenue segments, seasonality, crashes and recoveries, long-term returns, Congress trades, ETFs, MarketBeat target history, Zacks Style Scores and Industry Rank, ownership and institutions, ETF net assets.
+
+## My Portfolio on phones (app79.js, December 27th, 2026)
+Zev asked for the same treatment as Nvidia: results on top, less scrolling, nothing removed. 760px and narrower only; computers are unchanged. `ON = false` at the top of app79.js brings the old long page back.
+Top: dark card with value, today, unrealized gain, upside, risk; More Numbers opens the 8 boxes; Settings / Switch opens the portfolio picker, New and Rename. Six buttons: Summary, Holdings, Analysis, Risk, Tools, Trades. `MAP` says which card goes where and which start folded (their closed header shows the first number). A new card not in MAP lands at the bottom of Trades. The page's own DOM order is not touched, only CSS order and classes.
