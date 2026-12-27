@@ -669,4 +669,5 @@ function pwTabs() { const h = (location.hash || '').split('?')[0], k = h === '#/
   if (h1) h1.insertAdjacentHTML('beforebegin', t); else ph.insertAdjacentHTML('afterbegin', t); }
 { const ap = document.getElementById('app'); if (ap) new MutationObserver(pwTabs).observe(ap, { childList: true, subtree: false }); window.addEventListener('hashchange', () => [80, 400, 1200].forEach(ms => setTimeout(pwTabs, ms))); [300, 1200].forEach(ms => setTimeout(pwTabs, ms)); }
 window.TWMPAPI = { calc, load, parseImport, page };
+window.TWWLH = { ser, last, closeOn, usd, pct, cl, mpSpark, lastPx, dayPx, anUp, riskOf, riskLab, scCol, erOf, daysTo }; /* used by app80, My Watchlist on phones */
 })();
