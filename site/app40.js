@@ -119,13 +119,18 @@ const css = document.createElement('style'); css.textContent = `
 `; document.head.appendChild(css);
 const tip = document.createElement('div'); tip.className = 'tw-htip'; document.body.appendChild(tip);
 let cur = null;
+/* app30's box stays away from headers explained here, so two boxes never open together */
+window.twHtip = th => { const tb = th.closest('#s2, #es-t'); return !!(tb && th.dataset.k && th.closest('thead') && (tb.id === 'es-t' ? E : A)[th.dataset.k]); };
 function show(th, x, y) {
   const tb = th.closest('#s2, #es-t'), D = tb && (tb.id === 'es-t' ? E : A), d = D && D[th.dataset.k]; if (!d) return hide();
   const name = th.textContent.replace(/[▲▼↕]/g, '').trim();
   tip.innerHTML = `<b>${esc(name)}</b>${esc(d[0])}${d[1] ? `<i>${esc(d[1])}</i>` : ''}`; tip.style.display = 'block'; cur = th;
-  const r = th.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight, vw = document.documentElement.clientWidth;
-  let L = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), vw - w - 8), T = r.bottom + 8; if (T + h > innerHeight - 8) T = Math.max(8, r.top - h - 8);
-  tip.style.left = L + 'px'; tip.style.top = T + 'px';
+  /* always above the header and above the whole table, never on the numbers (Zev, December 27th, 2026): same rule as .ch-tip in app30 */
+  tip.style.left = '0px'; tip.style.maxWidth = '';
+  const r = th.getBoundingClientRect(), hd = th.closest('thead') || th.parentElement, top = Math.min(r.top, hd.getBoundingClientRect().top), vw = document.documentElement.clientWidth;
+  if (top - tip.offsetHeight - 8 < 4) tip.style.maxWidth = 'min(680px,calc(100vw - 16px))';
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = Math.max(8, Math.min(vw - w - 10, r.left + r.width / 2 - w / 2)) + 'px'; tip.style.top = Math.max(4, Math.min(top - h - 8, r.bottom - h)) + 'px';
 }
 function hide() { tip.style.display = 'none'; cur = null; }
 document.addEventListener('mouseover', e => { const th = e.target.closest && e.target.closest('#s2 thead th[data-k], #es-t thead th[data-k]'); if (th) { if (th !== cur) show(th); } else if (cur) hide(); }, { passive: true });
