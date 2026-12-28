@@ -72,7 +72,7 @@ const vis = e => getComputedStyle(e).display !== 'none';
 function tables() {
   app.querySelectorAll('.p5-t:not([data-p89])').forEach(t => { t.dataset.p89 = 1; const H = [...t.querySelectorAll('thead th')], rows = [...t.querySelectorAll('tbody tr')];
     if (t.querySelector('td.p5-why')) { const n = H.filter(vis).length - 1; rows.forEach(r => [...r.children].forEach((d, i) => { if (i && !d.classList.contains('p5-why') && H[i]) d.dataset.l = H[i].textContent.replace(/[▲▼]/g, '').trim(); })); t.style.setProperty('--n', Math.max(2, n)); t.classList.add('why89'); return; }
-    if (H.length > 6 && rows.length && rows.length <= 4 && /^Period/.test(H[0].textContent)) { const T = document.createElement('table'); T.className = 'p5-t ph89'; T.dataset.p89 = 1; T.style.display = 'table';
+    if (H.length > 6 && rows.length && rows.length <= 5 && /^Period/.test(H[0].textContent)) { const all = rows.splice(0); rows.push(...all.filter(r => r.querySelector('.p5-pill'))); const T = document.createElement('table'); T.className = 'p5-t ph89'; T.dataset.p89 = 1; T.style.display = 'table';
       T.innerHTML = `<thead><tr><th>${H[0].innerHTML}</th>${rows.map(r => `<th>${r.children[0].textContent}</th>`).join('')}</tr></thead><tbody>${H.slice(1).map((h, i) => `<tr><td><b>${h.innerHTML}</b></td>${rows.map(r => `<td>${r.children[i + 1] ? r.children[i + 1].innerHTML : ''}</td>`).join('')}</tr>`).join('')}</tbody>`; t.after(T); t.classList.add('off89'); } });
 }
 /* 3. portfolio map: no half words in small boxes */
