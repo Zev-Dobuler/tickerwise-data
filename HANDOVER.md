@@ -462,6 +462,7 @@ Rule from Zev: no table with a Forward P/E may miss P/E. `window.twPE` (app5) gi
 - RULE (Zev): a change asked for on one stock stays on that stock until he approves it for everyone.
 - NVIDIA-ONLY pieces, each with its own switch: `TWFAN` app5 (12-month target high/average/low), `STORY` app87 (The Big Picture, story/<T>.json), `HIST` app57 (balance sheet and cash history), `t === 'NVDA'` in app86 (What Is Driving The Growth, from `x.plat`), `TW90` app90 (everything below). To roll out: open the switch AND make the data file for every stock.
 - app90: n90-r recently viewed (list `tw-recent`, kept on the visitor's device), n90-a What Does It Do (about/<T>.json; check monthly) + locked Hear The Earnings Call, n90-s ownership pie + option prices, n90-o Owners page (own/<T>.json), n90-x Options page (opt/<T>.json), n90-t chart in plain words, n90-e latest report, locked.
+- app90 n90-d Dividends (Financials > Dividends; button in app74 TF): div/<T>.json from Yahoo v8 chart `events=div&range=max` (ex-dates, split-adjusted amounts) + pay dates from the company's announcements. Refresh weekly.
 - kit/opt.js + nx.js step (0k) pulls option prices each run, Nvidia only. Before the site is public: options need an OPRA agreement; ownership should come from SEC filings; call audio needs a licence.
 - Locked pieces have no content behind them yet: build it before selling the Upgraded Plan.
 - Privacy: never refresh a group of files that equals Zev's holdings. A date in this public repo would reveal them. Use a wider mixed list.
