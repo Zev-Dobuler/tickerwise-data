@@ -66,7 +66,7 @@ def build(f):
     L={}
     for f in glob.glob(R+'/latest/*.json'):
         t=os.path.basename(f)[:-5]
-        if t.endswith('_plus') or t in ('list','none'): continue
+        if t.endswith('_plus') or t in ('list','none','claim'): continue
         L[t]=json.load(open(f))['d']
     json.dump(L,open(R+'/latest/list.json','w'),separators=(',',':'),sort_keys=True);print(n,'built,',len(L),'in all')
 def nums(x): return re.findall(r'\d[\d,]*\.?\d*',x)
@@ -111,13 +111,16 @@ def bysize():
     y=json.load(open(R+'/yv.json'))['T'];px=json.load(open(R+'/ts.json'))['T']
     m=lambda t:(y.get(t,{}).get('shares') or 0)*(px.get(t,{}).get('p') or 0) or (y.get(t,{}).get('rev0') or 0)/10
     return sorted(tick(),key=lambda t:-m(t))
-NONE=R+'/latest/none.json';LJ=lambda f:json.load(open(f)) if os.path.exists(f) else {}
+CL=R+'/latest/claim.json';NONE=R+'/latest/none.json';LJ=lambda f:json.load(open(f)) if os.path.exists(f) else {}
 def main(c,a):
     if c=='all': print(json.dumps(tick(),separators=(',',':')))
     elif c=='due':
         L=LJ(R+'/latest/list.json');z=a[0].split();new=[(t,d) for t,d in zip(z[::2],z[1::2]) if d>L.get(t,'')];print(len(new),'new:',' '.join(f'{t}:{d}' for t,d in new))
     elif c=='todo':
-        L=LJ(R+'/latest/list.json');N=LJ(NONE);T=bysize();left=[t for t in T if t not in L and t not in N];print(len(left),'left. Next:',json.dumps(left[:int(a[0])]));S=[t for t in T if not os.path.exists(f'{R}/story/{t}.json')];print(len(S),'without The Big Picture. Next:',json.dumps(S[:int(a[0])]))
+        import time;C={k:v for k,v in LJ(CL).items() if time.time()-v[0]<v[1]*3600}
+        L=LJ(R+'/latest/list.json');N=LJ(NONE);T=bysize();left=[t for t in T if t not in L and t not in N and 'c:'+t not in C];print(len(left),'left. Next:',json.dumps(left[:int(a[0])]));S=[t for t in T if not os.path.exists(f'{R}/story/{t}.json') and 's:'+t not in C];print(len(S),'without The Big Picture. Next:',json.dumps(S[:int(a[0])]))
+    elif c=='claim':   # claim c:NKE s:NKE … (c = call, s = story): other runs skip them for 3 hours; commit and push at once
+        import time;C={k:v for k,v in LJ(CL).items() if time.time()-v[0]<v[1]*3600};[C.__setitem__(k,[int(time.time()),3]) for k in a];json.dump(C,open(CL,'w'),separators=(',',':'));print(len(C),'claimed')
     elif c=='none':
         N=LJ(NONE);[N.__setitem__(t,D.date.today().isoformat()) for t in a];json.dump(N,open(NONE,'w'),separators=(',',':'),sort_keys=True);print(len(N),'without a transcript')
 if __name__=='__main__':
