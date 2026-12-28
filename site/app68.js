@@ -16,8 +16,8 @@ const closeOn = (t, d) => { const z = ser(t); let v = null, lo = 0, hi = z.lengt
 const day1 = t => { const z = ser(t), n = z.length, L = z[n - 1], sp = ser('SPY'), P = z[n - 2]; return P && L && (!sp.length || L.d === sp[sp.length - 1].d) ? (L.c / P.c - 1) * 100 : null; };
 const dnum = s => Math.round(Date.parse(String(s).slice(0, 10) + 'T00:00:00Z') / 864e5), today = () => { const d = new Date(); return Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); };
 const nextER = s => { const d = (s.earn || {}).next; if (!d) return null; const n = dnum(d) - today(); return n >= 0 ? n : null; }, inDays = n => n === 0 ? 'today' : n === 1 ? 'tomorrow' : `in ${n} days`;
-/* same method as "Post-Earnings Reactions" on the stock page: the close before the report to the first close after it */
-const react = (t, d) => { const b = d && closeOn(t, dnum(d) - 1), a = d && ser(t).find(p => p.d > dnum(d)); return b && a ? (a.c / b.c - 1) * 100 : null; }, reacts = s => ((s.earn || {}).h || []).slice(0, 8).map(h => react(s.t, h.d)).filter(ok);
+/* same number as the reactions card on the stock page (app17 rxAll) */
+const react = (t, d) => { if (window.TWRXM) return window.TWRXM(t, d); const b = d && closeOn(t, dnum(d) - 1), a = d && ser(t).find(p => p.d > dnum(d)); return b && a ? (a.c / b.c - 1) * 100 : null; }, reacts = s => ((s.earn || {}).h || []).slice(0, 8).map(h => react(s.t, h.d)).filter(ok);
 const typ = s => { const m = reacts(s); return m.length >= 3 ? m.reduce((a, v) => a + Math.abs(v), 0) / m.length : null; };
 const port = () => { const O = {}; try { const st = window.TWMPAPI.load(); st.list.forEach(P => window.TWMPAPI.calc(P).open.forEach(h => { const o = O[h.t] = O[h.t] || { t: h.t, q: 0, val: 0, day: 0 }; o.q += h.q; o.val += h.val || 0; o.day += h.day || 0; })); } catch (e) {} return O; };
 const watch = () => (jget('tw-watchlist', []) || []).filter(t => BY[t]);
