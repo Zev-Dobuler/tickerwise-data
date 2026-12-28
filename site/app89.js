@@ -11,7 +11,7 @@ const css = document.createElement('style'); css.id = 'tw-ph89'; css.textContent
 @media(max-width:760px){
 svg.tall89{overflow:visible!important}
 svg.tall89 :is(path,line,polyline,polygon,rect){vector-effect:non-scaling-stroke}
-svg.tall89 circle{transform-box:fill-box;transform-origin:center;transform:scale(var(--a),var(--b))!important}
+svg.tall89 circle{transform-box:fill-box;transform-origin:center;transform:scale(var(--p89a),var(--p89b))!important}
 svg.tall89 text:not([transform]){transform-box:fill-box;transform-origin:left bottom;transform:scale(var(--ta),var(--tb))!important}
 svg.th-svg.tall89 text,svg.tall89 text[font-weight="700"]{paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round;vector-effect:non-scaling-stroke}
 svg.tall89 text[text-anchor=end]{transform-origin:right bottom}svg.tall89 text[text-anchor=middle]{transform-origin:center bottom}
@@ -23,7 +23,7 @@ svg.tall89 .no89{visibility:hidden}
 .p5-t.why89 td{border:0!important;padding:3px 5px!important;text-align:left!important;font-size:12.5px}.p5-t.why89 td[data-l]:before{content:attr(data-l);display:block;font:600 10.5px Inter,sans-serif;color:#64748B}
 .p5-t.why89 .p5-why{grid-column:1/-1;font-size:12.5px;margin-top:4px}
 .p5-t td{word-break:normal!important}.p5-t td:not(.p5-why):not(:first-child){overflow-wrap:normal}.p5-pill{white-space:nowrap}
-.p5-t.off89{display:none}.p5-t.ph89 th{font-size:10px;white-space:nowrap}.p5-t.ph89 td{padding:5px 2px!important;font-size:11px;white-space:nowrap}.p5-t.ph89 .p5-pill{padding:3px 6px;font-size:11px}
+.p5-t.off89{display:none}.p5-t.ph89 th{font-size:10px;white-space:nowrap}.p5-t.ph89 td{padding:5px 1px!important;font-size:10px;white-space:nowrap}.p5-t.ph89 .p5-pill{padding:3px 3px;font-size:9.5px}
 .t37-t.t37-ph td b{font-size:9.5px;letter-spacing:-.4px}.t37-t.t37-ph td small{font-size:8.5px;letter-spacing:-.3px}.t37-t.t37-ph td.l b{font-size:10.5px}.t37-t.t37-ph th{font-size:9.5px}
 .ch-podd .t{white-space:normal!important;font-size:10px!important;line-height:1.15;overflow:visible!important}
 .ch-hd .t,.ch-ch h4{white-space:normal!important}
@@ -58,7 +58,7 @@ function tall(s) {
   const cw = s.getBoundingClientRect().width; if (cw < 150 || s.dataset.w89 === String(Math.round(cw))) return; const sx = cw / v.width, tx = [...s.querySelectorAll('text:not([transform])')]; if (!tx.length) return;
   const mf = Math.min(...tx.map(t => parseFloat(getComputedStyle(t).fontSize) || 11)); if (mf * sx >= 9.3) return;
   const H = Math.max(150, Math.min(230, v.height * sx * 1.95)), sy = H / v.height, t = 10 / mf; s.dataset.w89 = Math.round(cw);
-  s.setAttribute('preserveAspectRatio', 'none'); s.style.setProperty('height', H + 'px', 'important'); [['--a', .8 / sx], ['--b', .8 / sy], ['--ta', t / sx], ['--tb', t / sy]].forEach(z => s.style.setProperty(z[0], z[1].toFixed(4))); s.classList.add('tall89');
+  s.setAttribute('preserveAspectRatio', 'none'); s.style.setProperty('height', H + 'px', 'important'); [['--p89a', .8 / sx], ['--p89b', .8 / sy], ['--ta', t / sx], ['--tb', t / sy]].forEach(z => s.style.setProperty(z[0], z[1].toFixed(4))); s.classList.add('tall89');
   /* keep every label inside the card and hide the ones that would sit on another label */
   const R = s.getBoundingClientRect(), done = []; tx.forEach(e => { e.classList.remove('no89'); e.style.translate = ''; });
   tx.map(e => [e, parseInt(getComputedStyle(e).fontWeight, 10) >= 700 ? 0 : 1]).sort((a, b) => a[1] - b[1]).forEach(([e]) => {

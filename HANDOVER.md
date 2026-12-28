@@ -448,3 +448,10 @@ Rule from Zev: no table with a Forward P/E may miss P/E. `window.twPE` (app5) gi
 - To do at the rollout: `peerList` in the Wix file app.js picks chart rivals by score inside the theme (Nvidia: MPWR, LSCC); make it use window.TWPEERS like the table under it.
 
 - Financial Health test, recomputed December 28th, 2026 (s2.json `h`, NOT live): 726 stocks; main score same for 563, +1 for 97, -1 for 66; average health 74.7 -> 77.9. Waiting for Zev's yes.
+
+## Phone test and fixes (December 28th, 2026)
+- `kit/mobtest.js`: phone test. In a browser tab at 375x812 on the live site, `eval` the file, then `RUN([list of #/ addresses])`; results in `MR`, summary with `SUM()` (sideways scroll, cut text, overlaps, text under 9.5 px, small tap targets, errors). The tab only runs while it is being driven. Folded cards on stock overviews give false overlaps.
+- `site/app89.js`: phone-only fixes (<= 760 px). `tall()` stretches wide charts and scales labels back with CSS variables --p89a/b, --ta/--tb. `tables()` puts the crash reasons under the numbers and turns the returns table on its side. `boxes()` hides labels that do not fit the portfolio map.
+- The heatmap (app5) draws 640x1240 on phones. The home P/E chart (app26) has a phone list `.ph89`.
+- Latest Rating Actions on Nvidia: 20 rows from TipRanks + MarketBeat (`ratings()` in app88), behind the Nvidia-first switch like the rest of app88.
+- Known and not ours: the "Built on Wix" label covers part of the bottom bar until the site is on a paid Wix plan with a domain.
