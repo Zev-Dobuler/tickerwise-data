@@ -55,7 +55,8 @@ for t,v in OWN.items():
     so,ins,inst,big,fu,insl,x,a=v; us=a[2]=='United States'
     if t=='NVDA' and os.path.exists(f'{R}/own/NVDA.json'): continue
     ins=ins or 0
-    if inst is None or not so: no.append(t); os.path.exists(f'{R}/own/{t}.json') and os.remove(f'{R}/own/{t}.json'); continue
+    if inst is None or not so or (us and len(big)<3): # too little reported yet (new or just merged)
+        no.append(t); os.path.exists(f'{R}/own/{t}.json') and os.remove(f'{R}/own/{t}.json'); continue
     inst=min(inst,100.0); ins=min(ins,100-inst)
     seen={};B=[]
     for z in big:
@@ -90,7 +91,7 @@ for t,v in DIV.items():
     f=12 if g<45 else 4 if g<135 else 2 if g<270 else 1
     if not gaps: f=4 if (now-reg[0][0]).days<130 else 1
     o['f']=f
-    if (now-reg[0][0]).days>{12:75,4:200,2:330,1:480}[f]: o['stop']=1; cnt['stop']+=1
+    if (now-reg[0][0]).days>{12:100,4:290,2:400,1:560}[f]: o['stop']=1; cnt['stop']+=1
     else: cnt['pay']+=1
     last=[z[1] for _,z in reg[:f]]
     if f<=2 and len(last)==f: o['r']=round(sum(last),4)
