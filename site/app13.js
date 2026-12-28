@@ -56,7 +56,7 @@ const streak = () => { const s = jget('tw_streak', { n: 1, best: 1 }); return `<
 const GRD = [[95, 'A+'], [85, 'A'], [75, 'A−'], [65, 'B+'], [55, 'B'], [45, 'B−'], [35, 'C+'], [25, 'C'], [15, 'C−'], [5, 'D'], [-1, 'F']];
 function grades(s) {
   const peers = S.filter(x => x.sec === s.sec && x.P), out = {};
-  PIL.forEach(([k]) => { const v = (s.P || {})[k]; if (!nz(v)) return; const L = peers.map(x => x.P[k]).filter(nz).sort((a, b) => b - a), rank = L.indexOf(v) + 1, below = L.filter(x => x < v).length, pc = L.length > 1 ? below / (L.length - 1) * 100 : 50;
+  PIL.forEach(([k]) => { const v = (s.P || {})[k]; if (!nz(v)) return; const L = peers.map(x => x.P[k]).filter(nz).sort((a, b) => b - a), rank = L.indexOf(v) + 1, below = L.filter(x => x < v).length, pc = L.length > 1 ? (window.TWNV && window.TWNV(s.t) ? L.length - rank : below) / (L.length - 1) * 100 : 50; /* Nvidia first: stocks that share a score share the best place, so #1 can't get a C (December 28th, 2026) */
     out[k] = { v, rank, n: L.length, pc, g: (GRD.find(g => pc >= g[0]) || GRD[GRD.length - 1])[1] }; });
   return out;
 }
@@ -64,7 +64,7 @@ function shape(s, size) {
   const P = s.P || {}, R = size / 2 - 30, c = size / 2, SL = ['Momentum', 'Earnings', 'Growth', 'Profit', 'Health'], pts = PIL.map(([k], i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / 5, r = R * (nz(P[k]) ? P[k] / 100 : 0); return [c + Math.cos(a) * r, c + Math.sin(a) * r, c + Math.cos(a) * (R + 16), c + Math.sin(a) * (R + 14)]; });
   const ring = f => PIL.map((_, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / 5; return (c + Math.cos(a) * R * f).toFixed(1) + ',' + (c + Math.sin(a) * R * f).toFixed(1); }).join(' ');
   const col = s.ws >= 8 ? '#00B86B' : s.ws >= 6 ? '#2F6BFF' : s.ws >= 4 ? '#F28C28' : '#E04B4B';
-  return `<svg viewBox="0 0 ${size} ${size}" width="${size}" height="${size}" role="img" aria-label="Pillar shape for ${esc(s.t)}">${[1, .75, .5, .25].map(f => `<polygon points="${ring(f)}" fill="none" stroke="#E2E8F0"/>`).join('')}
+  return `<svg viewBox="0 0 ${size} ${size}" width="${size}" height="${size}" role="img" aria-label="Pillar shape for ${esc(s.t)}" style="overflow:visible">${[1, .75, .5, .25].map(f => `<polygon points="${ring(f)}" fill="none" stroke="#E2E8F0"/>`).join('')}
     <polygon points="${pts.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' ')}" fill="${col}" fill-opacity=".22" stroke="${col}" stroke-width="2.5" stroke-linejoin="round"><animate attributeName="fill-opacity" from="0" to=".22" dur=".8s"/></polygon>
     ${pts.map((p, i) => `<text x="${p[2].toFixed(1)}" y="${(p[3] + 4).toFixed(1)}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#64748B" font-family="Inter">${SL[i]}</text>`).join('')}</svg>`;
 }
