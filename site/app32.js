@@ -28,7 +28,7 @@ add('CS', 'GOOGL META NFLX RDDT ASTS'); add('CD', 'AMZN TSLA BZUN NIO XPEV SCI')
 add('FIN', 'AXP BAC BRK-B GS HOOD IBKR JPM MA MS RKT SCHW SOFI V BMNR'); add('HC', 'BSX ISRG JNJ LLY UNH XLV');
 add('IND', 'ACHR AVAV BA BETA BKSY DPRO ESLT FLY GD JOBY KRMN KTOS LHX LMT LUNR MNTS NOC PL RCAT RDW RKLB RTX SATL VOYG SPCX CAT MTZ NVT QXO ROK SERV SYM WM VRT PWR GEV FTAI BE FCEL PLUG AMPX SMR ITA UFO NASA IVEP');
 add('EN', 'CVX XOM CCJ UUUU XLE'); add('UT', 'CEG VST OKLO XLU NLR'); add('MAT', 'FCX MP USAR VMC GDX'); add('BRD', 'SPY TQQQ VTV VYM SCHD LVHD SPLV USMV'); add('GOLD', 'IAU'); add('CRY', 'BITX');
-const secOf = t => SECT[t] || ({ Semiconductors: G.IT, 'Software & Internet': G.IT, 'AI Infrastructure': G.IT, Quantum: G.IT, Financials: G.FIN, Healthcare: G.HC, Industrials: G.IND, 'Space & Defense': G.IND, 'Energy & Power': G.EN, Consumer: G.ST, Materials: G.MAT, Diversified: G.BRD })[(BY[t] || {}).sec] || 'Other';
+const secOf = t => SECT[t] || ({ Semiconductors: G.IT, 'Software & Internet': G.IT, 'AI Infrastructure': G.IT, Quantum: G.IT, Financials: G.FIN, Healthcare: G.HC, Industrials: G.IND, 'Space & Defense': G.IND, 'Energy & Power': G.EN, Consumer: G.ST, Materials: G.MAT, 'Real Estate': G.RE, 'Media & Telecom': G.CS, 'Tech Hardware': G.IT, 'ETFs & Funds': G.BRD, Diversified: G.BRD })[(BY[t] || {}).sec] || 'Other';
 /* S&P 500 sector weights (approximate, 2026; westmountfundamentals.com) — the "suggested" mix */
 const SPX = [[G.IT, 31.96], [G.FIN, 12.48], [G.CS, 11.39], [G.CD, 10.47], [G.HC, 9.33], [G.IND, 8.74], [G.ST, 5.91], [G.EN, 3.49], [G.UT, 2.42], [G.MAT, 1.92], [G.RE, 1.88]];
 /* Company home country (headquarters); funds are "Funds (Multi-Country)" */

@@ -86,6 +86,10 @@ else:
     one = lambda t, k: (lambda z: round(z, 1) if isinstance(z, (int, float)) else None)((F.get(t, {}).get(k) or [None])[0])
     for r in pub['R']:
         if r[0] in y['T'] and isinstance(r[10], list) and len(r[10]) == 3: r[10] = [one(r[0], 'Forward P/E'), one(r[0], 'P/S'), one(r[0], 'PEG Ratio')]  # the site's second copy (screener, compare)
+    # the quarter chart's "today" = the same Forward P/E and P/S as everywhere else (December 28th, 2026: it showed 9.8x beside 8.9x)
+    for t, h in (pub.get('QH') or {}).items():
+        a, b = [((F.get(t) or {}).get(k) or [None])[0] for k in ('Forward P/E', 'P/S')]
+        if isinstance(h, dict) and isinstance(h.get('c'), list) and len(h['c']) > 1: h['c'] = [a if isinstance(a, (int, float)) else h['c'][0], b if isinstance(b, (int, float)) else h['c'][1]]
     old = (last - day(y['read'])).days
     NX = pub.setdefault('NX', {}); NX['YV'] = {'read': y['read'], 'late': late}
     for w in ('Holdings Value', '% Holdings', 'Purchase Price', 'Shares Owned'): assert w not in json.dumps(pub), w
