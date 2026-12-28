@@ -466,4 +466,6 @@ Rule from Zev: no table with a Forward P/E may miss P/E. `window.twPE` (app5) gi
 - kit/opt.js + nx.js step (0k) pulls option prices each run, Nvidia only. Before the site is public: options need an OPRA agreement; ownership should come from SEC filings; call audio needs a licence.
 - Locked pieces have no content behind them yet: build it before selling the Upgraded Plan.
 - Privacy: never refresh a group of files that equals Zev's holdings. A date in this public repo would reveal them. Use a wider mixed list.
-- app91 "<Company> In 5 Minutes" (TRIAL, `TW91`): report/<T>.json, address overview/report, door on Overview. He hasn't decided to keep it. If yes: it becomes what Get The Full Report unlocks.
+- app91 "<Company> In 5 Minutes" (TRIAL, `TW91`): report/<T>.json, address overview/report, door on Overview. KEEP IT, FREE for now (Zev, December 28th, 2026).
+- app92 Latest Report (`TW92`, latest/<T>.json + latest/<T>_plus.json): the real content behind the Earnings box. Free and paid split approved by Zev. Rewrite after every report: read the new transcript AND the one before it (promises). Preview the locked part with ?see=all before the #. The paid file sits in this public repo: move it behind accounts before selling the plan.
+- Analysts (`TWFAN`): the chart is named 12-Month Analyst Price Targets, shows Number Of Analysts, and app88 hides the old 12-Month Price Targets card when the forecast is drawn.
