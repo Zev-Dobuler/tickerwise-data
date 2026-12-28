@@ -257,7 +257,7 @@ function fairValue(s) {
 }
 
 /* ===== 3. Analyst Target History (Analysts tab) ===== */
-window.TWFAN = t => t === 'NVDA';
+window.TWFAN = t => !!(window.TWNV && window.TWNV(t));
 function targetHist(s) {
   /* One chart for the Analysts tab (Zev, Nov 24, 2026: merged "Analyst Target History" + "Price vs Analyst Targets").
      Price line, the month-end average target (MarketBeat), every firm's individual target as a dot, and a hover that lists
