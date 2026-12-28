@@ -25,7 +25,7 @@ const A = {
   e: ['Earnings pillar, 0 to 100.', 'Its record of beating EPS estimates (last 4 and 8 reports), plus points for accelerating revenue and improving margins.'],
   g: ['Growth pillar, 0 to 100.', 'From revenue growth vs the same quarter a year earlier: 0% growth = 35, +25% = 55, +81% or more = 100.'],
   p: ['Profitability pillar, 0 to 100.', 'The average of its operating, net and free-cash-flow margins: 0% margin = 50, higher margins score higher.'],
-  b: ['Financial Health pillar, 0 to 100.', 'Balance-sheet quality, blended with cash runway for companies still losing money and with the size of their main business risks.'],
+  b: ['Financial Health pillar, 0 to 100.', 'The average of three things: how long its cash lasts and whether your slice is shrinking, how easily it can pay its debts, and how much of the company is goodwill. If the cash is low, the grade stays low.'],
   r3m: ['Price change over the last 3 months.', 'Price only; dividends not included.'], r6m: ['Price change over the last 6 months.', 'Price only; dividends not included.'],
   rytd: ['Price change since the last close of last year.', 'Price only; dividends not included.'], r1y: ['Price change over the last 12 months.', 'Price only; dividends not included.'],
   off: ['How far the price is below its highest close of the last 52 weeks.', 'Last close ÷ 52-week high − 1. 0% means it is at the high.'],

@@ -1,12 +1,12 @@
 /* Tickerwise app74: the stock page on computers, new order (Zev, December 26th, 2026: "Do it just for NVIDIA").
-   TRIAL ON NVDA ONLY: see HAS below. To roll out to every stock make HAS return true; to go back make it return false.
+   EVERY STOCK since December 28th, 2026 (Zev: "becomes the standard format going forward for all new and existing stocks"). Funds keep their own page: they have no statements, earnings or analysts.
    Computers get the full layout. Phones get the same ten tabs, second row and moved cards (phone(), December 26th, 2026) but keep app72's own header, chart and folding. Nothing is deleted: the same cards and pages, in a new order.
    Name and price, one row of tabs, key numbers, then chart beside score. The 16 section buttons became 10 tabs, some with a second row of bigger buttons.
    Overview cards that moved into a tab are still drawn by the Overview; the address #/stock/NVDA/overview/<view> picks which ones show.
    A card nobody listed in VIEW falls to the bottom of the Overview, so a new card can never disappear. */
 (function () {
 if (window.TWDK) return; window.TWDK = 1;
-const HAS = window.TWDKH = t => t === 'NVDA';
+const HAS = window.TWDKH = t => window.TWNV ? window.TWNV(t) : (((window.TWX || {}).BY || {})[t] || {}).sec !== 'ETF';
 const X = window.TWX || {}, BY = X.BY || {}, TW = window.TW || {}, app = document.getElementById('app'), mq = window.matchMedia('(min-width:761px)'); if (!app) return;
 const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)], num = v => typeof v === 'number' && isFinite(v);
 const esc = X.esc || (s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])));

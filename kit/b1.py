@@ -1,4 +1,6 @@
-import json, re, math
+import json, re, math, os
+try: S2 = json.load(open(os.environ.get('TW_REPO', '') + '/s2.json'))['T']
+except Exception as e: S2 = {}; print('b1: no s2.json, Financial Health uses the old method', e)
 R = '/home/claude/tw2/data/'
 L = lambda n: json.load(open(R + n + '.json'))
 quotes = {r['ticker']: r for r in L('quotes')}
@@ -210,6 +212,8 @@ for o in stocks:
         rr = [v['e'] * (10 - v['s']) for v in o['risk']['r'].values() if v.get('e') is not None and v.get('s') is not None]
         if rr: b = 0.7 * b + 0.3 * clamp(100 - (sum(sorted(rr)[-3:]) / 3))
     bal = clamp(b)
+    h2 = (S2.get(o['t']) or {}).get('h')  # cash, debt and goodwill (kit/s2.py, live since December 28th, 2026). The lines above stay for funds, foreign companies and brand-new stocks
+    if h2: bal = h2[0]
     P = {'m': round(mom), 'e': round(earn), 'g': round(grow), 'p': round(prof), 'b': round(bal)}
     o['P'] = P
     o['ws'] = max(1, min(10, round((0.2 * mom + 0.2 * earn + 0.2 * grow + 0.2 * prof + 0.2 * bal) / 10)))

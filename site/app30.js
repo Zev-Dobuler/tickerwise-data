@@ -529,7 +529,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
    uses one gets a "How These Columns Work" card at the bottom with the same explanations, for phones where hover doesn't exist. */
 (() => {
   const H = {
-    'Tickerwise Score': 'Our 1–10 rating for every stock. It combines five pillars, each scored 0–100: Momentum (price trend vs the market), Earnings (beat record and estimate changes), Growth (revenue and earnings growth), Profitability (margins and cash flow) and Financial Health (debt, cash, liquidity). Higher is better.',
+    'Tickerwise Score': 'Our 1–10 rating for every stock. It combines five pillars, each scored 0–100: Momentum (price trend vs the market), Earnings (beat record and estimate changes), Growth (revenue and earnings growth), Profitability (margins and cash flow) and Financial Health (how long its cash lasts, how easily it can pay its debts, and how much of it is goodwill). Higher is better.',
     'Zev Score': 'A 0–100 rating from Zev\'s own stock-picking model, kept separate from the Tickerwise Score as a second opinion. Higher is better.',
     'Zacks Rank': 'Zacks Investment Research\'s 1–5 rank, driven mainly by how analysts\' earnings estimates are changing. 1 = Strong Buy, 3 = Hold, 5 = Strong Sell. Lower is better.',
     'Smart Score': 'TipRanks\' 1–10 score that blends eight signals: analyst ratings, insider trades, hedge fund moves, news sentiment, blogger opinion, investor holdings, fundamentals and technicals. 8–10 = Outperform.',
