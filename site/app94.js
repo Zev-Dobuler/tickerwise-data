@@ -4,7 +4,7 @@
    ?bar=3  one slim row: logo, price, ten tabs; second-row pages open as a menu; on phones the top menu hides on the way down
    Without ?bar= nothing changes for anybody. 1 and 2 show a live copy of the real header, so nothing on the page jumps. Clicks on the copy go to the real buttons. */
 (function () {
-const M = /[?&]bar=([123])\b/.exec(location.search); if (!M || window.TW94) return; const V = +M[1], OK = window.TW94 = t => t === 'NVDA';
+const SD = /[?&]side=([123])\b/.exec(location.search), M = SD || /[?&]bar=([123])\b/.exec(location.search); /* side = the left-side test (app96): it uses the slim row below 1100 px */ if (!M || window.TW94) return; const V = SD ? 3 : +M[1], wide = window.matchMedia('(min-width:1100px)'), OK = window.TW94 = t => t === 'NVDA';
 const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)], mob = window.matchMedia('(max-width:760px)');
 const css = document.createElement('style'); css.textContent = `
 #fz{position:fixed;left:0;right:0;z-index:48;background:var(--card,#fff);box-shadow:0 8px 22px rgba(11,27,63,.13);visibility:hidden;opacity:0;pointer-events:none}#fz.on{visibility:visible;opacity:1;pointer-events:auto}
@@ -34,7 +34,7 @@ function show(a) { clearTimeout(tm); if (open === a) return; shut(); const t = t
 let jump = 0; const start = () => { if (Date.now() > jump) return; const hd = $('#app .sp-head'), nav = $('header.nav'), sb = V < 3 && hd && $('.dk-sub', hd), to = sb && sb.children.length ? sb : $('#app .sp-body'); if (!to || !hd) return; move(); const y = to.getBoundingClientRect().top + scrollY - (nav ? nav.offsetHeight : 0) - bar.offsetHeight - 4; if (Math.abs(y - scrollY) > 3) window.scrollTo({ top: Math.max(0, y), behavior: 'instant' }); };
 const from = () => { if (bar.classList.contains('on')) jump = Date.now() + 1300; }; ['wheel', 'touchmove', 'keydown'].forEach(k => addEventListener(k, () => { jump = 0; }, { passive: true }));
 function move() {
-  const hd = $('#app .sp-head'), t = tk(), ok = OK(t) && hd && $('.dk-tabs a', hd); pick.style.display = OK(t) ? '' : 'none'; if (!ok) { bar.classList.remove('on'); document.body.classList.remove('fz-up'); shut(); return; }
+  const hd = $('#app .sp-head'), t = tk(), ok = OK(t) && hd && $('.dk-tabs a', hd) && !(SD && wide.matches); pick.style.display = OK(t) ? '' : 'none'; if (!ok) { bar.classList.remove('on'); document.body.classList.remove('fz-up'); shut(); return; }
   const nav = $('header.nav'), nh = nav ? nav.offsetHeight : 0, y = scrollY; build(hd);
   if (V === 3 && mob.matches) { if (y > last + 6) up = true; else if (y < last - 6 || y < 80) up = false; } else up = false; if (Math.abs(y - last) > 6) { last = y; if (open && mob.matches) shut(); }
   const tabs = $('.dk-tabs', hd).getBoundingClientRect(), id = $('.sp-id', hd).getBoundingClientRect(), on = V === 1 ? hd.getBoundingClientRect().top < nh : V === 2 ? id.top - 10 < nh : tabs.bottom < nh + (mob.matches ? 46 : 4);
@@ -45,6 +45,6 @@ bar.addEventListener('click', e => { const c = e.target.closest('[data-fz]'); if
 bar.addEventListener('pointerover', e => { if (e.pointerType !== 'mouse') return; const a = e.target.closest('.tb a'); if (a) a.dataset.sub ? show(a) : shut(); });
 [bar, menu].forEach(x => { x.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') tm = setTimeout(shut, 220); }); x.addEventListener('pointerenter', () => clearTimeout(tm)); });
 menu.addEventListener('click', () => { from(); setTimeout(shut, 0); }); document.addEventListener('pointerdown', e => { if (open && !bar.contains(e.target) && !menu.contains(e.target)) shut(); }); document.addEventListener('keydown', e => { if (e.key === 'Escape') shut(); });
-const pk = () => { pick.innerHTML = 'Try Option ' + [1, 2, 3].map(n => `<a href="?bar=${n}${location.hash}"${n === V ? ' class="on"' : ''}>${n}</a>`).join(''); }; pk();
+const pk = () => { const L = (k, on) => [1, 2, 3].map(n => `<a href="?${k}=${n}${location.hash}"${n === on ? ' class="on"' : ''}>${n}</a>`).join(''); pick.innerHTML = 'Left Side ' + L('side', SD ? +SD[1] : 0) + ' Top ' + L('bar', SD ? 0 : V); }; pk();
 let q = 0; const go = () => { if (q) return; q = 1; requestAnimationFrame(() => { q = 0; move(); }); }; addEventListener('scroll', go, { passive: true }); addEventListener('resize', () => { key = ''; go(); }); addEventListener('hashchange', () => { shut(); up = false; last = 0; pk(); go(); [30, 150, 400, 800, 1200].forEach(n => setTimeout(start, n)); }); setInterval(move, 500); move();
 })();
