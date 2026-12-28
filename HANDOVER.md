@@ -455,3 +455,13 @@ Rule from Zev: no table with a Forward P/E may miss P/E. `window.twPE` (app5) gi
 - The heatmap (app5) draws 640x1240 on phones. The home P/E chart (app26) has a phone list `.ph89`.
 - Latest Rating Actions on Nvidia: 20 rows from TipRanks + MarketBeat (`ratings()` in app88), behind the Nvidia-first switch like the rest of app88.
 - Known and not ours: the "Built on Wix" label covers part of the bottom bar until the site is on a paid Wix plan with a domain.
+
+## December 28th, 2026: standard page for every stock, and the Nvidia trial pieces
+- `window.TWNV(t)` is now true for every stock that isn't a fund: the Nvidia layout is the standard for all existing and new stocks. Financial pages read `fin/<T>.json` (kit/fin2.js, fin2_dec.py, fin2.py; never overwrite the hand-checked fin/NVDA.json and fin/AMD.json). Test offline: `node kit/fintest.js [TICKERS]` (must say 0 problems). A new stock needs its fin file, splits and scores; refresh after each 10-Q/10-K.
+- New Financial Health grade: kit/health.py + kit/b1.py. `scores_hist.json.adj` lets app14 `hist()` hide the method change from score history.
+- RULE (Zev): a change asked for on one stock stays on that stock until he approves it for everyone.
+- NVIDIA-ONLY pieces, each with its own switch: `TWFAN` app5 (12-month target high/average/low), `STORY` app87 (The Big Picture, story/<T>.json), `HIST` app57 (balance sheet and cash history), `t === 'NVDA'` in app86 (What Is Driving The Growth, from `x.plat`), `TW90` app90 (everything below). To roll out: open the switch AND make the data file for every stock.
+- app90: n90-r recently viewed (list `tw-recent`, kept on the visitor's device), n90-a What Does It Do (about/<T>.json; check monthly) + locked Hear The Earnings Call, n90-s ownership pie + option prices, n90-o Owners page (own/<T>.json), n90-x Options page (opt/<T>.json), n90-t chart in plain words, n90-e latest report, locked.
+- kit/opt.js + nx.js step (0k) pulls option prices each run, Nvidia only. Before the site is public: options need an OPRA agreement; ownership should come from SEC filings; call audio needs a licence.
+- Locked pieces have no content behind them yet: build it before selling the Upgraded Plan.
+- Privacy: never refresh a group of files that equals Zev's holdings. A date in this public repo would reveal them. Use a wider mixed list.
