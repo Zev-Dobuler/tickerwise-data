@@ -170,7 +170,7 @@ function vizNet(el) {
   const E = []; L.forEach((m, i) => m.hold.slice(0, 5).forEach(hh => { const j = TK.indexOf(hh.t); if (j >= 0) E.push({ i, j, w: hh.w, ph: Math.random() }); }));
   let foc = 0, last = -1;
   host(el, (x, w, h, t) => {
-    const ln = L.map((m, i) => ({ x: w * 0.14, y: 18 + (h - 36) * (i + 0.5) / L.length, m })), rowsT = Math.ceil(TK.length / 2), tn = TK.map((s, j) => ({ x: w * (j % 2 ? 0.86 : 0.64) - (Math.floor(j / 2) % 2) * w * 0.04, y: 20 + (h - 40) * (Math.floor(j / 2) + 0.5) / rowsT, t: s }));
+    const ln = L.map((m, i) => ({ x: Math.max(76, w * 0.14), y: 18 + (h - 36) * (i + 0.5) / L.length, m })), rowsT = Math.ceil(TK.length / 2), tn = TK.map((s, j) => ({ x: w * (j % 2 ? 0.86 : 0.64) - (Math.floor(j / 2) % 2) * w * 0.04, y: 20 + (h - 40) * (Math.floor(j / 2) + 0.5) / rowsT, t: s }));
     const step = Math.floor(t / 2.2); if (step !== last) { last = step; foc = step % L.length; const m = L[foc]; if (tip) tip.textContent = m.name + ' · 12 months ' + pct(m.r12) + ' · risk ' + m.risk + '/10'; }
     E.forEach(e => { const a = ln[e.i], b = tn[e.j], on = e.i === foc, mx = (a.x + b.x) / 2; x.strokeStyle = on ? 'rgba(0,227,140,.75)' : 'rgba(127,227,255,.12)'; x.lineWidth = on ? 1.6 : 1; x.beginPath(); x.moveTo(a.x, a.y); x.bezierCurveTo(mx, a.y, mx, b.y, b.x, b.y); x.stroke();
       const p = (t * (on ? 0.6 : 0.25) + e.ph) % 1, q = 1 - p, bx = q * q * q * a.x + 3 * q * q * p * mx + 3 * q * p * p * mx + p * p * p * b.x, by = q * q * q * a.y + 3 * q * q * p * a.y + 3 * q * p * p * b.y + p * p * p * b.y;

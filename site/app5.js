@@ -59,7 +59,7 @@
     if (s) { app.querySelectorAll('.kpi,.stat').forEach(k => { if (k.dataset.ac) return; const l = k.querySelector('span'), b = k.querySelector('b'), t = l && l.textContent.trim().toLowerCase(); if (!b) return;
         if (t === 'next earnings' && E.est && !/est/.test(k.textContent)) { k.dataset.ac = 1; b.insertAdjacentHTML('afterend', '<small>estimated</small>'); }
         if (t === 'beta') { k.dataset.ac = 1; const c = k.querySelector('small'); l.title = 'Monthly returns over the last 5 years against the S&P 500 (at least 3 years needed)'; if (typeof s.beta !== 'number') { if (c) c.textContent = 'needs 3 years of prices'; } else { l.textContent = 'Beta (5 Years)'; if (c && s.beta < 0) c.textContent = 'Tends to move against the market'; else if (c) c.textContent += ' (S&P 500)'; } } });
-      app.querySelectorAll('.card-h .badge').forEach(b => { if (E.est && !b.dataset.ac && /^Next report /.test(b.textContent)) { b.dataset.ac = 1; b.textContent = b.textContent.replace('Next report', 'Next report (est.)'); } }); }
+      app.querySelectorAll('.card-h .badge').forEach(b => { if (E.est && !b.dataset.ac && /^Next report /.test(b.textContent)) { b.dataset.ac = 1; b.textContent = b.textContent.replace('Next report', 'Next report (est.)').replace(/([A-Z][a-z]+ \d+)(?:st|nd|rd|th)(, \d{4}) · in \d+ days/, (m, a, y) => { const n = Math.round((Date.parse(a + y + ' UTC') - Date.parse(new Date().toISOString().slice(0, 10))) / 864e5); return n > 1 ? m.replace(/in \d+ days/, 'in ' + n + ' days') : m; }); } }); }
     if (/^#\/markets\/calendar/.test(location.hash)) app.querySelectorAll('tr[data-n] .badge').forEach(b => { const t = b.textContent, x = BY[b.closest('tr').dataset.n]; if (x && x.earn && x.earn.est && /\d+d\s*$/.test(t)) b.insertAdjacentText('beforeend', ' · est.'); }); };
   new MutationObserver(() => { if (!q) { q = true; setTimeout(go, 30); } }).observe(app, { childList: true, subtree: true }); go(); })();
 /* Next-earnings dates read "July 5th" (Zev, Nov 24, 2026); the year is added when it isn't the current year (date rule, Dec 12, 2026) */
@@ -170,7 +170,7 @@ function hmTop(best) {
 @media(max-width:820px){.hm-tg{grid-template-columns:1fr}}@media(max-width:520px){.hm-tt .hm-sec{display:none}.hm-th small{display:none}.hm-tt .r{width:96px}}</style><div class="hm-top hm-top2">${hmSegs()}</div><div class="hm-nb"><span>Show</span><div class="seg">${NS.map(x => `<button type="button" class="${x === n ? 'on' : ''}" onclick="twHmN(${x})">Top &amp; Bottom ${x}</button>`).join('')}</div></div><div class="hm-tg">${tb(top, 'Top ' + n, 'up')}${tb(bot, 'Bottom ' + n, 'dn')}</div>${/^(5|10|20|30)Y$/.test(hmP) ? '<p class="nx-src">Stocks that have not traded that long are left out of the lists.</p>' : ''}`;
 }
 function heatmap() {
-  const p = HP.find(x => x[0] === hmP)[1], W = 1200, H = 660;
+  const p = HP.find(x => x[0] === hmP)[1], PH = innerWidth <= 760, W = PH ? 640 : 1200, H = PH ? 1240 : 660;
   const IX = ((TW.NX || {}).IX || {}).T, MINE = hmU === 'port' || hmU === 'wl', U = MINE ? hmU : IX ? hmU : 'ours', PI = { 1: 4, 7: 5, 30: 6, 91: 7, ytd: 8, 365: 9 }[p], LTP = p in LTI, BIT = (HU.find(x => x[0] === U) || [])[2];
   const miss = [];
   const mine = () => hmMine(U).map(m => { const t = m.t, s = BY[t], x = IX && (IX[t] || IX[t.replace('-', '.')] || IX[t.replace('.', '-')]);
@@ -190,7 +190,7 @@ function heatmap() {
     g += `<rect x="${G1.x}" y="${G1.y}" width="${G1.w}" height="${G1.h}" fill="#0F172A"/>`;
     if (top) g += `<text x="${G1.x + 5}" y="${G1.y + 12}" font-size="10.5" font-weight="700" fill="#CBD5E1">${esc(G1.k.toUpperCase().slice(0, Math.floor(G1.w / 7)))}</text>`;
     squarify(G1.list, G1.x + pad, G1.y + top + pad, G1.w - 2 * pad, G1.h - top - 2 * pad).forEach(c => {
-      const fs = Math.max(8, Math.min(26, Math.min(c.w / 4.2, c.h / 2.6))), show = c.w > 26 && c.h > 16, tip = `${c.s.t} · ${c.s.n}|${hmP} change: ${nz(c.r) ? sg(c.r, 1) : '—'} · ${c.pv ? 'Your position $' + Math.round(c.pv).toLocaleString('en-US') + ' · ' : ''}Market cap ${nz(c.cap) ? capFmt(c.cap) : '—'}${!c.s.ix && c.s.ws != null ? ` · Score ${c.s.ws}/10` : ''}`;
+      const fs = Math.max(PH ? 17 : 8, Math.min(26, Math.min(c.w / (PH ? 3.4 : 4.2), c.h / 2.6))), show = PH ? c.w > fs * .68 * c.s.t.length + 2 && c.h > 20 : c.w > 26 && c.h > 16, tip = `${c.s.t} · ${c.s.n}|${hmP} change: ${nz(c.r) ? sg(c.r, 1) : '—'} · ${c.pv ? 'Your position $' + Math.round(c.pv).toLocaleString('en-US') + ' · ' : ''}Market cap ${nz(c.cap) ? capFmt(c.cap) : '—'}${!c.s.ix && c.s.ws != null ? ` · Score ${c.s.ws}/10` : ''}`;
       g += `<a${hmHref(c.s)}><rect class="hv hm-c" x="${c.x + 0.5}" y="${c.y + 0.5}" width="${Math.max(0, c.w - 1)}" height="${Math.max(0, c.h - 1)}" fill="${hmCol(c.r, p)}" data-tip="${esc(tip)}"/>`;
       if (show) g += `<text x="${c.x + c.w / 2}" y="${c.y + c.h / 2 + (c.h > fs * 2.4 ? -fs * 0.12 : fs * 0.35)}" text-anchor="middle" font-size="${fs}" font-weight="800" fill="#fff" pointer-events="none">${esc(c.s.t)}</text>${c.h > fs * 2.4 ? `<text x="${c.x + c.w / 2}" y="${c.y + c.h / 2 + fs * 0.95}" text-anchor="middle" font-size="${fs * 0.62}" font-weight="600" fill="#fff" opacity=".92" pointer-events="none">${nz(c.r) ? sg(c.r, 1) : '—'}</text>` : ''}`;
       g += '</a>'; });
