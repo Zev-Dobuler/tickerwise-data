@@ -466,3 +466,4 @@ Rule from Zev: no table with a Forward P/E may miss P/E. `window.twPE` (app5) gi
 - kit/opt.js + nx.js step (0k) pulls option prices each run, Nvidia only. Before the site is public: options need an OPRA agreement; ownership should come from SEC filings; call audio needs a licence.
 - Locked pieces have no content behind them yet: build it before selling the Upgraded Plan.
 - Privacy: never refresh a group of files that equals Zev's holdings. A date in this public repo would reveal them. Use a wider mixed list.
+- app91 "<Company> In 5 Minutes" (TRIAL, `TW91`): report/<T>.json, address overview/report, door on Overview. He hasn't decided to keep it. If yes: it becomes what Get The Full Report unlocks.
