@@ -446,3 +446,5 @@ Rule from Zev: no table with a Forward P/E may miss P/E. `window.twPE` (app5) gi
 - **app88** (Nvidia first): score bands, Growth and Profitability grades on Revenue & Margins, "Is It Cheap Or Expensive?", closest rivals (window.TWPEERS), analysts in plain words, insiders, short interest, "What Could Go Wrong?", "The Stories That Matter". Company risk notes: fin/extra.json `risk`; other companies fall back to our own note or the plain question.
 - The quarter chart's "today" now uses the same Forward P/E and P/S as the rest of the site (kit/yv.py post).
 - To do at the rollout: `peerList` in the Wix file app.js picks chart rivals by score inside the theme (Nvidia: MPWR, LSCC); make it use window.TWPEERS like the table under it.
+
+- Financial Health test, recomputed December 28th, 2026 (s2.json `h`, NOT live): 726 stocks; main score same for 563, +1 for 97, -1 for 66; average health 74.7 -> 77.9. Waiting for Zev's yes.
