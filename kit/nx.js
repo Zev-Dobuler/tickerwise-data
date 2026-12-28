@@ -30,13 +30,15 @@
        YYYY-MM-DD, ticker, type, amount in US$ or null, shares or null, price or null, details in our own words (1–2 sentences: what, terms, use of money), source title,
        source URL (the SEC filing folder https://www.sec.gov/Archives/edgar/data/<CIK>/<accession without dashes>/), 1 = dilutive (stock offering, ATM program,
        convertible, mandatory convertible preferred, PIPE / registered direct, warrants, stock-paid deal, IPO) / 0 = debt, loan or non-convertible preferred / -1 =
-       buyback, display text when the amount is not in US$ (e.g. "C$6.0B", "155.3M shares")]]}. Each run, in a sec.gov tab (built-in browser, sec.gov is approved): load
-       https://www.sec.gov/files/company_tickers.json for CIKs, then for every non-ETF stock on the site fetch https://data.sec.gov/submissions/CIK<10-digit>.json (~150
-       ms apart) and list filings dated after shares.json asof with form 424B2/424B4/424B5 (skip banks' 424B2 structured notes: BAC, GS, JPM, MS, AXP, SCHW), 8-K with
-       items 2.03 or 3.02, and 6-K. Open each new filing's primary document and read the cover / 'public offering price' table or the 8-K paragraph for the real amounts.
+       buyback, display text when the amount is not in US$ (e.g. "C$6.0B", "155.3M shares")]]}. EVERY RUN (Zev, December 28th, 2026: daily, plus a full recheck every Friday): paste
+       kit/shares_scan.js in a www.sec.gov tab (built-in browser, sec.gov is approved) and run pullSH(all stock tickers without the ETFs, 12); on FRIDAY's run use 185 days instead of 12.
+       Poll window.__SH.end, then read window.__SH.new: every filing not read before, with its text and the total from its fee table. If __SH.fail is not empty, run those tickers again. Read each
+       one for the real amounts (a preliminary prospectus has none: wait for the final one) and add EVERY accession number you read to "seen" in kit/shares_seen.json, also the ones you skip.
        Skip 424B3/424B7 resale prospectuses (selling holders, no new money), shelf registrations (S-3, S-3ASR) and small revolver amendments; keep term loans of $1B+. Add
        new events (no duplicates; use the final prospectus, not the preliminary one), drop events older than 6 months, set asof to today. Never invent amounts or dates.
-       git add shares.json (run.sh does).
+       git add shares.json kit/shares_seen.json (run.sh does).
+       CASH PAGE: when a stock with fin/raises.json data (or fin/cash/<T>.json) sells shares or convertibles for cash, add the net cash and the date it was received to its `past`, and to `since` when that is after its
+       last quarter's end; when a new 10-Q or 10-K is in, empty `since`. IonQ was wrong for a day because $1.99B raised two weeks after its quarter was not counted.
    (0d) FINE PRINT (Zev, December 25th, 2026): keep fineprint.json fresh. In the same sec.gov tab, follow kit/fineprint.js: check the 10 stocks in fineprint.json for a newer 10-K or 10-Q,
        rebuild only a stock that has one, and set "checked" to today. Most nights nothing changed. If anything fails, leave the file alone. run.sh commits it.
    (0f) EARNINGS DATES (Zev, December 25th, 2026; every run): on a finance.yahoo.com tab run pullER() (block at the end) with window.TK set and save window.__OUT to
