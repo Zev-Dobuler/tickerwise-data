@@ -9,7 +9,7 @@ window.pullYV = async () => { window.__OUT = null; window.__done = 0; const H = 
           const fc = f.financialCurrency || null, cu = m.price && m.price.currency || null;
           T[t] = { fy_end: a.endDate || null, fy0: (a.endDate || '').slice(0, 4), fy1: (b.endDate || '').slice(0, 4), eps0: v(E(a).avg), eps0_n: v(E(a).numberOfAnalysts), eps1: v(E(b).avg), eps1_n: v(E(b).numberOfAnalysts), rev0: v(R(a).avg), rev0_n: v(R(a).numberOfAnalysts), rev1: v(R(b).avg), rev1_n: v(R(b).numberOfAnalysts),
             ttm_eps: v(s.trailingEps) ?? (q && q.epsTrailingTwelveMonths) ?? null, ttm_rev: v(f.totalRevenue), shares: v(s.impliedSharesOutstanding) || v(s.sharesOutstanding), mrq: D(v(s.mostRecentQuarter)), ttm_adj_eps: h.length === 4 && h.every(x => x != null) ? +h.reduce((x, y) => x + y, 0).toFixed(4) : null,
-            cq_eps: v(E(c).avg), cq_ya: v(E(c).yearAgoEps), cq_n: v(E(c).numberOfAnalysts), cq_label: c.endDate || null, y_eps: q ? q.epsTrailingTwelveMonths ?? null : null, y_pe: q && q.trailingPE || null, ...(fc && cu && fc !== cu ? { fx: 1, fcur: fc, cur: cu } : {}) }; ok = 1;
+            cq_eps: v(E(c).avg), cq_ya: v(E(c).yearAgoEps), cq_n: v(E(c).numberOfAnalysts), cq_label: c.endDate || null, q0r: v(R(c).avg), q0n: v(R(c).numberOfAnalysts), q1r: v(R(P['+1q'] || {}).avg), q1n: v(R(P['+1q'] || {}).numberOfAnalysts), /* sales estimates for this and the next quarter -> est.json */ y_eps: q ? q.epsTrailingTwelveMonths ?? null : null, y_pe: q && q.trailingPE || null, ...(fc && cu && fc !== cu ? { fx: 1, fcur: fc, cur: cu } : {}) }; ok = 1;
         } catch (e) { await sl(700 * (k + 1)); } }
       if (!ok) miss.push(t); window.__done++; await sl(120); } };
   await Promise.all([one(), one(), one(), one()]);

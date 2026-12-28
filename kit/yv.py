@@ -54,6 +54,10 @@ if MODE == 'pre':
         else: print(f"yv ERROR: the pull is incomplete ({len(T)} of {need}) or old; the inputs of {y.get('read')} stay")
     else: print(f"yv ERROR: no pull tonight (nx.js step 0i); the inputs of {y.get('read')} stay")
     fill, late = tidy(y, pub); W(KEEP, y)
+    # est.json: analysts' sales estimates for the growth chart on Revenue & Margins (Zev, December 28th, 2026). Foreign-currency reporters are left out.
+    ep = os.path.join(R, 'est.json'); eo = J(ep) if os.path.exists(ep) else {'T': {}}
+    en = {t: [x['cq_label'], x['q0r'], x.get('q0n'), x.get('q1r'), x.get('q1n'), x.get('rev1'), x.get('fy_end'), x.get('rev0')] for t, x in y['T'].items() if x.get('q0r') and x.get('cq_label') and not x.get('fx') and not x.get('late')}
+    if en: eo['T'].update(en); eo['read'] = y['read']; W(ep, eo)
     rows = [{'k': 'yv', 'ticker': t, **{k: v for k, v in x.items() if k not in ('late', 'y_eps', 'y_pe')}, **({'ttm_eps': None, 'ttm_rev': None, 'ttm_adj_eps': None} if x.get('late') else {})} for t, x in sorted(y['T'].items())]
     W(D + 'yv.json', [{'k': 'meta', 'read': y['read'], 'src': 'Yahoo Finance'}] + rows); by = {r['ticker']: r for r in rows}
     for f in ('erscore', 'wishx'):
