@@ -79,7 +79,7 @@ function restore() { const dr = $('#dk-ret', app); if (dr) dr.remove(); $$('tr.d
 function tabs(w, tb, home) {
   let nav = $('.dk-tabs', tb), sub = $('.dk-sub', tb); if (!nav) { nav = document.createElement('nav'); nav.className = 'dk-tabs'; nav.setAttribute('aria-label', w.t + ' sections'); sub = document.createElement('nav'); sub.className = 'dk-sub'; sub.setAttribute('aria-label', 'More in this section'); tb.append(nav, sub); }
   const cur = home ? '' : w.ov ? 'overview/' + w.v : w.fin === 'revenue' ? 'financials/revenue' : w.a, g = TF(w.t).find(x => x[1].some(y => y[1] === cur)), u = p => '#/stock/' + encodeURIComponent(w.t) + (p ? '/' + p : ''), on = b => b ? ' class="on" aria-current="page"' : '';
-  put(nav, TF(w.t).map(x => `<a href="${u(x[1][0][1])}"${on(x === g)}>${icon(x[0])}<span>${esc(x[0])}</span></a>`).join('')); const gs = g ? g[1].filter(y => !y[3]) : []; /* y[3]: a page without a button (app91) */ cls(nav, 'has', gs.length > 1); put(sub, gs.length > 1 ? gs.map(y => `<a href="${u(y[1])}"${on(y[1] === cur)}>${icon(y[1])}<span><b>${esc(y[0])}</b><small>${esc(y[2])}</small></span></a>`).join('') : '');
+  put(nav, TF(w.t).map(x => `<a href="${u(x[1][0][1])}"${on(!!g && x[0] === g[0]) /* by name: TF() builds new lists each time */}>${icon(x[0])}<span>${esc(x[0])}</span></a>`).join('')); const gs = g ? g[1].filter(y => !y[3]) : []; /* y[3]: a page without a button (app91) */ cls(nav, 'has', gs.length > 1); put(sub, gs.length > 1 ? gs.map(y => `<a href="${u(y[1])}"${on(y[1] === cur)}>${icon(y[1])}<span><b>${esc(y[0])}</b><small>${esc(y[2])}</small></span></a>`).join('') : '');
   return u;
 }
 function head(w, s) {
