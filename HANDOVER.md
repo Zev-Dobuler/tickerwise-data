@@ -487,3 +487,12 @@ Rule from Zev: no table with a Forward P/E may miss P/E. `window.twPE` (app5) gi
 - Words live in kit/words/s*.txt (format at the top of kit/words.py). `python3 kit/words.py <repo> <SEC extract folder>` writes story/<T>.json and fin/extra.json `risk` + `src`. Without the extract the two sec.gov links are missing, so always pass it.
 - How it was done: kit/secx2.js (sec.gov tab: press release, 10-Q, 10-K of each company), kit/facts.py (our numbers + our news + the extract = one sheet per company), then written by hand from the sheet. Every number must be on the sheet or simple arithmetic from it.
 - Done: 50 well-known companies + NVDA. Not done: about 720 (Zev decides after seeing the cost). After a company reports earnings, its story must be rewritten or its date will look old.
+
+
+## Earnings calls for every stock (December 28th, 2026, Zev: "anytime anyone reports earnings, we have to pull it")
+- Page: #/stock/<T>/overview/latest (site/app92.js). It uses latest/<T>.json + latest/<T>_plus.json when latest/list.json has the ticker and no newer report exists; otherwise app95 builds the page from our numbers, so nothing old is ever shown as new.
+- How to write one: kit/calls_rules.md. Tools: kit/calls.js (browser), kit/calls.py (text, digest, build with number check, all, due, todo, none).
+- Every morning after the US market day a scheduled task does: DUE = python3 kit/calls.py all, dues(9) in the browser, python3 kit/calls.py due "...", then writes the new ones. The nightly run can't do it: it starts at 11:20 PM Israel, when most calls have not been held yet.
+- When a company reports, its story (kit/words, The Big Picture + 12 risk notes, see above) is refreshed in the same run, and finy for companies with yh:1.
+- kit/words.py: always name the new words files (python3 kit/words.py <repo> <extract folder> <file>), or it rebuilds all and old links get lost.
+- Backlog runs (all other companies) until January 4th, 2027, 2 AM Israel: python3 kit/calls.py todo 12 prints what is left, biggest companies first.

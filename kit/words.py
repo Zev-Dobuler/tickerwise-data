@@ -1,7 +1,7 @@
-"""Turns kit/words/*.txt into story/<T>.json (The Big Picture) and the risk notes in fin/extra.json.  python3 kit/words.py <repo> <SEC extract folder>
+"""Turns kit/words/*.txt into story/<T>.json (The Big Picture) and the risk notes in fin/extra.json.  python3 kit/words.py <repo> <SEC extract folder> <words file> …   ALWAYS name the new words files: without them it rebuilds every company, and links are lost for those whose SEC extract is not in the folder any more
 Format: @TICKER, then B|title|text (3), R|title|text (3), S|name|link (extra sources), K|risk key|note (12). The links to the quarterly results and the report come from the SEC extract (kit/secx2.js)."""
 import json,sys,glob,os,re,datetime as D
-R,SRC=sys.argv[1:3];today=D.date.today().isoformat();MO='January February March April May June July August September October November December'.split()
+R,SRC=sys.argv[1:3];ONLY=sys.argv[3:];today=D.date.today().isoformat();MO='January February March April May June July August September October November December'.split()
 def day(s):
     y,m,d=map(int,s.split('-'));return f"{MO[m-1]} {d}{'th' if 10<d%100<14 else {1:'st',2:'nd',3:'rd'}.get(d%10,'th')}, {y}"
 L={}
@@ -13,7 +13,7 @@ for f in sorted(glob.glob(SRC+'/*'),key=os.path.getmtime):
         if p or q: L[t]=(p and p.groups(),q and q.groups())
 KEY='china tariffs ai rates_high rates_low rare comp policy recession funding concentration valuation'.split()
 x=json.load(open(R+'/fin/extra.json'));n=0
-for f in sorted(glob.glob(R+'/kit/words/*.txt')):
+for f in ONLY or sorted(glob.glob(R+'/kit/words/*.txt')):
     for b in open(f).read().split('\n@'):
         b=b.lstrip('@').strip()
         if not b: continue

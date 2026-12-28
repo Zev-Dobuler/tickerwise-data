@@ -2,7 +2,11 @@
   python3 kit/calls.py text <folder with saved browser results>     every transcript -> /tmp/calls/<T>.txt (working material, never in the repo)
   python3 kit/calls.py digest T1 T2 …                                one sheet per company: our numbers, forecasts in the prepared part, every question and answer (long answers cut: read the full text before saying that somebody dodged)
   python3 kit/calls.py build <words file>                            our words -> json files (format: top of kit/calls_rules.md)
-  python3 kit/calls.py due                                           who reported since our last call text = the list for tonight
+  python3 kit/calls.py all                                           every ticker, for DUE in kit/calls.js
+  python3 kit/calls.py due "<window.dout>"                           which of those calls are new for us = the list to write this morning
+  python3 kit/calls.py todo 12                                       the next 12 biggest companies without a call page (backlog)
+  python3 kit/calls.py none T1 T2 …                                  Yahoo has no transcript: remember it, so the backlog skips them
+  build refuses a company when a number in our words is neither in the call nor in our own SEC numbers. If the number is right anyway (simple arithmetic), add a line  OK|number|how I got it
 """
 import sys,os,re,json,glob,datetime as D
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));W='/tmp/calls';os.makedirs(W,exist_ok=True)
@@ -51,6 +55,8 @@ def build(f):
             assert len(Z.get(k,[]))>=a and all(len(x)==c for x in Z.get(k,[])),(t,k,Z.get(k))
         for w in ('—','–','delve'): assert w not in b,(t,w)
         for x in Z.get('D',[]): assert x[0].lower().split()[0] in full.lower(),(t,'who asked?',x[0])
+        bad=check(t,ls,full)
+        if bad: print('NOT BUILT',t,'numbers I cannot find in the call or in our data:',bad); continue
         j=json.load(open(f'{R}/fin/{t}.json'));r=j['Q']['r'];rv=[r['rev'][-1],r['rev'][-5] if len(r['rev'])>4 else None];e=j['Q']['end'];gap=(D.date.fromisoformat(d)-D.date.fromisoformat(e[-1])).days
         M=lambda v:(f'${v/1e9:.1f}B' if v>=1e9 else f'${v/1e6:.0f}M');bar=[['A Year Ago',M(rv[1]),rv[1]/1e6],['This Quarter',M(rv[0]),rv[0]/1e6]] if rv[0] and rv[1] and 0<gap<100 else None
         acc=(j['Q'].get('acc') or [None])[-1];sec=f"https://www.sec.gov/Archives/edgar/data/{int(j['cik'])}/{acc.replace('-','')}/" if acc and j.get('cik') and 0<gap<100 else f'https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={t}&type=&dateb=&owner=include&count=40'
@@ -60,12 +66,60 @@ def build(f):
     L={}
     for f in glob.glob(R+'/latest/*.json'):
         t=os.path.basename(f)[:-5]
-        if t.endswith('_plus') or t=='list': continue
+        if t.endswith('_plus') or t in ('list','none'): continue
         L[t]=json.load(open(f))['d']
     json.dump(L,open(R+'/latest/list.json','w'),separators=(',',':'),sort_keys=True);print(n,'built,',len(L),'in all')
-def due():
+def nums(x): return re.findall(r'\d[\d,]*\.?\d*',x)
+def check(t,ls,full):
+    """every number in our words must be in the call, or in (or one step from) our SEC numbers"""
+    nz=lambda v:v.replace(',','').rstrip('.');have={nz(v) for v in nums(full)};W2={'one':'1','two':'2','three':'3','four':'4','five':'5','six':'6','seven':'7','eight':'8','nine':'9','ten':'10'}
+    have|={v for k,v in W2.items() if re.search(rf'\b{k}\b',full,re.I)}
+    F=set()
+    def add(v):
+        if v is None: return
+        v=abs(v)
+        for d in (0,1,2): F.add(f'{v:.{d}f}'); F.add(f'{v:.{d}f}'.rstrip('0').rstrip('.') or '0')
+    for v in list(have):
+        try: add(float(v)); add(float(v)/1000); add(float(v)*1000)
+        except ValueError: pass
+    try:
+        Q=json.load(open(f'{R}/fin/{t}.json'))['Q'];r=Q['r'];n=len(Q['end'])
+        for k,a in r.items():
+            for o in range(min(6,n)):
+                v=a[n-1-o] if n-1-o<len(a) else None
+                if v is None: continue
+                add(v/1e9);add(v/1e6)
+                y=a[n-5-o] if n-5-o>=0 else None
+                if y: add((v/y-1)*100)
+                rv=r['rev'][n-1-o]
+                if rv and k!='rev': add(v/rv*100)
+    except Exception: pass
+    ok={nz(l.split('|')[1]) for l in ls if l.startswith('OK|')};bad=[]
+    for l in ls[1:]:
+        if l.startswith('OK|'): continue
+        x=re.sub(r'\b(19|20)\d\d\b','',re.sub(r'^D\|[^|]*\|','',l));x=re.sub(r'\$1\b(?!\.)','',x);x=re.sub(r'\b(January|February|March|April|May|June|July|August|September|October|November|December) \d+(st|nd|rd|th)?','',x)
+        for v in nums(x):
+            v=nz(v)
+            if v in have or v in F or v in ok: continue
+            bad.append((v,l[:90]))
+    return bad
+def tick():
     import gzip
-    p=json.loads(gzip.open(R+'/pub.json.gz').read());L=json.load(open(R+'/latest/list.json'));E=p['NX']['ER'];print(type(E),str(E)[:300])
+    P=json.loads(gzip.open(R+'/pub.json.gz').read());
+    return [r[0] for r in P['R'] if os.path.exists(f'{R}/fin/{r[0]}.json')]
+def bysize():
+    y=json.load(open(R+'/yv.json'))['T'];px=json.load(open(R+'/ts.json'))['T']
+    m=lambda t:(y.get(t,{}).get('shares') or 0)*(px.get(t,{}).get('p') or 0) or (y.get(t,{}).get('rev0') or 0)/10
+    return sorted(tick(),key=lambda t:-m(t))
+NONE=R+'/latest/none.json';LJ=lambda f:json.load(open(f)) if os.path.exists(f) else {}
+def main(c,a):
+    if c=='all': print(json.dumps(tick(),separators=(',',':')))
+    elif c=='due':
+        L=LJ(R+'/latest/list.json');z=a[0].split();new=[(t,d) for t,d in zip(z[::2],z[1::2]) if d>L.get(t,'')];print(len(new),'new:',' '.join(f'{t}:{d}' for t,d in new))
+    elif c=='todo':
+        L=LJ(R+'/latest/list.json');N=LJ(NONE);T=bysize();left=[t for t in T if t not in L and t not in N];print(len(left),'left. Next:',json.dumps(left[:int(a[0])]));S=[t for t in T if not os.path.exists(f'{R}/story/{t}.json')];print(len(S),'without The Big Picture. Next:',json.dumps(S[:int(a[0])]))
+    elif c=='none':
+        N=LJ(NONE);[N.__setitem__(t,D.date.today().isoformat()) for t in a];json.dump(N,open(NONE,'w'),separators=(',',':'),sort_keys=True);print(len(N),'without a transcript')
 if __name__=='__main__':
     c=sys.argv[1]
-    text(sys.argv[2]) if c=='text' else digest(sys.argv[2:]) if c=='digest' else build(sys.argv[2]) if c=='build' else due()
+    text(sys.argv[2]) if c=='text' else digest(sys.argv[2:]) if c=='digest' else build(sys.argv[2]) if c=='build' else main(c,sys.argv[2:])
