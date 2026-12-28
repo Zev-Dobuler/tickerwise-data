@@ -1,0 +1,63 @@
+"""Statement files (fin/<T>.json) for companies without 10-Q/10-K data at the SEC: foreign companies and brand-new listings (Zev, December 28th, 2026: "implement 1").
+  python3 kit/finy.py <repo> <folder with saved browser results>     (browser part: kit/finy.js)
+Source: Yahoo Finance fundamentals (4 years, 5 quarters), already in US dollars: sales, profit and cash flow at the average exchange rate of the period, balance sheet at the rate of its last day.
+Shares are turned into the US-listed share (ADR ratio below) and checked against the site's market cap and profit per share. yh = 1 marks these files; window.TWSRC (app97) corrects the source lines on the pages."""
+import json,glob,sys,os,re,gzip,datetime as D
+R,SRC=sys.argv[1:3]; KEYS='rev cogs gp rd sga op pre tax ni eps sh ocf capex icf fin buy div sbc ami acq iss fee gwi cash sti lti ar inv ca ppe gw ia ta ap cl tl ltd std eq'.split()
+RAT={'TSM':5,'BABA':8,'BIDU':8,'JD':2,'NTES':5,'PDD':4,'BILI':1,'BEKE':3,'BZ':2,'BZUN':3,'EDU':10,'TAL':1/3,'FUTU':8,'GDS':8,'HSAI':8,'HTHT':10,'LI':2,'XPEV':2,'TME':2,'VIPS':.2,'YMM':20,'MNSO':4} # ordinary shares in one US share; everything not listed is 1
+CN={'CNY':'Chinese yuan','TWD':'Taiwan dollars','EUR':'euros','CAD':'Canadian dollars','HKD':'Hong Kong dollars','RUB':'Russian rubles'}
+U={}
+for f in sorted(glob.glob(SRC+'/*'),key=os.path.getmtime):
+    if not f.endswith(('.json','.txt')): continue
+    try: A=json.load(open(f))
+    except Exception: continue
+    if isinstance(A,list):
+        for p in A:
+            s=p.get('text','') if isinstance(p,dict) else ''
+            if 'Source element: <main>' in s:
+                for l in s.split('\n---\n',1)[-1].split('@@'):
+                    m=re.match(r'FIN ([A-Z.\-]+)=(.*)',l.strip(),re.S)
+                    if m:
+                        try: U[m[1]]=json.loads(m[2].split('\n')[0])
+                        except Exception: print('bad',m[1])
+pub=json.loads(gzip.open(R+'/pub.json.gz').read()); NM={r[0]:r[1] for r in pub['R']}; d=D.date.fromisoformat; today=D.date.today().isoformat()
+M={'rev':['TotalRevenue','OperatingRevenue'],'cogs':['CostOfRevenue'],'gp':['GrossProfit'],'rd':['ResearchAndDevelopment'],'sga':['SellingGeneralAndAdministration'],'op':['TotalOperatingIncomeAsReported','OperatingIncome'],'pre':['PretaxIncome'],'tax':['TaxProvision'],'ni':['NetIncomeCommonStockholders','NetIncome'],'ocf':['OperatingCashFlow'],'capex':['CapitalExpenditure'],'icf':['InvestingCashFlow'],'fin':['FinancingCashFlow'],'buy':['RepurchaseOfCapitalStock'],'div':['CashDividendsPaid'],'sbc':['StockBasedCompensation'],'acq':['PurchaseOfBusiness'],'iss':['IssuanceOfCapitalStock'],'cash':['CashAndCashEquivalents'],'sti':['OtherShortTermInvestments'],'ar':['AccountsReceivable','Receivables'],'inv':['Inventory'],'ca':['CurrentAssets'],'ppe':['NetPPE'],'gw':['Goodwill'],'ia':['OtherIntangibleAssets'],'ta':['TotalAssets'],'ap':['AccountsPayable'],'cl':['CurrentLiabilities'],'tl':['TotalLiabilitiesNetMinorityInterest'],'ltd':['LongTermDebt'],'std':['CurrentDebt'],'eq':['StockholdersEquity']}
+ABS={'capex','buy','div','acq'}; made=[]; chk=[]
+for t,u in U.items():
+    x={'t':t,'name':re.sub(r',? (Inc\.?|Corporation|Corp\.?|Company|Holdings?|Ltd\.?|Limited|plc|N\.V\.|PBC)$','',re.sub(r' \(.*$','',NM[t])),'cik':None,'read':today,'src':'Yahoo Finance fundamentals','yh':1,'cur':u['c'],'curn':CN.get(u['c'])}
+    for P,p in (('A','a'),('Q','q')):
+        s=u[p]; E=sorted({z[0] for k in ('NetIncomeCommonStockholders','NetIncome','TotalRevenue','OperatingRevenue') for z in s.get(k,[])})
+        r={k:[None]*len(E) for k in KEYS}
+        for k,L in M.items():
+            for n in L:
+                for e,v in s.get(n,[]):
+                    if e in E and r[k][E.index(e)] is None and v is not None: r[k][E.index(e)]=abs(v) if k in ABS else v
+        for j in range(len(E)):
+            if r['sga'][j] is None:
+                a=[dict((z[0],z[1]) for z in s.get(n,[])).get(E[j]) for n in('SellingAndMarketingExpense','GeneralAndAdministrativeExpense')]
+                if any(v is not None for v in a): r['sga'][j]=sum(v or 0 for v in a)
+            if r['rev'][j] is None and r['gp'][j] is not None and r['cogs'][j] is not None: r['rev'][j]=r['gp'][j]+r['cogs'][j]
+            if r['gp'][j] is None and r['rev'][j] is not None and r['cogs'][j] is not None: r['gp'][j]=r['rev'][j]-r['cogs'][j]
+            sh=dict((z[0],z[1]) for z in s.get('OrdinarySharesNumber',[])).get(E[j])
+            if not sh: # not in the newest report yet: the last number we have
+                A=[z for z in s.get('OrdinarySharesNumber',[]) if z[0]<=E[j] and z[1]]; sh=A[-1][1] if A else None
+            if sh: r['sh'][j]=round(sh/RAT.get(t,1)); r['eps'][j]=round(r['ni'][j]/r['sh'][j],2) if r['ni'][j] is not None else None
+        while E and (r['rev'][0] is None and r['ni'][0] is None): E.pop(0); [r[k].pop(0) for k in KEYS]
+        r['e4']=[]; x[P]={'end':E,'r':r,'acc':[None]*len(E),'pr':[],**({'form':['report']*len(E)} if P=='Q' else {})}
+    Q=x['Q'];r=Q['r'];ends=Q['end']
+    while 1: # a quarter Yahoo doesn't have: an empty column keeps "a year ago" and the 12-month sums right
+        g=next((j for j in range(1,len(ends)) if (d(ends[j])-d(ends[j-1])).days>130),None)
+        if not g: break
+        ends.insert(g,(d(ends[g-1])+D.timedelta(91)).isoformat()); Q['acc'].insert(g,None); Q['form'].insert(g,'report'); [r[k].insert(g,None) for k in KEYS]
+    n=len(ends)
+    if t in('FUTU','NU'): x['lend']=1
+    if any(r[k][j] is None for k in(['ni'] if x.get('lend') else ['ni','ocf']) for j in range(max(0,n-4),n)): x['gap']=1
+    if not any(v is not None for v in r['ocf'][-4:]) and not x.get('lend'): x['nocf']=1
+    if all(v is None for v in r['ltd']+r['std']): x['debt']=None
+    F=pub['F'].get(t,{}); mc=(F.get('Market Cap') or [None])[0]; px=None
+    h=((next((s for s in [pub['X'].get(t,{})]),{}).get('h') or []) or [])
+    chk.append((t,n,len(x['A']['end']),'sh %.0fM'%((r['sh'][-1] or 0)/1e6),'eps',r['eps'][-1],'mc/sh',mc and r['sh'][-1] and (round(mc/r['sh'][-1],1) if mc>1e6 else mc),'rev4 %.2fB'%(sum(v or 0 for v in r['rev'][-4:])/1e9),'nocf' if x.get('nocf') else '', 'gap' if x.get('gap') else ''))
+    json.dump(x,open(f'{R}/fin/{t}.json','w'),separators=(',',':'),ensure_ascii=False); made.append(t)
+L=sorted(f[:-5] for f in os.listdir(R+'/fin') if f.endswith('.json') and f not in('extra.json','list.json')); json.dump(L,open(R+'/fin/list.json','w'),separators=(',',':'))
+for c in chk: print(*c)
+print(len(made),len(L))

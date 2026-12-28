@@ -477,3 +477,8 @@ Rule from Zev: no table with a Forward P/E may miss P/E. `window.twPE` (app5) gi
 - app92 Latest Report (`TW92`, latest/<T>.json + latest/<T>_plus.json): the real content behind the Earnings box. Free and paid split approved by Zev. Rewrite after every report: read the new transcript AND the one before it (promises). Preview the locked part with ?see=all before the #. The paid file sits in this public repo: move it behind accounts before selling the plan.
 - Analysts (`TWFAN`): the chart is named 12-Month Analyst Price Targets, shows Number Of Analysts, and app88 hides the old 12-Month Price Targets card when the forecast is drawn.
 - app93 Clean tab changes, every stock: read its header before adding a module that rearranges a stock page. New Overview cards must be listed in app74 VIEW, or they land last. app90 `combo()` = Combined Beat Rate (every stock since December 28th, 2026).
+
+### December 28th, 2026: statements for the 40 companies without SEC data
+- `fin/<T>.json` with `yh: 1` (TSM, BABA, ASML and 37 more: foreign companies, new listings, SYY, FDXF) come from Yahoo Finance, turned into US dollars, 4 years and 5 quarters. Built by kit/finy.js (browser) + kit/finy.py. Shares are per US-listed share (ratio table `RAT` in finy.py; check: market cap / shares = the price).
+- `site/app97.js` corrects the source lines on their pages ("from SEC filings" -> what is true). A new page that names a source must be checked on TSM too.
+- Nightly: when one of these reports earnings, run finy.js for it (T40 = [those tickers]) and finy.py. A new stock with no SEC statements goes the same way.
