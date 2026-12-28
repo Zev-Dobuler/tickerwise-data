@@ -482,3 +482,8 @@ Rule from Zev: no table with a Forward P/E may miss P/E. `window.twPE` (app5) gi
 - `fin/<T>.json` with `yh: 1` (TSM, BABA, ASML and 37 more: foreign companies, new listings, SYY, FDXF) come from Yahoo Finance, turned into US dollars, 4 years and 5 quarters. Built by kit/finy.js (browser) + kit/finy.py. Shares are per US-listed share (ratio table `RAT` in finy.py; check: market cap / shares = the price).
 - `site/app97.js` corrects the source lines on their pages ("from SEC filings" -> what is true). A new page that names a source must be checked on TSM too.
 - Nightly: when one of these reports earnings, run finy.js for it (T40 = [those tickers]) and finy.py. A new stock with no SEC statements goes the same way.
+
+### December 28th, 2026: The Big Picture and risk notes, first 50 stocks
+- Words live in kit/words/s*.txt (format at the top of kit/words.py). `python3 kit/words.py <repo> <SEC extract folder>` writes story/<T>.json and fin/extra.json `risk` + `src`. Without the extract the two sec.gov links are missing, so always pass it.
+- How it was done: kit/secx2.js (sec.gov tab: press release, 10-Q, 10-K of each company), kit/facts.py (our numbers + our news + the extract = one sheet per company), then written by hand from the sheet. Every number must be on the sheet or simple arithmetic from it.
+- Done: 50 well-known companies + NVDA. Not done: about 720 (Zev decides after seeing the cost). After a company reports earnings, its story must be rewritten or its date will look old.
