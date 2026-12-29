@@ -157,7 +157,7 @@ function pass(s, skip) {
   return true;
 }
 function sorted(L) {
-  return L.slice().sort((a, b) => { for (const [k, d] of ST.sort) { const c = CK[k]; if (!c) continue; let x = c[3](a), y = c[3](b); if (k === 'cons') { x = CONS[x]; y = CONS[y]; } if (['vgm', 'zv', 'zg', 'zm'].includes(k)) { x = GRADE[x]; y = GRADE[y]; }
+  return L.slice().sort((a, b) => { for (const [k, d] of ST.sort) { if (k === 't') { const r = a.t.localeCompare(b.t); if (r) return r * d; continue; } const c = CK[k]; if (!c) continue; let x = c[3](a), y = c[3](b); if (k === 'cons') { x = CONS[x]; y = CONS[y]; } if (['vgm', 'zv', 'zg', 'zm'].includes(k)) { x = GRADE[x]; y = GRADE[y]; }
     const nx = x == null || x === '', ny = y == null || y === ''; if (nx && ny) continue; if (nx) return 1; if (ny) return -1; const r = typeof x === 'string' ? x.localeCompare(y) : x - y; if (r) return r * d; } return b.ws - a.ws; });
 }
 const LOWFIRST = ['zk', 'pe', 'fpe', 'fpe2', 'peg', 'ps', 'fps', 'pb', 'pfcf', 'eve', 'de', 'rsi', 'nx', 'sh', 'dtc', 'ir', 'dil', 'th'];
