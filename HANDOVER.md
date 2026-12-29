@@ -570,3 +570,4 @@ Zev asked for exactly 800 companies. The 26 biggest we lacked were added, all fo
 - With 800 companies the sale test is weaker than the first one: 64% / 12% against 52% / 30% (it was 79% / 7% against 48% / 32% with fewer companies).
 - Testing a branch: `sessionStorage.tw_ref = <40-character sha>` makes app105 and app107 read their data from that commit.
 - The purple Upgraded Plan badge in card titles is styled in app105 (white text, level with the title).
+- As One Company opens the funds up (Zev, December 29th, 2026): every holding of a fund with a list in etf_hold.json counts for its weight (`TWFUND` from app105). The top line always says how much of the portfolio is counted and what is left out: he compared the total with his portfolio value and they must add up.
