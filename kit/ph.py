@@ -115,8 +115,8 @@ for d in grid:
         def ad(k, v):
             if v is not None: A[k][0] += w * v; A[k][1] += w
         if 'q' in o:
-            for k, i, lo, hi in (('gm', 1, -999, 100), ('nm', 2, -100, 100), ('rg', 3, -100, 200), ('ng', 4, -100, 200)):
-                x = at(QF[t][i], d); ad(k, clip(x[i], lo, hi) if x else None)
+            for k, z, lo, hi in (('gm', 1, -999, 100), ('nm', 2, -100, 100), ('rg', 3, -100, 200), ('ng', 4, -100, 200)):
+                x = at(QF[t][z], d); ad(k, clip(x[z], lo, hi) if x else None)
         b = at(o['b'], d, 130) if 'b' in o else None
         if b: ad('be', b[1] * 100); ad('br', None if b[2] is None else b[2] * 100); ad('bb', 100 if b[1] and b[2] else 0)
         if 'u' in o:
