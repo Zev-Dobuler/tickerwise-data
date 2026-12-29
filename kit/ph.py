@@ -19,6 +19,7 @@ def price(t):
         for d, x in zip(C[len(C) - n:], g): c += x; o[d] = c * 10 ** e
     if isinstance(a[1], int): run(cw, a[1], a[2], a[0]) if len(a[2]) == a[1] else None
     run(cd, a[3], a[4], a[0]); return o
+_ef = (P.get('NX') or {}).get('EF') or {}; EF, EFD = _ef.get('T') or {}, _ef.get('from') or ''
 old = L('ph.json') if os.path.exists(R + 'ph.json') else {'S': {'d': [], 'T': {}}}
 MON = dict(zip('Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(), range(1, 13)))
 def mend(k): m, y = k.split(); m = MON[m]; y = 2000 + int(y); n = datetime.date(y + (m == 12), m % 12 + 1, 1); return (n - E0).days - 1
@@ -127,7 +128,7 @@ for d in grid:
             if u: ad('up', (u / p[ks[i]] - 1) * 100)
         if t in SC and d >= sd[0]:
             j = bisect.bisect_right(sd, d) - 1; v = SC[t][j] if j < len(SC[t]) else None
-            if v:
+            if v and not (t in EF and sh['d'][j] < EFD):  # older fund scores used another method
                 a = ADJ.get(t, [0, 0]) if sd[j] < ADT else [0, 0]
                 for k, x in zip(('ws', 'm', 'e', 'g', 'p', 'b'), [clip(v[0] + a[0], 1, 10)] + v[1:5] + [clip(v[5] + a[1], 0, 100)] if all(nz(x) for x in v) else []): ad(k, x)
         if S['d'] and d >= S['d'][0] and t in S['T']:

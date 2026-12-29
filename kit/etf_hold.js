@@ -1,0 +1,12 @@
+/* Weekly holdings of the funds. Paste each part inline into javascript_tool (built-in browser, a tab of its own). Then get_page_text (max_chars 400000): the harness saves the text to a file.
+   Cut everything up to the line '---' and after the end, save as zacks.txt / sa.txt, and run: python3 kit/etf_hold.py <repo> zacks.txt sa.txt
+   Check: the page shows [length, hash]; the file must have the same length. */
+/* PART A: on https://www.zacks.com/funds/etf/SMH/holding */
+const L = 'CIBR DRAM EUV GDX HBMX IGV ITA IVEP LVHD NASA NLR SCHD SMH SPLV SPY UFO USMV VTV VYM XLE XLP XLU XLV'.split(' '), strip = s => String(s).replace(/<button[\s\S]*?<\/button>/g, '').replace(/<[^>]+>/g, '').trim(), out = [], er = [];
+for (const t of L) { try { const h = await (await fetch('/funds/etf/' + t + '/holding')).text(), m = h.match(/etf_holdings\.formatted_data\s*=\s*(\[[\s\S]*?\]\s*\])\s*;/); if (!m) { er.push(t); continue; }
+  out.push('#' + t + '\n' + JSON.parse(m[1]).map(r => [(String(r[1]).match(/rel="([^"]*)"/) || [])[1] || strip(r[1]), ((String(r[0]).match(/title="([^"]*)"/) || [])[1] || strip(r[0])).replace(/\|/g, ' ').slice(0, 38), String(r[2]).replace(/,/g, ''), r[3]].join('|')).join('\n')); } catch (e) { er.push(t + ' ' + e); } await new Promise(r => setTimeout(r, 400)); }
+document.body.innerHTML = '<main><pre id="x"></pre></main>'; document.getElementById('x').textContent = out.join('\n'); [out.length, er, out.join('\n').length]
+/* PART B: on https://stockanalysis.com/etf/smh/holdings/ (newest top 25). Short answers come back in the chat instead of a file: put the text in the page nine times with a line @@@ between, and keep the first copy. */
+const o2 = []; for (const t of 'CIBR DRAM EUV GDX HBMX IGV ITA IVEP LVHD NASA NLR SCHD SMH SPLV SPY UFO USMV VTV VYM XLE XLP XLU XLV'.split(' ')) { const d = new DOMParser().parseFromString(await (await fetch('/etf/' + t.toLowerCase() + '/holdings/')).text(), 'text/html'), dt = (d.body.textContent.match(/Updated\s+([A-Z][a-z]{2} \d+, 20\d\d)/) || [])[1], tb = [...d.querySelectorAll('table')].sort((a, b) => b.rows.length - a.rows.length)[0];
+  if (dt && tb) o2.push('#' + t + '~' + dt + '\n' + [...tb.rows].slice(1).map(r => { const c = [...r.cells].map(x => x.textContent.trim()); return c[1] + '~' + c[2] + '~' + (c.find(x => /%$/.test(x)) || ''); }).join('\n')); await new Promise(r => setTimeout(r, 500)); }
+document.body.innerHTML = '<main><pre id="x"></pre></main>'; document.getElementById('x').textContent = Array(9).fill(o2.join('\n')).join('\n@@@\n'); [o2.length, o2.join('\n').length]

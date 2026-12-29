@@ -77,7 +77,7 @@ function evalAlerts() {
   A.forEach(a => { if (a.fired) return; const s = BY[a.t], l = last(a.t); if (!s) return; let hit = null;
     if (a.type === 'above' && l && l.c >= a.v) hit = `${a.t} closed at $${l.c.toFixed(2)}, above your $${a.v} alert`;
     if (a.type === 'below' && l && l.c <= a.v) hit = `${a.t} closed at $${l.c.toFixed(2)}, below your $${a.v} alert`;
-    if (a.type === 'score' && nz(s.ws) && s.ws !== a.v) hit = `${a.t}'s Tickerwise Score changed from ${a.v} to ${s.ws}`;
+    if (a.type === 'score' && nz(s.ws) && Math.abs(s.ws - a.v) >= .5) hit = `${a.t}'s Tickerwise Score changed from ${a.v} to ${s.ws}`;
     if (a.type === 'earn') { const d = daysTo((s.earn || {}).next); if (d != null && d >= 0 && d <= a.v) hit = `${a.t} reports earnings ${d === 0 ? 'today' : 'in ' + d + ' day' + (d === 1 ? '' : 's')}`; }
     if (hit) { a.fired = new Date().toISOString().slice(0, 10); a.msg = hit; a.unread = 1; fired.push(a); } });
   if (fired.length) wrA(A); return A;
@@ -184,7 +184,7 @@ function xray() {
     const sec = {}; H.forEach(h => { const k = h.s.sec || 'Other'; sec[k] = (sec[k] || 0) + h.w; }); const se = Object.entries(sec).sort((a, b) => b[1] - a[1]);
     const flags = []; H.filter(h => h.w > 20).forEach(h => flags.push(['⚠️', `<b>${esc(h.t)}</b> is ${h.w.toFixed(0)}% of your portfolio. One stock this large can swing your whole result.`]));
     se.filter(x => x[1] > 40).forEach(x => flags.push(['⚠️', `${x[1].toFixed(0)}% of your money is in <b>${esc(x[0])}</b>. A sector slump would hit hard.`]));
-    H.filter(h => h.s.ws <= 4).forEach(h => flags.push(['🔻', `<b>${esc(h.t)}</b> scores only ${h.s.ws}/10. <a href="#/stock/${esc(h.t)}">See why</a>.`]));
+    H.filter(h => nz(h.s.ws) && h.s.ws <= 4).forEach(h => flags.push(['🔻', `<b>${esc(h.t)}</b> scores only ${h.s.ws}/10. <a href="#/stock/${esc(h.t)}">See why</a>.`]));
     H.filter(h => (h.s.tech || {}).v200 < 0).length / H.length > 0.5 && flags.push(['📉', `Most of your holdings trade below their 200-day average: the portfolio is in a downtrend.`]);
     H.filter(h => (h.s.mg || {}).net < 0).forEach(h => flags.push(['💸', `<b>${esc(h.t)}</b> is not profitable yet (net margin ${h.s.mg.net}%).`]));
     if (H.length < 5) flags.push(['🧺', `Only ${H.length} holding${H.length === 1 ? '' : 's'}: consider whether you're diversified enough.`]);

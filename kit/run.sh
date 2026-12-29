@@ -21,6 +21,7 @@ python3 qh.py
 python3 b1.py > /dev/null; python3 pk.py > /dev/null; python3 bx.py > /dev/null; python3 bm.py > /dev/null; python3 report.py > /dev/null
 python3 "$K/mk2.py" /home/claude/tw2/data/ "$R/mk2.json" || echo "mk2 failed: market pages keep the previous data"
 python3 bundles.py | tail -1
+python3 "$K/etf.py" /home/claude/tw2/prev/pub.json "$R" || { echo "etf FAILED: funds show a dash instead of a score tonight, fix before calling the run done"; python3 "$K/etf.py" /home/claude/tw2/prev/pub.json "$R" --blank; }
 python3 "$K/snap.py" /home/claude/tw2/prev/pub.json "$R/scores_hist.json"
 python3 seal.py /home/claude/tw2/prev /home/claude/tw2/prev/sealed "$R/owner_pub.json"
 cp /home/claude/tw2/prev/sealed/pub.json.gz /home/claude/tw2/prev/sealed/priv.bin "$R/"

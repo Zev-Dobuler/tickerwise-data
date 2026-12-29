@@ -9,6 +9,9 @@ Never edit or delete a past day, good or bad: this history is the proof."""
 import json, sys, os, datetime
 R = sys.argv[1].rstrip('/') + '/'; E0 = datetime.date(1970, 1, 1); iso = lambda n: (E0 + datetime.timedelta(days=n)).isoformat(); FIRST, START = '2026-11-20', '2026-12-31'
 H = json.load(open(R + 'scores_hist.json')); P = json.load(open(R + 'px.json')); cd = P['cd']; px = {}
+FUND = set(((json.loads(__import__('gzip').open(R + 'pub.json.gz').read()).get('NX') or {}).get('EF') or {}).get('T') or {})  # funds are graded by their holdings (kit/etf.py), so they stay apart from companies (Zev, December 29th, 2026). Days saved before that keep them, as published
+assert len(FUND) >= 20, 'rec ERROR: the list of funds is missing (kit/etf.py), nothing written'
+for t in FUND: H['T'].pop(t, None)
 for t in list(H['T']) + ['SPY']:
     a = P['T'].get(t)
     if not a: continue

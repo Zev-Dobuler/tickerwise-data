@@ -14,7 +14,7 @@ const pct = (v, d = 1) => !nz(v) ? '—' : (v > 0 ? '+' : v < 0 ? '−' : '') + 
 const G = '#10B981', R = '#EF4444', B = '#2F6BFF', V = '#7C3AED';
 const lerp = (a, b, t) => a + (b - a) * t, clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 const col = (v, m = 10) => { const t = clamp(v / m, -1, 1); return t >= 0 ? `rgba(16,185,129,${.35 + .65 * t})` : `rgba(239,68,68,${.35 - .65 * t})`; };
-const SEC = (() => { const o = {}; S.forEach(s => { if (!s.sec) return; const x = o[s.sec] = o[s.sec] || { n: s.sec, L: [], r1m: 0, d: 0, ws: 0, beta: 0 }; x.L.push(s); }); return Object.values(o).map(x => { const n = x.L.length; x.r1m = x.L.reduce((a, s) => a + ((s.ret || {}).r1m || 0), 0) / n; x.d = x.L.reduce((a, s) => a + day(s.t), 0) / n; x.ws = x.L.reduce((a, s) => a + (s.ws || 0), 0) / n; x.beta = x.L.reduce((a, s) => a + (s.beta || 1), 0) / n; return x; }).sort((a, b) => b.L.length - a.L.length); })();
+const SEC = (() => { const o = {}; S.forEach(s => { if (!s.sec) return; const x = o[s.sec] = o[s.sec] || { n: s.sec, L: [], r1m: 0, d: 0, ws: 0, beta: 0 }; x.L.push(s); }); return Object.values(o).map(x => { const n = x.L.length; x.r1m = x.L.reduce((a, s) => a + ((s.ret || {}).r1m || 0), 0) / n; x.d = x.L.reduce((a, s) => a + day(s.t), 0) / n; { const q = x.L.filter(s => nz(s.ws)); x.ws = q.reduce((a, s) => a + s.ws, 0) / (q.length || 1); } x.beta = x.L.reduce((a, s) => a + (s.beta || 1), 0) / n; return x; }).sort((a, b) => b.L.length - a.L.length); })();
 
 const css = document.createElement('style'); css.textContent = `
 .bx{position:relative;border-radius:22px;overflow:hidden;background:radial-gradient(120% 140% at 0% 0%,#0E2A6B 0%,#071334 55%,#050B22 100%);color:#fff;box-shadow:0 24px 60px rgba(7,19,52,.28);isolation:isolate}

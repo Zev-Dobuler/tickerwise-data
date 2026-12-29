@@ -509,3 +509,11 @@ Rule from Zev: no table with a Forward P/E may miss P/E. `window.twPE` (app5) gi
 - **`tw-load.js` (on Wix)**: files of one commit are kept by the browser, so a second visit does not download 4 MB again; the four base scripts start loading at once. Copies in `archive/loader/`.
 - **`kit/fin_fix.py`** (run.sh): repairs share counts filed in thousands or millions (McDonald's showed 1,000 shares and an EPS of $3 million).
 - **`site/app26.js`**: the Valuation page showed forward P/E 20.1 on a direct visit, 17.2 everywhere else. Fixed.
+
+## Fund scores (Zev, approved December 29th, 2026)
+- A fund is graded by the companies inside it. `kit/etf.py` runs in run.sh between bundles.py and snap.py: Earnings, Growth, Profitability and Financial Health = weighted averages of the holdings, Momentum = the fund's own price, one decimal. Under 80% graded, or IAU, BITX, TQQQ: no score (`ws` null). Results in `pub.NX.EF`. Full method: project doc claude/etf-scores-preview.md.
+- If the log says "etf FAILED", every fund shows a dash that night. Fix it and rerun; never put the old 5s back.
+- Holdings: `etf_hold.json`, refreshed weekly (scheduled task "Tickerwise: weekly fund holdings") with `kit/etf_hold.js` in the browser and `kit/etf_hold.py`. Zacks has the full lists but runs up to a month behind, so the newest top 25 from stockanalysis.com go on top. "etf WARNING: holdings older than 45 days" = the weekly task is failing.
+- Same letters, other company: PRU in GDX is Perseus Mining. etf_hold.py prints "CHECK names" when it meets a new one.
+- Site: app102 (reason and graded share on fund pages, How We Score, turns empty scores into a dash). Any new code that prints `s.ws` must handle null. app14 `hist()` and app100 hide fund scores before December 29th, 2026 (other method); score moves under half a point are not reported as changes.
+- Score Record: rec.py leaves funds out, so companies and funds stay apart. The early weeks before December 29th, 2026 keep them, as published.

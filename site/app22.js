@@ -49,7 +49,7 @@ const css = document.createElement('style'); css.textContent = `
 /* ================= THESIS TRACKER ================= */
 const TH = () => jget('tw_thesis', {});
 function health(t, x) { const s = BY[t], l = last(t), fails = [], warns = []; if (!s) return { st: 'wt', f: ['not covered'], w: [] };
-  if (nz(x.minScore) && x.minScore !== '' && s.ws < +x.minScore) fails.push(`score fell to ${s.ws} (your floor: ${x.minScore})`); else if (nz(x.minScore) && x.minScore !== '' && s.ws === +x.minScore) warns.push(`score is at your floor (${s.ws})`);
+  if (nz(s.ws) && nz(x.minScore) && x.minScore !== '' && s.ws < +x.minScore) fails.push(`score fell to ${s.ws} (your floor: ${x.minScore})`); else if (nz(x.minScore) && x.minScore !== '' && s.ws === +x.minScore) warns.push(`score is at your floor (${s.ws})`);
   if (x.stop && l && l.c < +x.stop) fails.push(`price ${usd(l.c)} is below your sell line ${usd(+x.stop)}`);
   if (x.target && l && l.c >= +x.target) warns.push(`hit your target ${usd(+x.target)}: time to re-check`);
   if (x.noMiss) { const h = ((s.earn || {}).h || [])[0]; if (h && h.d >= (x.at || '') && h.e < h.ee) fails.push(`missed earnings on ${dfmt(h.d)}`); }
