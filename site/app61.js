@@ -19,7 +19,7 @@
           L.push({ h, go, i: (a.querySelector('i') || {}).textContent || '', n: (!go && NAME[h]) || ((a.querySelector('b') || {}).textContent || '').replace(/\s*🔒\s*/g, '').replace(/\s+New$/, '').trim(), d: ((a.querySelector('small') || {}).textContent || '').trim() }); });
         if (L.length) G.push({ g: ((c.querySelector('h5') || {}).textContent || '').trim(), L }); });
       /* a tab only, not in the Research menu (Zev, December 25th, 2026): the menu link lives under Trading */
-      const FI = mk === 'Research' && G.find(g => g.g === 'Find Ideas'); if (FI) FI.L.push({ h: '#/strategies', go: '', i: '🧪', n: 'Strategy Lab', d: '23 strategies race. See what each one is buying' });
+      const FI = mk === 'Research' && G.find(g => g.g === 'Find Ideas'); if (FI && !FI.L.some(x => x.h === '#/strategies')) FI.L.push({ h: '#/strategies', go: '', i: '🧪', n: 'Strategy Lab', d: '23 strategies race. See what each one is buying' });
       if (G.length) out[mk] = G; });
     if (out.Markets && out.Research) CACHE = out; return out; };
   const cur = () => { const p = location.hash.replace(/^#\/?/, '').split(/[?#]/)[0].split('/').filter(Boolean); return { two: '#/' + p.slice(0, 2).join('/'), one: '#/' + (p[0] || ''), first: p[0] || '' }; };
