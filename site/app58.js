@@ -97,6 +97,7 @@
   const crumbs = () => { const raw = location.hash.replace(/^#\/?/, '').split(/[?#]/)[0], p = raw.split('/').filter(Boolean), k = p[0] || ''; if (!k) return null;
     const h = '#/' + p.slice(0, 2).join('/'), g = group(h) || group('#/' + k);
     if (k === 'stock') return null; /* stock pages already have their own breadcrumb (Home / sector / ticker) */
+    { const ck = p.length < 2 && window.TWCKPATH && window.TWCKPATH(k), t1 = ck && $('#app .page-h h1'); if (ck) return t1 ? [['#/', 'Home'], ck, ['', t1.childNodes[0].textContent.trim()]] : null; } /* app108 */
     if (p.length < 2 && !g) return null;
     const h1 = $('#app .page-h h1'), title = h1 ? h1.childNodes[0] && h1.childNodes[0].textContent.trim() || h1.textContent.trim() : '';
     const C = [['#/', 'Home']]; if (g) C.push(['', g]);
@@ -105,7 +106,7 @@
   const crumb = () => { const C = crumbs(); $$('.tw-crumb').forEach(e => { if (!C || e.dataset.k !== location.hash) e.remove(); }); if (!C) return;
     const tgt = $('#app .page-h .wrap'); if (!tgt || $('.tw-crumb', tgt)) return;
     const n = document.createElement('nav'); n.className = 'tw-crumb'; n.setAttribute('aria-label', 'Breadcrumb'); n.dataset.k = location.hash;
-    n.innerHTML = C.map((c, i) => i === C.length - 1 ? `<span aria-current="page">${esc(c[1])}</span>` : c[0] ? `<a href="${c[0]}">${esc(c[1])}</a>` : `<span>${esc(c[1])}</span>`).join('<i aria-hidden="true">›</i>');
+    n.innerHTML = C.map((c, i) => i === C.length - 1 ? `<span aria-current="page">${esc(c[1])}</span>` : c[0] ? `<a href="${c[0]}"${window.TWCKPATH && window.TWCKPATH(location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0]) && c[0] !== '#/' ? ' data-tooltab' : ''}>${esc(c[1])}</a>` : `<span>${esc(c[1])}</span>`).join('<i aria-hidden="true">›</i>');
     tgt.prepend(n); };
 
   /* 4. Keyboard and screen-reader access for the header menus */

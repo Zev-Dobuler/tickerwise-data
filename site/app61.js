@@ -40,7 +40,7 @@
   const paint = () => { const w = which(), ph = $('#app .page-h .wrap') || $('#app .tr-hero .wrap'); const old = $('#tw-tb');
     if (!w || !ph) { if (old && (!ph || !ph.contains(old))) old.remove(); return; }
     if (old && ph.contains(old) && old.dataset.k === location.hash) return; if (old) old.remove();
-    const G = groups()[w.mk]; const n = document.createElement('nav'); n.id = 'tw-tb'; n.className = 'tw-tb'; n.dataset.k = location.hash; n.setAttribute('aria-label', w.mk + ' sections');
+    const GA = groups()[w.mk], G = w.mk === 'Research' ? GA.filter(g => g.L.some(x => x.h === w.act && !x.go)).slice(0, 1) : GA; /* Research pages show only the row they are in (Zev, December 29th, 2026: too many tabs); the menu still has everything */ if (!G.length) return; const n = document.createElement('nav'); n.id = 'tw-tb'; n.className = 'tw-tb'; n.dataset.k = location.hash; n.setAttribute('aria-label', w.mk + ' sections');
     n.innerHTML = G.map(g => `<div class="tw-tbg" role="group" aria-label="${esc(g.g)}"><span class="tw-tbl">${esc(g.g)}</span>${g.L.map(x => { const on = x.h === w.act && !x.go; return `<a class="tw-tbt${on ? ' on' : ''}" href="${x.h}"${x.go ? ` data-tgo="${esc(x.go)}"` : ''} title="${esc(x.d)}"${on ? ' aria-current="page"' : ''}><i aria-hidden="true">${x.i}</i>${esc(x.n)}</a>`; }).join('')}</div>`).join('');
     ph.appendChild(n); ph.classList.add('tw-tb-on');
     const a = n.querySelector('.tw-tbt.on'); /* again after the fonts are in: they widen the tabs. Stops as soon as the visitor touches the row */

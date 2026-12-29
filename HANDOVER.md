@@ -571,3 +571,9 @@ Zev asked for exactly 800 companies. The 26 biggest we lacked were added, all fo
 - Testing a branch: `sessionStorage.tw_ref = <40-character sha>` makes app105 and app107 read their data from that commit.
 - The purple Upgraded Plan badge in card titles is styled in app105 (white text, level with the title).
 - As One Company opens the funds up (Zev, December 29th, 2026): every holding of a fund with a list in etf_hold.json counts for its weight (`TWFUND` from app105). The top line always says how much of the portfolio is counted and what is left out: he compared the total with his portfolio value and they must add up.
+
+## Portfolio Check moved to the visitor's own pages (app108.js, Zev, December 29th, 2026)
+- **STANDING RULE (Zev, go on record): anything changed in My Portfolio is also changed in My Watchlist and in My Built Portfolios.** Cards added through `__mpAfter` cover Portfolio and Built; the watchlist needs `TWPTW` and its own MAP in app80.
+- X-Ray, Risk Scan, Crash Test, Fire Drill and Correlation are one card in the Tools tab of all three pages (`TWCKCARD`). `TWCK()` = the list being checked (`sessionStorage.tw_ck`), read by app17, app19, app107 and the path on top (app58).
+- The Research menu has one line, `#/portfolio-check`: opens the Tools tab of My Portfolio, else My Watchlist, else a built portfolio, else a page that sends people to Build My Portfolio.
+- Research pages show only the row of tabs they are in (app61). Markets pages still show all three rows.
