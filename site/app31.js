@@ -30,9 +30,12 @@ const LIM = () => { const L = (window.TWA && window.TWA.limits) || { guest: 3, f
 const pop = (kind, lim) => { if (window.TWA && window.TWA.limitPop) window.TWA.limitPop(kind, lim); else alert('Create a free account to add more.'); };
 
 /* ---------- data ---------- */
-function load() { let st = jget(K, null); if (!st || !Array.isArray(st.list) || !st.list.length) st = { cur: 'p1', list: [{ id: 'p1', name: 'My Portfolio', tx: [], div: [] }] };
+/* My Built Portfolios (Zev, December 29th, 2026: "exactly like my portfolio, the same views"): app104 puts the saved portfolio in window.TWBP as a locked portfolio (lock, cash, top, end, extra, wire). It is only used while its page is open, is never saved, and never mixes with tw_port. */
+const BP = () => window.TWBP && /^#\/build-my-portfolio\/saved/.test(location.hash) ? window.TWBP : null;
+window.TWPFON = () => /^#\/myportfolio/.test(location.hash) || !!BP();
+function load() { const bp = BP(); if (bp) return { cur: bp.id, list: [bp] }; let st = jget(K, null); if (!st || !Array.isArray(st.list) || !st.list.length) st = { cur: 'p1', list: [{ id: 'p1', name: 'My Portfolio', tx: [], div: [] }] };
   st.list.forEach(P => { P.tx = P.tx || []; P.div = P.div || []; }); if (!st.list.find(P => P.id === st.cur)) st.cur = st.list[0].id; return st; }
-const save = st => jset(K, st);
+const save = st => { if (!st.list.some(P => P.lock)) jset(K, st); };
 const cur = st => st.list.find(P => P.id === st.cur) || st.list[0];
 const allTickers = st => [...new Set(st.list.flatMap(P => P.tx.filter(x => x.k === 'b').map(x => x.t)))];
 
@@ -51,10 +54,11 @@ function calc(P) {
     return Object.assign(h, { q, cost, avg: q ? cost / q : null, px, val, s, day: l && p && q ? q * (l.c - p.c) : null, dayP: l && p ? (l.c / p.c - 1) * 100 : null,
       un: val != null ? val - cost : null, unP: val != null && cost ? (val / cost - 1) * 100 : null, ltQ, unLT, unST: px != null ? (val - cost) - unLT : null,
       first: h.lots.length ? h.lots[0].d : null }); });
-  const open = H.filter(h => h.q > 1e-9), tot = open.reduce((a, h) => a + (h.val || 0), 0);
+  const cash = P.cash || 0, open = H.filter(h => h.q > 1e-9), tot = open.reduce((a, h) => a + (h.val || 0), cash);
+  if (P.lock) open.forEach(h => { const l = last(h.t); if (l && h.first && dnum(h.first) >= l.d) h.day = 0; }); /* bought at that close, so that day's move isn't yours */
   open.forEach(h => { h.w = tot && h.val != null ? h.val / tot * 100 : null; });
   const divT = P.div.reduce((a, d) => a + (+d.a || 0), 0), real = H.reduce((a, h) => a + h.real, 0);
-  return { H, open: open.sort((a, b) => (b.val || 0) - (a.val || 0)), closed: H.filter(h => h.q <= 1e-9), tot, cost: open.reduce((a, h) => a + h.cost, 0),
+  return { H, open: open.sort((a, b) => (b.val || 0) - (a.val || 0)), closed: H.filter(h => h.q <= 1e-9), tot, cash, cost: open.reduce((a, h) => a + h.cost, cash),
     day: open.reduce((a, h) => a + (h.day || 0), 0), real, realLT: H.reduce((a, h) => a + h.realLT, 0), realST: H.reduce((a, h) => a + h.realST, 0), divT };
 }
 const sharesOn = (P, t, d, skipId) => P.tx.filter(x => x.t === t && x.d <= d && x.id !== skipId).reduce((a, x) => a + (x.k === 'b' ? +x.q : -x.q), 0);
@@ -158,7 +162,7 @@ const daysTo = s => /^\d{4}-\d{2}-\d{2}$/.test(s || '') ? dnum(s) - dnum(today()
 let SORT = ['val', -1], FORM = { k: 'b' };
 function page() {
   const st = load(), P = cur(st), R = calc(P), lim = LIM(), nT = allTickers(st).length;
-  document.title = 'My Portfolio — Tickerwise';
+  if (!P.lock) document.title = 'My Portfolio — Tickerwise';
   const sel = `<div class="mp-bar"><select id="mp-sel" aria-label="Choose portfolio">${st.list.map(x => `<option value="${esc(x.id)}"${x.id === P.id ? ' selected' : ''}>${esc(x.name)}</option>`).join('')}</select>
     <button class="mp-btn g s" id="mp-new" type="button">+ New Portfolio${paid() ? '' : ' (Pro)'}</button><button class="mp-btn g s" id="mp-ren" type="button">Rename</button>${st.list.length > 1 ? '<button class="mp-btn g s" id="mp-del" type="button">Delete Portfolio</button>' : ''}</div>`;
   const totRet = (R.tot - R.cost) + R.real + R.divT, unP = R.cost ? (R.tot / R.cost - 1) * 100 : null;
@@ -174,6 +178,7 @@ function page() {
     <div><span>Total Return</span><b class="${cl(totRet)}">${usd0(totRet)}</b><small>unrealized + realized + dividends</small></div>
     <div title="Each stock's upside to its average analyst price target, weighted by how much of your portfolio it is."><span>Portfolio Upside</span><b class="${cl(upW && upW.v)}">${upW ? pct(upW.v) : '—'}</b><small>${upW ? 'to analyst targets, value-weighted' + (upW.cov < 99 ? ' (' + Math.round(upW.cov) + '% of value has targets)' : '') : 'no analyst targets yet'}</small></div>
     <div title="Average exposure to the 12 risks on each stock's risk radar (1 = low, 10 = high), weighted by value. Beta is also value-weighted (the market = 1.00)."><span>Portfolio Risk</span><b style="color:${riskCol(rkW && rkW.v)}">${rkW ? rkW.v.toFixed(1) + '/10' : '—'}</b><small>${rkW ? riskLab(rkW.v) + ' · ' : ''}value-weighted${btW ? ' · beta ' + btW.v.toFixed(2) : ''}</small></div></div>`;
+  if (P.lock) { lockPage(st, P, R, { unP, upW, rkW, btW }); return; }
   const empty = !P.tx.length;
   app.innerHTML = head('My Portfolio', 'The stocks you actually own: every buy and sell, your real gains, how you compare with the S&P 500, and what needs your attention. Separate from your Watchlist (stocks you follow) and Paper Trading (practice money).', sel) + wrapS(`
     <div id="mp-strip"></div>
@@ -197,6 +202,24 @@ function page() {
   mkStrip();
   if (!empty && window.__mpAfter) setTimeout(() => window.__mpAfter(st, P, R), 0); /* app32 insights */
 }
+
+/* a saved portfolio from Build My Portfolio: the same cards as My Portfolio, without anything that edits it */
+function lockPage(st, P, R, z) { const m = P.m, r = P.r, vs = v => m * (r.me - v) / 100, box = (n, v) => `<div><span>${n}</span><b class="${r.n ? cl(+vs(v).toFixed(2)) : ''}">${r.n && vs(v) > .005 ? '+' : ''}${usd0(r.n ? vs(v) : 0)}</b><small>${r.n ? pct(r.me - v) + ' ' + (r.me >= v ? 'ahead' : 'behind') : 'starts tonight'}</small></div>`, wait = '<p style="margin:0;font-size:15px;line-height:1.55">⏳ It starts with the next closing prices.</p>';
+  const kp = `<div class="mp-k mp-k7">
+    <div><span>Portfolio Value</span><b>${usd0(R.tot)}</b><small>${R.open.length} holding${R.open.length === 1 ? '' : 's'}${R.cash ? ' + ' + usd(R.cash, 0) + ' cash' : ''} at last close</small></div>
+    <div><span>Today</span><b class="${cl(R.day)}">${usd0(R.day)}</b><small>${pct(R.tot - R.day ? R.day / (R.tot - R.day) * 100 : null, 2)}</small></div>
+    <div><span>Unrealized Gain</span><b class="${r.n ? cl(R.tot - R.cost) : ''}">${usd0(r.n ? R.tot - R.cost : 0)}</b><small>${r.n ? pct(z.unP) : '0.0%'} on ${usd(R.cost, 0)}</small></div>
+    ${box('Vs Calculator', r.tw)}${box('Vs S&amp;P 500', r.sp)}
+    <div title="Each stock's upside to its average analyst price target, weighted by how much of the portfolio it is."><span>Portfolio Upside</span><b class="${cl(z.upW && z.upW.v)}">${z.upW ? pct(z.upW.v) : '—'}</b><small>${z.upW ? 'to analyst targets, value-weighted' : 'no analyst targets yet'}</small></div>
+    <div title="Average exposure to the 12 risks on each stock's risk radar (1 = low, 10 = high), weighted by value."><span>Portfolio Risk</span><b style="color:${riskCol(z.rkW && z.rkW.v)}">${z.rkW ? z.rkW.v.toFixed(1) + '/10' : '—'}</b><small>${z.rkW ? riskLab(z.rkW.v) + ' · ' : ''}value-weighted${z.btW ? ' · beta ' + z.btW.v.toFixed(2) : ''}</small></div></div>`;
+  window.__mvR = R;
+  app.innerHTML = P.top + wrapS(`${kp}${r.n ? movers(R) : card('What Moved Your Portfolio', '', wait)}${dfh(R)}${attention(R)}
+    ${card('Your Holdings', R.open.length + ' stock' + (R.open.length === 1 ? '' : 's') + (R.cash ? ' + ' + usd(R.cash, 0) + ' in cash' : ''), holdings(R), 'mp-hold')}
+    <div class="mp-2">${card('Your Portfolio vs The S&amp;P 500', 'and the calculator’s version, since the day you saved it', '<div id="mp-bench"></div>')}${card('Allocation', 'by value', alloc(R))}</div>
+    ${card('Check This Portfolio', 'Portfolio Check tools, filled in for you', `<p style="margin:0 0 12px;font-size:14px;line-height:1.55">Run the full check-up on these stocks without typing them again.</p><div class="mp-bar"><button class="mp-btn" id="mp-xr" type="button">🩻 X-Ray</button><button class="mp-btn g" id="mp-rs" type="button">🛡️ Risk Scan</button><button class="mp-btn g" id="mp-ct" type="button">💥 Crash Test</button></div>`)}
+    ${card('Share Without Dollar Amounts', 'optional', `<p style="margin:0 0 12px;font-size:14px;line-height:1.55">Copies the stocks and their percentages, so you can send your mix to a friend.</p><button class="mp-btn g" id="mp-share" type="button">📋 Copy % Breakdown</button>`)}
+    ${card('Trade History', 'everything was bought on the first day', txTable(P))}${P.extra}`).replace('<section class="sec"', '<section class="sec bt-sec"') + P.end;
+  wire(st, P, R); setTimeout(() => bench(P), 30); if (window.__mpAfter) setTimeout(() => window.__mpAfter(st, P, R), 0); if (P.wire) P.wire(); }
 
 function form() { const k = FORM.k;
   return `<div class="mp-f">
@@ -287,7 +310,7 @@ function movers(R) { setTimeout(mvFit, 0); setTimeout(mvFit, 400); const H = (R.
       imp = h.lots.reduce((a, L) => { const from = Math.max(dnum(L.d), S), b = closeOn(h.t, from); return b ? a + L.q * (h.px - b.c) : a; }, 0); }
     return { h, imp, mv }; }).filter(r => r.imp != null && isFinite(r.imp));
   if (!rows.length) return '';
-  const tot = rows.reduce((a, r) => a + r.imp, 0), val = H.reduce((a, h) => a + (h.val || 0), 0), totP = val - tot > 0 ? tot / (val - tot) * 100 : null;
+  const tot = rows.reduce((a, r) => a + r.imp, 0), val = H.reduce((a, h) => a + (h.val || 0), R.cash || 0), totP = val - tot > 0 ? tot / (val - tot) * 100 : null;
   const gross = rows.reduce((a, r) => a + Math.abs(r.imp), 0) || 1, srt = rows.slice().sort((a, b) => Math.abs(b.imp) - Math.abs(a.imp)), top = srt.slice(0, 5), rest = srt.slice(5), restImp = rest.reduce((a, r) => a + r.imp, 0);
   const seg = top.map(r => ({ t: r.h.t, v: r.imp, mv: r.mv, w: Math.abs(r.imp) / gross * 100 })); if (rest.length) seg.push({ t: 'Other', v: restImp, w: rest.reduce((a, r) => a + Math.abs(r.imp), 0) / gross * 100, n: rest.length });
   const lab = { d: 'last trading day', w: 'last week', m: 'last month' }[MOVP];
@@ -509,9 +532,9 @@ function holdings(R) {
     <p class="mp-note">Prices are the last close. Long-term = shares held more than one year (oldest shares count as sold first). Analyst Upside = average analyst price target vs the last close. Yellow = earnings within 14 days.</p></div>`; }
 
 function alloc(R, wl) { const by = (f) => { const o = {}; R.open.forEach(h => { if (h.w == null) return; const k = f(h) || 'Other'; o[k] = (o[k] || 0) + h.w; }); return Object.entries(o).sort((a, b) => b[1] - a[1]); };
-  const sec = by(h => (h.s || {}).sec), th = by(h => (h.s || {}).th), W = [];
+  const cz = L => { if (R.cash && R.tot) { L.push(['Cash', R.cash / R.tot * 100]); L.sort((a, b) => b[1] - a[1]); } return L; }, sec = cz(by(h => (h.s || {}).sec)), th = cz(by(h => (h.s || {}).th)), W = [];
   if (!wl) R.open.filter(h => h.w > 20).forEach(h => W.push(`<b>${esc(h.t)}</b> is ${h.w.toFixed(0)}% of the portfolio: one stock this large can swing your whole result.`));
-  sec.filter(x => x[1] > 40).forEach(x => W.push(`${x[1].toFixed(0)}% is in <b>${esc(x[0])}</b>: a slump in that sector would hit hard.`));
+  sec.filter(x => x[1] > 40 && x[0] !== 'Cash').forEach(x => W.push(`${x[1].toFixed(0)}% is in <b>${esc(x[0])}</b>: a slump in that sector would hit hard.`));
   if (!wl && R.open.length && R.open.length < 5) W.push(`Only ${R.open.length} holding${R.open.length === 1 ? '' : 's'}: consider whether you're diversified enough.`);
   const bars = L => `<div class="mp-al">${L.slice(0, 8).map(([k, v]) => `<div><span>${esc(k)}</span><i style="width:${Math.max(2, v)}%"></i><em>${v.toFixed(1)}%</em></div>`).join('')}</div>`;
   return `<div class="mp-bar" style="margin-bottom:10px"><span class="mp-seg" id="mp-alt"><button type="button" class="on b" data-a="sec">Sector</button><button type="button" class="b" data-a="th">Theme</button></span></div>
@@ -519,7 +542,7 @@ function alloc(R, wl) { const by = (f) => { const o = {}; R.open.forEach(h => { 
     ${W.length ? `<div class="mp-att" style="margin-top:12px">${W.map(w => `<div><span>⚠️</span><span>${w}</span></div>`).join('')}</div>` : `<p class="mp-note">✅ ${wl ? 'No sector is over 40% of your list.' : 'No single stock over 20% and no sector over 40%.'}</p>`}`; }
 
 function txTable(P) { const T = P.tx.slice().sort((a, b) => a.d < b.d ? 1 : a.d > b.d ? -1 : 0);
-  return `<div class="mp-tw"><table class="mp-t mp-tx" style="min-width:640px"><thead><tr><th>Stock</th><th>Type</th><th>Date</th><th>Shares</th><th>Price</th><th>Fees</th><th>Total</th><th></th></tr></thead><tbody>${T.map(x => `<tr><td><b>${esc(x.t)}</b></td><td class="${x.k === 'b' ? 'up' : 'dn'}">${x.k === 'b' ? 'Buy' : 'Sell'}</td><td>${fmtD(x.d)}</td><td>${(+x.q).toLocaleString('en-US')}</td><td>${usd(+x.p)}</td><td>${usd(+x.f || 0)}</td><td>${usd(+x.q * +x.p + (x.k === 'b' ? 1 : -1) * (+x.f || 0))}</td><td><button class="mp-x" data-dt="${esc(x.id)}" title="Delete this trade" aria-label="Delete trade">✕</button></td></tr>`).join('')}</tbody></table></div>`; }
+  return `<div class="mp-tw"><table class="mp-t mp-tx" style="min-width:640px"><thead><tr><th>Stock</th><th>Type</th><th>Date</th><th>Shares</th><th>Price</th><th>Fees</th><th>Total</th><th></th></tr></thead><tbody>${T.map(x => `<tr><td><b>${esc(x.t)}</b></td><td class="${x.k === 'b' ? 'up' : 'dn'}">${x.k === 'b' ? 'Buy' : 'Sell'}</td><td>${fmtD(x.d)}</td><td>${(P.lock ? +(+x.q).toFixed(3) : +x.q).toLocaleString('en-US')}</td><td>${usd(+x.p)}</td><td>${usd(+x.f || 0)}</td><td>${usd(+x.q * +x.p + (x.k === 'b' ? 1 : -1) * (+x.f || 0))}</td><td>${P.lock ? '' : `<button class="mp-x" data-dt="${esc(x.id)}" title="Delete this trade" aria-label="Delete trade">✕</button>`}</td></tr>`).join('')}</tbody></table></div>`; }
 
 function closedTable(R) { return `<div class="mp-tw"><table class="mp-t mp-sm" style="min-width:520px"><thead><tr><th>Stock</th><th>Shares Sold</th><th>Realized Gain</th><th>Long-Term</th><th>Short-Term</th></tr></thead><tbody>${R.closed.map(h => `<tr><td><b>${esc(h.t)}</b></td><td>${(+h.sold.toFixed(4)).toLocaleString('en-US')}</td><td class="${cl(h.real)}">${usd0(h.real)}</td><td class="${cl(h.realLT)}">${usd0(h.realLT)}</td><td class="${cl(h.realST)}">${usd0(h.realST)}</td></tr>`).join('')}</tbody></table></div>`; }
 
@@ -564,6 +587,7 @@ function parseImport(txt) {
 function canAdd(st, t) { if (allTickers(st).includes(t)) return true; const lim = LIM(); if (allTickers(st).length < lim) return true; pop('portfolio', lim); return false; }
 function wire(st, P, R) {
   const rerender = () => { const a = $('.mp-tw'), b = $('#mp-hold .ft-w'), la = a ? a.scrollLeft : 0, lb = b ? b.scrollLeft : 0, y = window.scrollY; page(); const a2 = $('.mp-tw'), b2 = $('#mp-hold .ft-w'); if (a2) a2.scrollLeft = la; if (b2) b2.scrollLeft = lb; window.scrollTo(window.scrollX, y); };
+  if (!P.lock) {
   $('#mp-sel').onchange = e => { st.cur = e.target.value; save(st); rerender(); };
   $('#mp-new').onclick = () => { if (!paid()) { pop('portfolios'); return; } const n = prompt('Name the new portfolio (e.g. IRA, Taxable, Kids):'); if (!n) return; const id = 'p' + uid(); st.list.push({ id, name: n.slice(0, 40), tx: [], div: [] }); st.cur = id; save(st); rerender(); };
   $('#mp-ren').onclick = () => { const n = prompt('Rename this portfolio:', P.name); if (!n) return; P.name = n.slice(0, 40); save(st); rerender(); };
@@ -582,11 +606,12 @@ function wire(st, P, R) {
   $$('[data-dt]').forEach(b => b.onclick = () => { if (!confirm('Delete this trade?')) return; P.tx = P.tx.filter(x => x.id !== b.dataset.dt); save(st); rerender(); });
   $$('[data-dd]').forEach(b => b.onclick = () => { P.div = P.div.filter(x => x.id !== b.dataset.dd); save(st); rerender(); });
   $('#mp-dadd').onclick = () => { const t = $('#mp-dt').value.trim().toUpperCase(), d = $('#mp-dd').value, a = +$('#mp-da').value; if (!t || !d || !(a > 0)) { alert('Enter the stock, date and amount.'); return; } P.div.push({ id: uid(), t, d, a }); save(st); rerender(); };
+  }
   const ss = $('#mp-sortsel'); if (ss) ss.onchange = () => { const k = ss.value; SORT = [k, k === 't' || k === 'er' ? 1 : -1]; rerender(); };
   $$('.mp-t th[data-s]').forEach(th => th.onclick = () => { const k = th.dataset.s; SORT = SORT[0] === k ? [k, -SORT[1]] : [k, k === 't' ? 1 : -1]; rerender(); });
   $$('#mp-alt [data-a]').forEach(b => b.onclick = () => { $$('#mp-alt button').forEach(x => x.classList.toggle('on', x === b)); $('#mp-al-sec').hidden = b.dataset.a !== 'sec'; $('#mp-al-th').hidden = b.dataset.a !== 'th'; });
   const imp2 = $('#mp-imp2'); if (imp2) imp2.onclick = () => { $('#mp-impc').scrollIntoView({ behavior: 'smooth' }); setTimeout(() => $('#mp-csv').focus(), 400); };
-  $('#mp-prev').onclick = () => { const r = parseImport($('#mp-csv').value), box = $('#mp-iprev'), m = $('#mp-imsg');
+  if (!P.lock) $('#mp-prev').onclick = () => { const r = parseImport($('#mp-csv').value), box = $('#mp-iprev'), m = $('#mp-imsg');
     if (!r.out.length) { m.textContent = 'No trades or positions found. Make sure the header row (with "Symbol") is included.'; box.innerHTML = ''; return; }
     const newT = [...new Set(r.out.map(x => x.t))].filter(t => !allTickers(st).includes(t)), room = LIM() - allTickers(st).length;
     m.textContent = `Found ${r.out.length} ${r.kind === 'positions' ? 'positions' : 'trades'}${r.skip.length ? ', skipped ' + r.skip.length + ' other lines (cash, dividends, transfers, totals)' : ''}.`;
@@ -605,10 +630,11 @@ function wire(st, P, R) {
 /* ---------- portfolio vs S&P 500 ---------- */
 let BR = 'all', BM = '$';
 function bench(P) { const box = $('#mp-bench'); if (!box) return; const spy = ser('SPY'); if (!spy.length) { box.innerHTML = '<p class="muted">S&P 500 prices are not available right now.</p>'; return; }
+  if (P.lock && P.r.C.length < 2) { box.innerHTML = '<p class="muted">⏳ The chart starts with the next closing prices.</p>'; return; }
   const tx = P.tx.filter(x => ser(x.t).length).slice().sort((a, b) => a.d < b.d ? -1 : 1); if (!tx.length) { box.innerHTML = '<p class="muted">None of these stocks have price history on Tickerwise yet.</p>'; return; }
-  const d0 = dnum(tx[0].d), days = spy.filter(p => p.d >= d0 - 1).map(p => p.d); if (days.length < 2) { box.innerHTML = '<p class="muted">The chart starts once there is more than one trading day since your first trade.</p>'; return; }
-  const sh = {}; let spyQ = 0, j = 0, inv = 0; const pts = [];
-  days.forEach(d => { while (j < tx.length && dnum(tx[j].d) <= d) { const x = tx[j++], c = closeOn('SPY', dnum(x.d)), amt = +x.q * +x.p + (x.k === 'b' ? 1 : -1) * (+x.f || 0);
+  const d0 = dnum(tx[0].d), days = P.lock ? [0, 1] : spy.filter(p => p.d >= d0 - 1).map(p => p.d); if (days.length < 2) { box.innerHTML = '<p class="muted">The chart starts once there is more than one trading day since your first trade.</p>'; return; }
+  const sh = {}; let spyQ = 0, j = 0, inv = 0; const pts = P.lock ? P.r.C.map(c => [c[0], P.m * (1 + c[1] / 100), P.m * (1 + c[3] / 100), P.m, P.m * (1 + c[2] / 100)]) : []; /* locked: you, the S&P 500, money in, the calculator */
+  if (!P.lock) days.forEach(d => { while (j < tx.length && dnum(tx[j].d) <= d) { const x = tx[j++], c = closeOn('SPY', dnum(x.d)), amt = +x.q * +x.p + (x.k === 'b' ? 1 : -1) * (+x.f || 0);
       sh[x.t] = (sh[x.t] || 0) + (x.k === 'b' ? +x.q : -x.q); if (c) spyQ += (x.k === 'b' ? 1 : -1) * amt / c.c; inv += x.k === 'b' ? amt : -amt; }
     let v = 0; Object.entries(sh).forEach(([t, q]) => { if (q > 1e-9) { const c = closeOn(t, d); if (c) v += q * c.c; } }); const s = closeOn('SPY', d); pts.push([d, v, s ? Math.max(0, spyQ) * s.c : null, inv]); });
   /* Rule for everyone (Zev, December 29th, 2026): a portfolio starts at the first amount of money that was in it, never at 0, so both lines start together at that amount and use the full height. A first amount far from the first close is an imported old cost, not a deposit of that day: then the line starts at the first close. */
@@ -616,21 +642,21 @@ function bench(P) { const box = $('#mp-bench'); if (!box) return; const spy = se
   if (pts.length < 2) { box.innerHTML = '<p class="muted">The chart starts once there is more than one trading day since your first trade.</p>'; return; }
   const cut = { '1m': 31, '3m': 92, 'ytd': (() => { const d = new Date(); return Math.floor((Date.now() - Date.UTC(d.getFullYear(), 0, 1)) / 864e5) + 1; })(), '1y': 366 }[BR], lastD = pts[pts.length - 1][0];
   let P0 = pts.filter(p => p[2] != null && (!cut || p[0] >= lastD - cut)); if (P0.length < 2) P0 = pts.filter(p => p[2] != null);
-  if (BM === '%') { const b = P0[0]; let inv0 = b[3], v0 = b[1], s0 = b[2]; P0 = P0.map(p => { const flow = p[3] - inv0; return [p[0], v0 + flow > 0 ? (p[1] / (v0 + flow) - 1) * 100 : 0, s0 + flow > 0 ? (p[2] / (s0 + flow) - 1) * 100 : 0, p[3]]; }); }
-  const P1 = P0, W = Math.max(300, Math.min(760, Math.round(box.clientWidth || 760))), Hh = W < 500 ? 230 : 260, rawMx = Math.max(...P1.map(p => Math.max(p[1], p[2]))), rawMn = Math.min(...P1.map(p => Math.min(p[1], p[2]))), pad = (rawMx - rawMn) * 0.08 || 1, mx = rawMx + pad, mn = BM === '%' ? rawMn - pad : Math.max(0, rawMn - pad), fv = v => BM === '%' ? pct(v) : usd0(v);
+  if (BM === '%') { const b = P0[0]; let inv0 = b[3], v0 = b[1], s0 = b[2]; P0 = P0.map(p => { const flow = p[3] - inv0; return [p[0], v0 + flow > 0 ? (p[1] / (v0 + flow) - 1) * 100 : 0, s0 + flow > 0 ? (p[2] / (s0 + flow) - 1) * 100 : 0, p[3], p[4] != null ? (p[4] / b[4] - 1) * 100 : null]; }); }
+  const P1 = P0, W = Math.max(300, Math.min(760, Math.round(box.clientWidth || 760))), Hh = W < 500 ? 230 : 260, KC = P1[0][4] != null, rawMx = Math.max(...P1.map(p => Math.max(p[1], p[2], KC ? p[4] : p[1]))), rawMn = Math.min(...P1.map(p => Math.min(p[1], p[2], KC ? p[4] : p[1]))), pad = (rawMx - rawMn) * 0.08 || 1, mx = rawMx + pad, mn = BM === '%' ? rawMn - pad : Math.max(0, rawMn - pad), fv = v => BM === '%' ? pct(v) : usd0(v);
   const xs = d => (d - P1[0][0]) / Math.max(1, P1[P1.length - 1][0] - P1[0][0]) * (W - 70) + 4, ys = v => Hh - 26 - (v - mn) / Math.max(1, mx - mn) * (Hh - 40);
   const path = k => P1.map((p, i) => (i ? 'L' : 'M') + xs(p[0]).toFixed(1) + ' ' + ys(p[k]).toFixed(1)).join('');
   const L = P1[P1.length - 1], diff = L[1] - L[2], ticks = [0, .25, .5, .75, 1].map(f => { const v = mn + (mx - mn) * f; return `<line x1="0" x2="${W - 64}" y1="${ys(v)}" y2="${ys(v)}" stroke="#EEF2F7"/><text x="${W - 60}" y="${ys(v) + 4}" font-size="11" fill="#94A3B8">${BM === '%' ? pct(v, 0) : v >= 1e4 ? '$' + (v / 1000).toFixed(mx - mn < 8e3 ? 1 : 0) + 'K' : usd0(v)}</text>`; }).join('');
   const lab = [[P1[0], 'start'], [P1[Math.floor(P1.length / 2)], 'middle'], [L, 'end']].map(([p, a]) => `<text x="${xs(p[0])}" y="${Hh - 6}" font-size="11" fill="#94A3B8" text-anchor="${a}">${fmtD(dstr(p[0]))}</text>`).join('');
   const ctl = `<div class="mp-bar" style="margin-bottom:8px;justify-content:space-between"><span class="mp-seg" id="mp-br">${[['1m', '1M'], ['3m', '3M'], ['ytd', 'YTD'], ['1y', '1Y'], ['all', 'All']].map(([k, n]) => `<button type="button" class="b${BR === k ? ' on' : ''}" data-br="${k}" style="padding:7px 10px;font-size:12.5px">${n}</button>`).join('')}</span><span class="mp-seg" id="mp-bm">${['$', '%'].map(k => `<button type="button" class="b${BM === k ? ' on' : ''}" data-bm="${k}" style="padding:7px 12px;font-size:12.5px">${k === '$' ? 'Value' : 'Return %'}</button>`).join('')}</span></div>`;
-  box.innerHTML = ctl + `<svg class="mp-ch" viewBox="0 0 ${W} ${Hh}" role="img" aria-label="Portfolio value vs the S&P 500">${ticks}${lab}<path d="${path(2)}" fill="none" stroke="#94A3B8" stroke-width="2.2" stroke-dasharray="5 4"/><path d="${path(1)}" fill="none" stroke="#2F6FDE" stroke-width="2.6"/><circle cx="${xs(L[0])}" cy="${ys(L[1])}" r="4.5" fill="#2F6FDE"/><circle cx="${xs(L[0])}" cy="${ys(L[2])}" r="4.5" fill="#94A3B8"/><line id="mp-hv" y1="10" y2="${Hh - 26}" stroke="#CBD5E1" opacity="0"/></svg>
-    <div class="mp-lg"><span><i style="background:#2F6FDE"></i>Your portfolio <b>${fv(L[1])}</b></span><span><i style="background:#94A3B8"></i>Same money in the S&amp;P 500 <b>${fv(L[2])}</b></span></div>
-    <p style="margin:10px 0 0;font-size:14.5px"><b class="${cl(diff)}">${diff >= 0 ? 'Ahead of' : 'Behind'} the S&amp;P 500 by ${BM === '%' ? Math.abs(diff).toFixed(1) + ' points' : usd0(Math.abs(diff))}</b>${BM === '%' ? '' : ` <span class="muted">(${pct(L[2] ? (L[1] / L[2] - 1) * 100 : null)})</span>`} <span class="muted">· ${{ '1m': 'past month', '3m': 'past 3 months', ytd: 'this year', '1y': 'past year', all: 'since your first trade' }[BR]}</span></p><div id="mp-bt" class="mp-note"></div>
-    <p class="mp-note">Each buy is matched by buying the S&amp;P 500 (SPY) with the same dollars on the same day, and each sale by selling the same dollars. Stocks Tickerwise doesn't cover are left out of both lines. Dividends are not included in either line.</p>`;
+  box.innerHTML = ctl + `<svg class="mp-ch" viewBox="0 0 ${W} ${Hh}" role="img" aria-label="Portfolio value vs the S&P 500">${ticks}${lab}${KC ? `<path d="${path(4)}" fill="none" stroke="#059669" stroke-width="2.4"/><circle cx="${xs(L[0])}" cy="${ys(L[4])}" r="4.5" fill="#059669"/>` : ''}<path d="${path(2)}" fill="none" stroke="#94A3B8" stroke-width="2.2" stroke-dasharray="5 4"/><path d="${path(1)}" fill="none" stroke="#2F6FDE" stroke-width="2.6"/><circle cx="${xs(L[0])}" cy="${ys(L[1])}" r="4.5" fill="#2F6FDE"/><circle cx="${xs(L[0])}" cy="${ys(L[2])}" r="4.5" fill="#94A3B8"/><line id="mp-hv" y1="10" y2="${Hh - 26}" stroke="#CBD5E1" opacity="0"/></svg>
+    <div class="mp-lg"><span><i style="background:#2F6FDE"></i>Your portfolio <b>${fv(L[1])}</b></span>${KC ? `<span><i style="background:#059669"></i>The calculator’s <b>${fv(L[4])}</b></span>` : ''}<span><i style="background:#94A3B8"></i>Same money in the S&amp;P 500 <b>${fv(L[2])}</b></span></div>
+    <p style="margin:10px 0 0;font-size:14.5px"><b class="${cl(diff)}">${diff >= 0 ? 'Ahead of' : 'Behind'} the S&amp;P 500 by ${BM === '%' ? Math.abs(diff).toFixed(1) + ' points' : usd0(Math.abs(diff))}</b>${BM === '%' ? '' : ` <span class="muted">(${pct(L[2] ? (L[1] / L[2] - 1) * 100 : null)})</span>`} <span class="muted">· ${{ '1m': 'past month', '3m': 'past 3 months', ytd: 'this year', '1y': 'past year', all: P.lock ? 'since the first day' : 'since your first trade' }[BR]}</span></p><div id="mp-bt" class="mp-note"></div>
+    ${KC ? `<p style="margin:4px 0 0;font-size:14.5px"><b class="${Math.abs(L[1] - L[4]) < .005 ? '' : cl(L[1] - L[4])}">${Math.abs(L[1] - L[4]) < .005 ? (P.s === 100 ? 'You kept the calculator’s version, so the two move together' : 'Level with the calculator’s version') : `${L[1] > L[4] ? 'Ahead of' : 'Behind'} the calculator’s version by ${BM === '%' ? Math.abs(L[1] - L[4]).toFixed(1) + ' points' : usd0(Math.abs(L[1] - L[4]))}`}</b></p><p class="mp-note">All three start with the same pretend money on the same day and are never touched again. Dividends are not included in any of them.</p>` : ''}<p class="mp-note"${KC ? ' hidden' : ''}>Each buy is matched by buying the S&amp;P 500 (SPY) with the same dollars on the same day, and each sale by selling the same dollars. Stocks Tickerwise doesn't cover are left out of both lines. Dividends are not included in either line.</p>`;
   const svg = $('svg', box), hv = $('#mp-hv', box), bt = $('#mp-bt', box);
   $$('[data-br]', box).forEach(b => b.onclick = () => { BR = b.dataset.br; bench(P); }); $$('[data-bm]', box).forEach(b => b.onclick = () => { BM = b.dataset.bm; bench(P); });
   svg.style.touchAction = 'pan-y'; const hov = e => { const r = svg.getBoundingClientRect(), x = (e.clientX - r.left) / r.width * W; let best = P1[0]; P1.forEach(p => { if (Math.abs(xs(p[0]) - x) < Math.abs(xs(best[0]) - x)) best = p; });
-    hv.setAttribute('x1', xs(best[0])); hv.setAttribute('x2', xs(best[0])); hv.setAttribute('opacity', 1); bt.innerHTML = `<b>${fmtD(dstr(best[0]))}</b>: your portfolio ${fv(best[1])} · S&amp;P 500 ${fv(best[2])}`; }; svg.addEventListener('pointermove', hov); svg.addEventListener('pointerdown', hov);
+    hv.setAttribute('x1', xs(best[0])); hv.setAttribute('x2', xs(best[0])); hv.setAttribute('opacity', 1); bt.innerHTML = `<b>${fmtD(dstr(best[0]))}</b>: your portfolio ${fv(best[1])}${KC ? ' · the calculator’s ' + fv(best[4]) : ''} · S&amp;P 500 ${fv(best[2])}`; }; svg.addEventListener('pointermove', hov); svg.addEventListener('pointerdown', hov);
   svg.addEventListener('pointerleave', e2 => { if (e2.pointerType === 'mouse') { hv.setAttribute('opacity', 0); bt.innerHTML = ''; } }); }
 
 /* score drops over the last week (for Needs Attention) */

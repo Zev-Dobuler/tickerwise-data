@@ -65,7 +65,7 @@ const css = document.createElement('style'); css.textContent = `
 #hm-journey .hm-j{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}#hm-journey .hm-j a{padding:14px 12px!important;min-width:0}#hm-journey .hm-j p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 }`; document.head.appendChild(css);
 const route = () => decodeURIComponent(location.hash.replace(/^#\/?/, '').split(/[?#]/)[0]).replace(/\/$/, '');
-const OWN = /^(stock|myportfolio|watchlist|my-agents|paper|social|account|draft|insights\/a|investors\/)/;
+const OWN = /^(stock|myportfolio|build-my-portfolio\/saved|watchlist|my-agents|paper|social|account|draft|insights\/a|investors\/)/;
 const openSet = new Set(); let cur = null;
 const more = (host, n, tot, what) => { let b = host.nextElementSibling; if (!b || !b.classList.contains('m99')) { b = document.createElement('button'); b.type = 'button'; b.className = 'm99'; host.after(b); b.onclick = () => { const H = b.previousElementSibling; H.classList.toggle('all99'); if (!H.classList.contains('all99')) H.scrollIntoView({ block: 'center' }); tick(); }; } const t = host.classList.contains('all99') ? 'Show Fewer' : `Show All ${tot.toLocaleString('en-US')}${what || ''}`; if (b.textContent !== t) b.textContent = t; b.style.display = tot > n ? '' : 'none'; };
 function limits(ph) { const n = ph ? 10 : 25;
