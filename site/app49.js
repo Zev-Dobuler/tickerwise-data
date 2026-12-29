@@ -99,7 +99,7 @@ const G = [
  ['Market Capitalization', 'Valuation', 'A company’s total stock market value: share price times number of shares. It is the quickest way to compare company size.', 'A $50 stock with 2 billion shares has a market cap of $100 billion.'],
  ['Market Maker', 'Trading', 'A firm that stands ready to buy and sell a stock all day, posting both a bid and an ask. It earns the small difference and keeps trading smooth.'],
  ['Market Order', 'Trading', 'An order to buy or sell right away at the best price available. It almost always fills, but in a fast or thin market the price you get can differ from the last quote.'],
- ['Market Timing', 'Basics', 'Trying to jump in before prices rise and out before they fall. Few people manage it consistently, and missing a handful of the best days can sharply cut long-term returns.', null, ['#/best-days', 'Best and worst days']],
+ ['Market Timing', 'Basics', 'Trying to jump in before prices rise and out before they fall. Few people manage it consistently, and missing a handful of the best days can sharply cut long-term returns.', null, ['#/stay-invested', 'What missing the best days costs']],
  ['Momentum', 'Technical', 'The tendency of stocks that have been rising to keep rising for a while, and fallers to keep falling. Momentum investors try to ride those trends.'],
  ['Moving Average', 'Technical', 'The average closing price over a set number of days, redrawn each day so it “moves.” The 50-day and 200-day averages are the most watched trend lines.'],
  ['Moving Average Convergence Divergence (MACD)', 'Technical', 'A momentum indicator built from the gap between two moving averages. Traders watch for it crossing its own signal line as a hint that momentum is turning.'],

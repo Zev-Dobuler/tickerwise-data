@@ -117,5 +117,5 @@ function route() { const p = location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0
   app.innerHTML = head('Best Days & Months', 'Which days of the week and months of the year have been green or red for the S&amp;P 500, Nasdaq, Dow and Russell 2000, over any period you pick.') + wrapS('<div class="card"><p class="muted" style="margin:0">Loading…</p></div>'); window.scrollTo(0, 0); if (window.TW35nav) TW35nav('best-days');
   load().then(() => { if (!/^#\/best-days/.test(location.hash)) return; const W = $('#app .sec .wrap'); if (W) render(W); }); }
 window.addEventListener('hashchange', route); route();
-window.TW37 = { data: () => D };
+window.TW37 = { data: () => D, load };
 })();
