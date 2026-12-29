@@ -91,6 +91,7 @@ const card = (title, sub, inner, id, cls) => `<div class="card${cls ? ' ' + cls 
 const LOCK = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
 const SPARK = '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2l1.8 5.6L19.5 9l-5.7 1.5L12 16l-1.8-5.5L4.5 9l5.7-1.4z"/><path d="M19 14l.9 2.6 2.6.9-2.6.9L19 21l-.9-2.6-2.6-.9 2.6-.9z" opacity=".7"/></svg>';
 const pro = (what, title, sub, btn, id) => `<div class="pro-t" data-pro data-what="${esc(what)}"${id ? ` id="${id}"` : ''}><div class="pro-ic">${SPARK}</div><div class="pro-tx"><b>${title}<span class="pro-badge" style="display:inline-flex;margin-top:0">${LOCK} PRO</span></b><span>${sub}</span></div><button class="pro-btn" type="button">${LOCK} ${btn}</button></div>`;
+window.TWPROB = pro;
 const src = (txt, d) => `<p class="nx-src">${txt}${d ? ', read ' + dfmt(d) : ''}.</p>`;
 const money = m => !nz(m) ? '—' : Math.abs(m) >= 1e6 ? '$' + (m / 1e6).toFixed(2) + 'T' : Math.abs(m) >= 1e3 ? '$' + (m / 1e3).toFixed(1) + 'B' : '$' + Math.round(m) + 'M';
 const lastPx = t => { const S = pxSeries(t); return S && S.length ? S[S.length - 1] : null; };

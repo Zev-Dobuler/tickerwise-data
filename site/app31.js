@@ -508,15 +508,15 @@ function holdings(R) {
       <td>${s.earn && s.earn.next && de != null && de >= 0 ? `<span class="${de <= 14 ? 'mp-er' : ''}">${esc(erOf(s))}</span>` : '—'}</td></tr>`; }).join('')}</tbody></table></div>
     <p class="mp-note">Prices are the last close. Long-term = shares held more than one year (oldest shares count as sold first). Analyst Upside = average analyst price target vs the last close. Yellow = earnings within 14 days.</p></div>`; }
 
-function alloc(R) { const by = (f) => { const o = {}; R.open.forEach(h => { if (h.w == null) return; const k = f(h) || 'Other'; o[k] = (o[k] || 0) + h.w; }); return Object.entries(o).sort((a, b) => b[1] - a[1]); };
+function alloc(R, wl) { const by = (f) => { const o = {}; R.open.forEach(h => { if (h.w == null) return; const k = f(h) || 'Other'; o[k] = (o[k] || 0) + h.w; }); return Object.entries(o).sort((a, b) => b[1] - a[1]); };
   const sec = by(h => (h.s || {}).sec), th = by(h => (h.s || {}).th), W = [];
-  R.open.filter(h => h.w > 20).forEach(h => W.push(`<b>${esc(h.t)}</b> is ${h.w.toFixed(0)}% of the portfolio: one stock this large can swing your whole result.`));
+  if (!wl) R.open.filter(h => h.w > 20).forEach(h => W.push(`<b>${esc(h.t)}</b> is ${h.w.toFixed(0)}% of the portfolio: one stock this large can swing your whole result.`));
   sec.filter(x => x[1] > 40).forEach(x => W.push(`${x[1].toFixed(0)}% is in <b>${esc(x[0])}</b>: a slump in that sector would hit hard.`));
-  if (R.open.length && R.open.length < 5) W.push(`Only ${R.open.length} holding${R.open.length === 1 ? '' : 's'}: consider whether you're diversified enough.`);
+  if (!wl && R.open.length && R.open.length < 5) W.push(`Only ${R.open.length} holding${R.open.length === 1 ? '' : 's'}: consider whether you're diversified enough.`);
   const bars = L => `<div class="mp-al">${L.slice(0, 8).map(([k, v]) => `<div><span>${esc(k)}</span><i style="width:${Math.max(2, v)}%"></i><em>${v.toFixed(1)}%</em></div>`).join('')}</div>`;
   return `<div class="mp-bar" style="margin-bottom:10px"><span class="mp-seg" id="mp-alt"><button type="button" class="on b" data-a="sec">Sector</button><button type="button" class="b" data-a="th">Theme</button></span></div>
     <div id="mp-al-sec">${bars(sec)}</div><div id="mp-al-th" hidden>${bars(th)}</div>
-    ${W.length ? `<div class="mp-att" style="margin-top:12px">${W.map(w => `<div><span>⚠️</span><span>${w}</span></div>`).join('')}</div>` : '<p class="mp-note">✅ No single stock over 20% and no sector over 40%.</p>'}`; }
+    ${W.length ? `<div class="mp-att" style="margin-top:12px">${W.map(w => `<div><span>⚠️</span><span>${w}</span></div>`).join('')}</div>` : `<p class="mp-note">✅ ${wl ? 'No sector is over 40% of your list.' : 'No single stock over 20% and no sector over 40%.'}</p>`}`; }
 
 function txTable(P) { const T = P.tx.slice().sort((a, b) => a.d < b.d ? 1 : a.d > b.d ? -1 : 0);
   return `<div class="mp-tw"><table class="mp-t mp-tx" style="min-width:640px"><thead><tr><th>Stock</th><th>Type</th><th>Date</th><th>Shares</th><th>Price</th><th>Fees</th><th>Total</th><th></th></tr></thead><tbody>${T.map(x => `<tr><td><b>${esc(x.t)}</b></td><td class="${x.k === 'b' ? 'up' : 'dn'}">${x.k === 'b' ? 'Buy' : 'Sell'}</td><td>${fmtD(x.d)}</td><td>${(+x.q).toLocaleString('en-US')}</td><td>${usd(+x.p)}</td><td>${usd(+x.f || 0)}</td><td>${usd(+x.q * +x.p + (x.k === 'b' ? 1 : -1) * (+x.f || 0))}</td><td><button class="mp-x" data-dt="${esc(x.id)}" title="Delete this trade" aria-label="Delete trade">✕</button></td></tr>`).join('')}</tbody></table></div>`; }
@@ -688,5 +688,5 @@ function pwTabs() { const h = (location.hash || '').split('?')[0], k = h === '#/
   if (h1) h1.insertAdjacentHTML('beforebegin', t); else ph.insertAdjacentHTML('afterbegin', t); }
 { const ap = document.getElementById('app'); if (ap) new MutationObserver(pwTabs).observe(ap, { childList: true, subtree: false }); window.addEventListener('hashchange', () => [80, 400, 1200].forEach(ms => setTimeout(pwTabs, ms))); [300, 1200].forEach(ms => setTimeout(pwTabs, ms)); }
 window.TWMPAPI = { calc, load, parseImport, page };
-window.TWWLH = { ser, last, closeOn, usd, pct, cl, mpSpark, lastPx, dayPx, anUp, riskOf, riskLab, scCol, erOf, daysTo }; /* used by app80, My Watchlist on phones */
+window.TWWLH = { alloc, attention, ser, last, closeOn, usd, pct, cl, mpSpark, lastPx, dayPx, anUp, riskOf, riskLab, scCol, erOf, daysTo }; /* used by app80, My Watchlist on phones */
 })();

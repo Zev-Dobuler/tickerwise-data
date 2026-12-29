@@ -29,7 +29,8 @@ function metrics(V) { const T = Object.values(V).reduce((a, b) => a + Math.max(0
   const top = W.slice().sort((a, b) => b.w - a.w)[0], effN = 1 / W.reduce((a, x) => a + x.w * x.w, 0);
   const cc = GI().concentration(W, null);
   return { T, W, ws: wav(x => x.s.ws), beta: wav(x => x.s.beta), up: wav(x => { const A = (TW.AN || {})[x.t], p = last(x.t); return A && nz(A[0]) && p ? (A[0] / p - 1) * 100 : null; }), top, effN, sec, ms, cc: cc.score }; }
-function current() { const st = window.TWMPAPI.load(), P = st.list.find(x => x.id === st.cur) || st.list[0], R = window.TWMPAPI.calc(P), V = {}; R.open.forEach(h => { if (h.val > 0) V[h.t] = h.val; }); return { P, R, V }; }
+const WL = () => /^#\/watchlist/.test(location.hash), TH = 1000; /* My Watchlist (December 29th, 2026): the same check-up as if there were $1,000 in every stock */
+function current() { if (WL()) { const V = {}; window.TWWLP.list().forEach(t => { if (last(t)) V[t] = TH; }); return { P: null, R: { open: [] }, V }; } const st = window.TWMPAPI.load(), P = st.list.find(x => x.id === st.cur) || st.list[0], R = window.TWMPAPI.calc(P), V = {}; R.open.forEach(h => { if (h.val > 0) V[h.t] = h.val; }); return { P, R, V }; }
 function corrTo(t, W) { const r = (x) => { const z = GI().ser(x).slice(-253), o = {}; for (let i = 1; i < z.length; i++) o[z[i].d] = z[i].c / z[i - 1].c - 1; return o; };
   const a = r(t); let cs = 0, cw = 0; W.forEach(x => { const b = r(x.t), A = [], B = []; Object.keys(a).forEach(d => { if (b[d] != null) { A.push(a[d]); B.push(b[d]); } }); if (A.length < 60) return;
     const m = v => v.reduce((p, q) => p + q, 0) / v.length, ma = m(A), mb = m(B), c = m(A.map((v, i) => (v - ma) * (B[i] - mb))) / Math.sqrt(m(A.map(v => (v - ma) ** 2)) * m(B.map(v => (v - mb) ** 2))); cs += c * x.w; cw += x.w; }); return cw ? cs / cw : null; }
@@ -91,9 +92,10 @@ function harvest() { const { P, R } = current(); if (!R.open.length) return '<p 
 const css = document.createElement('style'); css.textContent = `#p34 .mp-seg{flex-wrap:wrap;max-width:100%}#p34 .mp-bar label{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}
 @media(max-width:640px){#p34 .p34t td,#p34 .p34t th{white-space:normal;padding:7px 4px;font-size:12px}#p34 .p34t small{display:block}#p34 .p34t input{width:52px!important}#p34 .mp-seg button{padding:7px 8px!important;font-size:12px!important}}`; document.head.appendChild(css);
 const TABS = [['doc', '🩺 Portfolio Doctor', doctor], ['wi', '🧪 What-If', whatif], ['rb', '⚖️ Rebalancer', rebal], ['tx', '🧾 Tax-Loss Harvester', harvest]];
-function draw() { const box = $('#p34'); if (!box) return; const T = TABS.find(x => x[0] === TAB) || TABS[0];
+function draw() { const box = $('#p34'); if (!box) return; const wl = WL(), TB = wl ? TABS.slice(0, 2) : TABS, T = TB.find(x => x[0] === TAB) || TB[0];
   let inner; try { inner = T[2](); } catch (e) { inner = '<p>Something went wrong here.</p>'; if (window.console) console.error(e); }
-  box.innerHTML = `<div class="card"><div class="card-h"><h3>Portfolio Tools</h3><span>check-ups and what-ifs on your real holdings</span></div><div class="mp-bar" style="margin-bottom:12px"><span class="mp-seg" id="p34-t" style="flex-wrap:wrap">${TABS.map(([k, n]) => `<button type="button" class="b${TAB === k ? ' on' : ''}" data-v="${k}" style="padding:8px 12px;font-size:13px">${n}</button>`).join('')}</span></div>${inner}</div>`;
+  if (wl) inner = [['in your portfolio', 'on your list'], ['of your money', 'of your list'], ['You own ', 'You follow '], ['what you own', 'what you follow'], ['sink the portfolio', 'do too much damage'], ['Portfolio value', 'Pretend value'], ['add it as a real trade above if you go ahead', 'it only shows what the stock would change'], ['Add holdings to get a check-up.', 'Add stocks to get a check-up.']].reduce((s, x) => s.split(x[0]).join(x[1]), inner);
+  box.innerHTML = `<div class="card"><div class="card-h"><h3>${wl ? 'Watchlist' : 'Portfolio'} Tools</h3><span>${wl ? 'as if you had $1,000 in every stock on your list' : 'check-ups and what-ifs on your real holdings'}</span></div><div class="mp-bar" style="margin-bottom:12px"><span class="mp-seg" id="p34-t" style="flex-wrap:wrap">${TB.map(([k, n]) => `<button type="button" class="b${T[0] === k ? ' on' : ''}" data-v="${k}" style="padding:8px 12px;font-size:13px">${wl ? n.replace('Portfolio', 'Watchlist') : n}</button>`).join('')}</span></div>${inner}</div>`;
   $$('#p34-t [data-v]').forEach(b => b.onclick = () => { TAB = b.dataset.v; draw(); });
   $$('[data-try]', box).forEach(b => b.onclick = () => { WI = { t: b.dataset.try, a: +b.dataset.amt || 1000 }; TAB = 'wi'; draw(); });
   const go = $('#wi-go'); if (go) { const run = () => { WI = { t: $('#wi-t').value.trim().toUpperCase(), a: +$('#wi-a').value || 0 }; draw(); }; go.onclick = run; $('#wi-a').addEventListener('keydown', e => { if (e.key === 'Enter') run(); }); }
@@ -102,6 +104,7 @@ function draw() { const box = $('#p34'); if (!box) return; const T = TABS.find(x
   $$('[data-ct]', box).forEach(i => i.onchange = () => { RB.custom[i.dataset.ct] = +i.value || 0; draw(); });
   const ts = $('#tx-st'), tl = $('#tx-lt'); if (ts) { ts.onchange = () => { TX.st = +ts.value || 0; draw(); }; tl.onchange = () => { TX.lt = +tl.value || 0; draw(); }; } }
 function mount() { if (!GI() || !window.TWMPAPI) return; $$('#p34').forEach(e => e.remove()); const anchor = $('#mp-hold'); if (!anchor) return; const d = document.createElement('div'); d.id = 'p34'; anchor.after(d); draw(); }
+window.TWP34W = w => { if (!GI() || !window.TWWLP) return; $$('#p34').forEach(e => e.remove()); const d = document.createElement('div'); d.id = 'p34'; w.append(d); if (!$('#mp-dl')) { const l = document.createElement('datalist'); l.id = 'mp-dl'; l.innerHTML = S.map(s => `<option value="${esc(s.t)}">${esc(s.n || '')}</option>`).join(''); w.append(l); } draw(); };
 const prev = window.__mpAfter; window.__mpAfter = (st, P, R) => { if (prev) prev(st, P, R); try { mount(); } catch (e) { if (window.console) console.error('Portfolio tools', e); } };
 if (/^#\/myportfolio/.test(location.hash) && window.TWMPAPI && window.TWMPAPI.page) window.TWMPAPI.page();
 })();
