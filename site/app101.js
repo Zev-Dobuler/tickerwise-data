@@ -4,11 +4,12 @@
    Never waits longer than MAX. ON = false switches it off. */
 (function () {
 const ON = true; if (!ON || window.TW101) return; window.TW101 = 1;
-const app = document.getElementById('app'), root = document.documentElement; if (!app) return; const MAX = 950, wait = ms => new Promise(r => setTimeout(r, ms));
+const app = document.getElementById('app'), root = document.documentElement; if (!app) return; const MAX = 620, wait = ms => new Promise(r => setTimeout(r, ms));
 const css = document.createElement('style'); css.textContent = `html.tw-h101 #app{visibility:hidden!important}a.go101{opacity:.55}`; document.head.appendChild(css);
 const tick = h => { const m = /^#\/stock\/([^/?#]+)/.exec(h || ''); return m ? m[1].toUpperCase() : ''; };
-const sig = () => { if (app.style.visibility === 'hidden') return 'x'; const L = app.querySelectorAll('#app>*,#app .wrap>*,.card,.sp-body>.main>*'), H = innerHeight * 1.15, o = []; for (let i = 0; i < L.length && i < 260; i++) { const r = L[i].getBoundingClientRect(); if (r.height && r.top < H && r.bottom > 0) o.push(Math.round(r.top) + ',' + Math.round(r.height)); } return o.join(';'); };
-async function settled(big) { const t0 = performance.now(), quiet = big ? 190 : 140; let s = '', at = t0; for (;;) { await wait(20); const n = sig(), t = performance.now(); if (n !== s) { s = n; at = t; } if (t - t0 > (big ? 1300 : MAX)) return; if (t - t0 > (big ? 420 : 200) && t - at > quiet && s && s !== 'x') return; } }
+/* layout only (offsetTop / offsetHeight): a card that glides in or a moving ticker does not count as "still changing" */
+const sig = () => { if (app.style.visibility === 'hidden') return 'x'; const L = app.querySelectorAll('#app>*,#app .wrap>*,.card,.sp-body>.main>*'), H = innerHeight * 1.05, y0 = scrollY, o = []; for (let i = 0; i < L.length && i < 160; i++) { const e = L[i], h = e.offsetHeight; if (!h) continue; let y = 0, n = e; while (n) { y += n.offsetTop; n = n.offsetParent; } if (y - y0 < H && y + h > y0) o.push(y + ',' + (e.closest('.mo-tape,.fi-tape') ? 0 : Math.min(h, H + y0 - y | 0))); } return o.join(';'); };
+async function settled(big) { const t0 = performance.now(), quiet = big ? 150 : 110; let s = '', at = t0; for (;;) { await wait(20); const n = sig(), t = performance.now(); if (n !== s) { s = n; at = t; if (window.__m101) window.__m101.push([Math.round(t - t0), n.length]); } if (t - t0 > (big ? 950 : MAX)) return; if (t - t0 > (big ? 380 : 170) && t - at > quiet && s && s !== 'x') return; } }
 let busy = 0, own = 0, next = null;
 async function go(href, a) { busy = 1; own = 1; if (a) a.classList.add('go101'); const run = async () => { location.hash = href; scrollTo(0, 0); await settled(!!tick(href)); if (a) a.classList.remove('go101'); };
   try { if (document.startViewTransition && !document.hidden) { root.classList.add('tw-vt'); const v = document.startViewTransition(run); v.ready.catch(() => {}); v.finished.catch(() => {}); await v.updateCallbackDone; setTimeout(() => root.classList.remove('tw-vt'), 260); } else { root.classList.add('tw-h101'); await run(); } } catch (e) { if (location.hash !== href) location.hash = href; }
