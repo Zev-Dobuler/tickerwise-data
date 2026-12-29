@@ -534,3 +534,11 @@ Zev: "shows red and green in the chart and shows the break even", and "do you ha
 - **`site/app103.js`, the full chart, AMD ONLY until Zev approves it** (`PREVIEW` list). 1D to 5Y, share of the time in the red, settings gear (style, averages, bands, support, 52-week, target, volume, RSI, MACD, events, compare), candles, measuring, full screen. Choices in localStorage `tw_chart1`.
 - **To roll out:** `ON` returns true, pull `ohlc/<T>.json` for every stock (about 28 KB each, 22 MB for 800, so plan one shard or fewer days first), then remove the old charts.
 - Data: `kit/ohlc.js` + `kit/ohlc.py`, nightly step (0l) in `kit/nx.js`.
+
+## Build My Portfolio (Zev, December 29th, 2026)
+- `site/app104.js`: `#/build-my-portfolio` (six short parts, then the result), `#/build-my-portfolio/saved/<id>` (follows it) and `#/owner` (Owner's Desk, opens only with the owner's key). Links: Research › Tools on computers, the top of the phone menu, site search.
+- **Which stocks may show up:** `kit/bmp.py` (run.sh, after s2.py) writes `bmp.json` every night. The rules are in its header and in RULES on the page: change both. Answers change order and sizes only.
+- **The name:** Tickerwise share = the money still sitting exactly where the calculator put it. 100% = nothing changed. The biggest moves are in the name, e.g. "85% Tickerwise · More Drones (5% → 15%)". Each category also has a label (Calculator's Choice, Resized, Hand-Picked, Only 1 Of 5).
+- **Saved:** `tw_built` + `tw_built_at` (synced in app14): the member's sizes `w` and the calculator's `o`, compared with the S&P 500 from the same day. 2 on a free account. Cash earns nothing; gold follows IAU.
+- **The owner's log:** Wix collection `BuiltLog`. Every build and save is locked in the visitor's browser with owner_pub.json (same format as priv.bin); only the owner's key opens it. Anyone can add a line, nobody can read one. No names, ages, money or answers. Tests: set sessionStorage.tw_nolog = 1 first. Never handle the owner's key.
+- Words: "example", "pretend money", never "we recommend". Keep both big warnings and the check box. A lawyer must read it before launch (pre-launch checklist, item 27).

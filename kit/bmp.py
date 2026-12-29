@@ -18,6 +18,13 @@ def cap(t):
 SEC = {'Healthcare': 'health', 'Financial Services': 'fin', 'Consumer Cyclical': 'shop', 'Consumer Defensive': 'daily', 'Industrials': 'ind', 'Energy': 'energy', 'Utilities': 'util', 'Real Estate': 'home', 'Basic Materials': 'mat', 'Communication Services': 'media', 'Technology': 'tech'}
 WILD = {'Drones & Defense': 'w-drones', 'Space': 'w-space', 'Quantum': 'w-quantum', 'eVTOL & Air Mobility': 'w-air', 'Robotics': 'w-robots', 'Fintech & Crypto': 'w-crypto', 'Power, Nuclear & Storage': 'w-power'}
 rows = {}; today = PX['cd'][-1]
+# how strongly a stock moves with the market when the site has no 5-year beta: weekly moves against SPY, up to two years
+def wk(t): a = PX['T'][t]; u = 10 ** a[0]; c = [v * u for v in itertools.accumulate(a[4])][::-1][::5][::-1]; return [y / x - 1 if x > 0 else 0 for x, y in zip(c, c[1:])]
+SW = wk('SPY')
+def beta2(t):
+    a = wk(t); n = min(len(a), len(SW))
+    if n < 40: return None
+    a, m = a[-n:], SW[-n:]; am, mm = st.mean(a), st.mean(m); return round(sum((x - am) * (y - mm) for x, y in zip(a, m)) / sum((y - mm) ** 2 for y in m), 2)
 for r in pub['R']:
     t, nm, th, sec = r[0], r[1], r[2], r[3]
     if sec == 'ETFs & Funds' or t not in IND or t not in PX['T']: continue
@@ -28,7 +35,7 @@ for r in pub['R']:
     if dy > 14: dy = None  # another currency or a one-off payout: not shown as income
     k = 'def' if i0 == 'Aerospace & Defense' else 'chips' if i0.startswith('Semiconductor') or th == 'AI Infrastructure' else SEC.get(s0)
     z = S2.get(t, {}); gw = r[12][0] if isinstance(r[12], list) and r[12] else None
-    rows[t] = dict(k=k, th=th, ind=i0, cap=cap(t), dy=dy, vol=vol, still=still, n=n, ws=r[-1], gw=gw, cash=(z.get('c') or [None])[0], q=(z.get('q') or [None])[0], beta=r[4], net=f(t, 'Net Profit Margin'), fpe=f(t, 'Forward P/E'), fps=f(t, 'Forward P/S') or f(t, 'P/S'), peg=f(t, 'PEG Ratio'), off=r[5][0], nm=nm)
+    rows[t] = dict(k=k, th=th, ind=i0, cap=cap(t), dy=dy, vol=vol, still=still, n=n, ws=r[-1], gw=gw, cash=(z.get('c') or [None])[0], q=(z.get('q') or [None])[0], beta=r[4] if num(r[4]) else beta2(t), net=f(t, 'Net Profit Margin'), fpe=f(t, 'Forward P/E'), fps=f(t, 'Forward P/S') or f(t, 'P/S'), peg=f(t, 'PEG Ratio'), off=r[5][0], nm=nm)
 # value: the place inside its own category, 100 = cheapest. Forward P/E first (losses count as the most expensive), then PEG and price to sales
 def rank(L, key, bad):
     v = sorted((key(x) if num(key(x)) and key(x) > 0 else bad, x['t']) for x in L); m = {t: 100 - 100 * i / max(1, len(v) - 1) for i, (_, t) in enumerate(v)}; return m

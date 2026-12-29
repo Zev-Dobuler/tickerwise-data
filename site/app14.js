@@ -7,7 +7,7 @@ if (window.TWA) return;
 const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
 const X = window.TWX || {}, { BY, esc, nz, dfmt } = X, app = $('#app'); if (!app) return;
 const CID = '5883ec70-a62e-4258-806c-af065b13f4c9', API = 'https://www.wixapis.com', MK = 'tw_member', PK = 'tw_pkce';
-const KEYS = ['tw-watchlist', 'tw_paper', 'tw_alerts', 'tw_journal', 'tw_replay', 'tw_streak', 'tw_inv_follow', 'tw_follow', 'tw_xray', 'tw_comm', 'tw_ps', 'tw_groups', 'tw_leagues', 'tw_orders', 'tw_opts', 'tw_dash', 'tw_votes', 'tw_thesis', 'tw_riskpf', 'tw_preds', 'tw_pred_res', 'tw_acad', 'tw_tdl', 'tw_pick5', 'tw_legend', 'tw_follow_m', 'tw_upv', 'tw_wl_at', 'tw_port', 'tw_port_at', 'tw_cols', 'tw_mp_view', 'tw_wl_view', 'tw_ins_follow', 'tw_agents', 'tw_agents_at', 'tw_guards', 'tw_guards_at', 'tw_second', 'tw_back', 'tw_strat', 'tw_strat_at'];
+const KEYS = ['tw-watchlist', 'tw_paper', 'tw_alerts', 'tw_journal', 'tw_replay', 'tw_streak', 'tw_inv_follow', 'tw_follow', 'tw_xray', 'tw_comm', 'tw_ps', 'tw_groups', 'tw_leagues', 'tw_orders', 'tw_opts', 'tw_dash', 'tw_votes', 'tw_thesis', 'tw_riskpf', 'tw_preds', 'tw_pred_res', 'tw_acad', 'tw_tdl', 'tw_pick5', 'tw_legend', 'tw_follow_m', 'tw_upv', 'tw_wl_at', 'tw_port', 'tw_port_at', 'tw_cols', 'tw_mp_view', 'tw_wl_view', 'tw_ins_follow', 'tw_agents', 'tw_agents_at', 'tw_guards', 'tw_guards_at', 'tw_second', 'tw_back', 'tw_strat', 'tw_strat_at', 'tw_built', 'tw_built_at'];
 const jget = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, jset = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 const b64u = buf => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const rand = n => b64u(crypto.getRandomValues(new Uint8Array(n)));
@@ -67,7 +67,7 @@ const mh = async () => ({ 'Content-Type': 'application/json', Authorization: awa
    for "nothing saved yet" and created a NEW, nearly empty record; the next login then picked that one. Rules since then:
    1. a failed read throws: nothing is merged, created or saved;  2. push() never runs before a good read on this page (READ);
    3. with several records, the fullest and newest one wins, never simply the first;  4. an empty device can never replace a filled account (first merge until tw_sync_ok). */
-let READ = false; const good = x => Object.keys((x.data || {}).data || {}).length, stampOf = x => Math.max(0, ...['tw_port_at', 'tw_wl_at', 'tw_agents_at', 'tw_guards_at', 'tw_strat_at'].map(k => +((x.data || {}).data || {})[k] || 0)), upd = x => { const u = (x.data || {})._updatedDate; return +new Date((u && u.$date) || u || 0) || 0; };
+let READ = false; const good = x => Object.keys((x.data || {}).data || {}).length, stampOf = x => Math.max(0, ...['tw_port_at', 'tw_wl_at', 'tw_agents_at', 'tw_guards_at', 'tw_strat_at', 'tw_built_at'].map(k => +((x.data || {}).data || {})[k] || 0)), upd = x => { const u = (x.data || {})._updatedDate; return +new Date((u && u.$date) || u || 0) || 0; };
 async function ask(limit) { const h = await mh(); if (!h.Authorization) throw new Error('sync: no token'); let res;
   for (let k = 0; k < 4; k++) { res = await fetch(API + '/wix-data/v2/items/query', { method: 'POST', headers: h, body: JSON.stringify({ dataCollectionId: 'MemberSync', query: { sort: [{ fieldName: '_updatedDate', order: 'DESC' }], paging: { limit } } }) }); if (res.ok) break; if (res.status !== 429 && res.status < 500) break; await nap(3000 * (k + 1)); }
   if (!res.ok) throw new Error('sync: read refused ' + res.status); const j = await res.json(); if (!Array.isArray(j.dataItems)) throw new Error('sync: no list'); return j.dataItems; }
@@ -86,9 +86,9 @@ function merge(k, a, b) { // a = remote, b = local
 }
 /* Watchlist sync by newest change (Dec 3, 2026): the old union merge brought removed stocks back from the other device.
    First login merges the guest list into the account; after that the side changed most recently wins. */
-const AT = { 'tw-watchlist': 'tw_wl_at', tw_port: 'tw_port_at', tw_agents: 'tw_agents_at', tw_guards: 'tw_guards_at', tw_strat: 'tw_strat_at' }; /* My Portfolio (app31) syncs the same way */
+const AT = { 'tw-watchlist': 'tw_wl_at', tw_port: 'tw_port_at', tw_agents: 'tw_agents_at', tw_guards: 'tw_guards_at', tw_strat: 'tw_strat_at', tw_built: 'tw_built_at' }; /* My Portfolio (app31) syncs the same way */
 function mergeK(k, remote, first) { const r = remote[k], l = jget(k, null);
-  if (k === 'tw_wl_at' || k === 'tw_port_at' || k === 'tw_agents_at' || k === 'tw_guards_at' || k === 'tw_strat_at') return Math.max(+r || 0, +l || 0) || null;
+  if (k === 'tw_wl_at' || k === 'tw_port_at' || k === 'tw_agents_at' || k === 'tw_guards_at' || k === 'tw_strat_at' || k === 'tw_built_at') return Math.max(+r || 0, +l || 0) || null;
   if (!AT[k]) return merge(k, r, l);
   if (r == null) return l; if (l == null) return r;
   if (k === 'tw_port' && !(l.list || []).some(p => (p.tx || []).length) && (r.list || []).some(p => (p.tx || []).length) && !(+jget('tw_port_at', 0) > (+remote.tw_port_at || 0) && !first)) return r;
