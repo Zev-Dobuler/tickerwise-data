@@ -5,6 +5,7 @@
 if (window.TWSCR2) return;
 const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
 const X = window.TWX || {}, { S, BY, esc, nz, fcv } = X, TW = window.TW || {}, NX = TW.NX || {}, app = $('#app'); if (!app || !S || !esc) return;
+const FUNDS = S.filter(s => s.sec === 'ETFs & Funds').length, CNT = FUNDS ? ` (${S.length - FUNDS} companies, ${FUNDS} funds)` : ''; /* never call the funds companies */
 const num = v => v != null && v !== '' && isFinite(+v) ? +v : null;
 const F = (s, k) => { const v = fcv ? fcv(s, k) : null; return v; }, FN = (s, k) => num(F(s, k));
 const QS = t => (TW.QS || {})[t] || {}, ZS = t => (TW.ZS || {})[t] || {}, XX = t => (TW.X || {})[t] || {}, AN = t => (TW.AN || {})[t] || [];
@@ -252,13 +253,13 @@ function view() {
       <select id="s2th"><option value="">All themes</option>${[...new Set(S.map(s => s.th))].sort().map(x => `<option ${x === ST.th ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select>
       <select id="s2sec"><option value="">All sectors</option>${[...new Set(S.map(s => s.sec))].sort().map(x => `<option ${x === ST.sec ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select>
       <button type="button" class="s2-btn${ST.open ? ' pri' : ''}" id="s2f" title="${ST.open ? 'Hide the extra filters' : 'Open more filters: valuation, growth, earnings, analysts, technicals and more'}"><span style="font-size:13px;margin-right:2px">⚙︎</span> ${ST.open ? 'Hide Filters' : 'More Filters'}${act ? ' (' + act + ')' : ''} ${ST.open ? '▴' : '▾'}</button>
-      ${act ? clrAll() : ''}<span class="s2-cnt">Showing <b>${L.length}</b> of ${S.length}</span></div>
-    ${ST.open ? panel() + `<div style="display:flex;justify-content:flex-end;align-items:center;gap:12px;margin:8px 2px 2px">${clrAll()}<span class="s2-cnt" style="margin-left:0">Showing <b>${L.length}</b> of ${S.length}</span></div>` : ''}
+      ${act ? clrAll() : ''}<span class="s2-cnt">Showing <b>${L.length}</b> of ${S.length}${CNT}</span></div>
+    ${ST.open ? panel() + `<div style="display:flex;justify-content:flex-end;align-items:center;gap:12px;margin:8px 2px 2px">${clrAll()}<span class="s2-cnt" style="margin-left:0">Showing <b>${L.length}</b> of ${S.length}${CNT}</span></div>` : ''}
     <div class="s2-cols"><span class="l">Show Columns:</span>${GROUPS.map(gn => `<button type="button" data-grp="${esc(gn)}" class="${ST.hide.includes(gn) ? '' : 'on'}" title="Click to ${ST.hide.includes(gn) ? 'show' : 'hide'} the ${esc(gn)} columns">${esc(gn)}</button>`).join('')}<button type="button" data-cola="all"${ST.hide.length ? '' : ' hidden'}>Show All</button>${ST.hide.length && ST.hide.length < GROUPS.length ? '<span class="s2-dot">·</span>' : ''}<button type="button" data-cola="none"${ST.hide.length >= GROUPS.length ? ' hidden' : ''}>Hide All</button>
       <span style="margin-left:auto;display:flex;gap:6px"><button type="button" class="s2-btn" style="height:30px;font-size:12px" data-paid="Saved screens" data-paid-sub="Save your filters and sorts as named screens, synced to your account on every device.">🔒 Save screen</button></span></div>
     <div class="s2-wrap"><table><thead><tr class="gr"><th></th>${grp.map(([n, k]) => `<th colspan="${k}">${esc(n)}</th>`).join('')}</tr><tr><th data-k="t">Stock ${arrow('t')}</th>${vis.map(c => `<th data-k="${c[0]}">${esc(c[1])}${arrow(c[0])}</th>`).join('')}</tr></thead>
     <tbody>${(REST = { L, vis, i: 40 }, L.slice(0, 40)).map(s => rowH(s, vis)).join('') || `<tr><td colspan="${vis.length + 1}" style="text-align:center;padding:30px" class="muted">No stocks pass every filter. Clear a filter to see more.</td></tr>`}</tbody></table></div>
-    ${act ? `<div style="display:flex;justify-content:flex-end;align-items:center;gap:12px;margin:10px 2px 0">${clrAll()}<span class="s2-cnt" style="margin-left:0">Showing <b>${L.length}</b> of ${S.length}</span></div>` : ''}
+    ${act ? `<div style="display:flex;justify-content:flex-end;align-items:center;gap:12px;margin:10px 2px 0">${clrAll()}<span class="s2-cnt" style="margin-left:0">Showing <b>${L.length}</b> of ${S.length}${CNT}</span></div>` : ''}
     <p class="muted" style="font-size:12px;margin:10px 0 0">Click a column to sort; Shift+click adds a second sort level. Filters inside a box are "any of"; different boxes must all pass. Numbers in brackets show how many stocks each choice leaves. Data as of the ${esc(X.dfmt ? X.dfmt(TW.asof) : TW.asof || '')} close; scores, ratings and estimates from the same sources as each stock's page. Not investment advice.</p>`;
 }
 /* Speed (December 29th, 2026): the table starts with 40 rows and adds 60 more each time the reader nears the bottom, instead of drawing all ~800 rows x ~45 columns at once */
@@ -296,7 +297,9 @@ function mount() {
   if (!/^#\/screener\/?$/.test(location.hash)) return true;
   const tb = $('#app #tb'); if (!tb) return false; const sec = tb.closest('#app > section'); if (!sec || $('#s2')) return true;
   if (!$('#s2-css')) { const st = document.createElement('style'); st.id = 's2-css'; st.textContent = css; document.head.appendChild(st); }
-  sec.innerHTML = `<div class="wrap"><div id="s2"></div></div>`; sec.style.paddingTop = '18px'; draw(); return true;
+  sec.innerHTML = `<div class="wrap"><div id="s2"></div></div>`; sec.style.paddingTop = '18px'; draw();
+  $$('#app p').forEach(p => { if (FUNDS && p.textContent.startsWith('Filter and sort all ' + S.length + ' stocks')) { const n = p.firstChild; if (n && n.nodeType === 3) n.nodeValue = n.nodeValue.replace(S.length + ' stocks we cover', (S.length - FUNDS) + ' companies and ' + FUNDS + ' funds we cover'); } });
+  return true;
 }
 let n = 0, tm = 0; const kick = () => { clearTimeout(tm); n = 0; const go = () => { if (!mount() && n++ < 30) tm = setTimeout(go, 200); }; tm = setTimeout(go, 150); };
 window.addEventListener('hashchange', kick); kick();
