@@ -6,6 +6,10 @@
    ALSO EVERY RUN (added Nov 22, 2026, for the home page Market Movers, the Market Heatmap index tabs, Latest News and the S&P 500 forward P/E card):
    (1) INDEX UNIVERSE: follow the header of kit/ix.js (pullIX on a stockanalysis.com tab, then pullIXR on a finance.yahoo.com tab) and save
        /home/claude/tw2/data/ix_raw.json and ixr_raw.json. run.sh merges them (kit/ix.py). Step 3 there (pullStrip -> strip_raw.json) feeds the My Portfolio market strip.
+   (1m) MARKET TEMPERATURE (added December 30th, 2026; replaces CNN Fear & Greed on the whole site): on a finance.yahoo.com tab paste kit/mt.js, set window.__SYMS = the
+       pub.json R tickers (funds are skipped by the script), run pullMT() fire-and-forget, poll window.__done === window.__total (about 3 to 5 minutes), then
+       o = JSON.parse(window.__OUT); delete o.EP; read JSON.stringify(o) (about 16K, one slice) with get_page_text and save it exactly as /home/claude/tw2/data/mt_raw.json.
+       run.sh runs kit/mt.py before bm.py. Run it after the US close (it drops today's bar before 5 PM New York). If it fails, say so in the hand-over: the site keeps the last reading.
    (0) STOCK OF THE DAY STORY (added Dec 4, 2026, Zev: "Stock of the Day deserves more text, more effort"): Pick the Stock of the Day for the coming morning: a stock on the
        site with Tickerwise Score (index 16 of each pub.json "R" row; index 4 is not the score) 7 or higher that has real news or company developments in the last few days, and that is not in the "hist" list of the current repo
        sotd.json (the last 30 picks). Research it with WebSearch/WebFetch (legal sources only: company press releases, filings, Reuters/AP-syndicated pages, trade press;
