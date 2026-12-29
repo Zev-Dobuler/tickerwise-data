@@ -82,6 +82,6 @@ function pairs() { $$('.grid.g4').forEach(g => { if (g.classList.contains('g99')
 function tick() { const r = route(), ph = mq.matches; const own = OWN.test(r); if (cur !== r) cur = r; const hd = !own && r && !/^(insights|community|pick5|compare|plans|screener)/.test(r); if (app.classList.contains('h99') !== !!hd) app.classList.toggle('h99', !!hd); if (own) return;
   limits(ph); $$('.t36-tw>table.t36-t>tbody>tr>td:last-child').forEach(c => { if (!c.dataset.d99) { c.dataset.d99 = '1'; if (tx(c).length > 120) c.classList.add('wd99'); } }); if (!ph) return; if (hd) { const p = app.querySelector(':scope>.page-h p,:scope>.tr-hero p'); if (p && !p.dataset.c99) { p.dataset.c99 = '1'; p.classList.add('c99'); p.addEventListener('click', () => p.classList.toggle('c99')); } }
   stack(); pairs(); misc(); if (!r || r === 'home') home(); else if (!/^(score-record|market-worries|insights|xray|sotd|champions|plans|screener|strategies|tools|compare|community|pick5|about|terms|privacy|disclaimer|glossary|method)/.test(r)) folds(r); }
-let q = 0; const go = () => { if (q) return; q = 1; requestAnimationFrame(() => { q = 0; tick(); }); };
+let q = 0; const go = () => { if (q) return; q = 1; setTimeout(() => { q = 0; tick(); }, 16); };
 new MutationObserver(m => { if (m.every(x => x.target.closest && x.target.closest('.chart,canvas,.mo-tape,.fi-tape,.m99'))) return; go(); }).observe(app, { childList: true, subtree: true }); window.addEventListener('hashchange', go); mq.addEventListener && mq.addEventListener('change', go); go();
 })();

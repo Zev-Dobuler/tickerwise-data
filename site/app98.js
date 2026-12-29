@@ -142,7 +142,7 @@ function draw() {
         w.style.setProperty('--c', o.c); w.innerHTML = o.h; if (w.parentElement !== wr) wr.insertBefore(w, wr.firstChild); last = k; } } }
   $$('.card>.card-h').forEach(h => { if (h.dataset.n98) return; const t = tx(h.querySelector('h3')); if (!t) return; h.dataset.n98 = '1'; if (/^stock\//.test(r)) return; const q = NOTE.find(x => x[0].test(t)); if (q) { const d = document.createElement('div'); d.className = 'n98'; d.innerHTML = q[1]; h.after(d); } });
 }
-const go = () => { if (busy) return; busy = 1; requestAnimationFrame(() => { busy = 0; draw(); }); };
+const go = () => { if (busy) return; busy = 1; setTimeout(() => { busy = 0; draw(); }, 12); };
 new MutationObserver(m => { if (m.every(x => x.target.closest && x.target.closest('#w98,.chart,canvas,.mo-tape,.fi-tape'))) return; go(); }).observe(app, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
 window.addEventListener('hashchange', go); go();
 })();
