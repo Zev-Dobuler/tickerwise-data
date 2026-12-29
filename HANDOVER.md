@@ -497,3 +497,15 @@ Rule from Zev: no table with a Forward P/E may miss P/E. `window.twPE` (app5) gi
 - kit/words.py: always name the new words files (python3 kit/words.py <repo> <extract folder> <file>), or it rebuilds all and old links get lost.
 - Backlog runs (all other companies) until January 4th, 2027, 2 AM Israel: python3 kit/calls.py todo 12 prints what is left, biggest companies first.
 - Their Slides, Explained (December 29th, 2026): 106 companies file their slides with the SEC, 37 of the biggest are read on their own websites (kit/slides_sec.json, kit/slides_rules.md, kit/slides.js). The other 600 or so: ASK ZEV LATER, not approved.
+
+## Every Page Made Easier, Portfolio Over Time, Clean Page Moves (December 29th, 2026)
+
+- **`site/app98.js` In Plain Words**: one card on top of 24 pages (Markets, Heatmap, Fear & Greed, Breadth, Fed Watch, Crashes, Short Interest and so on): the question, today's answer in color, one picture, what it means. All numbers are read from the page itself, so nothing needs updating at night. `NOTE` adds one plain sentence under card titles that need it (Sahm Rule, McClellan, CAPE). New page: add a builder to `P[route]`.
+- **`site/app99.js` shorter pages**: small page header on phones, long lists show 10 rows on phones and 25 on computers with "Show All N", long pages fold their cards after the first two, wide tables become small cards on phones, swipe rows, Compare opens one topic at a time, Glossary opens a word on tap. Nothing is removed. New long list: add its selector to `limits()`.
+- **`site/app100.js` Your Portfolio Over Time** (My Portfolio, Analysis): 21 numbers as charts, My Portfolio next to the S&P 500, 1D to 5Y. Data: `ph.json`, written by **`kit/ph.py`** in run.sh. It holds all stocks we cover, never a portfolio; the visitor's browser multiplies it with the visitor's own shares.
+  - Real history: P/E, growth and margins about 5 years, forward P/E 10 quarters, beats 8 reports, price targets since May 2026, scores since November 20th, 2026.
+  - Saved every night since December 24th, 2026, because nobody publishes the past: Forward P/E 2Y, PEG, Earnings Signal, guidance, Rated Buy. Never fill older days in.
+- **`site/app101.js` clean moves**: the old page stays until the new one stands still (View Transition). Inside a transition the browser does not run requestAnimationFrame, so modules that place cards must use setTimeout.
+- **`tw-load.js` (on Wix)**: files of one commit are kept by the browser, so a second visit does not download 4 MB again; the four base scripts start loading at once. Copies in `archive/loader/`.
+- **`kit/fin_fix.py`** (run.sh): repairs share counts filed in thousands or millions (McDonald's showed 1,000 shares and an EPS of $3 million).
+- **`site/app26.js`**: the Valuation page showed forward P/E 20.1 on a direct visit, 17.2 everywhere else. Fixed.
