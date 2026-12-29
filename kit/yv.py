@@ -18,6 +18,16 @@ OWN = ('P/E', 'P/S', 'Forward P/E', 'Forward P/S', 'P/E Growth', 'EPS Growth', '
 PUB = lambda: json.loads(gzip.open(os.path.join(R, 'pub.json.gz')).read())
 quarters = lambda r: [q for q in (r[7][11] or []) if q and q[1]] if isinstance(r[7], list) and len(r[7]) > 11 else []
 
+# Foreign companies added December 29th, 2026. Yahoo's numbers that don't compare are blanked on every run (a dash, never a mixed-up ratio):
+HALF = ('BHP', 'RIO', 'BTI')                                                       # full results twice a year: the adjusted profit of 12 months is the last TWO reports, not four
+NOREV = ('HSBC', 'RY', 'MUFG', 'TD', 'SAN', 'HDB', 'SMFG', 'UBS', 'IBN', 'BBVA', 'MFG') # banks: analysts count sales before loan losses, Yahoo's own total is after them
+NOEPS = ('SMFG', 'HDB')                                                            # one or two old estimates on another share count (company guidance and Zacks say otherwise)
+def foreign(y):
+    for t in NOREV:
+        if t in y['T']: y['T'][t].update(rev0=None, rev1=None, q0r=None, q1r=None)
+    for t in NOEPS:
+        if t in y['T']: y['T'][t].update(eps0=None, eps1=None, **({'cq_eps': None} if t == 'SMFG' else {}))
+
 def tidy(y, pub):
     """Fills a missing adjusted-EPS sum from the site's own quarters and marks rows whose quarter is older than the latest report."""
     n = []; late = []
@@ -26,6 +36,9 @@ def tidy(y, pub):
         if not x: continue
         x.pop('late', None)
         if q and x.get('mrq') and (day(q[0][1]) - day(x['mrq'])).days > LATE: x['late'] = 1; late.append(r[0])
+        elif r[0] in HALF:
+            if len(q) > 1 and q[0][2] is not None and q[1][2] is not None: x['ttm_adj_eps'] = round(q[0][2] + q[1][2], 4)
+        elif r[0] == 'UL': x['ttm_adj_eps'] = None  # profit in dollars, estimates in euros
         elif x.get('ttm_adj_eps') is None and len(q) >= 4 and all(z[2] is not None for z in q[:4]): x['ttm_adj_eps'] = round(sum(z[2] for z in q[:4]), 4); n.append(r[0])
     return n, late
 
@@ -53,7 +66,7 @@ if MODE == 'pre':
             y.update(read=n['read'], src=n.get('src'), funds=n.get('funds') or [])
         else: print(f"yv ERROR: the pull is incomplete ({len(T)} of {need}) or old; the inputs of {y.get('read')} stay")
     else: print(f"yv ERROR: no pull tonight (nx.js step 0i); the inputs of {y.get('read')} stay")
-    fill, late = tidy(y, pub); W(KEEP, y)
+    foreign(y); fill, late = tidy(y, pub); W(KEEP, y)
     # est.json: analysts' sales estimates for the growth chart on Revenue & Margins (Zev, December 28th, 2026). Foreign-currency reporters are left out.
     ep = os.path.join(R, 'est.json'); eo = J(ep) if os.path.exists(ep) else {'T': {}}
     en = {t: [x['cq_label'], x['q0r'], x.get('q0n'), x.get('q1r'), x.get('q1n'), x.get('rev1'), x.get('fy_end'), x.get('rev0')] for t, x in y['T'].items() if x.get('q0r') and x.get('cq_label') and not x.get('fx') and not x.get('late')}
