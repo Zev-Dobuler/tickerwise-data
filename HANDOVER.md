@@ -566,7 +566,7 @@ Zev asked for exactly 800 companies. The 26 biggest we lacked were added, all fo
 ## Dividends, funds, New IPOs, Stay Invested and four ideas (Zev, December 29th, 2026)
 - **app105** automatic dividends (`TWDV(P)` is asked by app31 `calc()`; `P.noAuto` turns it off per portfolio; rules in the file header), cards Dividend Income and What You Really Own, and Markets > Calendar > **New IPOs** (Zev's name for it, it was "New Companies" for an hour). Data: `divs.json` (kit/dv.py, from div/ for stocks and divf/ for the 26 funds, both weekly from kit/roll.js), `etf_hold.json`, `ipo.json` (kit/ipo.js pull, kit/ipo.py, our own words in kit/ipo_words.json).
 - **app106** `#/stay-invested`: worked out in the browser from dow.json (`TW37.load`). Keep the honest lines (missing the worst days helps more, small falls are no bargain, single stocks may not come back).
-- **app107** Broken Or On Sale? (card in Alerts, page `#/broken-or-on-sale`), As One Company (Analysis), How Often Should You Look? (Risk), Fire Drill (`#/fire-drill`, card in Tools; plan in `tw_drill`, synced; shows on Summary when SPY is 10%+ below its one-year high). Data: `sale.json` and `co.json` (kit/sale.py). NOT on stock pages: Zev approves those one stock at a time.
+- **app107** Broken Or On Sale? (sixth Portfolio Check tool `#/sale-check` for the visitor's own stocks, moved out of Alerts December 29th, 2026; page `#/broken-or-on-sale` for every stock), As One Company (Analysis), How Often Should You Look? (Risk), Fire Drill (`#/fire-drill`, card in Tools; plan in `tw_drill`, synced; shows on Summary when SPY is 10%+ below its one-year high). Data: `sale.json` and `co.json` (kit/sale.py). NOT on stock pages: Zev approves those one stock at a time.
 - With 800 companies the sale test is weaker than the first one: 64% / 12% against 52% / 30% (it was 79% / 7% against 48% / 32% with fewer companies).
 - Testing a branch: `sessionStorage.tw_ref = <40-character sha>` makes app105 and app107 read their data from that commit.
 - The purple Upgraded Plan badge in card titles is styled in app105 (white text, level with the title).
@@ -577,3 +577,6 @@ Zev asked for exactly 800 companies. The 26 biggest we lacked were added, all fo
 - X-Ray, Risk Scan, Crash Test, Fire Drill and Correlation are one card in the Tools tab of all three pages (`TWCKCARD`). `TWCK()` = the list being checked (`sessionStorage.tw_ck`), read by app17, app19, app107 and the path on top (app58).
 - The Research menu has one line, `#/portfolio-check`: opens the Tools tab of My Portfolio, else My Watchlist, else a built portfolio, else a page that sends people to Build My Portfolio.
 - Research pages show only the row of tabs they are in (app61). Markets pages still show all three rows.
+- **Six tools now** (December 29th, 2026): `#/sale-check` was added as the sixth.
+- **Robots (`svg.bt`, app67):** the Wix loader styles its own loading box `.bt{padding:26px 0 60vh}`, which pushed every robot out of its box. `svg.bt{padding:0!important}` cancels it; don't remove.
+- Strategy Lab is in both the Trading and the Research menu (his request).
