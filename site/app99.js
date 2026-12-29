@@ -41,7 +41,7 @@ const css = document.createElement('style'); css.textContent = `
 .tt-g{gap:8px!important}.tt-tool{display:grid!important;grid-template-columns:44px minmax(0,1fr);gap:0 12px!important;padding:12px!important;align-items:center;min-height:0!important}.tt-tool>i{grid-row:1/3;grid-column:1;margin:0!important}.tt-tool>b{grid-column:2;margin:0!important;padding-right:60px;line-height:1.3!important}.tt-tool>span{grid-column:2;margin:0!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.4!important}
 .tt-tool>em{max-width:none}.tt-tool:has(>em.up)>b,.tt-tool:has(>em[style])>b{padding-right:112px}
 #es-bar{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity}#es-bar::-webkit-scrollbar{display:none}#es-bar>*{flex:none!important}#es-bar>.es-in{width:150px!important}
-.in-l.lim99b:not(.all99)>:nth-child(n+11){display:none!important}
+.in-l.lim99b:not(.all99)>:nth-child(n+11),.in-l.lim99b:not(.all99)+.m99+*{display:none!important}
 /* AI questions: the reasons in a swipe row; screens and tool tabs in one line */
 .aip-why{display:grid!important;grid-auto-flow:column;grid-auto-columns:78%;grid-template-columns:none!important;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.aip-why>*{scroll-snap-align:start}.s2-pre,.pp-sub{flex-wrap:nowrap!important;overflow-x:auto!important;scrollbar-width:none}.s2-pre>*,.pp-sub>*{flex:none!important;width:auto!important;white-space:nowrap}.aip-why::-webkit-scrollbar,.s2-pre::-webkit-scrollbar,.pp-sub::-webkit-scrollbar{display:none}
 /* industry champions: position, name and result without sliding */
