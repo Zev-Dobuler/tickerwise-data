@@ -89,7 +89,7 @@ function vm4() { $$('#app .card').forEach(c => { if (cardTitle(c) !== 'Valuation
 function hAlert() {
   const m = location.hash.match(/^#\/stock\/([^/?#]+)/); if (!m) return; const hd = $('#app .sp-head-in'); if (!hd || $('.tw-halert', hd)) return; const left = hd.children[0]; if (!left) return;
   const t = decodeURIComponent(m[1]).toUpperCase(), acts = [...left.children].find(c => c.querySelector && /Watchlist|Compare/.test(c.textContent) && !c.classList.contains('sp-id')); const box = document.createElement('div'); box.className = 'tw-halert';
-  box.innerHTML = `<i>🔔</i><div><b>Get Alerts For ${esc(t)}</b><small>Score changes, earnings dates<br>and trend breaks, to your inbox.</small></div><button type="button" data-login="up">Sign Up Free</button>`;
+  box.innerHTML = `<i>🔔</i><div><b>Get Alerts For ${esc(t)}</b><small>Price, score or earnings.<br>They wait under the bell.</small></div><button type="button" data-alopen="${esc(t)}">Set An Alert</button>`;
   if (acts) acts.after(box); else left.appendChild(box);
 }
 /* ---------- 2. Calendar-Year Returns: Average row ---------- */

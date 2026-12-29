@@ -71,7 +71,7 @@ function shape(s, size) {
 const gcls = g => 'g-' + g[0];
 
 /* ---------- alerts (saved in this browser; email/push when accounts launch) ---------- */
-const AK = 'tw_alerts', rdA = () => jget(AK, []), wrA = a => jset(AK, a);
+const AK = 'tw_alerts', rdA = () => (jget(AK, []) || []).filter(a => !a.del), wrA = a => { const T = (jget(AK, []) || []).filter(x => x.del); jset(AK, a.concat(T)); }; /* del = deleted, kept so another device can't bring it back (app111) */
 function evalAlerts() {
   const A = rdA(); let fired = [];
   A.forEach(a => { if (a.fired) return; const s = BY[a.t], l = last(a.t); if (!s) return; let hit = null;
@@ -96,7 +96,7 @@ function reportCard(t) {
     <div style="border-top:1px solid var(--line);margin-top:14px;padding-top:12px"><div class="tt-al"><b style="font-size:14px;align-self:center">🔔 Alert me when</b>
       <label>Type<select id="tt-at"><option value="above">Price rises above</option><option value="below">Price falls below</option><option value="score">Tickerwise Score changes</option><option value="earn">Earnings are coming up</option></select></label>
       <label id="tt-avl">Price ($)<input id="tt-av" type="number" step="0.01" value="${l ? (l.c * 1.05).toFixed(2) : ''}" style="width:120px"></label><button type="button" class="tt-btn" id="tt-ago">Set alert</button><a href="#/alerts" style="font-size:13px;align-self:center">My alerts →</a></div>
-      <p class="muted" style="font-size:12px;margin:6px 0 0">Checked every time you open Tickerwise, against the latest close. Email and phone alerts switch on when accounts launch.</p></div>`;
+      <p class="muted" style="font-size:12px;margin:6px 0 0">Checked every time you open Tickerwise, against the latest close. Email alerts are planned for the Upgraded Plan.</p></div>`;
   m.prepend(el);
   $('#tt-at').onchange = e => { const v = e.target.value, lab = $('#tt-avl'); lab.style.display = v === 'score' ? 'none' : ''; lab.firstChild.textContent = v === 'earn' ? 'Days before' : 'Price ($)'; $('#tt-av').value = v === 'earn' ? 7 : v === 'below' ? (l.c * 0.95).toFixed(2) : (l.c * 1.05).toFixed(2); };
   $('#tt-ago').onclick = () => { const type = $('#tt-at').value, v = type === 'score' ? s.ws : +$('#tt-av').value; if (type !== 'score' && !(v > 0)) return; addAlert({ t, type, v }); toast(`🔔 Alert set for <b>${esc(t)}</b>. <a href="#/alerts">See all alerts</a>`); };
@@ -209,13 +209,13 @@ function xray() {
 
 /* ---------- alerts page ---------- */
 function alertsPage() {
-  const A = evalAlerts(); const lbl = a => a.type === 'above' ? 'Price above $' + a.v : a.type === 'below' ? 'Price below $' + a.v : a.type === 'score' ? 'Score changes from ' + a.v : 'Earnings within ' + a.v + ' days';
+  const A = evalAlerts(); const lbl = a => a.type === 'rules' ? 'Smart alert' : a.type === 'above' ? 'Price above $' + a.v : a.type === 'below' ? 'Price below $' + a.v : a.type === 'score' ? 'Score changes from ' + a.v : 'Earnings within ' + a.v + ' days';
   app.innerHTML = head('Alerts', 'Price, score and earnings alerts, checked against the latest close every time you open Tickerwise.', subnav('alerts')) + wrap(
     card('🕵️ Agent Hunt', 'New', '<p style="margin:0 0 12px;line-height:1.6">Stack several rules, like 8 earnings beats in a row, a forward P/E under 30 and 30% below its high. An agent checks every stock and tells you when one fits.</p><a class="tt-btn" style="display:inline-block;text-decoration:none" href="#/my-agents/hunt">Send An Agent Hunting</a>') +
     card('Your Alerts', A.length + ' set', A.length ? `<div class="tbl-wrap" style="max-height:none"><table class="tt-tb"><thead><tr><th>Stock</th><th>Alert</th><th class="num">Last close</th><th>Status</th><th></th></tr></thead><tbody>${A.slice().reverse().map(a => { const l = last(a.t); return `<tr><td>${tlink(a.t)}</td><td>${esc(lbl(a))}</td><td class="num">${l ? '$' + l.c.toFixed(2) : '—'}</td><td>${a.fired ? `<b class="up">Triggered ${esc(a.fired)}</b><br><small class="muted">${esc(a.msg || '')}</small>` : '<span class="muted">Watching</span>'}</td><td><button type="button" class="tt-btn g" data-del="${a.id}" style="padding:6px 10px">Delete</button></td></tr>`; }).join('')}</tbody></table></div>` : '<p style="margin:0">No alerts yet. Open any stock and use <b>🔔 Alert me when</b> in its Report Card.</p>')
     + card('Coming With Accounts', '', '<p style="margin:0;line-height:1.6">Email and phone notifications, alerts when a followed Lead Trader trades, and alerts when a famous investor files a new 13F.</p>'));
   A.forEach(a => { a.unread = 0; }); wrA(A); navBadge();
-  $$('[data-del]').forEach(b => b.onclick = () => { wrA(rdA().filter(a => a.id !== b.dataset.del)); alertsPage(); }); document.title = 'Alerts — Tickerwise';
+  $$('[data-del]').forEach(b => b.onclick = () => { wrA(rdA().filter(a => a.id !== b.dataset.del)); alertsPage(); }); document.title = 'Alerts — Tickerwise'; if (window.TWAL) window.TWAL.page();
 }
 
 /* ---------- learn & glossary ---------- */
