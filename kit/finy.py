@@ -4,8 +4,9 @@ Source: Yahoo Finance fundamentals (4 years, 5 quarters), already in US dollars:
 Shares are turned into the US-listed share (ADR ratio below) and checked against the site's market cap and profit per share. yh = 1 marks these files; window.TWSRC (app97) corrects the source lines on the pages."""
 import json,glob,sys,os,re,gzip,datetime as D
 R,SRC=sys.argv[1:3]; KEYS='rev cogs gp rd sga op pre tax ni eps sh ocf capex icf fin buy div sbc ami acq iss fee gwi cash sti lti ar inv ca ppe gw ia ta ap cl tl ltd std eq'.split()
-RAT={'TSM':5,'BABA':8,'BIDU':8,'JD':2,'NTES':5,'PDD':4,'BILI':1,'BEKE':3,'BZ':2,'BZUN':3,'EDU':10,'TAL':1/3,'FUTU':8,'GDS':8,'HSAI':8,'HTHT':10,'LI':2,'XPEV':2,'TME':2,'VIPS':.2,'YMM':20,'MNSO':4} # ordinary shares in one US share; everything not listed is 1
-CN={'CNY':'Chinese yuan','TWD':'Taiwan dollars','EUR':'euros','CAD':'Canadian dollars','HKD':'Hong Kong dollars','RUB':'Russian rubles'}
+RAT={'TSM':5,'BABA':8,'BIDU':8,'JD':2,'NTES':5,'PDD':4,'BILI':1,'BEKE':3,'BZ':2,'BZUN':3,'EDU':10,'TAL':1/3,'FUTU':8,'GDS':8,'HSAI':8,'HTHT':10,'LI':2,'XPEV':2,'TME':2,'VIPS':.2,'YMM':20,'MNSO':4,'SKHY':.1,'SHEL':2,'HSBC':5,'TM':10,'BHP':2,'HDB':3,'SMFG':1.2,'SNY':.5,'IBN':2,'MFG':.2} # ordinary shares in one US share; everything not listed is 1
+CN={'CNY':'Chinese yuan','TWD':'Taiwan dollars','EUR':'euros','CAD':'Canadian dollars','HKD':'Hong Kong dollars','RUB':'Russian rubles','KRW':'South Korean won','JPY':'Japanese yen','DKK':'Danish kroner','INR':'Indian rupees','GBP':'British pounds'}
+BANKS=('HSBC','RY','MUFG','TD','SAN','HDB','SMFG','UBS','IBN','BBVA','MFG')
 U={}
 for f in sorted(glob.glob(SRC+'/*'),key=os.path.getmtime):
     if not f.endswith(('.json','.txt')): continue
@@ -20,13 +21,21 @@ for f in sorted(glob.glob(SRC+'/*'),key=os.path.getmtime):
                     if m:
                         try: U[m[1]]=json.loads(m[2].split('\n')[0])
                         except Exception: print('bad',m[1])
+# Quarters Yahoo doesn't have (older ones, or a report it has not read yet), from the same reports on stockanalysis.com, in US dollars (December 29th, 2026). Kept only where both sites agree on the quarters they share.
+FL=R+'/kit/finy_fill.json'
+for t,o in (json.load(open(FL)) if os.path.exists(FL) else {}).items():
+    if t in U:
+        for k,L in o.items():
+            q=U[t]['q'].setdefault(k,[]); have={z[0] for z in q if z[1] is not None}; win=(t=='HDB' and k in('OperatingRevenue','NetIncomeCommonStockholders')) or (t=='IBN' and k=='OperatingRevenue'); new={z[0]:z[1] for z in L}
+            U[t]['q'][k]=sorted([z for z in q if not(win and z[0] in new)]+[z for z in L if win or z[0] not in have],key=lambda z:z[0])
 pub=json.loads(gzip.open(R+'/pub.json.gz').read()); NM={r[0]:r[1] for r in pub['R']}; d=D.date.fromisoformat; today=D.date.today().isoformat()
 M={'rev':['TotalRevenue','OperatingRevenue'],'cogs':['CostOfRevenue'],'gp':['GrossProfit'],'rd':['ResearchAndDevelopment'],'sga':['SellingGeneralAndAdministration'],'op':['TotalOperatingIncomeAsReported','OperatingIncome'],'pre':['PretaxIncome'],'tax':['TaxProvision'],'ni':['NetIncomeCommonStockholders','NetIncome'],'ocf':['OperatingCashFlow'],'capex':['CapitalExpenditure'],'icf':['InvestingCashFlow'],'fin':['FinancingCashFlow'],'buy':['RepurchaseOfCapitalStock'],'div':['CashDividendsPaid'],'sbc':['StockBasedCompensation'],'acq':['PurchaseOfBusiness'],'iss':['IssuanceOfCapitalStock'],'cash':['CashAndCashEquivalents'],'sti':['OtherShortTermInvestments'],'ar':['AccountsReceivable','Receivables'],'inv':['Inventory'],'ca':['CurrentAssets'],'ppe':['NetPPE'],'gw':['Goodwill'],'ia':['OtherIntangibleAssets'],'ta':['TotalAssets'],'ap':['AccountsPayable'],'cl':['CurrentLiabilities'],'tl':['TotalLiabilitiesNetMinorityInterest'],'ltd':['LongTermDebt'],'std':['CurrentDebt'],'eq':['StockholdersEquity']}
 ABS={'capex','buy','div','acq'}; made=[]; chk=[]
 for t,u in U.items():
-    x={'t':t,'name':re.sub(r',? (Inc\.?|Corporation|Corp\.?|Company|Holdings?|Ltd\.?|Limited|plc|N\.V\.|PBC)$','',re.sub(r' \(.*$','',NM[t])),'cik':None,'read':today,'src':'Yahoo Finance fundamentals','yh':1,'cur':u['c'],'curn':CN.get(u['c'])}
+    x={'t':t,'name':re.sub(r',? (Inc\.?|Corporation|Corp\.?|Company|Holdings?|Ltd\.?|Limited|plc|N\.V\.|PBC)$','',re.sub(r' \(.*$','',NM.get(t,t))),'cik':None,'read':today,'src':'Yahoo Finance fundamentals','yh':1,'cur':u['c'],'curn':CN.get(u['c'])}
     for P,p in (('A','a'),('Q','q')):
         s=u[p]; E=sorted({z[0] for k in ('NetIncomeCommonStockholders','NetIncome','TotalRevenue','OperatingRevenue') for z in s.get(k,[])})
+        if P=='Q' and not E: E=sorted({z[0] for z in s.get('TotalAssets',[])})
         r={k:[None]*len(E) for k in KEYS}
         for k,L in M.items():
             for n in L:
@@ -42,7 +51,8 @@ for t,u in U.items():
             if not sh: # not in the newest report yet: the last number we have
                 A=[z for z in s.get('OrdinarySharesNumber',[]) if z[0]<=E[j] and z[1]]; sh=A[-1][1] if A else None
             if sh: r['sh'][j]=round(sh/RAT.get(t,1)); r['eps'][j]=round(r['ni'][j]/r['sh'][j],2) if r['ni'][j] is not None else None
-        while E and (r['rev'][0] is None and r['ni'][0] is None): E.pop(0); [r[k].pop(0) for k in KEYS]
+        if P=='Q' and E and all(v is None for v in r['rev']+r['ni']): x['half']=1 # full results only twice a year (BHP, RIO, UL, BTI): balance sheet dates, no quarterly sales or profit; never split a half year
+        while E and not x.get('half') and (r['rev'][0] is None and r['ni'][0] is None): E.pop(0); [r[k].pop(0) for k in KEYS]
         r['e4']=[]; x[P]={'end':E,'r':r,'acc':[None]*len(E),'pr':[],**({'form':['report']*len(E)} if P=='Q' else {})}
     Q=x['Q'];r=Q['r'];ends=Q['end']
     while 1: # a quarter Yahoo doesn't have: an empty column keeps "a year ago" and the 12-month sums right
@@ -50,8 +60,8 @@ for t,u in U.items():
         if not g: break
         ends.insert(g,(d(ends[g-1])+D.timedelta(91)).isoformat()); Q['acc'].insert(g,None); Q['form'].insert(g,'report'); [r[k].insert(g,None) for k in KEYS]
     n=len(ends)
-    if t in('FUTU','NU'): x['lend']=1
-    if any(r[k][j] is None for k in(['ni'] if x.get('lend') else ['ni','ocf']) for j in range(max(0,n-4),n)): x['gap']=1
+    if t in('FUTU','NU',*BANKS): x['lend']=1
+    if not x.get('half') and any(r[k][j] is None for k in(['ni'] if x.get('lend') else ['ni','ocf']) for j in range(max(0,n-4),n)): x['gap']=1
     if not any(v is not None for v in r['ocf'][-4:]) and not x.get('lend'): x['nocf']=1
     if all(v is None for v in r['ltd']+r['std']): x['debt']=None
     F=pub['F'].get(t,{}); mc=(F.get('Market Cap') or [None])[0]; px=None
