@@ -9,14 +9,14 @@
   if (window.TW_APP61) return; window.TW_APP61 = 1;
   const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-  const NAME = { '#/stay-invested': 'Stay Invested', '#/markets': 'Overview', '#/markets/sentiment': 'Fear & Greed', '#/markets/breadth': 'Breadth', '#/market-worries': 'Risks & Worries', '#/markets/valuation': 'Valuation', '#/rate-sensitivity': 'Rate Sensitivity',
+  const NAME = { '#/stay-invested': 'Stay Invested', '#/broken-or-on-sale': 'Broken Or On Sale?', '#/fire-drill': 'Fire Drill', '#/markets': 'Overview', '#/markets/sentiment': 'Fear & Greed', '#/markets/breadth': 'Breadth', '#/market-worries': 'Risks & Worries', '#/markets/valuation': 'Valuation', '#/rate-sensitivity': 'Rate Sensitivity',
     '#/markets/calendar': 'Calendar', '#/investors': 'Famous Investors', '#/breakouts': 'Breakouts', '#/xray': 'Portfolio Check', '#/short-interest': 'Short Interest', '#/highs-lows': 'Highs & Lows' };
   const ALIAS = { theme: '#/themes', investor: '#/investors' };
   let CACHE = null;
   const groups = () => { if (CACHE) return CACHE; const out = {};
     ['Markets', 'Research'].forEach(mk => { const d = $(`#tw-nav2 .dd[data-mk="${mk}"]`); if (!d) return; const seen = new Set(), G = [];
       $$('.twm-mc', d).forEach(c => { const L = []; $$('a.twm-mi', c).forEach(a => { const h = a.getAttribute('href'), go = a.dataset.tgo || ''; if (!h || seen.has(h + '|' + go)) return; seen.add(h + '|' + go);
-          L.push({ h, go, i: (a.querySelector('i') || {}).textContent || '', n: (!go && NAME[h]) || ((a.querySelector('b') || {}).textContent || '').replace(/\s*🔒\s*/g, '').trim(), d: ((a.querySelector('small') || {}).textContent || '').trim() }); });
+          L.push({ h, go, i: (a.querySelector('i') || {}).textContent || '', n: (!go && NAME[h]) || ((a.querySelector('b') || {}).textContent || '').replace(/\s*🔒\s*/g, '').replace(/\s+New$/, '').trim(), d: ((a.querySelector('small') || {}).textContent || '').trim() }); });
         if (L.length) G.push({ g: ((c.querySelector('h5') || {}).textContent || '').trim(), L }); });
       /* a tab only, not in the Research menu (Zev, December 25th, 2026): the menu link lives under Trading */
       const FI = mk === 'Research' && G.find(g => g.g === 'Find Ideas'); if (FI) FI.L.push({ h: '#/strategies', go: '', i: '🧪', n: 'Strategy Lab', d: '23 strategies race. See what each one is buying' });
