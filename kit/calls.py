@@ -6,6 +6,7 @@
   python3 kit/calls.py due "<window.dout>"                           which of those calls are new for us = the list to write this morning
   python3 kit/calls.py todo 12                                       the next 12 biggest companies without a call page (backlog)
   python3 kit/calls.py none T1 T2 …                                  Yahoo has no transcript: remember it, so the backlog skips them
+  python3 kit/calls.py sltext <folder> · slides <words file> · noslides T …      Their Slides, Explained: kit/slides.js + kit/slides_rules.md
   build refuses a company when a number in our words is neither in the call nor in our own SEC numbers. If the number is right anyway (simple arithmetic), add a line  OK|number|how I got it
 """
 import sys,os,re,json,glob,datetime as D
@@ -62,13 +63,16 @@ def build(f):
         acc=(j['Q'].get('acc') or [None])[-1];sec=f"https://www.sec.gov/Archives/edgar/data/{int(j['cik'])}/{acc.replace('-','')}/" if acc and j.get('cik') and 0<gap<100 else f'https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={t}&type=&dateb=&owner=include&count=40'
         a={'t':t,'read':MO,'d':d,'q':'Fiscal '+q.replace('_',' '),'mins':int(mi),'bar':bar,'rep':Z['R'],'call':Z['C'],'slides':[],'links':{'call':u,'text':u,'slides':'','sec':sec},'n':{'dodge':len(Z.get('D',[])),'word':len(Z.get('W',[])),'chg':len(Z['G'])}}
         p={'dodge':Z.get('D',[]),'straight':(Z.get('S') or [['']])[0][0],'word':Z.get('W',[]),'next':[x[0] for x in Z['N']],'chg':Z['G'],'same':(Z.get('E') or [['']])[0][0]}
+        o=LJ(f'{R}/latest/{t}.json')
+        if o.get('d')==d and o.get('slides'): a['slides']=o['slides'];a['links']['slides']=o['links']['slides'];a['pages']=o.get('pages')   # same report: keep the slides
         json.dump(a,open(f'{R}/latest/{t}.json','w'),ensure_ascii=False,separators=(',',':'));json.dump(p,open(f'{R}/latest/{t}_plus.json','w'),ensure_ascii=False,separators=(',',':'));n+=1
     L={}
     for f in glob.glob(R+'/latest/*.json'):
         t=os.path.basename(f)[:-5]
-        if t.endswith('_plus') or t in ('list','none','claim'): continue
+        if t.endswith('_plus') or t in ('list','none','claim','noslides'): continue
         L[t]=json.load(open(f))['d']
     json.dump(L,open(R+'/latest/list.json','w'),separators=(',',':'),sort_keys=True);print(n,'built,',len(L),'in all')
+LJ=lambda f:json.load(open(f)) if os.path.exists(f) else {}
 def nums(x): return re.findall(r'\d[\d,]*\.?\d*',x)
 def check(t,ls,full):
     """every number in our words must be in the call, or in (or one step from) our SEC numbers"""
@@ -112,14 +116,44 @@ def bysize():
     m=lambda t:(y.get(t,{}).get('shares') or 0)*(px.get(t,{}).get('p') or 0) or (y.get(t,{}).get('rev0') or 0)/10
     return sorted(tick(),key=lambda t:-m(t))
 CL=R+'/latest/claim.json';NONE=R+'/latest/none.json';LJ=lambda f:json.load(open(f)) if os.path.exists(f) else {}
+def sl():   # companies that get "Their Slides, Explained": kit/slides_sec.json (yes = slides are at the SEC, own = big ones, on their own website, maybe = look first)
+    J=json.load(open(R+'/kit/slides_sec.json'));A=set(J['yes']+J['own']+J['maybe']);L=LJ(R+'/latest/list.json');N=LJ(R+'/latest/noslides.json');T=[t for t in bysize() if t in A]
+    return [t for t in T if t in L and N.get(t)!=L[t] and not LJ(f'{R}/latest/{t}.json').get('slides')],sum(t not in L for t in T)
+def slides(f):
+    """our words about the slides -> latest/<T>.json. Block: @T|date of the slides|number of slides|link, then 4 to 6 lines L|name of the slide|what it says and why you should look (OK|number|how, as in build). Text of the deck in /tmp/calls/<T>_sl.txt"""
+    n=0
+    for b in open(f).read().split('\n@'):
+        b=b.lstrip('@').strip()
+        if not b: continue
+        ls=b.split('\n');t,d,pg,u=ls[0].split('|');P=f'{R}/latest/{t}.json';j=json.load(open(P));X=[l.split('|')[1:] for l in ls[1:] if l.startswith('L|')]
+        assert 4<=len(X)<=6 and all(len(x)==2 for x in X),(t,X);assert u.startswith('https://') and int(pg)>2,(t,u)
+        assert abs((D.date.fromisoformat(d)-D.date.fromisoformat(j['d'])).days)<=5,(t,'slides of another quarter?',d,j['d'])
+        for w in ('—','–','delve'): assert w not in b,(t,w)
+        full=open(f'{W}/{t}_sl.txt').read()+' '+(open(f'{W}/{t}.txt').read() if os.path.exists(f'{W}/{t}.txt') else '')
+        bad=check(t,ls,full)
+        if bad: print('NOT BUILT',t,'numbers I cannot find in the slides, the call or our data:',bad); continue
+        j['slides']=X;j['links']['slides']=u;j['pages']=int(pg);json.dump(j,open(P,'w'),ensure_ascii=False,separators=(',',':'));n+=1
+    print(n,'slide sets built')
+def sltext(src):   # results of kit/slides.js saved by the harness -> /tmp/calls/<T>_sl.txt
+    for f in sorted(glob.glob(src+'/*'),key=os.path.getmtime):
+        s=open(f,errors='ignore').read()
+        if '@@L ' not in s: continue
+        try:A=json.loads(s)
+        except Exception: continue
+        buf=''.join(re.search(r'<<(.*)>>',p['text'],re.S)[1] for p in A if isinstance(p,dict) and re.search(r'<<(.*)>>',p.get('text',''),re.S) and 'Source element: <main>' in p['text'])
+        for m in re.finditer(r'@@L (\S+) (\S+) (\d+) (\S+?)¶(.*?)¶@@E',buf,re.S): open(f'{W}/{m[1]}_sl.txt','w').write(m[5].replace('¶','\n'));print(m[1]+'|'+m[2]+'|'+m[3]+'|'+m[4],len(m[5]),'letters')
 def main(c,a):
+    if c=='slides': return slides(a[0])
+    if c=='sltext': return sltext(a[0])
+    if c=='noslides':
+        N=LJ(R+'/latest/noslides.json');L=LJ(R+'/latest/list.json');[N.__setitem__(t,L[t]) for t in a];json.dump(N,open(R+'/latest/noslides.json','w'),separators=(',',':'),sort_keys=True);return print(len(N),'without slides this quarter')
     if c=='all': print(json.dumps(tick(),separators=(',',':')))
     elif c=='due':
         L=LJ(R+'/latest/list.json');z=a[0].split();new=[(t,d) for t,d in zip(z[::2],z[1::2]) if d>L.get(t,'')];print(len(new),'new:',' '.join(f'{t}:{d}' for t,d in new))
     elif c=='todo':
         import time;C={k:v for k,v in LJ(CL).items() if time.time()-v[0]<v[1]*3600}
-        L=LJ(R+'/latest/list.json');N=LJ(NONE);T=bysize();left=[t for t in T if t not in L and t not in N and 'c:'+t not in C];print(len(left),'left. Next:',json.dumps(left[:int(a[0])]));S=[t for t in T if not os.path.exists(f'{R}/story/{t}.json') and 's:'+t not in C];print(len(S),'without The Big Picture. Next:',json.dumps(S[:int(a[0])]))
-    elif c=='claim':   # claim c:NKE s:NKE … (c = call, s = story): other runs skip them for 3 hours; commit and push at once
+        L=LJ(R+'/latest/list.json');N=LJ(NONE);T=bysize();left=[t for t in T if t not in L and t not in N and 'c:'+t not in C];print(len(left),'left. Next:',json.dumps(left[:int(a[0])]));S=[t for t in T if not os.path.exists(f'{R}/story/{t}.json') and 's:'+t not in C];print(len(S),'without The Big Picture. Next:',json.dumps(S[:int(a[0])]));Y,W=sl();print(len(Y),'with a call page but no slides yet. Next:',json.dumps([t for t in Y if 'l:'+t not in C][:int(a[0])]),'|',W,'more wait for their call')
+    elif c=='claim':   # claim c:NKE s:NKE l:NKE … (c = call, s = story, l = slides): other runs skip them for 3 hours; commit and push at once
         import time;C={k:v for k,v in LJ(CL).items() if time.time()-v[0]<v[1]*3600};[C.__setitem__(k,[int(time.time()),3]) for k in a];json.dump(C,open(CL,'w'),separators=(',',':'));print(len(C),'claimed')
     elif c=='none':
         N=LJ(NONE);[N.__setitem__(t,D.date.today().isoformat()) for t in a];json.dump(N,open(NONE,'w'),separators=(',',':'),sort_keys=True);print(len(N),'without a transcript')

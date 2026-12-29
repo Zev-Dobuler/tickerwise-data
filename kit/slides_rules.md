@@ -1,0 +1,10 @@
+# Their Slides, Explained: how to write it
+Zev approved this on December 29th, 2026 for the 106 companies whose slides are at the SEC ("yes" in kit/slides_sec.json) and the biggest companies that only show them on their own website ("own"); "maybe" = look first, often tables or a letter. Not for any other company until he says so. Example: kit/words/slides/2026q4_1.txt.
+
+**Only after the call page exists.** `python3 kit/calls.py todo 5` prints who is next. Claim with l:TICKER.
+**yes / maybe:** kit/slides.js in a www.sec.gov tab (CL = {T: [cik, call date]}; TSM = 1046179, ASML = 937966, SPOT = 1639920, NU = 1691493, AU = 1973832), pages with get_page_text, `python3 kit/calls.py sltext <folder>`: text of every slide in /tmp/calls/<T>_sl.txt, and the line T|date|slides|link to copy. The numbers inside charts can be missing from the text: for a slide you want to explain, look at the picture in the browser.
+**own:** find the company's page for this quarter's results (WebSearch), open it in the CLOUD browser (mcp__remote-browser; the browser on Zev's computer asks him before every new website), snapshot with find "slide" or "presentation" (a full snapshot is huge), open the deck, take jpeg screenshots of the pages (Office files open in a viewer with a Next Slide button). Type the numbers you read into /tmp/calls/<T>_sl.txt so that the check works. Never use a copy of the slides from another website. Never sign up or get around a robot check.
+**No slides this quarter** (many only have a letter or a press release): `python3 kit/calls.py noslides T`. The section then stays hidden.
+
+**Format:** `@T|date|number of slides|link`, then 4 to 6 lines `L|name of the slide|text`. Each text starts with "Slide 6." and says in 2 or 3 short sentences what it shows, the one number that matters, and what to watch. Choose the slides that tell the story: forecast, the biggest business, profit, cash, something to worry about. Same plain words as in kit/calls_rules.md, no long dashes. Our own words only; never copy a slide or its picture to the site.
+Then `python3 kit/calls.py slides kit/words/slides/<file>`, publish, look at one page.

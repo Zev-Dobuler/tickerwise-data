@@ -496,3 +496,4 @@ Rule from Zev: no table with a Forward P/E may miss P/E. `window.twPE` (app5) gi
 - When a company reports, its story (kit/words, The Big Picture + 12 risk notes, see above) is refreshed in the same run, and finy for companies with yh:1.
 - kit/words.py: always name the new words files (python3 kit/words.py <repo> <extract folder> <file>), or it rebuilds all and old links get lost.
 - Backlog runs (all other companies) until January 4th, 2027, 2 AM Israel: python3 kit/calls.py todo 12 prints what is left, biggest companies first.
+- Their Slides, Explained (December 29th, 2026): 106 companies file their slides with the SEC, 37 of the biggest are read on their own websites (kit/slides_sec.json, kit/slides_rules.md, kit/slides.js). The other 600 or so: ASK ZEV LATER, not approved.

@@ -26,3 +26,5 @@ OK|number|how I got it    only when the number check stops a number that is righ
 **Words:** short sentences, Title Case for titles, no jargon: "kept 40¢ of every $1 after making the products" and not gross margin; "computers and buildings" and not capex; "signed orders" and not RPO; explain a product name in a few words the first time. Fiscal quarters: say "this quarter" or real months. $ amounts like $11B or $820M. Facts from outside the call or our own numbers stay out. No advice to buy or sell, no predictions of ours.
 
 **Which quarter:** "before" in G is last quarter or a year ago; say so when it is not clear.
+
+Slides: see kit/slides_rules.md.
