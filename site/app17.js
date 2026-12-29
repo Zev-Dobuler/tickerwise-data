@@ -85,7 +85,7 @@ function debate(t) {
   const add = (c, a, b) => (c ? bull : bear).push(c ? a : b);
   if (nz(P.g)) add(P.g >= 60, `Growth pillar is ${P.g}/100: the business is expanding.`, `Growth pillar is only ${P.g}/100.`);
   if (nz(P.p)) add(P.p >= 60, `Profitability is ${P.p}/100${nz(M.net) ? `, with a ${Math.round(M.net)}% net margin` : ''}.`, `Profitability is weak (${P.p}/100)${nz(M.net) ? `, net margin ${Math.round(M.net)}%` : ''}.`);
-  if (nz(E.l8)) add(E.l8 >= 62, `Beat estimates in ${E.l8}% of the last 8 quarters.`, `Beat estimates in only ${E.l8}% of the last 8 quarters.`);
+  if (nz(E.l8)) add(E.l8 >= 62, `Beat estimates in ${E.l8}% of its last 8 reports.`, `Beat estimates in only ${E.l8}% of its last 8 reports.`);
   if (nz(T.v200)) add(T.v200 >= 0, `Trading ${pct(T.v200, 0)} above its 200-day average: the long-term trend is up.`, `Trading ${pct(T.v200, 0)} vs its 200-day average: the long-term trend is down.`);
   if (nz(V.fpe) && V.fpe > 0) add(V.fpe < 25, `Forward P/E of ${V.fpe.toFixed(0)}x is reasonable.`, `Forward P/E of ${V.fpe.toFixed(0)}x prices in a lot of success.`);
   if (nz(V.peg) && V.peg > 0) add(V.peg < 1.5, `PEG of ${V.peg.toFixed(1)}: growth looks cheap for its pace.`, `PEG of ${V.peg.toFixed(1)}: you pay a premium for the growth.`);
@@ -467,7 +467,7 @@ function sotdStory(s) { const F = sotdFresh(); if (!F || F.t !== s.t) return '';
 function sotdHTML(s, full) {
   const P = s.P || {}, F = window.TWFI, own = F && F.OWN && F.OWN[s.t], A = (TW.AN || {})[s.t], E = s.earn || {}, l = last(s.t), pil = [['Momentum', P.m], ['Earnings', P.e], ['Growth', P.g], ['Profitability', P.p], ['Health', P.b]].sort((a, b) => (b[1] || 0) - (a[1] || 0));
   const lines = [`<b>${esc(s.n)}</b> scores <b>${s.ws}/10</b>, led by ${pil[0][0].toLowerCase()} (${pil[0][1]}) and ${pil[1][0].toLowerCase()} (${pil[1][1]}). Its weakest pillar is ${pil[4][0].toLowerCase()} (${pil[4][1]}).`];
-  if (nz(E.l8)) lines.push(`It beat earnings estimates in ${E.l8}% of the last 8 quarters${E.next ? `, and ${E.est ? 'is expected to report' : 'reports'} next on ${esc(erFmt(E.next))}` : ''}.`);
+  if (nz(E.l8)) lines.push(`It beat earnings estimates in ${E.l8}% of its last 8 reports${E.next ? `, and ${E.est ? 'is expected to report' : 'reports'} next on ${esc(erFmt(E.next))}` : ''}.`);
   if (own && own.who.length) lines.push(`${own.who.length} famous investor${own.who.length === 1 ? '' : 's'} own it, including ${esc(own.who.slice(0, 2).map(m => m.name).join(' and '))}.`);
   if (A && nz(A[0]) && l) lines.push(`Analysts rate it ${esc(A[7])} with an average target of ${usd(A[0], 0)} (${pct((A[0] / l.c - 1) * 100, 0)} from here).`);
   if (s.ret && nz(s.ret.r1y)) lines.push(`The stock is ${pct(s.ret.r1y, 0)} over the past year${s.tech && nz(s.tech.off) ? ` and ${Math.abs(s.tech.off).toFixed(0)}% below its 52-week high` : ''}.`);
