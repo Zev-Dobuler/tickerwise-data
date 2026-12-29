@@ -591,3 +591,4 @@ Zev asked for exactly 800 companies. The 26 biggest we lacked were added, all fo
 
 ## Alerts tab: your own stocks (app110.js, Zev approved December 29th, 2026)
 Chart Signals In Your Stocks (`ts.json`, only Triggered: ceiling, floor, one-year high/low, golden/death cross, 200-day average; tabs Warning Signs / Good Signs; one line per kind per stock) and Share Sales In Your Stocks (`shares.json`, six months; loans folded; size against market cap on the day). On My Portfolio, My Watchlist and My Built Portfolios. Data through `TW36` (app36: asym, mcOn, ready, data).
+- **Agent Hunt under the screener's list, Second Opinion under the Compare table (Zev, December 29th, 2026).** Robots banner `TWBOT.banner` (app67). Screener filters go over as rules (`HK`, `HP`, `rules()` in app28 -> sessionStorage `tw_hunt` -> app65 `#ag-from`); filters Agent Hunt doesn't have are named. Email alerts are described as planned for the Upgraded Plan; nothing sends email yet.

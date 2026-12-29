@@ -45,6 +45,8 @@ const css = document.createElement('style'); css.textContent = `
 .cmp-note{margin:12px 0 0;padding:12px 14px;border-radius:12px;background:#FFFBEB;border:1.5px solid #FCD34D;font-size:14px;line-height:1.55}
 @media(max-width:640px){.cmp-r{grid-template-columns:110px minmax(0,1fr)!important}.cmp-r .wn{grid-column:1/-1;text-align:left}}
 `; document.head.appendChild(css);
+/* Second Opinion under the comparison table (Zev, December 29th, 2026): here people already have their stocks and are choosing */
+function second(L, n) { const T = $('#app .cmpx'); if (!T || !window.TWBOT || !window.TWBOT.banner) { if ((n || 0) < 25) setTimeout(() => second(L, (n || 0) + 1), 300); return; } if (!/^#\/compare/.test(location.hash) || list().join() !== L.join()) return; const o = $('#cmp-so'); if (o) o.remove(); const p = T.nextElementSibling, d = document.createElement('div'); d.id = 'cmp-so'; d.innerHTML = window.TWBOT.banner(['val', 'sho'], 'Leaning Towards One Of Them?', 'Let our agents argue against it first. They look for the best reasons not to buy it, in our own numbers.', L.map(t => `<a href="#/my-agents/second-opinion?t=${encodeURIComponent(t)}">Argue Against ${esc(t)}</a>`).join('')); d.firstChild.classList.add('so'); (p && p.matches('p.muted') ? p : T).after(d); }
 function scorecard() {
   if (!/^#\/compare/.test(location.hash)) return; const R = score(list()), { L, SS, cat, tot, catW, decided } = R; if (L.length < 2) return; const old = $('#cmp-sc'); if (old && old.dataset.l === L.join(',')) return; if (old) old.remove();
   const ord = L.map((t, i) => i).sort((a, b) => tot[b] - tot[a] || catW[b] - catW[a]), top = ord[0], wsTop = SS.map((s, i) => i).sort((a, b) => (SS[b].ws || 0) - (SS[a].ws || 0))[0], tieWs = SS.filter(s => s.ws === SS[wsTop].ws).length > 1, tieTot = tot.filter(x => x === tot[top]).length > 1;
@@ -58,7 +60,7 @@ function scorecard() {
     <p class="muted" style="margin:10px 0 0;font-size:12.5px">Tap a category for the numbers. Each metric gives one point to the best value (ties and missing data give none). Colored bar = share of that category's metrics each stock wins; gray = ties.</p>
     <div class="tz-lock" style="margin-top:12px"><p><span class="tw-up">Upgraded Plan</span> <b>AI "Make the Case":</b> a written verdict on which of these is the better buy for your goal, with the reasons.</p><a class="btn primary" href="#/plans">See Plans</a></div>`;
   $$('.cmp-r', el).forEach(r => r.onclick = () => { const d = $(`[data-d="${r.dataset.k}"]`, el); d.hidden = !d.hidden; });
-  const bx = $('#app .bx-set4'), w = $('#app .sec .wrap'); if (bx) bx.after(el); else if (w) w.prepend(el); else return;
+  const bx = $('#app .bx-set4'), w = $('#app .sec .wrap'); if (bx) bx.after(el); else if (w) w.prepend(el); else return; second(L);
 }
 let pend = 0; const kick = () => { if (pend) return; pend = 1; let n = 0; const go = () => { pend = 0; if (!/^#\/compare/.test(location.hash)) return; if ($('#app .sec .wrap') && (n > 6 || $('#app .bx-set4'))) scorecard(); else if (n++ < 30) { pend = 1; setTimeout(go, 250); } }; setTimeout(go, 600); };
 window.addEventListener('hashchange', kick); kick();
