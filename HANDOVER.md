@@ -177,7 +177,7 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
 - **Market pages from the Schwab report** (app35, Dec 3, 2026), in the Markets menu, on Tools and as quick links on the Markets page:
   - `#/fed-watch`: Fed meeting odds, rate path, inflation, short rates, the Fed rate since 2015, and What Bettors Expect (no midterm or Congress-control markets).
   - `#/crashes`: every 5%+ drop since 1950 with why and the recovery, plus the VIX Spike Playbook.
-  - `#/off-the-high`: indexes vs their records, returns by period, and Fear & Greed "what happened next".
+  - `#/off-the-high`: indexes vs their records, returns by period, and Market Temperature "what happened next" (oh.mt from mt.json).
   - Data: `kit/mk2.py` builds `mk2.json` (public, market-wide only) from the report's fedodds, bets, crashes, offhigh, since2000 and fear datasets, every night inside run.sh. app35 fetches it from GitHub.
   - Not added: Options Sentiment (holdings only, so it would reveal the portfolio) and Midterm History (removed).
 - **Reminder: dividends.** Tickerwise has no dividend data feed. My Portfolio takes dividends by hand until a dividend feed is added (it is on the wish list).
@@ -207,7 +207,7 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
 - LC_R in app2.js (Wix) now has 20Y–100Y in 10-year steps; a range shows only when the series is that long. lcBox uses Math.abs on timestamps so pre-1970 series get range buttons.
 - mkhist.json (static, repo root): pre-2000 FRED months (DFF 1954, DGS2 1976, DGS10 1962, T10Y3M 1982, UNRATE 1948, Sahm 1959, VIX 1990), the Market Health Score back-filled to 1990 with the same Core-5 rules (before 2000-11 the S&P-vs-200-day input is missing, so 4 of 5 decide), household stock allocation from 1945. app2.js merges it once into TW.MK (mkHist). kit/bm.py also prepends kit/hist_pre2000.json, so nightly builds carry it too (the merge is idempotent).
 - lt.json: 5/10/20/30-year price changes (Yahoo monthly) for MK.glob/fx/cmd/vol rows (extra columns in chgTable), the Breadth "Sector & Style Returns" table, the heatmap 5Y/10Y/20Y/30Y tabs (app5.js), and the long-run RSP/IWM vs SPY chart. Nightly: kit/lt.js (step b5 of the nightly prompt) → lt_raw.json → run.sh → lt.json.
-- Limits: CAPE/P/E and GPR data start in 2000, CPI/LEI/claims/WALCL in 2000–2003, Fear & Greed ~2020, AAII 26 weeks, so those charts stop at 20Y or less.
+- Limits: CAPE/P/E and GPR data start in 2000, CPI/LEI/claims/WALCL in 2000–2003, Market Temperature from June 2013, AAII 26 weeks, so those charts stop at 20Y or less.
 
 ## Dec 24, 2026: My Agents (#/my-agents, main menu link)
 - In the header, My Agents is a dropdown (array `M` in app30) with one link per tab, in the same order as the tabs; the phone menu section is built from the same list. **A new tab needs a line in both TWMA.T (app64) and `M` (app30).**
@@ -500,7 +500,7 @@ Rule from Zev: no table with a Forward P/E may miss P/E. `window.twPE` (app5) gi
 
 ## Every Page Made Easier, Portfolio Over Time, Clean Page Moves (December 29th, 2026)
 
-- **`site/app98.js` In Plain Words**: one card on top of 24 pages (Markets, Heatmap, Fear & Greed, Breadth, Fed Watch, Crashes, Short Interest and so on): the question, today's answer in color, one picture, what it means. All numbers are read from the page itself, so nothing needs updating at night. `NOTE` adds one plain sentence under card titles that need it (Sahm Rule, McClellan, CAPE). New page: add a builder to `P[route]`.
+- **`site/app98.js` In Plain Words**: one card on top of 24 pages (Markets, Heatmap, Sentiment, Breadth, Fed Watch, Crashes, Short Interest and so on): the question, today's answer in color, one picture, what it means. All numbers are read from the page itself, so nothing needs updating at night. `NOTE` adds one plain sentence under card titles that need it (Sahm Rule, McClellan, CAPE). New page: add a builder to `P[route]`.
 - **`site/app99.js` shorter pages**: small page header on phones, long lists show 10 rows on phones and 25 on computers with "Show All N", long pages fold their cards after the first two, wide tables become small cards on phones, swipe rows, Compare opens one topic at a time, Glossary opens a word on tap. Nothing is removed. New long list: add its selector to `limits()`.
 - **`site/app100.js` Your Portfolio Over Time** (My Portfolio, Analysis): 21 numbers as charts, My Portfolio next to the S&P 500, 1D to 5Y. Data: `ph.json`, written by **`kit/ph.py`** in run.sh. It holds all stocks we cover, never a portfolio; the visitor's browser multiplies it with the visitor's own shares.
   - Real history: P/E, growth and margins about 5 years, forward P/E 10 quarters, beats 8 reports, price targets since May 2026, scores since November 20th, 2026.
@@ -595,3 +595,11 @@ Chart Signals In Your Stocks (`ts.json`, only Triggered: ceiling, floor, one-yea
 
 ## Smart alerts on one stock (app111.js, Zev approved December 29th, 2026)
 Window behind the 🔔 Alert button next to Compare (**AMD only**: `ON` in app111; every stock once Zev approves), the same form on `#/alerts` for any stock (`#/alerts/SOFI` fills it in), and the "Get Alerts" box on every stock page, which used to promise emails that nothing sends, now opens it. Up to 8 rules, any or all, Agent Hunt's measures. Checked in the browser once per new night, fires when a rule becomes true, quiet for 10 days after. Kept in `tw_alerts` (type `rules`); deleted ones leave `{id, t, del: 1}` so sync can't bring them back. Open to everyone for now; plan idea he saw: Free = price, score, earnings and one smart alert with 2 rules; Pro = unlimited and email. The old "Alert me when" line in the Report Card is still there.
+
+
+## Market Temperature (December 29th, 2026; replaces CNN Fear & Greed everywhere)
+- **What**: Tickerwise's own 0°–100° mood index. Seven readings (participation above the 50-day, 52-week highs minus lows, S&P 500 vs its 200-day, VIX vs VIX3M flipped, HYG minus IEF 20-day, XLY+XLK minus XLP+XLU 20-day, SPHB minus SPLV 20-day), each a percentile against its own last 756 trading days, equal weight, 5-day average. Bands: Freezing 0–20 (buying opportunity), Cold 20–40 (oversold), Mild 40–60, Warm 60–80, Hot 80–100 (overbought).
+- **Nightly**: run `kit/mt.js` on a finance.yahoo.com tab (`window.__SYMS` = the TW tickers from pub R; `pullMT()`; wait for `window.__done === window.__total`; delete `EP` from `window.__OUT` and save it as `/home/claude/tw2/data/mt_raw.json`, about 16K). run.sh runs `kit/mt.py` (checks it, writes `mt.json`), bm.py fills `MK.fg` with our reading in the old shape, mk2.py writes `oh.mt`, strat.py runs Fear Buyer at 20°/60°. No pull: mt.json keeps the last reading (mt.py refuses pulls older than 6 days).
+- **Between runs**: `python3 kit/mt.py . --patch` patches pub.json.gz and mk2.json in place.
+- **Site**: app112 = page `#/market-temperature`, swaps the three index cards on Markets > Sentiment, home pulse tile, subtitles, and renames any leftover "Fear & Greed" text (logged in `window.__mtLeft`). app21 Markets gauge, app17 status line, app35 Off The High, app22/app73 Fear Buyer, app98 In Plain Words, app30 menu, app61 tab name.
+- **CNN archive**: `archive/cnn-fear-greed/` (old modules, kit files, last data, screenshots, how to put it back).
