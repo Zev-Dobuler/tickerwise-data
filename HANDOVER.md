@@ -580,3 +580,4 @@ Zev asked for exactly 800 companies. The 26 biggest we lacked were added, all fo
 - **Six tools now** (December 29th, 2026): `#/sale-check` was added as the sixth.
 - **Robots (`svg.bt`, app67):** the Wix loader styles its own loading box `.bt{padding:26px 0 60vh}`, which pushed every robot out of its box. `svg.bt{padding:0!important}` cancels it; don't remove.
 - Strategy Lab is in both the Trading and the Research menu (his request).
+- **Menu (Zev approved, December 29th, 2026):** Research has a fourth column, Check My Stocks, with the six tools by name (its own section in the phone menu). A press opens the tool filled in with the list on screen, else the last one checked, else My Portfolio, My Watchlist, a built one; with no stocks it opens `#/portfolio-check`. app61 skips this column. `#/broken-or-on-sale` is now called Stocks Down 30%; Broken Or On Sale? is the visitor's own `#/sale-check`.
