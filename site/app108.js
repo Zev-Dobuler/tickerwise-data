@@ -40,5 +40,5 @@ const css = document.createElement('style'); css.textContent = `
 .c8-s h2{margin:0 0 .4rem;font:800 1.5rem/1.2 'Space Grotesk',Inter,sans-serif;color:#0B1B3F}.c8-s p{margin:0 0 1rem;font-size:1.05rem;line-height:1.55;color:#334155;max-width:44rem}.c8-b{display:flex;flex-wrap:wrap;gap:.6rem}.c8-b a{border:1.5px solid #C7D6FF;background:#F2F6FF;border-radius:13px;padding:.85rem 1.2rem;font-weight:700;font-size:1rem;color:#1E4FD8;text-decoration:none}.c8-b a.m{background:#0B1B3F;border-color:#0B1B3F;color:#fff}
 @media(max-width:760px){.c8-g{grid-template-columns:minmax(0,1fr);gap:.55rem}.c8-t{flex-direction:row;align-items:center;gap:.8rem;padding:.75rem .9rem}.c8-t i{font-size:1.45rem}.c8-b a{flex:1 1 100%;text-align:center}}`; document.head.appendChild(css);
 route();
-if (/^(crashtest|correlation)$/.test(page())) window.dispatchEvent(new Event('hashchange')); /* first load: those pages drew before this file ran */
+if (/^(crashtest|correlation|sale-check)$/.test(page())) window.dispatchEvent(new Event('hashchange')); /* first load: those pages drew before this file ran */
 })();
