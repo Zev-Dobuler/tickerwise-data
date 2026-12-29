@@ -262,5 +262,5 @@ window.addEventListener('hashchange', route); route();
     const d = tb._st.d; rows.sort((a, b) => { const x = val(a.cells[k]), y = val(b.cells[k]); if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1; return (typeof x === 'string' || typeof y === 'string' ? String(x).localeCompare(String(y)) : x - y) * d; }).forEach(r => body.appendChild(r));
     th.textContent += d > 0 ? ' ▲' : ' ▼'; });
   const cs = document.createElement('style'); cs.textContent = 'table.t36-s thead th{cursor:pointer;user-select:none}table.t36-s thead th:hover{color:#2F6BFF}'; document.head.appendChild(cs); }
-window.TW36 = { asym, data: () => ({ TS, SH }) };
+window.TW36 = { asym, mcOn, ready, data: () => ({ TS, SH }) };
 })();

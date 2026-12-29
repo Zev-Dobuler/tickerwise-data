@@ -16,7 +16,7 @@ const MAP = [[/^What Moved/, 'sum', 1], [/^Earnings In The Next/i, 'sum', 2], [/
   [/^Your Holdings/, 'hold', 1], [/^What You Really Own/, 'hold', 2, 1], [/^Dividend Income/, 'hold', 3, 1], [/^Distance From High/, 'hold', 4, 1], [/^Allocation/, 'hold', 5, 1], [/^Closed Positions/, 'hold', 6, 1],
   [/^Your Portfolio Over Time/, 'ana', 0], [/^Portfolio Factors/, 'ana', 1], [/As One Company$/, 'ana', 2, 1], [/^How Often Should/, 'risk', 2, 1], [/^Your Plan For Days/, 'sum', 0], [/^We Don.t Know When/, 'sum', 0], [/^What Analysts/, 'ana', 2, 1], [/^Valuation And/i, 'ana', 3, 1], [/^Earnings Scorecard/, 'ana', 4, 1], [/^Smart Money/, 'ana', 5, 1], [/^Seasonality/, 'ana', 6, 1], [/^You Invest Most/, 'ana', 7, 1],
   [/^Risk Exposure/, 'risk', 1], [/^Volatility/, 'risk', 2, 1], [/^Your Sectors/, 'risk', 3, 1], [/^Countries/, 'risk', 4, 1],
-  [/^Upcoming Earnings/, 'alert', 1], [/^Portfolio Check$/, 'tool', 1], [/^Portfolio Tools/, 'tool', 2], [/^Share Without/, 'tool', 3],
+  [/^Upcoming Earnings/, 'alert', 1], [/^Chart Signals In/, 'alert', 2], [/^Share Sales In/, 'alert', 3], [/^Portfolio Check$/, 'tool', 1], [/^Portfolio Tools/, 'tool', 2], [/^Share Without/, 'tool', 3],
   [/^Add A Trade/i, 'trade', 1], [/^Trade History/, 'trade', 2], [/^Dividends/, 'trade', 3, 1], [/^Import From/, 'trade', 4, 1], [/^How These/, 'trade', 5, 1]];
 const css = document.createElement('style'); css.textContent = `.mq-h,.mq-t,.mq-s,.mq-all{display:none}@media(max-width:760px){
 .mqp .page-h .wrap{padding-top:12px!important;padding-bottom:0!important}.mqp .page-h{padding:0!important;border:0!important}.mqp .page-h h1,.mqp .page-h p{display:none!important}
@@ -90,7 +90,7 @@ function run() {
   if (!mq.matches) pair(w);
   /* the page's intro line lives at the end of the last section */ if (!wl && !$('.mq-in', w)) { const p0 = $('.page-h p', app); if (p0) { const n = document.createElement('p'); n.className = 'mq-in'; n.textContent = tx(p0); n.style.order = 96; w.append(n); } } const nn = $('.mq-in', w); if (nn) cls(nn, 'mq-off', tab !== 'trade');
   const wy = $(':scope>.bm-why', w); if (wy) { cls(wy, 'mq-off', tab !== 'sum'); wy.style.order = 90; } /* My Built Portfolios: the paid summary, above What You Changed */
-  const pv = $('.mp-priv', w); if (pv) { cls(pv, 'mq-off', tab !== 'trade'); pv.style.order = 95; } const wp = $('#wl-pro,#pf-pro', w); if (wp) { cls(wp, 'mq-off', tab !== 'alert'); if (wp.style.order !== '2') wp.style.order = 2; } $$(':scope>*', w).forEach(e => { if (e !== wp && e.matches('#ai-box,.pro-t') && e.style.order !== '200') e.style.order = 200; });
+  const pv = $('.mp-priv', w); if (pv) { cls(pv, 'mq-off', tab !== 'trade'); pv.style.order = 95; } const wp = $('#wl-pro,#pf-pro', w); if (wp) { cls(wp, 'mq-off', tab !== 'alert'); if (wp.style.order !== '9') wp.style.order = 9; } $$(':scope>*', w).forEach(e => { if (e !== wp && e.matches('#ai-box,.pro-t') && e.style.order !== '200') e.style.order = 200; });
   if (tab === 'hold') holdings($('#mp-hold,#wq-st', w)); const mv = $('#mp-mov,#wq-mov', w); if (mv && tab === 'sum') movers(mv); const er = tab === 'alert' && $('#wq-er .mp-att', w); if (er) { const R = $$(':scope>div', er).map((el, i) => ({ el, i })); few($('#wq-er', w), R, mq.matches ? 5 : 12, efull, 'er', er, `Show All ${R.length} Reports ▾`); }
 }
 const redraw = () => { run(); window.dispatchEvent(new Event('resize')); };
