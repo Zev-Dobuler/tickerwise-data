@@ -47,6 +47,7 @@ function hide(root) {
   $$('table', root).forEach(t => { const hr = t.tHead ? t.tHead.rows[t.tHead.rows.length - 1] : t.rows[0]; if (!hr) return; const idx = [];
     [...hr.cells].forEach((c, i) => { if (LAB.test(txt(c)) && !c.dataset.own) idx.push(i); }); if (!idx.length) return;
     [...t.rows].forEach(r => { if (r.cells.length !== hr.cells.length) return; idx.forEach(i => { const c = r.cells[i]; if (c) { c.style.display = 'none'; c.dataset.own = 1; } }); }); });
+  $$('tr', root).forEach(r => { const c = r.cells && r.cells[0]; if (c && r.cells.length > 1 && LAB.test(txt(c)) && txt(c).length < 40) r.style.display = 'none'; });
   $$('.card-h h3, .card h3, h2, h3', root).forEach(h => { if (CARD.test(txt(h))) { const c = h.closest('.card') || h.parentElement; if (c && c.id !== 'own-cnn') c.style.display = 'none'; } });
   $$('button, option, label, a.chip, .chip, .pill, summary, li, th', root).forEach(b => { const s = txt(b); if (s.length < 40 && LAB.test(s) && b.style.display !== 'none') b.style.display = 'none'; });
   $$('dt', root).forEach(d => { if (!LAB.test(txt(d))) return; const p = d.parentElement; if (p && p.tagName !== 'DL') p.style.display = 'none'; else { d.style.display = 'none'; const n = d.nextElementSibling; if (n && n.tagName === 'DD') n.style.display = 'none'; } });
