@@ -20,7 +20,7 @@ const MAP = [[/^What Moved/, 'sum', 1], [/^Earnings In The Next/i, 'sum', 2], [/
   [/^Add A Trade/i, 'trade', 1], [/^Trade History/, 'trade', 2], [/^Dividends/, 'trade', 3, 1], [/^Import From/, 'trade', 4, 1], [/^How These/, 'trade', 5, 1]];
 const css = document.createElement('style'); css.textContent = `.mq-h,.mq-t,.mq-s,.mq-all{display:none}@media(max-width:760px){
 .mqp .page-h .wrap{padding-top:12px!important;padding-bottom:0!important}.mqp .page-h{padding:0!important;border:0!important}.mqp .page-h h1,.mqp .page-h p{display:none!important}
-.mqp .pw-tabs{display:flex!important;flex-wrap:nowrap!important;gap:8px!important;margin:0!important}.mqp .pw-tabs>*{flex:1;justify-content:center;text-align:center;padding:7px 6px!important;font-size:11px!important;white-space:nowrap}
+.mqp .pw-tabs{display:flex!important;flex-wrap:nowrap!important;gap:8px!important;margin:0!important}.mqp .pw-tabs>*{flex:1;justify-content:center;text-align:center;padding:7px 4px!important;font-size:10.500px!important;gap:4px!important;white-space:nowrap}
 .mqp .page-h .mp-bar{display:none!important}.mqp .page-h.mq-set .mp-bar{display:flex!important;padding:10px 0 0}
 .mqp .sec{padding-top:10px!important}.mqp .sec>.wrap{gap:12px!important}.mqp .sec .mp-2,.mqp .sec .mi-sec,.mqp #p34,.mqp .sec .mi-sec>div:not(.card){display:contents!important}
 #app.mqp #mp-hold .ft-vb{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;margin-bottom:8px}#app.mqp #mp-hold .ft-vb::-webkit-scrollbar{display:none}#app.mqp #mp-hold .ft-vb>*{flex:none}#app.mqp #mp-hold .ft-vb>span{display:none}#app.mqp #mp-hold .mp-ls>a{padding-top:7px!important;padding-bottom:7px!important}
