@@ -49,6 +49,8 @@ function hide(root) {
     [...t.rows].forEach(r => { if (r.cells.length !== hr.cells.length) return; idx.forEach(i => { const c = r.cells[i]; if (c) { c.style.display = 'none'; c.dataset.own = 1; } }); }); });
   $$('.card-h h3, .card h3, h2, h3', root).forEach(h => { if (CARD.test(txt(h))) { const c = h.closest('.card') || h.parentElement; if (c && c.id !== 'own-cnn') c.style.display = 'none'; } });
   $$('button, option, label, a.chip, .chip, .pill, summary, li, th', root).forEach(b => { const s = txt(b); if (s.length < 40 && LAB.test(s) && b.style.display !== 'none') b.style.display = 'none'; });
+  $$('dt', root).forEach(d => { if (!LAB.test(txt(d))) return; const p = d.parentElement; if (p && p.tagName !== 'DL') p.style.display = 'none'; else { d.style.display = 'none'; const n = d.nextElementSibling; if (n && n.tagName === 'DD') n.style.display = 'none'; } });
+  $$('.page-h p', root).forEach(p => { if (/AAII/.test(p.textContent)) p.textContent = p.textContent.replace(/,? the AAII survey/, ''); });
   /* stat tiles and number boxes: a short label leaf inside a small box */
   $$('span, small, p, div, em, b, dt', root).forEach(e => { if (e.children.length > 1) return; const s = txt(e); if (s.length > 40 || !LAB.test(s)) return; let box = e.parentElement; for (let k = 0; k < 3 && box && txt(box).length < 90; k++) { if (txt(box.parentElement || box).length >= 90) break; box = box.parentElement; } if (box && txt(box).length < 120 && box !== document.body && !box.matches('#app, main, section, .wrap')) box.style.display = 'none'; });
 }
