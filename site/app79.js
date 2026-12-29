@@ -13,7 +13,7 @@ const TABS = [['sum', 'Summary', '#2F6BFF', 'M4 13h6V4H4zM14 20h6V4h-6zM4 20h6v-
 /* title, section, order, 1 = folded until tapped */
 const MAP = [[/^What Moved/, 'sum', 1], [/^Earnings In The Next/i, 'sum', 2], [/^Your Portfolio vs The S&P/i, 'sum', 3], [/^Portfolio Scorecard/, 'sum', 4],
   [/^Your Holdings/, 'hold', 1], [/^Distance From High/, 'hold', 2, 1], [/^Allocation/, 'hold', 3, 1], [/^Closed Positions/, 'hold', 4, 1],
-  [/^Portfolio Factors/, 'ana', 1], [/^What Analysts/, 'ana', 2, 1], [/^Valuation And/i, 'ana', 3, 1], [/^Earnings Scorecard/, 'ana', 4, 1], [/^Smart Money/, 'ana', 5, 1], [/^Seasonality/, 'ana', 6, 1], [/^You Invest Most/, 'ana', 7, 1],
+  [/^Your Portfolio Over Time/, 'ana', 0], [/^Portfolio Factors/, 'ana', 1], [/^What Analysts/, 'ana', 2, 1], [/^Valuation And/i, 'ana', 3, 1], [/^Earnings Scorecard/, 'ana', 4, 1], [/^Smart Money/, 'ana', 5, 1], [/^Seasonality/, 'ana', 6, 1], [/^You Invest Most/, 'ana', 7, 1],
   [/^Risk Exposure/, 'risk', 1], [/^Volatility/, 'risk', 2, 1], [/^Your Sectors/, 'risk', 3, 1], [/^Countries/, 'risk', 4, 1],
   [/^Portfolio Tools/, 'tool', 1], [/^Check This/, 'tool', 2], [/^Share Without/, 'tool', 3],
   [/^Add A Trade/i, 'trade', 1], [/^Trade History/, 'trade', 2], [/^Dividends/, 'trade', 3, 1], [/^Import From/, 'trade', 4, 1], [/^How These/, 'trade', 5, 1]];
