@@ -13,7 +13,7 @@ const TABS = [['sum', 'Summary', '#2F6BFF', 'M4 13h6V4H4zM14 20h6V4h-6zM4 20h6v-
 TABS.splice(4, 0, ['alert', 'Alerts', '#DB2777', 'M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4']); /* My Portfolio and My Watchlist have the same tabs in the same order (Zev, December 29th, 2026); only the last one differs: Trades / Edit */
 /* title, section, order, 1 = folded until tapped */
 const MAP = [[/^What Moved/, 'sum', 1], [/^Earnings In The Next/i, 'sum', 2], [/^Your Portfolio vs The S&P/i, 'sum', 3], [/^Portfolio Scorecard/, 'sum', 4], [/^What You Changed/, 'sum', 91], [/^Want To Change/, 'trade', 0],
-  [/^Your Holdings/, 'hold', 1], [/^Distance From High/, 'hold', 2, 1], [/^Allocation/, 'hold', 3, 1], [/^Closed Positions/, 'hold', 4, 1],
+  [/^Your Holdings/, 'hold', 1], [/^What You Really Own/, 'hold', 2, 1], [/^Dividend Income/, 'hold', 3, 1], [/^Distance From High/, 'hold', 4, 1], [/^Allocation/, 'hold', 5, 1], [/^Closed Positions/, 'hold', 6, 1],
   [/^Your Portfolio Over Time/, 'ana', 0], [/^Portfolio Factors/, 'ana', 1], [/^What Analysts/, 'ana', 2, 1], [/^Valuation And/i, 'ana', 3, 1], [/^Earnings Scorecard/, 'ana', 4, 1], [/^Smart Money/, 'ana', 5, 1], [/^Seasonality/, 'ana', 6, 1], [/^You Invest Most/, 'ana', 7, 1],
   [/^Risk Exposure/, 'risk', 1], [/^Volatility/, 'risk', 2, 1], [/^Your Sectors/, 'risk', 3, 1], [/^Countries/, 'risk', 4, 1],
   [/^Upcoming Earnings/, 'alert', 1], [/^Portfolio Tools/, 'tool', 1], [/^Check This/, 'tool', 2], [/^Share Without/, 'tool', 3],
@@ -56,7 +56,7 @@ const css = document.createElement('style'); css.textContent = `.mq-h,.mq-t,.mq-
 .mq-in{display:none}`; document.head.appendChild(css);
 const DESK = true, on2 = () => mq.matches || DESK;
 /* cards that take half the width on computers */
-const HALF = [/^Your (Portfolio|Watchlist) vs/i, /Scorecard$/, /^Distance From High/, /^Allocation/, /^What Analysts/, /^Valuation And/i, /^Smart Money/, /^Seasonality/, /^You Invest Most/, /^Your Watchlist Looks/, /^Risk Exposure/, /^Volatility/, /^Your Sectors/, /^Countries/, /^Check This/, /^Share Without/, /^Dividends/, /^Import From/, /^Add A Stock/, /^Remove A Stock/, /^Copy Your List/];
+const HALF = [/^Your (Portfolio|Watchlist) vs/i, /Scorecard$/, /^Distance From High/, /^Allocation/, /^What Analysts/, /^Valuation And/i, /^Smart Money/, /^Seasonality/, /^You Invest Most/, /^Your Watchlist Looks/, /^Risk Exposure/, /^Volatility/, /^Your Sectors/, /^Countries/, /^Check This/, /^Share Without/, /^Dividends$/, /^Import From/, /^Add A Stock/, /^Remove A Stock/, /^Copy Your List/];
 /* two half cards share a row; one that would stand alone takes the full row */
 function pair(w) { const L = $$('.mq-c', w).filter(c => !c.classList.contains('mq-off')).sort((a, b) => (+a.style.order || 0) - (+b.style.order || 0)); let i = 0; while (i < L.length) { const h = c => c && HALF.some(x => x.test(title(c))); if (h(L[i]) && h(L[i + 1])) { cls(L[i], 'mq-half', 1); cls(L[i + 1], 'mq-half', 1); i += 2; } else { cls(L[i], 'mq-half', 0); i++; } } }
 /* the numbers row of the dark card: title, number, small line */

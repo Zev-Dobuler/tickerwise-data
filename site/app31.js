@@ -57,7 +57,7 @@ function calc(P) {
   const cash = P.cash || 0, open = H.filter(h => h.q > 1e-9), tot = open.reduce((a, h) => a + (h.val || 0), cash);
   if (P.lock) open.forEach(h => { const l = last(h.t); if (l && h.first && dnum(h.first) >= l.d) h.day = 0; }); /* bought at that close, so that day's move isn't yours */
   open.forEach(h => { h.w = tot && h.val != null ? h.val / tot * 100 : null; });
-  const divT = P.div.reduce((a, d) => a + (+d.a || 0), 0), real = H.reduce((a, h) => a + h.real, 0);
+  const divT = P.div.reduce((a, d) => a + (+d.a || 0), 0) + (window.TWDV ? window.TWDV(P).auto : 0) /* app105 */, real = H.reduce((a, h) => a + h.real, 0);
   return { H, open: open.sort((a, b) => (b.val || 0) - (a.val || 0)), closed: H.filter(h => h.q <= 1e-9), tot, cash, cost: open.reduce((a, h) => a + h.cost, cash),
     day: open.reduce((a, h) => a + (h.day || 0), 0), real, realLT: H.reduce((a, h) => a + h.realLT, 0), realST: H.reduce((a, h) => a + h.realST, 0), divT };
 }
@@ -195,7 +195,7 @@ function page() {
       ${card('Share Without Dollar Amounts', 'optional', `<p style="margin:0 0 12px;font-size:14px;line-height:1.55">Copies your holdings as percentages only, with no share counts, prices or dollar values, so you can share your mix without revealing your money.</p><button class="mp-btn g" id="mp-share" type="button">📋 Copy % Breakdown</button>`)}</div>
     <div class="card mp-thc"><details class="mp-th"><summary class="card-h"><h3>Trade History</h3><span>${P.tx.length.toLocaleString('en-US')} trade${P.tx.length === 1 ? '' : 's'} · <b class="mp-tho">Click to see all trades ▾</b><b class="mp-thx">Hide trades ▴</b></span></summary><div style="margin-top:12px">${txTable(P)}</div></details></div>
     ${R.closed.length ? card('Closed Positions', 'fully sold', closedTable(R)) : ''}`}
-    ${card('Dividends', 'enter by hand for now', divBlock(P))}
+    ${card('Dividends', 'added automatically', divBlock(P))}
     ${card('Import From Your Broker', 'Schwab, Fidelity, Robinhood or any CSV', importBlock(), 'mp-impc')}`);
   wire(st, P, R);
   if (!empty) setTimeout(() => bench(P), 30);
@@ -547,7 +547,7 @@ function txTable(P) { const T = P.tx.slice().sort((a, b) => a.d < b.d ? 1 : a.d 
 function closedTable(R) { return `<div class="mp-tw"><table class="mp-t mp-sm" style="min-width:520px"><thead><tr><th>Stock</th><th>Shares Sold</th><th>Realized Gain</th><th>Long-Term</th><th>Short-Term</th></tr></thead><tbody>${R.closed.map(h => `<tr><td><b>${esc(h.t)}</b></td><td>${(+h.sold.toFixed(4)).toLocaleString('en-US')}</td><td class="${cl(h.real)}">${usd0(h.real)}</td><td class="${cl(h.realLT)}">${usd0(h.realLT)}</td><td class="${cl(h.realST)}">${usd0(h.realST)}</td></tr>`).join('')}</tbody></table></div>`; }
 
 function divBlock(P) { const D = P.div.slice().sort((a, b) => a.d < b.d ? 1 : -1);
-  return `<p style="margin:0 0 10px;font-size:14px;line-height:1.55">Tickerwise doesn't have a dividend data feed yet, so dividends aren't added automatically. Enter the ones you received and they count in your Total Return.</p>
+  return `<label class="d5-sw"><input type="checkbox" id="d5-auto"${P.noAuto ? '' : ' checked'}> Add my dividends automatically</label><p style="margin:0 0 10px;font-size:14px;line-height:1.55">They count in your Total Return, and you can see them under Holdings. Type one in only if you got a different amount, or for a stock we don't follow. Yours replaces ours, so nothing is counted twice.</p>
     <div class="mp-f"><label>Stock<input id="mp-dt" list="mp-dl" placeholder="Ticker" autocapitalize="characters"></label><label>Date Paid<input id="mp-dd" type="date" max="${today()}" value="${today()}"></label><label>Amount Received $<input id="mp-da" type="number" min="0" step="any" placeholder="e.g. 42.50"></label><button class="mp-btn g" id="mp-dadd" type="button">Add Dividend</button></div>
     ${D.length ? `<div class="mp-tw" style="margin-top:12px"><table class="mp-t mp-sm" style="min-width:420px"><thead><tr><th>Stock</th><th>Date</th><th>Amount</th><th></th></tr></thead><tbody>${D.map(d => `<tr><td><b>${esc(d.t)}</b></td><td>${fmtD(d.d)}</td><td>${usd(+d.a)}</td><td><button class="mp-x" data-dd="${esc(d.id)}" aria-label="Delete dividend">✕</button></td></tr>`).join('')}</tbody></table></div>` : ''}`; }
 
@@ -715,6 +715,6 @@ function pwTabs() { const h = (location.hash || '').split('?')[0], k = h === '#/
   const h1 = ph.querySelector('h1'), t = window.TWPWT(k);
   if (h1) h1.insertAdjacentHTML('beforebegin', t); else ph.insertAdjacentHTML('afterbegin', t); }
 { const ap = document.getElementById('app'); if (ap) new MutationObserver(pwTabs).observe(ap, { childList: true, subtree: false }); window.addEventListener('hashchange', () => [80, 400, 1200].forEach(ms => setTimeout(pwTabs, ms))); [300, 1200].forEach(ms => setTimeout(pwTabs, ms)); }
-window.TWMPAPI = { calc, load, parseImport, page };
+window.TWDVS = save; window.TWMPAPI = { calc, load, parseImport, page };
 window.TWWLH = { alloc, attention, ser, last, closeOn, usd, pct, cl, mpSpark, lastPx, dayPx, anUp, riskOf, riskLab, scCol, erOf, daysTo }; /* used by app80, My Watchlist on phones */
 })();

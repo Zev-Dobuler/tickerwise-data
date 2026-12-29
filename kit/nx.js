@@ -20,6 +20,7 @@
    (0e) FORWARD P/E 2Y EPS (added Dec 6, 2026; weekly is enough: run it on Mondays, or whenever eps_fy.json in the repo is over 7 days old): in the
        Browser pane open https://www.nasdaq.com/market-activity/stocks/amd/earnings and run pullEPS() (block below) with window.TK set; save window.__OUT to
        /home/claude/tw2/data/eps_fy_raw.json. run.sh then runs kit/fpe2.py (Forward P/E 2Y) and keeps the pull in the repo as eps_fy.json.
+   (0m) NEW COMPANIES (December 29th, 2026): new listings for Markets > Calendar > New Companies: follow the header of kit/ipo.js. EVERY RUN, about a minute; write the words it asks for.
    (0l) FULL CHART (December 29th, 2026): candles, 5 days and before/after hours for the stocks in site/app103.js PREVIEW (AMD for now): follow the header of kit/ohlc.js. EVERY RUN, takes under a minute.
    (0k) OWNERS, DIVIDENDS, OPTIONS for every stock (December 28th, 2026): follow the header of kit/roll.js on a finance.yahoo.com tab, then python3 kit/roll.py. EVERY RUN: options (whole list, about 25 minutes, start it early and let it run while other steps go on in another tab; if time is short, skip it: the pages show the time of their prices). FRIDAYS: owners and dividends too. New stock: also add its two sentences to kit/about2.txt.
    (0d) BEST DAYS & MONTHS (added Dec 4, 2026): on a finance.yahoo.com (or query1.finance.yahoo.com) tab run pullDOW() (block below) and save window.__OUT to

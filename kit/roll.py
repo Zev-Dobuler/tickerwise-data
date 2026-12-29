@@ -72,12 +72,14 @@ for t,v in OWN.items():
     W('own',t,o)
 # ---- dividends
 cnt={'none':0,'stop':0,'pay':0}
+FUNDS=set('SPY TQQQ VTV VYM SCHD LVHD SPLV USMV SMH IGV CIBR DRAM EUV HBMX XLP XLV ITA UFO NASA IVEP XLE XLU NLR GDX IAU BITX'.split()) # funds go to divf/ (only My Portfolio uses them, through divs.json); their fund pages stay as they are
+dd=lambda t:'divf' if t in FUNDS else 'div'
 for t,v in DIV.items():
     if not v: bad.append('div '+t); continue
     if t=='NVDA': continue
     cur,h=v; h=[['20'+d,a] for d,a in h if a>0]; now=datetime.date.fromisoformat(TODAY); D=[datetime.date.fromisoformat(z[0]) for z in h]
     o={'t':t,'read':TODAY,'f':4,'h':[]}
-    if not h: cnt['none']+=1; W('div',t,o); continue
+    if not h: cnt['none']+=1; W(dd(t),t,o); continue
     # special payments: over 2.4 times the usual size, and the next regular ones went back
     am=[z[1] for z in h]
     for i,z in enumerate(h):
@@ -105,7 +107,7 @@ for t,v in DIV.items():
     if w and w[7][2]!='United States': o['x']=1 # shares and statements may be in another currency or unit
     if len(reg)>1 and (now-reg[-1][0]).days<9.4*365: o['all']=1 # started within the 10 years we read
     if cur and cur!='USD': bad.append(f'{t} {cur}')
-    o['h']=h; W('div',t,o)
+    o['h']=h; W(dd(t),t,o)
 for t,v in OPT.items(): W('opt',t,v)
 # ---- what does it do: kit/about1.txt + about2.txt (our own two sentences) and the company's address book
 T={}
