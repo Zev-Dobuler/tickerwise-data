@@ -97,6 +97,7 @@ for t, m in MEM.items():
 def at(rows, d, age=520):
     i = bisect.bisect_right([x[0] for x in rows], d) - 1
     return rows[i] if i >= 0 and d - rows[i][0] <= age else None
+QF = {t: {i: [r for r in T[t]['q'] if r[i] is not None] for i in (1, 2, 3, 4)} for t in W if 'q' in T[t]}
 clip = lambda v, a, b: None if v is None else max(a, min(b, v))
 def lin(rows, d):
     i = bisect.bisect_right([x[0] for x in rows], d) - 1
@@ -113,8 +114,9 @@ for d in grid:
         w = n * p[ks[i]]; o = T[t]
         def ad(k, v):
             if v is not None: A[k][0] += w * v; A[k][1] += w
-        q = at(o['q'], d) if 'q' in o else None
-        if q: ad('gm', q[1]); ad('nm', clip(q[2], -100, 100)); ad('rg', clip(q[3], -100, 200)); ad('ng', clip(q[4], -100, 200))
+        if 'q' in o:
+            for k, i, lo, hi in (('gm', 1, -999, 100), ('nm', 2, -100, 100), ('rg', 3, -100, 200), ('ng', 4, -100, 200)):
+                x = at(QF[t][i], d); ad(k, clip(x[i], lo, hi) if x else None)
         b = at(o['b'], d, 130) if 'b' in o else None
         if b: ad('be', b[1] * 100); ad('br', None if b[2] is None else b[2] * 100); ad('bb', 100 if b[1] and b[2] else 0)
         if 'u' in o:
