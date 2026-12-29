@@ -603,3 +603,11 @@ Window behind the 🔔 Alert button next to Compare (**AMD only**: `ON` in app11
 - **Between runs**: `python3 kit/mt.py . --patch` patches pub.json.gz and mk2.json in place.
 - **Site**: app112 = page `#/market-temperature`, swaps the three index cards on Markets > Sentiment, home pulse tile, subtitles, and renames any leftover "Fear & Greed" text (logged in `window.__mtLeft`). app21 Markets gauge, app17 status line, app35 Off The High, app22/app73 Fear Buyer, app98 In Plain Words, app30 menu, app61 tab name.
 - **CNN archive**: `archive/cnn-fear-greed/` (old modules, kit files, last data, screenshots, how to put it back).
+
+
+## Owner-only data (December 30th, 2026)
+- Zacks Rank / Score / Style Scores / Industry Rank, TipRanks Smart Score and consensus rating (AN[t][3:8]), the Zev Score, CNN Fear & Greed and the AAII survey are for Zev only.
+- **Nightly**: run.sh runs `kit/own.py` right before seal.py. It strips them from pub.json and seals them into `own.bin` (owner public key, same scheme as priv.bin). If own.py fails, run.sh stops before publishing. CNN comes from the report's macro.json `fg` (the report must keep pulling it); zs.json is no longer published.
+- **Between runs**: `python3 kit/own.py --repo .` does the same on the repo's pub.json.gz.
+- **Site**: app113 opens own.bin with the owner key and merges it back (TW.F, TW.ZS, TW.AN, TW.MK.cnn/aaii), adds an owner-only CNN card on Sentiment and Market Temperature, and for everyone else hides every Zacks/TipRanks/Zev Score/AAII box, column, button and card. app32 and app65 SHOW_PAID = owner key present. Asymmetric Bets uses a fixed 0.80 confidence for visitors.
+- Bull vs Bear bullets that quote Smart Score, Zacks or TipRanks are dropped from the public text.

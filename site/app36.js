@@ -36,7 +36,7 @@ const short = s => { s = String(s || ''); const i = s.search(/\. /); return i > 
 function asym(t, z) { const s = BY[t], A = (TW.AN || {})[t]; if (!s || !z || !A || !(A[0] > 0) || !z.p) return null; const up0 = (A[0] / z.p - 1) * 100; if (!(up0 > 0)) return { r: 0, up0, txt: 'Analysts see no upside' };
   const mc = X.fcv ? +X.fcv(s, 'Market Cap') : null, sz = !mc ? 0.7 : mc >= 2e11 ? 0.9 : mc >= 5e10 ? 0.8 : mc >= 1e10 ? 0.7 : mc >= 2e9 ? 0.55 : 0.4, ss = X.fcv ? +X.fcv(s, 'Smart Score') : null, sf = ss > 0 ? 0.5 + 0.06 * ss : 0.8;
   const up = Math.min(150, up0 * sz * sf), f = z.fort, v = z.vsup; if (!f) return null; let dn = Math.abs(Math.min(0, f[1])); if (mc >= 5e10 && v) dn = (Math.abs(Math.min(0, v[1])) + dn) / 2; dn = Math.max(5, dn);
-  return { r: up / dn, up0, up, dn, sz, sf, ss, txt: `Analyst upside ${pct(up0, 0)} × size ${sz} × Smart Score ${sf.toFixed(2)} = ${pct(up, 0)} adjusted, ÷ ${dn.toFixed(0)}% downside${mc >= 5e10 ? ' (average of Strong and Fortress support)' : ' (to Fortress support)'}` }; }
+  return { r: up / dn, up0, up, dn, sz, sf, ss, txt: `Analyst upside ${pct(up0, 0)} × size ${sz} × ${ss > 0 ? 'Smart Score ' + sf.toFixed(2) : 'confidence ' + sf.toFixed(2)} = ${pct(up, 0)} adjusted, ÷ ${dn.toFixed(0)}% downside${mc >= 5e10 ? ' (average of Strong and Fortress support)' : ' (to Fortress support)'}` }; }
 /* one RSI everywhere: the site's own RSI (same as the screener and the stock header), falling back to the engine's */
 const rsiOf = (t, z) => { const v = ((BY[t] || {}).tech || {}).rsi; return v != null ? v : z && z.rsi; };
 const asymCell = a => !a ? '—' : `<span class="t36-asym ${a.r >= 3 ? 'g2' : a.r >= 1.5 ? 'g1' : a.r < 1 ? 'r1' : ''}" title="${esc(a.txt)}">${a.r.toFixed(1)}×</span>`;
@@ -158,7 +158,7 @@ const SETS = [
   ['gold', 'Golden Crosses', 'The 50-day average crossed above the 200-day (or is about to), a classic sign of a new uptrend.', z => z.al.find(x => x[0] === 'Cross' && x[2] === 'Bullish')],
   ['death', 'Death Crosses', 'The 50-day average fell below the 200-day (or is about to), a classic sign that an uptrend is over. It comes late, so part of the fall has often already happened.', z => z.al.find(x => x[0] === 'Cross' && x[2] === 'Bearish')], /* Zev, December 29th, 2026 */
   ['best', 'Strongest Setups', 'Highest technical scores: several bullish signals at once, with the trend.', z => z.sc >= 15 ? (z.al[0] || ['Score', '', 'Bullish', z.lb]) : null, (a, b) => b.z.sc - a.z.sc],
-  ['asym', 'Asymmetric Bets', 'Most analyst upside (adjusted for size and Smart Score) per % of downside to support.', (z, t) => { const a = asym(t, z); return a && a.r >= 1.5 ? ['Asymmetric Bet', '', 'Bullish', a.txt] : null; }, (a, b) => (asym(b.t, b.z) || {}).r - (asym(a.t, a.z) || {}).r],
+  ['asym', 'Asymmetric Bets', 'Most analyst upside (adjusted for company size) per % of downside to support.', (z, t) => { const a = asym(t, z); return a && a.r >= 1.5 ? ['Asymmetric Bet', '', 'Bullish', a.txt] : null; }, (a, b) => (asym(b.t, b.z) || {}).r - (asym(a.t, a.z) || {}).r],
   ['warn', 'Warning Signs', 'Broke below support or the 200-day average, death crosses and new 52-week lows.', z => z.al.find(x => x[2] === 'Bearish' && x[1] === 'Triggered' && /Support|200-day|Cross|52-week low/.test(x[0])), (a, b) => a.z.sc - b.z.sc]];
 function wOf(z, x) { return x && z.al.indexOf(x) >= 0 ? z.al.indexOf(x) : 9; }
 function breakouts(W) { if (!TS) { W.innerHTML = card('Technical Breakouts', '', '<p class="muted" style="margin:0">The technical data could not load. Please refresh.</p>'); return; }
