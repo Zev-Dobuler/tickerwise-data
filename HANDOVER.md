@@ -527,3 +527,10 @@ Zev: "make sure that we don't get this" (the Loading screen on refresh).
 - **Screener** (`app28.js`): 40 rows first, 60 more while scrolling (was all 800 rows x 45 columns, a 1.4 s freeze on a computer). The base page's hidden old table is no longer filled. The Stock column now sorts by ticker.
 - `ts.json` is downloaded once (`window.TWTSJ`), shared by app36 and app53.
 - Publishing while another chat works on the repo: `kit/pub.sh "message"`.
+
+## Stock chart: red and green, and the full chart (December 29th, 2026)
+Zev: "shows red and green in the chart and shows the break even", and "do you have the ability to turn this into an actual chart?"
+- **Every stock:** the chart is green above a dashed break-even line and red below it (1D: yesterday's close, other ranges: the first price). Phones `app72.js chart()`, computers `app30.js ptlDraw()`.
+- **`site/app103.js`, the full chart, AMD ONLY until Zev approves it** (`PREVIEW` list). 1D to 5Y, share of the time in the red, settings gear (style, averages, bands, support, 52-week, target, volume, RSI, MACD, events, compare), candles, measuring, full screen. Choices in localStorage `tw_chart1`.
+- **To roll out:** `ON` returns true, pull `ohlc/<T>.json` for every stock (about 28 KB each, 22 MB for 800, so plan one shard or fewer days first), then remove the old charts.
+- Data: `kit/ohlc.js` + `kit/ohlc.py`, nightly step (0l) in `kit/nx.js`.
