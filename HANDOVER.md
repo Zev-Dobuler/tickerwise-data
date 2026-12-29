@@ -517,3 +517,13 @@ Rule from Zev: no table with a Forward P/E may miss P/E. `window.twPE` (app5) gi
 - Same letters, other company: PRU in GDX is Perseus Mining. etf_hold.py prints "CHECK names" when it meets a new one.
 - Site: app102 (reason and graded share on fund pages, How We Score, turns empty scores into a dash). Any new code that prints `s.ws` must handle null. app14 `hist()` and app100 hide fund scores before December 29th, 2026 (other method); score moves under half a point are not reported as changes.
 - Score Record: rec.py leaves funds out, so companies and funds stay apart. The early weeks before December 29th, 2026 keep them, as published.
+
+## Fast loading, heatmap, screener (December 29th, 2026)
+Zev: "make sure that we don't get this" (the Loading screen on refresh).
+- **Loader** (`tw-load.js` + inline script in `index.html`, both on Wix; sources in `archive/loader/early.js`, `build.py`, live copies `archive/loader/tw-load-live.js` and `archive/index-html/index-live.html`). `pub.json.gz`, `site/bundle.js`, `app*.js` (and `priv.bin` only with the key) are kept in Cache Storage `tw-files-1`; fingerprints in localStorage `tw_files`. Checked under 10 minutes ago: start from the kept copy at once. Older: ask GitHub (max 0.7 s), wait max 3.5 s for new files, otherwise start with the kept copy and show "New numbers are ready · Show" (`#tw-new`). A damaged copy is fetched again once. Offline works. So a push can take up to 10 minutes to reach a browser that was just open; `?v=<anything new>` checks at once.
+- **Portfolio vs S&P 500 chart** (`app31.js bench()`): RULE FOR EVERYONE: both lines start at the first amount of money, never at 0.
+- **Your Portfolio Over Time** (`app100.js`): the 5 tabs sit in two rows on phones, no sliding.
+- **Heatmap** (`app5.js`): a ticker in every box, the % only where it fits, a bigger map with every %, and tap shows the company and change first.
+- **Screener** (`app28.js`): 40 rows first, 60 more while scrolling (was all 800 rows x 45 columns, a 1.4 s freeze on a computer). The base page's hidden old table is no longer filled. The Stock column now sorts by ticker.
+- `ts.json` is downloaded once (`window.TWTSJ`), shared by app36 and app53.
+- Publishing while another chat works on the repo: `kit/pub.sh "message"`.
