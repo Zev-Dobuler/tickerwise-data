@@ -585,3 +585,6 @@ Zev asked for exactly 800 companies. The 26 biggest we lacked were added, all fo
 - Broken Or On Sale? has the tabs All, Broken, In Between, Can't Tell, On Sale (empty ones hidden).
 - **Missing buying dates (Zev, December 29th, 2026: "spell this out very clearly"):** app107 `noDates(P)` finds 3+ stocks (and half the portfolio) with one buying date at prices the stock did not trade at that day; `dateCard()` says on Summary what is right and what only starts that day, and lets people fill in real dates (`dk: 1` on the trade). `tw_nodate` = hidden, per portfolio.
 - Technical Breakouts has a Death Crosses group next to Golden Crosses (app36, drawing in app98).
+
+## Trading Patterns (app109.js, Zev, December 29th, 2026)
+`#/trading-patterns`: 16 hand-drawn patterns (array `PT`), three filters, a five-question quiz, three rules. Education only, no stock data. Menu: Research › Tools; tile on All Tools. **Part 2 is not approved:** Zev is looking into a page of stocks that are in a pattern now. First test the patterns on our own stocks and show him; only patterns that beat chance go live.
