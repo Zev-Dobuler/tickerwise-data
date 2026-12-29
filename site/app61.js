@@ -9,7 +9,7 @@
   if (window.TW_APP61) return; window.TW_APP61 = 1;
   const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-  const NAME = { '#/stay-invested': 'Stay Invested', '#/broken-or-on-sale': 'Stocks Down 30%', '#/markets': 'Overview', '#/markets/sentiment': 'Fear & Greed', '#/markets/breadth': 'Breadth', '#/market-worries': 'Risks & Worries', '#/markets/valuation': 'Valuation', '#/rate-sensitivity': 'Rate Sensitivity',
+  const NAME = { '#/stay-invested': 'Stay Invested', '#/broken-or-on-sale': 'Stocks Down 30%', '#/markets': 'Overview', '#/markets/sentiment': 'Sentiment', '#/market-temperature': 'Market Temperature', '#/markets/breadth': 'Breadth', '#/market-worries': 'Risks & Worries', '#/markets/valuation': 'Valuation', '#/rate-sensitivity': 'Rate Sensitivity',
     '#/markets/calendar': 'Calendar', '#/investors': 'Famous Investors', '#/breakouts': 'Breakouts', '#/short-interest': 'Short Interest', '#/highs-lows': 'Highs & Lows' };
   const ALIAS = { theme: '#/themes', investor: '#/investors' };
   let CACHE = null;

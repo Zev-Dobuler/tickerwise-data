@@ -93,12 +93,12 @@ if J['T']:
         dl = [k for k in WEEK + MONTH if due(k, last, J['T'][k]['l'])]
         if FG is not None and FGD == iso(last):
             inn = bool(J['T']['fear']['A']['P'])
-            if not inn and FG < 25: K['fear'] = [['SPY', f'Fear & Greed fell to {FG:.0f}']]; dl.append('fear')
+            if not inn and FG < 20: K['fear'] = [['SPY', f'Market Temperature fell to {FG:.0f}°']]; dl.append('fear')
             if inn and FG > 60: K['fear'] = []; dl.append('fear')
         if Q: dl = sorted(set(dl) | set(Q['due'])); K = {**Q['K'], **K}
         if dl: Q = {'d': last, 'due': dl, 'K': {q: v for q, v in K.items() if q in dl}}
 elif good and last < S0:
-    K['fear'] = [['SPY', f'Fear & Greed is at {FG:.0f}']] if FG is not None and FG < 25 else []; Q = {'d': last, 'due': KEYS, 'K': K}
+    K['fear'] = [['SPY', f'Market Temperature is at {FG:.0f}°']] if FG is not None and FG < 20 else []; Q = {'d': last, 'due': KEYS, 'K': K}
 J['P'] = Q; J['raw'] = last; J['asof'] = iso(last); J['pool'] = W['pool']; J['fg'] = FG
 if good: J['N'] = W['N']
 for x in J['T'].values():

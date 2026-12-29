@@ -59,9 +59,12 @@ if oh and s2k:
     o['oh'] = {
         'read': ((rows(oh, 'meta') or [{}])[0]).get('read'),
         'base': {r['id']: r['b'] for r in rows(oh, 'base')},
-        'fg': ((rows(oh, 'fg') or [{}])[0]),
         'ix': {r['id']: {'name': r.get('name'), 'last': r.get('last'), 'live': r.get('live'), 'athClose': r.get('athClose'), 'athHigh': r.get('athHigh')} for r in rows(s2k, 'ix')},
-        'fear': {k: v for k, v in ((rows(fear, 'fg') or [{}])[0]).items() if k != 'k'},
     }
+    try:  # Market Temperature "what happened next" (replaces CNN Fear & Greed, Zev, December 29th, 2026)
+        import importlib.util
+        _R = os.path.dirname(os.path.abspath(OUT)); _s = importlib.util.spec_from_file_location('mt', os.path.join(_R, 'kit', 'mt.py')); _m = importlib.util.module_from_spec(_s); _s.loader.exec_module(_m)
+        o['oh']['mt'] = _m.oh(_R)
+    except Exception as e: print('mk2: Market Temperature missing:', e)
 json.dump(o, open(OUT, 'w'), separators=(',', ':'))
 print('mk2.json', os.path.getsize(OUT) // 1024, 'KB', sorted(o))

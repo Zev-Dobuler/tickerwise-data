@@ -86,12 +86,13 @@ K['fomc'] = m['cal'].get('fomc') or []
 K['opex'] = m['cal'].get('opex') or []
 
 # ---------- sentiment ----------
-fg = m['fg']['d']
-F = fg['fear_and_greed']
-K['fg'] = {'s': r2(F['score'], 0), 'r': F['rating'], 't': F['timestamp'][:10], 'pc': r2(F['previous_close'], 0), 'pw': r2(F['previous_1_week'], 0), 'pm': r2(F['previous_1_month'], 0), 'py': r2(F['previous_1_year'], 0),
-           'h': [fg['fear_and_greed_historical']['w'][0], [r2(x, 0) for x in fg['fear_and_greed_historical']['w'][1:]]],
-           'comp': [[k, r2(fg[k]['score'], 0), fg[k]['rating']] for k in ['market_momentum_sp500', 'stock_price_strength', 'stock_price_breadth', 'put_call_options', 'market_volatility_vix', 'junk_bond_demand', 'safe_haven_demand']],
-           'pcr': [fg['put_call_options']['w'][0], [r2(x, 2) for x in fg['put_call_options']['w'][1:]]]}
+# Market Temperature (Tickerwise's own mood index) fills MK.fg in the old shape; CNN's index was removed (Zev, December 29th, 2026; archive/cnn-fear-greed).
+try:
+    import importlib.util, os as _o
+    _R = _o.environ.get('TW_REPO', '/home/claude/tickerwise-data'); _s = importlib.util.spec_from_file_location('mt', _o.path.join(_R, 'kit', 'mt.py')); _m = importlib.util.module_from_spec(_s); _s.loader.exec_module(_m)
+    K['fg'] = _m.fg(_R)
+except Exception as e:
+    print('bm: Market Temperature missing, MK.fg left out:', e)
 a = m['aaii']['d']
 K['aaii'] = {'rows': a['rows'][-26:], 'avg': a['avg']}
 K['margin'] = [[r[0], round(r[1] / 1000)] for r in m['margin']['d'] if r[1] and (r[0][5:] in ('03','06','09','12') or r[0] >= '2025-01')]  # $ billions, monthly

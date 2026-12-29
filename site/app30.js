@@ -164,7 +164,7 @@ window.addEventListener('hashchange', () => { setTimeout(tick, 60); setTimeout(t
   const L = (h, i, n, d, o) => [h, i, n, d, o || {}];
   const M = [
     ['Markets', { w: 900, cols: [
-      ['Market Today', [L('#/markets', '📊', 'Market Overview', 'Indexes, sectors and movers'), L('#/markets/heatmap', '🟩', 'Heatmap', 'Every stock, green or red'), L('#/markets/sentiment', '😨', 'Fear & Greed', 'Investor mood, 0 to 100'), L('#/markets/breadth', '📶', 'Market Breadth', 'How many stocks are rising'), L('#/off-the-high', '🏔️', 'Market Off The High', 'Distance from record highs'), L('#/market-worries', '⚠️', 'Market Risks & Worries', 'Every risk, and what could fix it')]],
+      ['Market Today', [L('#/markets', '📊', 'Market Overview', 'Indexes, sectors and movers'), L('#/markets/heatmap', '🟩', 'Heatmap', 'Every stock, green or red'), L('#/market-temperature', '🌡️', 'Market Temperature', 'Investor mood, 0° to 100°'), L('#/markets/breadth', '📶', 'Market Breadth', 'How many stocks are rising'), L('#/off-the-high', '🏔️', 'Market Off The High', 'Distance from record highs'), L('#/market-worries', '⚠️', 'Market Risks & Worries', 'Every risk, and what could fix it')]],
       ['Economy & Fed', [L('#/fed-watch', '🏛️', 'Fed Watch', 'Odds for every Fed meeting'), L('#/fed-watch', '🎈', 'Inflation Rate', 'CPI vs the Fed’s 2% target', { go: 'Inflation Vs The Fed' }), L('#/markets/regime', '👷', 'Unemployment Rate', 'Monthly since 1948', { go: 'Unemployment Rate' }), L('#/markets/regime', '🚨', 'Recession Watch', 'The warning lights, in one place'), L('#/markets/valuation', '⚖️', 'Market Valuation', 'P/E, CAPE and risk premium'), L('#/rate-sensitivity', '📉', 'Interest Rate Sensitivity', 'How rates change what stocks are worth'), L('#/markets/calendar', '📅', 'Earnings & Economic Calendar', 'Earnings, Fed meetings, CPI, jobs')]],
       ['History & World', [L('#/stay-invested', '🧘', 'Stay Invested', 'What missing the best days costs', { b: 'New' }), L('#/crashes', '💥', 'Market Crashes', 'Every drop since 1950'), L('#/best-days', '📆', 'Best Days & Months', 'Which weekdays and months win'), L('#/markets/since2000', '📈', 'Since 2000', 'Every index, year by year'), L('#/markets/global', '🌍', 'Global Markets', 'Europe, Asia and world indexes'), L('#/markets/geo', '🛢️', 'Geopolitics & Commodities', 'Oil, gold and world risks')]]] }],
     ['Screener', { w: 900, rich: 'scr', links: [L('#/screener', '🔎', 'All Stocks', ''), L('#/screener/earnings', '📣', 'Earnings Setups', '')] }],
@@ -420,7 +420,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   setTimeout(enhance, 800);
 })();
 ;
-/* Bar lists (Sector Participation, Fear & Greed components): every label on one line, equal row heights, ~15% more space between rows (Zev, Dec 4, 2026). */
+/* Bar lists (Sector Participation, Market Temperature readings): every label on one line, equal row heights, ~15% more space between rows (Zev, Dec 4, 2026). */
 (function () { if (document.getElementById('tw-bar2-css')) return; const c = document.createElement('style'); c.id = 'tw-bar2-css';
   c.textContent = '.bar2{grid-template-columns:max-content minmax(0,1fr) 64px!important;column-gap:18px;margin-bottom:11px!important;min-height:22px;align-items:center}.bar2>span{white-space:nowrap;min-width:170px}@media(max-width:560px){.bar2{grid-template-columns:120px minmax(0,1fr) 56px!important;column-gap:10px}.bar2>span{min-width:0;overflow:hidden;text-overflow:ellipsis;font-size:13px}}';
   document.head.appendChild(c); })();
