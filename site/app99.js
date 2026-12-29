@@ -10,7 +10,7 @@ const css = document.createElement('style'); css.textContent = `
 .lim99:not(.all99)>table>tbody>tr:nth-child(n+26),.lim99:not(.all99)>.grid>a:nth-child(n+26){display:none!important}
 .m99{display:block;width:100%;min-height:46px;margin:12px 0 2px;border:1.5px solid #C7D6FF;border-radius:12px;background:#F2F6FF;font-family:Inter,sans-serif;font-weight:700;font-size:.97rem;color:#1E4FD8;cursor:pointer}.m99:hover{background:#E4ECFF}
 @media(max-width:760px){
-.lim99:not(.all99)>table>tbody>tr:nth-child(n+11),.lim99:not(.all99)>.grid>a:nth-child(n+11){display:none!important}
+.lim99:not(.all99)>table>tbody>tr:nth-child(n+11),.lim99:not(.all99)>.grid>a:nth-child(n+11),.lim99:not(.all99)>#thgrid>a:nth-child(n+11){display:none!important}
 .h99>.page-h .wrap{padding-top:12px!important}.h99>.page-h .tw-crumb{display:none!important}.h99>.page-h h1{font-size:1.55rem!important;line-height:1.2!important;margin:0 0 4px!important}.h99>.page-h p{margin:0 0 8px!important;font-size:.95rem!important;line-height:1.45!important}.h99>.page-h p.c99{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
 .h99>.tr-hero p.c99{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .f99>.card-h{cursor:pointer;position:relative;padding-right:30px!important}.f99>.card-h:after{content:'';position:absolute;right:5px;top:9px;width:10px;height:10px;border-right:2.5px solid #2F6BFF;border-bottom:2.5px solid #2F6BFF;transform:rotate(-135deg)}
@@ -28,11 +28,16 @@ const css = document.createElement('style'); css.textContent = `
 /* trending list: the move of the day ran into the tags */
 .h99 .tr-t td.up,.h99 .tr-t td.dn{white-space:nowrap}
 /* themes: five numbers side by side instead of under each other */
-#thgrid>a{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px 4px}#thgrid>a>*{grid-column:1/-1;margin-top:0!important;margin-bottom:0!important}#thgrid>a>.sc-row{grid-column:span 1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px 0!important;border:0!important;text-align:center}#thgrid>a>.sc-row span{font-size:.72rem!important;line-height:1.2}#thgrid>a>.sc-row b{font-size:.86rem!important;white-space:nowrap}
+#thgrid>a{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px 4px}#thgrid>a>*{grid-column:1/-1;margin-top:0!important;margin-bottom:0!important}#thgrid>a>.sc-row{grid-column:span 1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px 0!important;border:0!important;text-align:center}#thgrid>a>.sc-row span{font-size:.72rem!important;line-height:1.2}#thgrid>a>.sc-row b{font-size:.86rem!important;white-space:nowrap}
 /* the market's mood: words above the gauge, not under it */
 .bx[data-bx=fgauge] .bx-c{display:flex!important;flex-direction:column;height:auto!important}.bx[data-bx=fgauge] .bx-o{position:static!important;order:-1;padding:14px 16px 0;width:auto!important;max-width:none!important}.bx[data-bx=fgauge] .fg-g{padding-top:8px!important}
 .lim99b:not(.all99)>:nth-child(n+13){display:none!important}#fi-grid.lim99b:not(.all99)>:nth-child(n+9){display:none!important}
 .h99 .tr-bar{margin-top:14px!important}
+/* share sales: long type names wrap */
+.t99 td .t36-chip,.t99 td span{white-space:normal!important}
+/* small number cards two by two */
+.g99{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}.g99>.card{padding:14px 10px!important;min-width:0}.g99>.card .ring{margin:0 auto}
+.src99{display:-webkit-box!important;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
 /* home: the four steps two by two */
 #hm-journey .hm-j{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}#hm-journey .hm-j a{padding:14px 12px!important;min-width:0}#hm-journey .hm-j p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 }`; document.head.appendChild(css);
@@ -48,9 +53,11 @@ function stack() { $$('.t36-tw>table.t36-t').forEach(t => { const H = [...t.quer
 function folds(r) { const sec = $$(':scope>.sec').find(s => s.offsetHeight); if (!sec) return; const C = $$('.card', sec).filter(c => c.querySelector(':scope>.card-h h3') && !c.parentElement.closest('.card') && c.offsetParent && c.id !== 'w98'); const tall = C.reduce((a, c) => a + (c.classList.contains('x99') ? 400 : c.offsetHeight), 0); if (!sec.dataset.f99 && tall < 3600) return; sec.dataset.f99 = '1';
   C.forEach((c, i) => { const h = c.querySelector(':scope>.card-h'), k = r + '|' + tx(h.querySelector('h3')).replace(/\d+/g, ''); if (!c.dataset.f99) { c.dataset.f99 = '1'; if (i < 2 && !(/^How These/.test(tx(h)))) { return; } c.classList.add('f99'); if (!openSet.has(k)) c.classList.add('x99'); h.addEventListener('click', e => { if (!mq.matches || e.target.closest('a,button,input,select')) return; const x = c.classList.toggle('x99'); if (x) openSet.delete(k); else { openSet.add(k); window.dispatchEvent(new Event('resize')); } }); } }); }
 function home() { $$('.wrap.grid.g3,#hm-inv .fi-g').forEach(g => { if (g.children.length > 2) g.classList.add('s99'); }); const s = $$('.sec .grid.g4').find(g => g.querySelector(':scope>a.scard')); if (s) s.classList.add('s99'); }
+function pairs() { $$('.grid.g4').forEach(g => { if (g.classList.contains('g99') || g.classList.contains('s99')) return; const K = [...g.children]; if (K.length >= 3 && K.length <= 8 && K.every(k => k.matches('.card') && !k.matches('.scard,.feat') && k.offsetHeight < 230 && tx(k).length < 110)) g.classList.add('g99'); });
+  $$('.card p,.card small,.card div').forEach(p => { if (p.dataset.s99 || p.children.length > 3) return; const t = p.textContent; if (t.length > 260 && /^\s*(Source|Sources|503 stocks)\b/.test(t)) { p.dataset.s99 = '1'; p.classList.add('src99'); p.addEventListener('click', () => p.classList.toggle('src99')); } }); }
 function tick() { const r = route(), ph = mq.matches; const own = OWN.test(r); if (cur !== r) cur = r; const hd = !own && r && !/^(insights|community|pick5|compare)/.test(r); if (app.classList.contains('h99') !== !!hd) app.classList.toggle('h99', !!hd); if (own) return;
   limits(ph); if (!ph) return; if (hd) { const p = app.querySelector(':scope>.page-h p,:scope>.tr-hero p'); if (p && !p.dataset.c99) { p.dataset.c99 = '1'; p.classList.add('c99'); p.addEventListener('click', () => p.classList.toggle('c99')); } }
-  stack(); if (!r || r === 'home') home(); else if (!/^(score-record|market-worries|insights|xray|sotd|champions|strategies|tools|compare|community|pick5|about|terms|privacy|disclaimer|glossary|method)/.test(r)) folds(r); }
+  stack(); pairs(); if (!r || r === 'home') home(); else if (!/^(score-record|market-worries|insights|xray|sotd|champions|strategies|tools|compare|community|pick5|about|terms|privacy|disclaimer|glossary|method)/.test(r)) folds(r); }
 let q = 0; const go = () => { if (q) return; q = 1; requestAnimationFrame(() => { q = 0; tick(); }); };
 new MutationObserver(m => { if (m.every(x => x.target.closest && x.target.closest('.chart,canvas,.mo-tape,.fi-tape,.m99'))) return; go(); }).observe(app, { childList: true, subtree: true }); window.addEventListener('hashchange', go); mq.addEventListener && mq.addEventListener('change', go); go();
 })();

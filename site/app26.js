@@ -6,6 +6,8 @@ const $ = (s, r) => (r || document).querySelector(s), app = $('#app'); if (!app)
 const SPE = ((window.TW || {}).NX || {}).SPE, MO = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], fd = s => { const p = (s || '').split('-'); return p.length === 3 ? MO[+p[1] - 1] + ' ' + +p[2] + ', ' + p[0] : s; };
 const TODAY = SPE && SPE.v ? { v: +SPE.v, d: fd(SPE.d), fd: fd(SPE.fd || SPE.d), a5: +SPE.a5 || 19.8, a10: +SPE.a10 || 19.1 } : { v: 17.1, d: 'Nov 20, 2026', a5: 19.8, a10: 19.1 };
 try { const MK = window.TW.MK; if (SPE && MK && MK.val && MK.val.cur && MK.val.cur.sp500) MK.val.cur.sp500.forward = TODAY.v; } catch (e) {}
+/* the Market Valuation page can be drawn before this file runs, with the older value: correct the box (December 29th, 2026) */
+try { document.querySelectorAll('.ivx[data-k=sp] .stat').forEach(e => { if (/^Forward P\/E/.test(e.textContent.trim())) { const b = e.querySelector('b'); if (b) b.textContent = TODAY.v.toFixed(1) + 'x'; } }); } catch (e) {}
 /* [group, label line 1, label line 2, avg P/E, note] */
 const D = [
   ['t', 'Today', TODAY.d.replace(/, \d{4}$/, ''), TODAY.v, '', 'Today'],
