@@ -33,18 +33,18 @@ def quarters(t):
         pts[day(e) + 40] = [r1(gp / rev * 100) if nz(gp) else None, r1(max(-999, ni / rev * 100)) if nz(ni) else None, r1(min(g, 999)) if g is not None else None, r1(max(-999, min(n, 999))) if n is not None else None, r1(eps, 3) if nz(eps) else None]
     A, Q = f.get('A') or {}, f.get('Q') or {}
     e, r = A.get('end') or [], A.get('r') or {}; g = lambda k, i: (r.get(k) or [None] * 99)[i] if 0 <= i < len(r.get(k) or []) else None
-    def eps(i, t):
-        v, m = g('ni', i), next((g('sh', j) for j in range(i, max(-1, i - 5), -1) if nz(g('sh', j)) and g('sh', j) > 0), None)
-        return (t if t is not None else v) / m if m and (t is not None or nz(v)) else None
+    def eps(i, tt):
+        v, m = g('ni', i), next((g('sh', j) for j in range(i, max(-1, i - 5), -1) if nz(g('sh', j)) and g('sh', j) > 1e6), None) or (yv.get(t) or {}).get('shares')
+        return (tt if tt is not None else v) / m if m and (tt is not None or nz(v)) else None
     for i in range(len(e)):
-        if day(e[i]) > 18500: add(e[i], g('rev', i), g('gp', i), g('ni', i), g('eps', i) if nz(g('eps', i)) else eps(i, None), g('rev', i - 1), g('ni', i - 1))
+        if day(e[i]) > 18500: add(e[i], g('rev', i), g('gp', i), g('ni', i), g('eps', i) if nz(g('eps', i)) and abs(g('eps', i)) < 5000 else eps(i, None), g('rev', i - 1), g('ni', i - 1))
     e, r = Q.get('end') or [], Q.get('r') or {}
     def ttm(k, i):
         v = [g(k, j) for j in range(i - 3, i + 1)]
         return sum(v) if i >= 3 and all(nz(x) for x in v) and 250 < day(e[i]) - day(e[i - 3]) < 300 else None
     for i in range(3, len(e)): 
         if ttm('rev', i): 
-            o = pts.get(day(e[i]) + 40); add(e[i], ttm('rev', i), ttm('gp', i), ttm('ni', i), ttm('eps', i) if ttm('eps', i) is not None else eps(i, ttm('ni', i)), ttm('rev', i - 4) if i >= 7 else None, ttm('ni', i - 4) if i >= 7 else None)
+            o = pts.get(day(e[i]) + 40); add(e[i], ttm('rev', i), ttm('gp', i), ttm('ni', i), ttm('eps', i) if ttm('eps', i) is not None and abs(ttm('eps', i)) < 5000 else eps(i, ttm('ni', i)), ttm('rev', i - 4) if i >= 7 else None, ttm('ni', i - 4) if i >= 7 else None)
             n = pts.get(day(e[i]) + 40)
             if o and n: pts[day(e[i]) + 40] = [b if b is not None else a for a, b in zip(o, n)]
     return [[d] + v for d, v in sorted(pts.items())]
