@@ -13,8 +13,8 @@ const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || d
 const X = window.TWX || {}, { esc, BY, S } = X, TW = window.TW || {}, app = $('#app'); if (!app || !esc || !BY) return;
 /* data pinned to the commit the site's bundle came from (tw-load.js loads the latest commit), so a data push shows at once; falls back to main + a 10-minute key */
 const SHA = (() => { try { const u = (performance.getEntriesByType('resource').map(e => e.name).concat([...document.scripts].map(x => x.src)).find(n => /tickerwise-data\/[0-9a-f]{40}\/site\/bundle\.js/.test(n)) || ''); return (u.match(/tickerwise-data\/([0-9a-f]{40})\//) || [])[1]; } catch (e) { return null; } })();
-const RAW = 'https://raw.githubusercontent.com/Zev-Dobuler/tickerwise-data/' + (SHA || 'main') + '/', KEY = SHA ? '' : '?h=' + Math.floor(Date.now() / 6e5);
-let TS = null, SH = null; const ready = Promise.all([fetch(RAW + 'ts.json' + KEY).then(r => r.ok ? r.json() : null).catch(() => null), fetch(RAW + 'shares.json' + KEY).then(r => r.ok ? r.json() : null).catch(() => null)]).then(([a, b]) => { TS = a; SH = b; });
+const RAW = 'https://raw.githubusercontent.com/Zev-Dobuler/tickerwise-data/' + (SHA || 'main') + '/', KEY = SHA ? '' : '?h=' + Math.floor(Date.now() / 36e5);
+let TS = null, SH = null; const ready = Promise.all([(window.TWTSJ = window.TWTSJ || fetch(RAW + 'ts.json' + KEY).then(r => r.ok ? r.json() : null).catch(() => null)), fetch(RAW + 'shares.json' + KEY).then(r => r.ok ? r.json() : null).catch(() => null)]).then(([a, b]) => { TS = a; SH = b; });
 const pct = (v, d = 1) => v == null || !isFinite(v) ? '—' : (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(d) + '%';
 const usd = v => v == null || !isFinite(v) ? '—' : '$' + (+v).toLocaleString('en-US', { minimumFractionDigits: v >= 100 ? 0 : 2, maximumFractionDigits: v >= 100 ? 0 : 2 });
 const big = v => v == null ? '—' : v >= 1e9 ? '$' + (v / 1e9).toLocaleString('en-US', { maximumFractionDigits: 2 }) + 'B' : v >= 1e6 ? '$' + (v / 1e6).toLocaleString('en-US', { maximumFractionDigits: 1 }) + 'M' : '$' + Math.round(v).toLocaleString('en-US');

@@ -14,7 +14,7 @@ const esc = X.esc || (s => String(s == null ? '' : s).replace(/[&<>"']/g, c => (
 const ROUTES = ['trending', 'trending-stocks'];
 const SHA = (() => { try { const u = (performance.getEntriesByType('resource').map(e => e.name).concat([...document.scripts].map(x => x.src)).find(n => /tickerwise-data\/[0-9a-f]{40}\/site\/bundle\.js/.test(n)) || ''); return (u.match(/tickerwise-data\/([0-9a-f]{40})\//) || [])[1]; } catch (e) { return null; } })();
 const RAW = 'https://raw.githubusercontent.com/Zev-Dobuler/tickerwise-data/' + (SHA || 'main') + '/';
-let TS = null; const tsReady = fetch(RAW + 'ts.json').then(r => r.ok ? r.json() : null).catch(() => null).then(j => { TS = j; });
+let TS = null; const tsReady = (window.TWTSJ = window.TWTSJ || fetch(RAW + 'ts.json').then(r => r.ok ? r.json() : null).catch(() => null)).then(j => { TS = j; });
 const MO = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], MOL = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const ord = n => n + (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
 const dLong = s => { const d = new Date(String(s).slice(0, 10) + 'T00:00:00Z'); return isNaN(d) ? '' : `${MOL[d.getUTCMonth()]} ${ord(d.getUTCDate())}, ${d.getUTCFullYear()}`; };
