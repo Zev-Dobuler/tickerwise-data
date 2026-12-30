@@ -1,0 +1,211 @@
+@BBY
+R|g|Best Sales Growth In Five Years|Best Buy sells TVs, computers, phones and games. Stores open at least a year sold 6.1% more, the best jump in five years. Total sales were $10.2B, up from $9.7B a year ago.
+R|g|Laptops Cost More, People Bought Anyway|Computers sold for about 25% more each, mostly because memory chips got expensive. Fewer were sold, but the money still went up.
+R|g|Online Grew Faster|Online sales grew over 10% and make up about a third of US sales. Its online marketplace, where other sellers list products, sold about $350M of goods.
+R|g|Profit Up 16%|By its own count it earned $1.62 per share, 16% more than a year ago. The official profit was $353M.
+R|m|Bigger Bonuses Ate Some Of It|Because results beat the plan, bonuses cost about $175M more this year. That held back how much of the extra sales turned into profit.
+R|m|Outside The US It Kept Less|Outside the US it kept 21.6¢ of every $1 of sales after paying for the products, less than a year ago.
+C|A New Boss|Jason Bonfig spoke as CEO. He joined Best Buy 27 years ago as an entry level inventory worker. Anne Bramman, the new money boss, joined him.
+C|The Year Looks Better|It now expects stores open a year to sell 3.4% to 4% more this fiscal year, and a profit of $6.90 to $7.05 per share by its own count.
+C|A New TV Cycle|The bosses think many people will now replace TVs bought in 2020. A new kind of bright TV screen, called RGB, is shown in nearly every store, with more than 15,000 trained staff.
+C|Ads And Other Sellers|Best Buy Ads, which sells ad space to brands, should grow about 10% this year. Best Buy for Business should reach about $1.3B of sales, growing about 20%.
+C|New Hot Items|AI glasses, health rings and trading cards together added more than one point to sales growth.
+C|What Analysts Worried About|Can sales hold up while memory keeps computers expensive? Can profit keep growing next year, when about $75M of tariff refunds go away? And how much did Grand Theft Auto VI help?
+D|Wells Fargo|What did Grand Theft Auto VI and Zelda add to sales in November?|That gaming trends look good, but that they won't get into specifics on one game.|Both games came out in the holiday quarter, so their effect is a big part of that quarter's sales.
+S|One straight answer: will there be enough computers for the holidays? Yes, said the CEO. It bought some early and expects prices to stay about the same through most of the quarter.
+N|Stores open a year sell 2% to 4% more next quarter
+N|Profit of $6.90 to $7.05 per share this fiscal year, by its own count
+N|About $300M of share buybacks this fiscal year
+N|A plan for the next years at a longer call in March 2027
+G|Sales of the quarter, against a year ago|$9.7B|$10.2B|g
+G|Profit from running the business, out of every $1 of sales, by its own count, against a year ago|4.0¢|4.4¢|g
+G|Official profit, against a year ago|$140M|$353M|g
+OK|4.0|4.4 minus the 40 basis points it grew
+@DOW
+R|g|Sales Up 13% Everywhere|Dow makes plastics and chemicals for packaging, pipes, paint and electronics. Sales rose 13% from a year ago, and every part of the company grew.
+R|g|Plastics Led The Way|Its biggest part, plastics for packaging, sold $5.8B, up 18%. Its profit there rose by more than $385M, to about $585M.
+R|g|Cost Cuts Are Showing|Its cost cutting plan, called Transform to Outperform, saved about $250M this quarter. About 4,500 jobs go, and 70% of those cuts are done.
+R|g|Lots Of Cash Came In|After paying for its plants, $1.1B of cash was left in three months. Over $400M of it came from holding less stock and collecting bills faster.
+R|m|War In The Middle East Hurts|Its shared plants in Kuwait and Saudi Arabia could not ship enough, so it sold 1% less by volume. Without that, plastics would have grown 2%.
+R|r|Buildings Stay Weak|Chemicals for foam used in buildings still sell poorly, and new factories from competitors push prices down.
+C|Next Quarter Looks Similar|Dow expects about $1.5B of profit before interest, taxes and wear on its plants in the last three months of 2026, about the same as now. Fewer plant repairs and more savings should make up for the usual slow season.
+C|Higher Prices Are Asked|It asked customers for 7¢ more per pound of plastic in October and 5¢ more in November. If all of that sticks, profit could be about $200M higher than its forecast.
+C|$1.3B More In 2027|The bosses say $1.3B of extra profit next year is in their own hands, mostly from cost cuts. About half of it comes from plastics.
+C|Paying Down Debt|It bought back about $300M of its own debt this quarter and plans about $200M more. With a bond due in March 2027, about $1.4B of debt goes away.
+C|A Big New Plant In Canada|Its Path2Zero plant in Alberta is about 45% built. The first part should start at the end of 2029.
+C|What Analysts Worried About|Will higher plastic prices last once the Middle East calms down? What will 2027 look like? And will Dow leave Sadara, its Saudi plant with Aramco?
+D|Fermium Research|Press reports said Dow wants to leave Sadara. What is its future?|That talks with Aramco go on and Dow has put a limit on what it pays in. Not whether it wants out.|Sadara has lost money. Dow capped what it still promises to pay in at about $1.3B.
+S|One straight answer: could Dow have sold more if its Middle East plants had run normally? Yes, said the CEO. The demand was there.
+N|About $1.5B of profit before interest, taxes and wear in the last three months of 2026
+N|$1.3B of extra profit from its own actions in 2027
+N|About $200M more of its own debt bought back in the last three months of 2026
+N|More than $500M of cash freed up in the second half of 2026
+G|Profit of the plastics part, against a year ago|about $200M|about $585M|g
+G|Profit of chemicals for buildings and industry, against a year ago|a loss of $47M|$176M|g
+E|What did not change: no big debt comes due until 2029, and it has about $14B it can draw on.
+OK|47|176 minus the 223 it grew
+@FDXF
+R|g|Its First Report On Its Own|FedEx Freight moves pallets and other big loads that share a truck with other customers' goods. It split from FedEx on June 1, 2026. In its first four months alone it sold $3.3B, 9% more than a year earlier.
+R|g|Profit Grew Faster Than Sales|By its own count, profit from running the business was $510M, up 16%. It kept 15.5¢ of every $1 of sales.
+R|g|July To September|In these three months sales were $2.44B, up from $2.26B a year ago. The official profit was $147M.
+R|g|Fuel Did Much Of The Work|Each shipment brought in more than 10% more money, mostly from higher fuel charges. Without fuel, prices rose only a little.
+R|m|Not More Freight|The weight it carried stayed flat, and the number of shipments a day fell slightly.
+R|g|Fewer Broken Goods|Claims for damaged or lost freight hit a record low.
+C|Prices Go Up In January|A 6.9% price rise starts on January 8, 2027, for about a third of its sales. It has already renewed about 25% of its contracts at its best prices in years.
+C|Workers Become Owners|Nearly 14,000 workers, about 40% of all, signed up to buy company shares.
+C|Paying Down Debt First|It paid back $100M of debt. Debt is now 2.8 times a year of profit, and the goal is about 2.5. A dividend should come in 2027, if the board says yes.
+C|A Weaker Last Quarter|For October to December it expects sales of $2.3B to $2.37B and profit of $185M to $205M by its own count. That is about 8.4¢ of every $1, far below this period. Higher bonuses and the cost of still using FedEx's systems weigh on it.
+C|What Analysts Worried About|When will the better contract prices show up in results? Why did the official profit forecast go down while its own count went up? And when does it stop paying FedEx for shared systems?
+D|Wolfe Research|What profit from running the business should we use as the base for all of 2026?|That fuel makes it hard to say, and that momentum should grow. No number.|Without a starting point, nobody can check whether profit really grows 10% to 12% a year, as the company aims.
+S|One straight answer: did the official profit forecast fall because costs moved from one count to the other? No, said the money boss. It was more computer spending than planned, partly to leave FedEx's systems sooner.
+N|Sales of $2.3B to $2.37B from October to December 2026
+N|Profit of $185M to $205M from October to December 2026, by its own count
+N|A dividend in 2027, if the board says yes
+N|Debt down to about 2.5 times a year of profit within 12 months of the split
+N|More than $1B of spare cash a year by 2029
+G|Monthly cost of FedEx's shared systems, since the split|$9M to $9.5M|about $7M|g
+G|Sales of four months, against a year earlier|$3.0B|$3.3B|g
+E|What did not change: the goal is still sales growth of 4% to 6% a year and more than $1B of spare cash by 2029.
+OK|3.0|3.3 divided by 1.09
+@JBHT
+R|g|Sales Up 20%|J.B. Hunt moves freight by truck and in containers on trains, and runs truck fleets for other companies. Sales were $3.68B, up 20% from $3.05B a year ago.
+R|m|Profit Barely Grew|Profit from running the business rose only 2%, and profit per share 3%. Against the spring it fell 5%. The official profit was $172M.
+R|r|Drivers Cost More|Hiring and training drivers, join bonuses, fuel swings, claims and medical bills cost over $50M more than in the spring. Medical bills alone were more than $16M of that.
+R|g|Train Containers Set A Record|Its train container business, called Intermodal, moved 8% more loads. In the East it grew 18%, across the country only 1%.
+R|g|Shares Bought Back|It bought about $174M of its own shares, over 700,000 of them.
+C|Higher Prices Are Coming|Yearly price talks with train container customers have begun. About 10% of loads get new prices in the last three months of 2026, then about 30% in each of the first three quarters of 2027. The bosses say they ask for bigger rises than before.
+C|Trucks Cost Much More Than Trains|Sending freight by truck now costs about 30% more than by train. The usual gap is about 15%. That pushes more customers to trains.
+C|Fleets For Other Companies|It sold new fleet deals for about 425 trucks in the quarter, 970 so far this year, against a goal of 1,000 to 1,200. New accounts take about six months to make money.
+C|Margins Should Come Back|The train container boss said he believes it can reach its profit targets coming out of 2027.
+C|What Analysts Worried About|How much of the $50M was one time? How fast can prices catch up with costs? And did too few drivers slow growth?
+D|Bernstein|Can you put a number on the price rises you see now?|That they are not going to guide on pricing, only that the rises are bigger than before.|Prices decide when profit recovers. Outsiders have to wait for the results.
+N|About $700M spent on trucks, trailers and other equipment in 2026
+N|New fleet deals for 1,000 to 1,200 trucks in 2026
+N|Price rises in the 2027 talks that more than cover rising costs
+G|Profit from running the business, against a year ago|$243M|$247M|m
+G|Price gap between truck and train|about 15% normally|about 30%|g
+@NDSN
+R|g|Record Sales|Nordson makes machines that put precise drops of glue, paint and coatings on things, plus medical parts and testing tools for chips. Sales were a record $848M, up from $752M a year ago. Without companies it bought and sold, they grew 13%.
+R|g|Chip Tools Grew A Third|Its electronics and chip testing part sold $227M, up 33%. Profit there rose 56%.
+R|g|Medical Parts Grew|Medical and fluid parts sold a record $239M, up 9%, or 10% without a business it sold.
+R|g|Profit Up 16%|By its own count it earned $3.52 per share, 16% more. The official profit was $180M, or $3.22 per share.
+R|g|A Big Order Pile|Customers have ordered about $815M of products not yet delivered, 36% more than a year ago. Most of it ships within six months.
+R|m|Factory Machines Grow Slowly|Its biggest part, machines for factories, sold $382M, up about 6%. Only about 5% came from its own business.
+C|A Record Year|For the fiscal year that ended in October 2026, sales were a record $3.1B and profit by its own count was $12.00 per share, up 17%.
+C|Next Year Grows Again|For fiscal 2027 it expects sales of $3.245B to $3.365B and $12.85 to $13.55 per share by its own count, 7% to 13% more.
+C|Chip Growth Should Slow|The money boss said growth like the 34% of the last quarter can't last forever. The forecast counts on slower growth in the second half of fiscal 2027.
+C|US Chip Factories Come Later|Most demand comes from Asia. The bosses don't count on new chip plants in North America in 2027.
+C|A Small Purchase|It bought Contrinex, a maker of factory sensors, for about $168M. It should add about $55M of sales in fiscal 2027.
+C|What Analysts Worried About|Can the chip business keep growing this fast? What takes the forecast from the low end to the high end? And can profit in that business go higher?
+N|Sales of $3.245B to $3.365B in fiscal 2027
+N|$12.85 to $13.55 per share in fiscal 2027, by its own count
+N|Sales of $735M to $775M next quarter
+N|$2.65 to $2.85 per share next quarter, by its own count
+G|Sales of the quarter, against a year ago|$752M|$848M|g
+G|Profit of the chip and electronics part, against a year ago|$43M|$67M|g
+G|Profit per share next quarter, its forecast against a year ago|$2.37|$2.65 to $2.85|g
+E|What did not change: the long term goal is still sales growth of 6% to 8% and profit per share growth of 10% to 12% a year through 2029.
+@PR
+R|g|Sales Jumped|Permian Resources pumps oil and gas in West Texas and New Mexico. Sales were $1.96B, up from $1.32B a year ago, helped by stronger prices.
+R|g|More Oil|It pumped 208,000 barrels of oil a day, about 10,000 more than in the spring. Over 8,000 of that came from its own work, not from purchases.
+R|g|Record Spare Cash|After paying for new wells, a record $0.98 per share of cash was left.
+R|g|Gas Turned Positive|In the spring local gas prices fell below zero, so its gas sales were minus $90M. This quarter they were over $50M.
+R|g|Lowest Costs Ever|The costs it controls fell to $7.05 per barrel, the lowest in its history.
+R|m|Official Profit Fell From The Spring|The official profit was $420M, up from $59M a year ago but down from $792M in the spring.
+C|A $1.15B Shopping Trip|It bought Ridge Runner Resources for just over $1B, plus about $120M of smaller deals. Ridge Runner closed on October 30, 2026.
+C|Gas Goes To Better Markets|About 80% of its gas now sells near the Gulf Coast and Dallas, where prices are higher.
+C|Next Year Stays Open|The bosses would not say yet whether they will grow fast in 2027. They want to wait and see prices.
+C|Debt Is Low|Debt is less than half a year of cash flow. As it falls, buybacks look more attractive, the co-CEO said.
+C|What Analysts Worried About|Is growth still the plan for 2027? Will steel pipe and diesel cost more? And will it buy back more shares?
+D|Pickering Energy Partners|Is growth still the plan for 2027?|That they will keep it close to the vest until they get there.|Growth or not decides how much it spends next year. Outsiders don't know yet.
+S|One straight answer: will oil output stay flat in the last quarter, apart from Ridge Runner? Yes, said the co-CEO, more or less flat.
+N|More than 210,000 barrels of oil a day in the last three months of 2026
+N|About 202,000 barrels a day for all of 2026, about 11% more than in 2025
+N|About $2.025B spent on wells and equipment in 2026
+N|About $300M more spare cash in 2026 than first planned
+G|Oil a day, forecast for the year, against February|about 189,000|about 202,000|g
+G|Gas sales before hedges, against the spring|minus $90M|over $50M|g
+G|Costs it controls per barrel, against the spring|$7.50|$7.05|g
+E|What did not change: it still plans to stay only in the Permian Basin.
+OK|189,000|202,000 divided by 1.07
+OK|7.50|7.05 divided by 0.94
+@RS
+R|g|Sales Up 43%|Reliance cuts and sells metal to factories and builders. Sales were a record $5.21B, up from $3.65B a year ago.
+R|g|Prices Jumped|Its metal sold for 8.2% more than in the spring. It had expected 0% to 2%. Steel was in short supply.
+R|g|Record Tons|It sold a record amount of metal, 15.6% more than a year ago. The whole industry grew 10.1%.
+R|g|Profit More Than Doubled|By its own count it earned $8.02 per share, up 120%, far above its forecast of $6.40 to $6.60. The official profit was $403M.
+R|g|The Border Wall Helps|It supplies steel for the US border wall. That added $0.74 per share this quarter.
+R|m|Rising Steel Costs Hit The Books|Because of how it counts the cost of its metal, called LIFO, rising steel prices cost it $187.5M this quarter, or $2.74 per share.
+C|Next Quarter|It expects $7.40 to $7.60 per share by its own count, including about $0.70 from the border wall.
+C|How Long The Border Wall Lasts|The first part is worth $1.45B and should be done around the middle of 2027. A second part worth $800M is more than half ordered and could run into early 2028.
+C|Buying Back Shares|The board raised the buyback limit to $2.5B. Since 2021 it cut its share count by 23%.
+C|Hard To Get Metal|Steel plate, coils, beams and some aluminum are hard to get. That could limit how much it sells in 2027.
+C|What Analysts Worried About|Were border wall orders pulled forward? Can it beat the industry again in 2027? And how long will the wall orders last?
+D|Goldman Sachs|How much do costs fall without the border wall project?|That it is difficult to say, and analysts can estimate it from what was shared.|The wall work ends in 2027 or 2028. Without it, profit may look different.
+N|$7.40 to $7.60 per share next quarter, by its own count
+N|About $300M spent on equipment and growth in 2026
+N|$112.5M of LIFO cost next quarter
+N|Finish the first part of the border wall around the middle of 2027
+G|Price of metal sold, against the spring|0% to 2% expected|up 8.2%|g
+G|Profit per share by its own count, against its forecast|$6.40 to $6.60|$8.02|g
+G|LIFO cost for the year, forecast|$300M|$450M|r
+@SWKS
+R|m|Sales Slipped|Skyworks makes radio chips that let phones and other devices connect. Sales were $1.046B, down from $1.10B a year ago.
+R|g|Other Markets Grew|Chips for data centers, Wi-Fi and cars, about 40% of sales, grew 9%. Data center sales grew about 90%.
+R|r|One Customer Is Most Of It|Its largest customer, Apple, brought about 62% of sales.
+R|r|Official Profit Was Tiny|By its own count it earned $193M, or $1.28 per share. But in our SEC numbers the official profit was only $23M, down from $141M a year ago. The call did not talk about that.
+R|g|It Kept 44¢|After making its chips, it kept 44.4¢ of every $1 of sales, by its own count.
+R|g|The Qorvo Deal Closed|On October 5, 2026, it joined with Qorvo, another radio chip maker. Together they sold about $1.98B in these three months.
+C|Bigger, Starting Now|For October to December, its first quarter together with Qorvo, it expects $1.8B to $1.9B of sales and to keep 46¢ to 48¢ of every $1.
+C|Savings From The Merger|It expects at least $500M a year of savings in the end, about $150M of it in fiscal 2027.
+C|Cheap Android Phones Shrink|Sales for cheaper Android phones keep falling. They should be less than 10% of phone sales.
+C|No More Dividend|The dividend was stopped last quarter. Buybacks come first, but it also wants to build up cash.
+C|What Analysts Worried About|Will Apple give it more work now that it is bigger? How fast can it keep 50¢ to 55¢ of every $1? And how much do weak gadgets drag?
+D|Goldman Sachs|How much did weak consumer gadgets hold back sales?|That they won't go to that level of detail.|Gadgets sit inside its fastest growing group, so they hide how strong the rest is.
+D|Charter Equity Research|Should sales to the largest customer do better than usual in March?|That they can't comment on single phone models and give a forecast one quarter at a time.|That one customer brings 62% of sales.
+N|$1.8B to $1.9B of sales next quarter
+N|About $150M of savings in fiscal 2027
+N|At least $500M of savings a year in the end
+N|Keep 50¢ to 55¢ of every $1 within 24 to 36 months of the merger
+G|Sales, against a year ago|$1.10B|$1.046B|r
+G|Official profit, against a year ago|$141M|$23M|r
+@TROW
+R|r|Clients Pulled Out $28.3B|T. Rowe Price manages money for savers. Clients took out $28.3B more than they put in. Most of it left its stock funds and mutual funds.
+R|g|It Still Manages $1.86T|Thanks to rising markets, it manages $1.86T in all.
+R|g|Fees Grew|Net revenue was $2B, up 5.3% from a year ago.
+R|g|Bonds And ETFs Win|Bond funds took in $3.4B more than went out. ETFs, funds that trade like shares, took in $3.8B.
+R|g|Profit Up A Bit|By its own count it earned $2.86 per share, up from $2.81 a year ago. The official profit was $612M.
+R|m|No Buybacks This Quarter|After buying back about $500M of shares in the first half, it paused.
+C|Outflows Should Ease|The CEO expects less money to leave in the last three months of 2026, but still a lot. October was weak.
+C|Retirement Funds Lost A Big Client|A large company retirement plan left this quarter. Target date funds, which change their mix as savers age, lost $7.6B in all with similar funds.
+C|A New Purchase|It plans to buy F/m Investments, a bond and ETF manager with about $20B, early in 2027.
+C|Working With Goldman Sachs|Two new funds that hold private companies launched this quarter.
+C|What Analysts Worried About|Why no buybacks while the share price fell? How much can ETFs and new products add? And will December bring big withdrawals?
+S|One straight answer: did the pause change its plan for buybacks? No, said the money boss. Nothing changed.
+N|Costs up 4% to 7% in 2026 over $4.6B in 2025, by its own count
+N|Less money leaving in the last three months of 2026
+N|Close the F/m purchase early in 2027
+G|Yearly fee on each $10,000 managed, against the spring|$38.10|$37.80|r
+G|Profit per share by its own count, against a year ago|$2.81|$2.86|g
+E|What did not change: it still plans to return extra cash to owners over time.
+@YUMC
+R|g|Sales Up 8%|Yum China runs KFC and Pizza Hut in China. Sales were $3.48B, up 8% from $3.21B a year ago.
+R|m|Each Store Sold A Bit Less|Stores open a year sold 97% of what they sold a year ago. Last year delivery apps paid for big discounts, and this August had extreme weather.
+R|g|Profit Grew Anyway|Profit from running the business was $451M. Profit per share was $0.91, up 12%.
+R|g|Record Openings|It added close to 700 stores, a record, to 19,989 in all. KFC passed 14,000 stores.
+R|g|Pizza Hut Is Now Its Own|It bought the Pizza Hut brand in mainland China, so it no longer pays a 2.8% fee. That added about $0.02 per share this quarter.
+R|g|More Customers|Members grew 6% to 278 million, and orders per store rose for the 15th quarter in a row.
+C|More Stores Than Planned|It now plans over 2,400 new stores in 2026, up from 1,900, and more than 20,500 stores by year end. The goal is 30,000 by 2030.
+C|$1.5B Back To Owners|It plans to return $1.5B to shareholders in 2026. Buybacks of about $315M come in the last three months.
+C|The 2027 Plan|Stores open a year should sell 0% to 2% more in 2027, and profit per share should grow by double digits.
+C|Burgers At Pizza Hut|Pizza Hut's Burger Bar is in more than 300 places. On the first day of a new burger it sold more than 1.5 million.
+C|What Analysts Worried About|How will old stores do in the last three months? Do so many new stores hurt the old ones? And will stricter government rules raise worker costs?
+S|One straight answer: do stricter government rules on worker insurance raise its costs? No, said the money boss.
+N|Over 2,400 new stores in 2026
+N|More than 20,500 stores by the end of 2026
+N|About $315M of buybacks in the last three months of 2026
+N|About $900M to over $1B returned to owners a year on average in 2027 and 2028
+N|Stores open a year sell 0% to 2% more in 2027
+G|New stores planned for 2026|1,900|over 2,400|g
+G|Sales, against a year ago|$3.21B|$3.48B|g
+E|What did not change: it still aims for 30,000 stores by 2030.
