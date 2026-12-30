@@ -57,13 +57,15 @@ function hide(root) {
 }
 if (!KEY) {
   const st = document.createElement('style'); st.textContent = '.zs-g,.zs-rk,.mi-pv{display:none!important}'; document.head.appendChild(st);
-  let tt; const run = () => { clearTimeout(tt); tt = setTimeout(() => { try { hide(document.getElementById('app') || document.body); } catch (e) { if (window.console) console.error(e); } }, 40); };
-  new MutationObserver(run).observe(document.body, { childList: true, subtree: true }); window.addEventListener('hashchange', run); run();
+  /* a page with a moving picture (Compare) changes all the time: never push the clean-up back, run it at most every 0.3 seconds (Zev, December 30th, 2026) */
+  let tt = 0, was = 0; const run = () => { if (tt) return; tt = setTimeout(() => { tt = 0; was = Date.now(); try { hide(document.getElementById('app') || document.body); } catch (e) { if (window.console) console.error(e); } }, Math.max(40, 300 - (Date.now() - was))); };
+  const still = m => !(m.target.closest && m.target.closest('svg, canvas'));
+  new MutationObserver(M => { if (M.some(still)) run(); }).observe(document.body, { childList: true, subtree: true }); window.addEventListener('hashchange', run); run();
 } else {
   /* Zev, December 30th, 2026: no Zacks / TipRanks / Zev Score columns in any screener or table, even for the owner.
      The owner keeps them only on stock pages (#/stock/...) and the CNN card. */
-  let tt, th; const ownRun = () => { clearTimeout(th); th = setTimeout(() => { if (/^#\/stock\//.test(location.hash)) return; try { hide(document.getElementById('app') || document.body); } catch (e) {} }, 60); };
-  new MutationObserver(() => { clearTimeout(tt); tt = setTimeout(cnnCards, 150); ownRun(); }).observe(document.body, { childList: true, subtree: true }); window.addEventListener('hashchange', ownRun); ownRun();
+  let tt, th = 0; const ownRun = () => { if (th) return; th = setTimeout(() => { th = 0; if (/^#\/stock\//.test(location.hash)) return; try { hide(document.getElementById('app') || document.body); } catch (e) {} }, 150); };
+  new MutationObserver(M => { if (!M.some(m => !(m.target.closest && m.target.closest('svg, canvas')))) return; clearTimeout(tt); tt = setTimeout(cnnCards, 150); ownRun(); }).observe(document.body, { childList: true, subtree: true }); window.addEventListener('hashchange', ownRun); ownRun();
 }
 window.TWOWN = { hide, merge, cnnCards };
 })();

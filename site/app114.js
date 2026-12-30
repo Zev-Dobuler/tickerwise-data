@@ -107,7 +107,10 @@ function compare() { if (!/^#\/compare/.test(location.hash)) return; $$('#app ta
   const sr = [...t.rows].find(r => r.cells.length > 1 && /^Tickerwise Score/.test((r.cells[0].textContent || '').trim())); if (!sr) return; t.dataset.tg = 1;
   const rows = GI.map(([n, i]) => `<tr data-tg="1"><td>${n}</td>${T.map(x => `<td>${x && GR(x) ? chip(GR(x)[i]) : '—'}</td>`).join('')}</tr>`).join('')
     + `<tr data-tg="1"><td>Tickerwise Industry Rank</td>${T.map(x => { const g = x && GR(x); return `<td>${g && g[8] ? '#' + g[8] + ' of ' + g[9] : '—'}</td>`; }).join('')}</tr>`;
-  sr.insertAdjacentHTML('afterend', rows); css(); }); }
+  sr.insertAdjacentHTML('afterend', rows); css();
+  /* Cash & Dilution and Long-Term Quality scores (s2.json), then green on the best one like the other rows */
+  fetch('https://raw.githubusercontent.com/Zev-Dobuler/tickerwise-data/main/s2.json?h=' + Math.floor(Date.now() / 36e5)).then(r => r.json()).then(j => { const at = [...t.rows].find(r => r.cells[0] && r.cells[0].textContent.trim() === 'All-Round Grade'); if (!at) return;
+    at.insertAdjacentHTML('afterend', [['Long-Term Quality Score', 'q'], ['Cash & Dilution Score', 'c']].map(([n, k]) => { const V = T.map(x => { const o = x && j.T[x]; return o && o[k] ? o[k][0] : null; }), ok = V.filter(v => v != null), mx = ok.length > 1 ? Math.max(...ok) : null; return `<tr data-tg="1"><td>${n}</td>${V.map(v => `<td${v != null && v === mx ? ' class="cmp-best"' : ''}>${v == null ? '—' : v + '/100'}</td>`).join('')}</tr>`; }).join('')); }).catch(() => {}); }); }
 function earnings() { $$('#app table').forEach(t => { const hr = t.tHead ? t.tHead.rows[0] : t.rows[0]; if (!hr) return;
   const orig = [...hr.cells].filter(c => !c.dataset.tg), H = orig.map(c => (c.textContent || '').trim());
   const wi = H.findIndex(h => /^Tickerwise Score/.test(h)); if (wi < 0 || !H.some(h => /^EPS Beats/.test(h))) return; css();
@@ -135,6 +138,6 @@ function strip() { const m = /^#\/stock\/([A-Z0-9.\-]+)/i.exec(location.hash); i
 }
 function route() { if (/^#\/how-we-score/.test(location.hash)) render(); }
 window.addEventListener('hashchange', () => { route(); setTimeout(stockPage, 400); setTimeout(stockPage, 1500); }); route();
-let tt; new MutationObserver(() => { clearTimeout(tt); tt = setTimeout(() => { stockPage(); strip(); compare(); earnings(); }, 120); }).observe(document.body, { childList: true, subtree: true });
+/* not pushed back by a page that never stands still (Compare's race) */ let tt = 0; new MutationObserver(M => { if (tt || !M.some(m => !(m.target.closest && m.target.closest('svg, canvas')))) return; tt = setTimeout(() => { tt = 0; stockPage(); strip(); compare(); earnings(); }, 120); }).observe(document.body, { childList: true, subtree: true });
 window.TWGR = { scorecard, GR, fit };
 })();

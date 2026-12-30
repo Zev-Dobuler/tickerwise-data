@@ -718,3 +718,8 @@ Last card on `#/alerts`: every alert that happened, newest first, kept until the
 - $ | % buttons left of the gear (`.tch-u`, `C.pct`) replace "Show % Instead Of Price" in Chart Settings. While comparing, only % works. On phones the big number has its own line and the small text sits beside the buttons.
 - app117 (the old hidden "Compare With S&P 500" checkbox) is removed: file deleted and out of bundle.sh.
 - Comparing: the top line and the row of numbers show both changes in % and the gap between them (stock minus the other, in % points; rest, hover and measure), no prices. `put()` now replaces everything when app83 has split a text into colored pieces (it used to leave old red numbers behind).
+
+## No other company's scores or names on the site (December 30th, 2026, evening)
+- Zev: "There should not be any mention of Zacks or TipRanks or anyone else on the website." Compare still showed the empty Zacks / Zev / Smart Score rows, because the race picture changes the page every frame and the clean-up timer (app113) and our grades (app114) were pushed back forever. Both now run at most every 0.3 seconds and ignore changes inside svg/canvas. NEVER use clearTimeout + setTimeout alone in a MutationObserver on a page that animates.
+- Compare rows added: five style grades, Goodwill Check, Debt & Cash, All-Round Grade, Industry Rank, Long-Term Quality Score, Cash & Dilution Score (app114 `compare()`).
+- `kit/names.py` (run.sh, before seo.py) takes the names Zacks, TipRanks and MarketBeat out of news, bullets, debates and reports; links stay. When writing texts: never name them, write "analysts" or give the fact alone.
