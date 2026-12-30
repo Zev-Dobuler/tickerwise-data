@@ -1,0 +1,179 @@
+@AVAV
+B|Drones And Lasers Are In Demand|AeroVironment makes small military drones, flying weapons and lasers that shoot drones down. Sales were $549.5M last quarter, 16% more than a year ago.
+B|Two Billion In Paid Orders|It has $2.0B of orders with the money already set aside, up 80% in a year. That is almost as much as it sells in a whole year.
+B|It Raised Its Forecast|It now expects sales of $2.175B to $2.275B in the year that ends in April 2027. One customer in the Middle East ordered $405M of its lasers.
+R|One Customer Decides Almost Everything|About 85% of its sales come from the US government. If Washington shuts down or argues about money, orders can stop. Its forecast counts on no shutdown.
+R|It Spends More Than It Makes|New factories eat a lot of cash. It used $99M more than it made last quarter, and it expects to end the whole year below zero too.
+R|Trust Took A Hit|It lost money over the last 12 months, and investors took it to court in May 2026. It is also still fixing weak controls in its computer systems. On December 29th, 2026 the stock was 69% below its high of the last 12 months.
+K|china|China punished it in 2024 for US weapon sales to Taiwan and later limited what it may buy there. It has to find parts elsewhere.
+K|tariffs|Import taxes make some parts more expensive. That is a small problem.
+K|ai|It uses AI to steer drones and find targets. That helps it more than it hurts.
+K|rates_high|It owes about $750M, but almost all of it costs no interest. New loans would cost more.
+K|rates_low|Nothing to worry about here.
+K|rare|Drones need special parts and metals, and China limits what it can buy. It is looking for other suppliers.
+K|comp|Many young companies build cheap drones now. It has a long record and big orders, but the fight is getting harder.
+K|policy|This is its biggest risk. About 85% of its sales come from the US government, and a shutdown would delay orders.
+K|recession|Armies buy drones in good and bad times.
+K|funding|It had $578M in cash and investments. It is spending 12% to 13% of its sales on buildings and machines this year.
+K|concentration|The US government is by far its biggest customer. Sales to other countries help a little.
+K|valuation|The stock costs about 34 times the profit experts expect for this fiscal year. It has to keep growing to deserve that.
+@KTOS
+B|Sales Are Growing Fast|Kratos makes jet drones, small jet engines, parts for very fast missiles and satellite software. Sales rose 36% to $471.8M last quarter.
+B|A Record Pile Of Orders|It has $2.65B of orders waiting. Last quarter it won more than twice as much new work as it finished.
+B|Lots Of Cash, Almost No Debt|It has about $1.4B in cash and hardly any debt. That pays for new factories for engines and drones.
+R|It Hardly Earns Anything|It made almost no profit last quarter. It also used more cash than it made, and it expects to change that only by 2029.
+R|Washington Holds The Purse|About 75% of its sales come from the US government. The boss kept his 2027 forecast careful, because the government still has no full budget.
+R|Good News Didn't Help The Stock|On December 29th, 2026 it was 76% below its high of the last 12 months. It also has almost 12% more shares than a year ago, so each share owns a smaller piece.
+S|Drone test with Taiwan, December 4th, 2026|https://finviz.com/news/430189/kratos-and-taiwans-ncsist-achieve-successful-first-mighty-hornet-iv-mission-in-taiwan
+K|china|It sells almost nothing there. Tension with China is one reason why the US and Taiwan buy its products.
+K|tariffs|Import taxes on parts are a small problem.
+K|ai|Its drones use smart software. AI is no threat to its business.
+K|rates_high|It has about $1.4B in cash and almost no debt. But high rates push down prices of stocks that earn little today.
+K|rates_low|Nothing to worry about here.
+K|rare|Engines and missiles need special materials, and the boss calls the supply chain one of his main problems.
+K|comp|Big weapon makers and new drone companies want the same orders. It tries to win with low prices.
+K|policy|This is a real risk. About 75% of its sales come from the US government, and late budgets delay orders.
+K|recession|Governments buy weapons in bad times too.
+K|funding|It used $29.4M more cash than it made last quarter. With about $1.4B in the bank that is fine for now.
+K|concentration|It works on many programs, but the US government pays for most of them.
+K|valuation|This is a big risk. The stock costs about 29 times the profit experts expect for 2027. Today's profit is close to zero.
+@ANT
+B|Sales Grew More Than Twelve Times|Anthropic makes Claude, an AI model that companies use to write code and do office work. It sold $17.0B from July to September 2026, up from $1.4B a year before.
+B|A Huge Pile Of Cash|It had about $132B in cash and short-term investments at the end of September 2026. Selling shares on the stock market in November brought in about $105B more.
+B|Many Customers|No single customer brought in more than 10% of its sales in the first nine months of 2026. Customers who were there a year ago now pay about nine times as much, by its own count.
+R|It Promised To Spend $901B|It signed contracts for about $901B, almost all for computers and data centers. Half of it is due before the end of 2030. If sales grow more slowly than planned, those bills still come.
+R|It Still Loses Money|It lost $104B in the first nine months of 2026. Most of that, $94B, was only on paper. But its daily business also lost $567M last quarter.
+R|A Price With No Room For Mistakes|The company is worth over $2 trillion, about 58 times its sales of the last 12 months. Up to 303M more shares may be sold from January 5th, 2027, and 353M more from January 19th.
+S|Prospectus for the stock market, November 19th, 2026|https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+S|First day in the Nasdaq-100, December 21st, 2026|https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html
+K|china|The best AI chips are made in Taiwan. Trouble between China and Taiwan could cut off the chips it needs.
+K|tariffs|Import taxes can make data centers more expensive, and some of its contracts pass those costs on to it.
+K|ai|AI is all it does. If companies spend less on AI or don't get enough out of it, nothing else can make up for that. This is a big risk.
+K|rates_high|High rates make data centers more expensive to build. They also hurt stocks whose big profits are far away.
+K|rates_low|Nothing to worry about here.
+K|rare|It doesn't make chips itself, but it needs a lot of them, and only a few companies make them.
+K|comp|This is a big risk. Google and OpenAI are its main rivals, and customers can switch. Google is also an investor and a supplier.
+K|policy|Rules for AI are still being written, for example in Europe. New rules or limits on who may use its models could cost it sales.
+K|recession|Many customers pay by how much they use. In bad times they can use less from one day to the next.
+K|funding|It has a lot of cash, but it also promised to spend about $901B over the years.
+K|concentration|Its five biggest customers bring in about 25% of its sales. About 44% of sales come through the big cloud companies.
+K|valuation|This is its biggest risk. About 58 times yearly sales is a very high price, and it still loses money.
+@KRMN
+B|Parts For The Missiles In Demand|Karman makes parts for missiles, rockets and submarines and sells them to the big weapon makers. Sales rose 66% to $201.6M last quarter, partly because it bought other companies.
+B|Orders More Than Doubled|It has $1.7B of signed orders, over twice as many as at the end of 2025. New deals since the summer include $218M with Lockheed Martin and $300M with L3Harris.
+B|It Makes Money|It earned $21M last quarter, almost three times as much as a year ago. It also raised its sales forecast for 2026 to between $755M and $760M.
+R|A Lot Of Debt|After buying companies it owes $791M more than it has in cash. That is $325M more than at the end of 2025.
+R|Weak Controls Over Its Books|It found serious gaps in how it checks its own numbers. It expects to finish fixing and testing them only by the middle of 2027.
+R|Three Customers Matter Most|In 2025 three customers brought in about half of its sales. If one of them orders less, it hurts right away. Sales for rockets already fell 7% last quarter, because one customer launched later.
+S|Orders of about $950M in 2026, December 21st, 2026|https://www.gurufocus.com/news/9266074/krmn-shares-jump-8-on-950m-in-2026-defense-contracts
+K|china|It works for the US and its allies. China's new missiles are one reason why they order more.
+K|tariffs|It pays import taxes on some materials. So far that is a small cost.
+K|ai|It tests AI to write offers faster. AI is no threat to its business.
+K|rates_high|This matters. If rates rise by one point, it pays about $7M more interest a year.
+K|rates_low|Lower rates would make its debt cheaper.
+K|rare|It needs special materials for missiles and rockets. It said in November 2026 that it sees no big shortage.
+K|comp|For many parts it is the only supplier. But big customers like to have a second one, and it plays that game too.
+K|policy|Its sales depend on US defense money. Late budgets in Washington can delay orders.
+K|recession|Governments buy missiles in bad times too. Rocket companies may slow down.
+K|funding|It made $13M of spare cash last quarter, but it used more than it made in the first nine months. It has a $150M credit line that it hasn't touched.
+K|concentration|This is a real risk. Three customers brought in about half of its sales in 2025.
+K|valuation|The stock costs about 97 times its yearly profit. That only works if profit grows very fast.
+@PL
+B|It Photographs The Earth Every Day|Planet runs a big fleet of satellites and sells the pictures to armies, governments and companies. Sales rose 32% to $107.1M last quarter.
+B|Its Biggest Deal Ever|In November 2026 a customer in Europe signed a contract for €450M. Planet expects over $1B of signed orders at the end of January 2027.
+B|Money For More Satellites|It had about $785M in cash and short-term investments at the end of October 2026. It sent 20 satellites into space in the quarter and opened a factory in Berlin.
+R|The Forecast Disappointed|It expects sales of $113M to $118M this quarter. Experts had hoped for $123.5M, and the stock fell about 17% on December 11th, 2026.
+R|It Still Loses Money|It lost about $0.3B over 12 months. Its own favorite profit number looks better, because it leaves out many costs.
+R|More And More Shares|It has over 11% more shares than a year ago, and it set up a plan to sell up to $1.5B of new ones. Each share then owns a smaller piece.
+K|china|China has its own satellites for photos. Planet's customers are mostly the US, Europe and their allies.
+K|tariffs|Import taxes on parts matter little. Most of its costs are people, satellites and launches.
+K|ai|AI helps people search its pictures with simple questions. But others can use AI on their own pictures too.
+K|rates_high|It pays very little interest itself. But high rates hurt companies that still lose money, because investors get impatient.
+K|rates_low|Nothing to worry about here.
+K|rare|It builds its own satellites, but only a few suppliers can make the parts.
+K|comp|Airbus, Vantor, BlackSky and others sell pictures from space too. Planet takes one of the whole Earth almost every day.
+K|policy|This is a real risk. Governments bring in much of its money, and budgets can change after every election.
+K|recession|Armies keep buying. Farms, banks and energy companies may spend less.
+K|funding|Satellites cost a lot of money before they earn any. It has about $785M and may sell more shares.
+K|concentration|Three customers brought in 34% of its sales in the first nine months of its fiscal year.
+K|valuation|The stock costs about 11 times its yearly sales, and there is no profit yet.
+@OKLO
+B|Small Nuclear Plants For A Hungry World|Oklo wants to build small nuclear plants and sell the electricity, for example to data centers. Meta agreed to pay early for power from a site in Ohio that could become as big as a large power plant.
+B|It Has Built Something|In 2026 it started its first small test reactor, less than a year after digging began. In Idaho steel is going up for its first real power plant.
+B|$3.1B In The Bank|It had $3.1B in cash and investments at the end of September 2026 and hardly any debt. It plans to use $120M to $150M for its daily business in 2026, and $400M to $500M for building.
+R|No Electricity To Sell Yet|Its first power plant is expected only in 2028 or 2029. Until then it sells almost nothing. Building new kinds of nuclear plants often takes longer than planned.
+R|The Government Must Say Yes|Every step needs approval, and the first plant still needs several. A site in Virginia was also turned down for a connection to the power grid.
+R|New Shares Paid For It|It has 32% more shares than a year ago. On December 24th, 2026 the stock was 82% below its high of the last 12 months.
+S|Earnings call, November 6th, 2026|https://finance.yahoo.com/quote/OKLO/earnings/OKLO-Q3-2026-earnings_call-727696.html
+S|Deals for a space material, December 7th, 2026|https://247wallst.com/investing/2026/12/07/oklo-ceo-jacob-dewitte-just-signed-deals-to-fuel-space-nuclear-batteries-for-moon-missions-the-stock-is-sliding-6-anyway-and-has-lost-74-this-year/
+K|china|It builds in the US for US customers.
+K|tariffs|Steel and parts can cost more because of import taxes. That is small next to its other risks.
+K|ai|Data centers for AI are its big hope. If fewer are built, fewer people need its plants.
+K|rates_high|Power plants cost a lot long before they earn anything. High rates make that wait more expensive.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs special nuclear fuel. It has enough for its first plant and wants to recycle used fuel later.
+K|comp|Several companies want to build small nuclear plants. Gas plants are also ready much sooner.
+K|policy|This is one of its biggest risks. Without a yes from the government no plant may start. Right now Washington likes nuclear power.
+K|recession|It hardly sells anything today, so a weak economy hurts it mainly through nervous investors.
+K|funding|This is a big risk. It has $3.1B, but a whole fleet of plants would cost much more. So far it got its money by selling shares.
+K|concentration|Everything depends on a few projects, and one of them is with Meta.
+K|valuation|This is a big risk. The stock counts on plants that don't exist yet. Its $3.1B in cash is worth more than three quarters of the whole price.
+@RGTI
+B|A Real Machine With 108 Qubits|Rigetti builds quantum computers, a new kind of machine for problems that normal computers can't solve. India accepted one with 108 qubits, its tiny building blocks, on December 29th, 2026.
+B|Washington Is A Partner|The US government agreed to pay up to $100M for its research. In return it got about 7.7 million shares.
+B|Cash And No Debt|It had $497.1M in cash and investments at the end of September 2026 and owes nothing. Its daily business used $49.1M in nine months.
+R|Almost No Sales|It sold only $1.4M last quarter, less than a year ago. The goal of about $20M for 2026 hangs mostly on the one machine for India.
+R|Giants Want The Same Thing|Google, IBM, Microsoft and Amazon work on quantum computers too, with far more money. Nobody knows which way of building them will win.
+R|The Price Jumps Around|The stock rose about 17% on December 18th, 2026 and fell almost 11% four days later. It costs about 280 times its yearly sales.
+S|India accepts its machine, December 29th, 2026|https://finance.yahoo.com/markets/stocks/articles/rigetti-climbs-7-india-c-155510878.html
+S|Order from Britain, December 5th, 2026|https://www.globenewswire.com/news-release/2026/12/05/3415935/0/en/rigetti-wins-uk-government-contract-to-deliver-full-stack-quantum-computing-testbed-to-accelerate-roadmap-and-advance-uk-quantum-ecosystem.html
+K|china|Its deal with the US government doesn't let it grow in China without permission. China also builds its own quantum computers.
+K|tariffs|It buys some parts abroad, but it makes its chips itself.
+K|ai|AI chips keep getting better. If they solve hard problems well enough, fewer people need a quantum computer.
+K|rates_high|It has no debt. But high rates hurt stocks whose profits are many years away.
+K|rates_low|Nothing to worry about here.
+K|rare|It makes its own chips. A few parts for cooling come from only one supplier.
+K|comp|This is a big risk. Google, IBM, Microsoft and Amazon have far more money for the same race.
+K|policy|Governments are its best customers and pay for research. If they cut that money, it hurts at once.
+K|recession|Labs may put off buying such an expensive machine.
+K|funding|It has $497.1M and no debt. It used about $92M for daily work and machines in nine months, so that lasts for years.
+K|concentration|This is a real risk. One machine for India decides most of its sales in 2026.
+K|valuation|This is its biggest risk. About 280 times yearly sales is a price for a dream, not for today's business.
+@BETA
+B|Electric Planes That Already Fly|BETA builds electric planes for cargo, medical trips and the military. They have flown more than 250,000 nautical miles in 14 countries.
+B|Sales Are Starting|Sales nearly doubled to $17.7M last quarter, its best ever. It raised its forecast for 2026 to between $52M and $57M, partly because it sells motors and batteries to other companies.
+B|Long Line Of Orders|Customers ordered or reserved 1,040 aircraft, worth just over $4.0B. Many are only options, so they can still say no. GE Aerospace is a partner and sits on its board.
+R|No Permission To Sell Yet|The US flight authority hasn't approved its aircraft for normal use. In November 2026 a firm that bets against the stock said it is behind on its dates.
+R|It Burns A Lot Of Cash|It used about $375M in the first nine months of 2026 and had $1.3B left. It is working on a government loan of $830M, but that isn't signed.
+R|A Crowded Sky|Joby, Archer and others also want to sell electric aircraft. In China some are already on the market.
+K|china|It hardly sells there. But Chinese companies already sell electric aircraft and may come to other countries.
+K|tariffs|It makes a lot itself. Import taxes on metals and parts are a small cost.
+K|ai|It uses AI to design planes faster. AI doesn't decide if people buy them.
+K|rates_high|It needs a lot of money before it earns any, and its customers often borrow to buy planes. High rates hurt both.
+K|rates_low|Nothing to worry about here.
+K|rare|It builds its own motors and batteries, but some parts come from only one supplier.
+K|comp|This is a real risk. Joby, Archer and big plane makers want the same customers, and nobody has won yet.
+K|policy|This is one of its biggest risks. Without a yes from the US flight authority it can't sell its planes for normal use.
+K|recession|Companies put off buying planes in bad times. Hospitals and armies are steadier.
+K|funding|This is its biggest risk. It had $1.3B and used about $375M in nine months. It needs the $830M loan or new money later.
+K|concentration|Three customers brought in almost three quarters of its sales last quarter.
+K|valuation|The stock costs about 66 times its yearly sales. It counts on planes that aren't approved yet.
+@JOBY
+B|An Air Taxi In The Last Step|Joby builds an electric aircraft that takes off like a helicopter and is much quieter. It is in the last of five steps to get permission in the US.
+B|It Already Flies Paying People|It owns Blade, which flies people by helicopter, for example to New York's airports. More than 44,000 flew last quarter, a record. Sales were $55M, and it raised its forecast for 2026 to at least $135M.
+B|Strong Friends And Cash|It had $2.2B in cash and investments at the end of September 2026. Toyota helps it build the aircraft and plans to invest $250M more.
+R|The Start Keeps Moving|Dubai now expects paid air taxi flights in 2027 and not in 2026. Test flights by the US flight authority should begin in the first half of 2027.
+R|It Loses A Lot Of Money|It lost $212M last quarter and uses about $200M of cash every three months. In October 2026 a jury also told it to pay $116.9M to another company. Joby is fighting that.
+R|More Shares All The Time|It sold 20.2 million new shares last quarter alone, and there are 11.5% more than a year ago. On December 24th, 2026 the stock was 79% below its high of the last 12 months.
+K|china|It hardly depends on China. It has a small office there.
+K|tariffs|It makes most parts itself in the US. Import taxes on materials are a small cost.
+K|ai|Its software can fly a plane without a pilot. That is a chance more than a danger.
+K|rates_high|This is a big risk. It earns no profit and needs money for years. When rates rise, investors want to wait less.
+K|rates_low|Nothing to worry about here.
+K|rare|Electric aircraft need special materials and batteries. Some parts come from only one supplier.
+K|comp|Archer, BETA and others want to be first. Archer also took it to a US trade court over its aircraft.
+K|policy|This is one of its biggest risks. Without a yes from the US flight authority there is no air taxi in America.
+K|recession|A trip by air taxi is a luxury. In bad times fewer people would book one.
+K|funding|This is one of its biggest risks. It has $2.2B, but it uses about $200M every three months.
+K|concentration|Almost all its sales come from Blade today. The big plan depends on one aircraft.
+K|valuation|The stock costs about 23 times its yearly sales. It counts on a service that hasn't started.

@@ -1,0 +1,34 @@
+@FITB
+R|g|Much Bigger After Buying Comerica|Fifth Third is a big regional bank. It took in $3.28B in July to September, up from $2.30B a year ago. The main reason is that it bought another bank, Comerica.
+R|g|Profit Is Strong|It earned $0.90 per share, or $1.13 without the one-time costs of the purchase. Costs without those one-time items fell 2% from the quarter before.
+R|g|More Money From Lending|It earned $2.28B from the gap between the interest it collects and the interest it pays. That is $56M more than the quarter before. Loans grew 1%, to $179B on average.
+R|m|Savers Cost More|It paid savers 1.64% on average, a little more than the quarter before. New customers came because of special offers, and those cost money.
+R|g|Few Bad Loans|It wrote off $139M of loans that won't be paid back. That is only 0.31% of its loans a year.
+R|m|Weaker Wall Street Business|Income from helping companies sell shares and bonds fell 5% to $147M. Interest rates jumped, and some customers waited.
+C|The Big Move Is Done|Over Labor Day weekend it moved about 600,000 accounts and 293 branches from Comerica to its own systems. It closed 82 others. The boss called it the largest and most complicated move in its 168 years.
+C|Texas Is The Next Big Thing|Savings of normal customers in Dallas and Houston grew more than 20% in a year. It wants to open 150 new branches in Texas over the next three years. The first one opens in the third quarter of 2027.
+C|A Bank For Young Companies|It started Innovation Banking, for startups and the people who invest in them. It hopes this brings in $10B of deposits by 2030.
+C|Higher Rates Help It|Many of its loans pay more when interest rates go up. The finance chief said nobody expected rates to rise this much when the deal was made, and that it earns more because of it.
+C|What Analysts Worried About|Will AI tools move people's savings to banks that pay more? What will savers cost in 2027? And will it buy another bank soon?
+D|UBS|How much will it earn on its lending in 2027, if rates move as markets expect?|The finance chief said he will say more early next year. He did say that higher rates help.|This is the bank's biggest source of income.
+D|Wells Fargo|How profitable is the business in Texas and the Southwest compared with the whole bank?|The boss gave no number. He explained why it can't be as good yet and said he expects it to rise.|Texas is where it wants to grow the most.
+S|One straight answer: will it buy another bank soon? Not now. The boss joked that he is still short on sleep, and said there is plenty to do without buying anything.
+W|Bad loans of 0.30% to 0.35% (said in July)|0.31%|g|Kept
+W|Its profit goals for 2027, set when the deal was announced|Two of the three were already beaten this quarter|g|Early
+W|A small share buyback in September|Pushed back, because interest rates jumped so fast|r|Late
+N|Income from lending up 2.5% to 3.5% in the last three months of 2026
+N|$200M to $300M of its own shares bought back in the same three months, if loans don't need the money
+N|55 new branches in the Southeast in 2026. It has opened 35
+N|About $1.3B of one-time costs for the Comerica deal in total, with almost all of the rest before the end of 2026
+N|Bad loans of 0.30% to 0.35% in the last three months of 2026
+G|Interest paid to savers, on average|1.55% the quarter before|1.64%|m
+G|Income from lending|$2.22B the quarter before|$2.28B|g
+G|Share of its normal customers' savings that is in the Southwest|7.6% at the end of March|10.4% at the end of September|g
+G|Dividend per share, every three months|$0.40|$0.42|g
+E|What did not change: bad loans are still rare, and it still pays its dividend first and buys back shares last.
+OK|0.31|31 basis points
+OK|0.30|30 basis points
+OK|0.35|35 basis points
+OK|1.55|1.64% minus 9 basis points
+OK|2.22|$2.28B minus $56M
+OK|0.40|$0.42 is 5% more than $0.40
