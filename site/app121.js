@@ -14,6 +14,7 @@ st.textContent = `
  #app .tw-tile small{font-size:.8rem!important;line-height:1.35!important}#app .tw-tile>b{font-size:1.125rem!important}
  /* Grades line: "Industry #49 of 51" ran 15 px past the box */
  #app .tg-st{gap:6px;font-size:.875rem!important;letter-spacing:-.2px}#app .tg-st>span{white-space:nowrap;font-size:inherit!important}
+ #app .tg-swhy{font-size:.8rem!important;line-height:1.35!important;margin-top:4px!important}
  /* Compare: "Smart Money" was cut to "Smart Mo…" */
  #app .cmp-r{grid-template-columns:128px minmax(0,1fr)!important}
 }
