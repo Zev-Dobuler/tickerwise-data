@@ -100,13 +100,14 @@ mmf = m['mmf']['d']['WRMFNS']['m']
 K['mmf'] = [[r[0][:7], r[1]] for r in mmf[::4]] + ([[mmf[-1][0][:7], mmf[-1][1]]] if (len(mmf) - 1) % 4 else [])  # $ billions retail MMF, ~monthly
 
 # ---------- breadth ----------
+fg = ((m.get('fg') or {}).get('d') or {})  # CNN series still in the report's macro data; only the breadth sub-charts use it (fix Dec 30, 2026: fg was undefined after the Market Temperature switch)
 hist = {h['f']: h for h in sec if h['k'] == 'hist'}
 dd, dv = hist['d']['dates'], hist['d']['v']
 def ratio(a, b):
     return [round((dv[a][i] / dv[b][i]) / (dv[a][0] / dv[b][0]) * 100 - 100, 1) for i in range(len(dd))]
 K['br'] = {'d0': dd[0], 'n': len(dd), 'rsp': ratio('RSP', 'SPY'), 'iwm': ratio('IWM', 'SPY'),
-           'str': [fg['stock_price_strength']['w'][0], [r2(x, 1) for x in fg['stock_price_strength']['w'][1:]]],
-           'mcv': [fg['stock_price_breadth']['w'][0], [r2(x, 0) for x in fg['stock_price_breadth']['w'][1:]]]}
+           'str': [fg['stock_price_strength']['w'][0], [r2(x, 1) for x in fg['stock_price_strength']['w'][1:]]] if 'stock_price_strength' in fg else None,
+           'mcv': [fg['stock_price_breadth']['w'][0], [r2(x, 0) for x in fg['stock_price_breadth']['w'][1:]]] if 'stock_price_breadth' in fg else None}
 etf = [r for r in sec if r['k'] == 'etf']
 K['sec'] = [[r['t'], r['name'], r2(r['w1'], 1), r2(r['m1'], 1), r2(r['m3'], 1), r2(r['m6'], 1), r2(r['ytd'], 1), r2(r['y1'], 1)] for r in etf]
 
