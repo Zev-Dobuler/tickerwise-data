@@ -19,7 +19,7 @@ st.textContent = `
 }
 `;
 document.head.appendChild(st);
-/* The search box read "Search any stock or the" on phones */
-const ph = () => { if (window.innerWidth > 640) return; const q = document.getElementById('navq'); if (q && q.placeholder !== 'Search stock or theme') { q.placeholder = 'Search stock or theme'; q.style.fontSize = '16px'; q.style.letterSpacing = '-.2px'; } };
+/* The search box read "Search any stock or the" on phones and small laptops */
+const ph = () => { const q = document.getElementById('navq'); if (q && q.placeholder !== 'Search stock or theme') { q.placeholder = 'Search stock or theme'; if (window.innerWidth <= 640) { q.style.fontSize = '16px'; q.style.letterSpacing = '-.2px'; } } };
 ph(); setTimeout(ph, 1500); setTimeout(ph, 4000); window.addEventListener('hashchange', () => setTimeout(ph, 300));
 })();
