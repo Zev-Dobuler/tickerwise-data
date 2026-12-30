@@ -1,0 +1,177 @@
+@RCL
+B|People Keep Booking Cruises|Bookings for 2027 are well ahead of last year, and at higher prices. Ships ran at 112% in the last quarter, which means that many cabins had more than two guests.
+B|Profit Keeps Growing|It earned $4.6B in 12 months, 12% more than the year before. It raised its profit forecast for 2026 again in October.
+B|More Ways To Go On Vacation|It ordered two more of its giant Icon ships in December 2026. It also agreed to buy half of the Sandals and Beaches hotels for about $3B.
+R|A Lot Of Debt|It owes $22.4B and has only $0.9B in cash. In 2027 it must pay back $2.4B, while new ships cost billions.
+R|Prices Hardly Rise Now|What it earns for each guest and day grew only 0.9% in the last quarter. If prices stop rising, growth must come from more ships.
+R|Fuel And Bad News|Ships burn a lot of fuel, and fuel cost more than planned in 2026. A storm, a war or an illness on board can also empty cabins fast.
+S|Two new Icon ships, December 14th, 2026|https://www.morningstar.com/news/pr-newswire/20261214fl19506/royal-caribbean-group-confirms-order-with-meyer-turku-for-icon-8-and-9
+K|china|It sells few cruises in China. Most guests come from other places.
+K|tariffs|Import taxes can make supplies a bit more expensive, but guests pay for a vacation, not for goods.
+K|ai|It uses AI to set prices and plan repairs. AI can't replace a week at sea.
+K|rates_high|It owes $22.4B and pays 4.71% on average. When old loans end, new ones can cost more.
+K|rates_low|Cheaper loans would help a company with this much debt.
+K|rare|It doesn't depend on rare materials.
+K|comp|Carnival and others fight for the same guests, but all of them report strong bookings now.
+K|policy|Rules for ports, taxes and clean fuel can raise costs.
+K|recession|A cruise is a luxury. When people worry about their jobs, they skip it first. This is its biggest risk.
+K|funding|It earns well, but it spends most of its cash on new ships and has $2.4B to pay back in 2027.
+K|concentration|Millions of families buy its cruises. No single customer matters.
+K|valuation|The stock costs about 18 times what it earns in a year. That is fair, but not cheap for a company with so much debt.
+@PNC
+B|A Good Year|PNC is one of the largest banks in the US. It earned $7.7B in 12 months, 22% more than the year before.
+B|It Lends More|Loans grew by $9B in the last quarter alone, and it earned more from interest. At the same time its costs fell.
+B|Money For Owners|It paid $2.9B in dividends in 12 months and bought back shares for $2.4B. In December it said that its plan for 2026 still holds.
+R|A Weak Economy Hurts Banks|When people and companies lose income, some can't pay back their loans. In the last quarter PNC gave up on $257M of loans.
+R|Old Bonds Lost Value|On paper, some of its investments and similar items are $6.5B in the red, and that hole grew in the last quarter. New rules will make big banks count part of it.
+R|Investors Are Careful|The stock closed at $203 on December 24th, 2026, about 22% below its high of the year. Wells Fargo and JPMorgan lowered their price goals in December, while two others raised theirs.
+S|PNC keeps its 2026 plan, December 10th, 2026|https://www.ad-hoc-news.de/boerse/news/corporate-news/pnc-stock-management-keeps-2026-guidance-on-track/70663262
+K|china|It works almost only in the US.
+K|tariffs|PNC pays no import taxes itself, but some companies that borrow from it do.
+K|ai|AI helps banks to work cheaper. It doesn't replace loans and accounts.
+K|rates_high|Higher interest brings more income from loans, but it pushes down the value of its old bonds.
+K|rates_low|Interest is its largest income. If rates fall, it earns less on each loan.
+K|rare|It is a bank. Raw materials don't matter.
+K|comp|Bigger banks and online banks want the same customers. PNC grows, also by buying FirstBank.
+K|policy|Final rules in December 2026 should let big banks keep slightly less money in reserve from 2028. That helps.
+K|recession|In bad times more loans go unpaid, above all from companies. This is its biggest risk.
+K|funding|It has $30.4B in cash, and customers keep bringing deposits.
+K|concentration|It has a very large number of customers, people and companies.
+K|valuation|The price is low: about 10.7 times what it earns in a year.
+@ITW
+B|Many Small Businesses, One Good Machine|It makes welding gear, kitchen equipment for restaurants, car parts, glues and test machines. No single business decides the year.
+B|It Keeps A Lot|From every $1 of sales it kept 27.8¢ after running costs in the last quarter. That is a bit more than a year ago.
+B|Owners Get Paid|It raised its dividend by 7% in August 2026 and may buy back shares for $6B. In 12 months it paid $1.9B in dividends.
+R|It Grows Slowly|Sales without purchases grew 3.8% in the last quarter. For the whole year it expects only 3% to 4%.
+R|It Follows The Economy|Carmakers, builders and factories buy its products. Its sales of car parts in Europe fell 6.9% in the last quarter.
+R|The Price Leaves Little Room|JPMorgan stopped recommending the stock in October 2026. Others call it fairly priced, and slow growth can't fix a high price.
+K|china|China is a smaller part of sales, and it shrank by 2.3% in the last quarter.
+K|tariffs|Import taxes make metal and parts more expensive. So far it could raise its prices by enough.
+K|ai|AI hardly changes how restaurants cook or how metal is welded.
+K|rates_high|It owes $9.4B, but it makes $2.9B of spare cash a year. That is fine.
+K|rates_low|Lower rates would help builders and carmakers, its customers.
+K|rare|It needs steel, plastic and chemicals. They can get expensive, but they are easy to find.
+K|comp|It picks small markets where few others are strong.
+K|policy|It must follow many rules in many countries. None of them is a big threat.
+K|recession|When factories and carmakers cut back, its sales fall. Its mix of businesses softens the fall.
+K|funding|It pays its dividend and more from its own cash.
+K|concentration|It sells to very many companies in many fields.
+K|valuation|About 25 times its yearly profit is not cheap for a company that grows by 3% to 4% a year.
+@SNPS
+B|No Chip Without Its Software|Engineers use Synopsys programs to design and test chips. Every new AI chip needs such tools.
+B|A Record Pile Of Orders|Customers have signed for about $14B, over $3B more than three months before. That is more than a year of sales.
+B|It Got Much Bigger|It bought Ansys, which tests products like planes and cars on the computer. Sales grew 39% to $9.8B, and it expects about $11.2B next year.
+R|The Purchase Was Expensive|It owes $10.0B after buying Ansys. Profit fell 41% in the last year, although sales grew.
+R|China Sales Can Be Stopped|Politicians fight about chip design tools. The US has already limited their sales to China before.
+R|Will AI Design Chips Alone?|On December 22nd, 2026 the stock fell 10.7% in one day, together with its rival Cadence. Investors fear new limits and new AI tools.
+S|Why chip design stocks fell, December 22nd, 2026|https://finance.yahoo.com/markets/stocks/articles/cadence-stock-just-had-worst-152353819.html
+K|china|China buys many chip design tools, and Washington can stop sales. This is one of its biggest risks.
+K|tariffs|It sells mostly software. Import taxes touch it only a little.
+K|ai|AI brings many new chips to design. It could also make new tools that compete with Synopsys.
+K|rates_high|It still owes $10.0B, so higher interest would cost it more.
+K|rates_low|Lower rates would make its debt cheaper.
+K|rare|It sells software and designs, not metal.
+K|comp|Cadence is its main rival. Changing tools is slow and risky for customers.
+K|policy|New export limits or a no to a purchase can hurt overnight. Shareholders also went to court against it.
+K|recession|Chip companies keep designing in bad years, and many contracts run for years.
+K|funding|It has $3.6B in cash and made $3.0B of spare cash in 12 months.
+K|concentration|A few giant chipmakers buy a lot. No customer owed it more than 10% of its open bills at the end of October 2026.
+K|valuation|The stock is lower after the fall in December, but investors still expect a lot of growth.
+@HLT
+B|It Doesn't Need To Own Hotels|Most Hilton hotels belong to others, who pay for the name and the booking system. So Hilton can grow without building much itself.
+B|Many New Rooms Are Coming|It had 6% more rooms than a year ago, and 543,100 more are planned. The last quarter brought a record number of openings, not counting chains it bought.
+B|Lots Of Cash For Owners|It wants to give owners about $3.5B in 2026, mostly by buying back shares. Its profit was $536M in the last quarter.
+R|A High Price|The stock costs about 48 times what Hilton earns in a year. If growth disappoints, such a price can fall fast.
+R|Travel Is Slowing Down|Income per room grew 5.8% in the summer, helped by the World Cup. For the last months of 2026 it expects only 3.0% to 3.5%.
+R|More Debt Than Cash|It owes $13.4B and has $0.8B in cash. It spends more on buybacks than it has left over in a year.
+K|china|Income per room in Asia fell a little in the last quarter, and China was the weak spot. It is a small part of Hilton.
+K|tariffs|Hotels sell nights, not goods. Import taxes matter only for furniture and buildings.
+K|ai|AI may change how people book. The hotel itself stays.
+K|rates_high|It owes $13.4B, and hotel builders need loans too. High interest slows both.
+K|rates_low|Cheaper loans would help owners to build new hotels.
+K|rare|It needs no rare materials.
+K|comp|Marriott, Hyatt and rented homes want the same guests. Hilton's loyal members help it.
+K|policy|Rules for travel, visas and data can cost money, but no single one is a big threat.
+K|recession|In bad times people and companies travel less, and Hilton earns less for each room.
+K|funding|It makes $1.9B of spare cash a year. Buybacks can wait if money gets tight.
+K|concentration|It has millions of guests and many hotel owners all over the world.
+K|valuation|About 48 times its yearly profit is a high price. This is one of its biggest risks.
+@TRV
+B|It Earns On Insurance Itself|Travelers insures homes, cars and companies. In the last quarter it paid out 86.8¢ of every $1 for damage and costs and kept the rest.
+B|Its Savings Work Too|It invests the money that customers pay in advance. That brought a record $1.1B in the last quarter.
+B|It Buys Back Many Shares|It spent $6.2B on its own shares in 12 months. Profit in that time was $8.3B, 42% more than the year before.
+R|It Has Stopped Growing|Customers signed for $11.5B of insurance in the last quarter, the same as a year ago. Sales even fell by 0.5%.
+R|One Storm Can Ruin A Quarter|Hurricanes, fires and hail cost insurers billions. A calm season helps profit, and a wild one eats it.
+R|Old Cases Never Really End|It had to put aside $295M more for people who got ill from asbestos, a building material used long ago.
+K|china|It works mostly in the US. China doesn't matter here.
+K|tariffs|Import taxes make car parts and building materials more expensive, so repairs cost a bit more.
+K|ai|It uses AI to handle claims faster. That helps more than it hurts.
+K|rates_high|High interest is good for it, because its savings earn more.
+K|rates_low|If interest falls, its savings bring less. They brought $1.1B before tax in the last quarter.
+K|rare|It sells insurance. Raw materials don't matter.
+K|comp|Other insurers want to grow and lower their prices. That is why its sales stand still.
+K|policy|States decide how much it may charge for home and car insurance, and juries give larger payouts.
+K|recession|People and companies need insurance in bad times too. Firms with fewer workers buy a little less.
+K|funding|It made $10.7B of spare cash in 12 months.
+K|concentration|No customer brings 10% of its sales.
+K|valuation|The price is low, about 10 times what it earns in a year.
+@EOG
+B|It Pumps More Than Ever|EOG gets oil and gas out of the ground, mostly in the US. Its production hit a record in the last quarter, 1.4 million barrels a day with gas counted in.
+B|High Prices Bring High Profits|It earned $8.2B in 12 months, 48% more than the year before. Sales in the last quarter rose 46%.
+B|Low Debt, More For Owners|It owes $7.9B and has $5.7B in cash. It raised its dividend by 8% and bought back shares for $1B in the last quarter.
+R|It Can't Set The Price|Oil and gas prices decide its profit. On December 11th, 2026 oil dropped more than 6%, and the stock lost 5.4% in one day.
+R|A War Keeps Oil Expensive|The conflict with Iran has pushed prices up since March 2026. If peace comes, a part of today's profit will go.
+R|A New Finance Chief|Ann Janssen, who has been there for many years, retires at the end of 2026. Jeffrey Hibbard takes over on January 1st, 2027.
+S|EOG falls with the oil price, December 11th, 2026|https://aktiencheck.de/artikel/eog-resources-aktie-sp-500-verlierer-des-tages-2026-12-11
+K|china|China buys a lot of the world's oil. If it needs less, prices fall for everybody.
+K|tariffs|Import taxes make steel pipes a bit more expensive.
+K|ai|Data centers need power, and that helps the price of gas a little.
+K|rates_high|It has little debt, so interest hardly matters.
+K|rates_low|Nothing to worry about here.
+K|rare|It gets its raw material out of the ground itself.
+K|comp|Everybody sells the same oil. Low costs are what counts.
+K|policy|New rules for drilling, water or climate can raise costs.
+K|recession|People drive and fly less in bad times, and oil gets cheaper. This is its biggest risk.
+K|funding|It had $2.2B of spare cash in the last quarter alone.
+K|concentration|Many buyers want its oil and gas.
+K|valuation|About 10 times its yearly profit is a modest price, because investors know that oil goes up and down.
+@RSG
+B|Trash Never Stops|Republic Services picks up garbage and owns the places where it ends. People need that in good times and bad.
+B|It Can Raise Prices|Higher prices added 5.3% to sales in the last quarter. All sales grew 8.2% to $4.56B.
+B|It Buys Small Rivals|It spent about $1.1B on other companies in 2026 so far. From January 2027 it may also buy back shares for $5B.
+R|Less Trash To Pick Up|The amount of waste shrank a little and cost 0.6% of sales. Growth comes from prices, and customers don't like that forever.
+R|A High Price For A Calm Business|The stock costs about 34 times what it earns in a year. That is a lot for profit that grew 6% in 12 months.
+R|It Owes $14.1B|Trucks and landfills are expensive, and it buys companies too. It has only $0.1B in cash.
+K|china|It works in North America. China matters only a little, for the price of old paper and plastic.
+K|tariffs|New trucks and parts can get more expensive. That is small.
+K|ai|AI helps to plan routes. Somebody still has to pick up the trash.
+K|rates_high|It owes $14.1B at about 4.1% interest. New loans at higher rates would cost more.
+K|rates_low|Cheaper loans would help it a little.
+K|rare|It needs no rare materials.
+K|comp|Few companies own landfills, and new ones are very hard to open.
+K|policy|Rules for landfills and dangerous waste can bring extra costs.
+K|recession|Homes make trash in every economy. Building sites and factories make less in bad times.
+K|funding|It makes $2.6B of spare cash a year, more than enough for its dividend.
+K|concentration|It has a huge number of homes, shops and towns as customers.
+K|valuation|About 34 times its yearly profit is a high price for a garbage company.
+@CDNS
+B|Chip Designers Can't Work Without It|Cadence makes software to design chips. Sales grew 22% in the last quarter, and every part of the business grew by more than 10%.
+B|Orders For More Than A Year|Customers have signed for $8.2B, a record. About $4.2B of that should turn into sales in the next 12 months.
+B|It Raised Its Forecast|It now expects sales to grow 21% in 2026. It may also buy back shares for another $2.5B.
+R|China May Close|China brought about 15.6% of sales in the last quarter. In December 2026 Congress passed a bill about chip exports, and some of these sales are now in danger.
+R|A Terrible Day|On December 22nd, 2026 the stock fell 13.9%, its worst day since 2008. It shows how nervous investors are.
+R|AI Learns To Design Chips|OpenAI showed that its new model can design a small working chip part. If that gets much better, customers may need fewer tools.
+S|Worst day since 2008, December 22nd, 2026|https://finance.yahoo.com/markets/stocks/articles/cadence-stock-just-had-worst-152353819.html
+S|Too much fear? December 23rd, 2026|https://en.cryptonomist.ch/2026/12/23/cadence-design-systems-stock-trades-27568/
+K|china|China brings about 15.6% of sales, and new US rules can cut that. This is its biggest risk.
+K|tariffs|Software crosses borders without import taxes, but its big test computers need parts from abroad.
+K|ai|AI chips bring it many orders. AI that designs chips by itself could take some away.
+K|rates_high|It owes $2.5B and has $1.5B in cash. That is easy to carry.
+K|rates_low|Nothing to worry about here.
+K|rare|Its test computers need some special parts, but most of its business is software.
+K|comp|Synopsys is just as strong, and OpenAI now shows its own chip design model.
+K|policy|New export rules can stop sales overnight. In 2025 it already paid $140.6M to the US government to settle an export case.
+K|recession|Chip companies keep designing in bad years, but they may start fewer projects.
+K|funding|It makes $1.8B of spare cash a year.
+K|concentration|No customer brings 10% of its sales.
+K|valuation|About 55 times its yearly profit is a high price. After bad news such stocks fall hard, as in December 2026.

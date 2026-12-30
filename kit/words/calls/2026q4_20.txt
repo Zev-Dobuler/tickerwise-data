@@ -1,0 +1,229 @@
+@MPC
+R|g|Sales Rose 61%|Marathon Petroleum turns oil into gasoline, diesel and jet fuel. It took in $56.0B in three months, against $34.8B a year ago.
+R|g|Profit Was More Than Five Times As High|It earned $7.4B, against $1.4B a year ago. War in the Middle East and attacks on Russian plants made fuel scarce, so each barrel earned more.
+R|g|Every Plant Ran Flat Out|Its refineries ran at 100%, a record for a summer quarter. They worked through nearly 3.2 million barrels a day.
+R|g|Owners Got $3.3B|$3.0B went to buying back shares, the rest to dividends. The dividend goes up 10%.
+R|m|Some Products Lagged Behind|It got about 93% of the profit that market prices would allow. By-products didn't rise as fast as gasoline and diesel.
+C|Two Refineries Are Sold|The plants in St. Paul Park and Mandan, with their pipelines, go to CVR Energy for $4.2B. Marathon itself gets $3.4B of that.
+C|The Money Goes South|The boss wants to put it into the Gulf Coast, which she calls the best refining region in the world.
+C|Good Times Until At Least Mid-2027|She expects high profits per barrel until then. About 10 million barrels a day of refining is out of work worldwide, 3 million more than normal.
+C|Cheap Canadian Oil|Heavy oil from Canada sells $32 a barrel below US oil. Marathon expects to process a record amount of it by the end of the year.
+C|What Analysts Worried About|What will it do with so much cash? And will these fat profits shrink when the war with Iran ends?
+D|UBS|What will you do if your cash grows to more than $20B by the end of the year?|That the order of priorities has not changed, and that money from the sale goes mostly to the Gulf Coast. She named no amount for buybacks.|It is a lot of money. Owners want to know how much of it comes to them.
+S|One straight answer: asked if tax is due on the sale of the refineries, the finance chief said yes. The pipeline part is taxed differently.
+N|Refineries run at 95% this quarter
+N|Repairs cost about $230M this quarter
+N|The sale of the two refineries should close by the end of the year
+N|New diesel equipment in Galveston Bay, 90,000 barrels a day, ready by the end of 2027
+N|Fewer big repairs in 2027 than in 2026
+G|Sales, against a year ago|$34.8B|$56.0B|g
+G|Profit, against a year ago|$1.4B|$7.4B|g
+G|How hard the refineries run, last quarter's result and this quarter's plan|100%|95%|m
+E|What did not change: the boss says that the order of priorities for its money is the same, and that buybacks go on.
+@MRSH
+R|g|Sales Grew 8%|Marsh helps companies buy insurance and gives advice. It took in $6.9B. Without purchases and currency changes, growth was 5%.
+R|g|Advice Sells Best|The part that advises bosses on strategy grew 14%. Much of the new work is about AI.
+R|m|Insurance Gets Cheaper|Prices for company insurance fell 5%, and property insurance 10%. That is nice for customers, but it slows down Marsh's own growth.
+R|r|A Weak Spot|The part that finds insurance for insurance companies shrank by 6%.
+R|m|An Old Lawsuit Cost $144M|Marsh settled its part in the case about Greensill, a finance company. It doesn't expect more costs from it.
+R|g|Shares Bought Back For $500M|That makes $2B so far this year.
+C|It Will Save More|A savings plan called Thrive should now bring $600M, not $400M. It costs about $750M to get there, and most steps should be done by the end of 2028.
+C|One Name For Everything|Guy Carpenter and Mercer are now simply called Marsh. The change came several months early.
+C|Insurance For Data Centers|A new program offers up to $10B of property cover for running data centers.
+C|AI Speeds Up The Work|In London, 93% of one kind of insurance deal is now digital. What took two to four weeks now takes a couple of hours.
+C|What Analysts Worried About|How long will insurance prices fall? And will AI take work away from advisers?
+D|Wells Fargo|How much did data centers and company mergers add to growth?|That they won't give exact numbers for these areas, only that both keep growing.|Such work can come and go. Without a number nobody can tell how much of the growth will last.
+D|Raymond James|How much will AI and the savings plan lift profit?|That he feels good about it, but won't talk about 2027 until January.|The bigger savings plan only helps owners if part of it reaches profit.
+S|One straight answer: asked if it needs a giant purchase because a rival made one, the boss said no. He is far more likely to keep buying many small companies.
+W|$400M of savings from the Thrive plan|The target is now $600M|g|Raised
+N|Sales growth in 2026, without purchases, about as high as last year
+N|About $5.5B in 2026 for dividends, purchases of companies and buybacks
+N|$600M of savings, spread over three years
+N|Strategy advice will be about flat this quarter, because some fees came early
+G|Savings target|$400M|$600M|g
+G|Fall of company insurance prices, last quarter and this one|6%|5%|m
+G|Sales, against a year ago|$6.35B|$6.86B|g
+E|What did not change: Marsh still expects to keep a bit more of every $1 this year than last year.
+@PSX
+R|g|Sales Rose 46%|Phillips 66 turns oil into fuel, moves gas through pipelines and has a share in a plastics maker. It took in $50.5B, against $34.5B a year ago.
+R|g|A Huge Jump In Profit|It earned $5.6B. A year ago it was only $133M.
+R|g|Refineries Almost Full|They ran at 98%. A record 41% of what they made for a summer quarter was diesel and similar fuels, which earn a lot now.
+R|g|Less Debt|It paid back $2B in three months. Debt is now $18.5B.
+R|g|$2.8B For Owners|That is buybacks and dividends together. The dividend went up for the second time this year.
+R|m|Plastics Plants In The Middle East Run Slower|They work, but not at full speed, because shipping through the Gulf is difficult.
+C|A Promise It Is Still Chasing|It promises owners at least half of the cash from its business. After nine months it is at 40%, so buybacks should speed up now.
+C|A Big New Pipeline|It wants to build a long pipeline called Western Gateway. Its share of the cost is $2.5B, and 2028 will be the most expensive year.
+C|It Locked In Cheap Ships|Shipping oil is very expensive. The company has 40 ships on long contracts at lower prices, and another 40 are coming over the next 2.5 years.
+C|A New Head Of Refining|Rich Harbison retires at the end of the year. Chris Chandler, who worked there for more than twenty years, takes over in 2027.
+C|What Analysts Worried About|Can the dividend keep growing when fuel profits fall? And why not give all the extra cash to owners?
+D|Wolfe|Could the pipeline business be half of your profit in ten years?|That pipelines grow faster than the rest, and that refining also gets better. He gave no yes and no no.|Pipelines earn steady money. Refining goes up and down with fuel prices.
+S|One straight answer: asked how fast the dividend can grow, the finance chief said that a high single number in percent each year is reasonable.
+W|Bring debt down to its 2027 goal|Reached already, debt is 26% of the money in the business|g|Early
+W|Give owners at least half of the cash|40% after nine months, 45% this quarter|m|Behind
+N|More than half of this quarter's cash goes to owners, so that the whole year reaches 50%
+N|Debt goes down to $17B
+N|Profit from pipelines grows about 5% a year
+N|Two new plastics plants run fully in 2027
+N|Refineries run at about 95% this quarter
+G|Sales, against a year ago|$34.5B|$50.5B|g
+G|Profit, against a year ago|$133M|$5.6B|g
+G|Part of the cash that owners got, first six months and first nine months|33%|40%|g
+E|What did not change: the steady money from pipelines is still what carries the dividend.
+OK|95|the call says mid-90s
+OK|50.5|sales of $50.54B
+@COF
+R|g|Sales Grew 6%|Capital One lends money through credit cards and car loans. It took in $16.3B, against $15.4B a year ago.
+R|g|Profit Was $3.5B|That is 11% more than a year ago.
+R|g|Fewer People Fail To Pay|It gave up on 3.98% of its US card loans. Three months earlier the number was 0.73 points higher.
+R|g|Cars Are Growing|It gave out 22% more car loans than a year ago.
+R|m|Discover Is Still Shrinking|Loans on Discover cards fell 3%, because Capital One is picky while it moves customers to its own computers.
+R|m|Some Of The Profit Is Not Everyday Profit|It took $225M out of the money it had put aside for bad loans.
+C|Discover Pays Off Early|Buying Discover already brings about $1.8B a year in savings and extra income, ahead of plan.
+C|More Money For Ads In 2027|Ads cost $1.6B this quarter, 14% more than a year ago. The boss will spend even more, because rivals do the same.
+C|Debit Cards Moved Over|Capital One's debit cards now run on Discover's own payment network. Payments on that network rose 25%.
+C|A Legal Deal Will Cost It|Shops, Visa and Mastercard agreed on lower card fees. The boss expects that the lost income is about as big as the Discover savings that are still to come.
+C|What Analysts Worried About|Will higher spending eat up the good profit? And when does Discover grow again?
+D|Barclays|How much will the deal between shops, Visa and Mastercard cost you?|That nobody can know the number well. He only said it is about as big as the savings that are still to come.|Fees from shops are a big part of what a card company earns.
+D|Wells Fargo|Do you plan to put a number on what AI brings you?|That they certainly don't intend to do that.|The bank spends a lot on AI. Owners can't check what it gives back.
+D|Evercore|How fast will your credit cards move to the Discover network?|That it goes step by step, with tests first. No date.|Owning the network was a main reason to buy Discover.
+S|One straight answer: asked when Discover's loans grow again, the boss said that they will shrink for several more quarters and grow after that.
+N|All Discover card customers on Capital One's computers in the first three months of 2027
+N|More money for ads in 2027
+N|Discover card loans shrink for several more quarters, then grow
+N|Later more Capital One credit cards on the Discover network
+G|Profit, against a year ago|$3.2B|$3.5B|g
+G|Part of the US card loans with late payments, last quarter and this one|3.39%|3.74%|m
+G|Ads and marketing grew, against a year ago|$1.4B|$1.6B|m
+E|What did not change: the boss still expects the profit from the Discover deal that he promised when he announced it.
+OK|3.39|3.74% minus 35 basis points
+OK|0.73|73 basis points
+OK|1.4|1.6 divided by 1.14
+@ICE
+R|g|Its Best Summer Quarter Ever|ICE owns the New York Stock Exchange and big markets for oil, gas and interest rates. After costs that it passes on, it took in $2.8B, 15% more than a year ago.
+R|g|Profit Rose 15%|It earned $940M, against $816M a year ago.
+R|g|Nervous Markets Help|When prices jump, more people trade. Income from interest rate trading rose 48% and from energy 26%.
+R|g|Steady Income Grew Too|Subscriptions and data brought in a record $1.4B, 7% more. That money comes in calm times as well.
+R|m|Mortgages Are Slow|The part that sells software for home loans grew only 4%.
+R|g|$693M For Owners|$400M went to buybacks and $293M to dividends.
+C|A Big Purchase Comes Sooner|ICE is buying MarketAxess, a market for company bonds. The Justice Department said yes, so it should close in the first three months of 2027.
+C|A Bet On Crypto Style Markets|It works with Trade XYZ to bring a new kind of nonstop trading to the US. Regulators still have to agree.
+C|Data Centers Need Power|Builders want to protect themselves against jumps in gas and power prices, and they do that on ICE's markets.
+C|Renting Out Computer Chips Has A Price Too|ICE plans markets for the price of renting AI chips, together with two partners.
+C|What Analysts Worried About|Does the mortgage part still belong here? And how will ICE earn money with the crypto partners?
+D|Bank of America|Will the mortgage business grow faster next year, as you said before?|That it can keep growing as in the last two years. If it gets faster, he will say early next year.|High interest rates hold this part back, and it already grows more slowly than the rest.
+D|Deutsche Bank|How will you earn money with the new crypto style markets? Fees for each trade, or a share?|They described how the markets will be built. How the money is split, they did not say.|ICE put money into these partners. Owners can't judge yet what comes back.
+S|One straight answer: asked about selling the mortgage part, the boss said that he can't answer directly, but that they are "not married to anything".
+W|$200M of savings five years after buying Black Knight|About $270M after three years|g|Beaten
+W|Close MarketAxess in the first half of 2027|Now expected in the first three months|g|Early
+N|MarketAxess joins in the first three months of 2027
+N|Steady income of the exchanges grows about 9% this year
+N|Steady income from bond data grows about 8% this year
+N|Income from new home loans falls this quarter
+N|About $1.05B for buildings and computers in 2026
+OK|1.05|the call says $1,050,000,000
+G|Sales before passed on costs, against a year ago|$3.0B|$3.6B|g
+G|Profit, against a year ago|$816M|$940M|g
+G|Debt compared with a year's profit before some costs, without the loans for MarketAxess, in June and now|2.8 times|2.65 times|g
+E|What did not change: more than 99% of the companies listed on the New York Stock Exchange stayed.
+@MRNA
+R|g|Sales Grew 29%|Moderna makes vaccines. It took in $1.31B, mostly from COVID shots, which are sold in fall.
+R|g|A Profit This Time|It earned $162M. A year ago it lost $200M in the same months.
+R|g|Costs Are Falling|It spent $583M on research, 27% less than a year ago, because several big studies are finished.
+R|g|Plenty Of Cash|It has $8.0B, up from $6.9B three months earlier. It borrowed $3B without paying interest, but lenders may take shares instead.
+R|m|An Expensive Settlement|It paid $950M to end a lawsuit.
+R|m|One Season Carries The Year|So far this year it sold for $1.8B, and $1.3B of that came in these three months.
+C|A Cancer Shot That Works|In a big study, a personal cancer shot made with Merck cut the risk that a bad skin cancer comes back, or of death, by 42%.
+C|A New Flu Shot|US regulators approved its first flu shot, for people from 50. It hardly brings in money yet.
+C|Other Countries Help|Sales outside the US are at $900M this year, already $200M more than in all of 2025.
+C|Trouble With The Stomach Bug Shot|A big study of its norovirus shot did not reach its goal early. Moderna won't add more patients this winter and first talks to regulators.
+C|What Analysts Worried About|Will the cancer shot work for other cancers too? And was part of the strong sales just early deliveries?
+D|Bank of America|How much of the higher sales forecast is early deliveries, and is something taken from 2027?|That growth comes from many places, in the US and abroad. He gave no number for early deliveries.|Moderna itself said that part of the good quarter was timing.
+D|William Blair|Why did you drop the extra patients for the stomach bug study?|That it is the best next step to ask regulators first. He couldn't say more yet.|Three months ago the plan was to add patients. A shot against this illness would be a new product.
+D|Morgan Stanley|What do you look at when you set the price of the cancer shot?|That it is too early to say more than that price should fit the value.|Each shot is made for one person. Without a price, nobody knows how much money it can bring in.
+S|One straight answer: asked if the kidney cancer study could be enough for approval, the head of development said that normally it isn't. Only very strong results could change that.
+W|Sales growth of up to 10% in 2026|Now 15% to 25%|g|Raised
+W|$4.7B to $5.2B of cash at the end of 2026|Now $5.5B to $5.7B, without the new loan|g|Raised
+N|Sales grow 15% to 25% in 2026
+N|$8.1B to $8.3B of cash at the end of the year, with the new loan
+N|Ask US regulators this year to approve the cancer shot for skin cancer
+N|First results in kidney cancer at the end of this year or early next year
+G|Result, against a year ago|A loss of $200M|A profit of $162M|g
+G|Cash, three months ago and now|$6.9B|$8.0B|g
+G|Research cost planned for 2026, before and now|$2.9B|$2.7B|g
+E|What did not change: about half of this year's sales should come from the US and half from other countries.
+OK|2.9|2.7 plus the cut of 0.2
+@PWR
+R|g|Sales Rose 57%|Quanta builds power lines, power plants and the wiring inside data centers. It took in $12.0B, against $7.6B a year ago.
+R|g|A Record Pile Of Orders|Signed and planned work stands at $64B, $10B more than three months ago.
+R|g|Profit More Than Doubled|It earned $4.55 for each share, against $2.24 a year ago.
+R|g|A Lot Of Cash|$1.2B of spare cash was left after all investments, a record for one quarter.
+R|m|More Debt, But Not Much|It borrowed $2B in August and paid back another loan. It has $2.3B of cash.
+C|Forecast Up Again|It now expects sales of $41.3B to $41.6B this year, about $1.9B more than before.
+C|26,000 More Workers In One Year|Quanta has about 95,000 people. The boss says that workers are not the problem now, late material is.
+C|It Makes Its Own Parts|Because power poles and transformers arrive late, it bought a factory for poles.
+C|No Bet On Data Centers Alone|The boss says that Quanta would not fall off a cliff if that business were cut in half.
+C|What Analysts Worried About|Will data center projects be delayed or stopped? And why doesn't Quanta keep more of every $1?
+D|Evercore|Are big jobs with a fixed price still less than 15% of sales?|That the risk is in a better place than ever. He did not say yes or no, and gave no number.|With a fixed price, Quanta pays when a job costs more than planned.
+S|One straight answer: asked if it can keep more of each $1, the boss said no for the power line business. It stays at 10¢ to 12¢ by design.
+W|Sales forecast for 2026 from the last quarter|About $1.9B higher now|g|Raised
+N|Sales of $41.3B to $41.6B in 2026
+N|$17.90 to $18.30 of profit for each share in 2026, without some special costs
+N|$2.5B to $3B of spare cash in 2026
+N|It sees a chance for strong double digit growth of profit per share again in 2027
+N|Orders for big new power lines in the first half of 2027
+G|Sales, against a year ago|$7.6B|$12.0B|g
+G|Orders waiting, three months ago and now|$54B|$64B|g
+G|Profit for each share, against a year ago|$2.24|$4.55|g
+E|What did not change: Quanta still aims to grow profit per share by 15% to 20% a year.
+OK|54|64 minus 10
+@DUK
+R|g|Profit Per Share Rose 10%|Duke brings power to homes in the Carolinas, Florida, Indiana and nearby. It earned $1.99 for each share, against $1.81 a year ago.
+R|g|People Used More Power|Demand grew 2%, the best growth in a quarter since 2022.
+R|g|Higher Prices And A Hot Summer|New prices, more power sold and hot weather brought more money.
+R|m|Interest Costs Eat A Part|Duke borrows a lot to build. Interest and wear on its plants cost more than a year ago.
+R|g|More Homes To Serve|The number of homes it serves grows by nearly 2% a year.
+C|$103B Of Building|That is the plan for the coming years, and it may need another $5B to $10B for big customers such as data centers.
+C|Data Centers Are Signing Up|Contracts for 7.8 gigawatts are signed. Another 7.6 are being discussed and should be signed by the middle of 2027.
+C|Big Users Pay Their Own Way|Duke wants special prices for data centers, so that families don't pay for them.
+C|Two Setbacks|North Carolina said no to one small gas plant, and Florida wants changes to the prices for big users. Duke will look at the plant again after a ruling next year, and send Florida a new plan.
+C|What Analysts Worried About|Will states approve so many new gas plants? And do the elections change how states treat data centers?
+D|Mizuho|How much of the extra money from hot weather did you spend early on repairs?|That they won't share the amount. A modest part of the 22¢ per share that weather brought this year.|It shows how much of next year's costs are already paid.
+D|Barclays|What would the extra $5B to $10B of building add to profit?|That spending is going up a lot. He did not say what it adds to profit.|More building only helps owners if it earns more than it costs.
+S|One straight answer: asked about new nuclear plants, the boss said that nothing has changed. He won't start one until customers and owners are protected.
+N|$6.70 to $6.80 of profit for each share in 2026, close to the top
+N|Profit per share grows 5% to 7% a year until 2030, and in the upper half from 2028
+N|All 15.4 gigawatts of talks signed by the middle of 2027
+N|About $2B of building each month in 2027
+N|Two new gas plants: request to North Carolina early in 2027
+G|Profit for each share, against a year ago|$1.81|$1.99|g
+G|Building cost each month, now and in 2027|$1.5B|$2B|m
+G|Power contracts signed with big users, now and the goal for the middle of 2027|7.8 gigawatts|15.4 gigawatts|m
+E|What did not change: the long goal of 5% to 7% more profit per share each year.
+OK|10|1.99 against 1.81 is 9.9%
+OK|22|$0.22 in cents
+@HWM
+R|g|Sales Rose 29%|Howmet makes metal parts for plane engines, gas turbines and trucks. It took in $2.7B. It says it never grew faster in a quarter.
+R|g|Power Plants Want Its Blades|Sales of parts for gas turbines grew 45%. Data centers need power, and gas turbines make it.
+R|g|Planes Are Busy|Sales for passenger planes rose 32%. Spare parts for all kinds of engines brought in about $570M, 30% more.
+R|g|Profit Per Share Up 54%|It earned $1.46 for each share, without some special costs.
+R|m|Defense Grew More Slowly|Sales rose 10%, and only 3% without the companies it bought.
+R|g|Half A Billion For Buybacks|It bought back shares for $500M and raised the dividend by 17%, to 14¢ for each share in a quarter.
+C|First Look At 2027|Howmet expects sales of about $11.5B, around 12% more than this year.
+C|The Turbine Goal Comes Sooner|Sales of turbine parts should double in three years, not in three to five.
+C|Everything Is Sold Out|All the new capacity it is building is sold. Big makers of turbines say that even 2031 is full.
+C|Growing Hurts A Little|It is building seven new factories and thinks about three more. The boss says he doesn't want to build too much.
+C|What Analysts Worried About|GE is buying a maker of similar parts. Will big customers make their own blades? And is there still demand in the 2030s?
+D|Jefferies|How much of your growth comes from better technology, and how much from volume and prices?|He spoke about hotter engines, new blades and more engineers. He gave no split.|Growth from better technology is harder to copy than higher prices.
+S|One straight answer: asked if he ever expected all his markets to be strong at once, the boss said no.
+W|Double sales of turbine parts within three to five years|Now expected within three years|g|Sooner
+N|Sales of about $2.75B this quarter
+N|Sales of about $10.3B in 2026, with $2B of spare cash
+N|About $11.5B of sales in 2027
+N|Sales of turbine parts about $2.5B by the end of the decade
+N|Another $5B may go to buybacks
+G|Sales, against a year ago|$2.1B|$2.7B|g
+G|Growth in turbine parts, first half of the year and now|More than 30%|45%|g
+G|Dividend for each share, before and now|12¢|14¢|g
+E|What did not change: Howmet pays for all of its new turbine factories without new debt.
+OK|14|$0.14 in cents
+OK|12|$0.12 in cents
