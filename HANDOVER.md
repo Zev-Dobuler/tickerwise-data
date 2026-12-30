@@ -662,3 +662,8 @@ Window behind the 🔔 Alert button next to Compare (**AMD only**: `ON` in app11
 - **Beta:** kit/fixup.py falls back to a 2-year weekly beta (labelled "Beta (2 Years)" in app5) when 5 years of prices are missing: 803 of 826 stocks.
 - **Fact sheets:** kit/fact_checks.py and kit/debate_errata.json check owner %, highs, price moves, yields and report dates. kit/debate_brief.py picks peers by industry and group.
 - **Two sessions write here:** use `python3 kit/calls.py claim c:T s:T` before working on calls or stories, and never `git stash -u` while writers run.
+
+## Screener columns and numbers on bars (Zev approved, December 30th, 2026)
+- **Ready-made screens (app28):** each of the 20 has its own columns in `WHY` ([columns, order]), shown first under "Why It's Here", then The Basics (price, 1 day, score). The pills add groups on top. Leaving the screen brings back the visitor's own columns and order (`BASE`, `swap()`). A new ready-made screen needs a line in `PRE`, `PEX` and `WHY`. First visit: Overview, Scores, Performance, Valuation (`STD` = the hidden ones); "Standard Columns" goes back to them. `tw_scr2_st` has `v: 2`; older saved choices are kept unless everything was on.
+- **Stay Invested, One Year Hangs On 10 Days (app106 `year`):** a number on every bar and two dotted average lines (full years of the period picked). 20 years on phones = lying bars, one row a year; too narrow for numbers (since 1950, 40 years on phones) = clean bars and touch. Zev will decide after seeing it whether other charts get numbers too.
+- Local test without the live site: Playwright + /usr/bin/google-chrome, load app28 or app37+app106 with a stub TWX.
