@@ -1,0 +1,231 @@
+@APA
+R|g|A Profit Of $698M|APA earned $698M in the three months to September, or $2 a share. Leave out a small gain on price bets and it was $676M.
+R|g|Oil Came In Above Plan|Its American wells pumped 128,000 barrels of oil a day, more than it had promised. All wells together made 294,000 barrels a day, counting gas as oil.
+R|g|Lots Of Spare Cash|After paying for new wells, $699M was left over. That brings the year so far to more than $1.9B.
+R|g|Owners Got $537M|It spent $450M buying back its own shares and $87M on dividends. Since the end of 2025 there are about 5% fewer shares.
+R|m|Debt Keeps Shrinking|It paid off about $450M of debt. What it owes, minus its cash, is now $3.2B.
+C|A Bigger Year For Spare Cash|APA now expects $2.9B of spare cash in 2026, $600M more than it said in August, mostly thanks to higher oil and gas prices. About $650M more should go to buying back shares by year end.
+C|A New, Lower Debt Goal|It is close to its goal of $3B in net debt. The next goal is $2B, which it hopes to reach by the end of the decade if prices are normal, sooner if they stay high.
+C|Savings Came Early|In early 2025 it aimed to cut $350M a year in costs by the end of 2027. It got there two years early and now aims for $500M by the end of this year.
+C|More Spending Next Year|It plans to spend about $2.5B on wells in 2027, up from $2.1B this year. Most of the extra goes to exploring for new oil and to a big project off Suriname that should start pumping in mid 2028.
+C|Gas Trading Pays Well|A side business that buys and resells gas should bring in about $1.1B before tax this year and $950M next year at today's futures prices.
+C|What Analysts Worried About|Most questions were about exploring for new oil in Alaska, Suriname and Uruguay, and how big the finds might be. Bosses said it is too early to put numbers on Alaska.
+S|One straight answer: asked how fast the new $2B debt goal will come, the finance chief said by the end of the decade at normal prices, and sooner if prices stay high.
+W|Cut $350M a year in costs by the end of 2027|Reached two years early, goal raised to $500M|g|Beat It
+W|Get net debt down to $3B in three to four years|Now $3.2B, likely reached by the end of this year|g|Ahead Of Plan
+N|About $2.9B of spare cash in 2026
+N|About $650M more spent buying back shares by the end of 2026
+N|About $2.5B spent on wells in 2027
+N|First oil from the Suriname project in mid 2028
+N|Net debt down to $2B by the end of the decade at normal prices
+G|Spare cash expected in 2026|$2.3B, said in August|$2.9B|g
+G|American oil a day, full year plan|120,000 to 122,000 barrels|124,000 barrels|g
+G|Net debt goal|$3B|$2B|g
+OK|2.3|2.9 minus 0.6: "$2.9 billion, up $600 million from August"
+
+@BURL
+R|m|Sales Up 8%|Burlington sold $2.9B in the three months to October, 8% more than a year earlier. Most of that came from new stores.
+R|r|Old Stores Barely Grew|In stores open a year or more, sales rose just 1%. The company blames warm weather, which it says cost about 3 points.
+R|m|Freight Ate Into Profit|It kept 43.7¢ of every $1 after buying its goods, half a cent less than a year before. Higher diesel prices made shipping cost more.
+R|g|Profit Beat Its Own Forecast|Profit was $1.73 a share before one-time items. Its forecast had been $1.60 to $1.70.
+R|m|Inventory Is Higher|Stores held 10% more goods than a year ago, ready for the holidays. It expects that to be back to normal by the end of the year.
+C|Warm Weather Hurt|Burlington started as a coat store, so a warm fall keeps shoppers away. Its customers have less money and only shop when they truly need something. The softer trend went on into November.
+C|A Smaller Holiday Profit|For the holiday quarter it still expects sales in older stores up 1% to 3%. But fuel and freight costs are higher, so it now sees profit of $4.85 to $4.95 a share, below $4.99 a year ago.
+C|The Full Year Still Looks Good|For the whole year it sees sales up 10% and profit of $11.70 to $11.80 a share, up 15% to 16%.
+C|Tariff Money Goes Back To Shoppers|It got $55M back from import taxes. About 40% went into lower prices this quarter, the rest goes into the holidays.
+C|A Careful Plan For 2027|Next year it plans for older store sales up 0% to 2%, at least 110 new stores, and total sales up 5% to 7%.
+C|What Analysts Worried About|Most questions were about the warm weather, a possible strong El Niño winter, and fuel costs. The boss said there were no big mistakes, just fewer shoppers.
+S|One straight answer: asked about November, the boss said plainly that warm weather and softer sales had continued.
+W|Total sales up 8% to 10% this year, said in March|Now 10%, the top of that range|g|On Track
+W|Use the $55M tariff refund to lower prices, said in August|40% spent this quarter, the rest in the holiday quarter|g|Doing It
+N|Holiday quarter sales in older stores up 1% to 3%, total sales up 7% to 9%
+N|Holiday quarter profit of $4.85 to $4.95 a share
+N|Full year profit of $11.70 to $11.80 a share
+N|At least 110 new stores in 2027, total sales up 5% to 7%
+G|Holiday quarter profit per $1 of sales against a year ago|Down 0.4 to 0.6¢|Down 0.8 to 1¢|r
+G|Full year sales growth|8% to 10%, said in March|10%|g
+G|Spending on buildings this year|$875M|$1.1B, after buying a new head office in Philadelphia|m
+
+@DINO
+R|g|Sales Jumped|HF Sinclair sold $10.9B of fuel and other products in the three months to September, up from $7.3B a year earlier.
+R|g|A Huge Profit|It earned $2B, or $11.38 a share. A year ago it earned $459M before one-time items.
+R|m|Part Of It Was A Paper Gain|Analysts put a one-time boost at about $600M. It came from a government waiver on biofuel rules. The company said none of it showed up as cash this quarter.
+R|g|Refining Made Most Of It|Its refineries earned $2.6B before interest and taxes, up from $661M. A shortage of refining around the world pushed fuel prices up.
+R|m|It Refined A Bit Less|It processed 614,000 barrels of crude a day, down from 639,000.
+R|g|Owners Got $572M|$479M went to buying back shares and $93M to dividends.
+C|A New Boss|Steve Ledbetter, now president, becomes CEO on January 1st, 2027. He wants more steady income from pipelines and gas stations, so the company relies less on refining swings.
+C|Good Times Will Not Last Forever|The new boss said refining profits this high will come back to normal. He does not know when.
+C|A Pipeline Plan Is Slower|A pipeline to send fuel to Utah and Nevada was supposed to get the final yes in the fourth quarter of 2026. That is now the first quarter of 2027.
+C|Splitting Off The Oil Business|The motor oil and lubricants business should become its own company in the second half of 2027. A refinery in Canada that makes base oil will close.
+C|What Analysts Worried About|Many asked how long the high profits can last and what the company will do with all its cash. It said it will keep paying out half of what it earns.
+D|Barclays|How much more could spending on buildings and equipment rise in 2027?|That it is too early to say, and that it will give the number once the pipeline project gets the final yes.|Spending on the pipeline could take cash that might otherwise go to owners.
+D|TD Cowen|How much will the lubricants business earn after the split, and how much debt will it carry?|That it is not guiding on earnings yet, and that the debt level is not decided.|Owners will get shares in this new company, so its earnings and debt matter.
+S|One straight answer: asked if it will keep paying out half its earnings, the acting finance chief said yes, 50% for the year.
+W|Final yes on the Westline pipeline in the fourth quarter of 2026|Pushed to the first quarter of 2027|r|Delayed
+N|Pay out 50% of what it earns this year to owners
+N|Final yes on the first part of the Westline pipeline in the first quarter of 2027
+N|Refine 560,000 to 600,000 barrels of crude a day in the fourth quarter of 2026
+N|Spin off the lubricants business in the second half of 2027
+G|Profit per share before one-time items, against a year ago|$2.44|$11.75|g
+G|Refining earnings before interest and taxes|$661M|$2.6B|g
+G|Crude refined each day|639,000 barrels|614,000 barrels|r
+OK|7.3|our SEC numbers: sales a year ago $7.25B, rounded
+
+@GNRC
+R|g|Record Sales|Generac sold $1.29B in the three months to September, 16% more than a year earlier and its best quarter ever.
+R|g|Data Centers Took Off|Sales to businesses rose 28%. More than $100M came from big backup generators for data centers.
+R|g|Home Generators Grew Again|Sales to homes rose 9%. Home generator installs started growing again in September.
+R|g|More Profit Per $1|Profit before interest, taxes and wear on equipment rose 33%. Final profit was $109M.
+R|m|A Big Deal With Amazon|Amazon plans to buy $2.4B of generators in 2027 and 2028. It also gets the right to buy up to 1.7 million Generac shares if it buys $8B over seven years.
+C|Orders For Data Centers Tripled|Signed orders for data center products are about $4.5B, nearly three times what they were 90 days earlier.
+C|Next Year Could Be Huge|It expects data center sales of well over $2B in 2027, up from nearly $500M this year. Its unit that sells to businesses could double in size in 2027.
+C|Building More Factories|To keep up, it is working to triple how many big generators it can make. Engines are the hard part, because there are few suppliers.
+C|Margins Will Dip For A While|Next quarter it expects to keep about 37¢ to 38¢ of every $1 after making its products, lower than now, as more big generators ship.
+C|What Analysts Worried About|Most asked how fast the factories can grow and whether there are enough engines. Some asked about new rules on foreign parts, which the boss said do not cover backup generators.
+S|One straight answer: asked when its unit that sells to businesses could double, the boss said next year, not in three to five years as he once said.
+W|Double the unit that sells to businesses in three to five years|Now expected in 2027|g|Ahead Of Plan
+W|Home business profit near 27% by 2028, said in March|Reached this quarter, though this is a strong season|g|Early
+N|Data center sales of nearly $500M in 2026
+N|Data center sales well over $2B in 2027
+N|Keep 37¢ to 38¢ of every $1 next quarter
+N|Home sales up by a high single digit percentage in 2026
+G|Data center sales expected in 2026|About $450M|Nearly $500M|g
+G|When the unit that sells to businesses doubles|In three to five years|In 2027|g
+G|Sales against a year ago|$1.11B|$1.29B|g
+
+@IONQ
+R|g|Sales More Than Quadrupled|IonQ sold $173.8M in the three months to September, up 336% from a year earlier.
+R|g|Half Came From A New Factory|$90.3M came from its quantum computers and tools. $83.5M came from SkyWater, a chip factory it just bought.
+R|r|It Still Loses Money Running The Business|Its costs were far above its sales: our SEC numbers show a $433M loss from running the business. Even before one-time costs it lost $133.6M.
+R|m|Yet The Books Show A Profit|Our SEC numbers show a final profit of $564M, thanks to gains outside the business. The call never mentioned this profit.
+R|g|A Big Pile Of Cash|In October it raised $2B more by selling shares. It now has about $3.7B in cash.
+C|A Higher Forecast Again|It now expects $505M to $515M in sales this year, up from $450M to $460M. It says it will be the first quantum company to pass $500M.
+C|Sold Out For 2027|All the Superion 256 systems, its newest quantum computers, it can build in 2027 are already sold.
+C|Signed Orders Of $1.2B|Customers have signed for $1.2B of future work, including $479M at SkyWater.
+C|A Big Army Program|It reached the last stage of a Defense Department test program worth up to $300M. Nvidia will put one of its machines in its Boston research center.
+C|What Analysts Worried About|Many asked how fast it can build machines and what they sell for. The bosses talked about strong demand but gave few numbers.
+D|Rosenblatt|Should we figure next year's sales as price times the number of systems?|That it does not want to get into price times units.|Without a price or a count, outsiders cannot check next year's sales.
+D|StoneX|How much cloud capacity do you have, how fast is use growing, and how busy are the machines?|That both kinds of sales are growing. No numbers.|Renting time on its machines earns more per $1, so its size matters.
+D|Needham|What feedback did the Defense Department give you?|That there are secrecy agreements and it will not share that on the call.|The program is worth up to $300M, so its progress matters.
+S|One straight answer: asked whether Nvidia's machine ships next year, the boss said it will be among the first, without giving a month.
+W|Quantum computing sales up 100% this year, said last quarter|Now more than 110%|g|Raised
+W|Sales of $450M to $460M this year, said in September|Raised to $505M to $515M|g|Raised
+W|Reach the last stage of the Defense Department program, said in February|Done|g|Kept
+N|Sales of $505M to $515M in 2026
+N|Quantum computing sales up more than 110% in 2026
+N|Smaller losses before one-time costs next quarter than this one
+N|Several more Tempo systems added to its cloud in 2027
+G|Sales forecast for 2026|$450M to $460M|$505M to $515M|g
+G|Quantum computing growth this year|100%|More than 110%|g
+G|Sales against a year ago|$40M|$173.8M|g
+OK|40|our SEC numbers: sales a year ago $0.04B
+
+@MANH
+R|g|Sales Passed $300M|Manhattan Associates sold $310M of warehouse and shipping software in the three months to September, 11% more than a year earlier.
+R|g|Cloud Is Now The Biggest Part|Cloud subscriptions grew 28% to $134M. For the first time, they brought in more than help with setting up the software.
+R|g|Signed Orders Grew 25%|Customers have signed for $2.6B of future work. This was its fourth record quarter in a row for new deals.
+R|g|It Keeps A Lot|Before one-time items, it kept 37.6¢ of every $1 as operating profit. Profit was $1.55 a share, up 14%.
+R|m|Owners Got $50M|It spent $50M buying back shares this quarter and $325M so far this year.
+C|A Higher Forecast|It now expects $1.176B to $1.178B in sales this year and profit of $5.54 to $5.56 a share.
+C|AI Helpers Sell|Every customer that tried its AI helpers in a test went on to pay for them. Some now skip the test and buy right away.
+C|A Cheaper Version Is Out|A new simpler edition aims at smaller companies. It has been on sale for one quarter, and the boss expects the real effect in the second half of 2027.
+C|A First Look At 2027|It thinks what analysts expect for 2027 is about right, including cloud sales up 20%. Full numbers come on its next call, early in 2027.
+C|What Analysts Worried About|Questions were about how long the strong deal flow can last, and how much AI adds. The company said it will not split out AI sales.
+D|Truist Securities|How much are AI helpers adding to cloud sales?|That it does not plan to break out sales by product. More color in early 2027.|AI is a big reason people like the stock, and there is no number to check it.
+D|Rothschild|What share of new cloud deals came from old customers moving to the cloud?|It named what drives those moves but gave no share.|Moving old customers to the cloud is a big source of growth.
+S|One straight answer: asked why it raised its signed orders goal mid year, the boss said it was clear it would beat the old range.
+W|Signed orders up 18% to 20% this year|Now 21%|g|Raised
+N|Sales of $1.176B to $1.178B in 2026
+N|Profit of $5.54 to $5.56 a share in 2026, before one-time items
+N|About $291M of sales in the fourth quarter of 2026
+N|Signed orders up 21% this year
+G|Signed orders growth this year|18% to 20%|21%|g
+G|Yearly operating profit per $1, before one-time items|35.1¢|35.3¢|g
+G|Cloud sales growth this year, quarter by quarter|24% and 26%|28%|g
+OK|310|our SEC numbers: sales $0.31B
+
+@OVV
+R|g|Sales Up About A Quarter|Ovintiv sold $2.6B of oil and gas in the three months to September, up from $2.0B a year earlier.
+R|g|Plenty Of Spare Cash|After paying for new wells, $680M was left. Profit was $549M.
+R|g|Owners Got Most Of It|It paid out about 69% of its spare cash this quarter through buybacks and dividends.
+R|g|Texas Did Well|Wells in the Permian, in Texas, pumped 127,000 barrels a day, above its plan of 125,000.
+R|r|Canada Came In Short|Wells in the Montney, in Canada, made 77,000 barrels a day. A gas plant run by another company broke down, and Canadian royalties were higher.
+C|It Is Buying Logan Energy|It is buying a Canadian oil producer with about 420 places to drill and 20,000 barrels a day of output. It expects about $60M a year in savings.
+C|Lots Of New Drilling Spots|With this deal and others, it added just under 1,600 drilling spots this year.
+C|Debt Stays In Check|Net debt was $3.4B. After the Logan deal, it expects it to stay below $4B at the end of March 2027.
+C|More Shares Bought Back|Since March 1st it bought back about 5% of its shares. It says oil per share will grow 8% to 9% this year without more drilling.
+C|What Analysts Worried About|Most asked how fast the Logan wells will grow, and about rising costs. The bosses said 2027 plans come next quarter.
+S|One straight answer: asked about raising the dividend, the boss said it clearly could, but has chosen buybacks so far.
+W|Oil and condensate of 210,000 to 212,000 barrels a day this year|Still the plan, despite the Canadian plant problem|m|On Track
+N|At least 60% of spare cash paid to owners in 2026
+N|About 628,000 barrels a day in the fourth quarter, counting gas as oil
+N|About $575M spent on wells in the fourth quarter
+N|Net debt below $4B at the end of March 2027
+N|About $100M in tax savings in 2027
+G|Permian oil a day|Plan: 125,000 barrels|127,000 barrels|g
+G|Share of spare cash paid to owners|53% so far this year|69% this quarter|g
+G|Sales against a year ago|$2.0B|$2.6B|g
+
+@SJM
+R|m|Sales Slipped 2%|Smucker sold $2.3B in the three months to October, 2% less than a year earlier. Coffee prices fell as bean costs dropped.
+R|g|Uncrustables Keep Growing|Sales of its frozen crustless sandwiches rose 15%. The brand now sells more than $1B a year.
+R|r|Snack Cakes And Pet Treats Fell|Sweet snacks sold 10% less. Pet food fell 2%, mostly dog snacks.
+R|g|Much More Profit|Profit was $3.20 a share before one-time items, up 52%. Of that, 22¢ came from import tax money paid back.
+R|m|Paying Down Debt|Spare cash was $204M, down from $280M. Debt minus cash is $6.7B.
+C|A Higher Profit Forecast|It now expects profit of $10.80 to $11.20 a share this year, 25¢ more at the middle than before. About 75¢ of that comes from tax refunds.
+C|Sales Still Down For The Year|It still sees full year sales down 1% to 2%, mainly because it is passing lower coffee costs on to shoppers.
+C|A Weak Next Quarter|For the next three months it expects sales down by a mid single digit percentage and profit per share down too.
+C|Café Bustelo Is Climbing|The coffee brand is now fourth biggest in home coffee and gained nearly 3 million new households in a year.
+C|What Analysts Worried About|This recording has only the prepared remarks. Questions came in a separate session that is not part of it.
+W|Pay back at least $500M of debt this fiscal year|Still promised|m|On Track
+N|Profit of $10.80 to $11.20 a share this fiscal year, before one-time items
+N|Sales down 1% to 2% this fiscal year
+N|About $1.1B of spare cash this fiscal year
+N|At least $500M of debt paid back this fiscal year
+G|Profit forecast for the year|$10.55 to $10.95 a share|$10.80 to $11.20 a share|g
+G|Spare cash in the quarter, against a year ago|$280M|$204M|r
+G|Interest cost expected this fiscal year|$335M|$330M|g
+OK|335|330 plus 5: "a $5 million benefit versus previous expectations"
+OK|10.55|10.80 minus 0.25: "an increase of $0.25 at the midpoint"
+OK|10.95|11.20 minus 0.25: "an increase of $0.25 at the midpoint"
+
+@TXT
+R|m|Sales Up A Little|Textron sold $3.8B in the three months to September, up from $3.6B a year earlier.
+R|g|Business Jets Led The Way|Its plane maker sold 14% more. It delivered 51 jets, up from 42, and got its best third quarter orders since 2023.
+R|r|Helicopters Slipped|Bell sold $933M, down 9%. It sold less to the military because the new MV-75 Army aircraft program had less work. Its profit fell $16M to $76M.
+R|g|Profit And Cash|Profit was $1.76 a share before one-time items. It brought in $418M of cash from making things.
+R|m|Car Parts Fell|Kautex, its fuel tank maker for cars, sold 5% less.
+C|A Higher Forecast|It now expects profit of $6.55 to $6.65 a share for the year, up from $6.40 to $6.60. Cash should be $800M to $900M, mostly because it will spend about $100M less on buildings and tools.
+C|Army Money Came Through|Congress approved the money for the MV-75 this quarter. That removed a risk the company warned about last time.
+C|A Possible Charge|If the next Army order slips into 2027, a charge on the MV-75 could grow to $110M to $150M, from $60M to $110M.
+C|Splitting Off Industry|The plan to split off its industrial businesses is on its 12 to 18 month timeline from April.
+C|What Analysts Worried About|Questions were mostly about MV-75 money and accounting, and when plane deliveries can rise. The boss wants about 200 deliveries over time but gave no date.
+S|One straight answer: asked whether it reversed any MV-75 charges, the finance chief said no.
+W|Split off the industrial businesses in 12 to 18 months, said in April|Still on that timeline|m|On Track
+N|Profit of $6.55 to $6.65 a share in 2026, before one-time items
+N|$800M to $900M of cash from making things in 2026
+N|New Gen3 small jets entering service in the first half of 2027
+N|Plane maker profit at the low end of 11¢ to 12¢ per $1 this year
+G|Profit forecast for the year|$6.40 to $6.60|$6.55 to $6.65|g
+G|Cash forecast for the year|$700M to $800M|$800M to $900M|g
+G|Jets delivered against a year ago|42|51|g
+G|Possible MV-75 charge|$60M to $110M|$110M to $150M|r
+
+@ZTO
+R|g|Sales Up 21%|ZTO, China's biggest parcel firm, sold 14.4 billion yuan (about $2.1B) in the three months to September, 21% more than a year earlier.
+R|g|More Parcels Than Rivals|It handled 10.24 billion parcels, up 7%, while the whole industry grew only 2.9%. Its share rose to 20.1%.
+R|g|Operating Profit Up 23.8%|Profit from running the business was 3 billion yuan. Leave out a tax refund that came in a different quarter, and final profit grew 20.7%.
+R|g|Cheaper To Move Each Parcel|Sorting and trucking cost 2 fen less per parcel than a year ago, even with higher diesel prices.
+R|m|Bigger Customers, Higher Costs|It earned more per parcel, but its costs per parcel rose 14.2% too, as it served more large business customers.
+C|Price Wars Are Calming|China is pushing parcel firms to stop cutting prices below cost. Fewer cheap parcels mean slower growth for everyone.
+C|Slow Growth Is The New Normal|The bosses expect slower volume growth for the industry, but say ZTO will keep growing faster.
+C|Returns Are Growing|Parcels sent by people, not shops, grew 57%. Returns to online stores are another fast growing part.
+C|Buybacks|It has bought back about $1.05B of shares this year.
+C|What Analysts Worried About|Analysts asked about slower industry growth, price wars, and new rules on worker insurance, which could raise costs.
+W|Parcel volume up 6% to 10% this year|Kept, with 7% growth this quarter|m|On Track
+N|Parcel volume up 6% to 10% in 2026, or 40.83 to 42.37 billion parcels
+N|About 6 billion yuan spent on buildings and equipment in 2026
+G|Market share against a year ago|19.4%|20.1%|g
+G|Parcels handled against a year ago|Growth of 2.9% for the industry|7% for ZTO|g
+OK|19.4|20.1 minus 0.7: "market share rose 0.7 percentage points to 20.1%"
+OK|2.1|our SEC numbers: sales $2.13B

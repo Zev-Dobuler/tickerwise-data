@@ -1,0 +1,263 @@
+@BAH
+R|r|Sales Fell 4%|Booz Allen, which does technology and consulting work for the US government, sold $2.8B in three months, 3.9% less than a year earlier. Most of the drop was costs it simply passes on to customers, which fell 10.6%.
+R|g|Military Work Grew|Its national security business grew 1%. Leave out the passed-on costs, and it grew 6%.
+R|r|Other Agencies Cut Back|Work for civilian agencies, outside defense, shrank 15%. That was a little better than Booz Allen had warned.
+R|g|Profit Per Share Rose 18%|Adjusted profit was $1.76 a share. It was helped by a $10M late payment for a unit it sold earlier.
+R|g|Cash Came In|$263M of spare cash came in, because customers paid their bills quickly.
+R|m|New Orders|It won $1.50 of new work for every $1 it billed, helped by one large secret contract. Its total order book was nearly $41B, up 2%.
+C|Profit Forecast Raised|For this fiscal year it expects sales of $11.3B to $11.6B, up 1% to 3%. It raised its profit forecast to $6.50 to $6.70 a share, and expects $850M to $925M of spare cash.
+C|A New Purchase|In August it paid $729M for Ultra I&C Mission Solutions, a maker of defense technology products. Booz Allen says that business keeps well above 20¢ of every $1 as profit.
+C|Civilian Work Should Steady|It expects civilian sales to stay flat or dip slightly in each of the next two quarters. For the year that means a drop in the low double digits, a bit worse than it first hoped.
+C|Paid For Results, Not Hours|The government is moving to contracts that pay a fixed price for results. Booz Allen says this lets it keep more of each $1 over time, and its goal is mid single digit sales growth again.
+C|Hiring Again In Defense|It added over 300 people in national security this quarter, while civilian staff shrank a little.
+C|What Analysts Worried About|Whether profit margins can rise for good, how big the Ultra purchase really is, and how a temporary government budget could slow new contracts.
+D|Goldman Sachs|How much growth without purchases is in the new yearly forecast, compared with before?|A "framework" so analysts can "triangulate" it themselves, and that Ultra is "not material". No number.|Without that number, you can't tell how much of the forecast is bought growth and how much the old business earns on its own.
+S|One straight answer: asked about hiring, the operating chief said it added over 300 employees in national security this quarter.
+W|Warned of a steep drop in civilian work|Down 15%, a little better than warned|g|Slightly Better
+N|Sales of $11.3B to $11.6B this fiscal year
+N|Profit of $6.50 to $6.70 a share this fiscal year, before one-time items
+N|$850M to $925M of spare cash this fiscal year
+N|Civilian sales flat to slightly down in each of the next two quarters
+G|Sales against a year ago|$2.89B|$2.78B|r
+G|Adjusted profit per share against a year ago|$1.49|$1.76|g
+E|What did not change: Booz Allen still pays its dividend and buys back a modest amount of its own shares while it pays down debt.
+OK|1.49|$1.76 divided by 1.18, because profit per share rose 18%
+@CHRW
+R|g|Sales Jumped 29.5%|C.H. Robinson, which books trucks, ships and planes for other companies, took in $5.36B, up from $4.14B a year earlier. Higher freight prices did much of that.
+R|g|What It Keeps Grew 14.5%|What it keeps after paying truckers and shipping lines rose 14.5%. By September it was 24% above a year before, per business day.
+R|g|More Loads Than The Market|Its North American trucking volume rose 3.5%, while an industry index of shipments fell 0.3%. That is 14 quarters in a row of beating the index.
+R|g|17% More Profit Per Truckload|By repricing contracts and taking short notice loads at higher prices, it kept 17% more on each truckload.
+R|r|Claims And A Write-Down Raised Costs|Office and overhead costs were $176.3M, including a $12.5M write-down on real estate. Without one-time items they still rose $25.1M, mostly from claims such as damaged cargo and accidents.
+R|m|Profit And Cash|Operating profit was $0.27B and net profit $0.20B. Cash from operations was only $124.1M, because customers owe it more when freight costs more.
+C|It Is Buying RXO|Three weeks before the call it agreed to buy RXO, another freight broker. It promises $300M a year of net savings and says few of RXO's top 100 customers are also its own.
+C|Insurance Costs For 2027|Truck accident insurance is getting pricier. Robinson calls its own increase "reasonable and manageable" and will publish the number once renewal ends in mid to late December 2026.
+C|Buybacks Paused|It stopped buying back its own shares to protect its credit rating, and aims to bring debt back to its target by the end of 2028.
+C|Profit Target Kept|It kept its full-year operating profit target. The bottom of that range equals at least $6 of profit a share, but it does not say where in the range it will land.
+C|AI Does The Back Office Work|Since the end of 2022 each worker handles over 65% more, with AI agents doing routine tasks. Its ocean and air business kept 36.6¢ of every $1 it earned as operating profit.
+C|What Analysts Worried About|Mostly RXO: whether customers and key employees will leave when the two companies merge. Also what 2027 insurance will cost.
+D|Wells Fargo|Can you give a finer point on how many customers overlap with RXO, by service or industry?|That the overlap is "limited" and the two firms are strong in different areas, such as last mile delivery. No number.|Lost customers are the main risk when two brokers merge. Without a number, you can't check how big that risk is.
+D|UBS|Should we assume the 2027 insurance increase is smaller than the $30M of yearly wage increases you mentioned?|That the $30M was only an example of size. No yes or no.|Insurance is a big rising cost in trucking, and the real number only comes in December 2026.
+S|One straight answer: asked when the insurance number will come, the finance chief said mid to late December 2026, published right away rather than at the next call.
+W|Overhead costs of $540M to $580M for 2026|Now expected at $585M to $590M|r|Raised
+W|Hit its mid-cycle profit targets of 40% and 30%|Hit again: 40.3% in North America and 36.6% in ocean and air|g|Met
+N|Full-year operating profit inside its target range, at least $6 a share at the bottom
+N|Overhead costs of $585M to $590M for 2026
+N|$300M a year of net savings from RXO
+N|Debt back to its target range by the end of 2028
+G|Sales against a year ago|$4.14B|$5.36B|g
+G|Ocean and air: operating profit per $1 it keeps|30.0¢|36.6¢|g
+G|North America: operating profit per $1 it keeps|39.2¢|40.3¢|g
+G|Overhead costs forecast for 2026|$540M to $580M|$585M to $590M|r
+E|What did not change: Robinson kept its mid-cycle profit targets for both businesses and says it does not plan to change them.
+OK|30.0|36.6% minus the 6.6 point rise
+OK|39.2|40.3% minus the 1.1 point rise
+@DT
+R|g|Sales Rose 17%|Dynatrace, which sells software that watches over companies' apps and computer systems, sold $0.58B, up from $0.49B a year earlier. That beat the top of its own forecast.
+R|m|New Contracts Stalled|Yearly contract value grew 16%. But new contract value added this quarter was flat from a year ago, after 41% growth the quarter before, because a few large deals slipped.
+R|g|Logs Are The Star|Its product for storing and searching computer logs keeps growing over 100%. Watching servers and networks passed $500M of yearly use, up about 30%.
+R|g|Still Very Profitable|It kept 32¢ of every $1 as operating profit before one-time items. Adjusted profit was $162M, or $0.54 a share. By the official rules, net profit was $70M.
+R|m|Cash Is Lumpy|Only $42M of spare cash came in this quarter, but $593M over 12 months.
+R|m|Buybacks And New Debt|It bought back 5.2 million shares for $246M. In August it borrowed $1.4B with bonds that can turn into shares, which added 10 million shares to the count.
+C|It Bought Arize|Dynatrace closed the purchase of Arize on October 1, 2026. Arize checks how well companies' AI works. It adds about $25M of yearly contracts now and should reach $40M by the end of the fiscal year.
+C|Slipped Deals Are Not Lost|The CEO said new contracts came in "high single-digit millions" of dollars below plan, a handful of deals. Several have already closed since.
+C|Most Renewals Are Still Ahead|About 70% of the year's renewals come in the second half, and 65% of those fall in January to March 2027.
+C|Its AI Agents Now Cost Money|Since October 1, 2026, customers pay for Dynatrace's own AI agents. More than 1,100 customers tried them for free first.
+C|Profit Per Share Forecast Cut|Its yearly profit forecast fell $0.09 a share, to $1.88 to $1.90, because the new bonds add about 14 million shares. Its sales growth forecast rose to 16%.
+C|What Analysts Worried About|Why the big deals slipped and whether they will close. Several asked if companies are holding back money to pay for AI. Dynatrace says it saw no sign of that in its own deals.
+S|One straight answer: asked about the slipped deals, the CEO put a number on it: new contracts were "high single-digit millions" of dollars lighter than expected.
+W|Its forecast for sales growth this quarter|17%, one point above the top of the range|g|Beat
+W|Its forecast for profit per share this quarter|$0.54, $0.05 above the top of the range|g|Beat
+N|Sales growth of 16% this fiscal year
+N|Profit of $1.88 to $1.90 a share this fiscal year, before one-time items
+N|Yearly contract value up 17.5% to 18.5% this fiscal year, including Arize
+N|Next quarter: sales up 15.5% to 16.5%, profit of $0.44 to $0.45 a share
+G|Sales against a year ago|$0.49B|$0.58B|g
+G|Yearly profit per share forecast|$1.97 to $1.99|$1.88 to $1.90|r
+G|How much more existing customers spend, over 12 months|110%|109%|r
+E|What did not change: Dynatrace kept its forecast for contract growth without Arize at 15.5% to 16.5%.
+OK|1.97|$1.88 plus the $0.09 cut
+OK|1.99|$1.90 plus the $0.09 cut
+OK|110|109% plus the one point it fell since last quarter
+@FIS
+R|m|Sales Up 3.7% Like For Like|FIS, which runs the computer systems behind banks and card payments, took in $3.45B, up from $2.72B a year earlier. Most of the jump came from buying a card processing business. Counted as if it had owned it last year too, growth was 3.7%.
+R|r|Steady Income Grew Slowly|Recurring revenue, from contracts that pay every month, rose only 2.5%. Some big banks delayed projects, and some clients merged.
+R|r|Setup Work Fell 20%|Fees for helping clients set up systems dropped 20%.
+R|g|Kept More Of Each $1|It kept 42.9¢ of every $1 before interest, taxes and write-downs, almost 1¢ more than a year ago. Adjusted profit was $1.61 a share, up 6.6%.
+R|g|Cash Is Strong|$1.9B of spare cash came in so far this year, up 57% and 85% of its yearly target.
+R|m|Official Profit|By the official rules, our SEC numbers show net profit of $0.36B.
+C|Lower Forecast For 2026|Banking growth is now 3.5% to 4%, down from 5% to 5.5%. Capital Markets growth is 2% to 2.5%, down from 3% to 3.5%. Profit per share should grow only 1.2% to 2.4%.
+C|2027 Will Be Weaker|Banking sales flat to up 1.5%, and adjusted profit per share down by a high single digit to low double digit percentage. One-time deals worth about $140M won't repeat.
+C|Spending On Safety|It keeps spending more on cyber defense and backup systems. That costs about 0.2 to 0.3 points of profit margin next year.
+C|Finance Chief Leaving|Finance chief James Kehoe is stepping down. Alex Brooks became interim finance chief on November 5, 2026, and a search is under way.
+C|Selling Parts Is On The Table|A review of the whole company goes on, and FIS already sold a small prepaid card business. An update comes in early 2027.
+C|What Analysts Worried About|Why 2027 looks so weak, how many clients delayed projects, and whether FIS could sell parts of itself or go private.
+D|Goldman Sachs|How much of the slow growth planned for 2027 is delayed projects, and how much is just caution?|That FIS will "have to come back" with that at its year-end call.|It decides whether 2027 is a one-time dip or the start of a slower company.
+S|One straight answer: asked how many clients delayed projects, the CEO said fewer than 10, all large, and almost all are bound by contract.
+W|Banking sales growth of 5% to 5.5% for 2026|Cut to 3.5% to 4%|r|Lowered
+W|About $2.2B of spare cash in 2026|Still about $2.2B, with $1.9B already in|g|On Track
+W|Margin up 80 to 100 basis points this quarter|Up 94 basis points|g|Met
+N|About $2.2B of spare cash in 2026
+N|Adjusted profit per share up 1.2% to 2.4% in 2026
+N|Adjusted profit per share down by a high single digit to low double digit percentage in 2027
+N|Banking sales flat to up 1.5% in 2027
+N|A return to more normal growth in 2028
+G|Banking growth forecast for 2026|5% to 5.5%|3.5% to 4%|r
+G|Capital Markets growth forecast for 2026|3% to 3.5%|2% to 2.5%|r
+G|Spare cash in the first nine months|$1.2B|$1.9B|g
+E|What did not change: FIS still expects about $2.2B of spare cash this year.
+@HAS
+R|g|Sales Up 15%|Hasbro sold $1.6B, 15% more than a year earlier.
+R|g|Magic Cards Topped $600M|Magic: The Gathering, its trading card game, grew 34% to $616M, a record. About $40M of that was sales Hasbro had expected in the next quarter.
+R|g|Toys Grew A Little|Toys and games rose 4% to $828M, the fourth quarter in a row of growth.
+R|g|Operating Profit Up 52%|Adjusted operating profit was $541M. It kept 33.9¢ of every $1, 8.3¢ more than a year ago, helped by refunds of import taxes paid in earlier years.
+R|g|Profit Per Share Up 73%|Adjusted profit was $2.90 a share. By the official rules, net profit was $0.40B.
+R|m|Debt And Owners|So far this year it put $226M toward paying down debt and returned $445M to owners through dividends and buybacks.
+C|Forecast Raised Again|Hasbro now expects sales up 7% to 9% this year, at steady exchange rates, and profit before interest, taxes and write-downs of $1.575B to $1.625B. Its Wizards unit, home of Magic and Dungeons & Dragons, should grow 16% to 18%.
+C|The Next Quarter Will Look Weaker|Because $40M shipped early and the first 2027 card set moved to January to March 2027, Wizards will be down in the last quarter of 2026. For the whole second half it now expects high single to low double digit growth.
+C|Two Video Games In 2027|Exodus launches April 7, 2027, with nearly 1 million people on its wish list. Warlock, a Dungeons & Dragons game, follows later in 2027. Their costs pull Wizards' margin down to the high 30s next year.
+C|Buybacks Doubled|Hasbro raised its buyback target for the year from $200M to $400M. It has done $149M so far.
+C|New Toy Licenses|Harry Potter toys start shipping at the end of 2026 and Legend of Zelda toys are new in 2027. The CEO wants the toy business to keep more than 10¢ of every $1 as profit.
+C|What Analysts Worried About|Whether the weaker last quarter means Magic is slowing. Hasbro says it is only the timing of shipments, not demand.
+D|Roth Capital|What share of Magic sales comes from new sets, older sets and special editions?|That Hasbro "typically" doesn't give those splits, only that most comes from new sets.|Older sets that keep selling show whether new players stay. Without the split, you can't measure it.
+S|One straight answer: asked whether Wizards would have grown in the last quarter without the timing moves, the CEO said "you totally captured it", and the finance chief compared the old and new numbers.
+W|Wizards second half up by a low single digit (said in July 2026)|Now high single to low double digits|g|Better
+W|Cost savings of $150M this year|$105M after nine months|g|On Track
+N|Sales up 7% to 9% in 2026 at steady exchange rates
+N|Profit before interest, taxes and write-downs of $1.575B to $1.625B in 2026
+N|$400M of share buybacks in 2026
+N|Wizards sales up by a mid to high single digit in 2027
+N|Exodus video game on April 7, 2027
+G|Sales against a year ago|$1.39B|$1.59B|g
+G|Buyback target for 2026|$200M|$400M|g
+G|Operating profit kept per $1 of sales|25.6¢|33.9¢|g
+E|What did not change: Hasbro still expects toys and games to grow 1% to 3% this year.
+OK|25.6|33.9% minus the 8.3 point rise
+@KIM
+R|g|Profit Per Share Up 6.8%|Kimco owns shopping centers, mostly with a grocery store. Its main profit measure for landlords, FFO (profit before property write-downs), was $0.47 a share, 6.8% more than a year before.
+R|g|Same Centers Earned 4.9% More|At centers it owned in both years, income after property costs rose 4.9%, after 1.7% in January to March and 3.5% in April to June.
+R|g|Almost Full|96.6% of its space is leased, a record. Small shops are 92.9% leased.
+R|g|New Tenants Pay Much More|New leases pay 31.5% more than the old ones in the same spaces, the 20th quarter in a row above 10%. Renewals pay 7.3% more.
+R|g|Few Tenants Fail To Pay|Rent lost to tenants who did not pay was only 45 basis points, under half of 1% of rent.
+R|m|It Bought Back Its Own Shares|Kimco bought $150M of its shares at $23.80 on average, plus $74M of preferred stock.
+C|Forecast Raised|FFO of $1.84 to $1.86 a share for the year, and same center income up 3.5% to 3.8%. Lost rent should be 50 to 60 basis points.
+C|Signed But Not Yet Paying|$76M of yearly rent is signed but has not started. About $64M of it starts between October 2026 and the end of 2027.
+C|Selling Slow Property To Buy Better|It sold apartments and single tenant land leases at about a 5% yearly return and buys grocery centers at about 6%. It plans $400M to $500M of deals, with buys equal to sells.
+C|Its Shares Look Cheap To It|Kimco says private buyers pay 5% to 6% yearly returns for centers like its own, while its share price implies mid to high 7%. That is why it bought back shares.
+C|Little Debt Coming Due|Only $466M of debt comes due in 2027, at 4% interest on average. Its credit ratings are A- and A3.
+C|What Analysts Worried About|Whether shoppers and stores will hold up, and whether property prices change with higher interest rates. Kimco says its list of weak tenants is the shortest it has ever seen.
+S|One straight answer: asked whether the share buybacks were in the original forecast, the finance chief said no, they were added during the year.
+W|Its original plan for rent from 2026 store openings|$34M, nearly 20% more than planned|g|Ahead
+W|A third year in a row of FFO per share growth above 5%|On track, up 6.8% this quarter|g|On Track
+N|FFO of $1.84 to $1.86 a share in 2026
+N|Same center income up 3.5% to 3.8% in 2026
+N|$175M of spare cash after dividends and upkeep in 2026
+N|About $64M of signed rent starting by the end of 2027
+N|A full 2027 forecast with the next results
+G|Same center income growth|3.5% in April to June|4.9%|g
+G|Big anchor stores leased|97.8% last quarter|98.2%|g
+G|Space where rent is being paid|92.4% last quarter|92.7%|g
+E|What did not change: Kimco keeps buying and selling about the same amount of property this year, so its size stays about flat.
+OK|97.8|98.2% minus the 0.4 point rise since last quarter
+OK|92.4|92.7% minus the 0.3 point rise since last quarter
+@NLY
+R|r|A Rough Quarter For Bonds|Annaly borrows money to own bonds made of home loans. Long term interest rates jumped and bond prices fell. Its value per share fell 11.4%, to $17.86.
+R|r|Owners Lost 7.6%|Even adding back the $0.75 dividend, owners lost 7.6% of their value in the quarter.
+R|r|A $1B Loss By The Official Rules|Our SEC numbers show a net loss of about $1.00B for the quarter, mostly from falling bond prices. The call talked about its own earnings measure instead and did not mention that number.
+R|g|Income Still Covers The Dividend|Its own earnings measure, interest earned minus costs, rose 1¢ to $0.80 a share. That is more than the $0.75 dividend.
+R|m|It Sold New Shares|It raised $757M by selling new shares, partly to pay off $443M of preferred stock.
+R|g|Record Home Loan Buying|Its Onslow Bay arm funded $5.8B of home loans bought from lenders, the most since it started more than 5 years ago.
+C|Value Bounced Back A Bit|The CEO said that by the Friday before the call, its value per share was up about 2%, or about 3% counting the dividend.
+C|Comfortable With The Dividend|It expects earnings above the dividend again in October to December 2026 and is "comfortable" with the dividend. For 2027, it says it will see.
+C|Where New Money Goes|First home loans outside government programs, then government backed bonds, then the rights to service mortgages.
+C|House Prices Could Slip|Mortgage rates are near 7.5%. If rates stay there, Annaly thinks house prices could fall 2% to 4%. Its borrowers have about $400K of equity in their homes on average.
+C|A Little More Debt|It borrowed 5.9 times its own money, a little more than before.
+C|What Analysts Worried About|Whether the dividend is safe, how fast its value can recover, and where mortgage rates and house prices go next.
+S|One straight answer: asked for an update on its value per share, the CEO gave a number right away: up about 2% since the quarter ended.
+N|Earnings above the $0.75 dividend in October to December 2026
+N|Keep about 20% of its money in mortgage servicing rights
+N|Grow its home loan business carefully
+G|Value per share|$20.16|$17.86|r
+G|Its earnings measure per share|$0.79|$0.80|g
+E|What did not change: the dividend stays at $0.75 a share each quarter.
+OK|20.16|$17.86 divided by 0.886, because it fell 11.4%
+OK|0.79|$0.80 minus the 1¢ rise
+@QNT
+R|g|Sales More Than Tripled|Quantinuum builds quantum computers, machines that compute with single atoms. It took in $9.1M, up 233% from a year ago.
+R|g|Big New Orders|It signed $98M of new orders, including a deal with Oracle. Orders so far this year reach about $104M.
+R|r|Still Losing A Lot|The total net loss was $117.9M. Only $17M of it counts for public owners, so that is what our SEC numbers show. The rest belongs to older owners who have not swapped their shares yet.
+R|r|Research Costs More Than Doubled|Research spending was $97.5M, up from $42.4M. The loss before interest, taxes and write-downs grew to $80.5M.
+R|g|Plenty Of Cash|It has over $1.9B of cash and no debt.
+R|g|Kept 74.6¢ Of Each $1|After the cost of what it sold, not counting pay in shares, it kept 74.6¢ of every $1.
+C|Record Accuracy|In October, its Helios machine made only 5 errors in a million operations. Quantinuum says it needs 30 times fewer qubits, the building blocks of these machines, to reach its targets.
+C|Next Machines On Schedule|Sol, with 100 error-corrected qubits, should be ready for customers in the second half of 2027, with assembly done in January to March 2027. Apollo, a fully error-corrected computer, is planned for 2029.
+C|Forecast Raised|It now expects 2026 sales of $31M to $34M, up from $28M to $32M, and more than $120M of orders. It still expects sales to more than double in 2027.
+C|More Big Partners|Another large cloud company signed on, and it won a $100M government award. 215 organizations use its software Nexus, up from 180 last quarter.
+C|Government Test Still Pending|In a US defense research program (DARPA), it is still finishing Stage B and discussing what Stage C will cover.
+C|What Analysts Worried About|How fast orders turn into sales, how cloud partners pay, and where it stands in the DARPA program.
+D|Mizuho|How much of the doubling of sales in 2027 is already covered by signed orders, and how much is Oracle?|The finance chief said "I won't give you too precise an answer", only that signed orders give "a fair amount of confidence" and that many deals add up to it.|The 2027 forecast is a big part of the story. Without a share, you can't tell how much is still to be won.
+S|One straight answer: asked about the DARPA program, the CEO said plainly that it is still finishing Stage B and talking about the scope of Stage C.
+W|2026 sales of $28M to $32M|Raised to $31M to $34M|g|Raised
+W|Sol ready in the second half of 2027|Still on track, assembly under way|g|On Track
+W|Sales up more than 100% in 2027|Still expected|g|Kept
+N|2026 sales of $31M to $34M
+N|More than $120M of orders in 2026
+N|Sales more than double in 2027
+N|Sol ready for customers in the second half of 2027
+N|Apollo, a fully error-corrected quantum computer, in 2029
+G|Sales forecast for 2026|$28M to $32M|$31M to $34M|g
+G|Organizations using Nexus|180|215|g
+G|Loss before interest, taxes and write-downs|$45.3M|$80.5M|r
+E|What did not change: the date for Apollo stays 2029.
+@SWK
+R|m|Sales About Flat|Stanley Black & Decker, maker of DEWALT and CRAFTSMAN tools, sold $3.73B, about the same as a year earlier. Leaving out businesses it sold, sales grew 4%.
+R|g|Power Tools Up 10%|Power tools rose 10% and hand tools and storage 2%, like for like. Outdoor gear fell 12% because of US weather.
+R|m|Sold More, At Lower Prices|In tools it sold 7% more, but prices were 3% lower.
+R|g|Tariff Refunds Lifted Profit|It got back import taxes paid earlier, which added $0.67 a share. It kept 39.4¢ of every $1 after making its products.
+R|g|Profit Beat Its Forecast|Adjusted profit was $2.31 a share, $0.76 above the middle of its July forecast. By the official rules, net profit was $0.27B.
+R|m|Bought Back Shares|It bought back about $250M of its own shares, and the board approved a new $1B buyback.
+C|Forecast Raised|It now expects 2026 profit of $5.95 to $6.25 a share, $0.60 higher at the middle, including $0.60 from tariff refunds. Spare cash should be $1B to $1.2B, $400M more at the middle.
+C|Spending The Refunds|It plans about $0.25 a share of extra spending on people and marketing in October to December. That is $70M to $80M this year, pulled forward from 2027.
+C|The Next Quarter|Sales of about $3.6B, up 2% to 4% like for like, and profit of about $1.45 a share.
+C|Costs Rising In 2027|Steel, battery metals, tungsten, electrical parts and plastics cost more. It plans to raise prices and save money, aiming to keep about 35¢ of every $1 after making its products.
+C|Done Selling Businesses|The CEO says the big reshaping is over. It is selling Hustler, a mower maker with about $300M of sales.
+C|What Analysts Worried About|Whether lower prices and promotions hurt, and whether it can raise prices in 2027 as costs climb.
+S|One straight answer: asked about the 2027 goal for profit per $1 after making its products, the finance chief gave a number: at or very close to 35¢.
+W|Its July forecast for this quarter's profit per share|$2.31, $0.76 above the middle|g|Beat
+W|Low single digit growth in tools for 2026, like for like|Still expected|g|On Track
+N|Adjusted profit of $5.95 to $6.25 a share in 2026
+N|Spare cash of $1B to $1.2B in 2026
+N|Sales of about $3.6B and profit of about $1.45 a share in October to December 2026
+N|About 35¢ kept of every $1 after making its products in 2027
+N|Overhead costs back toward 23% of sales in 2027
+G|Sales against a year ago|$3.76B|$3.73B|m
+G|Middle of its 2026 profit forecast|$5.50|$6.10|g
+G|Tools profit per $1 of sales|12.0¢|17.6¢|g
+E|What did not change: Stanley still expects tools to grow by a low single digit percentage this year.
+OK|5.50|$6.10 minus the $0.60 increase
+OK|6.10|the middle of $5.95 and $6.25
+OK|12.0|17.6% minus the 5.6 point rise
+@W
+R|g|Fastest Growth Since The Pandemic|Wayfair, the online furniture store, sold $3.42B, 9.7% more than a year earlier.
+R|g|More Orders, More Customers|Orders rose 12%. Active customers grew more than 4% and orders from new customers more than 14%.
+R|g|The US Beat A Flat Market|US sales grew by double digits while home furnishings overall were roughly flat.
+R|g|Less Spent On Ads|Ads cost 9.9¢ of every $1 of sales, under 10¢ for the first time since 2021.
+R|m|A Bit Less Kept Per Sale|After paying for the products, it kept 29.6¢ of every $1, at the low end of its range, partly because of discounts in its loyalty program.
+R|g|A Real Profit|Net profit was $62M, more than $160M better than a year ago. Profit before interest, taxes and write-downs was $236M, or 6.9¢ of every $1.
+C|The Holiday Quarter|Wayfair expects sales growth in the high single digits in October to December 2026, with 6¢ to 7¢ of every $1 left before interest, taxes and write-downs. It will spend more on ads for the holidays.
+C|Stores Are Working|New stores in Atlanta and Columbus do about as well as the first big one in Chicago. Five more stores open in 2027.
+C|Loyalty Program Growing|The finance chief says Wayfair Rewards members are "on track", but gave no count.
+C|AI Shopping|Visits sent by AI assistants doubled from the quarter before, to about 1% of all visits.
+C|Overseas Lags|The loss outside the US widened to $25M, partly from a one-time settlement with the UK competition regulator. Programs started later there.
+C|What Analysts Worried About|Whether shoppers are slowing down, whether discounts give away too much profit per sale, and how long the gains last.
+S|One straight answer: asked whether the new stores in Atlanta and Columbus work as well as Chicago, the finance chief said yes, with very similar results.
+W|Push US growth to double digits above the market in 2026|US sales grew by double digits in a flat market|g|Done
+W|Overhead costs of $360M to $370M|$378M, because of one-time costs|r|Slightly Over
+N|Sales growth in the high single digits in October to December 2026
+N|6¢ to 7¢ of every $1 left before interest, taxes and write-downs in October to December 2026
+N|Keep 29.5¢ to 30.5¢ of every $1 after product costs, near the low end
+N|Overhead costs back to $360M to $370M next quarter
+N|Five new stores in 2027
+G|Sales against a year ago|$3.12B|$3.42B|g
+G|Net profit against a year ago|A loss of about $100M|A profit of $62M|g
+E|What did not change: Wayfair still aims to keep about 15¢ of every $1 after product, service and ad costs.
+OK|100|$62M minus the more than $160M improvement

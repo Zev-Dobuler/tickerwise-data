@@ -1,0 +1,242 @@
+@AIZ
+R|g|Profit Up 12% This Quarter|Assurant sells protection plans for phones, cars and homes, mostly through big partners like phone carriers and lenders. Adjusted profit per share rose 12% from a year ago, leaving out big storm costs. Sales were $3.53B, up from $3.23B a year ago.
+R|g|Phone Protection Leads|Its phone and gadget unit, Connected Living, grew its profit 23%, up $30M. It now protects over 69 million devices and handled 7.6 million used phones this quarter for trade ins and repairs, about 2.8 million more than a year ago.
+R|m|Car Plans Grew A Little|Profit from car service plans was only slightly above last year, because last year had a $6M one time gain. Without that, profit rose $7M, or 9%, as repair claims kept improving.
+R|g|Home Insurance Stayed Strong|Its home unit earned $288M before storm costs, up 11%. Storms cost $20M. Fewer claims and cheaper backup insurance helped.
+R|m|Fewer Old Reserve Gains|Gains from releasing money set aside for old claims were $8M smaller than a year ago. For the full year, that gap is $52M.
+R|g|Cash Back To Owners|It returned $119M to owners this quarter: $75M of share buybacks and $44M of dividends. It had $954M of spare cash at the end of September.
+C|Forecast Raised Again|The company now expects adjusted profit to grow about 10% in 2026 and profit per share to grow in the low double digits, both leaving out storms. It called 2026 a record year.
+C|A Big New Mortgage Partner|Freedom Mortgage brought about 2.6 million home loans, so it now tracks insurance on 34 million loans. Policies from Freedom should ramp up over the next few quarters.
+C|AI Is Saving Money|The bosses said AI already helps in call centers, claims and phone repair centers. They plan to put part of the savings back into new products.
+C|New Foldable iPhone Is Small So Far|The finance chief said the new foldable iPhone is "pretty immaterial" to volume for now. Foldable phones break more often, but he said that does not hurt Assurant much and makes people want protection more.
+C|What Analysts Worried About|Analysts asked whether 25% growth in new car plan sales can last, what Starlink phone service and AI price shopping could do to the business, and what 2027 looks like. The finance chief said half of the car plan jump was timing with one client.
+N|Adjusted profit up about 10% in 2026, leaving out storms
+N|Profit per share up in the low double digits in 2026, leaving out storms
+N|$350M of share buybacks in 2026, the top of its first range
+N|Head office costs of about $150M this year, and fairly stable after that
+N|Details on 2027 in February 2027
+G|Devices handled for trade ins and repairs this quarter|about 4.8 million a year ago|7.6 million|g
+G|Home loans it tracks|about 31.4 million before Freedom|34 million|g
+G|Share buybacks planned for 2026|$250M to $350M at first|$350M|g
+OK|4.8|7.6 million minus the 2.8 million increase the finance chief named
+OK|31.4|34 million minus the 2.6 million Freedom loans
+
+@BEN
+R|g|A Strong Finish To The Year|Franklin Templeton manages investments for people and institutions around the world. In the quarter to September 2026, the last of its business year, adjusted profit was $0.94 per share, up 30.6% from the quarter before. For the full year it earned $3.07 per share, up 38.3%.
+R|g|Money Kept Coming In|Clients put in $84.1B more than they took out of long term funds during the year, and $20.8B in the last quarter. October was the 11th straight month of more money in than out.
+R|g|Costs Grew Slower Than Sales|For the year, adjusted sales rose 7.5% to $7.2B while costs rose 2.4%. It kept 28¢ of profit from every $1 of sales, up from about 24.5¢.
+R|g|Private Investments Lead|It raised $43.2B for private investments like real estate, private loans and stakes in private companies. Its custom index accounts that save clients on taxes, called Canvas, doubled to $32.6B.
+R|m|Bond Funds Still Lost A Little|Bond funds saw about $700M more money go out than come in for the year, much better than before but still out. Its Western Asset bond unit was a drag on fees.
+R|g|Cash Back To Owners|It returned about $1.2B to owners during the year through buybacks and dividends. Dividends have risen every year since 1981.
+C|Bigger Goals For 2029|It raised its 2029 targets: $150B raised for private investments instead of $100B, $200B in its exchange traded funds instead of $93B, and $100B in Canvas instead of $50B.
+C|Profit Margin Goal Raised|It now aims to keep 35¢ of profit per $1 of sales by late 2029. It expects about 30¢ in the business year that ends September 2027, reaching its old goal two years early.
+C|Buying Small Firms To Fill Gaps|It agreed to buy most of Stoneshield, a European property manager, and the team of Encina, a lender. The boss said the one big gap left is large private infrastructure.
+C|Tokens And AI|Money in its digital and token funds more than doubled to $3.6B. The boss said she believes the plumbing of finance will move onto blockchains over time.
+C|What Analysts Worried About|Analysts asked whether low fee products will drag down fees, whether new tax rules could hurt Canvas, how platforms taking a cut of fees will affect it, and whether it will buy more companies. The finance chief said fees per dollar managed should stay about the same.
+N|About 30¢ of profit per $1 of sales in the year to September 2027
+N|Costs, leaving out bonus pay tied to fund results, of about $5.1B in the year to September 2027
+N|About $75M of cost savings in the year to September 2027
+N|Tax rate of 24% to 26% in the year to September 2027
+N|Private investment fundraising in the mid $30Bs in the year to September 2027
+G|Private investment goal for 2029|$100B|$150B|g
+G|Exchange traded fund goal for 2029|$93B|$200B|g
+G|Profit per $1 of sales, full year|about 24.5¢ a year ago|28¢|g
+G|Adjusted profit per share, full year|about $2.22 a year ago|$3.07|g
+OK|24.5|28% minus the 350 basis point rise the finance chief named
+OK|2.22|$3.07 divided by 1.383, the 38.3% rise he named
+
+@CRDO
+R|g|Sales More Than Doubled|Credo makes the cables and chips that connect computers inside AI data centers. In the three months to October 2026, sales were $540.2M, up 102% from a year ago and 13% from the quarter before, above its own forecast.
+R|g|A Record For Its Copper Cables|It shipped about 1 million of its active electrical cables, copper cables with chips inside that rarely fail. One large customer sped up orders and made up about 50% of all sales.
+R|g|Very Profitable|It kept 67.6¢ of every $1 of sales after making its products. Adjusted profit was $271.1M, up 15% from the quarter before.
+R|m|Official Profit Was Lower|Under standard accounting rules, our SEC numbers show profit of about $0.16B, well below the adjusted figure. The call did not walk through that gap.
+R|m|Stocking Up For Growth|It had $397.2M of goods on hand, up $84.2M in three months, to prepare for bigger sales. Cash rose to $872.6M.
+C|Light Based Cables Growing Fast|Its new optical modules, which send data with light over longer distances, should grow more than 10 times this business year. The copper cables should grow 50% to 60%.
+C|A Third Big Product Line|The boss said OmniConnect, chips that link AI processors to memory, should reach a pace of $1B a year of sales during the business year that starts May 2027. Its first customer is Positron.
+C|Customers Are Using What They Buy|The boss said customers give 12 month forecasts, and Credo sees their stockrooms every week. He said he sees no sign of customers sitting on extra stock.
+C|More Customers Testing Its Optics|It now works with more large cloud companies and smaller AI cloud firms on its light based modules, beyond the first four customers.
+C|What Analysts Worried About|Analysts asked whether longer links inside data centers will push out copper cables, why the profit margin dips next quarter, and how lumpy orders from one big customer are. The boss said he is not worried about copper.
+D|Barclays|What share of sales comes from optical products, now and next quarter?|The finance chief said "we aren't disclosing" it and talked about profit margins instead.|Optical products are the fast growing part and carry lower margins at first, so investors cannot see how big they are.
+N|Sales of $645M to $655M in the three months to January 2027
+N|Keeping 65¢ to 67¢ of every $1 of sales next quarter, as lower margin optics grow
+N|Operating costs of $100M to $105M next quarter
+N|Sales up more than 85% for the business year that ends April 2027
+N|OmniConnect at a $1B a year sales pace during the following business year
+G|Quarterly sales|$270M a year ago|$540.2M|g
+G|Adjusted profit|$236.3M last quarter|$271.1M|g
+G|Profit kept per $1 of sales after making products|67.6¢ this quarter|65¢ to 67¢ forecast next quarter|m
+
+@EG
+R|m|Profit Held Up Despite A Big Charge|Everest is an insurer that also insures other insurance companies, which is called reinsurance. Its operating profit was $7.62 per share this quarter. Our SEC numbers show net profit of $0.23B on sales of $3.71B, down from $4.32B a year ago as it shrinks and hands its retail insurance business to AIG.
+R|r|More Money Set Aside For Old Claims|It added about $600M to its money set aside for old injury and liability claims in reinsurance, on top of $200M last quarter. Most of it is for policies written in 2022 and earlier. Overall, old claims cost it $268M more than expected.
+R|m|It Chose Not To Book Some Gains|Old property claims came in better than expected, but it held back most of that gain to stay careful. The finance chief said "it was a management decision" not to release more.
+R|m|Storms And Quakes Cost $302M|Disasters cost $302M after recoveries, mostly from the Colombia earthquake and losses in the Middle East.
+R|g|Record Investment Income|It earned a record $634M from investing the money it holds, helped by $144M from private company stakes.
+R|g|Heavy Share Buybacks|It bought back about 1.3 million shares for $474M at about $374 each. With dividends it returned about $550M this quarter and over $1.4B so far this year.
+C|A Cushion Above The Estimate|The finance chief said its money set aside for claims is now over $850M above the middle estimate of its own experts, up about $300M since June.
+C|Shrinking Where Prices Are Weak|The boss said he is "fairly bearish" on reinsurance for injury and liability claims, blaming lawsuits in the US. It cut that business 18% and will not grow it until conditions improve a lot.
+C|Prices For Storm Cover Are Falling|The boss expects the January 1, 2027 renewals to be competitive, with lower prices for storm cover. He said current prices still pay well.
+C|Buybacks Of At Least $300M A Quarter|It sees $300M of buybacks each quarter as its minimum and expects to do more when it makes sense.
+C|What Analysts Worried About|Nearly every analyst asked about the reserve charge: whether it is the last one, how big the cushion really is, and whether gains from property claims are hiding problems. Others asked about debt that may lose its status as capital with regulators. The finance chief said he is "not worried" about the debt.
+D|Evercore|How big is the cushion in injury and liability reinsurance, as a share of the money set aside?|The finance chief said the estimate itself is now more careful and that it booked above it, but gave no number.|The size of the cushion in the business that keeps needing top ups is the key question for investors.
+N|Share buybacks of at least $300M every quarter
+N|Its specialty insurance unit paying out a bit less than it takes in, in claims and costs, in the near term
+N|A $30M a quarter payment from AIG to cover costs ended in September 2026
+N|More reserve reviews in the fourth quarter, for parts of international insurance and cyber
+G|Cushion above the middle estimate|about $550M in June 2026|over $850M|g
+G|Casualty reinsurance money added to old claims|$200M last quarter|about $600M|r
+G|Specialty insurance share of premiums lost to disasters|0.8% a year ago|3.5%|r
+OK|550|over $850M minus the $300M rise since June the finance chief named
+
+@FSLR
+R|m|Sales Fell, Profit Rose|First Solar makes solar panels, mostly in US factories. Sales were about $1.23B, down from $1.59B a year ago, a drop the call did not dwell on. Profit still rose to $5.30 per share from $4.24.
+R|g|Very High Margins|It kept about 58¢ of every $1 of sales after making its panels, helped by US tax credits for panels made at home.
+R|g|A Big Order Book|It has 44 gigawatts of panels under contract, worth about $13.5B, with deliveries through 2030.
+R|m|New Orders Were Slow|Since the last call it booked about 1.4 gigawatts in the US at about $0.36 per watt. Almost all of that was priced before new US tariffs on imported panels were announced in August.
+R|m|Less Sold In India|It cut its 2026 forecast for panels sold inside India by about 0.7 gigawatts, and orders for its overseas made panels stayed weak.
+R|g|Cash And A Buyback|It ended September with about $1.5B more cash than debt. Its board approved buying back up to $500M of shares.
+C|Tariffs Should Lift Prices|The boss said the new tariffs are a lasting change that favors panels made in the US. Since August it has raised prices in new talks, but he said customers are still working out what to pay.
+C|Customers Are Holding Off|Buyers are not rushing to order for 2029. The boss gave an example: a 2 gigawatt deal near signing stopped when a state put a freeze on the project.
+C|Malaysia Factory Decision Coming|It will decide in the first half of 2027 whether to run its Malaysia factory near full speed or shut it. The finance chief said either choice should not change profits much.
+C|New Factories And New Tech|A South Carolina site that finishes panels made in Vietnam opens in two steps, with the second in mid 2027. Spending on perovskite, a next generation solar material, rose to about $120M this year.
+C|What Analysts Worried About|Almost every analyst asked about prices after the tariffs: how high they can go, how fast orders return, and whether foreign rivals are rushing panels in early. Others asked about a lawsuit from a customer, Swift Current. The boss said it stands behind its warranty and will reply in court.
+N|Decision on the Malaysia factory in the first half of 2027
+N|India factory making 2.2 to 2.6 gigawatts of finished panels in 2027
+N|South Carolina making 2.2 to 2.5 gigawatts in 2027
+N|Perovskite test line in Ohio ready in the first half of 2027
+N|Up to $500M of share buybacks, with no end date
+G|Profit per share this quarter|$4.24 a year ago|$5.30|g
+G|Quarterly sales|$1.59B a year ago|about $1.23B|r
+G|Perovskite spending in 2026|about $100M planned|about $120M|m
+
+@HTHT
+R|g|Sales Up 11%|H World runs and franchises budget and mid priced hotel chains, mostly in China, plus Deutsche Hospitality in Europe. Sales rose 11.3% from a year ago to 7.8B yuan, about $1.10B.
+R|g|Franchise Fees Grew Fastest|Fees from hotels it manages or franchises for owners rose 25.7% to 4.2B yuan. It kept 59.8% of those fees as profit before overhead.
+R|m|Fewer Hotels Of Its Own|Sales from hotels it leases and runs itself fell 7.4% to 3.2B yuan as it closes them. Profit from those hotels still rose 9.8% thanks to cost cuts.
+R|g|Profit Up Faster Than Sales|Adjusted profit rose 31.5% to 2.0B yuan, or 25.8¢ of every $1 of sales. Our SEC numbers show profit of about $0.27B.
+R|m|Room Prices Up A Little|In China, the average room price rose 1.8%, the fifth quarter in a row of higher prices, even though extreme summer weather hurt travel. Room income per available room overseas was up just 0.1%.
+R|g|Lots Of Cash|It produced 1.6B yuan of cash from running the business and ended September with 18.6B yuan of cash, 10.6B yuan more than its debt.
+C|Forecast Raised Again|It now expects 2026 sales to grow 9% to 10%, with China up 13% to 14% and fees from franchised hotels up 22% to 23%.
+C|More Hotels, And More Closures|It opened 644 hotels in China this quarter and close to 1,700 so far this year, with 2,772 more in the pipeline. It will close a bit more weak hotels than it planned, as part of a two year push to raise quality.
+C|Spending For The Future|The finance chief said it will put money into talent, overseas growth and technology. Profit margins may move around in the short term because of that.
+C|AI For Pricing And Managers|The company uses AI to set room prices and gives hotel managers AI tools for daily work.
+C|What Analysts Worried About|Analysts asked what drove the higher forecast, how many hotels it will open and close next year, holiday travel demand, and profit margins in 2027. The company did not give numbers for 2027 openings or margins.
+N|Sales up 9% to 10% in 2026
+N|China sales up 13% to 14% in 2026
+N|Franchise and managed hotel fees up 22% to 23% in 2026
+N|Room income per available room up slightly for 2026, unchanged
+N|Hotel closures for 2026 slightly above its plan from the start of the year
+G|Quarterly sales|$0.95B a year ago|$1.10B|g
+G|Adjusted profit per $1 of sales|21.8¢ a year ago|25.8¢|g
+G|Adjusted profit before interest, taxes and wear on buildings per $1 of sales|36.1¢ a year ago|39.8¢|g
+OK|21.8|25.8% minus the 4 point improvement the finance chief named
+OK|36.1|39.8% minus the 3.7 point improvement the finance chief named
+
+@LYB
+R|g|A Strong Quarter From War Disruption|LyondellBasell makes plastics and chemicals used in packaging, cars and fuel. Sales were $8.50B, up from $7.73B a year ago, and profit was $2.54 per share. The war in the Middle East cut supply from rivals there and lifted prices.
+R|g|Profit Up Over 80%|Profit before interest, taxes and wear on factories was $1.5B, up over 80% from a year ago. It kept about 18¢ of that profit per $1 of sales.
+R|g|Fuel Additives Hit A Record|Its chemicals and fuel additives unit earned a record $795M, more than double the quarter before, because gasoline was tight.
+R|g|US Plastics Strong, Europe Weak|Its North American plastics unit earned $641M. The Europe, Asia and international plastics unit earned just $13M, hurt by weak prices and low water on the Rhine river.
+R|g|Lots Of Cash Came In|It brought in about $1.7B of cash from running the business and spent $303M on its plants. Cash rose about $600M to $3.2B even after repaying a 500M euro bond. Dividends were $224M.
+R|g|Selling An Old Refinery Site|It agreed to sell its closed Houston refinery site to Valero for $320.5M in cash. Valero takes on the cleanup and pension costs, which should help yearly cash by $50M to $100M.
+C|Prices Fading In October|Fuel additive profits were at records in September but have fallen steadily in October. The boss also pointed to normal year end slowdowns.
+C|Running Plants Slower|It plans to run its Europe and Asia plastics plants at about 60% in the fourth quarter, down from 65%, and its chemicals plants at about 75%, down from 85%. US plastics should run at about 85%.
+C|The Disruption Will Last|The boss said markets will take "quarters", not months, to return to how they were at the start of 2026.
+C|Careful With The Cash|It will repay a $900M bond in early 2027. The finance chief said the order is: stay investment grade, cut debt, keep plants safe, grow the dividend, and in time buy back shares to offset new ones.
+C|What Analysts Worried About|Analysts asked how long high fuel additive margins will last, whether plastic price increases will stick, rising ethane gas costs, China's plastic imports, and what to do with the extra cash.
+N|Close the refinery site sale by the end of 2026
+N|Repay a $900M bond in the first quarter of 2027
+N|$500M Cash Improvement Plan, mostly from lower spending on plants and fixed costs
+N|Tax rate at the upper end of its 2026 range
+N|Clearly better 2026 profit than in 2025 in its unit that blends plastics for cars and cables
+G|Chemicals and fuel additives profit|less than $397.5M last quarter|$795M|g
+G|Cash on hand|about $2.6B last quarter|$3.2B|g
+G|North American plastics plants running|about 90% this quarter|about 85% planned next quarter|m
+OK|397.5|$795M divided by 2, since it more than doubled
+OK|2.6|$3.2B minus the $600M rise the finance chief named
+
+@NWSA
+R|g|Sales Up 6%, Profit Up 19%|News Corp owns The Wall Street Journal and Dow Jones, the New York Post, Australian newspapers, HarperCollins books and home listing sites. In the three months to September 2026, sales rose 6% to $2.3B and profit from its businesses rose 19% to $403M.
+R|g|Profit Per Share Up|Profit was $0.29 per share, up from $0.20 a year ago. Adjusted, it was $0.28, up from $0.22.
+R|g|Dow Jones Keeps Growing|Dow Jones sales rose 8% to $630M and its profit rose 11% to $160M. Its service that helps banks check clients and follow rules grew 11%.
+R|g|Home Listing Sites Did Well|Sales from its home listing sites rose 10% to $529M and profit jumped 34% to $212M. REA in Australia grew 13% even though listings fell 2%. Realtor.com in the US grew 5%.
+R|g|Books Strong, Newspapers Flat|HarperCollins sales rose 9% to $582M and its profit rose 29% to $75M, with audiobooks up 13%. Sales at its newspapers outside Dow Jones slipped 1% to $540M as ads were weak.
+C|Talking With AI Companies|The boss said talks with AI companies to pay for its news are "progressing well". It already has deals with OpenAI and Meta, and he said the money will show clearly in results once new deals close.
+C|Readers Come Straight To Its Sites|The boss said its big sites get most visitors directly, not from search, so AI summaries hurt them less than sites full of recipes and lists.
+C|Buying Into An Irish Listing Site|It sold REA India and agreed to take a 35% stake in Distilled, a big online marketplace in Ireland, for 409M Australian dollars, about $290M.
+C|Dow Jones Profit Goal|The boss said Dow Jones is on track for its goal of $1B a year of profit.
+C|What Analysts Worried About|Analysts asked about AI deals, why cash flow was weaker this quarter, how much AI saves, and how search changes affect ad sales. The finance chief said weaker cash was timing: more sales came late in the quarter and spending on equipment came early.
+D|Huber Research|Can you put a number on how much AI saves the company each year?|The finance chief said "we are not quantifying cost savings" and gave examples of where AI is used.|Investors cannot tell how much AI is helping profit.
+N|Strong free cash flow for the year to June 2027, despite a weak first quarter
+N|Dow Jones reaching $1B a year of profit
+N|Higher revenue per digital subscriber during the year to June 2027
+N|Investment in Distilled of about $290M
+G|Profit per $1 of sales from its businesses|15.9¢ a year earlier|17.7¢|g
+G|Dow Jones profit per $1 of sales|24.6¢ a year ago|25.4¢|g
+G|Profit per share|$0.20 a year ago|$0.29|g
+OK|24.6|25.4% minus the 80 basis point rise named in the call
+
+@RGA
+R|g|Profit Of $8.49 Per Share|RGA insures life insurance companies against the cost of claims, which is called reinsurance. It earned an adjusted $736M before taxes this quarter, or $8.49 per share after tax. Our SEC numbers show sales of $7.55B, up from $6.20B a year ago, and net profit of $0.46B.
+R|g|Claims Came In Better|Death and health claims were $67M better than expected in real money terms. Because of accounting rules, the effect on reported profit was a $9M hit.
+R|g|Big Pension Deals|It closed four deals to take over company pension payments, worth over $800M of premiums. Premiums, leaving out those deals, grew 8.9% so far this year.
+R|g|Investments Paid Well|Riskier investments like private stakes returned about 15% a year this quarter, well above its 7% plan for 2026. New money is being invested at 6.31%.
+R|g|Cash Back To Owners|It returned $139M to owners: $75M of buybacks and $64M of dividends. It put $119M into buying blocks of existing policies from other insurers, and ended with about $1.8B of spare capital.
+C|Fixing Old Policies Adds Profit|Changes to old blocks of policies added $57M this quarter. The finance chief said such moves have lifted ongoing profit by about $10M to $15M a year.
+C|Strong Growth In Asia|The boss said Japan and Hong Kong, its two largest markets in Asia, are growing well, helped by new rules in Japan.
+C|A New Risk Chief|Chief risk officer Jonathan Porter retires in early 2027. Meyrick Douglas takes over on January 1, 2027.
+C|Small Exposure To Disability|Group disability, a worry at other insurers this quarter, is only about 2% of its main business in the US and Canada, and is running as expected.
+C|What Analysts Worried About|Analysts asked whether its 19.1% return on owners' money can last, how much capital growth needs, when better claims will show up in profit, and how it really makes its money. The finance chief said there will be some one time items.
+D|Dowling & Partners|Do you still need about $400M of capital a year to support new business, or has that grown?|The finance chief did not give a number and listed other ways it can grow profit.|Capital needed for growth decides how much is left for buybacks.
+D|Jefferies|Is it right that about 60% of profit comes from insurance risk, 35% from investing and 5% from fees?|The finance chief did not say and said more details will come "at an appropriate time".|Investors still cannot see clearly how the company makes its money.
+N|Profit per share growing 8% to 10% a year over the medium term
+N|Riskier investment returns in its 10% to 12% long term range for 2026, lower in the fourth quarter
+N|Paying out 20% to 30% of profit to owners over the medium term
+N|Tax rate of 22% to 23%
+N|Leaving the medical excess insurance business, rolling off starting in 2027
+G|Riskier investment returns this year|7% planned for 2026|about 12% so far|g
+G|Spare capital|higher last quarter, before repaying $400M of debt|about $1.8B|m
+G|Book value per share|start of 2021|$178.59, growing 10.2% a year|g
+
+@TME
+R|g|Sales Up 6%|Tencent Music runs China's biggest music apps, QQ Music and Kugou, and now the audio app Ximalaya. Sales rose 6% from a year ago to 8.9B yuan, about $1.33B.
+R|g|Music Subscriptions Up 9%|Money from paid memberships rose 9% to 5B yuan, helped by Ximalaya and more people paying for its top tier plan, called SVIP.
+R|g|Concerts And Merchandise Growing|Sales from ads, concerts, fan goods and similar services rose 12% to 2.7B yuan, mostly from artist merchandise and live shows.
+R|m|Profit Flat|Profit was 2.2B yuan, about the same as a year ago. It kept 42.8% of sales after paying for content, down from 43.5%, because concerts and goods earn less than subscriptions.
+R|m|Costs Up With Ximalaya|Operating costs were 17.1% of sales, up from 15.5%, mostly from adding Ximalaya.
+R|g|Buying Back Shares|It bought back 34.7 million shares for $300M this quarter. Cash and short term investments were 51.5B yuan at the end of September.
+C|Ads Are Weak|The bosses said ad sales face pressure from a weak economy and competition for users, and they expect that to continue, as advertisers cut budgets.
+C|Fighting AI Copycat Songs|The chairman said low quality and unauthorized AI made songs hurt subscription money. The company is taking legal action, and he said plays of AI songs are very low and falling.
+C|Fan Business Beat Its Plan|The chairman said concerts and fan goods are doing better than the company expected and should grow even faster in the fourth quarter, with more Korean and overseas artists in 2027.
+C|Traffic From WeChat Videos|Tencent's WeChat video feature now sends users straight into QQ Music and Kugou. The boss said users who arrive this way stay about as well as others.
+C|What Analysts Worried About|Analysts asked about growth and profit in 2027, the ad slowdown, how Ximalaya is doing, and competition for paying subscribers and concerts. The chairman said profit margins may move a little as the lower margin fan business grows.
+N|Fan goods and concert business growing faster in the fourth quarter than in the third
+N|More SVIP growth in 2027
+N|Ximalaya sales growing in 2027, which the boss said he is confident about
+N|Finish its 2025 share buyback program on time
+N|Ad sales still under pressure
+G|Profit kept per $1 of sales after content costs|43.5¢ a year ago|42.8¢|m
+G|Operating costs per $1 of sales|15.5¢ a year ago|17.1¢|r
+G|Cash and short term investments|44.2B yuan in June 2026|51.5B yuan|g
+
+@WY
+R|m|Small Profit, Better Than Last Year|Weyerhaeuser owns large US forests and makes lumber and wood panels. Profit was $61M, or $0.08 per share, on sales of $1.9B. Profit before interest, taxes and wear on mills and forests was $248M, up 14% from a year ago.
+R|g|Forests Did Well|Its forest business earned $133M before those costs, up 8% from last quarter, mostly from selling more logs in the South.
+R|m|Land Sales Were Lumpy|Its land sales unit earned $86M before those costs, $43M less than last quarter, because of the timing of real estate sales.
+R|r|Wood Panels Lost Money|Wood products earned $91M before those costs, down $38M from last quarter. Lumber earned $69M, but the OSB panel business lost $18M as home building stayed weak.
+R|r|War Pushed Up Fuel Costs|The finance chief said the Middle East conflict now costs about $20M to $25M a month in fuel and freight, up from about $10M expected at first. It passes about half of that on.
+R|m|Cash And Debt|It brought in $193M of cash from the business and paid $151M of dividends and about $10M of buybacks. It had about $350M of cash and $5.4B of debt.
+C|Selling Some Forests|It agreed to sell about 81,000 acres in Arkansas for $146M. With that, it has about $450M of land sales so far this year, and part of the money will go to buybacks.
+C|China Tariff On Logs Ending|After talks between President Trump and President Xi, the company understands China's 10% tariff on US logs will be removed soon. It expects three ships of logs to China in the fourth quarter.
+C|Data Centers On Its Land|The boss said it is in talks about seven or eight sites for data centers and is working on permits and power for them.
+C|New Projects|A new plant in Monticello, Arkansas, for engineered wood starts up in mid 2027. Its carbon and land business has sold about 340,000 carbon credits this year.
+C|What Analysts Worried About|Analysts asked about weak home building, when the wood panel market will recover, fuel costs, how much it will spend in 2027, and the price it got for the Arkansas land. The boss said he cannot say when the OSB market will turn.
+D|Truist Securities|How much stock will you buy back in the fourth quarter?|The finance chief said "we're not going to get into the specifics" and only said part of the Arkansas money will go to buybacks.|Buybacks are a big part of how the company says it will use land sale money.
+N|Forest profit in the fourth quarter about the same as the third
+N|Land sales unit profit before costs about $45M lower in the fourth quarter
+N|Wood products profit moderately lower in the fourth quarter, before price changes
+N|About $250M spent on Monticello in 2026, and about $375M on other plant spending
+N|Monticello plant starting in mid 2027
+G|Fuel and freight cost from the war|about $10M a month expected at first|about $20M to $25M a month|r
+G|Spending on Monticello in 2026|$300M first plan|about $250M|m
+G|Regular plant spending in 2026|$400M to $450M a year plan|about $375M|m

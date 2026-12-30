@@ -1,0 +1,236 @@
+@BAX
+R|g|Sales Grew 5%|Baxter sold about $3B in three months, 5% more than a year earlier.
+R|g|Surgery Products Led|Advanced Surgery, products used during operations, grew 12% to $342M. Mixing drugs for hospitals grew 9%.
+R|r|Injected Drugs Slipped|Sales of injected drugs fell 3%, because of lower prices and production problems at its Round Lake plant.
+R|r|Less Profit Per Share|Adjusted profit was $0.58 a share, 16% less than a year earlier. It kept 38.3¢ of every $1 after making its products, 1.1¢ less than a year ago.
+R|g|Strong Cash, Less Debt|Spare cash was $448M in the quarter. It paid $600M in cash to retire $854M of debt.
+R|m|Official Profit Looks Better|Under official accounting rules it earned $0.29B. That includes a one-time gain of $253M from buying back that debt cheaply, which the company leaves out of its own figures.
+C|A Warning From The FDA|The US drug regulator sent a warning letter about the Round Lake plant. Baxter will stop making one family of antibiotics there at the end of October 2026. Those bring about $50M of sales and $30M of operating profit in 2026.
+C|A Better Year Than Planned|It now expects 2026 sales to grow 3% to 4% without currency effects, up from 2% to 3%. Profit should be $2.05 to $2.15 a share.
+C|A New Finance Chief|John Rogers started on October 1st, 2026. He said salaries and electronics will cost more in 2027, but there are savings too. Numbers come in February 2027.
+C|Debt First, Deals Later|The goal is debt of about 3 times its yearly profit by the end of 2026. Only then will it look harder at buying other companies.
+C|What Analysts Worried About|2027. Several analysts asked how much the antibiotic exit, higher costs and import taxes will cut next year's profit. Baxter gave no number.
+D|Evercore ISI|Will rising costs, import taxes and the antibiotic exit cut 2027 margins by a couple of points?|That there are pluses and minuses, and that it is "not going to get drawn" on the net effect before February.|Next year's profit hangs on this, and for now nobody outside the company can size it.
+D|Raymond James|How much did supply problems in the drug business cost this year?|That it is not giving that number in total.|It would show how much of the lost antibiotic sales can be made up elsewhere.
+D|UBS|How big is the effect of the problem at an outside manufacturer, and is it fixed?|That progress was made, but it is not giving an overall impact.|Without a size, you can't tell how much it still holds back sales.
+S|One straight answer: asked about the last three months of 2026, Baxter said sales growth and profit margin should look much like this quarter.
+N|Sales up 3% to 4% in 2026, not counting currency
+N|Profit of $2.05 to $2.15 a share in 2026
+N|Debt of about 3 times yearly profit by the end of 2026
+N|A full forecast for 2027 in February 2027
+G|Profit forecast for 2026|$1.95 to $2.15 a share|$2.05 to $2.15|g
+G|Sales growth forecast for 2026, without currency|2% to 3%|3% to 4%|g
+G|Kept of every $1 after making its products, against a year ago|39.4¢|38.3¢|r
+E|What did not change: it still expects to keep 13% to 14% of its sales as operating profit in 2026.
+OK|39.4|38.3% now plus the 110 basis point drop, both from the call
+OK|1.1|110 basis points from the call
+
+@CRBG
+R|g|Profit Per Share Up 27%|Corebridge earned $1.22 a share on its own operating measure, 27% more than a year earlier.
+R|g|Retirement Savings Sold Well|It sold $4.5B of retirement savings products to individuals, 17% more than the quarter before and its best quarter of 2026.
+R|g|More Money In Than Out|More than $1B more came in from customers than went out.
+R|m|A One-Time Hit|A yearly review of its assumptions and a one-time fee fix cut profit by $107M.
+R|m|Few Pension Deals|It took over only $156M of company pension plans this quarter. It has already won more than $1.5B for the next three months.
+R|g|Cash Back To Owners|It returned $295M through dividends and buying back its own shares.
+C|The Big Merger|Corebridge is merging with Equitable. All federal approvals are in, and it still aims to close by the end of 2026. The new company should serve about 10 million customers.
+C|Savings From The Merger|It has found over $100M of yearly cost savings that start in the first half of 2027. The goal is at least $500M a year by the end of 2028.
+C|Higher Rates Help, Slowly|New investments earn 6.1%, while the ones that run out earned 5.7%. Its main interest income should stop shrinking by the end of 2026.
+C|A Strong October|The boss said October annuity sales were very strong. He expects well over $1B more coming in than going out in the last three months of 2026.
+C|Loans To AI Data Centers|About 3.5% of its main investments are tied to data centers and tech. It says almost all of it is high quality, and $3.4B comes due within three years.
+C|What Analysts Worried About|Customers cashing out. Several asked if higher rates will make more people leave their annuities early. The company said some will, slowly, because early exits cost a fee.
+S|One straight answer: asked about press reports that state rules could hold up the merger, the boss said plainly that this is "not true".
+N|Close the Equitable merger by the end of 2026
+N|More than $100M of yearly savings in the first half of 2027
+N|At least $500M of yearly savings by the end of 2028
+N|Well over $1B more money in than out in the last three months of 2026
+N|An investor day with more detail in the second quarter of 2027
+G|Retirement products sold to individuals, against the quarter before|$3.8B|$4.5B|g
+G|Profit on owners' money, against a year ago|10.3%|12.1%|g
+E|What did not change: it still expects $2.55B of its main interest income for 2026.
+OK|3.8|4.5 billion divided by 1.17, both from the call
+OK|10.3|12.1% minus the 180 basis point rise, both from the call
+
+@DTM
+R|g|Steady Earnings|Profit before interest, taxes and wear on its pipes was $301M, $4M less than the quarter before.
+R|g|Sales Up|It took in $0.34B, against $0.31B a year earlier.
+R|g|Three New Projects|It approved about $0.4B of new pipeline projects, mostly to bring gas to power plants in southern Indiana.
+R|m|Less Gas In The Northeast|Collecting gas from wells earned $6M less than the quarter before, because less gas flowed in the Northeast.
+R|g|Dividend Held|It pays $0.88 a share, the same as the quarter before.
+C|A Better 2026|It raised its forecast for this year's profit before interest and taxes to $1.185B to $1.225B, 7% growth at the middle. Cash left for owners should be $860M to $890M.
+C|Power Plants Want Gas|The new MIST S1 project makes its Midwestern pipeline 20% bigger, backed by 20-year contracts with utilities. A short new pipe will feed a new 900 MW power plant.
+C|Money Already Promised|$2.4B is now committed to projects, 70% of its five-year list. It approved $800M in the last three quarters alone.
+C|Debt Stays Low|Debt should be about 2.8 times a year of profit by the end of 2026.
+C|What Analysts Worried About|How big the next MIST phases could get for 2030 and 2031. The company said it is talking to more customers but gave no size.
+D|Wells Fargo|If the next MIST phase is large, where will the gas come from, and is the Vector expansion tied to it?|That it will not go into the details, "for competitive reasons".|Supply is what makes a bigger expansion possible, so investors can't judge its size yet.
+S|One straight answer: asked whether lower Northeast volumes will cost money, the company said no, they are still well above the minimums customers pay for.
+N|$1.185B to $1.225B of profit before interest and taxes in 2026
+N|$860M to $890M of cash for owners in 2026
+N|Debt about 2.8 times a year of profit by the end of 2026
+N|A full 2027 forecast on its year-end call
+N|Grow the dividend in step with profit
+G|Profit before interest and taxes, against the quarter before|$305M|$301M|m
+G|Money committed to projects, nine months ago and now|$1.6B|$2.4B|g
+E|What did not change: its early range for 2027 profit.
+OK|305|301 plus the 4 million decrease, both from the call
+OK|1.6|2.4 billion divided by 1.5, after the 50% increase from the call
+
+@FROG
+R|g|Sales Up 31%|JFrog sold $179.2M, above the top of its own forecast.
+R|g|Cloud Up 60%|Its cloud service brought in $101.5M, 57% of all sales.
+R|g|Bigger Customers|112 customers now pay more than $1M a year, up from 71 a year ago.
+R|g|More Profit|Its own operating profit was $40.7M, or 22.7¢ of every $1 sold, up from 18.7¢.
+R|g|Lots Of Spare Cash|Spare cash was $66.5M, against $28.8M a year earlier.
+R|m|Official Numbers Are Thinner|Under official accounting rules, operating profit was about zero and the final profit about $10M. The company's own figure leaves out some costs.
+C|A $76M Deal|A large telecom company signed a multi-year deal worth $76M. Still, no customer brings more than 3% of sales.
+C|AI Makes More Files|JFrog stores and checks the software packages that programs are built from. AI writes more software, so there are more packages to store and protect.
+C|Higher Forecast Again|It now expects $680M to $682M of sales in 2026, 28% growth. Next quarter should bring $183M to $185M.
+C|Security Sells|Security products drove much of the growth, but JFrog will only give their numbers at the end of the year.
+C|What Analysts Worried About|Whether AI companies could build their own version. JFrog said Anthropic and OpenAI are both its customers.
+D|Guggenheim|How much did the $76M telecom deal add to cloud sales this quarter?|That it is "not going to go into the math" of that deal.|Without it, you can't tell how much of the cloud jump came from one customer.
+D|Cantor|Can you put a number on AI use against normal software work?|That it is not ready to share the breakdown yet.|AI is the main story the company tells, so a number would show how big it really is.
+D|RBC|How high can the rate at which customers grow their spending go next year?|That the focus is on 2026 and it will say more next quarter.|That rate drives future sales.
+N|$183M to $185M of sales next quarter
+N|$36.2M to $38.2M of its own operating profit next quarter
+N|$680M to $682M of sales in 2026
+N|Cloud growth of 52% to 54% in 2026
+G|Operating profit of every $1, against a year ago|18.7¢|22.7¢|g
+G|Customers paying over $1M a year|71|112|g
+G|Signed orders not yet delivered, against a year ago|$507.5M|$812M|g
+OK|507.5|812 million divided by 1.6 after the 60% rise, both from the call
+
+@HST
+R|g|Rooms Earned More|Revenue per available room rose 8.8% at its comparable hotels.
+R|g|Profit Up|Its own profit measure was $347M, up 8.8%. Profit per share for owners was $0.39, up 11.4%.
+R|g|It Kept More|Hotels kept 25.2¢ of every $1 as profit, 0.9¢ more than a year earlier.
+R|g|Business Travel Returned|Money from business travelers rose 9%, and from all individual travelers about 12%.
+R|m|Storms In Hawaii|Storms will cost about $10M of profit this year, $7M of it on Maui.
+R|m|Official Profit|Under official accounting rules it earned $0.07B on $1.35B of sales.
+C|Two New Hotels|It bought the one Hotel Brooklyn Bridge for $202M and the Renaissance hotel in Plano, near Dallas, for about $172M.
+C|A Better Year|It now expects room revenue up about 6.75% in 2026 and its profit measure at $1.865B, $35M more than before.
+C|Maui Is Coming Back|Maui hotels should earn $122M in 2026. Room revenue there should rise 15% in the last three months of 2026.
+C|Big Renovations|By 2029 it will have spent about $2B renovating 34 hotels, which bring more than 60% of its hotel profit.
+C|What Analysts Worried About|Whether 2027 can grow after the World Cup. Host said group bookings for 2027 are up 6% and the World Cup was only worth $15M to $17M.
+W|The 2026 forecast from February 2026|Room revenue forecast raised by 4 points and profit by $95M since then|g|Beat It
+S|One straight answer: asked how much the World Cup helped, the finance chief gave a number, $15M to $17M of profit, and said it can be made up in 2027.
+N|Room revenue up about 6.75% in 2026
+N|$1.865B of its profit measure in 2026
+N|Group bookings for the last three months of 2026 up nearly 10%
+N|A 2027 forecast in February 2027
+G|Its 2026 profit forecast, last quarter and now|$1.83B|$1.865B|g
+G|Kept as hotel profit of every $1, against a year ago|24.3¢|25.2¢|g
+E|What did not change: a dividend of $0.20 a share.
+OK|1.865|1,865 million from the call, written in billions
+OK|1.83|1.865 billion minus the 35 million raise, both from the call
+OK|24.3|25.2% minus 90 basis points, both from the call
+OK|0.9|90 basis points from the call
+
+@LEN
+R|r|Fewer Homes Than Promised|Lennar handed over 19,448 homes, below its own forecast of 22,000 to 23,000.
+R|r|Orders Fell Short|It signed 15,954 new orders, well below the 19,500 to 20,500 it expected.
+R|r|Thin Margins|It kept 12.2¢ of every $1 after building the homes. Without $163M of write-downs on land, 14.4¢.
+R|r|Big Discounts|Discounts and extras for buyers reached 12.8% of the price, up from 12% last quarter.
+R|r|Almost No Profit|The final profit was $14M, or $0.06 a share. Without one-time items, $0.79.
+R|g|Cash Came In|Homebuilding brought in $632M of cash. It ended with $1.3B in cash and no money borrowed on its credit line.
+C|The Market Got Worse|Mortgage rates hit about 7.5% in October 2026. A typical home now takes about 44% of a typical household's income.
+C|Discounts Stopped Working|The boss said more discounts no longer brought more buyers, so Lennar will not push sales as hard.
+C|A Smaller Plan|It expects about 70,000 homes in its 2027 fiscal year, against 77,670 in 2026.
+C|A Weak Start|For the next three months it expects about 16,000 orders, 15,500 homes handed over at about $350,000 each, and about 11¢ kept of every $1.
+C|Everything Is Under Review|The dividend, charity gifts and share buybacks are all being looked at. Nothing was announced.
+C|What Analysts Worried About|Cash. Three questions asked about costs, the dividend and buybacks. The answer each time was that everything is "under the microscope".
+D|UBS|Where will the big drop in selling and office costs next quarter come from?|That every part of the business is being looked at and it comes from many items.|A cost cut that size needs real actions. The answer named none.
+D|UBS|When would you rethink the dividend and the charity gifts?|That they will be considered, and that it is making no announcement today.|Owners can't tell if the dividend is safe.
+D|Melius Research|What about cash and buying back shares this year?|That everything is "under the microscope".|It stopped buying back shares this quarter, and gave no plan.
+W|22,000 to 23,000 homes handed over|19,448|r|Missed It
+W|19,500 to 20,500 new orders|15,954|r|Missed It
+W|Keep 15.5¢ to 16¢ of every $1 after building|12.2¢|r|Missed It
+N|About 16,000 new orders next quarter
+N|About 15,500 homes at about $350,000 each next quarter
+N|About 11¢ kept of every $1 next quarter
+N|About 70,000 homes in its 2027 fiscal year
+G|Mortgage rate, against a year ago|6.22%|7.2%|r
+G|Kept of every $1 for the full year|17.7¢|14.7¢|r
+G|Discounts as part of the price, against last quarter|12%|12.8%|r
+E|What did not change: Lennar still owns only 3% of its land and controls the rest through partners.
+
+@NTNX
+R|g|Record Sales|Nutanix sold $772M, 15% more than a year earlier and above its forecast of $755M to $765M.
+R|g|Subscriptions Grew|Yearly subscription value reached $2.63B, up 15%.
+R|g|Record Profit|Its own operating profit was 32.1¢ of every $1, against a forecast of 26¢ to 28¢. Under official rules it earned $144M.
+R|g|Spare Cash|$209M of spare cash, or 27¢ of every $1 sold.
+R|m|Orders Slipped|Signed orders fell a little against a year ago. Existing customers spent 105% of what they spent a year earlier, a bit less than the quarter before.
+C|The Boss Is Leaving|CEO Rajiv Ramaswami will step down once a successor is found. He stays until then, and as an adviser after.
+C|Same Sales Forecast|It kept its forecast of $3.18B to $3.23B for this fiscal year. It raised the profit forecast to 24.5¢ to 25.5¢ of every $1.
+C|Next Quarter|It expects $820M to $830M of sales. The quarter after should be lower, a normal seasonal dip.
+C|Servers Cost More|Shortages of memory and chips keep server prices high. Customers who buy Nutanix software need those servers.
+C|What Analysts Worried About|Fewer new customers and weaker orders. The finance chief said a reshuffle of sales accounts caused it and that it is temporary.
+D|William Blair|Can you give numbers on deals that use other companies' storage?|That it is not putting out specific numbers now.|The company calls this a big growth driver, but gave no way to measure it.
+N|$820M to $830M of sales next quarter
+N|27¢ to 28¢ operating profit of every $1 next quarter
+N|$3.18B to $3.23B of sales this fiscal year
+N|$875M to $975M of spare cash this fiscal year
+G|Profit forecast for the year, of every $1|24¢ to 25¢|24.5¢ to 25.5¢|g
+G|Sales forecast for the year|$3.18B to $3.23B|The same|m
+E|What did not change: its sales forecast for the full year.
+OK|24|24.5% minus the 50 basis point raise, from the call
+OK|25|25.5% minus the 50 basis point raise, from the call
+
+@REG
+R|g|Rent Income Up 5.1%|Income from the same shopping centers rose 5.1%.
+R|g|Record Full|Its centers are 97% leased, a record. Small shops are 94.6% leased.
+R|g|Higher Rents|New and renewed leases paid 12% more cash rent than before. Renewals alone, 15%.
+R|g|Building More|Projects under construction are worth about $680M and should earn about 9% a year.
+R|g|Dividend Up 6%|It raised the dividend by 6%.
+C|A Better 2026|It now expects same-center income to grow 4.25% or more, and its profit per share to grow 5.7%.
+C|An Early Look At 2027|Income growth should be in the mid 3% area. Refinancing debt early in 2027 will cut profit growth by 1.5 to 2 points.
+C|No Buybacks For Now|Building new centers earns more than buying back shares, the boss said.
+C|Grocers Still Matter|Kroger plans more stores, which can mean more building for Regency. Its Albertsons stores do better than average, it said.
+C|What Analysts Worried About|Why growth slows in 2027. The finance chief said the centers are nearly full, so occupancy can't rise much more.
+D|Barclays|What rent does a brand new center need to make sense, against the $38 you get now?|That it depends too much on the market and the site to say.|It shows how long new competition stays away. No range was given.
+N|Same-center income up 4.25% or more in 2026
+N|Profit per share up 5.7% in 2026
+N|About $400M of new projects started in 2026
+N|Same-center income up in the mid 3% area in 2027
+G|Growth from base rent, against last quarter|3.7%|4%|g
+G|Same-center income growth, 2026 and the early 2027 look|4.25%|mid 3%|m
+E|What did not change: the full 2027 forecast still comes in February 2027.
+
+@TEM
+R|g|Sales Up 23%|Tempus sold $411.5M, 23% more than a year earlier.
+R|g|Cancer Tests Boomed|Cancer tumor tests brought $172.6M, up 28%, with 32% more tests.
+R|g|Data Sales Up 33%|Selling data to drug companies brought $108.1M.
+R|m|Inherited Risk Tests Slowed|Tests for inherited cancer risk brought $111.3M, as last year's sudden jump fades.
+R|r|Still A Loss Officially|Under official accounting rules it lost money: about $0.06B before interest and taxes, and about $0.01B in total. The call only talked about its own profit measure, $25.6M.
+R|g|Plenty Of Cash|$854.4M in cash and investments.
+C|A Higher Forecast|It now expects $1.60B to $1.605B of sales in 2026, and about $65M on its own profit measure.
+C|Buying Personalis|Tempus is buying Personalis, which makes a test that finds cancer left after treatment. Those tests lose money today. Shareholders vote on November 30th, 2026.
+C|Big Drug Company Deals|Deals with Bristol Myers Squibb and Pathos should bring $192.5M of extra data sales over about five years.
+C|Higher Test Prices|After an FDA approval, Tempus gets paid more for its main tumor test from January 1st, 2027. It expects almost $750 more per test over the next couple of years.
+C|What Analysts Worried About|Profit. Asked when margins will rise, the finance chief said two thirds of extra gross profit still goes back into the business.
+N|$1.60B to $1.605B of sales in 2026
+N|About $65M on its own profit measure in 2026
+N|$192.5M of extra data sales over about five years
+N|Higher pay for its main tumor test from January 1st, 2027
+G|Sales, against a year ago|$334.6M|$411.5M|g
+G|Data sales, against a year ago|$81.3M|$108.1M|g
+OK|334.6|411.5 million divided by 1.23, both from the call
+OK|81.3|108.1 million divided by 1.33, both from the call
+
+@WTRG
+R|g|Profit Up 9%|Essential earned $0.36 a share, 9% more than a year earlier. Without merger costs, $0.38.
+R|g|Rate Increases Helped|Approved price increases and surcharges added $0.06 a share.
+R|g|Costs Fell|Running costs fell by about $900,000, even with $4.9M of merger costs.
+R|g|Record Spending On Pipes|It has spent about $1.1B so far this year and plans a record $1.7B for 2026.
+R|m|Sales Up A Little|It took in $0.51B, against $0.48B a year earlier.
+C|Merging With American Water|Settlements are done in Pennsylvania, North Carolina and Texas. It expects to close by the end of March 2027.
+C|No More Long-Term Forecast|It stopped giving a long-term profit forecast. The team after the merger will set that.
+C|A Gas Price Increase|A judge recommended about $105M more yearly revenue in its Pennsylvania gas case.
+C|Buying Small Systems|Signed deals worth about $290M would add about 208,000 customers.
+C|What Analysts Worried About|The elections and state approvals. The boss said the company knows people on both sides and is still digesting the results.
+D|UBS|Does the big PFAS settlement from yesterday affect you? PFAS are long-lasting chemicals in water.|That it has no view yet and will get back to him.|Cleaning these chemicals out of water can cost utilities a lot.
+N|Close the American Water merger by the end of March 2027
+N|$1.7B invested in 2026
+N|At least $8.7B invested over the next five years
+N|A Pennsylvania decision likely right after the start of 2027
+G|Profit per share, against a year ago|$0.33|$0.36|g
+G|Profit per share without merger costs, against a year ago|$0.33|$0.38|g
+E|What did not change: the quarterly dividend, paid for more than 80 years in a row.

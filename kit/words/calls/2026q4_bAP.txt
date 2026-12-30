@@ -1,0 +1,221 @@
+@AVY
+R|g|Sales Up 4% Without Currency And Deals|Avery Dennison makes labels, sticky materials and smart tags. Sales rose 5% to $2.3B. Without currency swings and a purchase, sales grew 4%.
+R|g|Profit Per Share Up 2%|Adjusted profit was $2.42 per share, up 2% from a year ago and above its own plan. Customers using up stock they had built earlier cost about $0.15 per share.
+R|m|Kept A Bit Less Of Each Sale|It kept 15.8¢ of every $1 of sales before interest, taxes and wear on machines, less than a year ago. The main reason: it passed higher raw material costs on to buyers, which makes the share look smaller.
+R|g|Clothing Tags Strong, Shipping Weak|Sales to clothing and store brands rose about 10%. Sales for shipping companies fell by double digits after big gains in 2025.
+R|g|Strong Cash|It brought in $246M of free cash this quarter and $716M so far this year. It paid $75M in dividends and bought back $60M of its own shares.
+C|Smart Tags For Fresh Food|Its RFID tags, labels with tiny radio chips that let stores track each item, are being rolled out or tested by three large grocers. The Walmart fresh food rollout moved slightly later, with the real ramp starting in 2027.
+C|Double Digit Growth Still Expected|The CEO still expects smart tag sales to grow by double digits over the next couple of years.
+C|Customers Using Up Stock|Customers in Europe built up stock in the spring and are now using it up. The company expects that to be mostly over by the end of 2026.
+C|More Savings From Cuts|Savings from cost cutting are now above $65M this year, up from $50M at the start of the year. The finance chief said about $0.20 per share carries into 2027.
+C|What Analysts Worried About|Analysts asked about thinner margins, raw material costs, cautious shoppers, the slower Walmart rollout, and why spending on buildings and machines is lower. The finance chief said that is mostly timing.
+N|Adjusted profit of $10.10 to $10.24 per share in 2026
+N|Sales up about 5.5% in 2026, about 3.5% without currency and deals
+N|Free cash above 100% of net profit in 2026, with about $240M spent on buildings and machines
+N|Customer stock cutting mostly over by the end of 2026
+N|Double digit growth in smart tags over the next couple of years
+G|Sales|$2.22B a year ago|$2.33B|g
+G|Savings target from cost cutting for 2026|$50M at the start of the year|over $65M|g
+
+@CG
+R|g|One Of Its Best Quarters|Carlyle is a private investment firm. Its main profit measure, distributable earnings, was $433M or $1.12 per share, up 17% from a year ago.
+R|g|Selling Investments Paid Off|Its share of profits from selling client investments was $100M, five times a year ago.
+R|m|Steady Fees|Fees for managing funds were $547M this quarter. Profit from fees was $293M, keeping 47¢ of every $1.
+R|g|More Money Coming In|Clients put in $11B this quarter and $41B so far this year. Assets it manages reached $479B.
+R|r|A Small Loss Under Standard Rules|Our SEC numbers show a net loss of $8M, or $0.02 per share, under standard accounting rules. The call did not mention it and spoke only of its own adjusted measures.
+R|g|Fewer Shares|It bought back or held back 15 million shares so far this year, and its share count is down about 2%. It pays a $0.35 dividend each quarter.
+C|A Big Fundraising Cycle Ahead|The bosses say they are at the start of a "super cycle" of raising new flagship funds. Money already raised but not yet charging fees is $28B, which should bring more than $230M a year in new fees.
+C|A Strong End To 2026 Expected|It expects at least $20B of new client money in the last three months of 2026, including a $5B insurance deal with Unum Group, for about $60B in the year.
+C|Fee Growth Muted This Year|The CEO said profit from fees will grow around mid single digits in 2026, maybe 1% or 2% either side.
+C|A Bank Loan Deal|It agreed a $7.7B deal to take on a set of loans from Truist, a bank. The finance chief said it puts none of Carlyle's own money at risk.
+C|What Analysts Worried About|Analysts asked how fast fee growth picks up in 2027 and 2028, how the next big buyout fund is going, lighter deal fees this quarter, and higher interest rates.
+D|Evercore|How much of the fee growth in 2027 and 2028 is in Carlyle's own control, and how much depends on markets?|The CEO said "we are not going to unpack that completely" and promised a more detailed update at some point in 2027.|Fee growth is the main promise of the plan, and the split stayed unknown.
+D|Barclays|How is the newest flagship buyout fund going, and will it raise more than the last one?|The CEO said they are "really constrained" in what they can say, and pointed to a first close in the next couple of months.|This fund is a big part of the promised fee growth.
+N|At least $20B of new client money in the last three months of 2026
+N|About $60B of new client money in 2026
+N|More than $230M a year of new fees once raised money starts charging, usually over 12 to 24 months
+N|A first close of the new buyout fund in the next couple of months
+N|Profit from fees in 2026 the highest in the firm's history
+G|Distributable earnings per share|about $0.96 a year ago|$1.12|g
+G|Profit from selling investments|about $20M a year ago|$100M|g
+OK|0.96|1.12 divided by 1.17, since it grew 17%
+OK|20|100 divided by 5, since it grew five times
+
+@DOCU
+R|g|Sales Up Almost 10%|DocuSign makes software to sign and manage contracts. Sales from August to October 2026 were $897M, up 9.6% from a year ago.
+R|g|Most New Business In Five Years|It added more new yearly contract value than in nearly five years. Customers paying over $300,000 a year grew nearly 15% to more than 1,300.
+R|g|New Platform Catching On|IAM, its newer platform that also reads, stores and tracks contracts, reached 17.4% of yearly recurring sales, up from 15.1% last quarter.
+R|g|More Profit|It kept a record 33.4¢ of every $1 as adjusted operating profit. Under standard rules it earned $0.57 per share, up 43%.
+R|g|Lots Of Cash, Fewer Shares|Free cash was $331M. It spent $275M buying back shares, and the share count fell 6% in a year. It has no debt.
+C|Built For AI Assistants|DocuSign connects to AI chat tools like Claude, ChatGPT and Gemini. Accounts using that link each month tripled from July to October.
+C|Customers Spend More After Upgrading|The finance chief said customers who first move to IAM spend on average over 30% more.
+C|A Small Purchase|It bought Suplari, a small AI company that studies company purchasing, in early November 2026.
+C|Security And Government|The CEO said it is speeding up work on stronger encryption and will invest more next year in serving federal customers.
+C|What Analysts Worried About|Analysts asked whether AI tools help or hurt DocuSign, how much more IAM customers pay and why, and why growth outside the U.S. slowed a little.
+D|U.S. Bancorp|How much of the contract value up for renewal this year moved to IAM?|The finance chief said "we don't break out" that percentage, and only said those talks happen all the time.|It is the clearest sign of how fast customers are upgrading.
+D|Baird|What drives the extra 30% IAM customers pay, and is it the same for big companies?|The finance chief said "I'm not going to unpack" it by segment and spoke in general about more value.|The upgrade is the main growth story, so what drives it matters.
+N|Sales of $910M to $912M from November 2026 to January 2027
+N|Sales of $3.513B to $3.515B for the year ending January 2027, up 9%
+N|Yearly recurring sales growing 9.0% to 9.25% this fiscal year
+N|IAM at 19% to 20% of yearly recurring sales by January 2027
+N|Adjusted operating profit of 30.8% to 31.3% of sales next quarter
+G|IAM share of yearly recurring sales|15.1% last quarter|17.4%|g
+G|Growth of yearly recurring sales|8.0% last fiscal year|9.0% to 9.25% expected|g
+G|Sales|$0.82B a year ago|$0.90B|g
+
+@FICO
+R|g|Sales Up 27%|FICO makes the FICO credit score and software for banks. Sales from July to September 2026 were $657M, up 27%. For the full fiscal year they were $2.535B.
+R|g|Scores Lead|Score sales were $414M, up 33%, mainly from lenders.
+R|g|Software Growing Too|Software sales were $243M, up 19%. Its newer platform grew 84%, while older software fell 12%.
+R|g|Profit Up|Under standard rules it earned $8.12 per share, up 26%. Its adjusted profit was $11.10 per share, up 43%.
+R|m|Paused Buybacks To Pay Debt|It bought back a record $3.028B of its own stock this fiscal year. This quarter it paused and used the cash to pay down a loan instead.
+C|Custom Price Deals For Mortgages|FICO is moving from one price for everyone to custom deals with each lender. Its "Preferred Program" is popular because it gives lenders steady prices, the CEO said.
+C|A Start For The Newer Score|The FHA, the government home loan agency, will accept FICO Score 10T, its newer score, from January 1st, 2027. 84 lenders have joined a program to use it. It still waits for Fannie Mae and Freddie Mac.
+C|Less Detail From Now On|The CEO said sharing price details "have not been particularly helpful for FICO", so it will stop.
+C|No Forecast For Next Year|FICO gave no forecast for the year to September 2027, saying prices with lenders are being negotiated now.
+C|What Analysts Worried About|Nearly every question was about mortgage score prices, competition from VantageScore, and when a forecast will come. Most got no numbers.
+D|RBC|Will the average price of a FICO score go up, down or stay flat next year?|The CEO said "We're not going to answer that."|Score prices drive most of FICO's profit growth.
+D|Goldman|What share of 2027 mortgages will be under signed deals?|The CEO said "we are not going to break out" that kind of detail.|It shows how much business is locked in against competition.
+D|Wolfe|What mortgage volumes is FICO assuming?|The CEO said "we don't share our internal estimates."|Mortgage volume is a big driver of score sales.
+S|One straight answer: asked when buybacks come back, the CEO said "You can count on us to be back in," after one or two quarters of paying down debt.
+N|Back to buying shares after one or two quarters of paying down debt
+N|A forecast for fiscal 2027 later, once prices with lenders are set
+N|FICO Score 10T available for FHA loans from January 1st, 2027
+N|A tax rate of 26% in fiscal 2027
+N|A big drop in consulting sales in fiscal 2027
+G|Sales|$0.52B a year ago|$0.66B|g
+G|Score sales for the full year|about $1.17B a year earlier|$1.652B|g
+OK|1.17|1.652 divided by 1.41, since it grew 41%
+
+@H
+R|g|Room Revenue Up 7.2%|Hyatt runs and franchises hotels. Revenue per available room, the main hotel measure, rose 7.2%, above its own plan, helped by wealthy travelers and the FIFA World Cup.
+R|g|Fees Up 15%|Fees it earns from hotels it manages or franchises rose 15.2% to $327M.
+R|r|Mexico And Middle East Weak|Its vacation package business earned less, as fewer flights reached Cancun. In the Middle East, visitors from abroad fell 40%.
+R|m|Total Sales A Bit Lower|In our SEC numbers, total sales were $1.74B, down from $1.79B a year ago. Net profit was $58M.
+R|g|More Hotels Coming|Its list of hotels being planned or built is a record of about 158,000 rooms, up 12%. Its loyalty program, World of Hyatt, has more than 72 million members.
+R|g|Cash Back To Owners|It returned about $161M to shareholders through buybacks and dividends this quarter.
+C|Forecast Raised|It now expects revenue per room to grow 5% to 5.5% in 2026, and profit before interest, taxes and wear of $1.17B to $1.20B.
+C|Early 2027 Bookings Look Good|Bookings for its all-inclusive resorts in the Americas for early 2027 are up in the "highest single digits", and flights to Cancun and Jamaica are coming back.
+C|Jamaica Hotels Reopening|Its closed hotels in Jamaica should reopen late in the first quarter or early in the second quarter of 2027.
+C|A Delta Partnership|A new deal with Delta lets travelers earn points with both the airline and Hyatt. More details come with the next report.
+C|What Analysts Worried About|Analysts asked about growth in 2027, how AI assistants will book hotels, weakness in Mexico, money paid to owners to sign up, and the future of the vacation package business.
+D|JPMorgan|Will Hyatt keep or sell its vacation package business, and has it had offers?|The CEO said "we really don't have any further update" and talked about why the business is useful.|It is the weak part of the company this year.
+N|Revenue per room up 5% to 5.5% in 2026
+N|About 6% more rooms in 2026
+N|Fees of $1.32B to $1.335B in 2026
+N|Free cash of $580M to $630M in 2026
+N|$375M to $425M returned to shareholders in 2026
+G|Rooms in the hotel pipeline|about 141,000 a year ago|about 158,000|g
+G|Sales|$1.79B a year ago|$1.74B|m
+OK|141,000|158,000 divided by 1.12, since it grew 12%
+
+@J
+R|g|Revenue Up 16%|Jacobs designs and manages big projects like water plants, drug factories and power lines. Revenue without costs passed through to clients grew 16%, helped by one extra week.
+R|g|Profit Up 26%|Adjusted profit was $2.20 per share, up 26%, its best quarter since splitting off its government business.
+R|g|Drug And Chip Factories Boom|Revenue from life sciences and advanced manufacturing jumped 54%. Data centers are about 5% of the business.
+R|g|More Work Signed|Its backlog of signed work grew 24% to $28.7B.
+R|g|A Strong Year|For the fiscal year ending October 2nd, 2026, adjusted profit grew 20% to $7.32 per share, above its own forecast of $7.20 to $7.30.
+R|m|Total Sales Jumped|Total sales including pass-through costs rose 49%. Our SEC numbers show $4.71B, up from $3.15B a year ago.
+C|Next Year's Forecast|For the fiscal year to September 2027 it expects adjusted profit of $8.05 to $8.45 per share and adjusted revenue of $10B to $10.35B.
+C|One Less Week|Fiscal 2026 had 53 weeks and 2027 has 52. The finance chief said the extra week added about 7.5 points, so 16% growth was really about 8.5%.
+C|A Big Power Line Win|A five-year deal with AEP, a power company, covers transmission work across seven states.
+C|Returning Cash|It promises to give at least 60% of free cash back to shareholders. It returned close to $2B over the last couple of years.
+C|What Analysts Worried About|Analysts asked whether the drug and chip factory boom has peaked, why growth slows from 16% to 8%, data center risks, and a billing question raised by a data center customer.
+D|Wells|How big were the change order charges on data center work for Hut 8?|The CEO said they are not in any dispute, but "Terms of our agreement are confidential" and he could not answer.|The customer raised it on its own call, so the size matters.
+N|Adjusted profit of $8.05 to $8.45 per share in fiscal 2027
+N|Adjusted revenue of $10B to $10.35B in fiscal 2027
+N|About 8% revenue growth from October to December 2026
+N|Profit before interest, taxes and wear of 15.4% to 15.7% of revenue
+N|Free cash of 8.5% to 9.5% of revenue
+G|Adjusted profit per share for the year|$7.20 to $7.30 forecast last quarter|$7.32|g
+G|Profit before interest, taxes and wear, share of revenue|about 14.4% a year ago|16.2%|g
+G|Total sales|$3.15B a year ago|$4.71B|g
+OK|14.4|16.2 minus the 1.8 points it rose
+
+@MTZ
+R|g|Sales Up 30%|MasTec builds power lines, pipelines, phone and fiber networks, and clean energy projects. Sales were $5.152B, up 30%.
+R|g|Profit Up|Adjusted profit was $2.96 per share, up 19%. Profit before interest, taxes and wear was $486M, up 30%.
+R|g|Record Backlog|Signed work due in the next 18 months reached a record $24.5B, up more than $7B in a year.
+R|g|Power Lines Lead|Power line sales rose 65% and profit 132%, helped by Superior, an electrical company it bought.
+R|r|Pipeline Jobs Delayed|Several pipeline jobs started about 60 days late, mostly because of permits. That hurt this quarter and the next. The company says the work moves into 2027.
+R|r|Phone Network Work Weak|Communications work fell short of plan as phone companies delayed spending. It is now just under 15% of sales.
+C|Closing Some Offices|It hired outside consultants and is closing some communications offices. It hopes for "a couple hundred basis points" better margins there in 2027, about 2¢ more on each $1.
+C|A Big Fiber Award|It won about 2,100 miles of fiber work tied to big tech companies.
+C|Data Center Buildings Grow Fast|Its general buildings business grew to just over $1.2B this year from about $300M last year.
+C|Comfortable About 2027|The CEO said he is "very comfortable" with what analysts expect for 2027, and that 2028 should be "a lot better".
+C|What Analysts Worried About|Analysts asked about weak communications margins, the pipeline delays, risks on big projects, cash flow, and whether it needs to buy more companies.
+D|Cantor|How much pipeline revenue and profit moved from 2026 into 2027?|The CEO said they are "not going to give a specific number", only that unfinished work moves to 2027.|It shows how big the delay really is.
+N|Over $1B of cash from operations in 2026
+N|Debt below two times yearly profit by the end of 2026
+N|Record backlog again at the end of 2026
+N|Clean energy and infrastructure sales and profit up more than 40% in 2026
+N|More than $1B of early stage projects turning into backlog over the next few quarters
+G|Backlog|about $21.5B last quarter|$24.5B|g
+G|General buildings sales|about $300M last year|just over $1.2B|g
+G|Pipeline revenue for 2026|$2.5B expected at the start of the year|part delayed into 2027|r
+OK|21.5|24.5 minus the $3B added this quarter
+
+@PNFP
+R|g|Profit Per Share Up 19%|Pinnacle Financial is a bank in the Southeast, now combined with Synovus. It earned $2.40 per share, or $2.69 adjusted, up 19% from a year ago.
+R|g|Loans And Deposits Grew|Loans grew $1.7B and deposits $2.1B from last quarter.
+R|g|Few Bad Loans|Loans written off were $50M, a yearly rate of about 23¢ for every $100 of loans, inside its own range.
+R|m|Merger Costs|One-time merger costs were $56M this quarter and $382M so far this year.
+R|g|Hiring Bankers|It hired 96 experienced bankers this quarter and 222 so far this year.
+R|g|A Side Business Booming|BHG, a lender it partly owns, had a record quarter. Pinnacle now expects $150M to $160M of income from BHG in 2026, up from $110M to $120M.
+C|One Bank By March|The two banks will run on one system and one brand in March 2027.
+C|Bankers Not Leaving|Asked whether senior bankers will leave after the merger, the CEO said that is someone trying to "fearmonger" and that key leaders are staying.
+C|Slightly Tighter Margin Next Year|The finance chief expects slight pressure in 2027 on the gap between what it earns on loans and pays on deposits.
+C|Buybacks On Hold|Share buybacks stay paused until a key capital measure reaches 10.25%. The finance chief said that could take a few quarters.
+C|What Analysts Worried About|Analysts asked about the interest margin, BHG's strong results, banker departures, real estate loans, and when buybacks restart.
+N|Loan growth at the top of 9% to 11% in 2026
+N|Deposit growth of 8% to 10%, about $9B, in 2026
+N|More than 250 new bankers in 2026
+N|Written off loans at 20 to 25 basis points a year
+N|A full year interest margin of 3.44% to 3.46%
+G|BHG income forecast for 2026|$110M to $120M in July|$150M to $160M|g
+G|Adjusted profit per share|about $2.26 a year ago|$2.69|g
+G|Adjusted profit per share|about $2.49 last quarter|$2.69|g
+OK|2.26|2.69 divided by 1.19, since it grew 19%
+OK|2.49|2.69 divided by 1.08, since it grew 8%
+
+@SOLV
+R|m|Sales Down 7%|Solventum makes medical supplies like wound care and dental products, and split from 3M. Sales were $1.95B, down 7%, mostly from selling a filter business and from orders pulled into last quarter before a computer system switch.
+R|g|Underlying Growth About 4%|Without those effects, sales grew about 4%. Acera, a wound care company it bought, grew 35%.
+R|g|Kept More Of Each Sale|It kept 57.1¢ of every $1 after making its products, up from a year ago.
+R|r|A Loss Under Standard Rules|Its adjusted profit was $1.45 per share. But our SEC numbers show a net loss of $12M, or $0.07 per share, under standard accounting rules, which the call did not mention.
+R|g|Split From 3M Almost Done|The split from 3M is more than 90% done. It cut its factories to 21 from 67.
+R|g|Buybacks|It bought back about $50M of shares this quarter and just over $400M so far this year.
+C|A Better Deal With 3M|It renegotiated its raw materials deal with 3M, removing a big cost jump planned for April 2027.
+C|Splitting Off Health Software|It plans to separate its health information software business. Without it, the rest of the company would keep about 4¢ less profit from each $1, at first.
+C|Room To Grow In Wound Care|The CEO said its V.A.C. wound therapy is used only about 10% of the time it could be. A new approval lets it sell two wound products together.
+C|What Analysts Worried About|Analysts asked whether the forecast for the last quarter is cautious, how the software split affects profit, margins in 2027, and what is left in leaving 3M.
+N|Organic sales growth at the high end of 2.5% to 3% in 2026
+N|About 57¢ kept of every $1 after making its products in 2026
+N|Operating margin toward the high end of 22.2% to 22.7% in 2026
+N|Lower separation costs starting in the last quarter of 2026 and again in 2027
+N|Full launch of Clarity veneers, thin tooth covers, in early 2027
+G|Distribution centers|73 at the split|54|g
+G|Factories|67 at the split|21|g
+G|Sales|$2.10B a year ago|$1.95B|m
+
+@UDR
+R|g|Profit Measure At The High End|UDR owns apartment buildings. Its core profit measure for landlords was $0.65 per share, at the high end of its forecast.
+R|g|Fewer Renters Leaving|52% of renters stayed, a record for a third quarter.
+R|m|Coasts Strong, Sunbelt Weak|Rents on new and renewed leases rose about 3% on the coasts but fell 1.5% in the Sunbelt. San Francisco led, with revenue up 9%.
+R|g|A Big Deal With Apollo|It closed a $2B joint venture with Apollo, an investment firm. It put in 19 older buildings and got $1.34B of cash for a two thirds share.
+R|g|Paying Debt And Buying Shares|Since announcing the Apollo deal it bought back $185M of its shares and paid its credit line down to zero.
+C|Forecast Raised Again|It raised its 2026 forecast for core profit by $0.02 to $2.55 per share, and for revenue from the same buildings to 1.4% to 1.8% growth.
+C|A Head Start On 2027|It expects to start 2027 with 80 to 100 basis points of revenue growth already built in, compared with zero for 2026.
+C|Apollo Gets No Guarantee|The finance chief said Apollo's 7% return is a target, "not a guarantee", and Apollo cannot force UDR to pay it.
+C|Rent Takes Little Of Income|New renters pay 21% of their income in rent, below the 23% average, which the company says leaves room to raise rents.
+C|What Analysts Worried About|Most questions were about the Apollo deal: who gets the cash, what happens in year five, and whether it makes the company harder to understand.
+D|UBS|Could UDR buy back $400M to $500M of shares by the end of 2026?|The finance chief said "we simply just don't provide guidance" on buybacks.|Buybacks are a main use of the Apollo cash.
+N|Core profit of $0.63 to $0.65 per share in the last quarter of 2026
+N|Core profit of $2.55 per share for 2026
+N|Rents on new and renewed leases up 1.5% to 2% in the last quarter of 2026
+N|A 2027 forecast in February 2027
+N|About $250M of loans to developers left at the end of 2026
+G|Renters who stayed|about 48.3% a year ago|52%|g
+G|Revenue growth built in for the next year|0 for 2026|80 to 100 basis points for 2027|g
+G|Sunbelt rents on new and renewed leases|down 2% last quarter|down 1.5%|m
+OK|48.3|52 minus the 3.7 points it rose
