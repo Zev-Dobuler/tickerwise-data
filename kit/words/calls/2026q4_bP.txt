@@ -1,0 +1,220 @@
+@AZO
+R|g|Sales Grew 7%|AutoZone sells car parts to people who fix their own cars and to repair shops. Sales grew 7.2% to $5B, faster than the 5.6% of the quarter before.
+R|g|Repair Shops Bought More|Sales to repair shops grew 8.4% in the US. Sales to drivers who fix their own cars grew 2.5% in stores open a year or more.
+R|m|Fewer Shoppers, Bigger Bills|About 3% fewer people came to the stores than a year ago, but each one paid about 6% more, mostly because parts cost more.
+R|g|Profit Up 21% Per Share|It earned $37.51 per share, 21% more. Most of the jump came from a smaller accounting charge for rising parts costs: $22M this time, against $98M a year ago. Without that charge, profit per share grew 8.8%.
+R|g|Kept Almost 53¢ Of Every $1|After paying for the parts it sold, it kept 52.7¢ of every $1 of sales, more than a year ago.
+R|m|Big Spending On New Stores|It spent $328M on new stores and buildings this quarter and plans about $1.65B for the year. It also bought back $880M of its own shares.
+C|Mexico Picks Up|Stores outside the US, mostly in Mexico, grew 5.1% without currency swings, up from 1.3% the quarter before.
+C|About 400 New Stores This Year|It plans about 400 new stores this fiscal year and about 440 a year from fiscal 2028. Big "mega hub" stores, which carry over 100,000 parts for nearby shops, should reach about 300 within three years.
+C|No More Yearly Forecast|Last quarter it gave a rough plan for the year. The money boss said it still feels fine with that plan, but from now on it goes back to not giving forecasts.
+C|New Stores Pay Off Slowly|A new store sells about $1.7M in its first year and about $2.6M by year six. The boss said they would slow down if sales weakened, but see no reason to.
+C|What Analysts Worried About|Will the better store traffic last? Will higher prices for parts fade? And when does all the store spending show up in profit?
+D|Jefferies|Do stores in Mexico earn more than stores in the US?|That they have never broken it out by market, only that it is a great market.|Mexico gets most of the new stores outside the US, so what each one earns matters.
+S|One straight answer: is the small squeeze from selling more to repair shops still in the plan for the year? Yes, said the money boss. It is a natural cost of growing that business.
+W|The charge for rising parts costs it warned about last quarter|$22M, well below what it had warned|g|Better
+N|About 75 new stores next quarter and about 400 for the year
+N|About $1.65B for new stores and buildings this fiscal year
+N|About 40 new mega hubs this year, about 300 in all within three years
+N|A charge of about $20M next quarter for rising parts costs, about $72M for the year
+G|Sales growth, last quarter and this quarter|5.6%|7.2%|g
+G|Charge for rising parts costs, a year ago and now|$98M|$22M|g
+G|Growth of stores outside the US, without currency swings, last quarter and now|1.3%|5.1%|g
+G|Shoppers in its stores, against a year ago, last quarter and now|down 5%|down 3%|g
+E|What did not change: it still plans about 440 new stores a year from fiscal 2028.
+@D
+R|g|Profit Of $1.28 Per Share|Dominion Energy sells power and gas, mostly in Virginia and South Carolina. By its own count it earned $1.28 per share, including 5¢ from tax credits for gas made from waste and 5¢ from warm weather. By the official count it was $1.30.
+R|m|No Sales Number To Check|The call gave no sales figure, and our latest SEC numbers are for the quarter that ended March 31st, 2026, so we cannot check this quarter's sales.
+R|g|Power Use Keeps Growing|Customers used 3.4% more power over the last 12 months, counted as if the weather had been normal.
+R|g|Data Centers Want Lots Of Power|It has over 54 GW of data center demand in talks, and over 12 GW of that is signed. Over 6 GW were signed since the end of last year.
+R|g|The Sea Wind Farm Is 85% Done|Its big wind farm off the Virginia coast has 44 turbines up and 132 to go. The cost stays at $11.65B, with $123M of spare budget still unused.
+R|g|Help With Fuel Bills|Virginia regulators approved its plan to spread about $900M of fuel costs over time, so bills jump less now.
+C|The NextEra Deal|Dominion agreed to join NextEra Energy. Virginia hearings start November 17th, with a decision due by January 11th, 2027. South Carolina decides by January 29th, 2027, and North Carolina hearings start February 23rd, 2027. It still expects to close in the second half of 2027.
+C|More Promises For Virginia|To win approval, the two companies doubled how long homes get bill credits, added $100M of help with bills, $100M for job training, and at least 1,000 new jobs.
+C|The Year Lands High|It now expects profit for the year in the top half of its first forecast, and kept its other long-term goals.
+C|Four Times The Batteries|Its new plan for Virginia has about four times as many big batteries through 2034: 3.3 GW for 2030 to 2034, up from 850 MW.
+C|What Analysts Worried About|Most questions were about the NextEra deal: the 57 conditions Virginia's staff wants, the governor joining the case, and South Carolina. Others asked if the wind farm stays on time.
+D|Wells Fargo|Of the 57 conditions, where are you and Virginia's staff furthest apart, and what could break the deal?|That many were conditions Dominion proposed itself, and that the judges will follow the law. No condition was named.|If one condition is a deal breaker, the deal could fail, and readers cannot tell which one.
+D|Evercore|What does Virginia's staff really want with the walled-off company it asked for?|That he would not get into the details days before filing Dominion's answer.|That structure could limit how money moves inside the company after the deal.
+S|One straight answer: does the wind farm have room for delays? Yes. It needs about 3.2 days per turbine for the last 132, the same pace it managed over the last three months, bad weather and ship repairs included.
+N|Last of the three sea power stations working by the end of 2026
+N|Wind farm finished by the end of 2027, at $11.65B
+N|Profit for 2026 in the top half of its first forecast
+N|Home power bills up about 2.3% a year on average
+N|Close the NextEra deal in the second half of 2027
+G|Big batteries planned for 2030 to 2034, old plan and new plan|850 MW|3.3 GW|g
+G|Hours to put up one turbine, first 10 and next 25|69|45|g
+@F
+R|m|Sales Slipped 2%|Ford sold $49.5B of cars and trucks, 2% less than a year ago. It stopped making two small SUVs, the Escape and the Corsair, to rebuild a plant for a new cheap electric car.
+R|g|Profit Up 3% By Its Own Count|It earned $2.7B before interest and taxes by its own count. Our SEC numbers show $2.05B of profit after everything.
+R|m|Gas And Hybrid Cars Earned Less|Ford Blue, its gas and hybrid cars, earned $1.4B on $27.1B of sales, 10% less profit than a year ago.
+R|m|Work Trucks Earned Less Too|Ford Pro, which sells to businesses, sold $17.8B, 2% more, but earned $1.7B, 16% less, because of higher metal costs and starting up its plant in Oakville.
+R|r|Electric Cars Still Lose Money|Model e, its electric cars, lost $1.1B on $1.2B of sales. That was still 25% better than a year ago.
+R|g|Lots Of Cash|It made $4.7B of spare cash this quarter and has $25.3B in the bank.
+C|Aluminum Trouble Mostly Behind|Trouble at Novelis, its aluminum supplier, cost about $1B so far this year. The plant runs at full speed again, and Ford still expects a net gain of about $1B in 2026 as it makes up the lost trucks.
+C|A $28,350 Electric Car|The new electric car, called Fathom, starts at $28,350 and goes up to the high $30,000s. Pre-orders start in the first quarter of 2027, and 90% of the testing is done.
+C|Batteries For Power Grids|Ford Energy will make big batteries for power companies and data centers. Signed deals and late talks already cover over 80% of what it can make in 2028.
+C|Next Year Costs More|Metals, memory chips and shipping should cost about $2B more in 2027. Electric car spending goes up too, and the money boss expects the next jump in profit in the first half of 2028.
+C|What Analysts Worried About|Can Ford cover the $2B of higher costs next year? What can still go wrong with the new electric car? And how much of the battery demand is real?
+D|Morgan Stanley|Is the 80% for 2028 signed orders, or partly talks that are not done?|That they are not talking about the order book now and will start sharing it next year.|Readers cannot tell how much of the battery business is truly signed.
+W|A net gain of about $1B from Novelis in 2026|Still on track, the money boss said|g|On Track
+N|Profit of $10.5B to $11B before interest and taxes this year, by its own count
+N|Spare cash of $6B to $7B this year
+N|Cut $1B of parts and repair costs this year
+N|Electric cars break even by 2029
+N|Earn 8¢ of every $1 of sales before interest and taxes by 2029
+G|Sales of the quarter, a year ago and now|$50.5B|$49.5B|m
+G|Ford Blue profit, a year ago and now|$1.6B|$1.4B|r
+G|Ford Pro profit, a year ago and now|$2.0B|$1.7B|r
+OK|1.6|1.4 is 10% less, so a year ago was about 1.4 divided by 0.9
+OK|2.0|1.7 is 16% less, so a year ago was about 1.7 divided by 0.84
+@HUM
+R|g|Sales Up 26%|Humana sells health insurance, mostly Medicare Advantage plans for people 65 and over. Our SEC numbers show sales of $41.2B, 26% more than a year ago.
+R|m|A Thin Profit|Our SEC numbers show $162M of profit, less than half a cent of every $1 of sales. The call did not give the quarter's profit.
+R|g|Medical Bills Came In Low|Medical costs grew at the low end of the 7% to 8% it expected. Hospital stays and drug costs were better than planned.
+R|g|Best Quality Scores In Years|Medicare gives insurers star ratings for quality, and good stars bring bonus money. Humana's score for the 2028 bonuses is 4.17, near its best ever, with 95% of members in plans of 4 stars or more.
+R|g|More Members|Its Medicaid plans, for people with low incomes, added 104,000 members this year. Its own doctors' offices, CenterWell, added nearly 147,000 patients, 30% more.
+C|Forecast Goes Up|It now expects at least $9.50 of profit per share this year by its own count, up from at least $9.
+C|More Members Next Year|It is early in the signup season, but it expects its Medicare members to be up in 2027.
+C|A Deal With BlackRock|It set up a joint company with BlackRock for some of its doctors' offices, bringing in about $900M before taxes. It no longer has to pay to buy out those offices in 2027, and it can buy clinics back from 2028.
+C|2028 Could Get A One-Time Boost|The high stars mean extra money in 2028. The bosses will say how much, and how much they will spend, only once they know more about 2028.
+C|What Analysts Worried About|How much better will profit be in 2027? How many new members will it get? And how much of the 2028 star money reaches profit?
+D|KeyBanc|How much did the higher costs at its own doctors' offices hurt, and can it fix all of it in 2027?|That it has never broken out that business, only that the hit is small for the whole company and most of it should be fixed.|Readers cannot see how big the problem in its own clinics is.
+S|One straight answer: are there new problems for 2027? No, said the money boss. Only the star-rating loss it already carries this year.
+N|At least $9.50 of profit per share in 2026, by its own count
+N|More Medicare members in 2027
+N|Keep 3¢ or more of every $1 on its Medicare plans in 2028
+N|Top quality scores again for the 2029 bonuses
+G|Profit per share forecast for 2026, by its own count|at least $9|at least $9.50|g
+G|Expected growth of medical costs, this year and next|7% to 8%|8% to 9%|m
+G|Money set aside for each $1 of premiums, before and now|about 12¢|just under 10¢|g
+@LITE
+R|g|Sales Doubled|Lumentum makes lasers and optical parts that send data as light inside AI data centers. Sales jumped 109% to $1.01B.
+R|g|Both Halves Grew Fast|Its parts business grew 103% to $649M, and its systems business grew 123% to $357M.
+R|g|Kept 50¢ Of Every $1|After making its products, it kept 50.4¢ of every $1 of sales by its own count.
+R|r|A Big Loss On Paper|By the official count it lost $7.2B. It swapped part of its convertible debt for shares, which caused a one-time $7.8B charge with no cash spent. By its own count it earned $3.23 per share.
+R|g|Debt Down $1.1B|That swap cut its debt by $1.1B, about 35% of its convertible debt.
+R|g|The Next Quarter Came In|Our SEC numbers for the quarter that ended September 26th, 2026 show sales of $1.26B, inside the forecast it gave in this call, and $360M of profit.
+C|Hitting Its Goal Early|It forecast $1.225B to $1.275B for the next quarter, reaching its $1.25B target more than one quarter early.
+C|Light Switches Take Off|Its optical circuit switches, which steer light between AI computers, should pass $100M in one quarter for the first time.
+C|Demand Is Ahead Of Supply|It still makes fewer EML lasers, a common laser for data links, than customers want. It is even further behind on high-power lasers because demand jumped.
+C|A New Factory In Greensboro|A plant it bought in Greensboro is being switched to make its lasers. First sales are due in early 2028 and full speed by the end of 2028.
+C|What Analysts Worried About|What are the next targets? Will Chinese laser makers compete? And when do new lasers for linking AI chips with light sell in big numbers?
+S|One straight answer: have Chinese rivals hurt sales? No, said the boss. He has seen no impact and expects none.
+W|Keep 38¢ to 42¢ of every $1 as operating profit once sales reach $2B a quarter|Already in the middle of that at much lower sales|g|Early
+N|Sales of $1.225B to $1.275B next quarter
+N|Profit of $4.05 to $4.35 per share next quarter, by its own count
+N|Keep 39.5¢ to 40.5¢ of every $1 as operating profit next quarter, by its own count
+N|High-volume lasers for linking AI chips from the second half of 2027
+N|New money targets at the next OFC trade show
+G|Sales, a year ago and now|$483M|$1.01B|g
+G|Cents kept of every $1 after making products, a year ago and now|37.8¢|50.4¢|g
+G|Operating profit per $1 of sales, its own count, a year ago and now|15¢|36.6¢|g
+OK|483|1.01 billion after growing 109%, so a year ago was 1,010 divided by 2.09
+OK|37.8|50.4 minus the 1,260 basis points it added
+OK|15|36.6 minus the 2,160 basis points it added
+@O
+R|g|Rent Grew 10%|Realty Income owns stores, warehouses and other buildings that it rents out on long leases. Our SEC numbers show $1.62B of rent and other income, 10% more than a year ago.
+R|g|Cash Profit Up 3.7%|Counted the way landlords count cash profit, it made $1.12 per share, 3.7% more than a year ago.
+R|g|It Bought $2.6B Of Buildings|It invested about $2.6B, earning about 6.8% a year in cash on it. Europe got 42% of its share.
+R|g|Almost Every Building Is Rented|It now expects over 98.5% of its buildings to be rented.
+R|m|Selling Some Buildings Too|It sold about $527M of buildings this quarter, and about $875M so far this year.
+R|m|Debt Comes Due|About $2.9B of debt at 2.9% interest comes due next year, and new debt costs more now.
+C|Forecast Up A Little|It now expects $4.45 to $4.46 of cash profit per share this year, up 1¢ in the middle. It still plans to invest $10B this year.
+C|Europe Is Cheaper To Borrow In|It borrowed €600M in Europe at about 3.7%. The money boss said long debt in euros costs less than in dollars, which helps it buy there.
+C|Loans As Well As Buildings|About $250M, over 10% of this quarter's investing, went into loans backed by property. The boss said loans stay a small part, in the single digits.
+C|Renters Pay Better|It now expects less lost rent from renters who cannot pay than it planned.
+C|What Analysts Worried About|Can it keep the gap between what it earns on buildings and what its money costs? How will it pay next year's debt? And how far will it go into loans?
+D|Cantor|Which other partners or new strategies like the KKR deal are coming?|That they would keep new ideas under wraps.|Money from partners is a big part of how it plans to pay for growth.
+S|One straight answer: will money from ended leases come again next year? Yes, said the money boss. About $45M to $50M a year, as in the last two years.
+N|$4.45 to $4.46 of cash profit per share in 2026
+N|$10B of buildings and loans bought in 2026
+N|Over 98.5% of buildings rented
+G|Rent and other income, a year ago and now|$1.47B|$1.62B|g
+G|Expected lost rent from renters who cannot pay, share of rent|0.4%|0.3%|g
+OK|0.4|40 basis points is 0.4%
+OK|0.3|30 basis points is 0.3%
+@RKT
+R|g|Sales Near The Middle Of The Forecast|Rocket makes home loans and collects the monthly payments on them. By its own count sales were $2.6B, near the middle of its forecast. By the official count they were $3.3B, with $709M of profit.
+R|r|Rates Went Up Fast|The 30-year mortgage rate rose from 6.4% to 7.3% in the quarter, and requests to refinance fell more than 50% from a year ago.
+R|g|Profit Of 15¢ Per Share|By its own count it earned $419M, or 15¢ per share, and kept 29% of sales as profit before interest, taxes and some other costs.
+R|g|More Market Share|It made about 6.5% of all US loans to buy homes and 15.5% of refinance loans.
+R|g|Biggest Loan Servicer|It collects payments on $2 trillion of loans for 9.1 million clients. The bosses say that money comes in whether rates are 4% or 8%.
+R|g|Over $11B To Spend|It has more than $11B of cash and credit available.
+C|Mr. Cooper Savings Arrive Early|It bought Mr. Cooper, another loan servicer. It has saved $300M of the $400M a year it planned, gets the rest this quarter, and sees another $100M in the first half of 2027.
+C|AI Does More Of The Work|AI handled a key step on nearly 20% of its direct loans before a loan officer spoke to the client. It also answers 65% of incoming calls about payments.
+C|Real Estate Agents Send Buyers|Loans through Compass, a big real estate agency, passed $3B since February, up 50% from last quarter.
+C|A Smaller Quarter Ahead|It expects $2.1B to $2.3B of sales next quarter by its own count, with costs $165M lower.
+C|What Analysts Worried About|How bad does 2027 get if rates stay high? Can it cut more costs? Will it keep taking share from rivals?
+W|Save $400M a year from buying Mr. Cooper|$300M saved, the last $100M this quarter, a year early|g|Ahead
+N|Sales of $2.1B to $2.3B next quarter, by its own count
+N|Costs of $1.85B next quarter, without one-time items
+N|$100M more of yearly savings in the first half of 2027
+N|Reach 8% of home purchase loans and 20% of refinance loans
+G|30-year mortgage rate, start and end of the quarter|6.4%|7.3%|r
+G|Sales by the official count, a year ago and now|$1.7B|$3.3B|g
+@TFC
+R|m|Official Profit Cut By A Cleanup|Truist is a big bank in the Southeast US. By the official count it earned $684M, or 56¢ per share. Selling old low-paying bonds and an auto loan business cut 60¢ per share.
+R|g|Without That, Profit Grew 12%|By its own count it earned $1.16 per share, 12% more than a year ago.
+R|m|Revenue Looks Lower|Our SEC numbers show $3.75B of revenue, against $5.19B a year ago. The bank says the bond sale caused a loss of $0.90 per share.
+R|g|More Deposits, Fewer Loans|Average deposits grew 1.4% from last quarter. Average loans fell $3.6B, mostly because of the auto loan sale.
+R|m|More Loans Written Off|It wrote off $629M of loans it won't get back, but only $312M without the sold auto loans.
+R|g|Gave Back $1.8B|It paid $632M in dividends and bought back $1.2B of its own shares.
+C|A New Boss Cleans House|Mike Lyons became boss about six weeks before the call. He is selling businesses that earn too little or carry too much risk.
+C|Selling Personal Loans Too|It agreed to sell $7.7B of LightStream personal loans for about $7.2B of cash, closing this quarter.
+C|Spending On Branches|Its branches need fixing, and it wants a rewards program and more salespeople. It already hired over 40 bankers for midsize companies.
+C|Return Goals Stay|It still aims to earn 15% a year on its shareholders' money in 2027, and 16% to 18% later.
+C|What Analysts Worried About|Will the new spending hurt profit? How long until it reaches its goals? And what else will be sold?
+N|About $5.35B of revenue next quarter
+N|Interest income of $3.65B to $3.7B next quarter
+N|About $1B of share buybacks next quarter
+N|Earn 15% on shareholders' money in 2027, 16% to 18% later
+N|A fuller plan for 2027 in January
+G|Share buybacks, this quarter and next|$1.2B|about $1B|m
+G|Share of loans written off, a year ago and now|0.48%|0.77%|r
+G|Capital cushion against losses, last quarter and now|10.9%|10.7%|m
+OK|0.48|48 basis points is 0.48%
+OK|0.77|77 basis points is 0.77%
+OK|10.9|10.7% after falling 20 basis points
+@WAB
+R|g|Sales Up 8%|Wabtec makes train engines, brakes and parts for freight and city trains. Sales grew 8.1% to $3.12B.
+R|g|Profit Up 34%|By the official count it earned $2.42 per share, 33.7% more. By its own count, $2.83, 22% more.
+R|g|Kept More Of Each Sale|It kept 37.3¢ of every $1 after making its products, 2.6¢ more than a year ago. Operating profit was $625M, up 27.3%.
+R|g|A Record Order Book|Orders for the coming years passed $31B, 22.9% more. Orders for the next 12 months grew 8.8%.
+R|m|Fewer Railcars Built|Builders in North America should make about 23,000 railcars this year, 26% fewer than last year, which hurts its parts sales.
+R|g|Digital Sales Jump|Its train software and electronics sold 24.2% more. Its city train business grew 11.3%.
+C|Forecast Goes Up|It now expects $10.85 to $11.05 of profit per share by its own count, 22% more than last year in the middle. The sales forecast did not change.
+C|Big New Orders|It won $1B of engine and service orders, with large ones in Africa and Brazil, and over $600M from two big North American railroads.
+C|Cost Cuts Work Better Than Planned|Its savings program cuts more cost than expected, for less money. The money boss said the better margins can last.
+C|Railroads Are Busy|North American rail traffic grew 3.5%. The boss said railroads have not yet changed how they buy new engines.
+C|What Analysts Worried About|Can the high margins last? When will busier railroads order more engines? And how many railcars get built next year?
+S|One straight answer: did some deliveries slip to next quarter because freight was weak in some countries? No, said the money boss. It was just timing.
+N|$10.85 to $11.05 of profit per share in 2026, by its own count
+N|Growth above 5% this year without companies it bought
+N|Tariff costs shrink this quarter and matter little in 2027
+N|More margin growth in 2027, with numbers in February
+G|Cents kept of every $1 after making products, a year ago and now|34.7¢|37.3¢|g
+G|Operating profit per $1 of sales, its own count, a year ago and now|21¢|22.9¢|g
+G|Railcars built in North America this year, forecast last quarter and now|about 25,000|about 23,000|r
+OK|34.7|37.3 minus 2.6
+OK|21|22.9 minus 1.9
+@ZS
+R|g|Sales Up 25%|Zscaler sells cloud security that checks every connection a company's workers and computers make. Sales grew 25% to $898M, above the top of its forecast.
+R|g|Yearly Subscriptions Up 25%|The yearly value of all its subscriptions reached $3.8B, 25% more.
+R|g|New Business Speeds Up|New yearly subscription value grew 17% in the quarter, not counting Red Canary, a company it bought. That growth was 7% in fiscal 2025.
+R|r|A Small Loss By The Official Count|By its own count it kept 24¢ of every $1 as operating profit, $218M. Our SEC numbers show an operating loss of $15M and a net loss of $3M. The call only gave its own count.
+R|m|Spare Cash Fell|For the full year it kept 23¢ of every $1 of sales as spare cash, down from 27¢, because computer parts cost more.
+R|g|The Next Quarter Came In|Our SEC numbers for the quarter that ended October 31st, 2026 show sales of $949M, above the forecast it gave in this call, and a net loss of $27M.
+C|Selling Security For AI|Bookings for its AI security products grew more than 50% from the quarter before, and its pipeline for them grew 75%.
+C|Customers Stay And Spend More|Existing customers spent 115% of what they spent a year earlier, in every quarter this year.
+C|A Small Cut And More Salespeople|It is cutting about 3% of jobs, at a cost of $30M to $33M, and hiring more salespeople for big companies.
+C|Red Canary Adds Nothing New|It bought Red Canary to run security operations. It expects no new subscription growth from it alone in fiscal 2027.
+C|What Analysts Worried About|Has the sales team settled after two leaders left? Why does next year's forecast look slower than this quarter? How healthy is Red Canary?
+S|One straight answer: is the sales team working after the changes? Yes, said the money boss. This quarter had the best sales per salesperson it has ever seen.
+N|Sales of $935M to $939M next quarter, about 19% growth
+N|Sales of $3.908B to $3.938B for fiscal 2027
+N|Yearly subscription value of $4.396B to $4.426B at the end of fiscal 2027
+N|Spending on computers stays high in fiscal 2027
+G|Growth of new yearly subscription value|7% in fiscal 2025|17% this quarter|g
+G|Spare cash per $1 of sales, last year and this year|27¢|23¢|r
+G|Share of Fortune 500 companies that use it|45%|50%|g

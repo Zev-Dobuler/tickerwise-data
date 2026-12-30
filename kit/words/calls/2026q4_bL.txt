@@ -1,0 +1,225 @@
+@ADSK
+R|g|Sales Grew 17%|Autodesk makes design software that architects, builders and factories use to draw and plan things. Sales grew 17% to $2.16B. Without help from currency moves, they grew 14%.
+R|g|Its Biggest Deal Ever|It signed its largest contract ever with one customer, a deal that covers many of its programs at once.
+R|g|The New Company Did Well|MaintainX, a company it bought that makes software to keep machines running, brought in almost $33 million in its first quarter inside Autodesk.
+R|g|More Profit|By its own count it kept 39¢ of every $1 of sales as profit from operations, about 1 point more than a year ago. By the official rules it was 26¢.
+R|m|Cash Moves Around|$505 million of spare cash came in. The money boss said cash moves a lot from quarter to quarter, and MaintainX costs cash this year.
+R|g|Buying Back Shares|It bought about 1.5 million of its own shares for $350 million.
+C|The Year Looks A Bit Better|It raised its forecast for sales this fiscal year, which ends in January 2027, to about $8.368B.
+C|AI Makers As Rivals?|The boss said AI will make drawings much faster, by anyone. He wants Autodesk to earn from what comes after: using the models through a building's or product's whole life.
+C|Charging For AI Comes Later|It does not yet charge for AI helpers that do work on their own. The boss said that money will build up over time.
+C|The Sales Shake-Up Is Healing|It reorganized its salespeople earlier this year, and new sales slowed. Now renewals are better than expected. Only Western Europe is still slow.
+C|What Analysts Worried About|What growth looks like next fiscal year, whether big AI companies become rivals, and why the last quarter of the year looks slower.
+D|Griffin Securities|How much have average prices per subscription gone up since you changed how you sell?|That price was a smaller reason for the change, and that price and volume both help growth. No number.|Higher prices can lift sales without more customers. Without a number, nobody can tell how much growth came from price.
+S|One straight answer: did customers sign early and pull deals into this quarter? No pull-forward worth naming, said the money boss.
+N|Sales of about $8.368B this fiscal year
+N|About $8.625B billed to customers this fiscal year
+N|$2.725B to $2.75B of spare cash this fiscal year
+N|Buy back $1.5B of shares this fiscal year, up from $1.4B last year
+N|Keep 41¢ of every $1 as profit from operations, by its own count, in fiscal 2029
+G|Sales of the quarter, against a year ago|$1.85B|$2.16B|g
+G|Stock pay to workers, as a share of sales|11%|9%|g
+G|Share buybacks for the year|$1.4B|$1.5B|g
+E|What did not change: the spare cash forecast for the year, $2.725B to $2.75B.
+@BIIB
+R|g|Sales Grew 11%|Biogen makes medicines for the brain and nerves, and now also for eyes and kidneys. Sales grew 11% to $2.8B. Part of that came from Apellis, a company it bought in May.
+R|g|The Newer Medicines Carry It|Its newer medicines brought in about $1.3B, 49% more than a year ago. They are now 63% of its medicine sales.
+R|g|A Higher Dose Helps|Spinraza, for a rare muscle disease in children, sold $461M, 23% more, helped by a new higher dose.
+R|g|The Alzheimer's Drug Grows|Leqembi, for early Alzheimer's, sold $202M around the world, 67% more.
+R|m|Older MS Drugs Shrink Or Stand Still|Vumerity, a pill for multiple sclerosis, sold $192M, 11% less. Tysabri, another MS drug, sold $437M, up 1%.
+R|r|A Loss By The Official Rules|It lost $0.14 per share, because of $284M of one-time costs for buying drug rights, plus costs from the companies it bought.
+C|Big Lupus Tests Coming|Two final-stage trials of litifilimab, for lupus, a disease where the body attacks itself, were set to report in the first half of December 2026.
+C|Apellis Pays Off Faster|Savings from joining Apellis came faster than planned. The bosses said the deal is now about even on profit from operations.
+C|Cash Pays Down Debt|It made $600M of spare cash and repaid $400M of the loans it took to buy Apellis.
+C|Back To Growth|The boss expects sales to grow in 2026, for the first time in several years.
+C|What Analysts Worried About|Will the lupus trials work? Why does the last quarter look weaker? And how big can felzartamab, a kidney transplant drug, get?
+D|UBS|How confident are you in the cutaneous lupus trial?|That it is too close to the results and she is not going to talk about confidence.|The result was weeks away and could move the stock a lot. She gave no hint either way.
+S|One straight answer: why will the fourth quarter be lower? Patients moved to the new Spinraza dose sooner than planned, which pulled sales into the third quarter, said the money boss.
+N|Profit of $12.20 to $13 per share in 2026, by its own count
+N|Repay the last $1.4B of the Apellis loans by the end of 2027
+N|$250M of yearly savings from Apellis by the end of 2027
+N|About $50M of costs for buying drug rights in the fourth quarter
+G|Sales of the quarter, against a year ago|$2.54B|$2.8B|g
+G|Apellis loans repaid so far|$200M|$600M|g
+OK|200|600 minus 400 repaid this quarter, said in the call
+@DVN
+R|g|A Much Bigger Company|Devon drills for oil and gas in the US. It joined with Coterra, another driller, six months before the call. Sales were $7.77B, against $4.25B a year ago.
+R|g|More Spare Cash|It spent $1.5B on wells and kept $2B of spare cash, more than in the first and second quarters.
+R|g|Gas Paid Better|It got almost $2 for each unit of gas. In west Texas, called the Permian, it got $1.74, almost 60% of the main US price.
+R|g|A Solid Profit|By the official rules it earned $1.01B.
+R|g|More Money Back To Owners|It bought back $414M of its shares, over double the quarter before, and paid $366M of dividends. It also repaid $750M of a loan.
+R|m|The Shares Lagged|The boss said he is not satisfied with how the shares did in the last six months.
+C|Done Looking At What To Sell|After the merger it looked at selling or combining parts of the company. It is selling the Eagle Ford area in south Texas, for about $3.5B in early 2027, and keeps the rest.
+C|West Texas Is The Core|About 75% of next year's drilling money goes to the Permian.
+C|Slow And Steady Growth|It wants oil to grow a little each year, spending 45% to 60% of its cash on new wells. Then spare cash per share should grow 5% to 10% a year.
+C|Longer Wells, Lower Costs|It drills wells that run miles sideways under the ground, which costs less per foot. It plans 53 wells of 4 miles next year.
+C|What Analysts Worried About|Is the selling over for good? Why have the shares lagged? And can savings from the merger beat the $1B goal?
+S|One straight answer: does the plan only work with high oil prices? No, said the money boss. It still works at $60 to $70 a barrel.
+N|More than $1B of share buybacks in the fourth quarter of 2026
+N|About 525,000 barrels of oil a day and about $5.3B of drilling money in 2027
+N|Repay another $1.5B of debt in 2027, down to about $9B in all
+N|About $12B of cash from the business in 2027, plus $3.5B from the Eagle Ford sale
+N|About $400M for its share of the Solitude gas pipeline next year
+G|Share buybacks in a quarter|$414M|More than $1B planned|g
+G|Drilling money for a year|$5.9B in 2026, both companies together|$5.3B planned for 2027|g
+G|Sales of the quarter, against a year ago|$4.25B|$7.77B|g
+E|What did not change: its production and spending forecasts for 2026.
+@FERG
+R|g|Sales Reached $9B|Ferguson sells pipes, valves, heating and cooling gear and plumbing parts to builders and repair pros in North America. Sales grew 9.5% to $9B. Without the companies it bought, they grew 7%.
+R|g|Big Buildings Lead|Sales for offices, factories and other buildings that are not homes grew 15%. Factory sales grew 55%, and 32% without the new company FloWorks.
+R|m|Homes Are Slow|Sales tied to homes grew 6%, even though fewer new houses are built.
+R|g|Profit Grew|By its own count profit from operations rose 8.9% to $962M. Profit per share was $3.43, 7.9% more.
+R|m|A Touch Less Kept|It kept 30.9¢ of every $1 after paying for the goods it sells, a bit less than 31.3¢ a year ago. The bosses had expected that.
+R|m|Big Spending On Companies|It spent $1.7B to buy three companies, among them FloWorks, which sells valves and pumps for factories. It paused share buybacks for now.
+C|The Year Gets Better|It now expects sales to grow about 7% this year, up from mid single digits before.
+C|Data Centers Are Only Part|Big building projects are mid to high single digits of its sales, and about half of that is data centers. Power plants, refineries and mines also drive it.
+C|Orders Keep Building|Orders for big non-home projects give it a view 6 to 9 months ahead, and that list keeps growing.
+C|No Pause After The Election|The boss said they have not seen projects paused or canceled since the election, but it is early days.
+C|What Analysts Worried About|Will data center projects slow? Can it keep its margins? When do share buybacks come back?
+S|One straight answer: when do buybacks come back? Probably sometime next year, unless big purchases come first, said the money boss.
+N|Sales growth of about 7% in 2026
+N|Profit from operations of 9.6% to 9.8% of sales in 2026, by its own count
+N|About $235M of interest and about $425M for buildings and equipment in 2026
+N|Share buybacks again sometime in 2027, unless big purchases come first
+G|Sales growth forecast for 2026|Mid single digits|About 7%|g
+G|Interest cost forecast for 2026|About $200M|About $235M|r
+G|Sales of the quarter, against a year ago|$8.17B|$9B|g
+E|What did not change: its tax rate forecast, about 26%.
+@IQV
+R|g|Sales Beat The Forecast|IQVIA runs drug trials for drug makers and sells health data. Sales grew 8% to $4.43B. Without companies it bought, about 6%.
+R|g|Best Orders In Four Years|Drug makers signed $3.2B of new trial work, 15% more than a year ago. For every $1 of trial work it did, $1.20 of new work came in.
+R|g|Both Parts Grew|Trial work grew 8.7% to $2.64B. Data and services that help sell drugs grew 6.9% to $1.79B.
+R|g|Profit Up|By its own count it earned $3.34 per share, 11.3% more. By the official rules it earned $2.10 per share, or $350M.
+R|g|Strong Cash|$667M of spare cash came in, more than its own count of profit.
+R|m|Stuck Trials Taken Off The List|It removed about $2.1B of trials from its list of signed work, because they had been stuck for over 18 months.
+C|The Whole Year Gets Better|It raised its 2026 forecast to $17.35B to $17.5B of sales.
+C|AI Helpers At Work|It has put 415 AI agents, programs that do tasks on their own, to work for itself and its clients.
+C|Money Flows Back To Young Drug Makers|Young drug companies raised $90B so far this year, more than 85% more than a year ago. That means more trials.
+C|Outsourcing Is Not Over|The boss said drug makers still hand whole trials to companies like IQVIA, and those orders were strong two quarters in a row.
+C|What Analysts Worried About|Why margins held up, whether the big orders were a one-time thing, and what got cut from the list of signed work.
+S|One straight answer: was anything unusual about this quarter's big orders? No, said the boss. The strength was broad.
+N|Sales of $17.35B to $17.5B in 2026
+N|Profit of $12.90 to $13 per share in 2026, by its own count
+N|About $210M of interest in the fourth quarter
+N|The full plan for 2027 in February 2027
+G|Sales of the quarter, against a year ago|$4.10B|$4.43B|g
+G|Profit before interest, taxes and wear, per $1 of sales, against a year ago|22.0¢|22.2¢|g
+OK|2.64|$2,639,000,000, said in the call
+OK|1.79|$1,789,000,000, said in the call
+OK|22.0|22.2 minus the 20 basis points it gained
+@MDLN
+R|g|Sales Grew 10%|Medline makes and delivers medical supplies like gloves, gowns and surgery kits to hospitals and clinics. Sales grew 10% to $7.9B.
+R|g|Delivery Grew Fastest|Delivering other makers' products grew 14% to $4.2B. Its own brand grew 7% to $3.6B.
+R|g|Hospitals Lead|Sales to hospitals grew 12% to $5.5B. Clinics, surgery centers and care homes grew 6% to $1.9B.
+R|g|Profit Helped By Tariff Refunds|By its own count profit before interest, taxes and wear rose 12% to $1B. $81M of that came from US tariff refunds.
+R|m|A Fire Cost Money|A fire at its warehouse in Tracy, California in June cut net income by $80M this quarter. Insurance has paid $100M so far. By the official rules it earned $200M.
+R|m|Oil Costs More|War in the Middle East raised costs for diesel, freight and materials by close to $80M this year. It pays about $6.25 a gallon for diesel.
+C|First Share Buyback Ever|It announced a $1B plan to buy back its own shares, its first.
+C|Higher Prices In January|It plans a larger price rise than usual early in 2027, to cover part of the higher costs.
+C|2027 Looks Slower For Profit|It expects sales to grow in the high single digits in 2027, but profit only in the low to mid single digits.
+C|Cutting Costs|A cost program should cost $20M to $30M now and save $80M to $90M a year, mostly in 2027.
+C|What Analysts Worried About|How much it can raise prices, why delivery margins fell, and whether more products face quality problems.
+D|Wolfe Research|How much will the quality checkup of your factories cost in 2027?|That they have not given a number, only that it costs more than in 2026.|The checkup covers more than 30 factories. Without a number, the 2027 profit outlook is harder to judge.
+D|Jefferies|How much price increase is in the 2027 outlook?|That prices will cover only part of the higher costs. No number.|Prices are a big part of the 2027 plan, and hospitals will feel them.
+S|One straight answer: could more products have quality trouble? It could happen, said the boss, but he does not expect it.
+N|Sales growth of 10% to 10.5% in 2026, without companies bought
+N|$3.3B to $3.4B of profit before interest, taxes and wear in 2026, by its own count
+N|Sales growth in the high single digits in 2027
+N|$1B of new customer contracts signed in 2026
+N|Finish the Canada rollout by March 2027
+G|Sales growth forecast for 2026|9% to 10%|10% to 10.5%|g
+G|Cost of Middle East inflation in 2026|About $70M|Close to $80M|r
+G|Profit before interest, taxes and wear, per $1 of sales, against a year ago|12.1¢|12.2¢|g
+E|What did not change: its profit forecast of $3.3B to $3.4B for 2026.
+OK|12.1|12.2 minus the 10 basis points it gained
+@P
+R|g|Sales Grew 51%|Everpure sells fast data storage systems to companies and to big cloud firms. Sales grew 51% to $1.46B.
+R|g|Product Sales Jumped|Product sales, which now include fees from the biggest cloud companies, grew 77% to $948M.
+R|g|Record Margin By Its Own Count|Profit from operations grew 76% to $345M, or 24% of sales.
+R|m|The Official Count Is Lower|By the official rules, which also count stock pay to workers, profit from operations was about $150M and net income about $100M. The call used only its own count.
+R|g|Subscriptions Grow|Yearly subscription sales grew 20% to more than $2.2B. Signed future sales grew 44% to more than $4.1B.
+R|m|Cash Goes Into Rented Storage|$265M of spare cash came in. It spent about $178M on equipment, mostly for Evergreen//One, storage it rents to customers.
+C|Prices Already Cut|Memory chips cost far more than a year ago. Still, it cut prices on most models at the start of this quarter, thanks to cheaper designs.
+C|Margins Near The Low End|It aims to keep 65¢ to 70¢ of every $1 of product sales, and stays near 65¢ while chips are expensive.
+C|A Second Big Cloud Customer|It expects to start shipping to a second giant cloud company next year, around the start to the middle of the year.
+C|No New View Of Next Year|The boss said the look at fiscal 2028 from September is not a forecast, so it was not raised.
+C|What Analysts Worried About|Cheaper memory chips, the price cuts, and how much the big cloud deals add to margins.
+D|JPMorgan|How much of the margin jump came from the big cloud companies?|That they won't disclose it, and will report it once a year.|Those deals keep 75¢ to 85¢ of every $1. Without the split, nobody can tell if the main business got better.
+D|Needham|Why did signed deals for Evergreen//One drop from last quarter?|He talked about cash flow and the $1B goal instead.|It is a key growth business, and the drop got no reason.
+S|One straight answer: will it raise its look at fiscal 2028? No, said the boss. It does not give forecasts for next year yet.
+N|Sales of $1.505B to $1.515B next quarter
+N|Profit from operations of $350M to $360M next quarter, by its own count
+N|Sales of $5,200M to $5,210M this fiscal year, about 42% more
+N|$600M to $800M of spare cash this fiscal year
+G|Product sales kept after costs, against last quarter|66.2%|67.3%|g
+G|Profit growth forecast for the year, by its own count|50%|72%|g
+G|Sales of the quarter, against a year ago|$0.96B|$1.46B|g
+E|What did not change: the spare cash forecast of $600M to $800M.
+OK|66.2|67.3 minus the 110 basis points it gained
+OK|50|72 minus the 22 points it added
+OK|1.505|$1,505 million, said in the call
+OK|1.515|$1,515 million, said in the call
+@ROP
+R|g|Sales Grew 8%|Roper owns 29 companies, most of them software for things like insurance agents, freight and therapy clinics, plus water meters. Sales grew 8% to $2.2B, and 7% without companies it bought.
+R|g|Profit Per Share Up 15%|By its own count it earned $5.89 per share, above its forecast of $5.75 to $5.80.
+R|g|Steady Subscriptions|Recurring software sales grew 8%. Its big software customers mostly stay, in the mid 90s percent each year.
+R|m|Cash Dipped|$805M of spare cash came in, 37% of sales, but 4% less than a year ago. Bond interest timing and slow bill collection at its Illumia unit caused that.
+R|m|Water Meters Slowed|Neptune sold more cheap mechanical water meters, which hurt sales and margins. That part kept 34.3¢ of every $1 before interest, taxes and wear, 90 basis points less.
+R|g|Buying Companies|It spent $436M on three small companies and paused share buybacks.
+C|A Bigger Forecast|It raised its profit forecast for the year to $22.35 to $22.40 per share, by its own count.
+C|AI Tools Almost Everywhere|17 or 18 of its 21 software companies sell AI agents, programs that do tasks on their own. The boss said every company that can use them has them.
+C|Early AI Money|At CentralReach, software for autism therapy, about 25% of new orders are tied to AI.
+C|Ready For A Big Purchase|It has more than $6B to spend in the next 12 months, helped by about $600M from a sale expected in the fourth quarter.
+C|What Analysts Worried About|Water meters, how AI will bring money, and when buybacks come back.
+D|Citi|How big was the cash hit from late collections at Illumia?|That the team is working through it, and some improvement comes in the fourth quarter. No number.|It is one reason cash fell 4%. Without a number, it is hard to see how much comes back.
+S|One straight answer: do the new small companies add to profit this year? No, said the money boss. They take a few cents off in the fourth quarter.
+N|Profit of $22.35 to $22.40 per share in 2026, by its own count
+N|$5.95 to $6.00 per share next quarter
+N|Sales growth above 8% in 2026, about 6% without companies bought
+N|Spare cash of 30% or more of sales in 2026
+G|Sales of the quarter, against a year ago|$2.02B|$2.17B|g
+G|Profit per share, forecast and real|$5.75 to $5.80|$5.89|g
+G|Debt against a year of profit before interest, taxes and wear, against last quarter|3.4 times|2.9 times|g
+E|What did not change: its sales forecast for 2026, above 8% in all and about 6% without companies bought.
+OK|3.4|2.9 plus the half a turn it came down
+@VEEV
+R|g|Sales Grew 18%|Veeva makes cloud software for drug companies, for their sales teams, trials and quality checks. Sales were $953M, up from $811M a year ago.
+R|g|Profit|By its own count profit from operations was $435M. By the official rules net income was about $305M.
+R|g|Better Than Its Forecast|The bosses said results beat their forecast, and they raised the view for the year again.
+R|g|Buying Back Shares|It spent about $74M buying back its own shares.
+R|m|Older Products Slow Down|Its leading trial and quality software is mature. Subscriptions there should grow about 16% next quarter.
+C|A Big Partner In Trials|IQVIA, a large trial company, will run all its new studies on Veeva software from May 2027. The boss thinks that could be about 2,000 studies.
+C|Falcon, AI That Does The Work|Falcon is new AI that does tasks on its own, like reading trial papers. The boss said it grows faster than he thought, mostly with the 25 biggest drug makers.
+C|Winning Customers Back|Veeva hopes to win back drug makers that moved to Salesforce, most likely in the second half of 2027 and the first half of 2028.
+C|Quality Software Goal|Its quality software brings in about $600M a year. The goal is $1B in 2030.
+C|What Analysts Worried About|Slower billing this quarter, mature products, and how big AI and the IQVIA deal can get.
+D|Jefferies|How many drug brands are live on Compass, your data product?|That he doesn't have the number and doesn't think they share it.|Compass is one of its growth bets. Without a count it is hard to track.
+S|One straight answer: will worries about AI and hacking hurt renewals? No, said the boss. Its systems are too important to go without.
+N|IQVIA's new studies on Veeva from May 2027
+N|Quality software sales of $1B in 2030
+N|About 16% growth in trial and quality subscriptions next quarter
+N|The forecast for next fiscal year after the fourth quarter
+G|Sales of the quarter, against a year ago|$811M|$953M|g
+G|Trial and quality subscription growth|18% this quarter|About 16% next quarter|m
+@WCN
+R|g|Sales Grew 7.3%|Waste Connections picks up trash and runs landfills and recycling in the US and Canada. Sales grew 7.3% to $2.638B.
+R|g|Higher Prices|Prices rose 5.5%, plus 1.3% from fuel and material fees. The amount of trash fell 1.2%, less than last quarter.
+R|g|Margin Up|By its own count it kept 34¢ of every $1 before interest, taxes and wear, even with costly diesel.
+R|g|Oil Field Waste Up|Waste from oil and gas drilling grew 6% from last quarter. Old cardboard sells for 35% more than at the end of last year.
+R|g|Record Buybacks|It bought back over $1B of shares this year, 2.5% of all shares, and raised its dividend 10%.
+R|m|A Hot Landfill Still Costs|Chiquita, a California landfill where buried trash is heating up, still costs money to manage, but less than last year.
+C|The Year Gets Better|It raised its 2026 forecast to about $10.09B of sales and $3.345B of profit before interest, taxes and wear.
+C|A First Look At 2027|Sales should grow in the mid to high single digits in 2027, with about 1% to 2% from companies it buys.
+C|AI Savings Come Later|AI pricing tools already helped. Bigger AI savings should start in 2028.
+C|Homes Are Weak|Building trash from new homes is weak. New housing starts fell to 1.2 million.
+C|What Analysts Worried About|Fuel costs in 2027, the Chiquita landfill, and why buying companies slowed this year.
+S|One straight answer: is buying companies slower because it prefers buybacks? No, said the boss. It has plenty of money for both.
+N|About $10.09B of sales in 2026
+N|At least $1.4B of spare cash in 2026
+N|Sales growth in the mid to high single digits in 2027
+N|Chiquita costs step down again in 2027
+N|Its Arrowhead landfill takes 8,500 to 9,000 tons a day by rail within 24 months
+G|Change in the amount of trash, against last quarter|Down 1.9%|Down 1.2%|g
+G|Sales of the quarter, against a year ago|$2.46B|$2.64B|g
+E|What did not change: at least $1.4B of spare cash in 2026.
+OK|1.9|1.2 plus the 70 basis points it improved
