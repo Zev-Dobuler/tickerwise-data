@@ -1,0 +1,180 @@
+@CL
+B|People Brush In Good Times And Bad|Colgate makes toothpaste, soap and Hill's pet food. About 41% of the toothpaste sold in the world is its own.
+B|Sales Keep Growing|Sales rose about 5% to $5.4B in the last quarter. They grew in all four product groups.
+B|It Makes Plenty Of Cash|About $3.8B of spare cash came in over 12 months. It has paid a dividend every year since 1895.
+R|North America Is Weak|It sold 3.7% less by volume there in the last quarter, and operating profit in the region fell 11%.
+R|Costs Stay High|Materials should cost about $300M more this year. Colgate expects high costs to last into early 2027.
+R|A Bad Quarter A Year Ago|Profit over 12 months fell 29%, because one of the four quarters ended with a small loss. Its skin care business was weaker than hoped, mainly in China.
+S|Quarterly dividend, December 9th, 2026|https://finviz.com/news/432010/colgate-palmolive-declares-regular-quarterly-dividend
+K|china|China is one of many countries where it sells and makes products. Sales there helped growth in the last quarter.
+K|tariffs|It makes products in many countries, so import taxes cost it money. It expects them to peak in the last three months of 2026.
+K|ai|It uses AI to plan discounts and find product ideas. Nobody brushes their teeth with AI.
+K|rates_high|It owes about $7.7B and makes about $3.8B of spare cash a year. That is easy to carry.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs no rare materials.
+K|comp|Store brands and big rivals fight for the same shelf. North America already feels it.
+K|policy|Rules for food, soap and taxes differ in every country. No single one is a big danger now.
+K|recession|People still buy toothpaste in bad times, but some pick a cheaper one.
+K|funding|It pays its dividend from its own cash, with money left over.
+K|concentration|Only one customer brings more than 10% of its sales, and it sells all over the world.
+K|valuation|If it earned as much as last quarter all year, the stock would cost about 25 times its profit. That is not cheap for 5% growth.
+@VRT
+B|AI Data Centers Need Its Machines|Vertiv makes the power and cooling equipment that keeps computers running. Sales grew 61% in the last quarter to $4.3B.
+B|Orders More Than Doubled|Orders rose more than 100% in the last quarter. It also raised its sales forecast for 2026 by $650M, to $14.65B.
+B|More Cash Than Debt|It has $3.5B in cash and owes $2.9B. In November 2026 it raised its yearly dividend by 60%, to 40¢ a share.
+R|It Lives From One Boom|If companies build fewer AI data centers, Vertiv feels it first. The stock fell on December 10th, 2026 after one planned data center was paused.
+R|The Stock Swings Wildly|On December 29th, 2026 it was 52% below its high of the last 12 months. On December 22nd alone it lost about 7%, without any news from the company.
+R|Questions About Quality|Some reports say that parts overheat. The boss says the data looks good, but "we are not perfect". Factory problems also delayed some sales this year.
+S|A 7% fall in one day, December 22nd, 2026|https://www.gurufocus.com/news/9267930/vrt-shares-fall-7-as-tech-selloff-hits-vertiv
+K|china|It sells in China as part of its Asia business, but the Americas are much bigger.
+K|tariffs|It ships heavy equipment and parts across borders. Import taxes can raise its costs.
+K|ai|AI is the reason it grows so fast. If spending on AI slows, orders can dry up quickly. This is its biggest risk.
+K|rates_high|It has more cash than debt. But its customers borrow to build data centers, and high rates make that harder.
+K|rates_low|Cheaper loans would help its customers build more.
+K|rare|Some parts come from only one supplier, and shortages have happened.
+K|comp|Several big companies make power and cooling equipment too. Quality problems would help them.
+K|policy|New limits on data centers or on power use would cut its orders.
+K|recession|In bad times companies put off new buildings. Its long list of orders softens that a little.
+K|funding|It made $3.1B of spare cash in 12 months, more than enough to build new factories.
+K|concentration|Most of its business is data centers. It depends a lot on that one kind of customer.
+K|valuation|About 34 times its yearly profit is a high price. It only makes sense if sales keep growing fast.
+@BSX
+B|It Makes Things Doctors Need|Boston Scientific makes stents, heart implants and tools for the brain and against pain. Sales were $21.1B in 12 months, 9% more than the year before.
+B|Some Parts Still Grow Fast|In the last quarter, products for pain and the brain grew 13%. Stents and tools for blocked blood vessels grew 12%.
+B|A Big Purchase Moves Ahead|It is buying Penumbra, which makes tools that remove blood clots, for about $14.5B. Europe said yes in December 2026, but it must sell one product line.
+R|Growth Nearly Stopped|Sales grew only 1.5% in the last quarter. It expects them to shrink 1% to 3% in the next one.
+R|Its Two Stars Are Shrinking|Sales of its WATCHMAN heart implant fell 6%, and tools for an irregular heartbeat fell 5%. Rivals are taking customers.
+R|It Lost Trust|It cut its forecast three times in 2026. The stock is about 54% below its high, and the boss expects 2027 to be the low point.
+S|Sells a product line for $750M, December 7th, 2026|https://ad-hoc-news.de/boerse/news/corporate-news/boston-scientific-stock-merit-buys-coil-portfolio-for-750-million/70655051
+S|New loans for the Penumbra deal, December 1st, 2026|https://news.bostonscientific.com/news-releases
+K|china|China's government pushes down the prices of medical devices when it buys in bulk. That already hurts sales there.
+K|tariffs|Import taxes cost it something, but it also got some of that money back this year.
+K|ai|AI helps doctors plan operations. It does not replace a stent.
+K|rates_high|Most of its loans have a fixed rate. But higher rates make the Penumbra purchase more expensive.
+K|rates_low|Nothing to worry about here.
+K|rare|Some materials come from a single supplier, but that has not been a big problem.
+K|comp|Medtronic, Johnson & Johnson and Abbott are winning customers with their own heart devices. This is its biggest risk.
+K|policy|Health agencies must approve every new device, and the US still has to decide about the Penumbra purchase.
+K|recession|People need heart treatment in every economy.
+K|funding|It makes $3.3B of spare cash a year, but it borrowed billions of dollars for Penumbra.
+K|concentration|A lot of its growth came from two heart products, and both shrank in the last quarter.
+K|valuation|About 19 times its yearly profit is a normal price. It is lower than before because growth has slowed.
+@KMB
+B|Things Every Home Buys|Kimberly-Clark makes Huggies diapers and Kleenex tissues. Now it also owns Kenvue, the maker of Tylenol.
+B|Big Savings Ahead|It wants to save about $1.9B a year by joining the two companies. The boss thinks it can beat that number.
+B|A Large Dividend|It pays $5.12 per share a year. That is about 5% of the price of the stock.
+R|A Huge Merger Can Go Wrong|Two giant companies must become one, with big staff changes all through 2027. Profit per share should dip that year.
+R|Sales Are Not Growing|Sales were flat at $4.1B in the last quarter. In China, bad stories about its diapers spread fast online and hurt sales.
+R|Much More Debt|It owed $6.5B before the Kenvue deal closed in November 2026, and says it owes a lot more now.
+K|china|Bad news about its diapers spread online in China and pulled down sales of the whole company. It expects weakness there through the end of 2026.
+K|tariffs|Import taxes make materials more expensive. It got some of that money back this year.
+K|ai|AI matters little for diapers and tissues.
+K|rates_high|The Kenvue deal left it with a lot more debt. If rates are high when it needs new loans, interest will cost more.
+K|rates_low|Cheaper loans would help it now.
+K|rare|It needs no rare materials.
+K|comp|Store brands sell diapers, tissues and pain pills for less. A big club store already gave its diapers less space.
+K|policy|With Kenvue it now sells medicines too. That brings stricter rules and the chance of lawsuits.
+K|recession|Families still buy diapers in bad times, but some switch to cheaper ones.
+K|funding|It makes $1.9B of spare cash a year and pays $1.7B in dividends. That leaves little room to pay back debt.
+K|concentration|Walmart alone brought about 16% of its sales in 2025.
+K|valuation|The Kenvue deal changed both its profit and its number of shares. The numbers of the last 12 months say little about the price for now.
+@BE
+B|Power Without Waiting For The Grid|Bloom makes machines that turn gas into electricity right next to the building that needs it. Data centers can't wait years for a power line.
+B|Sales More Than Doubled|Sales rose 138% to $1.24B in the last quarter. It raised its forecast three times in 2026, and now expects $4.4B to $4.6B this year.
+B|It Finally Makes Money|It earned about $0.5B in 12 months. A year earlier it made almost nothing.
+R|Two Customers Bring Most Of The Money|One brought 43% of sales in the last quarter and another 26%. If one of them stops buying, it hurts a lot.
+R|Cash Goes Out While Sales Grow|In the last quarter $181M more went out than came in, because it filled its stock and waits for customers to pay.
+R|Hope Is Already In The Price|The stock costs over 100 times what it earned in 12 months. A possible huge order from SpaceX was not signed as of December 21st, 2026.
+K|china|It sells in Korea, Japan, India and Taiwan. It also needs some special metals from China, but expects no problem in 2026.
+K|tariffs|In July 2026 the US put import taxes of 10% to 12.5% on goods from about 60 economies. That makes its parts more expensive.
+K|ai|AI data centers are its best customers. News about them moved the stock a lot in November and December 2026.
+K|rates_high|Its customers borrow a lot to build data centers. Worries about loans to Oracle pushed the stock down in December 2026.
+K|rates_low|Cheaper loans would help its customers build more.
+K|rare|Its machines need special metals called rare earths, and many come from China.
+K|comp|Gas engines, turbines, batteries and the normal power grid all compete with it. Bloom wins today because it is fast.
+K|policy|Its machines run on gas. Rules for gas, building permits and import taxes can help or hurt it quickly.
+K|recession|In bad times, companies build less and wait with big orders.
+K|funding|It has $2.5B in cash and owes $2.5B. It can pay for now, but bigger factories cost money.
+K|concentration|Two customers brought 69% of its sales in the last quarter.
+K|valuation|Over 100 times its yearly profit is a very high price. One lost order could push the stock down hard.
+@LHX
+B|Defense Orders Are Pouring In|L3Harris makes radios, satellites and rocket motors for missiles. It has $53B of orders waiting, more than two years of sales.
+B|Profit Grows Faster Than Sales|Sales grew 7% to $6.1B in the last quarter, and profit per share rose 33%.
+B|New Deals In December 2026|The US Army added $6B to a radio contract for friendly countries. Peru and Poland ordered gear for their fighter jets for $544M.
+R|One Big Customer|The US government pays for about 75% of its sales. If Washington spends less, L3Harris feels it.
+R|A Smaller Promise|It now expects $3B of spare cash in 2028, not $3.5B. It must spend sooner on factories for missile motors.
+R|Questions About An Air Traffic Stop|Flights were stopped on November 13th, 2026. The government asked its watchdog to check the company's part in it.
+S|$6B added to a radio contract, December 9th, 2026|https://www.gurufocus.com/news/9248848/l3harris-lhx-secures-601b-army-communications-contract-modification
+S|Orders from Peru and Poland, December 9th, 2026|https://www.flightglobal.com/defence/2026/12/l3harris-finalises-contract-for-viper-shield-orders/
+K|china|It buys little from China. Tension with China makes governments buy more defense gear.
+K|tariffs|Most of its sales are to the US government. Import taxes touch only some parts.
+K|ai|It puts AI into its own gear and factories. That is more help than danger.
+K|rates_high|It owes $11.0B, but it made $3.6B of spare cash in 12 months.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs rare metals and special parts from approved suppliers. Some of them come from only one company.
+K|comp|It has strong rivals, but its long contracts keep them away for years.
+K|policy|The US government decides what it buys and how much. A tighter budget would hurt. This is its biggest risk, together with having one main customer.
+K|recession|Armies keep buying in bad times.
+K|funding|It pays its dividend, buys back shares and pays off debt from its own cash.
+K|concentration|About 75% of its sales come from the US government. No other customer is above 5%.
+K|valuation|About 25 times its yearly profit is a fair price for a company with so many orders, but not a cheap one.
+@VST
+B|Everybody Wants More Electricity|Vistra owns nuclear, gas and coal power plants. Sales rose 25% to $6.0B in the last quarter.
+B|Amazon Signed For 20 Years|In December 2026 Amazon agreed to buy 1,872 MW of its nuclear power for 20 years. That is money it can count on.
+B|Most Of 2027 Is Already Sold|It has fixed the price for about 98% of the power it expects to make in 2027. That makes profit easier to plan.
+R|It Owes $21.1B|Power plants cost a lot. It has $2.7B in cash and made $2.6B of spare cash in 12 months.
+R|Texas Could Change The Rules|The next governor promised to stop new data centers for a while. She takes office on January 19th, 2027, and Texas is Vistra's home market.
+R|Part Of The Profit Is On Paper|Of the $1.1B profit in the last quarter, $559M came from power contracts that gained value. It is not cash yet.
+S|The Amazon deal, December 21st, 2026|https://www.gurufocus.com/news/9265998/why-is-vistra-vst-stock-up-today-amazon-nuclear-deal-lifts-shares
+S|A $2.3B power project in Texas, December 2nd, 2026|https://www.prnewswire.com/news-releases/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas-302954760.html
+K|china|It makes and sells its power in the US.
+K|tariffs|New plants need imported equipment, which can get more expensive. The power itself does not cross a border.
+K|ai|Data centers for AI use huge amounts of power. If fewer are built, prices for electricity could fall.
+K|rates_high|It owes $21.1B. New loans at higher rates would cost it more.
+K|rates_low|Cheaper loans would help it.
+K|rare|Its plants need fuel, not rare metals.
+K|comp|Others can build power plants too, but that takes years.
+K|policy|Rules decide who may plug in data centers and what power plants get paid. Texas is the big question for 2027.
+K|recession|Homes still need light, but factories use less power in bad times, and prices can fall.
+K|funding|It pays for its plants, buybacks and dividends with its own cash and with loans. Both have to keep flowing.
+K|concentration|Just under 40% of its power plant profit comes from Texas. In 2018 it was all of it.
+K|valuation|About 18 times its yearly profit looks normal, but part of that profit is only on paper so far.
+@PYPL
+B|440 Million Accounts|People and shops use PayPal to pay online, and friends use Venmo to pay each other. Payments with Venmo in shops grew 43% in the last quarter.
+B|A Low Price For Lots Of Cash|It made $6.3B of spare cash in 12 months. The stock costs only about 10 times its yearly profit.
+B|It Buys Back Its Own Shares|It spent about $6B on that in 12 months. There are now over 10% fewer shares, so each one owns more of the company.
+R|The PayPal Button Barely Grows|The boss said in December 2026 that growth will be near 1%. That button is the best known part of the business.
+R|Strong Rivals|Apple Pay and others are just as easy to use, and many people already have them on their phone.
+R|New Faces At The Top|A new finance chief starts in February 2027 and a new product chief in January. More than 2,000 jobs were cut.
+K|china|China is only one of many countries where it works.
+K|tariffs|It ships nothing. But if import taxes make online shopping more expensive, people pay less through PayPal.
+K|ai|AI helpers may soon shop for people. PayPal wants to be the way they pay, but nobody knows yet who will win.
+K|rates_high|It owes $13.5B and has over $10B in cash and short investments. High rates even help it earn interest.
+K|rates_low|It earns interest on the money that customers leave with it. Lower rates mean less of that.
+K|rare|It needs no rare materials.
+K|comp|Apple Pay, banks and other payment companies want the same customers. This is its biggest risk.
+K|policy|Many countries watch payment companies closely. A new tax rule in Europe already hurt some of its sellers.
+K|recession|When people shop less, PayPal earns less. Some of its buy now, pay later loans may not be paid back.
+K|funding|It makes far more cash than it needs.
+K|concentration|It has 440 million accounts all over the world.
+K|valuation|About 10 times its yearly profit is a low price. Investors don't believe in fast growth.
+@RKT
+B|A Giant In Home Loans|Rocket makes home loans and collects the payments on $2 trillion of them. Those payments bring in money every month.
+B|It Takes Customers From Others|It now makes about 6.5% of all US loans to buy homes. Its costs are falling after it bought Mr. Cooper, another loan company.
+B|A Real Profit Again|It earned $709M in the last quarter. A year earlier it lost $124M. In December 2026 it joined the S&P 500.
+R|Home Loans Are Expensive|A 30-year loan cost about 7.2% on December 23rd, 2026. At such rates fewer people buy, and far fewer swap an old loan for a new one.
+R|Fewer Homes Are Sold|Signed home sales were 16.2% lower than a year ago in the four weeks to December 13th, 2026.
+R|A Weaker Quarter Is Coming|By its own count it expects sales of $2.1B to $2.3B, after $2.6B in the last quarter.
+S|Joins the S&P 500, December 4th, 2026|https://press.spglobal.com/2026-12-01-Rocket-Companies-Set-to-Join-S-P-500
+K|china|Its business is home loans in America.
+K|tariffs|Import taxes make building a home more expensive. That can slow down home sales a little.
+K|ai|AI already answers 65% of calls about payments. That saves Rocket money.
+K|rates_high|This is its biggest risk. When rates went up to 7.3%, requests to swap old loans for new ones fell more than 50%.
+K|rates_low|Lower rates would bring many customers back. But people then pay off old loans, and Rocket collects fewer payments on them.
+K|rare|It needs no rare materials.
+K|comp|Banks and other lenders fight for the same buyers. Rocket is gaining, but its share of loans to buy homes is still small.
+K|policy|Washington sets many rules for home loans, and some states are still looking into a 2023 cyber attack on Mr. Cooper.
+K|recession|People who fear for their job don't buy a home. But rates often fall in bad times, and that would help.
+K|funding|It owes $10.7B, and it needs borrowed money to make new loans. It has over $11B of cash and credit to use.
+K|concentration|Almost everything depends on one thing: the US housing market.
+K|valuation|Over 30 times its yearly profit is a high price while home sales are weak. It needs lower rates or much lower costs.

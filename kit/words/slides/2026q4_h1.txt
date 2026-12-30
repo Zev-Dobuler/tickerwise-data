@@ -1,0 +1,17 @@
+@CEG|2026-11-09|30|https://www.sec.gov/Archives/edgar/data/1168165/000186827526000116/ceg-20261109992.htm
+L|Raised Profit Forecast|Slide 9. It now expects $12.50 to $12.80 per share this year, by its own count. In the first forecast, it was $11 to $12. The slide also shows that buying Calpine did a lot of the work.
+L|Long Deals Into The 2040s|Slide 6. How much power is already sold for many years: 60 million MWh in 2029 and 91 million in 2032. The deals run for 15 to 20 years, and 45% of its nuclear and other steady clean power will be sold this way by 2032.
+L|What Is Left To Sell|Slide 7. It still has 113 million MWh a year open for new long deals in 2032. If you want to know how much more it can grow, look at this one.
+L|More Power From Old Plants|Slide 11. Upgrades add 1,165 MW for about $4.3B. Only 110 MW of that comes in 2027 and 2028, so be patient: most of it arrives later.
+L|The Steady Part Of Profit|Slide 21. It splits profit in two: a steady part, and a part that moves with power prices. The steady part should go from about $6.70 per share this year to between $11.40 and $11.90 in 2029.
+L|When The Debt Is Due|Slide 18. When it must pay back its main loans, year by year. The tallest bar is 2031, with about $2.5B. With the loans of its smaller companies, it owes $19.5B in all.
+OK|6.70|middle of $6.65 to $6.75 on slide 21
+OK|2.5|$2,393M plus $105M on slide 18
+@BNY|2026-10-15|14|https://www.sec.gov/Archives/edgar/data/1390777/000139077726000104/ex993_quarterlyupdatepre.htm
+L|The Quarter On One Page|Slide 2. Sales grew 12% and costs grew 8%. When sales run faster than costs, more is left: profit per share rose 24%. If you look at one slide, take this one.
+L|Compared With Three Months Ago|Slide 3. Against a year ago everything looks great. Against the quarter before, sales stood still and profit per share fell 4%, from $2.45 to $2.34.
+L|Money Earned On Interest|Slide 5. It climbed for three quarters, from $1.24B to $1.45B, and then slipped to $1.42B. Watch if this small step down is the start of something.
+L|The Biggest Business|Slide 6. Looking after investments for big clients brought in $2.8B, 15% more than a year ago. The star is the part that handles debt and shares for companies, up 43%.
+L|The Most Profitable Business|Slide 7. Here it kept 51¢ of every $1 as profit before taxes. It moves payments, keeps securities safe as a guarantee for loans, and serves financial advisers.
+L|The Weak Spot|Slide 8. Managing money for investors grew only 4%, and clients took out $12B more than they put in. This is the smallest of its three businesses, and the slowest.
+OK|51|51.4% on slide 7
