@@ -1,7 +1,7 @@
 """Checks a new debate and only then puts it on the site. Usage: python3 kit/debate_check.py NEW.json [--save]
 Exit 0 = good (with --save it is written to debate.json). Any problem = exit 1 and the site keeps the old debate. Format and writing rules: kit/debate_rules.md."""
 import json, re, sys, ast, operator, difflib, os, datetime
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from debate_brief import brief, R
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from debate_brief import brief, R, T
 asof, text, old, close = brief(); d = json.load(open(sys.argv[1])); bad = []; TEAM = ['val', 'mom', 'gro', 'sho', 'ris']
 nums = lambda s: [n.replace(',', '').rstrip('.') for n in re.findall(r'\d[\d,]*\.?\d*', s)]
 K = [float(n) for n in nums(text)]; K += [k / 1000 for k in K]
@@ -58,6 +58,7 @@ def debate(k, panel, lo, hi):
         was = [norm(t['t']) for t in old[k]['turns']]; same = sum(max(difflib.SequenceMatcher(None, norm(t['t']), o).ratio() for o in was) > .85 for t in T)
         if same > 3: bad.append(f'{k}: {same} turns are nearly the same as the last debate')
 try:
+    if d.get('t') != T: bad.append(f't must be {T}')
     if d['asof'] != asof: bad.append(f'asof must be {asof}')
     if abs(d['close'] - close) > .06: bad.append(f'close must be {close:.1f}')
     debate('duel', ['bull', 'bear'], 10, 14); debate('team', TEAM, 12, 18)
@@ -71,5 +72,7 @@ try:
 except (KeyError, TypeError, IndexError) as x: bad.append(f'missing or wrong part: {x!r}')
 if bad: print('NOT PUBLISHED:\n- ' + '\n- '.join(bad)); sys.exit(1)
 d['written'] = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%MZ'); d.pop('calc', None)
-if '--save' in sys.argv: json.dump(d, open(R + 'debate.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+if '--save' in sys.argv:
+    os.makedirs(R + 'debates', exist_ok=True); json.dump(d, open(R + f'debates/{T}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    if T == 'AMD': json.dump(d, open(R + 'debate.json', 'w'), ensure_ascii=False, separators=(',', ':'))   # the old address keeps working
 print('GOOD' + (' and saved' if '--save' in sys.argv else ''))
