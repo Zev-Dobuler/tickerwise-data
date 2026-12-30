@@ -1,0 +1,83 @@
+@MET|2026-11-04|26|https://www.sec.gov/Archives/edgar/data/1099219/000109921926000058/ex994earningscallpresent.htm
+L|Key Highlights|Slide 3. The quarter on one page: profit per share of $2.85 by its own count, 22% more than a year ago. It earned 19.6% on its owners' money, above its own goal of 15% to 17%.
+L|Profit By Business|Slide 5. Asia earned the most, $550M. Look at Latin America: it seems to grow 3%, but without currency changes it earned 5% less.
+L|The Jumpy Part|Slide 6. Money from private company funds and similar investments: $720M this quarter, only $231M the quarter before. The plan is about $400M, so don't expect this every time.
+L|Big Tech And Data Centers|Slide 10. How much of its money rides on the AI building boom: $4.1B. That is small for MetLife, and nobody has missed a payment so far.
+L|Office Building Loans|Slide 13. Its loans on office buildings shrank to $14.2B from $19.7B at the end of 2023. Watch the loans above 80% of what the building is worth: they are 22% of all its building loans.
+@LHX|2026-10-29|19|https://www.sec.gov/Archives/edgar/data/202058/000020205826000084/lhx3q26earningsappendix.htm
+L|Space And Mission Systems|Slide 2. The biggest group, with sales of $3.1B, up 10%. New orders only matched what it delivered this quarter, after several quarters of more.
+L|Radios And Jammers|Slide 3. Sales grew only 3%, but this is where the profit is. It keeps 25.2¢ of every $1, more than twice as much as the other two groups.
+L|Missile Solutions|Slide 4. The star of the deck: $12.5B of new orders in one quarter, against $1.1B of sales. Its order book almost doubled to $20B.
+L|The Whole Order Book|Slide 12. Signed work jumped to $53.2B from $41.9B in three months. But customers have not set aside the money for $22B of it yet, and only 35% should turn into sales within a year.
+L|Debt|Slide 15. What it owes, minus its cash, fell to about $8B from $11.6B at the end of 2024.
+@MNST|2026-11-05|6|https://www.sec.gov/Archives/edgar/data/865752/000110465926123387/tm2629095d1_ex99-2.htm
+L|United States|Slide 2. These are store sales counted by a research firm, not Monster's own sales. Energy drinks grew 12.4% in 13 weeks, but all of Monster's brands together grew only 5%.
+L|U.S. Gas Stations|Slide 2, on the right. In the last 4 weeks Monster's brands had 34.3% of the sales, 2.3 points less than a year ago. Red Bull is ahead with 35.3%, and little Alani Nu grew 74.9%.
+L|Canada|Slide 3. The other way around: Monster's brands grew 15.6% and all energy drinks 11.6%. Its smaller brands, like Bang, are shrinking.
+L|Europe, Middle East And Africa|Slide 4. A long list of countries, and Monster grew in all of them. In Germany it sold 27.9% more. In France it grew 23.6% and still lost ground to others.
+L|Asia Pacific|Slide 5. Australia is strong, with the Monster brand up 33.2%. In South Korea it grew only 1.8% and lost 1.6 points of the market.
+L|Latin America|Slide 6. The fastest region: energy drinks grew 28.3%. In Brazil Monster grew 54.2% and now has almost half the market.
+@COHR|2026-11-04|19|https://www.sec.gov/Archives/edgar/data/820318/000119312526447200/d176836dex992.htm
+L|Summary|Slide 4. The number to notice is about $20B: one deal over five years for PhotonLink, its new parts that link AI chips with light. That money only starts to come in early 2028.
+L|Sales|Slide 5. Growth of 56%, leaving out two businesses it sold. It expects this fiscal year to grow more than 60%, and its first $3B quarter by the end of it.
+L|Data Centers|Slide 7. Sales here went from $1.1B to $2.0B in a year. This is now most of the company, so everything depends on it.
+L|Industrial|Slide 8. Three bars of the same height: $0.4B, $0.4B, $0.4B. It says growth comes back in the October to December quarter, so check that bar next time.
+L|Next Quarter|Slide 10. The forecast: sales of $2.55B to $2.75B, and $2.28 to $2.48 per share by its own count.
+L|Longer Goals|Slide 11. It wants to keep more than 45¢ of every $1 after making its products before the end of 2028. Now it keeps 40.6¢.
+@NTRA|2026-11-05|22|https://www.sec.gov/Archives/edgar/data/1604821/000160482126000032/ntra-20260930xex992.htm
+L|All Tests|Slide 4. Seven bars, one for each year. It ran 1,093,000 tests this quarter, against 262,000 in the same quarter of 2020.
+L|Cancer Tests|Slide 5. The most important chart: 316,000 tests that look for cancer coming back, 33,000 more than the quarter before.
+L|Sales|Slide 7. Sales grew 34% to $794M. Without late payments for old tests they grew about 42%, because a year ago there were more of those.
+L|What It Keeps|Slide 8. Without late payments it kept 63.2¢ of every $1, up from 61.8¢. The bars do not start at zero, so the rise looks bigger than it is.
+L|Japan|Slide 10. Japan has approved its cancer test, and more than 150,000 people a year there get colon cancer. The price is not set yet, so watch for that.
+L|The 2029 Goal|Slide 12. It aims for $6B of sales in 2029, about double. The slide says where growth should come from, but not how much each part should bring.
+@WAB|2026-10-21|26|https://www.sec.gov/Archives/edgar/data/943452/000094345226000017/wab3q26earningspresentat.htm
+L|The Rail World|Slide 5. How busy the railroads are. Freight traffic in North America grew 3.5%, but builders should make only about 23,000 railcars this year, down from 31,000.
+L|Sales By Product|Slide 8. New train engines and mining gear stood still, up 0.3%. Software and electronics jumped 24.2%, partly because it bought a company.
+L|Cash|Slide 12. In nine months it brought in $1.1B, up from $767M. It spent almost as much on buying other companies, and gave $920M back to its owners.
+L|Forecast|Slide 13. The sales forecast stays at $12.3B to $12.6B. The profit forecast went up to between $10.85 and $11.05 per share by its own count.
+L|Order Book|Slide 16. Orders for the coming years grew to $31.4B. The part for the next 12 months is $8.99B, a little less than the $9.14B three months ago.
+@TFC|2026-10-16|26|https://www.sec.gov/Archives/edgar/data/92230/000009223026000108/ex993-earningsdeck3q26.htm
+L|The Cleanup|Slide 5. It sold old bonds that paid 2.67% and bought new ones that pay 5.60%. That cost it $1.4B once. It also sold its auto loan business, and LightStream, which makes loans without collateral, should go next.
+L|With And Without|Slide 6. The official profit was $0.56 per share. Without the cleanup it was $1.16. This table shows every step between the two.
+L|Deposits|Slide 9. Customers kept 3.6% more money at the bank than a year ago. The bank pays 1.59% on it, down from 1.84%, but that is a little more than in spring.
+L|Loans That Go Bad|Slide 13. It wrote off 0.77% of its loans, but only 0.38% without the auto loans it sold. Loans that stopped paying fell to 0.40% from 0.51%.
+L|Next Quarter|Slide 14. It expects about $5.35B of revenue and 2.5% higher costs. It also plans to buy back about $1B of its own shares.
+@EXC|2026-10-30|38|https://www.sec.gov/Archives/edgar/data/8192/000110935726000092/exc-20261030ex992.htm
+L|Key Messages|Slide 4. The forecast for 2026 is now $2.85 to $2.91 per share by its own count. By the official count, this quarter fell to $0.70 per share from $0.86.
+L|Why Profit Stood Still|Slide 5. Each local company on its own. The one around Philadelphia, PECO, earned $0.09 less per share, and the others made up for it.
+L|Beyond The Plan|Slide 7. Extra work that is not in its plan yet: $12B to $17B of big power lines and $3B to $7B of batteries. These are chances, not signed deals.
+L|Debt And New Shares|Slide 8. Its building plan costs $41.7B, and $3.4B of that should come from selling new shares through 2029. New shares make each old share a smaller piece.
+L|Data Centers|Slide 15. It sees about 11 gigawatts of new data centers as very likely, and about 23 more as possible. Those with signed agreements put up about $1.2B as a guarantee.
+@ARES|2026-10-29|48|https://www.sec.gov/Archives/edgar/data/1176948/000162828026067994/a2026q3-ex992earningspre.htm
+L|The Official Count|Slide 4. The page the call did not talk about. Official profit fell to $85M from $289M a year ago, before a payment to owners of special shares.
+L|How The Funds Did|Slide 6. Safer loans to U.S. companies made 12% in a year. Company stakes bought second hand from other investors lost 5.8%.
+L|New Money|Slide 7. Investors gave it $31B in three months. About half, $15.2B, went into its lending funds.
+L|Money It Manages|Slide 8. The total grew 16% to $690.6B. Lending is still by far the biggest part, with $446.2B.
+L|Money Not Paying Fees Yet|Slide 12. Investors have promised $93.8B that Ares has not put to work yet. Once it does, that money and some unfinished buildings could bring about $827M more fees a year.
+@STT|2026-10-14|22|https://www.sec.gov/Archives/edgar/data/93751/000009375126000592/stt3q26earningspresentat.htm
+L|Fees For Safekeeping|Slide 5. Its biggest business: $1.49B in fees, up 10%, for looking after $59.2 trillion. It also won work worth $332M a year that has not started yet.
+L|Fees For Managing Money|Slide 6. Fees rose 20% to $797M. Its ETFs, funds you buy like a stock, took in $68B, but investors pulled $62B out of its cash funds.
+L|Currency Trading|Slide 7. This one goes up and down: $427M, 17% more than a year ago, but 14% less than last quarter.
+L|Interest Income|Slide 9. It earned $864M, 21% more than a year ago, but almost the same as last quarter. What it earns on its money slipped to 1.12% from 1.16% in winter, so watch if that goes on.
+L|Forecast For The Year|Slide 12. It now expects fees to grow about 13% to 14%, one point more than in July. Costs should grow about 8% to 8.5%.
+@KKR|2026-11-09|50|https://www.sec.gov/Archives/edgar/data/1404912/000140491226000030/q326earningsrelease_vf.htm
+L|Coming Next Quarter|Slide 2. It is selling USI, an insurance broker. If the sale closes on time, it should add about $2B of profit to the next report, once.
+L|Where Profit Came From|Slide 3. Profit from fees rose to $1.3B. The line that jumped is fees for good results: $326M, up from $73M. Slide 6 says part of these used to be counted in another line.
+L|Money It Manages|Slide 8. The total grew 11% to $804B. Its funds for private investors grew faster, to $45B from $29B.
+L|Money Waiting|Slide 9. Clients have promised $146B that it can still invest. $75B does not pay fees yet, and will once it is put to work.
+L|How The Funds Did|Slide 10. In 12 months its funds that buy companies rose 7% and infrastructure rose 9%. Its bolder real estate funds lost 2%.
+L|Insurance|Slide 16. The weak spot: $230M of profit, down from $305M a year ago. Paying its customers cost more than before.
+@PEG|2026-11-02|19|https://www.sec.gov/Archives/edgar/data/81033/000119312526442778/d175962dex991.htm
+L|Results|Slide 7. Official profit fell to $376M from $622M. Without one-time items it was $574M, a little more than a year ago.
+L|From One To The Other|Slide 8. Its New Jersey utility took $0.02 off profit per share and its power plants added $0.04. That is how $1.13 became $1.15.
+L|Why The Gap Is So Big|Slide 18. The value of its power contracts fell by $251M on paper. That counts in the official profit, but the company leaves it out of its own number.
+L|Bills|Slide 11. Home gas bills went down 5% in October 2026. From January 2027 it may collect about $60M more a year for its big power lines.
+L|Nuclear Power|Slide 12. Over 95% of what the plants make in 2026 is already locked in. The table shows what higher prices could bring: $10 more per megawatt hour on all its power would be about $300M.
+@O|2026-11-02|47|https://www.sec.gov/Archives/edgar/data/726728/000072672826000056/realtyincomeq32026supple.htm
+L|What It Buys|Slide 6. It put $2.2B to work, counting only its own share. New deals pay 6.8% a year in cash, down from 7.7% a year ago, so each new building earns a little less.
+L|Profit Per Share|Slide 8. Cash profit, the way landlords count it, was $1.12 per share. A year ago it was $1.08. Slow and steady is the story here.
+L|Forecast|Slide 14. It raised the cash profit forecast to between $4.45 and $4.46 per share. The official profit forecast went down, to between $1.55 and $1.56.
+L|Biggest Renters|Slide 17. No single renter pays more than 3.3% of the rent, and that is Dollar General. Walgreens and Family Dollar are also near the top, and the table shows no good credit grade for them.
+L|Rent From The Same Buildings|Slide 18. Buildings it already owned a year ago brought in only 1.1% more rent. Nearly all growth comes from buying more.
+L|Renewed Leases|Slide 19. When a lease ended, the new rent was 103.5% of the old one. It signed 271 of these in the quarter.
