@@ -1,0 +1,257 @@
+@QBTS
+B|Two Kinds Of Quantum Computers|D-Wave builds quantum computers, a new kind of machine for very hard puzzles. One kind already works for customers like NTT DOCOMO in Japan. On December 16th, 2026 it sold its first machine of the second kind for $15M.
+B|Much More Work Is Waiting|Customers signed for $38.3M of work it still has to do. That is more than 13 times as much as a year ago. About 59% of it should become sales within 12 months.
+B|Cash And Help From Washington|It had $503.4M in cash and short-term investments at the end of September 2026. The US government agreed to give it up to $100M more, step by step, if it reaches its goals.
+R|Sales Are Tiny|It sold only $4.5M last quarter and lost $48.2M. New orders in that quarter were $1.9M, 19% less than a year ago.
+R|Costs Run Ahead|Running the company cost $55.9M last quarter, 84% more than a year ago. Its daily business used $109M of cash in nine months, twice as much as the year before.
+R|A Purchase With An Unknown Price|In December 2026 it agreed to buy Davidson, a company that works for the US military. It didn't say what it pays or if it will hand out new shares. On December 29th, 2026 the stock was 72% below its high of the last 12 months.
+S|First sale of its second kind of machine, December 16th, 2026|https://thequantuminsider.com/2026/12/16/quantumct-buys-dwave-gate-model-quantum-computer-15-million/
+K|china|It sells nothing in China, and that is its own rule. Chinese companies build quantum computers too.
+K|tariffs|Import taxes can make some parts more expensive. That is a small problem.
+K|ai|This cuts both ways. Its machines could help AI, but better AI chips could also solve some of the same puzzles.
+K|rates_high|This matters. Its big profits, if they come, are years away. When rates rise, investors want to wait less.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs some special parts, and a missing one could cause delays. So far this is a small risk.
+K|comp|This is a big risk. Google, IBM, Microsoft and Amazon work on quantum computers too, with far more money.
+K|policy|The $100M from the US government comes only step by step. If it misses its goals, the money stops.
+K|recession|Businesses bring in 52% of its sales. In bad times they can put off experiments first.
+K|funding|It has $503.4M and used $109M for daily work in nine months. That is enough for a few years, but it also buys companies.
+K|concentration|Sales are so small that one machine can make or break a quarter. The new $15M sale is bigger than its sales of the last 12 months.
+K|valuation|This is its biggest risk. The stock costs about 259 times its yearly sales. The price stands on hope.
+@ONDS
+B|Everything About Drones|Ondas sells drones, tools that stop enemy drones, and robots for armies and police. Sales reached a record $167.5M last quarter, twice as much as three months before.
+B|Big New Orders|In December 2026 the US Army picked its company DZYNE for work of up to $500M over three years. A NATO country in Europe also ordered for about $60M.
+B|It Raised Its Goals|It expects at least $550M of sales in 2026 and at least $1.1B in 2027. Signed work waiting was about $835M at the end of September 2026.
+R|It Still Loses Money|It lost $64.7M last quarter. By its own count, which leaves out some costs, it wants to stop losing money between July and September 2027.
+R|More And More Shares|It had about 55% more shares in December 2026 than at the start of the year. About 45 million more are due on January 4th, 2027. Each share then owns a smaller piece.
+R|Growth By Shopping|It spent about $431M on other companies last quarter alone. Now it must turn many small companies into one that works. On December 29th, 2026 the stock was 67% below its high of the last 12 months.
+S|US Army contract, December 24th, 2026|https://markets.chroniclejournal.com/chroniclejournal/article/accwirecq-2026-12-24-ondas-dzyne-technologies-awarded-us-army-counter-uas-idiq-contract-valued-at-up-to-500-million
+S|Order from a NATO country, December 23rd, 2026|https://www.investing.com/news/stock-market-news/ondas-stock-rises-on-60m-nato-member-defense-contract-5102500
+K|china|Its newest reports hardly mention China. But drones need parts from many countries, and trouble there could slow them down.
+K|tariffs|It sells in many countries, so import taxes can cost it a little. This is a small risk.
+K|ai|AI helps its drones find their way and their targets. It has to keep up with others who do the same.
+K|rates_high|It has more cash than debt. But high rates push down prices of stocks that don't earn money yet.
+K|rates_low|Nothing to worry about here.
+K|rare|It buys special parts from only a few suppliers, and some parts come from just one.
+K|comp|This is a real risk. Many companies want to sell drones and drone killers now, from startups to the biggest weapon makers.
+K|policy|This is one of its biggest risks. Governments are its main customers. The US Army contract is only a ceiling, so real orders must still come. Its roots in Israel add the risk of war.
+K|recession|Armies buy drones in good and bad times.
+K|funding|This is a big risk. It has about $820M, but its daily business used about $141M last quarter. It often paid with new shares.
+K|concentration|Its biggest customer brought in 21% of sales last quarter. No single one decides everything.
+K|valuation|This is a big risk. The stock costs about 9 times its yearly sales, and the price counts on sales doubling again in 2027.
+@ACHR
+B|A Flying Taxi That Really Flies|Archer builds Midnight, an electric aircraft that goes straight up like a helicopter. It made over 118 test flights last quarter and flew between seven cities in Northern California.
+B|Boeing Is Now A Big Owner|On December 1st, 2026 Archer took over three businesses from Boeing. One of them, Insitu, makes drones and has sold over $200M a year. Boeing got 155.3 million Archer shares for them.
+B|Cash For Now|It had $1.4B in cash and short-term investments at the end of September 2026. It is the official air taxi of the 2028 Olympic Games in Los Angeles.
+R|No Permission To Sell Yet|Midnight is in the last part of a long test by the US flight authority. Nobody has given a date for the end. Passengers are planned for 2027.
+R|It Loses A Lot Of Money|It lost $274.5M last quarter with only $5.1M of sales. In December 2026 it said it will cut about 20% of its workers to save $150M to $190M a year.
+R|Many New Shares|After the Boeing deal up to 235 million shares may be sold on the market. The deal also calls for Archer to raise at least $400M more. On December 29th, 2026 the stock was 69% below its high of the last 12 months.
+S|Boeing deal closed, December 2nd, 2026|https://www.sec.gov/Archives/edgar/data/0001824502/000110465926133615/tm2630902d1_8k.htm
+S|Job cuts, December 4th, 2026|https://www.sec.gov/Archives/edgar/data/1824502/000182450226000092/achr-20261203.htm
+K|china|Its newest reports hardly mention China. Trouble there could still make some parts late.
+K|tariffs|Import taxes already changed the price of some parts. That is small next to its other costs.
+K|ai|AI helps its aircraft fly themselves. That is a chance more than a danger.
+K|rates_high|This is one of its biggest risks. It needs money for years before it earns any. High rates make that money harder to get.
+K|rates_low|Nothing to worry about here.
+K|rare|Some parts of its aircraft come from only one supplier. If one is late, everything waits.
+K|comp|This is a big risk. Joby, BETA and others want to be first too, and nobody has won yet.
+K|policy|This is one of its biggest risks. Without a yes from the US flight authority it can't sell air taxis at home.
+K|recession|A trip by air taxi is a luxury. But for now it lives from its cash, not from passengers.
+K|funding|This is one of its biggest risks. It has $1.4B, but daily work and machines used about $196M last quarter. New shares are likely.
+K|concentration|A lot depends on one aircraft. The Boeing businesses now add drones.
+K|valuation|This is a big risk. It costs about 228 times its sales of the last 12 months. The Boeing businesses will add sales, but the price still counts on flights that haven't started.
+@INFQ
+B|Computers And Sensors Made Of Atoms|Infleqtion uses single atoms to build quantum computers and very exact sensors. Sales were $9.1M last quarter, 25% more than a year ago. It expects about $45.1M for all of 2026.
+B|It Reached Its Goal Early|It wanted 30 working qubits, the basic units of a quantum computer, by the end of 2026, and it got there ahead of time. The next goal is 100 in 2028.
+B|New Work Keeps Coming|Signed work rose to $51.2M at the end of September 2026. In December 2026 Britain ordered a big quantum computer for £14M, and Nvidia will put one in its research center.
+R|Every Sale Cost It Money|Making what it sold last quarter cost $10.3M, more than the $9.1M it got for it. It says this came from two contracts and should get better.
+R|One Kind Of Customer|About 75% of its sales in the first nine months of 2026 came from customers tied to the US government. If that money slows down, so does Infleqtion.
+R|Losses Grow Fast|Its business lost $34.5M last quarter, against $6.7M a year ago. In December 2026 it agreed to buy Rydberg, a maker of radio sensors, without saying the price. On December 29th, 2026 the stock was 57% below its high.
+S|Order from Britain, December 7th, 2026|https://thequantuminsider.com/2026/12/07/uk-awards-infleqtion-14-million-contract-1000-qubit-quantum-computer
+S|Deal to buy Rydberg, December 22nd, 2026|https://thequantuminsider.com/2026/12/22/infleqtion-agrees-acquire-rydberg-technologies/
+K|china|Its customers are mostly the US, Britain and their friends. China matters little for its sales.
+K|tariffs|Import taxes can make parts a little more expensive. This is a small risk.
+K|ai|AI helped it find a faster way to run its computers. But if AI chips solve hard problems well enough, fewer people need a quantum computer.
+K|rates_high|This matters. It has no debt, but high rates hurt stocks whose profits are many years away.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs some special parts, and a few have only one supplier. So far this is a small risk.
+K|comp|This is a big risk. Google, IBM and others spend far more on the same race. Nobody knows which way of building will win.
+K|policy|This is one of its biggest risks. Most of its money comes from the US government, and a deal for up to $100M more was not signed yet in November 2026.
+K|recession|Governments and labs plan years ahead, so a weak economy hurts it slowly.
+K|funding|It had $560M in cash and investments and no debt. Last quarter it used about $22M for daily work and machines, so that lasts for years.
+K|concentration|This is a real risk. About 75% of its sales come from customers tied to the US government.
+K|valuation|This is its biggest risk. The stock costs about 46 times its yearly sales, and it loses much more money than a year ago.
+@LUNR
+B|It Delivers To The Moon|Intuitive Machines builds Moon landers and satellites. After buying the satellite maker Lanteris, sales jumped to a record $269M last quarter. A year ago they were about $50M.
+B|A Pile Of Orders|It has $1.9B of signed work. It expects to turn 40% to 45% of that into sales in 2027.
+B|Money Came In, Not Out|After paying for daily work and machines, $33M was left last quarter. It ended September 2026 with $464M in cash.
+R|A Few Customers Decide|Three customers brought in about 76% of its sales last quarter. NASA and the military matter most. A cut in Washington would hurt right away.
+R|It Sells Shares Again And Again|It sold new shares three times in six months. There are now about 45% more than a year ago, so each share owns a smaller piece.
+R|The Moon Is Hard|Its third landing should start around April 2027. If it goes wrong, trust and orders can suffer. On December 28th, 2026 the stock was about 80% below its high of the last 12 months.
+K|china|It works almost only for customers in the US. China matters little.
+K|tariffs|It hardly sells outside the US, so import taxes matter little.
+K|ai|AI is no threat to landers and satellites.
+K|rates_high|It owes about $337M and is not steadily profitable. High rates make new money more expensive.
+K|rates_low|Nothing to worry about here.
+K|rare|It buys some parts from only a few suppliers. That is a small risk today.
+K|comp|Several space companies want the same NASA money. It builds landers and satellites itself, and that helps.
+K|policy|This is one of its biggest risks. NASA's budget decides a big part of its work.
+K|recession|Governments pay most of its bills, and they plan years ahead.
+K|funding|This is a big risk. It has $464M, but also about $337M of debt, and it has often sold new shares to get money.
+K|concentration|This is its biggest risk. Three customers bring in about 76% of its sales. Even its rockets come from only one company.
+K|valuation|This is a real risk. It costs only about 2 times its yearly sales, but it has no steady profit yet.
+@RDW
+B|Wings For Spacecraft|Redwire makes parts for spacecraft, for example solar panels that roll out like a carpet, and Stalker drones for the military. Sales were $109M last quarter, 5% more than a year ago.
+B|Record Orders|For every $1 it sold last quarter it got $1.73 of new orders. Signed work waiting reached a record $619.7M.
+B|It Keeps More Of Each Dollar|It kept 32.3¢ of every $1 after making its products. A year ago it was 16.3¢. It also had $488.9M in cash and only about $48M of debt.
+R|It Still Loses Money|It lost $23.2M last quarter. That is less than a year ago, but its daily business used about $64M of cash.
+R|More Than Twice As Many Shares|The number of shares rose about 123% in a year, because it sold new ones to get cash. Each old share now owns less than half of what it did.
+R|A Very Strong Finish Is Needed|To reach even the low end of its 2026 forecast, it must sell about $127M this quarter. Some drone deliveries were already late.
+K|china|China could one day sell cheap space parts too. Today it is not a big problem.
+K|tariffs|Import taxes can make some materials more expensive or harder to get.
+K|ai|AI is no threat here. It uses AI to design things faster.
+K|rates_high|This matters. It has little debt, but high rates hurt stocks that don't earn money yet.
+K|rates_low|Nothing to worry about here.
+K|rare|It buys some special materials from only a few suppliers.
+K|comp|Bigger space and weapon companies want the same orders. Its roll-out solar panels already fly on the space station.
+K|policy|This is a real risk. About 47% of its sales in 2025 came from military and security customers. Late budgets or permits delay sales.
+K|recession|Governments keep buying. Private space companies may slow down in bad times.
+K|funding|This is a real risk. It has $488.9M now, but it got there by selling many new shares.
+K|concentration|Its two biggest customers brought in about 39% of sales in 2025.
+K|valuation|It costs about 4 times its yearly sales. That is not extreme for a space company, but it still loses money.
+@PLUG
+B|Hydrogen For Forklifts|Plug Power makes fuel cells that run warehouse forklifts on hydrogen, and it sells the hydrogen too. Sales rose 13% to about $201M last quarter. Walmart is one of its big customers.
+B|It Loses Much Less Per Sale|After making and delivering its products it lost about 3¢ on every $1 of sales. A year ago it lost 68¢.
+B|New Orders|A customer in Denmark signed for a very big hydrogen project. In December 2026 Plug also sold a machine that makes hydrogen liquid, for a plant in the US.
+R|The Cash Is Running Low|It had only about $134M in cash at the end of September 2026. Its daily business used about $76M in that quarter alone.
+R|A Profit Only On Paper|It showed a profit of $99.8M last quarter. But $192M of that came from paper gains. Over the last 12 months it lost about $1.2B.
+R|More And More Shares|There are about 34% more shares than a year ago. On December 24th, 2026 the stock cost $1.11, 74% less than its high of the last 12 months.
+K|china|It can lose US tax help if parts come from certain Chinese suppliers.
+K|tariffs|Import taxes make some parts more expensive. In 2026 it got $14.7M of such taxes back.
+K|ai|AI is no threat here. It uses AI to find savings.
+K|rates_high|This is a big risk. It has about $471M of debt and hydrogen plants cost a lot. High rates hurt it and its customers.
+K|rates_low|Nothing to worry about here.
+K|rare|Some materials for its machines have been hard to get. That raised its costs.
+K|comp|This is a big risk. Normal batteries also run forklifts, and many companies build hydrogen machines.
+K|policy|This is a big risk. Hydrogen needs tax help from the government, and a new Congress can change the rules.
+K|recession|When stores and warehouses save money, they buy fewer new machines.
+K|funding|This is its biggest risk. It has about $134M in cash, about $471M of debt and still uses more money than it makes. It hopes to sell things it owns for more than $250M.
+K|concentration|A few giants like Walmart matter a lot. If one of them stops buying, it hurts.
+K|valuation|It costs only about 2 times its yearly sales. The price is low because many people doubt it can live without new money.
+@SMR
+B|The Only Approved Design|NuScale designs small nuclear power plants. It says it has the only small design that the US nuclear authority has approved. That gives it a head start.
+B|The First Real Parts|It signed a deal with Doosan in Korea to build the first real parts of its reactor. It also has more than 60 suppliers ready.
+B|A Lot Of Cash|It had about $1.9B in cash and investments at the end of September 2026 and no debt. Running the company costs about $65M every three months.
+R|No Firm Order Yet|It sold only $0.3M last quarter. Its big hope is a power deal between its partner ENTRA1 and TVA, a large US power company. That deal isn't signed, and there is no date.
+R|Romania Is Walking Away|On December 9th, 2026 Romania's nuclear company moved to replace NuScale in a big project. A year ago that project still brought in most of its sales.
+R|New Shares And A Lawsuit|It raised about $984M by selling new shares in the first nine months of 2026. Shareholders also took it to court. On December 24th, 2026 the stock was 86% below its high of the last 12 months.
+K|china|It hardly depends on China. But small nuclear plants already run in China and Russia, so rivals there have real practice.
+K|tariffs|Its biggest parts are made abroad, so import taxes could cost it money later. Today it sells almost nothing.
+K|ai|Data centers for AI are its big hope. If fewer are built, fewer people need its plants.
+K|rates_high|This is a real risk. A nuclear plant costs a lot for years before it earns anything. High rates scare buyers.
+K|rates_low|Nothing to worry about here.
+K|rare|It has more than 60 suppliers. Its biggest parts come from abroad, for example from Doosan in Korea.
+K|comp|Several companies build small nuclear plants, and gas plants are ready much sooner. Its approval helps, but it still has no firm order.
+K|policy|This is one of its biggest risks. It needs approvals and support from Washington for every project.
+K|recession|It hardly sells anything today, so a weak economy hurts it mostly through nervous investors.
+K|funding|This is a big risk. It has about $1.9B now, but it got much of it by selling new shares, and building real plants costs far more.
+K|concentration|This is its biggest risk. Romania is moving on, so almost everything hangs on ENTRA1 and TVA.
+K|valuation|This is a big risk. It sold only $2.7M in 12 months, so the price counts on orders that don't exist yet.
+@AMPX
+B|Light Batteries With Lots Of Power|Amprius makes batteries that hold a lot of energy and weigh little, mostly for drones. Sales were a record $39.1M last quarter, up 83%.
+B|Factories In America|The US military picked it for a $75M contract to change a battery line in the US. It should make 12 million batteries a year from early 2028. In December 2026 it also opened a small test line in California.
+B|Close To Breaking Even|It lost only $3.5M last quarter. It has no debt, and it expects sales of $145M for 2026, a bit more than it said before.
+R|Not Much Cash|It had $60.7M at the end of September 2026. Its daily business used $48M in nine months, and $20M of that was to get out of a lease in Colorado.
+R|It Depends On China|Partner factories make its batteries, and some of them are in China. China could limit what leaves the country. Its rules are on hold only until at least January 2027.
+R|It May Sell New Shares|In October 2026 it filed papers that let it sell shares at any time. There are already 12% more than a year ago. In late December 2026 the stock was 66% below its high of the last 12 months.
+K|china|This is one of its biggest risks. Some of its batteries are made in China, and both China and the US can change the rules overnight.
+K|tariffs|This is a real risk. Batteries from China can get more expensive for customers in the US.
+K|ai|AI is no threat to its batteries.
+K|rates_high|This matters. It has no debt, but it earns no steady profit, and high rates hurt such stocks.
+K|rates_low|Nothing to worry about here.
+K|rare|This is a big risk. Batteries need special materials, and China can limit what leaves the country. New deals, like one with Group14 in December 2026, should help.
+K|comp|Many battery makers work on the same idea. It says most rivals can't deliver many batteries yet, but big ones can catch up.
+K|policy|New US rules push the military to buy batteries from friendly countries. That helps it, if its US lines are ready in time.
+K|recession|Military drones sell in bad times too. Other customers may wait.
+K|funding|This is its biggest risk. It has only $60.7M in cash. It says that is enough for 12 months, but new factories cost money.
+K|concentration|This is a real risk. Three customers brought in 49% of its sales last quarter, and most batteries go into drones.
+K|valuation|This is a real risk. It costs about 10 times its yearly sales, and there is no steady profit yet.
+@QUBT
+B|Chips That Work With Light|Quantum Computing Inc. builds chips and machines that use light. Sales were a record $9.5M last quarter, against $384,000 a year ago. Most of that came with companies it bought.
+B|A Giant Pile Of Cash|It has about $1.3B in cash and investments and no debt. That is about as much as the whole company costs on the stock market.
+B|A Military Order|In December 2026 it got an order worth up to $31M over one year. It is for parts tied to a US Army system that shoots down missiles.
+R|It Hardly Earns On What It Sells|After making its products it kept only 4.5¢ of every $1. It lost $15.1M last quarter.
+R|Many More Shares|There are about 74% more shares than a year ago. That is where the cash came from, and each old share now owns a smaller piece.
+R|Old Growth Or New Growth|Signed work slipped to $39.1M, while most growth was bought. It must now show that its own machines sell. On December 24th, 2026 the stock was 62% below its high of the last 12 months.
+K|china|It buys some parts in China. So far this is a small risk.
+K|tariffs|Import taxes can make some parts more expensive. It has 11 sites in the US.
+K|ai|AI is no big threat to its business.
+K|rates_high|High rates hurt stocks whose profits are far away. But it also earned $13M of interest last quarter.
+K|rates_low|Lower rates would only mean less interest on its cash.
+K|rare|It has its own chip factory. For a few materials it has only one supplier.
+K|comp|This is one of its biggest risks. The biggest tech companies work on quantum computers with far more money and people.
+K|policy|Defense and space work brings in part of its sales. Late budgets could slow orders.
+K|recession|Labs and companies may put off buying such new machines in bad times.
+K|funding|It has about $1.3B and used $35M for daily work in nine months. Money is not the problem. Spending it well is the hard part.
+K|concentration|A single big order can move its sales a lot, because sales are still so small.
+K|valuation|This is its biggest risk. It costs about 64 times its yearly sales. Its cash covers about the whole price, so a lot depends on how it spends that cash.
+@FCEL
+B|Electricity Without A Flame|FuelCell Energy makes power plants that turn gas into electricity without burning it. Data centers that can't wait for the power grid are its big hope.
+B|Over $4B Of Orders And Plans|It has $1.18B of signed orders. Another $2.85B is planned with customers, but not all of that is firm yet.
+B|More Cash And A Faster Factory|It had $638.6M of cash it can freely use at the end of October 2026, more than twice as much as a year ago. In December 2026 its factory reached a pace of 100 megawatts of power plants a year, up from 40.8 in the quarter before.
+R|It Pays To Sell|Making its products cost $26.4M more than customers paid last quarter. A year ago that gap was $6.6M.
+R|It Took Back A Promise|It had said it would make money by its own count by the fall of 2027. On December 17th, 2026 it stopped standing behind that date. This quarter it expects sales of only $20M to $24M.
+R|Many New Shares|It had about 80 million shares at the end of October 2026, up from 46 million a year before. Shareholders also took it to court. On December 24th, 2026 the stock was 84% below its high of the last 12 months.
+K|china|It has a customer with Chinese owners, and US export rules could get in the way. That is a middle-sized risk.
+K|tariffs|More than 90% of its suppliers are in the US. Import taxes still raise some costs.
+K|ai|Data centers for AI are almost all of its new business. If fewer are built, its plans shrink.
+K|rates_high|This is a real risk. Power plants cost a lot at the start, so high rates scare customers. It owes about $173M itself.
+K|rates_low|Nothing to worry about here.
+K|rare|It says it needs no rare metals. But it does need special parts for a fast growing factory.
+K|comp|This is one of its biggest risks. Bloom Energy sells something similar and wins more data centers.
+K|policy|It lives with permits, tax help and rules for gas. A pause for permits in Texas already slows one project.
+K|recession|In bad times customers put off big power plants.
+K|funding|This is its biggest risk. It loses money year after year and sells new shares to pay for it. Its $638.6M in cash gives it time.
+K|concentration|This is a big risk. Its top customers brought in about 92% of its sales last year.
+K|valuation|It costs about 3 times its yearly sales. That looks low, but it loses money on what it sells.
+@RCAT
+B|Small Drones For Soldiers|Red Cat makes small military drones like the Black Widow, and drone boats. Sales were $47.4M in the first nine months of 2026, more than three times as much as a year before.
+B|A Factory For Engines|It is buying Steyr Motors, an engine maker in Austria. By December 23rd, 2026 owners of 67.63% of Steyr had said yes. Some governments must still agree.
+B|Ukraine And Boats|Ukraine sent four letters asking for about $100M of goods. The boss also said about $250M of US money for drone boats is already approved. Neither is a firm order yet.
+R|It Took Back Its Forecast|In November 2026 it gave up its sales goal for the year. Orders came later than hoped, and it lost sales after a government drone contest.
+R|It Keeps Almost Nothing|After making its products it kept less than 1¢ of every $1 of sales. It lost $40.4M last quarter.
+R|The Cash Is Already Spoken For|It had $242.7M at the end of September 2026. Steyr costs about €205M, and daily work used $156.8M in nine months. It may need new money. Shareholders have also taken it to court.
+S|Steyr offer, December 23rd, 2026|https://aktiencheck.de/en/artikel/steyr-motors-aktie-nachfrist-29-januar-red-cat-aktionaere
+K|china|The US keeps Chinese drones out, and that helps Red Cat. But drones need parts, and it must find them outside China. That is hard.
+K|tariffs|Import taxes can make parts more expensive.
+K|ai|AI helps its drones fly in groups. That is a chance more than a danger.
+K|rates_high|This matters. It earns no profit and may need new money. High rates make that harder.
+K|rates_low|Nothing to worry about here.
+K|rare|This is a real risk. Drones need special parts and metals, and it has already waited a long time for some of them.
+K|comp|This is a big risk. Many companies want the same drone orders, and one government contest already went badly for it.
+K|policy|This is one of its biggest risks. Governments are its customers, and late money in Washington cost it its 2026 goal.
+K|recession|Armies buy drones in good and bad times.
+K|funding|This is its biggest risk. Its $242.7M in cash must pay for Steyr and for its losses. That leaves little room.
+K|concentration|This is one of its biggest risks. One customer brought in 38% of its sales in the first nine months of 2026.
+K|valuation|This is a real risk. It costs about 5 times its yearly sales, but it keeps almost nothing of them.
+@DPRO
+B|A Win In Its Own Country|Draganfly from Canada makes drones for armies, police and companies. It won the first contract in Canada's new military drone program, worth CAD 25M for up to 5,000 drones.
+B|Cash And Almost No Debt|It had about CAD 128M in cash at the end of September 2026. That is a lot for a company that sold about CAD 2M last quarter.
+B|A Heavy Drone With Permission|The US lets its big drone fly over people and roads and farther than the pilot can see. It carries up to about 67 pounds.
+R|Sales Are Tiny And Not Growing|Sales fell 5% last quarter. The boss says the real jump should come around the summer of 2027, about a year later than he thought.
+R|Big Losses|It lost about CAD 13M last quarter. After making its products it kept only about 6¢ of every $1 of sales.
+R|It Lives From New Shares|It had 39.1 million shares at the end of September 2026, up from 29.3 million nine months before. On December 29th, 2026 the stock was 78% below its high of the last 12 months.
+S|Earnings call, November 10th, 2026|https://finance.yahoo.com/quote/DPRO/earnings/DPRO-Q3-2026-earnings_call-729274.html
+S|Its reports at the SEC|https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=DPRO&type=&dateb=&owner=include&count=40
+K|china|Big Chinese companies sell drones too. Trouble with China can help Draganfly win orders, but it can also make parts harder to find.
+K|tariffs|It builds in Canada and sells in the US. New import taxes between the two could hurt.
+K|ai|Smart software helps its drones. In November 2026 it signed a first agreement about AI with a partner in Ukraine.
+K|rates_high|This matters. It earns no profit, and high rates make investors less patient.
+K|rates_low|Nothing to worry about here.
+K|rare|Drones need motors, batteries and chips, and a small company may have to wait longer for them.
+K|comp|This is one of its biggest risks. It is tiny, and its rivals in the US, Israel and China are much bigger.
+K|policy|This is a real risk. Its big hope is Canada's army. If that money comes later, so do its sales.
+K|recession|Armies and police keep buying. Companies may wait in bad times.
+K|funding|This is its biggest risk. It has about CAD 128M today, but it got there by selling new shares, and it did not say how it will avoid that later.
+K|concentration|Its sales are so small that one Canadian contract worth CAD 25M now matters a lot.
+K|valuation|This is a real risk. It costs about 10 times its yearly sales, and sales are not growing yet.
