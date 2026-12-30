@@ -16,7 +16,7 @@ const MAP = [[/^What Moved/, 'sum', 1], [/^Earnings In The Next/i, 'sum', 2], [/
   [/^Your Holdings/, 'hold', 1], [/^What You Really Own/, 'hold', 2, 1], [/^Dividend Income/, 'hold', 3, 1], [/^Distance From High/, 'hold', 4, 1], [/^Allocation/, 'hold', 5, 1], [/^Closed Positions/, 'hold', 6, 1],
   [/^Your Portfolio Over Time/, 'ana', 0], [/^Portfolio Factors/, 'ana', 1], [/As One Company$/, 'ana', 2, 1], [/^How Often Should/, 'risk', 2, 1], [/^Your Plan For Days/, 'sum', 0], [/^We Don.t Know When/, 'sum', 0], [/^What Analysts/, 'ana', 2, 1], [/^Valuation And/i, 'ana', 3, 1], [/^Earnings Scorecard/, 'ana', 4, 1], [/^Smart Money/, 'ana', 5, 1], [/^Seasonality/, 'ana', 6, 1], [/^You Invest Most/, 'ana', 7, 1],
   [/^Risk Exposure/, 'risk', 1], [/^Volatility/, 'risk', 2, 1], [/^Your Sectors/, 'risk', 3, 1], [/^Countries/, 'risk', 4, 1],
-  [/^Upcoming Earnings/, 'alert', 1], [/^Chart Signals In/, 'alert', 2], [/^Share Sales In/, 'alert', 3], [/^Portfolio Check$/, 'tool', 1], [/^Portfolio Tools/, 'tool', 2], [/^Share Without/, 'tool', 3],
+  [/^Upcoming Earnings/, 'alert', 1], [/^Chart Signals In/, 'alert', 2], [/^Share Sales In/, 'alert', 3], [/^Insider Trades In/, 'alert', 4], [/^Portfolio Check$/, 'tool', 1], [/^Portfolio Tools/, 'tool', 2], [/^Share Without/, 'tool', 3],
   [/^Add A Trade/i, 'trade', 1], [/^Trade History/, 'trade', 2], [/^Dividends/, 'trade', 3, 1], [/^Import From/, 'trade', 4, 1], [/^How These/, 'trade', 5, 1]];
 const css = document.createElement('style'); css.textContent = `.mq-h,.mq-t,.mq-s,.mq-all{display:none}@media(max-width:760px){
 .mqp .page-h .wrap{padding-top:12px!important;padding-bottom:0!important}.mqp .page-h{padding:0!important;border:0!important}.mqp .page-h h1,.mqp .page-h p{display:none!important}
