@@ -24,10 +24,11 @@ tr.tw-cap{display:none!important}
 .tw-acc>.tw-hd{cursor:pointer;position:relative;padding-right:26px}.tw-acc>.tw-hd::after{content:'▸';position:absolute;right:4px;top:0;color:#6D28D9;font-size:.9em}
 .tw-acc.open>.tw-hd::after{content:'▾'}.tw-acc:not(.open)>:not(.tw-hd){display:none!important}
 .tw-accbar{display:flex;gap:8px;margin:0 0 12px}
-.gl-t.tw-acc:not(.open){display:inline-block!important;vertical-align:top;width:calc(50% - 6px);margin:0 4px 6px 0!important;padding:8px 10px!important;min-height:0!important;box-sizing:border-box}
-.gl-t.tw-acc:not(.open)>h3{margin:0!important;font-size:15px!important;line-height:1.3!important}
-.gl-t.tw-acc.open{display:block!important;width:100%}
-@media(min-width:900px){.gl-t.tw-acc:not(.open){width:calc(33.3% - 6px)}}`;
+.gl-g:has(.tw-acc){grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important}
+.gl-g .gl-t.tw-acc:not(.open){padding:8px 10px!important;margin:0!important;min-height:0!important}
+.gl-g .gl-t.tw-acc>h3.tw-hd{margin:0!important;font-size:15px!important;line-height:1.3!important}
+.gl-g .gl-t.tw-acc.open{grid-column:1/-1}
+@media(min-width:900px){.gl-g:has(.tw-acc){grid-template-columns:repeat(3,minmax(0,1fr))!important}}`;
 document.head.appendChild(css);
 function rule() { const h = location.hash || '#/'; return RULES.find(r => r.re.test(h)); }
 function fold(f) {
