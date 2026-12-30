@@ -611,3 +611,9 @@ Window behind the 🔔 Alert button next to Compare (**AMD only**: `ON` in app11
 - **Between runs**: `python3 kit/own.py --repo .` does the same on the repo's pub.json.gz.
 - **Site**: app113 opens own.bin with the owner key and merges it back (TW.F, TW.ZS, TW.AN, TW.MK.cnn/aaii), adds an owner-only CNN card on Sentiment and Market Temperature, and for everyone else hides every Zacks/TipRanks/Zev Score/AAII box, column, button and card. app32 and app65 SHOW_PAID = owner key present. Asymmetric Bets uses a fixed 0.80 confidence for visitors.
 - Bull vs Bear bullets that quote Smart Score, Zacks or TipRanks are dropped from the public text.
+
+## Tickerwise Grades (December 30th, 2026; Zev approved the deck "The Tickerwise Score: Our Own Scores And Grades")
+- `kit/grades.py` (nightly in run.sh, before own.py; `--repo .` between runs) writes `X[t].gr` = [Value, Growth, Momentum, Quality, Calm, Goodwill, Debt & Cash, note, industry rank, industries, theme, All-Round, {percentiles}] and `MK.grd`. The loader only copies X and MK, so nothing new goes top-level.
+- Style grades: curve over all scored stocks (A 15 / B 25 / C 30 / D 20 / F 10, blend re-ranked). Goodwill: fixed lines on the Goodwill Score. Debt & Cash: years of 3-year average free cash flow to repay net debt (fin/<T>.json, SEC), runway months for cash burners, financials and F/GM not graded. Industry Rank: themes with 3+ companies, by average Tickerwise Score.
+- Site: app114 = Tickerwise Scorecard under the Report Card on stock pages, #/how-we-score (menu: Research › Find Ideas), Fit Score (tw_style). app28 Screener group "Tickerwise Grades" + 5 ready-made screens; app65 Agent Hunt grade rules. Zacks screener columns renamed "Zacks … Grade" (owner only).
+- Not yet: grade rows on Compare, Upcoming Earnings, Watchlist and My Portfolio columns (those pages just hide the Zacks/TipRanks items for visitors for now).
