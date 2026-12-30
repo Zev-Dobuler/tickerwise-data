@@ -1,11 +1,11 @@
 /* Tickerwise app111: smart alerts on one stock, or (December 30th, 2026) insider trades and share sales on a whole portfolio or watchlist (Zev, December 29th, 2026: "like Agent Hunt, but on a stock level").
-   1) TWAL.open(t): the window behind the Alert button at the top of the stock page. AMD first (ON below); every stock once Zev approves AMD.   2) The same form on #/alerts for any stock (#/alerts/SOFI fills it in).
+   1) TWAL.open(t): the window behind the Alert button at the top of the stock page. Every stock since December 30th, 2026 (was AMD first).   2) The same form on #/alerts for any stock (#/alerts/SOFI fills it in).
    Saved in tw_alerts (synced) next to the old simple ones: {id, t, type: 'rules', L: [{k, op, v}], any: 1|0, on: date set, asof, ok: [last state per rule], rd: [date a rule last fired], log: [{d, msg}], unread}.
    Rules and numbers come from Agent Hunt (TWAG, app65). Checked in the visitor's browser when Tickerwise opens, once per new nightly data. It fires when something BECOMES true, not when it already was; the same rule stays quiet for 10 days after firing.
    Nothing sends email yet: every text here says so. A deleted alert keeps a small {id, del: 1} so the copy on another device can't bring it back (app13 rdA hides them). */
 (function () {
 if (window.TWAL) return; const G = window.TWAG, X = window.TWX || {}, BY = X.BY || {}, TW = window.TW || {}, app = document.getElementById('app'); if (!G || !app) return;
-const ON = t => t === 'AMD';
+const ON = t => !!t; /* every stock since December 30th, 2026 (was AMD only) */
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])), jget = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, K = 'tw_alerts', raw = () => jget(K, []) || [], all = () => raw().filter(a => !a.del), put = A => { try { localStorage.setItem(K, JSON.stringify(A)); } catch (e) {} };
 const F = G.F, dt = d => X.dfmt ? X.dfmt(d) : d, px = t => { const P = X.pxSeries ? X.pxSeries(t) : null; return P && P.length ? P[P.length - 1].c : null; }, usd = v => '$' + (+v).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 /* what can be watched, in the order of the list. wsc = the score changes, no number needed */
