@@ -1,5 +1,5 @@
-/* Full chart data: candles, 5 days and before/after hours (December 29th, 2026). Preview for AMD only until Zev approves the chart for every stock.
-   Every run, after the US close, on a finance.yahoo.com tab: paste this file, then `await pullOHLC(['AMD'])` (the PREVIEW list in site/app103.js).
+/* Full chart data: candles, 5 days and before/after hours (December 29th, 2026). Every stock since December 30th, 2026.
+   Every run, after the US close, on a finance.yahoo.com tab: paste this file, then `await pullOHLC(Object.keys(TW.X))` style list: every covered ticker (826; about 10 minutes with 6 at a time, see the parallel version used on December 30th, 2026 in HANDOVER.md).
    Put window.__OUT on the page and read it with get_page_text (add filler lines so the result is over 200,000 characters: only then it is saved as a file),
    save the JSON as /home/claude/tw2/data/ohlc_raw.json, then: python3 kit/ohlc.py /home/claude/tw2/data/ohlc_raw.json <repo>  and commit ohlc/.
    If it is skipped, the chart still works: candles miss the newest day, and 5D and before/after hours hide themselves. */

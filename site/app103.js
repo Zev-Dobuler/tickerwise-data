@@ -1,12 +1,12 @@
 /* Tickerwise app103: the full stock chart (Zev, December 29th, 2026: "do you have the ability to turn this into an actual chart, like your competitors have?").
    Red and green around a break-even line, 1D to 5Y, a settings gear (averages, bands, support, target, volume, RSI, MACD, events, compare), candles, measuring and a full screen.
-   PREVIEW: AMD only until Zev approves it for every stock; then make ON return true for all, and pull ohlc/<T>.json for every stock (kit/ohlc.py).
+   EVERY STOCK since December 30th, 2026 (Zev approved). ohlc/<T>.json for every stock is pulled nightly (kit/ohlc.js, kit/ohlc.py).
    Every other stock keeps its old chart, which got the red and green too (app72 on phones, app30 on computers).
    Prices come from TW.PX like the old chart. ohlc/<T>.json adds candles, 5D and before/after hours; when it is older than TW.PX those parts hide themselves.
    Text sizes are in rem on purpose: app5 adds 4px to every px size on phones. The hover readout only changes text nodes, so the page's observers stay quiet. */
 (function () {
 if (window.TWCH) return;
-const X = window.TWX || {}, TW = window.TW || {}, BY = X.BY || {}, PREVIEW = ['AMD'], ON = t => PREVIEW.includes(t);
+const X = window.TWX || {}, TW = window.TW || {}, BY = X.BY || {}, PREVIEW = ['*'], ON = t => !!t; /* every stock since December 30th, 2026 (Zev approved) */
 const num = v => typeof v === 'number' && isFinite(v), esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const BASE = 'https://raw.githubusercontent.com/Zev-Dobuler/tickerwise-data/main/', GR = '#059669', RD = '#DC2626', NV = '#0B1B3F';
 const RNG = ['1D', '5D', '1M', '3M', '6M', 'YTD', '1Y', '5Y'], MAS = [[20, '#0EA5E9', 'The short-term trend: the average price of the last 20 trading days.'], [50, '#F28C28', 'The medium-term trend. Many investors watch whether the price is above it.'], [100, '#DB2777', 'Between the medium and the long-term trend.'], [200, '#7C3AED', 'The long-term trend. Staying above it is usually a healthy sign.']];
