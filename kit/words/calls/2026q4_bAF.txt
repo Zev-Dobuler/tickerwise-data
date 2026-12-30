@@ -1,0 +1,232 @@
+@AMCR
+R|g|Sales Up 7%|Amcor makes plastic and paper packaging for food, drinks and medicine. Sales grew 7% to $6.1B. Most of the rise came from passing higher plastic costs on to customers.
+R|g|A Little More Sold|The amount of packaging it sold grew 1%. In the product areas it focuses on most, it grew 3%.
+R|m|Profit Per Share Flat|Adjusted profit was $0.95 per share, flat with a year ago once currency swings and sold businesses are left out. That was in the middle of what the company said to expect.
+R|g|Merger Savings On Track|Savings from buying Berry, another packaging maker, reached $60M in the quarter, in line with the plan.
+R|r|Energy And Trucking Costs Jumped|Energy and delivery costs went up late in the quarter. The finance chief put the hit at more than $100M, and the company has covered only about half so far.
+R|m|More Debt Than Usual|Debt was 3.76 times a year of operating profit, up from last quarter as it usually is at this time of year.
+C|Forecast Cut For The Short Year|Amcor is moving its year end to December. For the stretch from July to December 2026 it now expects $1.70 to $1.80 a share, down from $1.80 to $1.90, because higher energy and delivery costs take time to pass on.
+C|Prices Go Up In December|The bosses said price increases reach customers by the end of December. From January 1st, 2027 they expect no hit from these costs.
+C|Bigger Profit Growth In 2027|The company expects profit per share to grow by double digits in 2027, and debt to fall to about 3 times operating profit by the end of 2027.
+C|Dividend Raised|The board raised the quarterly dividend a little, to $0.66 a share.
+C|What Analysts Worried About|Analysts asked how fast the higher energy and delivery costs can be passed on, when the $500M of cash tied up in stock and bills comes back, and whether debt can really fall to 3 times next year.
+D|Raymond James|How has the cost swing changed the talks to sell the North American drinks packaging business?|The boss said the talks continue and he has nothing more to share for now.|This is the last big piece Amcor wants to sell, and the money would help cut debt.
+S|One straight answer: did sales slow in October? No. The boss said October volumes were about the same as in the September quarter.
+W|Profit of $1.80 to $1.90 a share for July to December 2026|Cut to $1.70 to $1.80|r|Lowered
+W|$650M of merger savings over three years|$60M this quarter, still on plan|g|On Track
+N|Profit of $1.70 to $1.80 a share for July to December 2026
+N|$130M of merger savings for July to December 2026 and $650M over three years
+N|Double digit profit per share growth in 2027
+N|Debt at about 3 times a year of operating profit by the end of 2027
+N|Get back the $500M of extra cash tied up in stock and bills by the end of 2027
+G|Profit forecast for July to December 2026|$1.80 to $1.90 a share|$1.70 to $1.80|r
+G|Sales|$5.75B a year ago|$6.13B|g
+G|Debt compared with a year of profit|Lower last quarter|3.76 times|r
+E|What did not change: the targets for merger savings and for debt at the end of 2027.
+
+@CW
+R|g|Sales Up 10%|Curtiss-Wright makes parts for warships, fighter jets, nuclear power plants and factories. Sales grew 10% to $953M.
+R|g|Profit Per Share Up 16%|It earned $3.94 a share, 16% more than a year ago and a bit better than it expected.
+R|g|Record Margin Of 19.9%|It kept about 20¢ of every $1 of sales as operating profit, up 0.3 points from a year ago.
+R|g|Orders Up 15%|New orders grew 15%. The pile of signed orders reached a record of about $4.6B, up 12% since January.
+R|g|Strong Cash|It brought in nearly $160M of cash after spending on equipment, more than its profit.
+R|m|Defense Electronics Slower|Sales of defense electronics grew only 2%, and the margin there fell to 27% because of the mix of products and more research spending.
+C|Forecast Raised Again|The company now expects sales up 8% to 10% for 2026 and profit per share up 16% to 18%. It also raised its cash forecast.
+C|New Boss On January 1st|Kevin Rayment, the operations chief, becomes CEO on January 1st, 2027. Lynn Bamford stays on as executive chair.
+C|Big Nuclear Order Expected|The boss still expects an order this year for pumps on Westinghouse's AP1000 nuclear reactors, most likely for Poland. Each plant is worth more than $110M to Curtiss-Wright for the pumps alone.
+C|Buying Back Shares|It is on pace to buy back about $460M of its own shares this year, close to a record.
+C|What Analysts Worried About|Analysts asked whether the defense budget fight could slow orders, when the nuclear order will come, and how memory chip shortages affect its supply.
+D|Wolfe Research|Can 2027 sales grow as fast as in 2026?|The boss said they are not going to give any specifics on 2027 and will share a forecast in February.|Orders are strong, so investors want to know how long this pace can last.
+W|An AP1000 reactor pump order in 2026|Still expected this year, but not here yet|m|Waiting
+N|Sales up 8% to 10% in 2026
+N|Profit per share up 16% to 18% in 2026
+N|Operating margin of 19.2% to 19.4% in 2026, a record
+N|About $460M of share buybacks in 2026
+N|Forecast for 2027 in February, and an investor day in May 2027
+G|Sales|$0.87B a year ago|$0.95B|g
+G|Signed orders on hand|Lower in January|About $4.6B, up 12%|g
+G|Defense electronics margin|Higher a year ago|27%|r
+
+@EXE
+R|g|Sales Up|Expand Energy drills for natural gas in Louisiana and Appalachia. Sales rose to $3.29B from $2.97B a year ago, and profit was $0.52B, by our numbers from its filings.
+R|g|Steady Gas Output|It produced about 7.5 billion cubic feet of gas a day.
+R|g|Price Insurance Paid Off|Gas prices were weak. Its deals that lock in prices, called hedges, added $0.46 to each unit it sold, over $300M in the quarter.
+R|g|Big Share Buybacks|It bought back $305M of its own shares. It says no rival spent more on buybacks this year.
+R|g|Low Debt|Debt after cash was $4.7B, only 0.8 times a year of operating cash profit.
+C|A New CEO On Day Three|Danny Brown, who ran the oil company Chord Energy, was on his third day as CEO at the call. The board had promised to name a permanent boss within nine months and did.
+C|Selling Gas, Not Just Pumping It|Expand bought Twin Eagle, a gas trading and marketing firm, on September 16th, 2026. It expects the marketing business to earn $80M next quarter, rising to $500M a year by 2028 and $750M later.
+C|Cheaper To Break Even|Today it needs gas at about $2.80 to cover costs and dividends. It expects that to drop to about $2.60 in 2028 and $2.50 later, thanks to the marketing profits.
+C|2027 Is A Waiting Year|The bosses said the gas market has plenty of supply now. They expect about 13 billion cubic feet a day of new demand by 2028, mostly from gas shipped abroad, and will hold back output until prices are better.
+C|What Analysts Worried About|Analysts asked why the new CEO fits, how fast Twin Eagle will pay off, and how to split cash between buybacks and paying down debt.
+S|One straight answer: will costs rise in 2027? A little. The operations chief expects low to mid single digit inflation, though diesel use should drop about 50%.
+N|Output of 7.4 to 7.6 billion cubic feet a day next quarter
+N|$80M of marketing profit next quarter, $500M a year by 2028, $750M later
+N|Break even gas price of about $2.60 in 2028 and $2.50 later
+N|About $3B a year of spending on wells
+N|Bring debt down while still buying back shares when the price looks good
+G|Sales|$2.97B a year ago|$3.29B|g
+G|Break even gas price|About $2.80 today|$2.50 target|g
+E|What did not change: the yearly spending plan of about $3B on drilling.
+
+@IEX
+R|g|Sales Up 8% On Their Own|IDEX makes pumps, valves, seals and precision parts used in chip plants, data centers, labs and water systems. Sales grew 8% without counting companies it bought, above its 5% to 7% forecast.
+R|g|Profit Per Share Up 15%|Adjusted profit was $2.33 a share, up 15% and above its $2.20 to $2.25 forecast.
+R|g|Orders Near $1B|Orders grew 13% to nearly $1B, with growth in all three parts of the business.
+R|g|Fast Growth In Hot Areas|Parts for data centers, chip making, and space and defense are now more than a third of the business. They grew about 50% this year so far.
+R|g|Better Margin|It kept 27.8% of sales as cash operating profit, up 0.5 points from a year ago.
+C|Forecast Raised|IDEX now expects sales to grow 6.5% to 6.8% this year without acquisitions, up from 5% to 6%.
+C|Growth Is Spreading|The boss said small everyday orders stepped up in June and again in September. Only the chemicals market still looks tired.
+C|Prices Up About 2%|Price increases add about 2% to sales this year, and the company aims to raise prices faster than its costs.
+C|More Buybacks|It plans to keep buying back about $75M of shares each quarter for the rest of 2026.
+C|What Analysts Worried About|Analysts asked whether data center orders will stay strong, when lab equipment demand comes back, and whether IDEX will buy more companies.
+W|Sales up 5% to 7% this quarter without acquisitions|Up 8%|g|Beat It
+W|Profit of $2.20 to $2.25 a share|$2.33|g|Beat It
+N|Sales up 6.5% to 6.8% in 2026 without acquisitions
+N|Cash operating margin of 27.1% to 27.3% for 2026
+N|About $75M of buybacks each quarter for the rest of 2026
+N|About $110M of spending on equipment in 2026
+G|Sales growth forecast for 2026|5% to 6%|6.5% to 6.8%|g
+G|Sales|$0.88B a year ago|$0.95B|g
+G|Cash operating margin|27.3% a year ago|27.8%|g
+OK|27.3|27.8% minus the 50 basis point rise the company named
+
+@LVS
+R|r|Sales Down|Las Vegas Sands runs big casino resorts in Macao and Singapore. Sales fell to $3.22B from $3.33B a year ago, by our numbers from its filings.
+R|m|Singapore Still Strong|Marina Bay Sands in Singapore earned $590M of cash operating profit, even though fewer of its richest gamblers visited.
+R|m|Macao Profit $529M|The Macao resorts earned $529M. They won more of the market: 26.1% of everyday gambling there, their best share since late 2023.
+R|r|Unlucky Tables|The casinos won less of what was bet than usual, especially at the top end. The bosses called the quarter unusual.
+R|g|Huge Buybacks|It bought back $950M of its own shares. Over the last 12 quarters it has bought back 19% of all its shares.
+C|Dividend Up 20%|The board raised the quarterly dividend to $0.36 a share from $0.30, starting in early 2027.
+C|The Richest Players Stayed Home|The boss said the top gamblers came less in both places. He pointed to the World Cup and other world events but said he can't tell which mattered.
+C|Not Cutting Staff|Even with weak Macao sales, the bosses will keep the workers they just hired. They need them for newly renovated hotels.
+C|Big Building Plans|The Venetian in Macao should be fully refreshed by Chinese New Year 2028. A new $8B Singapore resort, including $2B for land, should open in early 2031.
+C|What Analysts Worried About|Analysts asked whether the weakness from rich Chinese players is lasting, how much the World Cup hurt, and whether spending in Macao is too high.
+D|Citigroup|Is the hit from China's offshore tax push lasting or temporary?|The head of the Macao business said they have no specific comment on the tax issue.|Rich mainland players matter most for profit, so this could shape results for a long time.
+D|Deutsche Bank|How big was the World Cup hit?|The Macao head said it is difficult to pinpoint, only that June and July fell more than August and September.|Without a number, it is hard to tell how much of the drop will come back.
+S|One straight answer: has the yearly earning power of Singapore changed? No. The boss said it is still a $2.7B to $2.8B a year property.
+W|$700M of cash operating profit per quarter in Macao|$529M this quarter, goal kept|r|Not Yet
+N|$700M a quarter of cash operating profit in Macao over time
+N|Venetian refresh done by Chinese New Year 2028
+N|New Singapore resort open in early 2031
+N|Dividend of $0.36 a share each quarter from early 2027
+N|About $5B left to spend on buybacks
+G|Sales|$3.33B a year ago|$3.22B|r
+G|Quarterly dividend|$0.30|$0.36|g
+G|Macao share of everyday gambling|Lower since late 2023|26.1%|g
+
+@PHM
+R|r|Fewer Homes Sold|PulteGroup builds homes across the U.S. under names like Centex and Del Webb. It closed sales on 6,876 homes, 9% fewer than a year ago.
+R|r|Sales Down|Sales fell to $3.97B from $4.41B a year ago, by our numbers from its filings.
+R|m|Profit $476M|It earned $476M, or $2.53 a share. It kept 24.8¢ of every $1 of home sales after building costs, down from a year ago.
+R|r|New Orders Down 6%|Buyers signed up for 6,208 homes, 6% fewer. Visits to its communities fell 14% from a year ago.
+R|m|Older Buyers Held Up|Orders from first-time buyers fell 9% and from move-up buyers 14%. Orders from buyers 55 and over rose 11%.
+R|g|Cheaper To Build|Costs for building materials and labor were down 5% from a year ago for the third quarter in a row.
+C|The Market Turned In September|The boss said demand fell sharply in September, as mortgage rates hit 7.5%, gas topped $6 a gallon and buyers grew nervous. October looked the same.
+C|Fewer Homes This Year|It now expects 27,000 to 27,500 homes for all of 2026, and 7,000 to 7,500 next quarter.
+C|Lower Margins Next Quarter|It expects to keep 24¢ to 24.5¢ of every $1 next quarter, partly from discounts on homes it built before they sold.
+C|Still Buying Land|It plans to spend about $5.3B on land this year and has a strong balance sheet, but it will be careful with buyouts of other builders.
+C|What Analysts Worried About|Analysts asked how deep discounts will go, why overhead costs ran higher, and what slower sales mean for planning 2027.
+D|RBC Capital Markets|How much did orders fall in September and October?|The boss said they are not going to break their habit of not giving month-by-month numbers.|The slowdown is the biggest news of the call, and nobody outside knows how deep it is.
+S|One straight answer: does Pulte have too many unsold homes? No. The boss said its stock of homes built before sale is where it wants it.
+W|Q3 closings in line with the guide|Slightly below the guide|r|Missed
+N|27,000 to 27,500 homes closed in 2026
+N|7,000 to 7,500 homes closed next quarter
+N|Keep 24¢ to 24.5¢ of every $1 next quarter
+N|About $5.3B spent on land in 2026
+N|About $1B of operating cash for 2026
+G|Homes closed|About 7,560 a year ago|6,876|r
+G|Monthly sales per community|2.2 homes a year ago|1.9 homes|r
+G|Cancellations|12% a year ago|10%|g
+OK|7,560|6,876 closings were down 9% from a year ago, so about 7,560 a year ago
+
+@RL
+R|g|Sales Up 10%|Ralph Lauren sells clothes and home goods under the Polo and Ralph Lauren names. Sales grew 10% to $2.19B, ahead of its forecast of mid single digit growth.
+R|g|Asia Leads|Sales in Asia grew 28%, and China grew more than 35%. North America grew 6% and Europe 3%.
+R|g|Fewer Discounts, Higher Prices|The average price paid per item rose 9%. It kept 70.2¢ of every $1 after making its products, up 2.2 points.
+R|g|Profit Up 21%|Operating profit grew 21%. It kept 15.5% of sales as operating profit, up 1.4 points, even while spending more on ads.
+R|g|New Customers|It added 1.7 million new customers to its own stores and website.
+R|m|Europe Store Sales Slipped|In Europe, sales at stores open a year fell 1%, against a strong 10% rise a year ago.
+C|Forecast Raised|It now expects sales up about 6% to 7% this fiscal year leaving out currency, up from 5% to 6%. It also expects a bigger rise in profit margin.
+C|More On Marketing|Marketing will be about 8% to 8.5% of sales this year. The boss said there is no ceiling as long as it pays off.
+C|Europe Is Tougher|The bosses said shoppers in Europe are visiting stores less and worry about living costs. They lowered their Europe view to low single digit growth.
+C|Buybacks Done For The Year|It bought back $250M of shares this quarter, $500M so far this year, which completes its plan for the year.
+C|What Analysts Worried About|Analysts asked about Europe, why growth slows in the second half, how long marketing can keep rising, and whether China is getting weaker.
+S|One straight answer: is China slowing? No. The finance chief said the slower second half comes from tougher comparisons, not weaker momentum.
+W|Sales up by mid single digits this quarter|Up 10%|g|Beat It
+W|Sales up 5% to 6% this fiscal year|Raised to 6% to 7%|g|Raised
+N|Sales up 6% to 7% this fiscal year, leaving out currency
+N|Operating margin up 0.8 to 1 point this fiscal year
+N|Sales up 3% to 4% next quarter, leaving out currency
+N|More than $2B back to shareholders over its three year plan
+G|Sales|$2.01B a year ago|$2.19B|g
+G|Gross margin|68% a year ago|70.2%|g
+G|Yearly sales forecast|5% to 6%|6% to 7%|g
+OK|68|70.2% minus the 220 basis point rise the company named
+
+@SSNC
+R|g|Sales Up 7.8%|SS&C runs software and back offices for investment funds, banks and health care companies. Sales grew 7.8% to $1.69B. Without the companies it bought, growth was 5.2%.
+R|g|Profit Per Share Up 14.8%|Adjusted profit was $1.78 a share, up 14.8%. Under standard accounting it earned $199M, or $0.83 a share.
+R|g|Record Cash Profit|Cash operating profit was a record $675M. It kept 39.9% of sales, up 0.4 points.
+R|r|Robot Software Shrinking|Its software robots business, built on Blue Prism, shrank 4.5% on its own.
+R|g|Money Back To Owners|It paid out $225M: $155M on buybacks and $71M in dividends. In August it raised the dividend 11.1% to $1.20 a share a year.
+C|Forecast Raised|For 2026 it now expects $6.736B to $6.776B in sales and $7.11 to $7.17 in adjusted profit per share, about 16.3% growth.
+C|Big Deals Coming|The boss said several large contracts are in the pipeline for 2027, some worth $25M to $50M or more. Signing them can move growth by 1 to 2 points.
+C|AI Agents Inside|SS&C says it has built over 900 AI workflows and 200 AI agents on its own platform, WorkHQ.
+C|Buybacks Beat Paying Debt|With the stock in the mid $80s, the boss said buying back shares pays more than paying off debt at 6.5% to 7%.
+C|What Analysts Worried About|Analysts asked why growth slows next quarter, whether AI startups threaten the business, and whether customers use AI to push prices down.
+S|One straight answer: are AI startups taking business away? No. The boss said rebuilding its fund software is far harder than it looks.
+N|Sales of $1.7B to $1.74B next quarter, about 4% growth without acquisitions
+N|Profit of $1.88 to $1.94 a share next quarter
+N|Profit of $7.11 to $7.17 a share for 2026
+N|Cash operating margin of 41% by the end of 2026
+G|Sales|$1.57B a year ago|$1.69B|g
+G|Cash operating margin|39.5% a year ago|39.9%|g
+G|Yearly dividend|Lower before August|$1.20 a share|g
+OK|39.5|39.9% minus the 40 basis point rise the company named
+OK|155|1.9 million shares repurchased for $154.8 million, rounded
+OK|71|$70.5 million in dividends, rounded
+
+@TPG
+R|g|Fees Profit $265M|TPG is a private investment firm that buys companies and lends money. Its profit from fees and deals, which it calls distributable earnings, was $265M, or $0.65 a share.
+R|m|Standard Profit $100M|Under standard accounting, profit was $100M. Sales were $1.22B, flat with a year ago by our numbers from its filings.
+R|g|Raised $15B|It raised more than $15B from investors this quarter and nearly $42B this year so far.
+R|g|More Money Managed|It manages $346B, up 21% from a year ago. Money that pays it fees grew 16% to $190B.
+R|r|Almost No Profit Share|It sold $6.6B of investments, but earned just $7M as its share of gains. Most proceeds went to cover losses in software companies at risk from AI.
+C|Fundraising Goal Raised|TPG now expects to raise more than $55B in 2026, up from its goal of more than $50B.
+C|Lending To Double|It expects money in its lending business to double to $200B by the end of 2029.
+C|Fatter Fee Margins|It kept 50% of fee revenue as profit this quarter, helped by one-time catch up fees. It now expects about 48% for the year.
+C|Ready To Invest|It has a record $86B ready to invest. It says it is careful with data centers that are still being built.
+C|What Analysts Worried About|Analysts asked when sales of investments will bring in profit shares, whether 2026 borrowed from 2027 fundraising, and how much it bets on AI and data centers.
+D|BMO|With fundraising pulled into 2026, will 2027 be harder to grow?|The boss said they are not going to give guidance on next year's number now.|Fundraising drives future fees, so a flat year would slow growth.
+W|Raise more than $50B in 2026|Now expects more than $55B|g|Raised
+N|Raise more than $55B in 2026
+N|Fee profit margin of about 48% for 2026
+N|$200B in its lending business by the end of 2029
+N|More profit shares from sold investments next quarter and in 2027
+N|Dividend of $0.55 a share, paid November 23rd, 2026
+G|Money managed|About $286B a year ago|$346B|g
+G|Fee profit margin forecast for 2026|Lower before|About 48%|g
+OK|286|$346B is up 21% from a year ago, so about $286B a year ago
+
+@WSM
+R|g|Sales Up 5.8%|Williams-Sonoma owns Pottery Barn, West Elm and Williams Sonoma home stores. Sales grew 5.8% to $1.99B. Stores and websites open a year sold 5.1% more.
+R|g|Every Brand Grew|Williams Sonoma grew 6.8%, West Elm 7%, Pottery Barn Kids 2.9% and Pottery Barn 1.8%. Website sales grew 6.8%.
+R|g|Profit Per Share Up 12%|Adjusted profit was $2.19 a share, up 12%. It leaves out $29M of tariff refunds from the government.
+R|g|Better Margin|It kept 17.4% of sales as operating profit, up 0.4 points, even with higher oil and tariff costs.
+R|g|Money Back To Owners|It paid $90M in dividends and bought back $163M of its shares.
+C|Forecast Kept|It still expects sales up 4.7% to 7.2% this year and an operating margin of 17.8% to 18.2%.
+C|Fewer Holiday Discounts|Pottery Barn will cut back on markdowns this holiday, even though rivals discount heavily.
+C|Shipping Delays|Ports are crowded and ships are full. It pays more to rush goods and to cover higher oil prices.
+C|AI Shopping Tools|Its AI helpers have had more than 1 million customer chats, and a tool turns a 3D plan of your room into a photo-like picture.
+C|What Analysts Worried About|Analysts asked why the long-term outlook left the press release, what shipping costs do to margins, and how long shoppers take to get used to fewer sales.
+D|UBS|Will lower tariffs keep helping in the first half of 2027?|The finance chief said they are not giving 2027 guidance until March.|Tariffs have been one of the biggest swings in its costs.
+S|One straight answer: did the company change its long-term goals? No. The finance chief said nothing has changed; it just won't guide 2027 until March.
+N|Sales up 4.7% to 7.2% this fiscal year
+N|Operating margin of 17.8% to 18.2% this fiscal year
+N|About $275M of spending on stores, websites and supply chain this year
+N|Store count up 1% to 3% next fiscal year
+N|Quarterly dividend of $0.76 a share, up 15%
+G|Sales|$1.88B a year ago|$1.99B|g
+G|Operating margin|17% a year ago|17.4%|g
+E|What did not change: the full-year forecast.
+OK|17|17.4% minus the 40 basis point rise the company named

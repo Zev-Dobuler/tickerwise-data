@@ -1,0 +1,203 @@
+@BIDU
+R|g|Growing Again, Barely|Baidu runs China's biggest search engine. Its main business grew 1% to 25.0 billion yuan, after shrinking in earlier quarters.
+R|g|AI Cloud Almost Doubled|Renting out AI computers and AI models grew 94%, up from 50% growth last quarter. The part that rents out chip power grew 191%.
+R|g|AI Brings Half The Money|Products built on AI brought 13.2 billion yuan, 53% of the main business.
+R|r|Ads Keep Shrinking|Its search ads remain under heavy pressure. It is rebuilding search around AI answers and puts users first, even if it earns less for now.
+R|m|Thin Profit|All in, sales fell 1% to 30.8 billion yuan, counting the video service iQIYI, which shrank 10%. Only 2% of sales was left as operating profit.
+R|g|A Huge Pile Of Cash|It holds 276.6 billion yuan in cash and investments, and brought in 2.8 billion yuan from the business this quarter.
+C|Cloud Growth Should Last|The cloud boss said growth will hold in the next quarters. More customers now pay ahead and sign contracts for several years.
+C|A New AI Model|ERNIE 5.5 Flash Preview, its newest AI model, ranks second among open AI models for building websites, the bosses said.
+C|It Spends Less On Computers|It spent 4 billion yuan less on computers and buildings than in the quarter before, because it uses the machines it already has more fully.
+C|First Dividend Coming|It plans its first cash dividend before the end of 2026, if the board agrees. It has bought back about $373 million of shares this year.
+C|What Analysts Worried About|How long can cloud growth last? When do ads stop falling? And will profit margins get better?
+S|One straight answer: will profit get better soon? No, said the money boss. Profit stays under pressure for now while ads stay weak.
+W|First cash dividend before the end of 2026|Still planned before year end, if the board agrees|m|Not Paid Yet
+N|Keep AI cloud growing in the coming quarters
+N|First cash dividend before the end of 2026
+N|Keep buying back shares under its current plan
+N|List Kunlunxin, its own AI chip maker, in Hong Kong
+G|AI cloud growth, against a year earlier|50%|94%|g
+G|Main business sales, against a year earlier|shrinking|1%|g
+E|What did not change: ads, its old money maker, are still under pressure.
+@ENTG
+R|g|First Billion Dollar Quarter|Entegris makes ultra clean materials, filters and wafer boxes for chip factories. Sales grew 25% to a record $1.006B.
+R|g|Both Halves Grew|Filters and wafer handling grew 31% to $605M. Chemicals and materials grew 16% to $404M.
+R|g|It Keeps More Of Every Dollar|After making its products it kept 48.9¢ of every $1, 5.3¢ more than a year ago and the most in over 25 years.
+R|g|Profit Jumped|Net profit was $158M. By its own count it earned $1.23 per share, 71% more than a year ago.
+R|g|Record Cash, Loan Repaid|It brought in a record $224M of spare cash and paid off a loan due in 2029 early.
+R|g|Orders Piled Up|Its backlog of orders more than doubled from a year ago and rose over 35% in three months.
+C|Better Factories, Not Higher Prices|The CEO said the beat came from making more, faster. It did not raise prices this quarter or next.
+C|Next Quarter Even Bigger|It expects $1.025B to $1.055B of sales, about 26% more than a year ago.
+C|A Dip In Early 2027|Sales should fall by a mid single digit percentage in the first quarter of 2027, from fewer work days. That is still over 20% more than a year earlier.
+C|New Plants Still Cost Money|A plant in Taiwan just broke even. A new plant in Colorado makes samples and should sell from 2027.
+C|What Analysts Worried About|Is the growth real demand or just catching up? How long can margins stay this high? And how much faster than the chip industry can it grow?
+D|UBS|How much faster than the chip industry do you expect to grow?|That it would be an unsatisfying answer, that it is somewhat like before, and to come to its investor day on November 9th, 2026.|It used to promise 4 to 6 points of extra growth. This year it grew less than the market in some quarters.
+D|Seaport|Is the wafer box business now as profitable as the rest?|That they don't talk about margins of single product lines.|Wafer boxes are growing fast with new chip factories. If they earn less, profit could grow slower than sales.
+S|One straight answer: more tax refunds next quarter? No, said the money boss.
+N|Sales of $1.025B to $1.055B next quarter
+N|Keep 49.2¢ to 49.7¢ of every $1 next quarter
+N|$1.32 to $1.40 per share next quarter, by its own count
+N|Spend about $200M on factories in 2026, a third less than last year
+N|Debt about 2.7 times yearly profit by year end
+G|Sales of the quarter, against a year ago|$0.81B|$1.006B|g
+G|Kept of every $1, against a year ago|43.6¢|48.9¢|g
+G|Profit before interest, taxes and wear, per $1 of sales, a year ago|27.3¢|30.2¢|g
+OK|43.6|48.9 minus 5.3 points
+@FTV
+R|g|Steady Growth|Fortive makes test tools like Fluke meters, gas detectors and hospital software. Sales grew 8% to $1.1B, and 7% without currency and deals.
+R|g|Tools Did Best|The tools and industrial part grew 9% on its own and earned 13% more, $275M before interest, taxes and wear.
+R|m|Hospital Part Grew Slower|The health part grew 3.1% on its own. Its profit fell 5% to $88M, because it spends more to grow.
+R|g|Profit Per Share Up|By its own count it earned $0.77 per share, 13% more than a year ago.
+R|g|Cash Went To Buybacks|It made over $280M of spare cash and spent $300M buying back shares. It also raised its dividend 17%.
+C|A Better Year|It now expects $3.10 to $3.14 per share for 2026, about 15% more than last year, and sales a bit over $4.4B.
+C|Data Centers Are Still Small|Data centers bring only a low single digit share of sales. The CEO said it is early, and it is adding special sales teams.
+C|Prices Help|Price rises added about 2 points to the hospital part's growth. The money boss expects that to continue into 2027.
+C|A Slower Last Quarter|The last quarter has four fewer selling days. That cuts growth by about 1.5 points.
+C|What Analysts Worried About|Why does the hospital part not earn more? How big are data centers for it? And will it buy companies or keep buying back shares?
+N|$3.10 to $3.14 per share for 2026, by its own count
+N|Sales just over $4.4B in 2026
+N|Own growth just over 5% for 2026
+N|Another $5M to $10M of tariff refunds in the coming quarters
+G|Growth of its own business, this year so far|3% to 4% plan|just over 5%|g
+G|Profit per share of the quarter, against a year ago|$0.68|$0.77|g
+G|Sales of the quarter, against a year ago|$1.03B|$1.11B|g
+E|What did not change: it still expects profit margins to grow 0.5 to 1 point a year.
+OK|0.68|0.77 divided by 1.13
+@LDOS
+R|g|Sales Up A Little|Leidos does tech and defense work for the US government. Sales grew 4% to $4.63B, but only 1% without companies it bought.
+R|r|The Veterans Contract Shrank|Its health part shrank because of changes to a contract for medical exams of veterans. Without health, sales grew 9%.
+R|g|Profit Per Share Up 19%|By its own count it earned $3.62 per share.
+R|g|Lots Of Cash|It brought in $476M of spare cash, and $1.5B this year so far. That is already more than it planned for the whole year.
+R|g|More Orders Than Sales|It won $5.5B of new work, 1.2 times what it billed. Defense won 1.9 times.
+R|g|$500M Of Buybacks|It spent $500M buying back shares, because it thinks the stock is too cheap.
+C|2027 Profit Will Not Grow|The money boss said 2027 is not a year of profit growth, because the veterans contract shrinks further.
+C|The Big Contract Is Up Again|The veterans contract is being bid again. A decision is expected around April or May 2027, and the new contract starts July 1st, 2027.
+C|Weapons Business Grows|It wants its rockets and missile parts business to bring $1B a year by 2030. One air defense program tripled.
+C|It Sold A Business|It put its airport scanner business into a new company and kept 41.5% of it.
+C|What Analysts Worried About|How bad can the veterans contract get? Will profit grow in 2027? And how fast can defense grow?
+D|Goldman|What happens to health sales in the best and worst case of the new veterans contract?|That they cannot bound it while the contract is only a draft, and that it is below what they disclose.|This contract is a big part of profit. Nobody outside can size the risk.
+D|William Blair|Could profit actually grow in 2027 or 2028 if you win more of the veterans work?|That they do not want to get ahead of that while it is a draft.|The bosses talk about an upside case but will not put a number on it.
+S|One straight answer: will profit grow in 2027? No, said the money boss.
+N|The last quarter of 2026 about as big as this one
+N|Health margins in the high teens next quarter and into early 2027
+N|Defense, energy and cyber each growing double digits in 2027, the money boss hopes
+N|$1B a year from munitions by 2030
+N|Spend more on factories for defense products next quarter
+G|Sales of the quarter, against a year ago|$4.45B|$4.63B|g
+G|Defense orders against sales, this year so far|1 time|2.0 times|g
+G|Profit before interest, taxes and wear, per $1 of sales, a year ago|13.8¢|13.9¢|g
+OK|13.8|13.9 minus 10 basis points
+@NTSK
+R|g|Fast Growth|Netskope sells security for companies that use the cloud and AI. Sales grew 27% to $233M.
+R|g|Yearly Contracts Grow|Its contracts are worth $960M a year, 27% more than a year ago. It added a record $61M in three months.
+R|g|Customers Buy More|61% of customers use four or more of its products, up from 53%. Old customers spent 14% more than a year earlier.
+R|m|Almost Break Even, By Its Own Count|It lost 3¢ of every $1 of sales by its own count, much better than a year ago. It made $25M of spare cash.
+R|r|A Bigger Loss By The Official Rules|Our SEC numbers show a net loss of about $0.15B in the quarter. The call only talked about its own count.
+C|A Better Year|It now expects $899M to $901M of sales this fiscal year, 27% more, and raised its forecast by more than the beat.
+C|AI Security Sells|About 20% of its top 100 deals included Skylight, its new security for AI tools. The CEO said customers saw value faster than expected.
+C|The Money Boss Retires|Drew Del Matto retired. Greg Kitchener is the new money boss.
+C|America Is Slower|Sales grew 21% in the Americas, against 35% in Europe and 34% in Asia. New sales people there need 9 to 12 months to be fully up to speed.
+C|What Analysts Worried About|How big is AI security for it? Does the new pricing change profit? And when does America catch up?
+D|BTIG|How big is the data protection business and how fast does it grow?|That they don't break it out.|It is one of its main products. Nobody outside can see if it drives growth.
+D|RBC|How will selling AI helper credits change how much you keep of every $1?|No answer about margins. The CEO talked about how the product works.|New products that run AI cost more to run and could lower profit.
+S|One straight answer: will old customers keep spending more? Yes, said the CEO, in the 113% to 115% range.
+N|Sales of $244M to $246M next quarter, about 25% more
+N|Sales of $899M to $901M this fiscal year
+N|Spare cash of about 2% of sales this fiscal year
+N|Spend about 5% of sales on its network this fiscal year
+G|Customers using four or more products|53%|61%|g
+G|Sales of the quarter, against a year ago|$0.18B|$0.23B|g
+G|Loss of every $1, by its own count, against a year ago|15¢|3¢|g
+OK|15|3 plus the 12 point improvement
+@RF
+R|g|Solid Profit|Regions is a bank in the US South. It earned $611M, or $0.71 per share, and earned 22% a year on its owners' money, by its own count.
+R|g|Loans Pay More|The gap between what it earns on loans and pays on deposits rose to 3.68%. Interest income grew 2% in three months.
+R|g|Deposits Stay Cheap|It paid 1.70% on deposits that earn interest, up only 0.01 point.
+R|g|Fewer Bad Loans|Loans written off fell to 0.29% of all loans a year. Problem loans also fell.
+R|g|Record Deal Fees|Fees from deals and bond sales rose 23% in three months, a record.
+R|m|Money Back To Owners|It paid $255M in dividends and bought back $95M of shares.
+C|More Interest Income Ahead|It expects interest income to grow 1% to 2% next quarter, if the Fed raises rates in December 2026.
+C|Bad Loans Stay Low|Loans written off this year should be at the low end of 0.40% to 0.50%. A few large problem loans are already covered.
+C|New Computer System In 2027|It moves customers to a new deposit system in 2027, done around the middle of 2027.
+C|No Bank Buying|The CEO said it is not a candidate to buy another bank.
+C|What Analysts Worried About|Can it keep deposits cheap as rates rise? Is it holding enough capital? And will higher rates hurt loan demand?
+S|One straight answer: will it buy another bank? No, said the CEO.
+N|Interest income up 1% to 2% next quarter
+N|Lending gap about 3.70% next quarter
+N|Fees from deals of $90M to $105M next quarter
+N|Fee income up 3% to 5% in 2026, at the low end
+N|Loans written off at the low end of 0.40% to 0.50% for 2026
+G|Loans written off, last quarter|0.42%|0.29%|g
+G|Lending gap, last quarter|3.66%|3.68%|g
+G|Sales of the quarter, against a year ago|$1.92B|$1.97B|g
+OK|0.29|29 basis points written as a percent
+OK|0.42|0.29 plus the 13 basis point decline
+OK|3.66|3.68 minus 2 basis points
+@SBAC
+R|r|Sales Shrank A Bit|SBA rents space on cell phone towers. Sales fell to $0.71B from $0.73B a year ago, as some customers left and it sold towers abroad.
+R|g|It Keeps Most Of It|After running the towers it kept 80¢ of every $1. By its own count it made $3.19 per share of cash profit.
+R|r|Lost Tenants|Sprint and Dish leaving cost it $30M of rent in the quarter. Dish had about 3,000 leases on its towers.
+R|m|Leaving South America|It sells about 1,800 towers in three countries and keeps only Brazil there.
+R|g|$430M Back To Owners|It bought back $300M of shares at about $180 and paid a $1.25 dividend.
+C|Buybacks Over Buying Towers|The CEO said private towers cost too much. If its own shares stay cheap, it buys more of them.
+C|New Airwaves Come Later|New radio airwaves are coming. Real work on its towers could start in 2028.
+C|Fewer Customers Leaving Soon|Without Sprint and Dish, about 1% of rent should leave each year in the US. Abroad, about 2% to 2.5% once things calm down in 2028.
+C|Small Computer Rooms At Towers|It puts small AI computer rooms at tower sites. Money from that stays small for now.
+C|What Analysts Worried About|Will SpaceX and Dish use its towers? When does phone company work pick up? And would it be worth more as a private company?
+N|Sprint leaving costs $55M to $56M in 2026, and less than $20M in 2027
+N|Dish leaving costs $36M in 2026
+N|Abroad customers leaving costs $38M in 2026
+N|Keep building about 210 towers a quarter abroad
+N|Refinance $1.165B of debt at about 5.25%
+G|Towers built abroad, last quarter|99|210|g
+G|Sales of the quarter, against a year ago|$0.73B|$0.71B|r
+G|Dividend per share, against a year ago|$1.11|$1.25|g
+OK|1.11|1.25 divided by 1.13
+OK|30|16 for Sprint plus 14 for Dish
+@SYM
+R|g|Sales Up 26%|Symbotic builds robot warehouses, mostly for Walmart. Sales grew 26% to $778M.
+R|g|A Profitable Year|It earned $55M in the quarter and $133M for the year, after losing $57M the year before.
+R|m|Shareholders Get Less Of It|Our SEC numbers show about $10M of the quarter's profit for its ordinary shareholders. The call only gave the $55M figure.
+R|g|Lots Of Cash|It made $353M of spare cash and holds $2B, with no debt.
+R|m|Fewer Systems Finished|It started 10 systems and finished 3. Some customers waited for new technology.
+R|g|A Giant Order Book|It has $22.3B of work ordered and not yet built.
+C|Walmart Adds $7B|A new Walmart deal adds nearly $7B of work next quarter. It will take many years to build it all.
+C|Small Robots For Stores|Its first small robot warehouse at the back of a store goes live in January 2027. It could lead to a 400 store order worth over $5B.
+C|Next Quarter|It expects $805M to $825M of sales next quarter, and more of the year's sales in the second half.
+C|No Buybacks|The CEO said it would rather buy other companies to grow than buy back shares.
+C|What Analysts Worried About|When does the Walmart deal bring money? Why were so few systems finished? And will new customers sign up?
+D|Cantor|How much does a customer save per box with your system?|That he can't give an answer, ask the customers. It aims for 3 to 5 year paybacks.|The savings are the main reason to buy. Without a number, it is hard to judge demand.
+D|Craig Hallum|How much bigger is your chance with Walmart now?|That he has to let Walmart talk about that.|Walmart is almost all of its business.
+S|One straight answer: is its new storage frame still on track for the second half of fiscal 2027? Yes, said the money boss.
+W|Big ramp of its new storage frame in the second half of fiscal 2027|Still on track, said the money boss|g|On Track
+N|Sales of $805M to $825M next quarter
+N|Add nearly $7B of Walmart work next quarter
+N|First store robot system live in January 2027
+N|About 45% of fiscal 2027 work in the first half, 55% in the second
+G|Operational systems|56|59|g
+G|Cash on hand, last quarter|$1.7B|$2B|g
+G|Profit for the year|-$57M|$133M|g
+OK|56|59 minus the three that went live
+@TSN
+R|m|A Flat Year|Tyson sells chicken, beef, pork and brands like Jimmy Dean. By its own count it earned $3.44 per share in fiscal 2026, down from $4.12.
+R|g|Packaged Food Had A Record|Its packaged food part earned $1.33B, 5.5% more, and won market share.
+R|g|Chicken Held Up|Chicken earned $1.86B, just $33M less than a year earlier, even though chicken prices fell about 25%.
+R|r|Beef Lost $654M|There were few cattle to buy. Beef lost $171M in the quarter, including an $80M write down on cattle it owned.
+R|r|A Loss By The Official Rules|Our SEC numbers show a small net loss of about $50M in the quarter. The call only talked about its own count.
+R|g|Money Back To Owners|It made $1.7B of spare cash and returned $1.1B to owners in the year.
+C|A New Boss|Jeff Schomburger has been CEO for about two months. He wants Tyson led by its brands and customers.
+C|Next Year Range|It expects $1.7B to $2.15B of profit before interest and taxes in fiscal 2027, by its own count, on 3.5% to 5.5% lower sales.
+C|Beef Better, Chicken Worse|Beef should go from a loss of $300M to a profit of $100M. Chicken should earn less, $1.3B to $1.6B.
+C|More Building|It plans to spend $1.1B to $1.4B on plants, mostly chicken and packaged food.
+C|What Analysts Worried About|When does beef recover? How bad can grain costs get for chicken? And what will the CEO change?
+D|Barclays|How much will restarting the second shift at the Amarillo beef plant cost?|That they don't typically break that out, and it is inside the forecast.|Restarts cost money before they earn it. Nobody outside can check how much.
+N|Profit of $1.7B to $2.15B in fiscal 2027, by its own count
+N|Spare cash of $800M to $1.3B in fiscal 2027
+N|Packaged food profit of $1.25B to $1.4B
+N|Second shift at Amarillo fully running by summer 2027
+N|Quarterly dividend of $0.52, up 2%
+G|Profit per share for the year, by its own count|$4.12|$3.44|r
+G|Beef loss for the year|$654M loss|-$300M to +$100M forecast|g
+G|Spare cash for the year|$1.2B|$1.7B|g
+E|What did not change: it raised the dividend for the 15th year in a row.
+OK|1.2|1.7 minus nearly 490 million
