@@ -1,0 +1,231 @@
+@ATI
+R|g|Sales Up 26%|ATI makes special metals, like titanium and nickel alloys, for jet engines, defense and energy. It sold $1.4B, 26% more than a year ago.
+R|g|Jet Engines Led The Way|Sales for jet engines grew 39% in a year. Planes and defense now bring in nearly 70% of all its sales.
+R|g|Profit Grew Faster Than Sales|Its main cash profit, before interest, taxes and wear on machines, was $328M, up 46%. It kept 23¢ of every $1 of sales as that profit.
+R|g|Energy Grew Too|Sales of metals for nuclear power and gas turbines grew 49%.
+R|g|Orders Near A Record|Signed orders still to be made reached $4.3B, 20% more than a year ago.
+R|m|Cash And Buybacks|It brought in $80M of spare cash in the quarter and $223M so far this year. It spent $70M buying back its own shares.
+C|The Third Raise This Year|ATI raised its full-year profit forecast again, to $1.19B to $1.2B. That is 39% more than in 2025.
+C|No Sign Of Customers Cutting Back|Airbus is building planes slower than hoped and Boeing reset its plans. The boss said ATI sees no change in its orders, including for 2027.
+C|A New Metal Cost Extra|Starting to make a new alloy it won this year cost more than planned and took a bite out of profit. The money boss said that cost will be gone by the end of 2026.
+C|Missile Makers Are Calling|Makers of missiles like Tomahawk and THAAD are asking for its titanium, nickel and niobium.
+C|What Analysts Worried About|Will slowdowns at Airbus and Boeing reach ATI? Can the high profit in its second business last? And how fast can jet engine sales keep growing?
+S|One straight answer: is the extra cost of the new alloy a lasting problem? No. The money boss said it shrinks in the last quarter and is fully behind them as 2026 ends.
+N|Full-year main cash profit of $1.19B to $1.2B in 2026
+N|Last quarter cash profit of $345M to $355M
+N|Spare cash of $550M to $600M in 2026
+N|Jet engine sales up in the low to mid 20s percent in 2026
+N|The rest of the delayed Mexico shipments sent out in the last quarter of 2026
+G|Jet engine sales growth expected for 2026|High teens percent, said last quarter|Low to mid 20s percent|g
+G|Full-year main cash profit forecast|$35M lower, said last quarter|$1.19B to $1.2B|g
+G|Signed orders still to be made|About $3.6B a year ago|$4.3B|g
+E|What did not change: the spare cash forecast, still about $575M in the middle, and plant spending of $280M to $300M.
+OK|3.6|$4.3B is 20% more than a year ago: 4.3 / 1.2 = 3.58
+@CCI
+R|r|Sales Fell 7%|Crown Castle rents space on cell towers to phone companies. It took in $995M, 7% less than the $1.07B of a year ago.
+R|r|DISH Leaving Still Hurts|DISH, a phone company that went bankrupt, stopped paying for its spots on the towers. That took $61M off tower rent in three months.
+R|m|Underneath, Rent Grew|Leaving out DISH and old Sprint sites being shut down, tower rent grew 3.5%, or $35M.
+R|g|Costs Came Down|It has cut about $65M a year of running costs. It is also buying more of the land under its towers, so it pays less rent itself.
+R|m|A Deal With One Customer|It paid $275M to settle a long-running issue with one big customer. In return, that customer stays longer on those towers and will leave fewer of them.
+R|m|Dividends Above Profit|Profit was $283M under standard accounting. It paid out $452M in dividends.
+C|2026 Is The Low Point|The bosses said again that this year is the bottom for growth, for Crown and for the whole tower business.
+C|SpaceX Could Need Towers|SpaceX bought airwaves from DISH and says it wants a phone network on the ground. DISH's old equipment is still on many Crown towers, which could save time.
+C|New Rentals Come In Late|New rentals this year will land at the bottom of the planned $60M to $70M. The bosses called it a timing shift, not a weaker trend.
+C|Small Data Centers At Towers|More than 100 small computer sites now sit at its towers, up from almost zero at the start of the year. The bosses still call it a trial.
+C|What Analysts Worried About|Is SpaceX really coming? Why are new rentals slow? And what exactly did the $275M deal buy?
+D|New Street|Has SpaceX actually reached out to you, or are you just waiting to hear its plan?|The boss said they won't discuss talks with single customers, and that you can assume they talk to all of them.|SpaceX is the biggest new hope for tower growth.
+D|UBS|How long is the extended lease in the $275M deal, and does it have the normal yearly raises?|The money boss said he can't give more specifics than that.|It is a big payment, and outsiders cannot judge what it is worth.
+S|One straight answer: how many Crown sites did DISH reach before it stopped? More than 12,000, out of about 40,000.
+N|Tower rent growth of 3.4% in 2026, or $135M, leaving out Sprint and DISH
+N|2026 as the low point, with faster growth after
+N|More than 400 land buys under its towers in 2026
+N|$2.1B of cash profit over the second half of 2026 and the first half of 2027
+N|Keeping a bigger share of each $1 of rent by 2030
+G|Full-year cash profit forecast|$25M lower before this call|Raised by $25M|g
+G|Spending on extras like land buys in 2026|$200M|$240M|m
+G|Land bought under its towers|Less than half as many in 2025|More than 400 in 2026|g
+E|What did not change: tower rent growth of 3.4% for 2026 without Sprint and DISH.
+@CRWV
+R|g|Sales Up 168%|CoreWeave rents out AI computers in big data centers. It took in $3.7B, 168% more than a year ago.
+R|g|$133B Of Signed Orders|Work customers have signed for but not yet received grew to about $133B.
+R|g|Prices Went Up|It raised prices about 25% in July 2026 and another 10% later. Even older chips now rent for more than in their first contracts.
+R|g|Profit Before Interest Improved|Leaving out some costs, it kept 10¢ of every $1 as operating profit, or $379M. In the first quarter of 2026 it was about 1¢.
+R|r|Still A Big Loss|After paying interest on its large debts, it lost $709M, against a loss of $110M a year ago.
+R|r|Spending Is Enormous|It spent $14.5B on computers and buildings in three months, more than it planned.
+C|Forecast Raised Again|Sales for 2026 should be $13B to $13.3B. It expects to end 2026 selling at a pace of $20B to $21B a year.
+C|Customers Pay Up Front|It expects about $9B of prepayments and deposits in the next three months. More than $3B of that is for older machines that are already paid off.
+C|Old Chips Come Back For Rent|More than 130,000 chips come off contract in 2027 and about 170,000 in 2028. At today's prices, renting out the 2027 ones again could add nearly $4B a year.
+C|Profit Not Until 2028|It expects the loss to shrink a lot in 2027 and to make a profit, by its own measure, in the first half of 2028.
+C|What Analysts Worried About|What happens if too many data centers get built? How shaky are the credit markets? And will new politicians in Texas slow it down?
+D|Goldman Sachs|What happens to CoreWeave if the industry ends up with too many data centers?|The boss said demand is growing faster than supply, and did not say what would happen in that case.|Its huge debts depend on keeping its computers rented.
+D|Evercore ISI|What share of your capacity are you comfortable putting on short contracts?|The money boss explained how they decide case by case, but gave no share.|Short contracts pay more but are less certain.
+S|One straight answer: is CoreWeave sold out? Largely through 2027, the boss said, but not through 2028.
+N|Sales of $13B to $13.3B in 2026
+N|Ending 2026 at a pace of $20B to $21B a year
+N|Spending of $37B to $39B in 2026
+N|More than 1.85 GW of power running by the end of 2026
+N|A profit, by its own measure, in the first half of 2028 and for all of 2028
+G|Operating profit per $1 of sales|About 5¢ last quarter|About 10¢|g
+G|Signed work not yet delivered|Below $133B|About $133B|g
+G|Average interest on its debt|2.5 points higher a year ago|7.9%|g
+OK|2.5|250 basis points, as said in the call, is 2.5 points
+@ESLT
+R|g|Sales Up 17%|Elbit Systems is an Israeli defense company that makes drones, radios, lasers and ammunition. It sold $2.25B, 17% more than a year ago.
+R|g|Profit Up About A Third|It earned $3.70 per share, up 32% from $2.80. Operating profit was $233M, or 10.3% of sales.
+R|g|A Record $33B Order Book|Signed orders still to be delivered grew $7.8B in a year, to $33B. Most of this quarter's new orders came from Europe.
+R|g|Much More Cash|It brought in $276M of spare cash, against $101M a year ago.
+R|m|Where Sales Came From|Israel bought 38%, Europe 24%, North America 20% and Asia 14%. Lasers and electronic warfare grew 32%, ammunition 28%, but the aerospace business only 4%.
+R|g|A Dividend Of $1|The board declared $1 per share, to be paid January 4, 2027.
+C|2027 Should Grow Fast Too|The company expects sales to grow in the high teens percent in 2027, and to keep more of each dollar as profit.
+C|Israel Will Pay For Late Payments|In November 2026, Elbit agreed with Israel's defense ministry to be paid for late payments going back to October 2023.
+C|A Laser Weapon Pays Off|Its high power laser was a research cost for years. Now it is a real product with good profit, and it helps margins.
+C|Customers Pay For Factories|Some customers now pay to build the factories that make their orders. The money boss said this is new, and keeps Elbit's own spending down.
+C|What Analysts Worried About|Why was growth flat outside Latin America from last quarter? What drives 2027? And why is the aircraft business slow?
+S|One straight answer: can Elbit deliver all those orders? Yes, the boss said. It has overcome supply problems and added factory capacity.
+N|Sales growth in the high teens percent in 2027
+N|More profit per dollar of sales in 2027
+N|Dividend of $1 per share on January 4, 2027
+G|Operating profit per $1 of sales|8.9¢ a year ago|10.3¢|g
+G|Order book|About $25.2B a year ago|$33B|g
+G|Spare cash in the quarter|$101M a year ago|$276M|g
+OK|25.2|$33B minus the $7.8B increase
+@HSY
+R|m|Sales Up 3%|Hershey makes chocolate, candy and salty snacks like SkinnyPop. It sold $3.28B, 3% more than a year ago. This call was questions and answers only.
+R|r|Fewer Packs Sold|Prices were up by a high teens percent. An analyst said the amount sold fell 10%, and the bosses did not dispute it.
+R|g|Profit More Than Doubled|Under standard accounting it earned $581M, against $276M a year ago. It kept 46¢ of every $1 after making its products, up from 33¢.
+R|g|The Hershey's Brand Is Growing|Sales of the Hershey's brand grew 7% in the last 13 weeks, helped by new ads.
+R|r|Not Enough Snacks|People want more salty snacks than it can make. New factory lines start in the first half of 2027.
+R|m|Dividends|It paid $285M in dividends in three months.
+C|2027 Sales Still 2% To 4%|The boss kept the 2027 sales goal of 2% to 4% growth. If shoppers stay squeezed by gas prices, it will land at the low end.
+C|2027 Profit Could Fall Short|Freight, shipping and other costs went up. The money boss said that if today's conditions stay, profit could come in under the original plan.
+C|Cocoa Should Help Next Year|Cocoa supplies are healthier. Contracts that lock in cocoa prices roll over, so it expects much better margins in 2027.
+C|50% More New Products|New products for 2027 are up 50%, and many launch in the first months of 2027.
+C|What Analysts Worried About|Why does Hershey keep losing market share? Are its prices too high next to rivals? And when will the amount sold stop falling?
+D|Bernstein|How much of sales goes to advertising now, and where do you want it to be?|The money boss talked about getting more out of each ad dollar but gave no share of sales.|Ads are its main tool to win back shoppers.
+S|One straight answer: could 2027 profit come in below the original plan? Yes. The bosses said it could fall short if today's conditions stay.
+N|Sales growth of 2% to 4% in 2027, at the low end if shoppers stay squeezed
+N|Much better margins in 2027
+N|New salty snack factory lines in the first half of 2027
+N|Keeping about 45¢ of every $1 after making its products, from 2028 on
+G|Price increases|High teens percent this quarter|Single digits in the last quarter of 2026|m
+G|Units sold of big brands like KIT KAT|Down double digits earlier|Down mid single digits|g
+G|What it keeps after making its products|33¢ per $1 a year ago|46¢|g
+E|What did not change: the 2027 profit plan, apart from higher costs for freight and ingredients other than cocoa.
+OK|45|the money boss said mid 40% margins over the long term
+@LH
+R|g|Sales Up 7%|Labcorp runs medical lab tests and tests new drugs for drug makers. It took in $3.8B, 6.9% more than a year ago.
+R|g|More Tests|Lab testing brought in $2.9B, up 6.5%. The number of tests grew 3.1% on its own, not counting labs it bought.
+R|g|Drug Testing Grew Faster|Testing for drug makers brought in $867M, up 8.5%. It signed $1.13 of new work for every $1 it billed.
+R|m|Profit Per Share Up, Standard Profit Flat|Its own profit measure per share grew 14.5%. Under standard accounting, profit was $263M, about the same as the $261M of a year ago.
+R|g|More Cash|It brought in $412M of spare cash, against $281M a year ago.
+R|m|Buying Labs|It spent $256M on buying other labs and $58M on dividends.
+C|A Medicare Price Cut Is Coming|Medicare plans to pay less for hundreds of lab tests from 2027. Labcorp guesses that costs it about $125M in 2027 and plans to make up part of it.
+C|Four New Deals|It agreed to buy BioReference's labs, which should add $260M of sales in the first 12 months, and Myriad's women's health tests, about $160M.
+C|Forecast Raised|It now expects $18.30 to $18.70 of profit per share in 2026, by its own measure.
+C|A Blood Test For Alzheimer's|After the quarter it launched a blood test that helps doctors check for Alzheimer's disease.
+C|What Analysts Worried About|Can margins still grow if the Medicare cut happens? Will the new deals really add profit in year one? And will drug makers keep ordering?
+S|One straight answer: is the $125M Medicare hit the whole cost? No. The boss said it covers only Medicare and Medicaid, and some of it spills over to other payers.
+N|Profit per share of $18.30 to $18.70 in 2026, by its own measure
+N|Sales growth of 5.9% to 6.7% in 2026
+N|Spare cash of $1.24B to $1.36B in 2026
+N|$125M of savings from its cost program in 2026
+N|The Myriad deal closing early in 2027 and BioReference by mid 2027
+G|Sales growth forecast for 2026, middle|About 5.8% before|About 6.3%|g
+G|Specialty tests as a share of lab sales|About 38% early in 2024|42%|g
+G|Spare cash in the quarter|$281M a year ago|$412M|g
+E|What did not change: its outlook for 2026 to 2029, even counting the Medicare cut.
+OK|5.8|the middle of 5.9% to 6.7% is 6.3%, raised by 0.5 points
+OK|6.3|the middle of 5.9% to 6.7%
+@PCG
+R|m|Profit Per Share $0.41|PG&E supplies power and gas in Northern and Central California. Its main profit was $0.41 per share. For nine months it was $1.24, up from $1.14.
+R|g|No Big Fires From Its Lines|This is the fourth year in a row without a major wildfire started by its equipment. Sparks from its lines are down 74% since 2017.
+R|r|Spending Cut Because Loans Cost More|It cut $2B from its 2027 building plan because borrowing is expensive. Some customers were told their projects may be late.
+R|r|Credit Rating Under Pressure|Fitch, a rating firm, turned negative on PG&E this quarter. Its lower rating will cost customers an extra $4B of interest over time.
+R|g|Costs Coming Down|Savings on running costs added $0.04 per share so far this year.
+C|A Big Review Of The Company|In September 2026 PG&E began looking at how it is organized and financed. It could split off parts, like the gas business. A decision should come by summer 2027.
+C|Waiting On California|The state has not changed the wildfire law that can make PG&E pay huge claims. The boss said the fastest fix is new law, and hearings are going on.
+C|Burying Power Lines|It filed a plan to bury 5,000 more miles of lines from 2028 to 2037, at just over $1B a year.
+C|Data Centers Still On Plan|Data centers using 1.8 GW of power should still be connected by 2030.
+C|What Analysts Worried About|Will lawmakers act soon? What will the review produce? And can it raise money without selling new shares?
+D|Bank of America|How long will it take to get back to a top credit rating?|The boss said it is very realistic, but gave no timeline. She said the fastest way is a change in the law.|A better rating means cheaper loans, which customers pay for.
+S|One straight answer: will PG&E sell new shares? Not at today's price. The boss said that is not an option.
+N|Main profit of $1.64 to $1.66 per share in 2026
+N|Main profit of $1.78 to $1.82 per share in 2027
+N|Spending of $11.4B in 2027
+N|A decision from the review by summer 2027
+N|A 2027 dividend raise in line with its past plan
+G|2027 spending plan|$13.4B before September 2026|$11.4B|r
+G|Main profit per share, first nine months|$1.14 a year ago|$1.24|g
+E|What did not change: its profit forecasts for 2026 and 2027, and no new shares needed through 2030.
+OK|13.4|$11.4B now plus the $2B cut
+@RPRX
+R|g|Money Collected Up 9%|Royalty Pharma buys the right to a cut of drug sales. It collected $890M from those cuts and other payments, 9% more than a year ago.
+R|g|Steady Growth|Royalties alone grew 9% in the quarter and 12% so far this year, even as two older drugs, Promacta and IMBRUVICA, sold less.
+R|r|A Drug Failed|Pelacarsen, a heart drug it had a stake in, failed its big trial. It wrote down $150M.
+R|r|Standard Profit Fell|Under standard accounting, profit was $145M, against $284M a year ago.
+R|g|Money Back To Owners|In nine months it returned about $590M through dividends and buying back shares.
+R|m|Fewer New Deals So Far|It has put $1.6B into new deals this year. The money boss said that is a bit lower than usual.
+C|Forecast Raised A Third Time|It now expects to collect $3.5B to $3.55B in 2026.
+C|New Royalties Bought|It paid $100M for a cut of MIMRYLO, a Takeda drug, and $100M for 3% of ZORYVE, a skin cream.
+C|Paying For Drug Makers' Trials|It signed $1B of deals this year to pay for other companies' drug trials in return for a cut later, with J&J and Teva.
+C|A Lung Cancer Drug Looks Stronger|New data on IMDELLTRA, an Amgen lung cancer drug it has a cut of, came in better than it expected.
+C|What Analysts Worried About|What if a second heart drug, olpasiran, also fails? Is competition from China a threat? And will new deals pick up?
+S|One straight answer: does Revolution Medicines skipping more funding hurt the 2030 goal? No. The money boss said it has no impact on 2030.
+N|$3.5B to $3.55B collected in 2026
+N|Royalties up 10% to 11% in 2026
+N|Interest payments of $350M to $360M in 2026
+N|ZORYVE sales over $500M in 2026, up more than 40%
+N|About $2.5B a year put into new deals over time
+G|Money collected forecast for 2026|$3.4B to $3.5B|$3.5B to $3.55B|g
+G|Royalty growth forecast for 2026|7% to 10%|10% to 11%|g
+G|One-time and milestone payments|$128M in 2025|About $65M in 2026|r
+@TKO
+R|g|Sales Up 21%|TKO owns UFC fighting and WWE wrestling, and runs IMG sports deals. It took in $1.36B, 21% more than a year ago.
+R|g|Much More Profit|Its main cash profit was $556M, up 54%. It kept 41¢ of every $1 of sales as that profit.
+R|g|UFC Had A Record Quarter|UFC sales grew 60% to $519M. UFC 329 in Las Vegas took in a record $26M at the door.
+R|m|WWE Flat|WWE took in $399M, down 1%, with one big event instead of four. Money from sponsors still grew 28%.
+R|g|The World Cup Paid Off|Its hospitality business sold $2.4B of premium World Cup packages.
+R|m|Standard Profit Smaller|Under standard accounting, profit was $99M, after costs its own measure leaves out.
+C|Forecast Raised Again|It now expects 2026 sales of $5.79B to $5.83B and main cash profit of $2.295B to $2.315B.
+C|Buying Back Shares With Debt|It finished its $2B buyback early. It will use new debt and cash to buy more under the $3B program.
+C|Middle East Risk Is Small, Bosses Say|The bosses said the risk to its events in the Middle East is extremely minimal, and other cities could take them.
+C|More Reach On TV|Its main TV partner, Paramount, is combining with Warner Bros. Discovery. The bosses said that means more viewers for UFC and boxing.
+C|What Analysts Worried About|Are WWE ticket sales hitting a ceiling? Is the Middle East a risk? And how fast can it grow in 2027?
+D|JPMorgan|How does the fee for WrestleMania 2027 in Saudi Arabia compare with a normal event?|The money boss said they cannot give, or will not give, specific event economics.|It is one of the biggest events of the year, held abroad.
+S|One straight answer: are WWE ticket sales slipping? No, the boss said. He called the reports ghosts and blamed fewer visitors to Las Vegas.
+N|Sales of $5.79B to $5.83B in 2026
+N|Main cash profit of $2.295B to $2.315B in 2026
+N|WWE sponsor money up more than 20% in 2026
+N|More than 60 cents of each $1 of main profit kept as cash
+N|An investor day, likely in March 2027, and 2027 forecasts in February 2027
+G|Sales forecast for 2026|$5.78B to $5.82B in August 2026|$5.79B to $5.83B|g
+G|Main cash profit forecast for 2026|$2.28B to $2.3B in August 2026|$2.295B to $2.315B|g
+G|Main cash profit per $1 of sales|About 32¢ a year ago|41¢|g
+OK|5.78|the midpoint rose $10M from the August range
+OK|5.82|the midpoint rose $10M from the August range
+OK|2.28|the midpoint rose $15M from the August range
+OK|2.3|the midpoint rose $15M from the August range
+OK|32|41% minus the 870 basis points of increase
+@WTW
+R|g|Sales Up 7%|WTW, once Willis Towers Watson, sells insurance and advises companies on pay, health plans and pensions. It took in $2.4B, 7% more than a year ago.
+R|m|Growth Without Deals 4%|Not counting businesses it bought or currency swings, sales grew 4%.
+R|g|Profit Per Share Up 18%|By its own measure it earned $3.63 per share, up 18%. It kept 21.9¢ of every $1 as operating profit, 1.5¢ more than a year ago.
+R|m|Standard Profit Flat|Under standard accounting, profit was $303M, about the same as the $304M of a year ago.
+R|m|Insurance Up, Outsourcing Flat|Insurance broking grew 5%. Running benefits for big employers will be about flat in 2026, because clients pushed back start dates.
+R|g|Big Buybacks|It has bought back $970M of its own shares this year and plans to pass $1B.
+C|Cutting Costs With AI|Its Propel program costs about $625M and should save about $400M a year by the end of 2028. The goal is to keep about 30¢ of every $1 as profit in 2028.
+C|Building A Reinsurance Business|Willis Re, its new business that insures insurers, is hiring. It will cut about $0.30 from profit per share in 2026 and still be a cost in 2027.
+C|Lower Insurance Prices|Prices for insuring big, complex risks are falling, which slows growth.
+C|Clients Delay Projects|Some clients are putting off advice projects they don't need right away.
+C|What Analysts Worried About|Will WTW buy another company? Why is growth slower in benefits and pensions? And when do the Propel savings show up?
+D|Wells Fargo|What kind of deals are you looking at, and is another one likely soon?|The boss described the kinds of companies they like, but said he would not comment on hypotheticals.|A big purchase could use money now going to buybacks.
+S|One straight answer: will insurance growth speed up in the last quarter of 2026? Yes. The money boss said it should beat this quarter's reported 5%.
+N|Sales growth without deals in the middle single digits in 2026, near the low end
+N|About 1 more cent of each $1 kept as profit in 2026
+N|Buybacks above $1B in 2026
+N|About 30¢ of every $1 kept as profit in 2028
+N|About $400M a year of savings by the end of 2028
+G|Benefits and pensions growth for 2026|Higher, before this call|Low to middle single digits|r
+G|Running benefits for employers, 2026|Low single digit growth|About flat|r
+G|Buybacks for 2026|$1B|More than $1B|g
+OK|1.5|150 basis points, as said in the call, is 1.5 cents of every $1

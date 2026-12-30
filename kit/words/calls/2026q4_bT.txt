@@ -1,0 +1,210 @@
+@ALAB
+R|g|Sales Up 154%|Astera Labs makes chips that connect the AI chips inside big data center computers, so they can talk to each other fast. Sales were a record $584.9M from July to September 2026, up 154% from a year ago and 49% from the quarter before.
+R|g|Its Switch Chips Lead|Its Scorpio switch chips, which link many AI chips into one big machine, were its biggest product line, now selling at over $1B a year. The newer X-Series passed the older P-Series this quarter.
+R|g|Kept 72.4¢ Of Every $1|After making its chips it kept 72.4¢ of every $1 of sales by its own count, a bit above the 72¢ it had promised.
+R|g|Profit Of $1.32 Per Share|By its own count it earned $243.4M, or $1.32 per share. Under the official rules it earned less, about $0.18B, our SEC numbers show.
+R|m|Spending Grows Fast Too|Its running costs, mostly engineers, rose 19% from last quarter to $162M by its own count, and its headcount doubled in a year. Costs still grew slower than sales.
+R|g|Record Cash From The Business|Its business brought in a record $179.2M of cash this quarter.
+C|More Customers Coming|A second big cloud company started taking early shipments of its X-Series chips this quarter, and more customers have placed orders for the next quarter.
+C|A Whole Computer Rack|Its new Orion design is a full rack of computers that can hold any maker's AI chips, for companies that want AI in their own buildings. It says it earns about $100,000 per rack, and shipments start in 2027.
+C|Light Instead Of Copper|It will send first samples of parts that carry data by light to lead customers this quarter. Sales should start in the second half of 2027.
+C|Twice The Money Per AI Chip|Today it can earn over $1K per AI chip in the busiest machines. It aims to double that with each new generation of AI chips.
+C|What Analysts Worried About|Can the X-Series keep growing after its first big customer? Will 2027 sales dip between product generations? And how much will all the new spending cost?
+D|Barclays|How will sales grow through 2027, if its lead customer's current machines peak early in the year?|That it will not comment on its customers' volumes, only that new products and new customers will add to sales.|Most of its sales come from very few buyers, so their timing moves its sales the most.
+S|One straight answer: will the new racks hurt profit margins? No, said the president. With software and royalties on top of chips, the racks should raise margins.
+W|Keep about 72¢ of every $1 of sales after making its chips|72.4¢|g|Beat It
+N|Sales of $730M to $750M next quarter (October to December 2026)
+N|Keep about 72¢ of every $1 next quarter, by its own count
+N|Running costs of $194M to $200M next quarter, by its own count
+N|Profit of $1.62 to $1.66 per share next quarter, by its own count
+N|Running costs near 30% of sales over the long run
+G|Sales, a year ago and now|$0.23B|$0.58B|g
+G|Big cloud customers taking X-Series chips, before and now|1|2|g
+@CBOE
+R|g|Sales After Costs Up 18%|Cboe runs stock and options exchanges, best known for options on the S&P 500 index. Net revenue, what it keeps after paying rebates and fees, grew 18% to $712M from July to September 2026.
+R|g|Index Options Lead|Its options business grew 22% to $402M. Trading in index options rose 24% to 6.1M contracts a day.
+R|g|Small Investors Love Same-Day Options|Options that expire the same day made up a record 65% of S&P 500 option trading. Small investors' trading in them jumped 46%, and they now make up 58% of it, up from 53% a year ago.
+R|m|Fear Index Trading Was Quiet|Trading in VIX options, which pay off when markets get scared, grew only 3%, and futures sales fell 5%, because markets stayed calm.
+R|g|Profit Up 36% Per Share|By its own count it earned $3.63 per share, 36% more. The official count also has a $71.5M gain from selling its Australian exchange and a $14M write-down on money owed by the group that runs a U.S. trade tracking system.
+R|g|Costs Fell 3%|Its running costs fell 3% to $204M, after job cuts earlier in 2026.
+C|S&P Deal Signed To 2051|It signed a 25-year extension of its exclusive right to list options on S&P 500 indexes. It pays higher fees from 2027, but says the effect on 2027 sales will be very small.
+C|Contracts On Company Numbers|It got approval to list yes-or-no contracts on numbers that 23 companies report. Launch was planned for November, with no fees through the end of 2026, cleared by its own new clearing house.
+C|Year Looks Better|It now expects sales after costs, without the sold businesses, to grow in the high teens in 2026, up from mid-to-high teens. It cut its cost plan to $830M to $845M.
+C|More Money For Buybacks|It added $550M to its buyback plan, for about $1B in all.
+C|What Analysts Worried About|Most questions were about the new company-number contracts and rivals like betting sites, and how it will pass the higher S&P fees on to traders.
+D|Bank of America|How fast will you use the $1B buyback plan, and what is the plan for the rest of the cash?|That she could not go into specifics, only that priorities have not changed: invest first, pay dividends, buy back shares when it makes sense.|The company holds a lot of spare cash, and readers cannot tell how much of it comes back to shareholders.
+S|One straight answer: do the S&P fees keep rising after 2027? Yes, but 2027 is the biggest step, and the increases get a bit smaller from 2028.
+N|Sales after costs, without the sold businesses, up in the high teens in 2026
+N|Running costs of $830M to $845M in 2026
+N|Spending on computers and buildings of $98M to $108M in 2026
+N|Pay back $650M of bonds due early 2027 with cash on hand
+N|Savings from job cuts reaching $40M to $50M a year
+G|Small investors' share of same-day S&P 500 options, a year ago and now|53%|58%|g
+G|2026 growth forecast, last quarter and now|mid-to-high teens|high teens|g
+G|Asian hours' share of overnight trading, a year ago and now|under 20%|over 30%|g
+@CPAY
+R|g|Sales Up 18%|Corpay runs payment services for businesses: fuel and toll cards for vehicle fleets, and tools to pay bills and send money abroad. Sales grew 18% to $1.38B from July to September 2026, or 11% without deals and currency swings.
+R|g|Business Payments Up 18%|Its business payments arm grew 18% without deals, 20% without interest income. Spending through it rose 24% to $95B.
+R|m|Fleet Cards Up 8%|Its vehicle payments arm grew 8%, as expected. Hotel bookings for work crews grew 3%, better for the third quarter in a row.
+R|g|Profit Up 32% Per Share|By its own count it earned $7.54 per share, 32% more, helped by buybacks and a lower tax rate. Under the official rules profit was $0.38B, our SEC numbers show.
+R|g|New Sales Up 24%|New sales grew 24%, and it kept 92.2% of its customers.
+R|g|About $500M Of Free Cash|It produced about $500M of free cash in the quarter.
+C|Part Of It Was One-Time|The money boss said about 1 point of growth came from one-time fees that may not repeat. Without it, growth was more like 10%.
+C|Selling Side Businesses|It sold two small businesses in 2026 for about $1.2B and used the money to buy back over 3 million shares, about 5% of the company. More, worth $1.5B to $2B, are for sale.
+C|Sales Already Booked For 2027|About $500M of new business payment deals signed this year should add 7% or 8% growth in 2027.
+C|A Big Profit Goal|It aims for about $50 per share by 2029, up from $28 this year, through 10% yearly growth, buybacks and deals.
+C|What Analysts Worried About|How long can business payments grow near 20%? Why does spending through it grow faster than sales? And will high diesel prices hurt fleet customers?
+S|One straight answer: did high diesel prices hurt? Barely. The boss said customers cut back maybe a point, and sales to existing customers still rose 2%.
+W|$26 per share for 2026, its first forecast in February|Now about $28|g|Beat It
+N|Sales of about $1.37B next quarter and $5.35B for 2026
+N|About $7.65 per share next quarter and $28 for 2026, by its own count
+N|Sales growth without deals of 9% to 11% in 2027
+N|About $2B of free cash in 2027 for buybacks or deals
+N|About $50 per share by 2029
+G|2026 profit forecast per share, February and now|$26|$28|g
+G|Sales, a year ago and now|$1.17B|$1.38B|g
+@EL
+R|g|Sales Up 7%|Estée Lauder sells makeup, skin care and perfume under brands like Clinique, M·A·C and Tom Ford. Sales grew 7% to $3.71B from July to September 2026, or 6% without currency swings.
+R|g|Perfume Up 20%|Perfume sales grew 20%. Skin care grew 4%, and makeup grew for a second quarter in a row.
+R|g|China Up 9%|Sales in mainland China grew 9%. Fast-growing countries like Turkey, Mexico and India grew 15%. The Americas and the U.K. grew 4%.
+R|g|Kept 75.7¢ Of Every $1|After making its products it kept 75.7¢ of every $1, up from 73.3¢ a year ago.
+R|g|Profit More Than Doubled|By its own count it earned $0.72 per share, up from $0.32. Its operating margin rose to 12.1% from 7.3%. Under the official rules profit was $0.23B, our SEC numbers show.
+R|m|Cash Still Flows Out This Season|It used $166M of cash in its business, about half of the $340M a year ago. This quarter usually uses cash.
+C|Year Looks Better|It raised its forecast. Sales without currency swings should grow 4% to 5.5% this fiscal year, up from 3% to 5%.
+C|Bought Forest Essentials|It bought the rest of Forest Essentials, an Indian beauty brand, in October. Fast-growing countries should reach 15% of sales within several years.
+C|Shipping What Shoppers Buy|The bosses said several times that they ship to stores only what shoppers buy, so sales are not puffed up by filling shelves.
+C|First Half Stronger|It expects the first half of the fiscal year to be stronger than the second, because of the timing of launches and tougher comparisons in airport shops.
+C|What Analysts Worried About|Can growth stay near 6%? Is the perfume growth real or stores stocking up? And can costs for materials and freight hurt margins later in the year?
+S|One straight answer: are stores holding too much stock? No, the money boss said. Stock levels are balanced in every market and channel.
+W|Sales growth of 3% to 5% this fiscal year|Raised to 4% to 5.5% after 6% this quarter|g|Beat It
+N|Sales without currency swings up 4% to 5.5% for the year to June 2027
+N|Operating margin of 12.9% to 13.7% for the year
+N|$3.20 to $3.45 per share for the year
+N|$1.4B to $1.5B of cash from the business this year
+G|Kept per $1 after making products, a year ago and now|73.3¢|75.7¢|g
+G|Operating margin, a year ago and now|7.3%|12.1%|g
+G|Profit per share, a year ago and now|$0.32|$0.72|g
+G|Tax rate, a year ago and now|40.5%|31.9%|g
+@GEHC
+R|g|Sales Up 6.2%|GE HealthCare makes scanners like CT and MRI machines, patient monitors, and drugs used in scans. Sales were $5.5B from July to September 2026, up 6.2% without deals and currency swings.
+R|g|Scan Drugs Up 13.8%|Its drugs for scans grew 13.8%. Patient monitors and baby care grew 8.8% after supply problems earlier in the year. Big scanners grew 4.5%.
+R|g|Orders Up 4%|Orders grew 4%. Its order backlog reached $23.7B, up 12% from a year ago.
+R|g|Profit Up 25% Per Share|By its own count it earned $1.34 per share, 25.1% more, and kept 16.6¢ of each $1 as operating profit. Under the official rules profit was $0.61B, our SEC numbers show.
+R|g|Free Cash Up $310M|Free cash was $793M, up $310M from a year ago. Lower import taxes also helped margins.
+C|Year Raised|It now expects 2026 growth of about 4% without deals, profit of $4.95 to $5.05 per share by its own count, and over $1.6B of free cash.
+C|Heart Scan Drug Growing|Flyrcado, a drug for heart scans, reached about 680 doses in one week in October. It still aims for $0.5B a year by the end of 2028.
+C|Buying SOFIE|It plans to buy SOFIE Biosciences, which makes and delivers short-lived scan drugs. That adds about 1% to its sales.
+C|Memory Chips Locked In|It signed multi-year deals to secure memory chips, which are scarce because of AI data centers.
+C|What Analysts Worried About|Why did orders slow against sales? What do import taxes and a rival's copy of its Omnipaque scan dye mean for 2027? And will the monitor business be sold?
+D|BMO|What share of the cancer scan drug Flucicov does SOFIE make today?|That he would not say, for competitive reasons.|What SOFIE adds depends on how much of the supply it already handles.
+S|One straight answer: are its medium-term goals still on? Yes, "full stop," said the boss. Sales grew about 5% over the last 12 months.
+N|About 4% growth without deals in 2026
+N|$4.95 to $5.05 per share in 2026, by its own count
+N|Over $1.6B of free cash in 2026
+N|Flyrcado sales at $0.5B a year by the end of 2028
+G|Order backlog, a year ago and now|$21.2B|$23.7B|g
+G|Free cash, a year ago and now|$483M|$793M|g
+G|Sales, a year ago and now|$5.14B|$5.51B|g
+OK|21.2|$23.7B minus the $2.5B rise, both from the call
+OK|483|$793M minus the $310M rise, both from the call
+@JD
+R|g|Sales Grew Again|JD.com is one of China's biggest online stores and also runs delivery services. Sales grew 3.5% to 310B yuan from July to September 2026, back to growth.
+R|m|Electronics Nearly Flat|Electronics and home appliances sold 128B yuan, down 0.7%, better than last quarter. Everyday goods like groceries grew 8.1% to 105B yuan.
+R|g|Ads Grew Fast|Fees from sellers and ads on its site grew 9.6%, with ads growing by double digits.
+R|g|Profit Up 43.7%|By its own count it earned 8.3B yuan, up 43.7%. Marketing spending fell 26.2%, mostly because it pays less to subsidize food delivery orders.
+R|g|New Businesses Lose Less|Losses in new businesses like food delivery shrank 38.7% to 9.6B yuan. Food delivery losses fell by over half.
+R|g|Store Arm Kept 20.1¢ Of $1|Its main online store kept a record 20.1¢ of each $1 after paying for products, and 5.8¢ as operating profit.
+C|Bought A European Chain|It closed its purchase of Ceconomy, which runs over 1,000 MediaMarkt and Saturn electronics stores in 11 European countries. Its own European shop, Joybuy, grew sales 35% from last quarter.
+C|More AI Spending|Research spending in its store arm rose 45.4%, mostly for AI. It says the benefits should start to show in 2027.
+C|Users Keep Growing|Active buyers grew by double digits for 12 quarters in a row. Yearly active users passed 750M.
+C|What Analysts Worried About|Can it keep growing when China's trade-in subsidies for appliances fade? What will AI and Europe cost? And when does food delivery stop losing money?
+D|Citigroup|How much money is set aside for AI and robots in 2027?|No amount. Only that most of it is software research, not buildings, and that spending will follow returns.|AI spending already squeezes the store arm's margin.
+D|Jefferies|When will food delivery reach break-even?|No date. Only that it plans to cut spending on it a lot in 2027.|Food delivery is the main reason the new businesses still lose billions.
+S|One straight answer: does AI spending need big buildings and machines? No, the money boss said. It is mostly software research, so free cash stays healthy.
+N|Cut spending on food delivery a lot in 2027
+N|Store arm operating margin in the high single digits over the long run
+N|Benefits from AI spending to start in 2027
+G|New businesses' loss, a year ago and now|15.7B yuan|9.6B yuan|g
+G|Profit by its own count, a year ago and now|5.8B yuan|8.3B yuan|g
+G|Logistics arm operating margin, a year ago and now|2.3%|3%|g
+OK|15.7|9.6B divided by (1 minus 0.387), both from the call
+OK|5.8|8.3B divided by 1.437, both from the call
+OK|2.3|3% minus the 0.7 point rise, both from the call
+@ODFL
+R|g|Sales Up 13.1%|Old Dominion moves truck shipments too small to fill a whole truck. Sales grew 13.1% to $1.59B from July to September 2026.
+R|g|Higher Prices, Same Weight|The growth came from prices: it earned 13.3% more per 100 pounds moved. The weight it moved per day was flat, down 0.1%.
+R|g|Profit Up 28.9%|It earned $1.65 per share, 28.9% more. It spent 71.5¢ of each $1 of sales to run the business, down from 74.3¢ a year ago.
+R|g|Top Service Again|It delivered 99% of shipments on time and was named the best national carrier of its kind for the 17th year in a row.
+R|g|Cash For Shareholders|Its business brought in $469.5M of cash. It spent $67.1M on trucks and buildings, paid $60.0M in dividends, and spent about $0.16B on buybacks, our SEC numbers show.
+C|October Looks Strong|Sales per day in October were up about 22% from a year ago, helped by higher fuel charges and a price increase that started a month earlier than last year. Weight moved per day rose 1.6%.
+C|Next Quarter Above Normal|It expects sales of $1.54B to $1.58B for October to December, better than the usual seasonal pattern.
+C|Room To Grow|Its terminals have over 35% spare room, and it has enough trucks. It trimmed its fleet, so its cost of wear on trucks and buildings fell.
+C|Customers Lock In Prices|Some large customers are signing two-year price deals, a sign they expect freight demand to pick up.
+C|What Analysts Worried About|Why will costs eat up some of the better sales next quarter? When does freight volume really grow again? And how much do high fuel prices hurt?
+S|One straight answer: what share of each $1 will it spend to run the business next quarter? About 73.5¢, give or take a little.
+N|Sales of $1.54B to $1.58B next quarter
+N|Spend about 73.5¢ of each $1 to run the business next quarter
+N|Tax rate of 24.8% next quarter
+N|Spending on trucks and buildings in 2027 below its usual 10% to 15% of sales
+G|Cost to run the business per $1 of sales, a year ago and now|74.3¢|71.5¢|g
+G|Weight moved per day against a year ago, the quarter and October|down 0.1%|up 1.6%|g
+OK|74.3|71.5 plus the 280 basis point improvement, both from the call
+@RMD
+R|g|Sales Up 7%|ResMed makes machines and masks that help people with sleep apnea breathe at night, plus software for home care. Sales were $1.42B from July to September 2026, up 7% without currency swings.
+R|g|Masks And Machines Grow|In the Americas, sleep machines grew 6% and masks 10%. Elsewhere, sleep machines grew 13% and masks 11%.
+R|r|Life Support Machines Collapsed|Sales of its Astral breathing machines for very sick patients fell 94% in the Americas and 79% elsewhere. It is fixing a safety problem, set aside $42M, and will stop selling the machine.
+R|g|Kept 62.5¢ Of Every $1|After making its products it kept 62.5¢ of every $1 by its own count, more than a year ago and better than it planned.
+R|g|Profit Up 14% Per Share|By its own count it earned $2.91 per share, 14% more. Under the official rules profit was $0.42B, our SEC numbers show.
+R|g|$936M Of Buybacks|It bought back $936M of its own shares. With dividends, it returned more than $1B.
+C|Year Kept|It kept its forecast: sales up 5% to 7% without currency swings, or $5.75B to $5.85B, and $12 to $12.25 per share by its own count.
+C|Making More In America|It is building up factories and a distribution center in the U.S., such as in Atlanta and Indiana, so more products are made near customers. Startup costs come in the next two quarters.
+C|New Masks And Apps|It launched a new fabric mask, the AirTouch F40. Its myAir app passed 13 million downloads, and with it more patients keep using their machine: 87% instead of 70%.
+C|Weight Loss Drugs Help, It Says|The boss says ads for weight loss drugs bring more people to doctors, where more of them learn they have sleep apnea.
+C|What Analysts Worried About|Why did margins beat the plan? Why not raise the forecast after a strong quarter? And what if Philips returns to the U.S. machine market?
+S|One straight answer: did its marketing push add to sales yet? No, the boss said. No real effect this quarter, maybe in a year.
+N|Sales up 5% to 7% without currency swings for the year to June 2027
+N|$12 to $12.25 per share for the year, by its own count
+N|Spending on factories and buildings of $160M to $180M
+N|Sales up by a mid single digit from this quarter to the next
+G|Sales, a year ago and now|$1.34B|$1.42B|g
+G|Patients who keep using therapy, without and with its app|70%|87%|g
+@TDY
+R|g|Its Best Quarter Ever|Teledyne makes sensors, cameras and instruments for defense, space, factories and the sea. Sales were $1.69B from July to September 2026, up from $1.54B a year ago. Under the official rules profit was $0.27B, our SEC numbers show.
+R|g|Camera Arm Up 15%|Its digital imaging arm grew 15%. Infrared sensors for space grew more than 25%, as did infrared cameras for drones and unmanned boats. That arm kept 25.4¢ of each $1 as operating profit by its own count.
+R|m|Test Equipment Fell|Sales of electronic test equipment fell 6.3%, but orders for it rose 18%. Its whole instruments arm grew only 1.9%.
+R|g|Defense Up 7.4%|Defense electronics grew 7.4%, while parts for passenger planes sold less.
+R|g|Record Free Cash|Free cash was $319.5M, a record for this quarter. It bought back $224.6M of its shares at about $607 each.
+C|Third Raise This Year|It raised its 2026 forecast for the third quarter in a row: sales of $6.625B, up 8.3%, and $25.45 per share by its own count.
+C|Orders Beat Sales Again|Orders have topped sales for 12 quarters in a row. Its backlog is about $5.3B, and about 72% of it should become sales within 12 months.
+C|Buying Varex|It agreed to buy Varex, a maker of X-ray parts for hospitals, after watching it for six years. It expects to close early in 2027, and to drop some low-profit sales first.
+C|Parts Are Scarce|Some electronic parts are scarce because of AI data centers. It is raising prices to cover the higher costs.
+C|What Analysts Worried About|Can the strong growth in cameras last? Will budget fights in Congress slow defense money? And why is the forecast for next quarter so careful?
+S|One straight answer: will U.S. budget trouble hurt 2027? No, the chairman said, thanks to long programs it already won, like Golden Dome. 2028 and 2029 are less clear.
+W|$6.37B of sales and $23.65 per share for 2026, its January forecast|Now $6.625B and $25.45|g|Beat It
+N|$6.60 to $6.70 per share next quarter by its own count; $5.68 to $5.83 under the official rules
+N|Sales of $6.625B and $25.40 to $25.50 per share for 2026, by its own count
+N|Growth of 7% to 8% without deals next quarter
+N|Close the Varex purchase early in 2027
+G|Sales, a year ago and now|$1.54B|$1.69B|g
+G|2026 profit forecast per share, January and now|$23.65|$25.45|g
+G|Imaging arm profit per $1, a year ago and now|21.6¢|25.4¢|g
+OK|21.6|25.4% minus the 376 basis point rise, both from the call
+@WDAY
+R|g|Sales Up 11%|Workday sells online software for payroll, staff records and company finances. Sales grew 11% to $2.705B from August to October 2026. Subscriptions grew 13% to $2.532B.
+R|g|AI Products Take Off|Its AI products brought in nearly $150M of new yearly contracts, more than three times a year ago. AI products now earn over $750M a year, up more than 130%.
+R|m|U.S. Grew Slower|Sales in the U.S. grew 9.8%, slower than before, partly because it is handing setup work to partners. Sales outside the U.S. grew 15%.
+R|g|Kept 31.4¢ As Profit|By its own count it kept 31.4¢ of every $1 as operating profit. Under the official rules, which count job cut costs, operating profit was $0.33B, our SEC numbers show.
+R|g|$750M Of Buybacks|It bought back $750M of its own shares this quarter.
+C|Signed Contracts Up 12.3%|Subscriptions under contract for the next 12 months reached $9.216B, up 12.3%, above its plan because some customers renewed early. It does not expect that next quarter.
+C|Year Raised|It raised its subscription forecast for the fiscal year to $9.958B, up 13%.
+C|Next Year About 11%|It still expects subscriptions to grow about 11% next fiscal year, keeping at least 33¢ of every $1 as operating profit.
+C|Engineers At Customers|It is sending its own engineers to big customers to get AI agents working in weeks. The boss wants headcount close to flat.
+C|What Analysts Worried About|Will AI spending replace what customers spend on Workday's core software? Will AI costs squeeze margins? And why did U.S. growth slow?
+S|One straight answer: does AI hurt its margins? No, the boss said. He expects pay-per-use AI to raise margins, and it picks the cheapest AI model that does the job.
+W|Signed contracts for the next 12 months up 11% to 12%|Up 12.3%|g|Beat It
+N|Subscriptions of about $2.6B next quarter, up 10%
+N|Signed contracts for the next 12 months up 10% to 11% next quarter
+N|$3.18B of free cash this fiscal year
+N|Subscriptions up about 11% next fiscal year, with at least 33¢ of each $1 as operating profit
+G|Customers using AI products, a year ago and now|12%|30%|g
+G|Sales, a year ago and now|$2.43B|$2.71B|g

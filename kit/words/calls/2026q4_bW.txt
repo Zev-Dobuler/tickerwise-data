@@ -1,0 +1,190 @@
+@CCL
+R|g|A Record Year For Profit|Carnival earned over $3.1B in 2026, its best year ever. That came despite a war, the closing of the Strait of Hormuz and high fuel prices.
+R|g|Each Cabin Brought In More|Money earned per cabin per day rose nearly 2.5% this quarter, on top of almost 5.5% growth a year earlier.
+R|g|Costs Barely Moved|Running costs per passenger per day, not counting fuel, rose only 1.3% this quarter.
+R|g|It Beat Its Own Forecast|Profit came in nearly $50M above what Carnival forecast in September.
+R|g|Much Less Debt|Total debt is now $23B. That is $3.6B less than a year ago and nearly $13B below the $36B peak in 2023.
+R|g|More Cash Back To Owners|Carnival returned nearly $2.2B to shareholders in 2026 through buybacks and dividends, and just raised its dividend by 33%.
+C|2027 Should Be Better|Carnival expects profit of nearly $3.4B in 2027, or $2.50 a share. That would be 10% more than in 2026.
+C|A Slow Start To 2027|January to March 2027 should be about flat with a year ago. Long, far-away trips for those months sold badly when the war began, and an airline P&O Cruises used for flights went bankrupt.
+C|Most Of 2027 Is Already Sold|About two-thirds of 2027 is already booked, at record prices. Carnival says it can now focus on raising prices.
+C|A Big Cost Plan|A new program called DELTA goes after almost $8B of costs. The idea is to use the company's size to buy cheaper and use AI to work faster.
+C|Few New Ships|Carnival will add just 0.5% more space in 2027 and has only 12 ships on order over the next 13 years. It is rebuilding older ships instead.
+C|What Analysts Worried About|Most asked how sure Carnival is about strong prices later in 2027, and how much Europe is helping. The bosses pointed to record bookings in every region.
+S|One straight answer: asked how much the airline bankruptcy hurts, the finance chief said about a quarter of a point of growth in money per cabin in the first quarter.
+N|Profit of nearly $3.4B in 2027, or $2.50 a share
+N|Money per cabin up about 2.8% in 2027, or 3.2% without a change in how its loyalty program is counted
+N|Running costs per passenger per day, without fuel, up about 1.8% in 2027
+N|About $14B back to shareholders over four years under its PROPEL plan
+G|Money per cabin, this quarter against a year earlier|Up almost 5.5% a year ago|Up nearly 2.5%|m
+G|Total debt|$26.6B a year ago|$23B|g
+G|Debt compared with a year of earnings|3.4 times at the end of 2025|3.1 times at the end of 2026|g
+E|What did not change: Carnival still aims to bring debt down to 2.75 times a year of earnings.
+OK|26.6|$23B now plus the $3.6B paid down in the last year
+@DG
+R|g|Sales Rose 4.5%|Dollar General sold $11.1B, up from $10.6B a year earlier.
+R|g|More Shoppers, Bigger Baskets|Stores open at least a year sold 3.1% more. Store visits rose 1.4% and the average basket 1.6%.
+R|g|The $1 Aisle Is A Hit|Value Valley, an aisle of about 600 items at $1 each, grew more than 12%.
+R|g|It Kept More Of Each $1|It kept 30.6¢ of every $1 after paying for the goods, helped by fewer damaged and stolen goods.
+R|g|Profit Up 12%|Operating profit rose 11.9% to $477M. Profit per share rose 16.4% to $1.49.
+R|m|Running Costs Grew Faster|Running costs took 26.3¢ of every $1 sold, a bit more than a year earlier.
+C|A New Boss On January 1st, 2027|CEO Todd Vasos is leaving after 18 years at Dollar General. JJ Fleeman takes over on January 1st, 2027.
+C|A Slightly Better Year|For this fiscal year it now expects sales up 4.1% to 4.3% and profit of $7.90 to $8 a share.
+C|A Tough Comparison Ahead|A year ago, shoppers stocked up before winter storms in January 2026, and sales in stores open a year rose 4.3%. This quarter has to beat that.
+C|Tariff Refunds Will Not Repeat|Refunds of import taxes add about 25¢ a share this year, after some was spent on lower prices.
+C|Busy Building|In 2027 it plans about 450 new US stores, about 15 in Mexico, and about 4,250 store makeovers.
+C|What Analysts Worried About|Whether this CEO change will go smoother than the last one, and whether profit per $1 can keep rising.
+D|Piper Sandler|Can you comment on the FTC investigation announced about a month ago?|That beyond what is in its filings and news posts, it is not going to discuss the FTC matter on the call.|A government probe can lead to fines or forced changes. Investors got no new details.
+N|Sales up 4.1% to 4.3% this fiscal year
+N|Profit of $7.90 to $8 a share this fiscal year
+N|Up to $400M of share buybacks in the last quarter of the fiscal year
+N|About 450 new US stores in 2027
+G|Profit forecast for the year|$7.80 to $8 a share|$7.90 to $8 a share|g
+G|Sales growth forecast for the year|4% to 4.3%|4.1% to 4.3%|g
+G|Interest paid this quarter|$55.9M a year ago|$42.2M|g
+OK|4,250|2,000 Renovate plus 2,250 Elevate makeovers
+@EXR
+R|g|Its Profit Measure Rose 4.3%|Core FFO, the cash profit measure storage landlords use, was $2.17 a share. That was ahead of its own plan.
+R|g|Rent Growth Is Speeding Up|Money from stores open over a year grew 2.7%. It is the fifth quarter in a row of faster growth.
+R|g|Costs Fell|Costs at those stores fell 1.8%, so their profit grew 4.6%. Repairs fell 20% and insurance 17%.
+R|g|Almost Full|94% of units were rented, a bit more than a year ago.
+R|g|Most Cities Improved|27 of its top 30 markets brought in more rent money, up from 12 a year earlier.
+R|m|It Bought Back Shares|It bought back $491M of its own shares over the last 12 months, at about $134 each.
+C|A New Boss|Joe Margolis ran his last call as CEO. President Noah Springer, at the company for 20 years, takes over and says there will be no new direction.
+C|A Better Year|It raised its 2026 forecast for the second time, to $8.40 to $8.50 a share of core FFO.
+C|Fewer New Buildings Help|The finance chief said the recovery comes mostly from fewer new storage buildings opening, not from more customers. Demand is just steady.
+C|Los Angeles Prices Return To Normal|Emergency rules had capped prices in Los Angeles County. They ended around July 1st, 2026, and about half of those customers now pay market rates.
+C|Fixing Up Old Stores|It plans about $600M of rebuilding projects by 2028, aiming for returns above 9% a year.
+C|What Analysts Worried About|Why its results look so different from rival Public Storage, and whether the fourth quarter forecast is too careful.
+N|Core FFO of $8.40 to $8.50 a share in 2026
+N|$400M of property purchases in 2026, up from $300M planned
+N|About $600M of rebuilding projects by 2028
+G|Rent money growth at stores open over a year|Down 0.2% a year ago|Up 2.7%|g
+G|Its 2026 forecast|$8.25 to $8.40 a share|$8.40 to $8.50 a share|g
+G|Top 30 markets with growing rent money|12 a year ago|27|g
+OK|0.2|2.7% now, which is 2.9 points faster than a year ago
+@ILMN
+R|g|Sales Beat The Forecast|Illumina sold $1.17B, above its own forecast. Leaving out China, currency moves and deals, sales grew 5%.
+R|g|Hospital Tests Drive Growth|Supplies used for medical testing grew 14% outside China. Research labs bought 6% less.
+R|g|Its New Machine Sells Well|Over the last four quarters it placed more NovaSeq X, its big DNA reading machine, than in the machine's first year on sale.
+R|g|Profit Up 7%|Profit was $1.44 a share, above its forecast. It kept 25¢ of every $1 as operating profit.
+R|g|Plenty Of Cash|$378M of cash was left this quarter after paying for equipment.
+R|g|China Grew Again|Sales in China grew from a year earlier, even though Illumina is still on a Chinese blacklist.
+C|A Higher Forecast|Illumina now expects $4.64B to $4.66B of sales in 2026, and profit of $5.40 to $5.45 a share.
+C|Price Cuts Should Fade|90% or more of research work has moved to the NovaSeq X, which costs less per test. Medical testing is at 78%. So the drag from lower prices should be smaller in 2027.
+C|Betting On AI Data|A project called the Billion Cell Atlas makes big biology data sets to train AI. Illumina hopes new products add 1 to 2 points of growth in 2027.
+C|2027 Comes Later|The 2027 forecast will come with the next results.
+C|What Analysts Worried About|How fast medical testing can keep growing, and what 2027 will look like.
+D|Piper Sandler|How much will price cuts to big testing customers eat into growth in 2027 and beyond?|That the question was "very specific" on pricing. It talked about growing together with customers.|A few big testing labs are a large part of sales. What they pay shapes future growth.
+D|JPMorgan|Has anything changed in your position with Chinese authorities, and what do new US limits on Chinese rivals mean?|That it is committed to China and works with its regulators. It learned of the new US limits the day before and is still studying them.|Illumina is still on a Chinese blacklist. Investors got no sign of whether that may change.
+N|Sales of $4.64B to $4.66B in 2026
+N|Profit of $5.40 to $5.45 a share in 2026
+N|Sales of $1.22B to $1.24B from October to December 2026
+N|About 25¢ of operating profit per $1 in the second half of 2026
+G|Sales forecast for 2026|$4.61B to $4.63B|$4.64B to $4.66B|g
+G|Growth in medical testing supplies|14% to 15% last quarter|14%|m
+OK|4.61|the new range is $30M higher at the midpoint, so the old range was $30M lower
+OK|4.63|the new range is $30M higher at the midpoint, so the old range was $30M lower
+@MCHP
+R|g|Sales Up 42%|Microchip sold $1.622B, 9.2% more than three months earlier and 42.2% more than a year ago.
+R|m|Some Of It Will Not Repeat|About $53M came from one-time items: patent licenses, a price change on chips sitting at distributors, and one customer contract.
+R|g|It Kept 66.5¢ Of Each $1|It kept 66.5¢ of every $1 after making its chips, by its own adjusted count.
+R|g|Profit Jumped|Net income was $373.6M by standard rules. Adjusted profit was $0.97 a share, above its forecast.
+R|g|Orders Keep Piling Up|New orders beat shipments and the order backlog keeps growing. Factory equipment and data centers grew the most.
+R|g|Car Chips Grew Fast|Sales for cars rose 19.3%, and for aerospace and defense 41%.
+C|A Softer December Quarter|Sales should be 3% lower to 1% higher than last quarter. Take out the one-time items and that is about 2.3% growth, in a quarter that usually falls 3% to 5%.
+C|Not Enough Supply|Outside chip factories and packagers are full, partly because AI companies took over whole factories. Some high-profit orders move into 2027.
+C|Less Kept Per $1 Next Quarter|It expects to keep 64¢ to 65¢ of every $1. Suppliers raise prices again in January 2027, and Microchip plans to absorb that for now instead of raising its own prices again.
+C|Data Centers Are A Small Slice|Data centers are 16.7% of sales. The CEO says that if the data center boom cools, the effect on Microchip would be very small.
+C|What Analysts Worried About|Why the December forecast is lower than hoped when orders are so strong, and how long the supply shortage will last.
+D|UBS|How big could sales from your 24 wins for new data center chips (PCIe Gen 6 switches and retimers) get?|That it is "unable to dollarize" the wins. It said almost all 24 should be in production by the start of 2028.|These chips are a key growth hope. Without a number, nobody outside can size them.
+S|One straight answer: asked about car chips, the CEO gave the 19.3% growth and said not to expect more than that.
+N|Sales 3% lower to 1% higher in the October to December 2026 quarter
+N|Adjusted profit of $0.87 to $0.95 a share in that quarter
+N|Keep 64¢ to 65¢ of every $1 after making its chips in that quarter
+N|Long-term goal: keep 65¢ of each $1 after making chips, and 40¢ as operating profit
+G|Sales, this quarter against a year ago|$1.14B a year ago|$1.622B|g
+G|Kept of every $1 after making chips|66.5¢ this quarter|64¢ to 65¢ next quarter|m
+G|Design wins for PCIe Gen 6 switches and retimers|12 at the end of June|19 at the end of September|g
+@PEG
+R|r|Profit Fell By Standard Rules|Net income was $0.76 a share, down from $1.24 a year earlier.
+R|g|Adjusted Profit Edged Up|Profit without one-time items was $1.15 a share, up from $1.13.
+R|r|The Power Plant Side Lost Money|PSEG Power and Other lost $130M by standard rules, after a $107M profit a year ago. By the company's adjusted count it earned $68M, up from $50M.
+R|g|Big Spending On The Grid|Its New Jersey utility put about $1.1B into pipes and wires this quarter.
+R|g|Nuclear Plants Ran Well|Salem Unit 1 ran 491 days without stopping before its fall refueling.
+R|g|Lower Gas Bills|Home gas bills fell 5% on October 1st, 2026.
+C|The Year Forecast Holds|PSEG kept its 2026 forecast of $4.28 to $4.40 a share, and its goal of growing profit 6% to 8% a year through 2030.
+C|A Request To Regulators|It plans to ask New Jersey regulators to let it recover grid spending made since its last rate case, in line with the governor's push to keep bills down.
+C|Its Power Sells For Less|Its nuclear plants sell power at a local hub that has traded about 20% below the main regional price. That gap has widened to about 30%. PSEG says its hedges are set at its own hub.
+C|Data Center Interest Steady|Requests from big new power users are still near 11.8 gigawatts, mostly smaller data centers rather than giant ones.
+C|What Analysts Worried About|The wider price gap for its nuclear power, how much it has locked in for 2027 and 2028, and the coming New Jersey filing.
+D|Jefferies|How much higher is the price you have locked in for 2027 power, after the price gap widened?|That it does not want to give "partial guidance" before its full forecast.|Nuclear power prices drive a big part of future profit.
+D|Morgan Stanley|What new ways of setting rates would you propose to fix the delay in getting paid back for grid spending?|That it does not want to get ahead of talks with the state, and to "stay tuned".|The filing decides how fast PSEG gets paid back for billions of dollars of spending.
+N|Profit of $4.28 to $4.40 a share in 2026
+N|Profit growth of 6% to 8% a year through 2030
+N|About $4.2B of utility spending in 2026
+N|A filing to New Jersey regulators about past grid spending, details soon
+G|Profit without one-time items, this quarter|$1.13 a year ago|$1.15|g
+G|Net income per share, this quarter|$1.24 a year ago|$0.76|r
+G|Gap to the main regional power price|About 20% lower|About 30% lower|r
+@SN
+R|g|Sales Up 21%|SharkNinja sold $1.98B, 21.2% more than a year earlier. It is the 14th quarter in a row of double digit growth.
+R|g|Cooking And Beauty Lead|Cooking and drink machines rose 36.6% to $598M. Beauty products such as hair tools rose 45.8% to $276M.
+R|m|Vacuums Grew Slowly|Cleaning products grew only 4.1%, to $617M.
+R|g|Abroad Grew Faster|Sales outside the US rose more than 25%, to $663M. US sales grew over 19%.
+R|m|A Tariff Refund Helped|It got back about $110M of 2025 import taxes and paid $45M of that to its factory partners. Without the refund, it would have kept about 1¢ less of every $1 after making its products.
+R|g|Profit Up 55%|Adjusted profit was $331M, or $2.34 a share.
+C|A Higher Forecast|Sales in 2026 should grow 18% to 19%, and profit should be $6.65 to $6.75 a share.
+C|Selling Through Social Media|TikTok Shop will be live in 14 countries before the holidays. SharkNinja says videos there also lift sales in regular stores.
+C|New Products|A water filter called Ninja HydraSense sells for $199, in a market it puts at over $6B.
+C|Lots Of Room To Grow|It sizes its total market at about $130B, against sales of a little under $8B this year.
+C|What Analysts Worried About|Why US growth seems to slow in the fourth quarter, and what profit per $1 looks like without the refund.
+N|Sales up 18% to 19% in 2026
+N|Adjusted profit of $6.65 to $6.75 a share in 2026
+N|Profit before interest, taxes and wear on equipment of $1.38B to $1.391B in 2026
+N|In the fourth quarter, about 1¢ less kept of every $1 after making products than a year earlier
+G|Sales growth forecast for 2026|16% to 17%|18% to 19%|g
+G|Profit forecast for 2026|$6.45 to $6.55 a share|$6.65 to $6.75 a share|g
+G|Kept of every $1 after making products, adjusted|50.3¢ a year ago|55.9¢|g
+OK|1¢|100 basis points of gross margin is 1¢ of every $1
+OK|50.3|55.9¢ now, which is 5.6¢ more than a year ago
+@TTWO
+R|r|Bookings Missed The Forecast|Net bookings, the money from sales made this quarter, were $1.6B, just below the $1.62B to $1.67B it had forecast.
+R|r|NBA 2K Disappointed|NBA 2K27 had the series' second best launch but still came in below plan. Spending inside its games fell 9%, worse than the 5% drop it forecast.
+R|r|Revenue Fell 16%|Revenue by standard rules fell 16% to $1.5B.
+R|r|A Loss This Quarter|Our numbers from its SEC filing show a net loss of about $50M this quarter. The call did not mention it.
+R|g|GTA V Keeps Selling|Grand Theft Auto V has sold nearly 235 million copies.
+R|m|Costs Fell|Operating costs fell 9% to $978M.
+C|GTA VI Was Days Away|Grand Theft Auto VI was set for November 19th, 2026. The company called pre-orders "extraordinary" but gave no numbers.
+C|The Year Forecast Holds|It still expects $8B to $8.2B of net bookings for the fiscal year that ends in March 2027.
+C|A Huge Holiday Quarter|For October to December 2026 it expects $3.35B to $3.5B of net bookings, against $1.76B a year earlier.
+C|Cash Turning Up|It expects more than $1B of cash from operations, and more cash than debt, by the end of the fiscal year.
+C|What Analysts Worried About|Why the forecast does not include more of the strong pre-orders, and what growth looks like after GTA VI.
+D|Citigroup|A Rockstar boss said GTA VI cost no more than $1.5B to make. Does that include the online version?|That Take-Two has not spoken about budgets at all, and that "not more than" does not mean close to it.|The cost of the game shapes how much profit it can bring.
+D|B. Riley|How many games per console does your forecast assume, now that consoles cost more?|That the number does not do anything for the company, so it does not spend much time on it.|Pricier consoles could mean fewer buyers for GTA VI.
+N|Net bookings of $8B to $8.2B for the fiscal year ending March 2027
+N|$3.35B to $3.5B of net bookings from October to December 2026
+N|More than $1B of cash from operations this fiscal year
+N|Spending inside games equal to last year, at 65% of net bookings
+G|Net bookings this quarter|Forecast of $1.62B to $1.67B|$1.6B|r
+G|Revenue, this quarter against a year ago|$1.77B a year ago|$1.5B|r
+G|Spending inside games|Forecast of a 5% drop|Down 9%|r
+OK|50|our SEC numbers show net income of minus $0.05B, which is $50M
+@ZTS
+R|m|Sales Slipped 1%|Zoetis sold $2.4B, 1% less than a year ago. Prices fell 1% and the amount sold was flat.
+R|r|US Sales Fell|US sales fell 6% to $1.2B. Pet medicine in the US fell 8%.
+R|r|Itch Drugs Lost Ground|Its skin and itch drugs for dogs, such as Apoquel and Cytopoint, fell 16% to $396M as new rivals arrived.
+R|g|Farm Animals Grew|Medicines for livestock rose 7% to $797M.
+R|g|Abroad Grew|Sales outside the US rose 4% to $1.1B.
+R|m|Profit Barely Moved|Adjusted profit was $1.75 a share, up 1%, only because there are fewer shares. Results by standard rules include a $78M write-down of research projects.
+C|A Narrower Forecast|It now expects $9.22B to $9.32B of sales in 2026, 1% to 2% less than last year, and profit of $6.25 to $6.35 a share.
+C|Pet Owners Feel The Pinch|Vet bills are up 50% since 2022, and clinic visits are down 3% this year.
+C|Discounts Slow The Losses|Promotions cut its loss of market share in US skin drugs to 4 points this quarter, from 7 the quarter before.
+C|New Drugs Coming|It expects approval of a longer lasting Cytopoint this quarter, and of Simparica Duo, a prescription pill for fleas, ticks and worms, to launch next year.
+C|A Careful 2027|The new finance chief, on a first call in the job, said 2027 plans will not count on a better economy and expect tough rivals for most of the year.
+C|What Analysts Worried About|Whether the discounts are needed for good, and when market share will stop slipping.
+N|Sales of $9.22B to $9.32B in 2026
+N|Adjusted profit of $6.25 to $6.35 a share in 2026
+N|Approval of long lasting Cytopoint in the fourth quarter of 2026
+G|US skin drug share lost in a quarter|7 points last quarter|4 points|m
+G|Revenue, this quarter against a year ago|$2.42B a year ago|$2.39B|r

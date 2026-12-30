@@ -1,0 +1,199 @@
+@AEE
+R|g|Profit Per Share Rose To $2.42|Ameren sells power and gas to 2.5 million power customers and 900,000 gas customers in Missouri and Illinois. It earned $2.42 per share this quarter, against $2.17 a year ago by its own count.
+R|g|The Hottest Summer In 50 Years|The third quarter was the warmest in St. Louis in more than 50 years. Hot weather means more air conditioning, so it sold more power.
+R|g|More Than $4B Put Into The Grid|Through September it spent more than $4 billion on power lines, plants and gas pipes, to cut outages and serve new customers.
+R|m|Huge Data Centers Are Signed, But Not Running Yet|It has signed deals for 2.8 GW of power with big data center builders, among them Google and Amazon. Those sales start slowly late in 2027 and only reach full size in 2030.
+R|m|More New Shares Are Coming|To pay for its plans it expects to sell about $5 billion of new shares from 2027 through 2031. That splits profit over more shares, so profit per share grows slower than the business.
+C|A Much Bigger Spending Plan|It now plans to invest $38.1 billion over the next five years. Its list of possible projects through 2036 grew by $19 billion to more than $90 billion.
+C|A Higher Growth Promise|It now promises profit per share growth of 8% to 10% a year from 2027 through 2031, up from 6% to 8%. It expects the top of that range in 2028 and 2029, when the data centers ramp up.
+C|Data Centers Pay Their Own Bills|Under a Missouri law, big new customers pay for the power and wires they need. Its current price request in Missouri even includes $21 million of savings for other customers from data center sales.
+C|More Data Centers In Line|Another 1.2 GW of projects have signed construction agreements and 4.4 GW more have finished studies. The CEO hopes for new signed deals in 2027 but gave no timeline.
+C|What Analysts Worried About|Why profit grows slower than the grid it owns, how the Missouri price case ends, and whether the data centers show up on time.
+D|Truist|What yearly growth of the grid does the $90 billion 10-year plan add up to?|That he would let the analyst do the math, and that it gives very good growth beyond five years.|The 10-year plan backs the higher long-term promise, and the company gave no number to check it against.
+S|One straight answer: can the Missouri price case be settled? The CEO said he has no reason to believe they won't reach agreement, with a possible deal around February or early March 2027.
+N|Profit of $5.35 to $5.55 per share in 2026
+N|Profit of $5.70 to $5.90 per share in 2027
+N|Profit per share growth of 8% to 10% a year from 2027 through 2031
+N|Invest $38.1 billion over the next five years
+N|Sell about $5 billion of new shares from 2027 through 2031
+G|Profit per share forecast for 2026|$5.25 to $5.45|$5.35 to $5.55|g
+G|Long-term yearly profit growth promise|6% to 8%|8% to 10%|g
+G|Profit per share of the quarter, against a year ago|$2.17|$2.42|g
+E|What did not change: it still plans to pay out 45% to 55% of its profit as dividends.
+@AXON
+R|g|Sales Up 28% To $909M|Axon makes Tasers, police body cameras and the software behind them. Sales grew 28%. It says one big delayed deal would have pushed that past 30%.
+R|g|Software Is Almost Half Of Sales|Software and services brought in $437M, up 43%. Yearly subscriptions grew 40% to $1.8B, and existing customers spend 26% more than a year ago.
+R|m|Taser Sales Dipped|Taser sales were $233M, slightly lower, because fewer older Taser 7 models sold. The company says Q3 is often a slow quarter.
+R|m|Memory Chips Cost More|It kept about 59¢ of every $1 after making its products, by its own count. Pricier memory chips are part of the reason.
+R|r|Three Drone Defense Deals Slipped|Dedrone, its unit that stops hostile drones, expected three big US government deals worth about $130M of sales this half year. They are delayed, and the forecast for next quarter no longer counts on $100M of them.
+R|r|Cash Goes Into The Warehouse|It added over $100M of stock in the warehouse in Q3 alone. So it now expects $350M to $400M of spare cash this year, not $450M.
+C|A $1.2B Bet On Drones|It is putting another $1.2 billion into Skydio, a maker of police drones, about 60% in cash and 40% in shares. That lifts its stake to 37%. It raised $1.15 billion to help pay for it.
+C|A New Body Camera Next Spring|Body 5 has 25 times the computing power of the last model, and the Pro version has two cameras. Some customers may wait to buy in early 2027.
+C|AI Passes $100M A Year|Its AI products now bring in more than $100M a year in subscriptions. Its 911 call center business doubled its yearly subscriptions this year.
+C|Why It Fills The Warehouse|The company sees a 10% to 25% risk that a conflict like China and Taiwan cuts off batteries and chips. It wants about a year of parts on hand, which it expects to reach in early 2027.
+C|What Analysts Worried About|Can it still grow about 30% a year with Tasers slowing and drone deals late? How much will memory chips hurt next year? When does the warehouse buying stop?
+S|One straight answer: when does the extra buying stop? Mostly in the first quarter of 2027, maybe a little into the second, said the president.
+N|Sales of $990M to $1.01B next quarter
+N|Adjusted profit before interest and taxes of $924M to $929M this year
+N|$350M to $400M of spare cash this year
+N|Turn about 60% of that profit into cash again by 2028, from about 40% this year
+N|More on 2027 in February 2027
+G|Spare cash forecast for 2026|$450M|$350M to $400M|r
+G|Sales of the quarter, against a year ago|$0.71B|$0.91B|g
+@CIEN
+R|g|Sales Up 33% In The Quarter|Ciena makes the gear that sends data through fiber optic cables, between cities and between data centers. Sales were $1.80B, against $1.35B a year ago.
+R|g|A Year Far Above Plan|Sales for the year that ended in October were $6.5 billion, up 30%. At the start of the year it expected 17%.
+R|g|A Record Pile Of Orders|It ended the year with nearly $11 billion of orders still to deliver. That is more than the $10 billion it had expected.
+R|m|A Write-Off Hit The Quarter|It wrote off old parts it no longer expects to use, so it kept only 41.5¢ of every $1 after making its products, below its own forecast. The charge cost $0.34 per share.
+R|g|Profit Per Share Up 164%|By its own count it earned $6.98 per share for the year. It also had $684 million of spare cash and spent $450 million buying back its own shares.
+C|Not Enough Parts Until 2028|Lasers and ceramic packaging are short. Some gear takes four to five quarters to deliver. It paid about $360 million in Q4 to lock in more supply.
+C|Customers Sign On Until 2029|For the first time, customers signed long-term deals with it that run to 2029, with volumes and prices.
+C|Prices Go Up|It raised its prices and changed the price on some old orders. Most of that helps later, because many orders ship in 2028 and 2029.
+C|Big Orders Before Launch|Three huge cloud companies have already ordered over $500 million of a new product made with them, before it is even on sale in early 2027.
+C|What Analysts Worried About|Why the write-off came as a surprise, how fast parts get more expensive, and whether supply can keep up with orders.
+D|TD Cowen|How do your costs split between lasers, memory and other parts?|That he probably won't give as much detail as the analyst wants.|Parts prices are rising fast. Without the split, nobody outside can tell how much that hurts.
+N|Sales of about $8.6B, give or take $200M, from November 2026 to October 2027
+N|Keep about 46¢ of every $1 after making its products, give or take 1¢
+N|Sales of $1.85B, give or take $50M, in November 2026 to January 2027, about 30% more than a year ago
+N|Spend $300M to $350M on factories and equipment
+N|Its September target of $14B of sales in fiscal 2029 still stands
+G|Sales forecast for the coming year|$8.3B to $8.4B|$8.6B|g
+G|Sales of the quarter, against a year ago|$1.35B|$1.80B|g
+G|Orders still to deliver at year end|$10B expected|nearly $11B|g
+@DHI
+R|r|Fewer Homes Ordered|D.R. Horton is the largest US home builder. Buyers ordered 18,619 homes, 7% fewer than a year ago, worth $6.6B. And 23% of buyers canceled, up from 20%.
+R|m|Sales Slightly Lower|Revenue was $9.4B. It handed over 22,915 homes at an average price of $365,600, the same as a year ago.
+R|r|It Keeps Less Per Home|It kept 19.5¢ of every $1 from home sales after paying for land and building, down from 20.7¢ in the quarter before. Bigger discounts and higher legal costs did it.
+R|r|Rental Buildings Lost Value|It wrote down nine finished apartment projects by $91.4M, because higher interest rates lower what investors pay. Its rental business lost $25.3M in the quarter.
+R|g|Lots Of Cash Back To Owners|In the year it bought back 24 million shares for $3.6B, so 8% fewer shares are out. It raised the dividend 11% to $0.50 per quarter.
+C|Buyers Want Homes, But Wait|Fewer people visited as the quarter went on and mortgage rates rose. The bosses said buyers are cautious and held back by bad news.
+C|It Pays Down Buyers' Mortgage Rates|It keeps offering rates about 1.5 points below the market. Most of its mortgage buyers, high 80s to low 90s percent, use that deal.
+C|Smaller Homes|Its homes are 4% smaller on average than five years ago. Townhomes and duplexes are now 16% of what it sells, up from 10% a year ago.
+C|Land Still Gets Pricier|Lot costs rose 6% this year while home prices fell. Land prices adjust slowly.
+C|What Analysts Worried About|Is keeping about 18¢ per $1 the new normal? What mortgage rates does the forecast assume? And is the forecast for homes still too high?
+S|One straight answer: is the forecast counting on lower mortgage rates? No. The CEO said expecting rates to go down "isn't prudent at all."
+N|Revenue of $30B to $32B from October 2026 to September 2027
+N|79,000 to 84,000 homes handed over in that year
+N|Revenue of $5.9B to $6.4B and 15,500 to 16,500 homes in October to December 2026
+N|Keep 18¢ to 18.5¢ of every $1 from home sales in October to December 2026
+N|$3.5B of cash from the business, $3B of share buybacks and about $500M of dividends next year
+G|Cancellations of the quarter|20%|23%|r
+G|Kept from each $1 of home sales, quarter before and this quarter|20.7¢|19.5¢|r
+G|Revenue of the quarter, against a year ago|$9.68B|$9.37B|r
+G|Quarterly dividend|$0.45|$0.50|g
+E|What did not change: it still aims for debt of about 20% of its capital in the long run.
+OK|20.7|19.5 plus the 120 basis points it fell
+OK|0.45|0.50 is 11% more than the old dividend, so about $0.45
+@FLEX
+R|g|Sales Up 25% To $8.5B|Flex builds electronics for other companies, from medical devices to data center power gear. It made a record $1.18 per share by its own count, up 49%.
+R|g|Data Center Unit Up 54%|Its unit for power and cooling gear for data centers sold $2.5B. It kept 10.7¢ of every $1 as operating profit, 2.4¢ more than a year ago.
+R|g|The Rest Grew Too|The medical and factory unit grew 9% to $2.7B. The unit for phone network and other tech grew 22% to $3.3B. Both grew for the fourth quarter in a row.
+R|g|More Kept From Each Sale|It kept 9.9¢ of every $1 after making its products, by its own count, 0.6¢ more than a year ago.
+R|m|A Big Purchase With Debt|It bought EPC Power, a maker of power converters, on October 14, 2026, with $4.4 billion of new debt. Selling $2 billion of special shares in Axiom should pay back about half.
+C|Splitting In Two|In early 2027 the data center unit becomes its own company called Axiom. Flex keeps the rest.
+C|A Raised Forecast, Half Bought|The yearly sales forecast went up about $950 million. About half comes from the business itself and half from EPC Power.
+C|Heavy Spending On Factories|It spends $1.5B to $1.6B this year, about two thirds of it for the data center unit. Much of it is for capacity in the year after.
+C|A Few Big Customers|An analyst said two customers could be 60% to 70% of Axiom's sales. The CEO said being close to the biggest cloud companies is how you win in this market.
+C|What Analysts Worried About|How much growth is bought, whether parts shortages slow it, and how much Axiom depends on a few customers.
+N|Sales of $34.9B to $35.9B from April 2026 to March 2027
+N|Profit of $4.84 to $5.16 per share in that year, by its own count
+N|Sales of $8.87B to $9.17B and $1.19 to $1.25 per share in October to December 2026
+N|Data center unit sales up 75% to 85% this year
+N|Spend $1.5B to $1.6B on factories and equipment this year
+G|Data center unit growth, forecast for the year|65% to 75%|75% to 85%|g
+G|Sales of the quarter, against a year ago|$6.80B|$8.49B|g
+@IRM
+R|g|Sales Up 13%|Iron Mountain stores paper records, runs data centers and wipes and resells old computers. Sales were $1.99B.
+R|g|Data Centers Up 34%|It rented out a record 102 MW of data center space. Signed rent still to start reached $575M.
+R|g|Old Computers Boom|Its business that wipes and resells old company computers grew more than 60%. It now expects it to pass $1 billion of sales this year.
+R|g|Boxes Still Grow|The old storage business grew a little, on track for its 38th year in a row of growth.
+R|m|Small Profit Under Official Rules|Under official accounting rules it kept $0.12B of profit on $1.99B of sales. Its own cash measure looks much better.
+R|g|Dividend Up 15%|The quarterly dividend rises to $0.993 per share from January 2027.
+C|India Pays Off|It rented 74 MW in Mumbai and Chennai. Building there is cheap, so it earns 2 to 3 points more per dollar spent than elsewhere.
+C|Power Already Lined Up|325 MW of space gets power within 24 months, about two thirds in Richmond, Virginia. The CEO said it is all permitted, despite election pushback on data centers.
+C|Government Work|A new US government customer signed a $25M three-year contract to move records. Government orders are up 40% this year.
+C|What Analysts Worried About|Will election pushback stop data centers? How long can the computer recycling business grow this fast? Were there one-time gains in the profit beat?
+N|Sales of $7.95B to $8.02B in 2026
+N|About $2.03B of sales next quarter
+N|Cash profit for owners of $5.94 to $6.00 per share in 2026, by its own count
+N|Computer recycling up 25% in 2027, at flat prices
+N|Data center sales of $1.3B or more in 2027
+G|Computer recycling growth, goal at the start of 2026 and this quarter|25%|more than 60%|g
+G|Sales of the quarter, against a year ago|$1.75B|$1.99B|g
+@MTD
+R|g|Sales Up 6% To $1.1B|Mettler-Toledo makes lab scales, pipettes and machines that check food and medicine in factories. Lab and factory sales both grew 6% without currencies.
+R|g|China Is Back|Sales in China grew 13%. Asia grew 13%, the Americas 3% and Europe 2%.
+R|g|It Keeps About 60¢ Per $1|It kept 59.8¢ of every $1 after making its products, a bit more than a year ago, thanks to price rises and lower tariffs.
+R|g|Profit Per Share Up 13%|By its own count it earned $12.57 per share. Under official rules it was $12.29, against $10.57 a year ago.
+R|m|Cash Held Back By Taxes|Spare cash was $652M so far this year. It paid $72M more tax than last year.
+C|Next Year Looks Like This Year|It expects 5% more sales in 2027: just over 2% from prices and about 3% from selling more.
+C|The Lab Gets Better|Biotech customers buy pipettes again after slow years, and new pipette tips sell well.
+C|Factories Return To The US|The bosses see more new factory projects in the US, but did not count them in the 2027 forecast.
+C|Europe Is The Weak Spot|It expects only low single digit growth in Europe, hurt by energy costs and trade fights.
+C|What Analysts Worried About|Why growth slows in the next quarter, whether China lasts, and how much rising costs hurt.
+D|UBS|How big was the hit from higher material and shipping costs this quarter?|That they put it into the forecasts and watch it closely. No number.|The company named those costs as a drag on its margin, and nobody outside can size it.
+N|Sales up about 5% and $14.84 to $15.04 per share next quarter
+N|$47.70 to $47.90 per share in 2026
+N|Sales up about 5% and $52.50 to $53.50 per share in 2027
+N|About $950M of spare cash and $950M of share buybacks in 2027
+G|Sales growth forecast for 2026|4% to 5%|about 5%|g
+G|Profit per share of the quarter under official rules, against a year ago|$10.57|$12.29|g
+@RBRK
+R|g|Sales Up 32% To $461.5M|Rubrik sells software that backs up company data and brings it back after a cyberattack.
+R|g|Subscriptions Reach $1.78B A Year|Yearly subscriptions grew 32%. It added about $118M of them in the quarter.
+R|g|Customers Spend More|Existing customers spend about 19% more than a year ago. 3,206 customers pay $100,000 or more a year, 22% more than a year ago.
+R|g|Cash Comes In|It made $96.3M of spare cash, against $76.9M a year ago.
+R|r|Still A Loss Under Official Rules|Our SEC numbers show a loss of about $0.05B this quarter. The call talked only about adjusted numbers and did not mention it.
+C|AI Makes Attacks Cheaper|The CEO said new AI models like Mythos make hacking fast and cheap. Rubrik sees itself as the last line of defense when an attack gets through.
+C|Next Quarter Looks Smaller|It expects $456M to $458M of sales, less than this quarter. It said less hardware and fewer old accounting gains are the reason, not sales pulled forward.
+C|Protecting AI Agents Is Still Small|Agent Cloud, which watches AI agents and can undo what they do, wins customers, but adds very little money yet.
+C|What Analysts Worried About|Why the next quarter is lower, how long customers keep spending more, and when the AI agent product pays.
+D|CIBC|What do you expect customer spending growth to drop to next year?|That they are not giving a specific view, only that it will slow as the company grows.|Existing customers spending more is a big part of its growth, and nobody outside knows how much it slows.
+N|Sales of $456M to $458M in November 2026 to January 2027
+N|Yearly subscriptions of $1.9B to $1.904B at the end of January 2027, about 30% growth
+N|Sales of $1.732B to $1.734B for the year to January 2027
+N|$332M to $342M of spare cash for that year
+N|$0.70 to $0.72 per share for that year, by its own count
+G|Spare cash of the quarter, against a year ago|$76.9M|$96.3M|g
+G|Sales of the quarter, against a year ago|$0.35B|$0.46B|g
+G|Profit on subscriptions, last 12 months, by its own count|10.3%|16.4%|g
+@SUNB
+R|g|Record Sales Of $3.34B|Sunbelt Rentals rents out construction tools, generators, pumps and fences. Sales grew 12.8%.
+R|g|Special Gear Grows Fastest|Rentals of general tools grew 9%. Special gear like power, cooling and pumps grew 26%.
+R|g|Profit Per Share Up 16%|By its own count it earned $1.42 per share.
+R|m|Fuel Squeezed Margins|It kept 43.9¢ of every $1 before interest, taxes and wear on equipment, against 44.5¢ a year ago. Fuel cost more.
+R|m|Little Spare Cash|Only $153M of spare cash in the first half, because it buys a lot of new equipment.
+C|Data Centers Drive Big Projects|Mega projects are about 15% of its North American sales, a third of them data centers. The pipeline of such projects grew to $2.8 trillion.
+C|Rental Prices Rise|Prices rose every month this year. In general tools they now grow faster than the cost of new equipment.
+C|More Equipment Coming|It raised its equipment budget to $3.15B to $3.55B, mostly for specific customer projects.
+C|No Change After The Elections|The CEO saw no change in data center demand since the midterm elections in November 2026.
+C|What Analysts Worried About|Why the margin forecast did not rise with sales, whether data centers slow down, and how much fuel costs hurt.
+D|Goldman|Would you sell weak parts like the film and TV business?|That they don't talk about selling parts of the business on calls like this.|Film and TV has been a drag for a while, and owners can't tell what happens to it.
+N|Sales up 10.5% to 12.5% from May 2026 to April 2027
+N|Rental sales up 12% to 14% in that year
+N|$5.15B to $5.27B of profit before interest, taxes and wear on equipment in that year
+N|About 55 new locations this year
+N|Over 2 points better margin by fiscal 2029
+G|Pipeline of mega projects, last quarter and now|$2.5 trillion|$2.8 trillion|g
+G|Kept before interest, taxes and wear per $1, against a year ago|44.5¢|43.9¢|r
+G|Sales of the quarter, against a year ago|$2.96B|$3.34B|g
+@VMC
+R|m|Sales Lower After Selling Businesses|Vulcan is the largest US maker of crushed stone, sand and gravel for roads and buildings. Sales were $2.19B, against $2.29B a year ago. It sold some businesses this year for $572M.
+R|r|It Shipped 3% Less Stone|Last year's third quarter was boosted by good weather after a wet start.
+R|g|Prices Up 5%|Stone prices rose 5% against a year ago, in almost all regions.
+R|m|Diesel Costs Bite|Fuel and asphalt costs took about $40M from profit this quarter. For the year it expects about $120M.
+R|g|Profit Held Up|By its own count it made $707M before interest, taxes and wear on equipment. Without energy costs and sold businesses that grew 5%.
+C|Prices Up Again In 2027|It expects stone prices to rise mid to high single digits in 2027. Price letters for January 1 already went out.
+C|Demand Flat For Three Years|The CEO called demand flat to muted for three years in a row.
+C|Highway Money Still Coming|About 35% of the federal infrastructure money is still to be spent.
+C|Diesel Stays High|It plans for high diesel all year. The CEO guessed it may come down in the second half of 2027.
+C|What Analysts Worried About|Can price rises beat inflation of about 7%? How fast do the January price rises stick? How big is the energy hit?
+D|Longbow|How much of the 2027 price rise is already locked in from this year?|That he did not give that number, only the range, with more in February 2027.|The price rise is the main way it plans to grow profit next year.
+N|About $2.4B of profit before interest, taxes and wear on equipment in 2026
+N|Stone prices up mid to high single digits in 2027
+N|Spending near the low end of $750M to $800M this year
+N|Details for 2027 in February 2027
+G|Energy cost hit for 2026|over $100M|about $120M|r
+G|Office and selling costs of the quarter, against a year ago|$145M|$137M|g
+G|Sales of the quarter, against a year ago|$2.29B|$2.19B|r
+E|What did not change: it still aims for $20 of cash profit per ton of stone.
