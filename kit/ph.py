@@ -2,7 +2,7 @@
 Usage: python3 kit/ph.py <repo> [--backfill]   run.sh, after fpe2.py. Same file for every visitor: all stocks we cover, no portfolio in it. The browser multiplies it with the visitor's own holdings (site/app100.js).
 T[t].q  [day known, gross margin, net margin, sales growth, profit growth, EPS], last 12 months each time: fin/<T>.json fiscal years and quarters. "Day known" = period end + 40 days.
 T[t].f  [day, forward P/E] at each quarter end (qh.json).  T[t].u [day, average price target] month ends (nx.json TH).  T[t].b [report day, beat EPS 1/0, beat sales 1/0] (pub.json.gz R).
-S       values nobody publishes a history of: saved here every night from December 24th, 2026 on: forward P/E 2Y, PEG, Earnings Signal, guidance above (1/0), rated Buy (share of the latest ratings, from December 29th, 2026). Never fill older days in.
+S       values nobody publishes a history of: saved here every night from December 24th, 2026 on: forward P/E 2Y, PEG, Earnings Signal, guidance above (1/0), rated Buy (share of the analyst ratings, from December 29th, 2026). Never fill older days in.
 B       the S&P 500: the members we cover, weighted by company size, with the same formulas. P/E and forward P/E of the index itself come from the site (TW.MK.val)."""
 import json, gzip, os, sys, datetime, subprocess, bisect
 R = sys.argv[1].rstrip('/') + '/'; E0 = datetime.date(1970, 1, 1)
@@ -63,14 +63,30 @@ for t in px['T']:
     f = sorted([mend(k), v] for k, v in zip(h.get('k') or [], h.get('fpe') or []) if nz(v) and 0 < v < 400)
     if f: o['f'] = f
     u = [[day(x[0]), x[1]] for x in (nx['TH'].get(t) or []) if nz(x[1])]
+    now = (P['AN'].get(t) or [None])[0]   # today = the average target shown everywhere else on the site
+    if nz(now) and now > 0: kd = max(x for x in cd if x <= day(P['asof'])); u = [x for x in (u or []) if x[0] < kd - 20] + [[kd, round(now, 2)]]
     if u: o['u'] = u
     b = [[day(x[1]), x[4], x[5]] for x in (((Rn.get(t) or [None] * 9)[7] or [None] * 12)[11] or []) if x[1] and x[4] in (0, 1)]
     if b: o['b'] = sorted(b)
     if o: T[t] = o
 # nightly values
 S = old['S']; 
-def rated(an):  # share of the latest ratings (up to 6) that say Buy, same count as TWRAT in site/app25.js. The average rating left our data on December 28th, 2026
-    r = [str(x[2] or '').lower() for x in (an[10] if len(an) > 10 else None) or []]; return round(sum(any(k in x for k in ('buy', 'outperform', 'overweight')) for x in r) / len(r), 3) if r else None
+import re
+RULES = [['^(jpm|j ?p ?morgan)', 'jpm'], ['^(rbc|royal bank of canada)', 'rbc'], ['baird', 'baird'], ['cowen|^td( |$)', 'cowen'], ['bernstein', 'bernstein'], ['^key(corp|banc)', 'key'], ['^(bank of america|bofa|merrill)', 'bofa'], ['^(bmo|bank of montreal)', 'bmo'], ['redburn', 'redburn'], ['^(bnp|exane)', 'bnp'], ['evercore', 'evercore'], ['^scotia', 'scotia'], ['^(cibc|canadian imperial)', 'cibc'], ['^b ?riley', 'briley'], ['davidson', 'davidson'], ['^h ?c wainwright', 'wainwright'], ['^citi( |$|group)', 'citi'], ['^citizens', 'citizens'], ['^(kbw|keefe)', 'kbw'], ['^monness', 'monness'], ['^macquarie', 'macquarie'], ['^moffett', 'moffett'], ['^freedom', 'freedom'], ['^loop', 'loop'], ['^roth( |$)', 'roth'], ['^susquehanna', 'susquehanna'], ['^national bank', 'nbf'], ['^yorkville', 'yorkville'], ['^clear st', 'clear street'], ['^stifel', 'stifel'], ['^dz', 'dz']]   # the same as TWRATS in site/app25.js
+DROP = set('group|securities|security|financial|capital|markets|company|co|llc|inc|corp|research|partners|ag|holdings|and|ltd|plc|services|investment|bank|associates|lp|sa'.split('|'))
+def firm(f):
+    s = re.sub(r'^the ', '', re.sub(r'[^a-z0-9]+', ' ', re.sub(r"[.'\\\\]", '', re.sub(r'not rated$', '', str(f or '').lower()))).strip())
+    for a, b in RULES:
+        if re.search(a, s): return b
+    return ' '.join([x for x in s.split(' ') if x not in DROP][:2]) or s
+def grp(r): r = str(r or ''); return 'Buy' if re.search(r'outperform|overweight|buy|positive|accumulate|^add', r, re.I) else 'Sell' if re.search(r'sell|underperform|underweight|reduce|negative|cautious', r, re.I) else 'Hold' if r and not re.search('not rated', r, re.I) else ''
+def rated(Pb, t):  # share of the analyst ratings that say Buy: the newest of every firm in the last 12 months
+    h = ((Pb.get('NX') or {}).get('TH') or nx.get('TH') or {}).get(t) or []; an = Pb['AN'].get(t) or []; A = [(r[5], firm(r[0]), grp(r[2])) for r in (an[10] if len(an) > 10 else None) or [] if r[5]]
+    if h and len(h[-1]) > 3: A += [(r[0], firm(r[1]), grp(r[3])) for r in h[-1][3] or [] if r[0]]
+    K = {}
+    for d, k, g in sorted(A, key=lambda x: x[0], reverse=True):
+        if day(Pb['asof']) - day(d) <= 366 and not K.get(k): K[k] = g
+    L = [g for g in K.values() if g]; return round(L.count('Buy') / len(L), 3) if L else None
 for a in S['T'].values():  # the old yes/no values are another number: never mix them
     for i, v in enumerate(a):
         if v and S['d'][i] < 20816: v[4] = None
@@ -79,7 +95,7 @@ def snap(Pb, d):
     S['d'].append(d); n = len(S['d'])
     for r in Pb['R']:
         t = r[0]; F = Pb['F'].get(t) or {}; x = ((r[7] or [None] * 15)[14:15] or [None])[0] or {}; g = str(x.get('gd') or ''); an = (Pb['AN'].get(t) or [None] * 8)
-        fp = (Pb.get('FP2') or {}).get(t); v = [r1(fp[0], 1) if fp and nz(fp[0]) else None, (F.get('PEG Ratio') or [None])[0], x.get('s'), (1 if 'above' in g.lower() or 'raise' in g.lower() else 0) if g else None, rated(an)]
+        fp = (Pb.get('FP2') or {}).get(t); v = [r1(fp[0], 1) if fp and nz(fp[0]) else None, (F.get('PEG Ratio') or [None])[0], x.get('s'), (1 if 'above' in g.lower() or 'raise' in g.lower() else 0) if g else None, rated(Pb, t)]
         if not nz(v[1]): v[1] = None
         a = S['T'].setdefault(t, []); a += [None] * (n - 1 - len(a)); a.append(v)
     for a in S['T'].values(): a += [None] * (n - len(a))
