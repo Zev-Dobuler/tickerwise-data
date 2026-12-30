@@ -4,6 +4,8 @@
 (function () {
 const ok = v => v != null && isFinite(v), esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 window.TWAVG = v => { const a = v.filter(ok); return a.length > 1 ? a.reduce((x, y) => x + y, 0) / a.length : null; };
+/* the analyst rows of the Rated Buy boxes: how many analysts, then Buy, Hold, Sell with their share (Zev, December 30th, 2026). r = [buy, hold, sell, all]; the shares always add up to 100 */
+window.TWRB = (r, w) => { const x = r.slice(0, 3).map(v => v / r[3] * 100), p = x.map(Math.floor); [0, 1, 2].sort((a, b) => (x[b] - p[b]) - (x[a] - p[a]) || a - b).slice(0, 100 - p[0] - p[1] - p[2]).forEach(i => p[i]++); const row = (i, w, c) => `<p><b>${r[i]}</b> say ${c ? `<i class="${c}">${w}</i>` : w} (${p[i]}%)</p>`; return `<p class="y"><b>${r[3]}</b> ${w || (r[3] === 1 ? 'Analyst' : 'Analysts')}</p>${row(0, 'Buy', 'up')}${row(1, 'Hold', '')}${row(2, 'Sell', 'dn')}`; };
 const nice = (lo, hi, n) => { const s0 = (hi - lo || 1) / n, m = Math.pow(10, Math.floor(Math.log10(s0))), s = [1, 2, 2.5, 5, 10].map(x => x * m).find(x => x >= s0 - 1e-12), o = []; for (let v = Math.ceil(lo / s) * s; v <= hi + s * 1e-6; v += s) o.push(+v.toFixed(8)); return o; };
 window.TWLN = (box, o) => {
   const w = Math.max(270, Math.floor(box.clientWidth)), ph = w < 560, h = ph ? 310 : 420, L0 = ph ? 42 : 54, R = Math.max(ph ? 40 : 54, 16 + Math.max(...o.ser.map(s => s.t.replace('&amp;', '&').length)) * (ph ? 8.6 : 9.4)), T = 24, B = 30, cap = o.cap, cl = v => cap ? Math.max(cap[0], Math.min(cap[1], v)) : v, A = o.ser.flatMap(s => s.v.concat(s.avg)).filter(ok).map(cl); if (!A.length) return false;
