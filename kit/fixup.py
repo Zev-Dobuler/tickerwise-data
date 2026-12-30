@@ -2,7 +2,8 @@
 1. Next earnings: erdates.json (Yahoo Finance; [date, 1 = Yahoo marks it as an estimate]) replaces the old dates. A date that has passed is blanked, never shown.
    NX.ER = {read, est: [tickers whose date is an estimate]}; the site adds "est." to those.
 2. Beta: 5 years of monthly price returns against the S&P 500 (SPY), the usual definition (Yahoo's too). It used to be 1 year of daily moves against
-   the Nasdaq 100, which made Coca-Cola and 16 others negative. Fewer than 36 months of prices = blank.
+   the Nasdaq 100, which made Coca-Cola and 16 others negative. Fewer than 36 months of prices = 2 years of weekly returns instead
+   (December 30th, 2026; at least 78 weeks, else blank), listed in NX.BETA.wk so the site can label it.
 3. Forward P/E 2Y: hidden when its earnings (Zacks) are a different kind from the ones behind Forward P/E. Test: Zacks' own next-12-month P/E must be
    within 20% of the site's Forward P/E, otherwise the two columns can't be compared (SNOW 538 vs 100). Flag 'mix'.
 4. NX.SPX = [date, % change, close] of the S&P 500 index itself (strip.json), for the top bar, instead of the SPY fund.
@@ -45,11 +46,27 @@ def beta(t):
         if o[k] > 0: d = D0 + datetime.timedelta(days=k); m[d.year, d.month] = k
     K = [m[z] for z in sorted(m)][:-1][-61:]  # full months only
     a = [o[y] / o[x] - 1 for x, y in zip(K, K[1:])]; b = [S[y] / S[x] - 1 for x, y in zip(K, K[1:])]; n = len(a)
-    if n < 36: return None
-    ma, mb = sum(a) / n, sum(b) / n
+    if n < 36: return beta_wk(o), 'wk'
+    return slope(a, b), 'm'
+def slope(a, b):
+    n = len(a); ma, mb = sum(a) / n, sum(b) / n
     return round(sum((x - ma) * (y - mb) for x, y in zip(a, b)) / sum((y - mb) ** 2 for y in b), 2)
-nb = 0
-for r in pub['R']: r[4] = beta(r[0]); nb += r[4] is not None
+# December 30th, 2026: 424 stocks have only ~2 years of daily prices in px.json, so the 5-year monthly beta left 653 of 826 blank.
+# Fallback: weekly returns (last close of each week, from the daily closes) against the same SPY series, up to 2 years (104 weeks),
+# at least 78 weeks (18 months). The 5-year monthly beta is kept wherever it exists. Tickers on the fallback go in NX.BETA.wk.
+DS = set(px['cd'])
+def beta_wk(o):
+    w = {}
+    for k in sorted(set(o) & set(S) & DS):
+        if o[k] > 0: d = D0 + datetime.timedelta(days=k); w[d.isocalendar()[:2]] = k
+    K = [w[z] for z in sorted(w)][-105:]
+    a = [o[y] / o[x] - 1 for x, y in zip(K, K[1:])]; b = [S[y] / S[x] - 1 for x, y in zip(K, K[1:])]; n = len(a)
+    return slope(a, b) if n >= 78 else None
+nb = 0; bw = []
+for r in pub['R']:
+    r[4], how = beta(r[0]); nb += r[4] is not None
+    if how == 'wk' and r[4] is not None: bw.append(r[0])
+NX['BETA'] = {'m': '5-year monthly', 'wk': bw, 'wkm': '2-year weekly'}
 # 3. Forward P/E 2Y
 MON = {m: i for i, m in enumerate(calendar.month_abbr) if m}; TD = datetime.date.fromisoformat(last); mix = []
 def fy(s): m, y = s.split(); m, y = MON[m[:3]], int(y); return datetime.date(y, m, calendar.monthrange(y, m)[1])
@@ -70,4 +87,4 @@ NX['SPX'] = [g[4][:10], round((g[2] / g[3] - 1) * 100, 2), g[2]] if g else None
 for w in ('Holdings Value', '% Holdings', 'Purchase Price', 'Shares Owned'): assert w not in json.dumps(pub), w
 open(P, 'wb').write(gzip.compress(json.dumps(pub, separators=(',', ':'), ensure_ascii=False).encode(), mtime=0))
 bad = [r[0] for r in pub['R'] if isinstance(r[7], list) and len(r[7]) > 10 and r[7][10] and r[7][10] < today]; assert not bad, bad
-print(f"fixup: earnings dates read {ER.get('read')}, {len(est)} estimates, passed and blanked {gone}; beta on {nb} of {len(pub['R'])}; Forward P/E 2Y hidden (other earnings type) {mix}; S&P 500 {NX['SPX']}")
+print(f"fixup: earnings dates read {ER.get('read')}, {len(est)} estimates, passed and blanked {gone}; beta on {nb} of {len(pub['R'])} ({len(bw)} from 2-year weekly); Forward P/E 2Y hidden (other earnings type) {mix}; S&P 500 {NX['SPX']}")
