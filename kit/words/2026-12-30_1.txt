@@ -1,0 +1,171 @@
+@CSX
+B|A Railroad In The East Of The US|CSX moves coal, food, cars, chemicals and containers by train. In the third quarter of 2026 sales grew 12% to a record $4.02B.
+B|It Works Better Than A Year Ago|It carried 5% more freight and kept about 39 cents of every $1 of sales, before interest and taxes. Without a one-time cost a year ago, profit from its trains grew 25%.
+B|It Buys Back Its Own Shares|It bought 11.1 million shares in three months and may still spend $5.2B on more. That makes each remaining share worth a bigger piece.
+R|A Big Customer Leaves|Schneider, a trucking company that puts its containers on CSX trains, goes away in January 2027. That freight has to be replaced.
+R|Two Rivals May Join|Union Pacific and Norfolk Southern want to become one railroad across the whole US. On December 8th, 2026, a bank stopped telling people to buy CSX, partly because of that.
+R|Expensive Fuel Lifted Sales|Part of the 12% came from extra fees for fuel. If fuel gets cheaper, that part shrinks.
+K|china|It works in the US and Canada. Fewer containers from China would mean fewer trains from the ports.
+K|tariffs|Import taxes can slow down trade, and then ports send less freight. That hurts a bit.
+K|ai|People still need coal, cars and food moved. AI does not replace a train.
+K|rates_high|It owes $18.8B. High rates make new loans dearer, but only step by step.
+K|rates_low|Lower rates would help it a little.
+K|rare|It needs steel, fuel and locomotives. There are only a few makers of locomotives, but that is a small worry.
+K|comp|This is a real worry. Schneider leaves in January 2027, and two rivals want to join into one railroad across the country.
+K|policy|Railroads live with many rules, and an old lawsuit about fuel fees is still open. Washington also decides about the big railroad merger.
+K|recession|When factories and shops slow down, fewer goods travel. A railroad feels that quickly.
+K|funding|It made $3.2B of spare cash in 12 months. That pays for its dividend and shares it buys back.
+K|concentration|It has many customers in many industries. Still, losing one like Schneider hurts.
+K|valuation|In December 2026 it cost about 21 times the profit expected for 2027. That is not cheap, but not wild.
+@CTAS
+B|Uniforms, Every Week|Cintas rents and washes work clothes, and brings mats, towels, soap and first aid boxes to businesses. They pay every week, and that makes sales steady.
+B|It Keeps Growing|In the three months to November 2026 sales grew 9.5% to $3.07B. Profit grew 10.9%.
+B|It Raised Its Own Goals|In December 2026 it said it now expects $5.55 to $5.61 of profit per share for the year to May 2027, without the costs of a planned purchase.
+R|Washington Says No To Its Big Purchase|It wants to buy its rival UniFirst for $5.5B. On December 2nd, 2026, the US competition office and seven states went to court to stop it.
+R|The Stock Is Expensive|It cost about 43 times its yearly profit in mid-December 2026. At that price even a small disappointment can hurt.
+R|Fewer Jobs, Fewer Uniforms|Its sales follow the number of people who go to work. If companies hire less, it washes fewer shirts.
+K|china|It works in North America. China hardly matters.
+K|tariffs|It buys clothes and cloth from other countries, so import taxes make them dearer. It can spread that over many small bills.
+K|ai|A chatbot can't wash a shirt or clean a mat.
+K|rates_high|It owes only $2.4B, a little more than one year of spare cash.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs cloth, soap and trucks, no special metals.
+K|comp|It is the biggest in uniforms, and customers rarely change. It even wants to buy one of its main rivals.
+K|policy|The fight over UniFirst is in court. If it loses, it still has its normal business, but it spent time and money.
+K|recession|When companies let people go, they need fewer uniforms. That is its main weak spot.
+K|funding|It made $2.0B of spare cash in 12 months. That is plenty.
+K|concentration|No single customer brings more than 1% of its sales. That is as safe as it gets.
+K|valuation|This is the weak spot. At about 40 times the profit expected for this fiscal year, everything has to go right.
+@EMR
+B|The Brain Of A Factory|Emerson makes the valves, sensors and software that run power plants, gas plants and factories. It sold its older businesses to focus on that.
+B|Orders Jumped 14%|In the three months to September 2026 orders grew much faster than sales, which rose 7%. At the end of September it still had $9.6B of orders to deliver.
+B|More Money For Owners|It plans to give back about $3.8B in its 2027 fiscal year: $2.5B by buying its own shares and $1.3B of dividends.
+R|The Stock Already Had Its Run|One review in December 2026 counted a gain of 96% in five years and called the price about fair. It cost 33 times the yearly profit.
+R|China And Europe Are Weak|China brings 9% of its sales, and they shrank in fiscal 2026. Europe slipped a bit too.
+R|Big Projects Come And Go|Many orders come from gas, power and chip plants. If customers delay such projects, its sales suffer later.
+K|china|China brings 9% of its sales, and they fell in fiscal 2026.
+K|tariffs|It makes and buys parts in many countries. Import taxes cost money, although it also got some of them back in 2026.
+K|ai|AI needs power plants and chip factories, and that brings orders. Smart rivals could also build AI software for factories.
+K|rates_high|It owes $12.2B, about three and a half years of spare cash. That is fine.
+K|rates_low|Nothing to worry about here.
+K|rare|It uses electronics and some rare earth metals. If they run short, it can't finish its machines.
+K|comp|It fights with companies like Siemens, Honeywell and Rockwell. Factories rarely change the system that runs them, and that protects it.
+K|policy|It sells to many countries and industries. Rules matter, but no single one is big.
+K|recession|When companies fear bad times, they delay new plants. Its $9.6B of open orders give some cover.
+K|funding|It made $3.5B of spare cash in fiscal 2026.
+K|concentration|It sells to thousands of plants all over the world.
+K|valuation|In December 2026 it cost about 23 times the profit it expects for fiscal 2027. That is a full price for an industrial company.
+@CVNA
+B|Buy A Car Like A Pair Of Shoes|Carvana sells used cars on the internet and brings them to your door. In the third quarter of 2026 it sold 217,385 cars, 39% more than a year ago.
+B|Almost The Biggest|CarMax sold only about 10,000 cars more in its quarter. Carvana still has just about 2% of all used cars sold in the US, so there is room.
+B|It Makes Real Money Now|In 12 months it earned $1.7B. In August 2026 it also swapped old loans that cost 9% to 13% for a much cheaper one of $1.66B.
+R|Less Profit On Each Car|It kept 18.9 cents of every $1 after paying for the cars, down from 20.3 a year ago. Higher interest rates and fuel prices cost it money.
+R|Car Loans Can Go Bad|Much of its profit comes from lending money to buyers and selling those loans. If people stop paying or rates rise, that profit shrinks.
+R|High Hopes, And Bosses Who Sell|The stock rose about 27% in the 30 days to December 18th, 2026. In the same month one top manager reported selling shares worth about $8.2M.
+K|china|It buys and sells used cars in the US. China hardly matters.
+K|tariffs|Import taxes make new cars dearer, and that can push people to used ones. But parts for repairs cost more too.
+K|ai|It uses AI helpers so that buyers need fewer phone calls. That is a help, not a danger.
+K|rates_high|This hurts. Most people borrow to buy a car. In the third quarter of 2026 higher rates cut what it earned on loans.
+K|rates_low|Lower rates would help its buyers and its loans.
+K|rare|It sells finished cars, so it needs no special metals.
+K|comp|CarMax, dealers and other websites want the same buyers. Right now Carvana takes customers from them.
+K|policy|It needs a license in every state, and there are rules for car loans. An old lawsuit from shareholders is still open.
+K|recession|A car is a big purchase. In bad times people wait, and more of them can't pay their loans.
+K|funding|It holds $3.0B of cash and owes $5.2B. That is far better than a few years ago, but it needs banks and investors to buy its loans.
+K|concentration|Hundreds of thousands of people buy its cars. No single one matters.
+K|valuation|In December 2026 it cost about 38 times the profit expected for 2027. That only works if it keeps growing fast.
+@MNST
+B|The Can With The Green Claw|Monster sells energy drinks: Monster, Reign, Bang and others. In the third quarter of 2026 sales grew 16.7% to $2.56B.
+B|The World Is Thirsty|Sales outside the US grew 28.1% and are now 47% of the total. Coca-Cola's partners bring its cans to shops all over the world.
+B|No Debt, Lots Of Cash|It has almost no debt and holds about $3.7B. In 12 months it earned $2.2B.
+R|Cans And Trucks Cost More|It kept 54.7 cents of every $1 after making the drinks, down from 55.7 a year ago. That is why profit per share grew only 7.8%, much slower than sales.
+R|A Boss Left For Coca-Cola|The head of its business in the Americas left on November 30th, 2026. Somebody else fills in for now.
+R|The Stock Costs A Lot|It cost about 40 times its yearly profit in December 2026. When growth slows, such stocks fall quickly.
+K|china|It sells in China, but that is only one of many countries.
+K|tariffs|Its cans are made of aluminum, and the US puts high import taxes on that. Dearer cans already cost it some profit in 2026.
+K|ai|Nobody drinks a chatbot. AI is no danger here.
+K|rates_high|It has almost no debt. It even earns interest on its cash.
+K|rates_low|It would earn a bit less on its cash. That is all.
+K|rare|It needs aluminum, sugar and flavors. Some of its ingredients come from only a few suppliers.
+K|comp|Red Bull, Celsius and new brands want the same shelf. Monster still grows by double digits.
+K|policy|Some countries want limits on energy drinks for young people, or extra taxes on sugar. So far it can live with that.
+K|recession|A drink is a small treat, and most people keep buying it. Some may choose a cheaper brand.
+K|funding|It pays for everything from its own pocket and made $1.9B of spare cash in 12 months.
+K|concentration|A few large partners, above all from the world of Coca-Cola, bring its drinks to the shops. If that bond broke, it would hurt.
+K|valuation|In December 2026 it cost about 35 times the profit expected for 2027. That is expensive for a drinks company.
+@ECL
+B|The Company Behind Clean Water|Ecolab sells cleaning products and water treatment to restaurants, hotels, hospitals and factories. It works in more than 170 countries.
+B|Cooling For AI|Computer chips get hot, and Ecolab helps to cool them with water. Sales to tech customers grew 63% in the third quarter of 2026, without the companies it bought. It wants $4B a year from that field by 2030.
+B|35 Raises In A Row|In December 2026 it raised its dividend by 14%. It has done so every year for 35 years.
+R|It Borrowed A Lot To Buy|Its debt went from $8.2B to $13.2B in nine months, after it bought CoolIT, which cools computers. Interest cost it $70M more in the third quarter than a year ago.
+R|Profit Per Share Fell|The official number fell 5% to $1.95, although sales rose 13%. The purchase costs money first and has to pay off later.
+R|It Pays More For Its Raw Materials|Its chemicals got dearer. It raised prices by 5% to make up for it, and customers may not accept that every year.
+K|china|It has people and plants in China, but the country is a small part of the whole.
+K|tariffs|It makes most products close to its customers. Import taxes still make some chemicals and machines dearer.
+K|ai|It bet a lot of money on cooling AI computers. If tech companies build less, that bet looks bad.
+K|rates_high|It owes $13.2B, and part of that is new. High rates cost it more than before.
+K|rates_low|Lower rates would help it.
+K|rare|It needs chemicals and not rare metals. It can buy them from many places.
+K|comp|Many smaller companies sell soap and chemicals. Ecolab also sends experts, and customers rarely leave.
+K|policy|Rules for chemicals and water can cost money, but they also bring customers who need help with them.
+K|recession|Hotels and restaurants clean less when they are empty. Hospitals and food factories always clean.
+K|funding|It made $1.8B of spare cash in 12 months. That covers its dividend, but paying back the debt will take years.
+K|concentration|It has customers in almost every industry. No single one matters.
+K|valuation|In December 2026 it cost about 32 times the profit expected for 2027. People pay a lot for its steady growth.
+@TT
+B|Keeps Buildings Cool|Trane makes air conditioning and heating for offices, schools, shops and data centers. Sales grew 18% to $6.8B in the third quarter of 2026.
+B|A Mountain Of Orders|It had $12.5B of orders waiting at the end of September 2026, 73% more than a year ago. For large buildings in the Americas it was about 80% more.
+B|It Earns More Every Year|Profit per share grew 25% in that quarter. It also raised its forecast for sales in 2026 to about 13.5% growth.
+R|Much Hangs On Data Centers|AI computers need a lot of cooling, and that drives its orders. If tech companies build less, the mountain of orders shrinks.
+R|A Very Large Purchase|In December 2026 it agreed to buy Baltimore Aircoil, which makes cooling towers, for $6.75B. It needs new debt for that, and the deal should close only in the second quarter of 2027.
+R|Other Regions Are Weaker|It keeps less of each $1 of sales in Europe and Asia than a year ago. In China demand is soft.
+K|china|Demand in China is weak. Most of its sales come from the Americas, so it can live with that.
+K|tariffs|It needs steel, copper and parts from many countries. Import taxes raise its costs, and it tries to pass them on.
+K|ai|This is its big hope and its big risk. Data centers fill its order book. If the AI boom slows, so do its orders.
+K|rates_high|It owes $4.2B today, but the $6.75B purchase will add debt. High rates also make new buildings dearer.
+K|rates_low|Lower rates would help builders and Trane.
+K|rare|It needs copper, chips and motors. Some parts come from only one or a few suppliers.
+K|comp|Carrier, Johnson Controls and Daikin want the same buildings. Trane is winning many orders right now.
+K|policy|Rules for cooling gases and saving power change often. They cost money, but also make people buy new machines.
+K|recession|Fewer new offices and shops would hurt. Repairs and service go on in bad times too.
+K|funding|It made $3.9B of spare cash in 12 months.
+K|concentration|No customer brought more than 10% of its sales in 2025. Still, a few tech giants matter more and more.
+K|valuation|In December 2026 it cost about 22 times the profit expected for 2027, after falling about 21% from its June high. That is still not cheap.
+@KKR
+B|It Invests Other People's Money|KKR buys companies, buildings and loans with money from pension funds and others, and gets paid for it. It also owns Global Atlantic, which sells life insurance and pensions.
+B|Money Pours In|In December 2026 it said it had collected $330B of new money, more than its goal. The fees on that money come in good and bad years.
+B|A Record Harvest|It expects to give more than $40B back to its clients in 2026, over 50% more than ever before. It says its last quarter brings more than $2.75B from its investments, a record.
+R|High Interest Rates Hurt|It borrows a lot when it buys a company. In December 2026 the US paid about 5% on 10-year loans, and that makes such deals dearer.
+R|Worries About Private Loans|It lends money to companies, away from banks. KKR itself says this market faces its biggest test. If many can't pay, clients could pull out.
+R|The Stock Had A Bad Year|It was down about 29% for 2026 in mid-December. The press also wrote that the US looks into whether its people sit on the boards of rival companies.
+K|china|It invests in Asia too, but most of its money works elsewhere.
+K|tariffs|It sells no goods. Some of the companies it owns do, and import taxes can hurt them.
+K|ai|It puts money into data centers and software companies. AI helps the first and can hurt the second.
+K|rates_high|This is a big one. High rates make it dearer to buy companies and harder to sell them at a good price.
+K|rates_low|Lower rates would make its deals easier.
+K|rare|It needs no metals or parts.
+K|comp|Blackstone, Apollo and others want the same clients and deals. KKR's name and size help.
+K|policy|The US keeps an eye on it. In 2026 it had a deal to pay $250M to end one old case, and outside law firms should cover that. New questions came up in December.
+K|recession|In bad times companies earn less and are harder to sell. Its fees keep coming, but its big gains can stop.
+K|funding|It lives from the trust of its clients. Right now they give it more money than ever.
+K|concentration|It has many clients and hundreds of investments. No single one decides.
+K|valuation|In December 2026 it cost about 13 times the profit expected for 2027. That is not high, but its profit jumps up and down.
+@ELV
+B|Health Insurance For Millions|Elevance runs Blue Cross and Blue Shield plans in many states and covers about 44.9 million people. Its part called Carelon sells medicines and care.
+B|It Raised Its Forecast|In October 2026 it said it will earn at least $29.00 per share in 2026, by its own count. For 2027 it wants at least 12% more than its normal profit of $26.75.
+B|The Stock Is Cheap|In December 2026 it cost about 13 times the profit expected for 2027. Others in its business cost about 16 times.
+R|Washington May Want Money Back|In November 2026 the government proposed to take back money it overpaid for older members since 2018. The stock fell 7.6% that day.
+R|People Leave|It had 45.4 million members a year ago, about half a million more than now.
+R|It Keeps Only A Little|For every $1 people pay for insurance, 90.6 cents go to doctors, hospitals and medicines. If people get sick more often, the small rest is gone quickly.
+K|china|It works in the US only. China hardly matters.
+K|tariffs|Import taxes on medicines could raise its costs a little.
+K|ai|It uses AI to make its offices cheaper. That is more of a help than a danger.
+K|rates_high|High rates even help, because it earns interest on the money it holds.
+K|rates_low|It would earn a bit less on its savings.
+K|rare|It sells insurance and needs no raw materials.
+K|comp|UnitedHealth, CVS and others want the same members. It lost about half a million in a year, but its Blue Cross name is strong.
+K|policy|This is the big one. The government pays for its older and poorer members and sets the rules. One proposal in November 2026 cost the stock 7.6% in a day.
+K|recession|When people lose their jobs, they lose the insurance from work too. Many then move to state plans, which it also runs.
+K|funding|It made $6.5B of spare cash in 12 months.
+K|concentration|It has millions of members, but the government is a very large payer.
+K|valuation|It is cheap, about 13 times the profit expected for 2027, because people fear new rules.

@@ -1,0 +1,233 @@
+@PH
+R|g|Sales Passed $6B For The First Time|Parker makes parts that move and clean liquids and air: pumps, valves, filters and parts for planes. Sales grew 18%. Without the companies it bought, they grew 11.5%.
+R|g|The First Jump Like This In Over Three Years|Its own business had not grown by more than 10% in a quarter for that long.
+R|g|A Record Pile Of Orders|Customers have ordered $13.7B of parts that it still has to deliver. About three quarters of that turns into sales within a year.
+R|g|Profit Grew Faster Than Sales|By its own count it earned $8.90 per share, 23% more than a year ago.
+R|m|A Big Purchase, Paid With New Debt|It finished buying Filtration Group, a maker of filters. It borrowed for that and now expects $690 million of interest this year.
+R|m|Oil And Gas Stands Still|Its sales to that industry should stay flat this year. Parts for power plants do much better.
+C|The Whole Year Gets Better|It now expects its own business to grow 9%, up from 7%. The bosses said that comes from more orders, not from higher prices.
+C|Planes Stay Strong|Airplane parts are its largest business, and it now expects them to grow about 10%. Airlines fly older planes longer, so they need more spare parts.
+C|Shops Order Again|The dealers that sell its parts to small factories ordered over 10% more. The boss said they are not just filling shelves, they have real customers.
+C|Saving Money With The New Company|It wants to save $220 million by joining Filtration Group with its own business, $40 million of it this fiscal year.
+C|What Analysts Worried About|Does growth last if factories slow down? Why is the next quarter's profit a touch lower? And how many planes do Boeing and Airbus really build?
+D|Mizuho|How many new planes from Boeing and Airbus did you count on in your forecast?|That they use what the customers tell them, and that they don't talk about how many planes a customer builds.|Planes are its biggest business. If fewer are built, the forecast could be too high, and nobody outside can check it.
+S|One straight answer: did higher prices lift the forecast? No, said the money boss. It is all more orders.
+N|Its own business grows 7.5% to 10.5% this fiscal year
+N|Profit of $36.85 per share this fiscal year, by its own count
+N|$3.5B to $4B of spare cash this fiscal year
+N|$8.82 per share next quarter
+N|Save $220 million with Filtration Group, $40 million of it this fiscal year
+G|Growth of its own business, forecast for the year|7%|9%|g
+G|Profit per share, forecast for the year|$34.75|$36.85|g
+G|Growth outside North America, forecast for the year|5.5%|9.5%|g
+G|Sales of the quarter, against a year ago|$5.1B|$6.0B|g
+E|What did not change: it still thinks its own business can grow 4% to 6% a year in the long run.
+OK|5.5|9.5 minus the 400 basis points it added
+@SCCO
+R|g|Record Sales, Profit And Cash|Southern Copper digs copper in Peru and Mexico. Sales jumped 39% to $4.7B, and profit rose 63% to $1.8B.
+R|g|The Price Did The Work|Copper cost 44% more in London than a year ago. The company sold slightly less copper, not more.
+R|r|Peru Dug Less|Its mines there made 6% less copper, because the rock holds less metal. Mexico made up for part of it with 2.5% more.
+R|g|Copper Almost For Free|It also sells silver, zinc and molybdenum, a metal that makes steel stronger. After counting that money, a pound of copper cost it only $0.09 to make.
+R|m|Its Bills Are Growing|Without that help, a pound cost $2.46 to make, 10% more than a year ago. Fuel, power and workers all cost more.
+R|g|A Lot Of Cash Comes In|The business brought in $2.2B in three months, 43% more than a year ago.
+C|A Big New Mine Comes Later|Tía María in Peru is half built. It should start in the first half of 2028 and not at the end of 2027, because putting the machines together takes longer.
+C|A Mine It Has Could Grow|It may spend $680 million to make its Cuajone mine in Peru bigger. That would bring about 55,000 tons of copper a year. The board has not said the final yes.
+C|Illegal Miners Are In The Way|A bit more than 200 of them work on land where it wants to build the Los Chancas mine. Until they leave, the project can't really move.
+C|Ready For A Dry Year|A strong El Niño can bring drought to the south of Peru. The boss says it has enough water for next year.
+C|What Analysts Worried About|Will new mines cost more than planned? Why is Tía María late? And what happens with all the cash?
+D|Goldman|Will Tía María still cost what you said, even though it is late?|That they are looking at the costs of all projects again, and that he won't comment on this one.|Late projects often cost more. This one is planned at $1.8B. News should come in January.
+D|UBS|Would the larger plan for the Cuajone mine cost about $1.4B?|That they are not making any comments until the studies are done.|The larger plan could cost about twice as much as the small one.
+D|Scotiabank|Is the power line for the El Pilar mine in the budget?|That he has no specific answer.|The mine in Mexico already costs more than first planned. A missing power line would add to that.
+S|One straight answer: will copper cost more to make next quarter? No, about the same or a bit less, said the money boss.
+W|Start the Tía María mine at the end of 2027|Now the first half of 2028|r|Late
+W|Copper plan for 2026|918,000 tons expected, 0.7% above the plan|g|On track
+N|918,000 tons of copper in 2026
+N|Tía María starts in the first half of 2028
+N|The El Pilar mine in Mexico starts in the second half of 2029
+N|Los Chancas starts by 2031 and Michiquillay by 2032
+N|New numbers for costs and production in the January call
+G|Price of a pound of copper in London, against a year ago|$4.24|$6.41|g
+G|Cost of a pound after selling the other metals, against a year ago|$0.52|$0.09|g
+G|Cost of a pound without that help, against a year ago|$2.23|$2.46|r
+G|Start of Tía María|End of 2027|First half of 2028|r
+E|What did not change: Tía María is still planned at $1.8B, but that number is being checked.
+OK|2.23|2.46 minus 0.23, said in the call
+@CME
+R|g|A Record Third Quarter|CME runs markets where people bet on, or protect themselves from, moves in interest rates, stocks, oil, gold and food. Sales grew 13% to $1.7B.
+R|g|More Trading Everywhere|On an average day 29.4 million contracts changed hands, 16% more than a year ago. All six of its markets grew by more than 10%.
+R|g|Selling Prices Is A Business Too|Banks and traders pay to see its live prices. That brought in $243 million, 20% more, and it was the 34th quarter of growth in a row.
+R|g|The World Trades More|Trading from outside the US grew 22%, to 9 million contracts a day.
+R|g|It Keeps Most Of What It Earns|By its own count it kept 69.4% of sales before interest and taxes. Profit per share rose 13% to $3.02.
+R|m|Less From Interest|It also earns interest on the money customers leave as a deposit. That money shrank to $147B, from about $150B the quarter before.
+C|Around The Clock|Small gold and silver contracts now trade day and night, like its crypto ones. Oil has to wait, because companies that use the oil market did not want it yet.
+C|Bets On The Price Of Computer Power|It wants to offer contracts on what AI computing costs. It says it is ready, but the regulator has to agree first.
+C|Contracts On Single Stocks Are Back|People traded over 350,000 of them since the start. An older try, many years ago, did not work.
+C|Slightly Higher Fees|New prices from October 1st should add 0.5% to 1% to its trading fees in a year.
+C|What Analysts Worried About|Rivals offer contracts that never end, called perpetuals. Can they take customers away? And why do people trade more but not keep more open contracts?
+D|Bank of America|If you lose the court case about perpetuals, would you sell them too?|That they will decide when the time comes, and not before.|It fights these contracts in court. If they become normal in the US, this is the first thing owners will want to know.
+D|Rothschild|How fast can the business with price data grow from here?|Three reasons why it grew, and that they don't share what they expect.|It just grew 20%. Without a number nobody knows how much of that will last.
+D|Wells Fargo|Do new products now bring more than the usual 2% of growth?|That they usually don't split that out, and that it is hard to predict.|It launched a lot of new things this year. Whether they bring real money is still open.
+S|One straight answer: will the new contracts on single stocks also come as yes-or-no bets? Not at the start, that is for sure, said the boss.
+N|A new service that makes trades in US government bonds safe, planned to start on December 7th, 2026
+N|New fees add 0.5% to 1% to trading fees in a year
+N|Move its markets to Google's computers from late 2027
+G|Contracts traded on an average day, against a year ago|25.3 million|29.4 million|g
+G|Sales of the quarter, against a year ago|$1.54B|$1.74B|g
+G|Deposits of customers, against the quarter before|$150B|$147B|m
+E|What did not change: 94% of its business still comes from big companies and funds, not from people at home.
+OK|25.3|29.4 divided by 1.16
+@MDT
+R|g|Sales Grew 6.5%|Medtronic makes devices for the heart, the back, the brain and for surgery. That is without currency swings and without things it bought or sold. Total sales were $9.4B.
+R|g|The Heart Rhythm Star|Its tools that calm a racing, uneven heartbeat grew 58%, and 80% in the US. It keeps taking customers from rivals.
+R|g|Machines For Hospitals Did Well|Devices that watch patients grew 8%. Back and brain surgery grew 6%, helped by a new robot that guides surgeons.
+R|r|Some Corners Shrink|Heart valves sold a few percent less. Devices that calm pain and nerves fell 2%.
+R|m|Daily Profit Hardly Moved|By its own count, profit before interest and taxes rose 1% to $2.2B. Currency swings and the mix of what it sold got in the way.
+R|m|Diabetes Is Gone|On October 15th it finished handing its diabetes business MiniMed to its owners as a separate company. That makes total sales look smaller from now on.
+C|Same Forecast, With Less Business|It still expects sales to grow 7.25% to 7.75% this fiscal year. Losing diabetes costs about 0.2 points, so staying put is really a small step up.
+C|A Slower Quarter Comes|Next quarter should grow about 5%. The quarter a year ago was strong, and China pushes prices down for some of its brain devices.
+C|A Treatment For High Blood Pressure|In a study its treatment Symplicity lowered blood pressure by 18 points in the doctor's office. The boss thinks it may become its biggest thing ever. Sales have not taken off yet.
+C|The Next Heart Tool|The US study for its next tool, Sphere-360, has all its patients. They are watched for 12 months, and then the regulator needs about six more.
+C|What Analysts Worried About|Can the heart tools keep growing when two rivals bring similar ones? How bad is China? And how hard will next year be?
+D|TD|Can you give a broader view of China for the rest of this fiscal year and the next?|That the new price cuts are much smaller than in earlier rounds. No number, and nothing about next year.|China is one of the reasons why growth slows down in the second half.
+S|One straight answer: is the new tool of two rivals taking customers from you? No, said the boss. He says they take them from a third company.
+W|Profit for the quarter|$1.34 per share, the high end of its own goal|g|On track
+N|Sales grow 7.25% to 7.75% this fiscal year, without currency swings and purchases
+N|Profit of $5.94 to $6.00 per share this fiscal year
+N|Next quarter: sales up about 5% and $1.40 to $1.42 per share
+N|Heart rhythm tools grow about 2.5 times as fast as their market
+N|New ways for doctors to get paid for the blood pressure treatment start in January 2028
+G|Growth without currency swings, this quarter and the forecast for the next|6.5%|About 5%|r
+G|Its share of back and brain surgery tools, early 2024 and now|30%|38%|g
+G|Sales of the quarter, against a year ago|$9.0B|$9.4B|g
+E|What did not change: the goals for sales and for profit per share this fiscal year.
+OK|0.2|20 basis points, said in the call
+@MFG
+R|g|A Record Year Is In Sight|Mizuho is one of the big three banks of Japan. It now expects to earn 1.6 trillion yen this fiscal year, 200 billion yen more than before. That would be the third record in a row.
+R|g|It Makes Better Use Of Its Money|For every 100 yen that belong to its owners, it earned 13.1 yen in 12 months.
+R|g|Costs Stay Low|It spent 49.5 yen to earn 100 yen in the first half. In fiscal 2018 that was about 80 yen.
+R|g|Loans Bring More|Its loans have grown about 5% a year, and it earns more on loans to companies in Japan.
+R|g|More For The Owners|It raises the yearly dividend by 50 yen, to 200 yen per share, and buys back another 200 billion yen of its own shares.
+R|m|Part Of The Low Costs Is Just Timing|Some spending comes later than planned. By the end of the year it expects to spend a bit more than 50 yen for every 100 yen it earns.
+C|Higher Rates Help A Bit Less|When Japan raises interest rates by a quarter point, it used to add 120 billion yen to profit before taxes. Now it is about 100 billion, because customers move their savings.
+C|Many Ways To Earn|It lends money, helps companies sell shares and bonds, and manages savings. The boss says that keeps profit steady when one part is weak.
+C|Careful With Data Centers|It watches loans for data centers and AI closely, and already puts money aside for bad times. It says its loans to riskier funds are very small, but it did not show the amounts.
+C|Computers Take Over Paperwork|It is putting 50 to 100 billion yen into AI over three years and wants fixed costs to fall by 150 billion yen.
+C|What Analysts Worried About|We can't tell. The text of this call holds only the talk of the bank and no questions.
+N|Earn 1.6 trillion yen this fiscal year
+N|A dividend of 200 yen per share for the year
+N|Cut fixed costs by 150 billion yen by fiscal 2028
+N|Be one of the ten largest investment banks in the world by fiscal 2030 (now number 14)
+N|Sell at least 350 billion yen of shares in other companies by March 2028 (nearly 60% is done)
+G|Profit forecast for the year|1.4 trillion yen|1.6 trillion yen|g
+G|Dividend for the year, per share|150 yen|200 yen|g
+G|What a quarter point more interest adds to profit|120 billion yen|100 billion yen|m
+E|What did not change: at least half of its profit goes back to the owners.
+OK|1.4|1.6 minus the 0.2 it added
+OK|100|a way to say percent
+@SYK
+R|m|Sales Grew 7.7%, Less Than It Wanted|Stryker makes new hips and knees, hospital beds and tools for surgeons. That number is without things it bought or sold. The boss said the results fell short.
+R|r|Hips And Knees Hit A Wall|In the US, knees grew 1.3% and hips fell 0.6%. People wait, because their health insurance costs more and pays later.
+R|g|Hospitals Keep Buying|Cameras and equipment for operating rooms grew 13% in the US, and beds and other hospital gear 10%.
+R|g|The Robot Sells|The part with its surgery robot Mako and its power tools grew 18% in the US.
+R|m|Two Kinds Of Profit|By its own count it earned $3.52 per share, 10.3% more. The official profit, with all costs, fell 12% to $753 million.
+R|g|It Bought Its Own Shares|It spent $1B on that in three months and may buy $3B more.
+C|The Forecast For 2026 Goes Down|It now expects sales to grow 6.5% to 7%. The reasons: slower growth in hip and knee operations, missing supplies for blood vessel tools, and care with big deliveries.
+C|A Bad Year For Focus|A cyber attack early in the year and new computer software in July kept its sales people busy with other things. The boss said they did not win customers the way they used to.
+C|A Second Robot|It put money into CMR Surgical, which makes a robot for operations on soft parts of the body. Stryker will sell it in the US and hopes to buy the whole company later.
+C|A New Boss|Kevin Lobo led his 57th and last results call as the boss. Spencer Stiles takes over after almost 30 years at the company.
+C|What Analysts Worried About|Is the hip and knee market really slow, or is Stryker losing to rivals? When does it come back? And how fast can it grow in 2027?
+D|Bank of America|Is 6% growth the least we can expect for 2027?|That they are not giving a forecast now. Only that it wants to grow at the high end of its markets.|A year ago it said its markets grow about 6%. Now it says that number is a bit lower, but not how much.
+S|One straight answer: did hips and knees slow down more in the third quarter than before? Yes, a bit more, said the money boss.
+W|Keep its old forecast for 2026|It lowered it, because hips, knees and blood vessel tools are weak|r|Missed
+N|Sales grow 6.5% to 7% in 2026, without purchases
+N|Profit of $14.80 to $14.90 per share in 2026, by its own count
+N|A power tool for hip operations in 2027
+N|Start selling a new tool against hard, clogged blood vessels in 2027
+N|Grow at the high end of its markets in 2027
+G|Growth of the hip and knee market|Clearly faster in the last five years|About 2.5% this year|r
+G|Official profit of the quarter, against a year ago|$859 million|$753 million|r
+G|Profit per share by its own count, against a year ago|$3.19|$3.52|g
+E|What did not change: hospitals order a lot of equipment, and its pile of orders stays high.
+OK|3.19|3.52 divided by 1.103
+OK|30|nearly three decades, said in the call
+@BKNG
+R|g|7% More Nights|Booking owns Booking.com, Priceline, Agoda and the restaurant site OpenTable. Growth sped up from 5% the quarter before.
+R|g|Better Than Its Own Forecast|Nights, bookings, sales and profit all came in above the top of what it had promised.
+R|m|Two Kinds Of Sales|By its own count sales grew 9%. The official number was $8.9B, about 1% less than a year ago.
+R|g|Flights And Tours Grow Fast|People bought 19% more flight tickets and 24% more tickets for sights and tours.
+R|g|Fewer Shares, More Profit For Each|It bought back $2.1B of its shares in three months. By its own count it earned $4.66 per share, 17% more.
+R|r|Travel Cooled At The End|Demand got weaker toward the end of the quarter, above all for trips abroad. The conflict in the Middle East makes flights expensive.
+C|A Slow Winter|It expects only 1% to 3% more nights in the last three months of 2026, and about the same daily profit as a year ago.
+C|AI Is A Helper So Far|Priceline and Agoda customers who use its AI helpers book about twice as often as others. Its customer service cost less, even with more bookings.
+C|Chatbots Send Few Guests|Tools like ChatGPT bring well under 1% of Booking.com's nights. The boss says it gets most of the small number there is.
+C|Regulars Come Straight To It|About 65% of its private customers' nights are booked on its own sites and apps, without paying Google or others for the click.
+C|What Analysts Worried About|Will AI helpers send people directly to hotels? Why does it spend more now? And can AI make profit grow faster than planned?
+D|Bank of America|How much more will you spend in 2027, and what does that do to your growth goals?|That it is a bit too early. More in February.|It spends more in the last quarter of 2026, so profit stands still. Nobody knows if that goes on.
+D|Deutsche Bank|Could AI make profit per share grow faster than 15% a year?|That it is a little too early to tell.|15% is its big long-term goal. AI already saves it money.
+S|One straight answer: did new rules for Google in Europe bring you more guests? No, not so far, said the boss.
+W|Stay inside its own forecast for the quarter|All four main numbers came in above it|g|Beat it
+N|1% to 3% more nights in the last quarter of 2026
+N|Sales flat to 2% higher in the last quarter of 2026, by its own count
+N|Save $650 million a year in 2027
+N|In the long run: sales up at least 8% and profit per share up 15% a year
+G|Growth in nights, this quarter and the forecast for the next|7%|1% to 3%|r
+G|Growth in nights, against the quarter before|5%|7%|g
+G|Cash and investments, against the quarter before|$17.7B|$16.2B|m
+E|What did not change: for all of 2026 it still expects sales to grow by a high one-digit percent.
+OK|65|mid-60% range, said in the call
+@NEM
+R|g|Gold Pays Very Well|Newmont is the largest gold miner. It sold its gold for $4,317 an ounce on average and earned $2.5B, 35% more than a year ago.
+R|g|A Lot Of Spare Cash|$1.9B was left in three months after it paid for its mines. In nine months it made $7.3B, about as much as in all of 2025.
+R|g|Its Costs Are Low|An ounce cost $1,454 to make, with upkeep of the mines. Silver helped: it dug out 11 million ounces of it on the side.
+R|m|The Same Amount Of Gold|It dug out 1.3 million ounces, about as much as the quarter before. This is the year with the least gold, it says.
+R|g|Fewer Shares|Since February 2024 it bought back about 10% of all its shares.
+R|g|More Cash Than Debt|It holds $3.2B more than it owes. Soon it also gets $1.95B from its partner Barrick for land in Nevada.
+C|More Gold From Here|The last quarter should bring 1.4 million ounces, the most this year. In 2027 it expects a few percent more gold than in 2026.
+C|But Costs Go Up|It expects about $1,900 per ounce in the last quarter. In 2027 costs rise too, because fuel and wages cost more and one mine will bring about 30% less silver.
+C|A Huge Mine In Canada|Building Red Chris could cost $4.2B to $4.8B. It would bring gold and copper from 2033. The board decides early in 2027.
+C|Weather Is A Risk|A dry El Niño could cut the water at its Lihir mine in Papua New Guinea. So far nothing has happened.
+C|What Analysts Worried About|Why does Red Chris cost so much more than the old plan? How bad do costs get in 2027? And is there enough water at Lihir?
+D|Scotiabank|Red Chris costs more than in the old plan. How much of that is inflation, and how much is the bigger plant?|That she can't give more detail at this stage. More after the final decision.|It would cost more than $4B. If prices are the reason, they could rise again.
+D|Barrenjoey|Could you take more than your 70% of Red Chris?|That they are talking with their partner. No yes or no.|A bigger part would mean more gold later, and more billions to pay now.
+D|Macquarie|How did you get to $1.95B for the land in Nevada?|That many different parts went into it. She didn't say how they add up.|The analyst thought it looked like a great deal for Newmont. Owners can't check why.
+S|One straight answer: does the forecast for expensive oil also count higher wages? No, it does not, said the money boss.
+W|Make an ounce for what it planned at the start of 2026|About 10% cheaper than planned|g|Better
+N|1.4 million ounces of gold in the last quarter of 2026
+N|An ounce costs about $1,520 to make in 2026
+N|A few percent more gold in 2027
+N|About $500 million more for new projects in 2027
+N|A final decision on Red Chris early in 2027
+G|Cost of an ounce, this quarter and the forecast for the next|$1,454|About $1,900|r
+G|Gold it digs out, this quarter and the forecast for the next|1.3 million ounces|1.4 million ounces|g
+G|Profit of the quarter, against a year ago|$1.8B|$2.5B|g
+E|What did not change: the goal of about $1.1B of dividends a year.
+OK|454|part of $1,454, said in the call
+OK|900|part of $1,900, said in the call
+OK|520|part of $1,520, said in the call
+@SO
+R|g|A Better Quarter Than Planned|Southern Company sells power and gas in the southeast of the US, above all in Georgia and Alabama. By its own count it earned $1.94 per share, against $1.60 a year ago.
+R|g|People And Companies Use More Power|Sales of electricity grew 3.5%, with the weather taken out. The boss calls it the strongest growth in generations.
+R|g|Data Centers Are Hungry|They used 59% more power than a year ago.
+R|m|Hot Weather Helped|It was one of the warmest summers in its area in 50 years. That lifts profit, but it won't come back every year.
+R|r|A Hurricane Hit|In early October, Hurricane Isaias cut the power for over 650,000 customers. In Alabama 95% of them had it back within 48 hours.
+R|m|It Pays With New Shares|It sold $1.2B of new shares in the quarter. That helps to pay for power plants, but each old share owns a smaller piece.
+C|More Profit In 2026|It now expects $4.70 per share for the year. That is $0.10 above the top of its old goal.
+C|Signed Up For A Giant Amount Of Power|Big customers signed contracts for 21 gigawatts. They pay a minimum bill even if they use less.
+C|It Could Build Even More|The plan for five years was $81B. With new projects it could come close to $100B.
+C|Homes Should Not Pay For It|It promised to keep its basic prices flat in Alabama and Georgia until at least 2029. It says data centers pay their full share.
+C|What Analysts Worried About|Voters in Georgia elected new people who decide about power prices. Could they make life harder? And could the new governor stop new data centers for a while?
+D|Evercore|Big customers must leave $25B as a safety deposit by 2030. How much do you have today?|That they stay away from the exact number. It is several billion dollars.|The deposit protects the company and other customers if a data center project fails.
+D|Truist|How much of the signed power is for data centers and new AI companies?|That it is a wide mix, and lately mostly the biggest tech companies. No number.|If most of it hangs on AI, a slowdown there would hurt more.
+S|One straight answer: could a stop for new data centers hit contracts that are already signed? The boss said nobody has talked about looking back, and that those contracts are protected.
+W|$1.65 per share for the quarter|$1.94|g|Beat it
+N|$4.70 per share in 2026, by its own count
+N|New goals up to 2031 in February 2027, maybe with a higher top for the next years
+N|Basic prices stay flat in Alabama and Georgia until at least 2029
+N|About $2B of new shares or similar through 2030
+G|Profit per share for the quarter, against a year ago|$1.60|$1.94|g
+G|Signed contracts with big customers, against the quarter before|17 gigawatts|21 gigawatts|g
+G|Spending plan for five years|$81B|Could come close to $100B|m
+E|What did not change: it wants to grow profit 7% to 8% a year in the long run.
+OK|1.60|1.94 minus 0.34
+OK|1.65|1.94 minus 0.29
+OK|17|21 minus the 4 it added
