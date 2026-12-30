@@ -8,7 +8,7 @@
    across the holdings Tickerwise covers. Hooks into app31 through window.__mpAfter. */
 (function () {
 if (window.TWMP2) return; window.TWMP2 = 1;
-const SHOW_PAID = (function(){try{return !!localStorage.getItem('tw_key')}catch(e){return false}})(); /* Zacks + TipRanks scores: owner only since December 30th, 2026 (app113, own.bin) */
+const SHOW_PAID = false /* Zev, December 30th, 2026: gone for everyone */; /* Zacks + TipRanks scores: owner only since December 30th, 2026 (app113, own.bin) */
 const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
 const X = window.TWX || {}, { S, BY, esc, nz } = X, TW = window.TW || {}, NX = TW.NX || {}; if (!S || !esc) return;
 const PX = {}, ser = t => PX[t] || (PX[t] = (X.pxSeries ? X.pxSeries(t) || [] : []).filter(p => nz(p.c) && p.c > 0));

@@ -44,12 +44,7 @@ const C = [
   /* Tickerwise Grades (Zev, December 30th, 2026; kit/grades.py, X[t].gr): our own style grades, health checks and industry rank */
   ...[['tgv', 'Value Grade', 0], ['tgg', 'Growth Grade', 1], ['tgm', 'Momentum Grade', 2], ['tgq', 'Quality Grade', 3], ['tgc', 'Calm Grade', 4], ['tgw', 'Goodwill Check', 5], ['tgd', 'Debt & Cash', 6], ['tga', 'All-Round Grade', 11]].map(([k, n, i]) => [k, n, 'Tickerwise Grades', s => { const g = (XX(s.t).gr || [])[i]; return g ? 'FDCBA'.indexOf(g) : null; }, v => v == null || v < 0 ? '<span class="muted">—</span>' : grade('FDCBA'[v]), [['A', 4, 5], ['A or B', 3, 5], ['C or better', 2, 5], ['D or F', 0, 2]]]),
   ['tgi', 'Tickerwise Industry Rank', 'Tickerwise Grades', s => { const g = XX(s.t).gr || []; return g[8] && g[9] ? Math.round(g[8] / g[9] * 100) : null; }, v => v == null ? '<span class="muted">—</span>' : `<span class="${v <= 33 ? 'up' : v > 66 ? 'dn' : ''}">Top ${v}%</span>`, [['Top third', 0, 34], ['Middle third', 34, 67], ['Bottom third', 67, 101]], 1],
-  ['zev', 'Zev Score', 'Scores', s => FN(s, 'Zev Score'), v => v == null ? '<span class="muted">—</span>' : sc100(v), S100], ['bz', 'Buy-Zone Score', 'Scores', s => { const T = s.tech || {}, u = FN(s, 'Analyst Price Target %'), pg = num((s.val || {}).peg); const f = [T.off != null && T.off <= -30, T.v200 != null && T.v200 < 0, T.rsi != null && T.rsi <= 30, u != null && u >= 30, pg != null && pg > 0 && pg <= 1]; return T.off == null && T.v200 == null ? null : f.filter(Boolean).length; }, v => v == null ? '<span class="muted">—</span>' : `<b style="display:inline-block;width:22px;height:22px;line-height:22px;border-radius:50%;background:${v >= 3 ? '#C6EFCE' : v === 2 ? '#FFF2CC' : '#EEF2F7'};color:${v >= 3 ? '#0A6B3B' : '#334155'}" title="One point each: 30%+ off the 52-week high, below the 200-day average, RSI 30 or lower, analyst upside 30%+, PEG 1 or lower">${v}</b>`, [['3 to 5', 3, 6], ['2', 2, 3], ['1', 1, 2], ['0', 0, 1]]],
-  ['zk', 'Zacks Rank', 'Scores', s => FN(s, 'Zacks Score'), zr, [['1 Strong Buy', 1, 2], ['2 Buy', 2, 3], ['3 Hold', 3, 4], ['4 Sell', 4, 5], ['5 Strong Sell', 5, 6]], 1],
-  ['smart', 'Smart Score', 'Scores', s => FN(s, 'Smart Score'), v => n1(v), [['8 to 10', 8, 11], ['6 to 7', 6, 8], ['4 to 5', 4, 6], ['1 to 3', 0, 4]]],
-  ['vgm', 'Zacks Style (VGM)', 'Scores', s => ZS(s.t).vgm, grade],
-  ['zv', 'Zacks Value Grade', 'Scores', s => ZS(s.t).v, grade], ['zg', 'Zacks Growth Grade', 'Scores', s => ZS(s.t).g, grade], ['zm', 'Zacks Momentum Grade', 'Scores', s => ZS(s.t).m, grade],
-  ['ir', 'Industry Rank', 'Scores', s => { const z = ZS(s.t); return z.ir && z.irn ? Math.round(z.ir / z.irn * 100) : null; }, v => v == null ? '<span class="muted">—</span>' : `<span class="${v <= 33 ? 'up' : v > 66 ? 'dn' : ''}">Top ${v}%</span>`, [['Top third', 0, 34], ['Middle third', 34, 67], ['Bottom third', 67, 101]], 1],
+  ['bz', 'Buy-Zone Score', 'Scores', s => { const T = s.tech || {}, u = FN(s, 'Analyst Price Target %'), pg = num((s.val || {}).peg); const f = [T.off != null && T.off <= -30, T.v200 != null && T.v200 < 0, T.rsi != null && T.rsi <= 30, u != null && u >= 30, pg != null && pg > 0 && pg <= 1]; return T.off == null && T.v200 == null ? null : f.filter(Boolean).length; }, v => v == null ? '<span class="muted">—</span>' : `<b style="display:inline-block;width:22px;height:22px;line-height:22px;border-radius:50%;background:${v >= 3 ? '#C6EFCE' : v === 2 ? '#FFF2CC' : '#EEF2F7'};color:${v >= 3 ? '#0A6B3B' : '#334155'}" title="One point each: 30%+ off the 52-week high, below the 200-day average, RSI 30 or lower, analyst upside 30%+, PEG 1 or lower">${v}</b>`, [['3 to 5', 3, 6], ['2', 2, 3], ['1', 1, 2], ['0', 0, 1]]],
   ['m', 'Momentum', 'Score Factors', s => s.P.m, sc100, S100], ['e', 'Earnings', 'Score Factors', s => s.P.e, sc100, S100], ['g', 'Growth', 'Score Factors', s => s.P.g, sc100, S100],
   ['p', 'Profitability', 'Score Factors', s => s.P.p, sc100, S100], ['b', 'Financial Health', 'Score Factors', s => s.P.b, sc100, S100],
   ['r1m', '1 Month', 'Performance', s => s.ret.r1m, v => pctc(v), RET], ['r3m', '3 Months', 'Performance', s => s.ret.r3m, v => pctc(v), RET], ['r6m', '6 Months', 'Performance', s => s.ret.r6m, v => pctc(v), RET],
@@ -89,7 +84,6 @@ const C = [
   ['rsize', 'Avg Move Size', 'Earnings', s => avg(mv(s).map(r => r[2] == null ? null : Math.abs(r[2]))), v => v == null ? '<span class="muted">—</span>' : v.toFixed(1) + '%', [['Under 3%', null, 3], ['3% to 6%', 3, 6], ['6% to 10%', 6, 10], ['Over 10%', 10, null]]],
   ['r30', 'Avg 30 Days After', 'Earnings', s => avg(mv(s).map(r => r[3])), v => pctc(v, 1), cuts([-10, 0, 10], '%')],
   ['rup', 'Reaction Days Up', 'Earnings', s => { const m = mv(s).filter(r => r[2] != null); return m.length ? m.filter(r => r[2] > 0).length : null; }, (v, s) => v == null ? '<span class="muted">—</span>' : v + ' of ' + mv(s).filter(r => r[2] != null).length, [['6 to 8', 6, 9], ['4 to 5', 4, 6], ['0 to 3', 0, 4]]],
-  ['cons', 'Analyst Consensus', 'Analysts', s => F(s, 'Analyst Consensus') || AN(s.t)[7], v => v ? `<b class="${CONS[v] >= 4 ? 'up' : CONS[v] <= 2 ? 'dn' : ''}" style="white-space:nowrap">${esc(v)}</b>` : '<span class="muted">—</span>'],
   ['up', 'Upside to Target', 'Analysts', s => FN(s, 'Analyst Price Target %'), v => pctc(v), cuts([-10, 0, 10, 25, 50], '%')],
   ['tgt', 'Avg Price Target', 'Analysts', s => num(AN(s.t)[0]), v => v == null ? '<span class="muted">—</span>' : '$' + v.toFixed(2)],
   ['na', '# Analysts', 'Analysts', s => num(AN(s.t)[9]), v => n1(v), [['20+', 20, null], ['10 to 19', 10, 20], ['3 to 9', 3, 10], ['Under 3', null, 3]]],
@@ -149,7 +143,7 @@ const PEX = {
 /* ---------- state ---------- */
 const FKEYS = C.filter(c => c[5]).map(c => c[0]);
 let ST = { q: '', th: '', sec: '', f: {}, cons: [], acc: [], ch: {}, pre: '', sort: [['ws', -1]], hide: [], open: false };
-const CHIPS = [['vgm', 'Zacks Style (VGM)', ['A', 'B', 'C', 'D', 'F']], ['gd', 'Guidance', ['Raised', 'Above Consensus', 'Maintained', 'In Line', 'Mixed', 'Lowered', 'Below Consensus', 'None Given']]];
+const CHIPS = [['gd', 'Guidance', ['Raised', 'Above Consensus', 'Maintained', 'In Line', 'Mixed', 'Lowered', 'Below Consensus', 'None Given']]];
 try { const o = JSON.parse(localStorage.getItem('tw_scr2_st') || 'null'); if (o) ST = Object.assign(ST, { hide: o.hide || [], sort: o.sort || ST.sort }); } catch (e) {}
 const save = () => { try { localStorage.setItem('tw_scr2_st', JSON.stringify({ hide: ST.hide, sort: ST.sort })); } catch (e) {} };
 const inB = (v, b) => v != null && (b[1] == null || v >= b[1]) && (b[2] == null || v < b[2]);
@@ -158,7 +152,7 @@ function pass(s, skip) {
   if (ST.sort && ST.sort.some(x => x[0] !== 't' && !CK[x[0]])) ST.sort = ST.sort.filter(x => x[0] === 't' || CK[x[0]]);
   if (ST.q && !(s.t + ' ' + s.n + ' ' + s.th).toUpperCase().includes(ST.q.toUpperCase())) return false;
   if (ST.th && s.th !== ST.th) return false; if (ST.sec && s.sec !== ST.sec) return false;
-  if (ST.cons.length && !ST.cons.includes(g(s, 'cons') || 'No rating')) return false;
+  
   if (ST.acc.length && !ST.acc.includes(g(s, 'acc') || 'No data')) return false;
   for (const [k, sel] of Object.entries(ST.ch || {})) if (sel.length && !sel.some(x => String(g(s, k) || 'None Given').toLowerCase() === x.toLowerCase())) return false;
   if (ST.pre) { const p = PRE.find(x => x[0] === ST.pre); if (p && !p[2](s)) return false; }
@@ -245,7 +239,7 @@ function panel() {
   const cs = ['Strong Buy', 'Moderate Buy', 'Hold', 'Moderate Sell', 'Sell', 'No rating'], ac = ['Yes', 'Steady', 'No'];
   /* fewer filter rows (Zev, Nov 24, 2026): the two analyst filters and Employees sit in the first row with Overview; the table's column groups are unchanged */
   return `<div class="s2-panel">${GROUPS.map(gn => { const L = C.filter(c => fgOf(c) === gn && c[5] && !NOF.has(c[0])).sort((x, y) => (x[0] === 'd1' ? -1 : 0) - (y[0] === 'd1' ? -1 : 0)); const ng = L.reduce((a, c) => a + (ST.f[c[0]] || []).length, 0); return L.length ? `<div class="s2-g"><h5>${esc(FH[gn] || gn)}${ng ? ` <button type="button" class="s2-clrg" data-clrg="${esc(gn)}">✕ Clear ${ng}</button>` : ''}</h5><div class="s2-fs">${L.map(ddHTML).join('')}</div></div>` : ''; }).join('')}
-    <div class="s2-pills">${(() => { const np = ST.cons.length + ST.acc.length + Object.values(ST.ch || {}).reduce((a, x) => a + x.length, 0); return np ? `<div style="justify-content:flex-end"><button type="button" class="s2-clrg" data-clrp>✕ Clear ${np} below</button></div>` : ''; })()}<div><span class="l">Analyst consensus</span>${cs.map(x => `<button type="button" data-cons="${x}" class="${ST.cons.includes(x) ? 'on' : ''}">${x}</button>`).join('')}</div>
+    <div class="s2-pills">${(() => { const np = ST.cons.length + ST.acc.length + Object.values(ST.ch || {}).reduce((a, x) => a + x.length, 0); return np ? `<div style="justify-content:flex-end"><button type="button" class="s2-clrg" data-clrp>✕ Clear ${np} below</button></div>` : ''; })()}
     <div><span class="l">Accelerating growth</span>${ac.map(x => `<button type="button" data-acc="${x}" class="${ST.acc.includes(x) ? 'on' : ''}">${x}</button>`).join('')}</div>
     ${CHIPS.map(([k, lab, V]) => { const have = new Set(S.map(s => String(g(s, k) || 'None Given').toLowerCase())); const vals = V.filter(v => have.has(v.toLowerCase())); return vals.length ? `<div><span class="l">${esc(lab)}</span>${vals.map(x => `<button type="button" data-ch="${k}" data-v="${esc(x)}" class="${((ST.ch || {})[k] || []).includes(x) ? 'on' : ''}">${esc(x)}</button>`).join('')}</div>` : ''; }).join('')}</div></div>`;
 }

@@ -7,7 +7,7 @@
 (function () {
 if (window.TWAG) return;
 const X = window.TWX || {}, { S = [], BY = {}, pxSeries } = X, app = document.getElementById('app'); if (!app) return;
-const TW = window.TW || {}, SHOW_PAID = (function(){try{return !!localStorage.getItem('tw_key')}catch(e){return false}})(), KEY = 'tw_agents', MAX = 20;
+const TW = window.TW || {}, SHOW_PAID = false /* Zev, December 30th, 2026: gone for everyone */, KEY = 'tw_agents', MAX = 20;
 const esc = X.esc || (s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])));
 const ok = v => typeof v === 'number' && isFinite(v), nz = v => { const n = v == null || v === '' ? NaN : +v; return isFinite(n) ? n : null; }, pos = v => (v = nz(v)) != null && v > 0 ? v : null;
 const get = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } }, put = a => { try { localStorage.setItem(KEY, JSON.stringify(a)); localStorage.setItem('tw_agents_at', String(Date.now())); } catch (e) {} };

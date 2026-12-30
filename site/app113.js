@@ -60,7 +60,10 @@ if (!KEY) {
   let tt; const run = () => { clearTimeout(tt); tt = setTimeout(() => { try { hide(document.getElementById('app') || document.body); } catch (e) { if (window.console) console.error(e); } }, 40); };
   new MutationObserver(run).observe(document.body, { childList: true, subtree: true }); window.addEventListener('hashchange', run); run();
 } else {
-  let tt; new MutationObserver(() => { clearTimeout(tt); tt = setTimeout(cnnCards, 150); }).observe(document.body, { childList: true, subtree: true });
+  /* Zev, December 30th, 2026: no Zacks / TipRanks / Zev Score columns in any screener or table, even for the owner.
+     The owner keeps them only on stock pages (#/stock/...) and the CNN card. */
+  let tt, th; const ownRun = () => { clearTimeout(th); th = setTimeout(() => { if (/^#\/stock\//.test(location.hash)) return; try { hide(document.getElementById('app') || document.body); } catch (e) {} }, 60); };
+  new MutationObserver(() => { clearTimeout(tt); tt = setTimeout(cnnCards, 150); ownRun(); }).observe(document.body, { childList: true, subtree: true }); window.addEventListener('hashchange', ownRun); ownRun();
 }
 window.TWOWN = { hide, merge, cnnCards };
 })();

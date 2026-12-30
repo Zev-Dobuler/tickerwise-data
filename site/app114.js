@@ -114,8 +114,26 @@ function earnings() { $$('#app table').forEach(t => { const hr = t.tHead ? t.tHe
   if (!hr.querySelector('[data-tg]')) orig[wi].insertAdjacentHTML('afterend', '<th data-tg="1">All-Round</th><th data-tg="1">Debt &amp; Cash</th>');
   [...t.rows].forEach(r => { if (r === hr || r.querySelector('[data-tg]') || r.cells.length !== H.length) return; const g = GR(tkOf(r)), c = r.cells[wi];
     if (c) c.insertAdjacentHTML('afterend', `<td data-tg="1">${g ? chip(g[11]) : '—'}</td><td data-tg="1">${g ? chip(g[6]) : '—'}</td>`); }); }); }
+
+/* Grades beside the score (Zev approved December 30th, 2026, brutal scan run 4 item 3): a one-line strip under the score
+   on phones (.ph-s) and inside the desktop score panel (.sp-score), on every stock tab. Tap = the full Scorecard. */
+const SCSS = `.tg-strip{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:8px 0 0;padding:8px 10px;border:1px solid #E2E8F0;border-radius:12px;background:#fff;text-decoration:none;color:#0B1B3F;font-size:13px;line-height:1.2;cursor:pointer}
+.tg-strip .tg-sl{font-weight:700;margin-right:2px}.tg-strip .tg-si{display:inline-flex;flex-direction:column;align-items:center;gap:2px;min-width:44px}
+.tg-strip .tg-si small{font-size:12px;color:#475569}.tg-strip .tg-g{display:inline-block;min-width:26px;padding:3px 6px;border-radius:7px;font-weight:800;font-size:14px;text-align:center}
+.tg-strip .tg-sr{font-size:13px;color:#334155;white-space:nowrap}.tg-strip .tg-sr b{color:#0B1B3F}.sp-score .tg-strip{margin-top:12px}`;
+function stripHTML(t, g) { const ar = g[11], ir = g[8] && g[9] ? `#${g[8]} of ${g[9]} in its industry` : '';
+  return `<span class="tg-sl">Grades</span>${NAMES.map((n, i) => `<span class="tg-si">${chip(g[i])}<small>${n}</small></span>`).join('')}<span class="tg-sr">All-Round <b>${esc(ar || '—')}</b>${ir ? ' · ' + esc(ir) : ''} ›</span>`; }
+function strip() { const m = /^#\/stock\/([A-Z0-9.\-]+)/i.exec(location.hash); if (!m) return; const t = m[1].toUpperCase(), g = GR(t); if (!g) return;
+  if (!$('#tg-scss')) { const c = document.createElement('style'); c.id = 'tg-scss'; c.textContent = SCSS; document.head.appendChild(c); }
+  const go = e => { e.preventDefault(); const to = () => { const c = $('#tw-gr'); if (c) c.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+    if (/^#\/stock\/[^/]+(\/overview)?\/?$/i.test(location.hash) && $('#tw-gr')) to(); else { location.hash = '#/stock/' + t; setTimeout(to, 900); setTimeout(to, 1800); } };
+  const mk = cls => { const a = document.createElement('a'); a.href = '#/stock/' + t; a.className = 'tg-strip ' + cls; a.dataset.t = t; a.setAttribute('aria-label', 'Tickerwise Grades for ' + t + ', open the Scorecard'); a.innerHTML = stripHTML(t, g); a.onclick = go; return a; };
+  const ph = $('#app .ph-s'); if (ph) { let x = ph.nextElementSibling; if (!(x && x.classList.contains('tg-ph'))) { $$('#app .tg-ph').forEach(e => e.remove()); x = mk('tg-ph'); ph.after(x); } else if (x.dataset.t !== t) { x.replaceWith(mk('tg-ph')); }
+    const xs = ph.nextElementSibling; if (xs) xs.style.display = getComputedStyle(ph).display === 'none' ? 'none' : ''; }
+  const sp = $('#app .sp-score'); if (sp) { const x = $('.tg-dk', sp); if (!x || x.dataset.t !== t) { if (x) x.remove(); sp.appendChild(mk('tg-dk')); } }
+}
 function route() { if (/^#\/how-we-score/.test(location.hash)) render(); }
 window.addEventListener('hashchange', () => { route(); setTimeout(stockPage, 400); setTimeout(stockPage, 1500); }); route();
-let tt; new MutationObserver(() => { clearTimeout(tt); tt = setTimeout(() => { stockPage(); compare(); earnings(); }, 120); }).observe(document.body, { childList: true, subtree: true });
+let tt; new MutationObserver(() => { clearTimeout(tt); tt = setTimeout(() => { stockPage(); strip(); compare(); earnings(); }, 120); }).observe(document.body, { childList: true, subtree: true });
 window.TWGR = { scorecard, GR, fit };
 })();
