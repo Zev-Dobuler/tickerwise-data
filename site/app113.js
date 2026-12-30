@@ -55,17 +55,22 @@ function hide(root) {
   /* stat tiles and number boxes: a short label leaf inside a small box */
   $$('span, small, p, div, em, b, dt', root).forEach(e => { if (e.children.length > 1) return; const s = txt(e); if (s.length > 40 || !LAB.test(s)) return; let box = e.parentElement; for (let k = 0; k < 3 && box && txt(box).length < 90; k++) { if (txt(box.parentElement || box).length >= 90) break; box = box.parentElement; } if (box && txt(box).length < 120 && box !== document.body && !box.matches('#app, main, section, .wrap')) box.style.display = 'none'; });
 }
+/* ---------- no other company's name in any sentence, for everyone (Zev, December 30th, 2026) ---------- the base page on Wix still writes a few ("informative trade · TipRanks"); links to articles stay */
+const NAME = '(?:tip ?ranks|zacks|marketbeat)(?:\\.com)?(?:[’\']s?)?', NS = NAME + '(?:\\s*(?:,|and|&|or)\\s*' + NAME + ')*', ANY = /tip ?ranks|zacks|marketbeat/i, RX = [new RegExp('\\s*\\(\\s*(?:source:?\\s*|from |via |by )?' + NS + '\\s*\\)', 'gi'), new RegExp('\\s*[·|,–—-]\\s*(?:source:?\\s*|from |via |by )?' + NS + '(?=\\s*(?:$|[·|,.;)]))', 'gi'), new RegExp('\\s*\\b(?:source:?|from|via|by|at|on)\\s+' + NS + '(?=\\s*(?:$|[·|,.;)]))', 'gi'), new RegExp(NS + '\\s*', 'gi')];
+const clean = t => { let o = t; RX.forEach(r => { o = o.replace(r, ''); }); if (/^[\s.·,]*$/.test(o)) return ''; if (/^\s*[a-z]/.test(o) && /^\s*[A-Z]/.test(t)) o = o.replace(/[a-z]/, c => c.toUpperCase()); return o; };
+function names(root) { const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); let n; while ((n = w.nextNode())) { if (!ANY.test(n.data)) continue; const p = n.parentElement; if (!p || p.closest('script,style,textarea,[contenteditable]') || (KEY && LAB.test(txt(p)))) continue; const v = clean(n.data); if (v !== n.data) n.data = v; }
+  $$('[title],[aria-label]', root).forEach(e => ['title', 'aria-label'].forEach(k => { const v = e.getAttribute(k); if (v && ANY.test(v)) e.setAttribute(k, clean(v).trim()); })); }
 if (!KEY) {
   const st = document.createElement('style'); st.textContent = '.zs-g,.zs-rk,.mi-pv{display:none!important}'; document.head.appendChild(st);
   /* a page with a moving picture (Compare) changes all the time: never push the clean-up back, run it at most every 0.3 seconds (Zev, December 30th, 2026) */
-  let tt = 0, was = 0; const run = () => { if (tt) return; tt = setTimeout(() => { tt = 0; was = Date.now(); try { hide(document.getElementById('app') || document.body); } catch (e) { if (window.console) console.error(e); } }, Math.max(40, 300 - (Date.now() - was))); };
+  let tt = 0, was = 0; const run = () => { if (tt) return; tt = setTimeout(() => { tt = 0; was = Date.now(); const R = document.getElementById('app') || document.body; try { hide(R); names(R); } catch (e) { if (window.console) console.error(e); } }, Math.max(40, 300 - (Date.now() - was))); };
   const still = m => !(m.target.closest && m.target.closest('svg, canvas'));
   new MutationObserver(M => { if (M.some(still)) run(); }).observe(document.body, { childList: true, subtree: true }); window.addEventListener('hashchange', run); run();
 } else {
   /* Zev, December 30th, 2026: no Zacks / TipRanks / Zev Score columns in any screener or table, even for the owner.
      The owner keeps them only on stock pages (#/stock/...) and the CNN card. */
-  let tt, th = 0; const ownRun = () => { if (th) return; th = setTimeout(() => { th = 0; if (/^#\/stock\//.test(location.hash)) return; try { hide(document.getElementById('app') || document.body); } catch (e) {} }, 150); };
+  let tt, th = 0; const ownRun = () => { if (th) return; th = setTimeout(() => { th = 0; try { names(document.getElementById('app') || document.body); } catch (e) {} if (/^#\/stock\//.test(location.hash)) return; try { hide(document.getElementById('app') || document.body); } catch (e) {} }, 150); };
   new MutationObserver(M => { if (!M.some(m => !(m.target.closest && m.target.closest('svg, canvas')))) return; clearTimeout(tt); tt = setTimeout(cnnCards, 150); ownRun(); }).observe(document.body, { childList: true, subtree: true }); window.addEventListener('hashchange', ownRun); ownRun();
 }
-window.TWOWN = { hide, merge, cnnCards };
+window.TWOWN = { clean, hide, merge, cnnCards };
 })();

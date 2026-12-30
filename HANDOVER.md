@@ -729,3 +729,4 @@ Last card on `#/alerts`: every alert that happened, newest first, kept until the
 - Stock chart (app103): 50-Day, 200-Day, Volume and RSI are the standard view for everyone. `C.v = 2` put them back once for people with older saved settings; after that each person's own choice stays.
 - Comparing with a stock on the stock chart shows the Tickerwise Score under each name and a Full Comparison button to `#/compare/A,B` (not for the S&P 500 or without a comparison).
 - The Agent Hunt tab in New Alert has the Agent Hunt robot.
+- `site/app113.js` `names()`: removes TipRanks, Zacks and MarketBeat from every sentence and tooltip on every page, for everyone, because the base files on Wix still write a few (for example "informative trade · TipRanks"). Links to articles stay.
