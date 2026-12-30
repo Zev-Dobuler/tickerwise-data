@@ -1,0 +1,217 @@
+@ALLE
+R|g|Sales Up 9.6%|Allegion makes locks, door hardware and electronic entry systems, with brands like Schlage. It sold about $1.2B in three months, 9.6% more than a year ago. Without the companies it bought, sales grew 7.2%.
+R|g|Office And School Buildings Led|Sales in North and South America were $942.4M, up 11.7%. Locks and doors for offices, schools, hospitals and data centers did best, with both more units and higher prices.
+R|m|Home Locks Grew Only On Price|Locks for homes brought in more money only because prices went up. The number of locks sold was about flat.
+R|m|Outside The Americas, About Flat|International sales were $230.2M, up 1.8%, but slightly down without currency moves and deals. A computer system problem from earlier in the year is now fixed.
+R|g|Profit Per Share Up 13%|Without one-time items, it earned $2.60 a share, 13% more than a year ago. It kept 24.7¢ of every $1 of sales as operating profit, a bit more than a year ago.
+R|g|Cash Back To Owners|It bought back $120M of its own shares and paid $46M in dividends. Cash from the business so far this year was $539.4M, up 11.2%.
+C|A Higher Forecast For 2026|It now expects sales to grow 9.5% to 10.5% this year, and profit per share of $9.05 to $9.10 without one-time items. The full 2027 forecast comes in February 2027.
+C|Prices Now Go Up Several Times A Year|Costs keep rising, so the company now raises prices several times a year instead of once. It still plans its usual big price increase in early February 2027.
+C|Data Centers Are A Growing Slice|Data centers are now about 5% of its business for non-home buildings, and growing fast. Doors and locks go in near the end of each building project.
+C|A Door Maker Joined|It bought the Overly Door Company in early October for about $90M, and put $40M more into Ambient.ai, a security software company.
+C|What Analysts Worried About|Analysts asked about costs and prices next year, weak home building, and new companies selling smart locks for homes. The CEO said home smart locks are a small part of sales.
+D|Bank of America|How much do you expect costs to rise next year, and how much will prices need to go up?|They would give the numbers in February 2027, only saying they plan for high inflation.|The size of next year's price and cost race stays unknown for now.
+S|One straight answer: asked what is driving growth in home locks, the CEO said plainly that it is price, and the number sold has been about flat.
+N|Sales growth of 9.5% to 10.5% in 2026
+N|Profit per share of $9.05 to $9.10 in 2026, without one-time items
+N|Its usual price increase in early February 2027, and the full 2027 forecast that month
+N|Cash from the business of 85% to 95% of adjusted profit
+G|Sales in three months, a year ago and now|$1.07B|$1.17B|g
+G|Profit per share without one-time items, a year ago and now|$2.30|$2.60|g
+OK|2.30|$2.60 minus the $0.30 increase the company gave
+@BG
+R|g|Sales Up 7%|Bunge buys, ships and processes crops like soybeans, wheat and canola into oils, meal and flour. It sold $23.8B in three months, against $22.2B a year ago.
+R|g|Profit Per Share Up|Without one-time items, it earned $2.56 a share, up from $2.27 a year ago. Counting everything, it earned $1.64, up from $0.86.
+R|g|Crushing Seeds Paid More|Turning soybeans into oil and meal earned more in North and South America. Canola and sunflower processing also did well, led by North America.
+R|m|Grain Trading Was Mixed|Grain trading earned more, but ocean shipping, sugar and wheat milling earned less.
+R|m|Cash Tied Up In Crops|Higher crop prices tied up more cash in stored crops. After $414M of dividends, about $250M of buybacks and new plants, only $77M was left over so far this year.
+C|Forecast Held|It still expects $9.25 to $9.75 of profit per share in 2026, without one-time items. Interest costs will be higher, $640M to $670M for the year.
+C|New Plants Are Starting|Three of its four big new plants are running. The last, an oil refinery in Westzaan, Netherlands, should start in the first three months of 2027. Bosses expect the new plants to add about $0.50 a share in 2027.
+C|Savings From The Viterra Deal|Bunge combined with the grain trader Viterra. Savings this year will be a bit over $200M. Savings should add about $0.50 a share in 2027, and working better together another $0.50.
+C|A Very Complicated Year|The CEO called it about as complicated a setup as anyone can remember: wars near the Black Sea and in the Middle East, weather, and changing US rules for fuel made from crops.
+C|What Analysts Worried About|Analysts asked why the range for the last three months of 2026 is so wide, when the cash tied up in crops comes back, and what 2027 could look like.
+S|One straight answer: asked why the forecast implies lower profit in the last three months of 2026, the CFO said it comes from higher interest costs and a slightly higher tax rate, while operating profit stays about flat.
+N|Profit per share of $9.25 to $9.75 in 2026, without one-time items
+N|Spending on plants near the top of its $1.5B to $1.7B range in 2026
+N|The Westzaan refinery starting in the first three months of 2027
+N|About $0.50 a share from new plants in 2027, plus about $0.50 from savings and $0.50 from working better together
+G|Interest cost forecast for 2026, before and now|$620M to $660M|$640M to $670M|r
+G|Profit per share without one-time items, a year ago and now|$2.27|$2.56|g
+E|What did not change: the 2026 profit forecast of $9.25 to $9.75 a share.
+@CRS
+R|g|A Record Start|Carpenter Technology makes special metal alloys, mostly for jet engines and planes. Operating profit was $196.4M in July to September 2026, up 28% from a year ago and a record for this quarter.
+R|g|Sales Up 5%|Not counting the extra charge it passes on for raw metal costs, sales grew 5% from a year ago. Sales to the plane and defense market grew 10%.
+R|g|Orders Keep Rising|Orders from the plane industry were up 25% from a year ago. Orders for engines were up 22%.
+R|g|Very High Profit Margin|Its main metals unit kept 37.7¢ of every $1 of sales as operating profit, matching last quarter's record despite heavy planned repairs.
+R|m|Defense Orders Fell|Defense orders dropped, because the companies that buy its metal lack clear government budget money to place orders.
+R|m|Cash Went Out This Quarter|Cash from the business was $52.8M, but it spent $77.7M on plants, so free cash was negative $24.8M. It also bought back $133.9M of stock.
+C|Next Quarter Looks Similar|It expects $192M to $197M of operating profit in October to December 2026, 24% to 27% more than a year earlier.
+C|Big Goals For 2029|For its fiscal year ending June 2029, it expects operating profit of $1.2B to $1.3B. A plant expansion is on budget and should be done by July 2027.
+C|Prices Keep Going Up|The CEO said new long contracts with plane customers all carry higher prices, because demand is far ahead of what the industry can make.
+C|The Boss Disputes The Gloom|Aerospace stocks have been weak in recent months. The CEO said he has not found anyone who can explain the worry, and the company will keep buying back stock.
+C|What Analysts Worried About|Analysts asked whether the quarter missed its forecast, how much more the plants can make, and when defense orders come back.
+D|Deutsche Bank|Where does the order backlog stand compared with the start of the year?|"Without giving a specific number", only that it keeps rising in all markets.|Outsiders cannot measure how fast orders are piling up.
+S|One straight answer: asked what caused a miss, the CEO said there was none to speak of. Results were 98% to 99% of the forecast, a gap of a couple of million dollars.
+N|Operating profit of $192M to $197M in October to December 2026
+N|Free cash of $400M to $430M in its fiscal year ending June 2027
+N|A tax rate near the low end of 20% to 22% for that year
+N|Operating profit of $1.2B to $1.3B in the fiscal year ending June 2029
+G|Main unit's profit margin, last quarter and now|37.7%|37.7%|g
+G|Sales in three months, a year ago and now|$0.73B|$0.80B|g
+@EQH
+R|g|Profit Per Share Up 19%|Equitable sells retirement savings products and life insurance, and controls the money manager AllianceBernstein (AB). Without one-time items, it earned $1.98 a share, 19% more than a year ago. Counting everything, net income was $1.1B, or $4.05 a share.
+R|g|Record Sales Of Its Main Annuity|Sales of an annuity that shields savings from part of a stock market drop, called a RILA, hit a record $4.2B. In retirement products, $1.1B more came in than went out.
+R|g|Advisers Brought In Record Money|Its financial advisers brought in a record $2.7B of new client money.
+R|g|AB Took In More Money|AllianceBernstein took in $6.6B more than clients pulled out. Its private loans and deals business grew 33% in a year to $105B.
+R|g|Money Back To Owners|It returned $320M to shareholders in buybacks and dividends, 59% of its earnings.
+R|m|More Customers Leaving Early|Higher interest rates helped sales, but more customers also ended their contracts early, the CFO said.
+C|A Giant Merger At Year-End|Equitable is merging with Corebridge, another big retirement insurer. It expected all approvals in the last three months of 2026 and to close at year-end. The top 500 leaders of the new company are already named.
+C|Savings From The Merger|It has already found over $100M a year of savings, mostly from fewer jobs, showing up in the first half of 2027. The goal is $500M in total.
+C|Higher Rates Mostly Help|Bosses said higher interest rates are good for them. Each half point rise is worth about $40M of yearly profit. Real estate investments do worse, though.
+C|A Small Business Sold|It sold its employee benefits business to The Hartford on October 1, 2026, because it was too small to compete.
+C|What Analysts Worried About|Analysts asked about higher interest rates, more customers leaving, competition for annuities, and a $37M accounting fix for earlier periods.
+S|One straight answer: asked whether the $1.8B of cash it expects this year includes the money from selling the benefits business, the CFO said simply that it does not.
+N|Profit per share growth of more than 15% in 2026, without one-time items
+N|$1.8B of cash sent up to the parent company in 2026
+N|Paying out 60% to 70% of earnings to shareholders
+N|Over $100M of yearly merger savings in the first half of 2027, $150M in the first year, $500M in all
+G|Retirement money in minus money out, last quarter and now|$1.7B|$1.1B|m
+G|AB private markets money, the target and now|$90B to $100B|$105B|g
+@GIS
+R|r|Sales Down 4%|General Mills makes Cheerios, Pillsbury, Totino's and Blue Buffalo pet food. Our SEC numbers show sales of $4.66B in September to November 2026, down from $4.86B a year ago. The call was questions only, so the bosses gave few results.
+R|r|Store Sales Still Falling|The incoming CEO said sales in stores were down 1%, and that she is not satisfied.
+R|m|Costs Keep Rising|Its main ingredient costs are rising about 6%, and trucking and factory costs are up too. It kept about 31¢ of every $1 of sales after making its food.
+R|m|Profit Lifted By Other Items|Our SEC numbers show net income of $0.84B, above its $0.57B operating profit, so items outside normal operations helped. The call did not explain them.
+R|m|Debt Is High|Debt is about 3.9 times its yearly cash profit, and the company wants it lower.
+C|A New Boss|Jeff Harmening steps down after 10 years as CEO. Dana McNabb, the chief operating officer, takes over and has already split the company into three more balanced parts.
+C|A Strategy Review|She is reviewing the strategy, will share early ideas at an investor conference called CAGNY, and the full plan during 2027.
+C|New Products Coming|Cheerios in a resealable Ziploc bag sold out online right away. Totino's pizza rolls get a better sauce and meltier cheese, and Blue Buffalo pet food gets new recipes.
+C|Price Rises On The Table|List price increases are being considered, along with new pack sizes and fewer discounts. Most of the effect comes in the fiscal year starting around June 2027.
+C|The Dividend Stays|Asked whether the dividend could be cut, the CFO said it stays at the present rate. It would only be a problem if they had to keep borrowing to pay it.
+C|What Analysts Worried About|Analysts asked about falling sales, high debt, rising costs and whether the dividend is safe.
+D|Goldman Sachs|How much of the $1B supply chain savings plan could come in the fiscal year starting around June 2027?|The CFO said he would "punt on that for now" and give the timing later.|Outsiders cannot yet tell when the big savings will show up.
+S|One straight answer: asked about Wilderness pet food, the incoming CEO said it is still down double digits and needs a full rework, which took 18 to 24 months for an earlier cat food fix.
+N|Full-year sales forecast kept, helped by Thanksgiving timing and discount timing
+N|Cash of at least 95% of profit for the fiscal year ending around May 2027
+N|Early strategy ideas at CAGNY, the full plan during 2027
+N|$3B of savings in all, $2B from usual cost cutting and $1B from supply chain changes, through fiscal 2030
+G|Sales in three months, a year ago and now|$4.86B|$4.66B|r
+G|Cash as a share of profit, first half and goal for the year|Below 70%|At least 95%|m
+@INVH
+R|g|Sales Up 6%|Invitation Homes owns single-family homes and rents them out. Our SEC numbers show revenue of $0.73B in three months, against $0.69B a year ago.
+R|m|Small Profit Rise On The Same Homes|Homes it owned a year ago earned 1.1% more after costs. Rent income grew 1.6%, but costs grew 2.5%.
+R|g|Rent Increases Got Better|Rents on new and renewed leases rose 3% on average, its best this year, up from 2.7% last quarter. Renewals rose 4.3%.
+R|m|New Renters Paid A Bit Less|New renters paid 0.2% less than the renter before them, which is normal for this time of year.
+R|m|A Hot Summer Cost Money|Repair and utility costs rose 4.9% because of extreme summer heat. 96.4% of homes were rented.
+R|g|Selling Homes, Buying Shares|It sold $833M of homes through September. In the past year it bought back nearly $1B of its own stock, 6% of its shares.
+C|Homes Worth More Than The Stock Says|Homes it sells fetch about $460,000 on average, but its share price values each home at only $280,000. So it uses home sale money to buy back stock. A new $500M buyback plan was approved.
+C|Renting Is Cheaper Than Owning|In its markets, renting a home costs over 1,000 dollars a month less than owning one, the company said.
+C|A New Housing Law|The government published draft rules for a new housing law, the 21st Century ROAD to Housing Act. Bosses are giving feedback, including on when they can buy new homes from builders.
+C|Forecast Nudged Up|Its main profit measure for landlords, core FFO, is now forecast at $1.94 to $1.98 a share for 2026, up a penny at the middle.
+C|What Analysts Worried About|Analysts asked whether higher interest rates make homes harder to sell, about rising unpaid rent, and why buybacks are not bigger.
+D|Mizuho|How much rent growth is already built in for 2027?|The CFO said they will hold that until they give the 2027 forecast.|Outsiders cannot yet see how 2027 starts.
+S|One straight answer: asked whether selling weaker homes lifted results for the remaining homes, the CFO said it had no real impact.
+N|Core FFO of $1.94 to $1.98 a share in 2026
+N|Home sales of $900M to $1B in 2026
+N|Buybacks under the new $500M plan when the stock trades well below home values
+N|The 2027 forecast in February 2027
+G|Average rent rise on new and renewed leases, last quarter and now|2.7%|3%|g
+G|Expected home sales for 2026, middle of range before and now|$850M|$950M|g
+OK|850|$950M middle now, minus the $100M increase
+@MAA
+R|m|Profit As Expected|MAA owns apartments across the southern US. Its main profit measure for landlords, core FFO, was $2.10 a share, in line with its forecast.
+R|r|New Renters Paid Less|New renters paid about 6% less than the renter before them. Renewals rose 5.3%. Together, rent changes were a touch better than a year ago.
+R|g|Few People Move Out|Only 39.6% of renters moved out over 12 months, a record low. Just 0.3% of rent went unpaid.
+R|m|Occupancy Steady|95.3% of apartments were rented, the same as last quarter.
+R|g|Upgrades Pay Off|It upgraded 2,040 apartments this quarter. Upgraded units rent for $114 more a month, about a 23% yearly return on the money spent.
+C|Forecast Cut|It cut its 2026 core FFO forecast by $0.04 at the middle, to $8.49 a share. Rent income from the same apartments is now seen down 0.25% for the year.
+C|Recovery A Bit Later|The CEO expects new renters to pay more than a year ago in October to December, one quarter later than hoped. October looked better than September.
+C|Too Many New Buildings In Some Cities|Charlotte is the worst: 19% of its apartments were built in three years. Some new buildings there offer 10 to 12 weeks of free rent.
+C|Fewer New Buildings Coming|Construction starts in its cities have been below normal for three and a half years, so new supply should keep shrinking in 2027.
+C|What Analysts Worried About|Analysts asked why the quarter fell short of the July forecast, whether the recovery in southern cities is stalling, and whether the dividend is safe.
+S|One straight answer: asked why results fell short of July's forecast, the CEO said new renters paid less than expected, more empty units had to be filled, and discounts rose.
+N|Core FFO of $2.12 to $2.24 a share in October to December 2026
+N|Core FFO of $8.43 to $8.55 a share for 2026
+N|8 to 12 more upgrade projects in 2027
+G|2026 core FFO forecast, middle before and now|$8.53|$8.49|r
+G|Expected 2026 rent income growth on the same apartments, middle before and now|0.1%|Minus 0.25%|r
+OK|8.53|$8.49 plus the $0.04 cut
+OK|0.1|minus 0.25% plus the 0.35 point cut
+@OHI
+R|g|Profit Up From A Year Ago|Omega owns nursing homes and senior housing and rents them to operators. Its main profit measure, AFFO, was $0.82 a share, and cash for dividends was $0.78. Both grew from a year ago but were flat from last quarter after asset sales.
+R|g|Revenue Up|Our SEC numbers show revenue of $0.34B in three months, against $0.31B a year ago.
+R|g|Tenants Cover Rent More Easily|Operators earned 1.67 times their rent, up from 1.65 times. 82.7% of beds were filled.
+R|g|A Big Buying Spree|It invested $181M in the quarter, and $946M more since then, mostly an $846M loan on 55 UK care homes that it plans to own later.
+R|g|A Bankrupt Tenant Replaced|The lease of bankrupt tenant Genesis was taken over by NewGen, which pays full rent of $13.3M a quarter. Omega got its $150M loan back.
+C|Florida Homes Get A New Tenant|32 Florida nursing homes moved to PACS, one of its biggest tenants, raising yearly rent by $26.1M to $58M. Omega paid a $90M fee to end the old lease.
+C|Forecast Raised|It now expects AFFO of $3.28 to $3.30 a share for 2026, up from $3.22 to $3.26.
+C|Running Homes Itself In The UK|It paid $48M to take over the running of 30 UK care homes. The CFO's math shows about a 26% yearly return on that money.
+C|First Call For The New CEO|Matthew Gourmand ran his first call as CEO. He said loans just to earn interest are like running on a treadmill, and Omega wants to own buildings.
+C|What Analysts Worried About|Analysts asked about the UK deal, higher interest rates, the election results and possible new nursing home rules.
+D|Scotiabank|What was rent coverage on the old Florida lease, and what is it now?|"We don't disclose coverages by operator", only that it was strong.|Outsiders cannot check how safe the higher rent is.
+S|One straight answer: asked whether it will sell new shares, the CFO said yes, at the current price it could issue stock to pay down its credit line.
+N|AFFO of $3.28 to $3.30 a share in 2026
+N|A dividend of $0.68 a share
+N|$306M of loans repaid in October to December 2026
+N|Paying off a $700M bond due April 1, 2027, perhaps with a bank loan and new shares
+G|2026 AFFO forecast, before and now|$3.22 to $3.26|$3.28 to $3.30|g
+G|Tenant earnings compared with rent, last report and now|1.65 times|1.67 times|g
+@RPM
+R|g|Record Sales|RPM makes coatings, sealants and paints, with brands like Rust-Oleum and Zinsser. It sold $2.22B in June to August 2026, up from $2.11B a year ago, a record for this quarter.
+R|g|Profit Per Share Up 5.3%|Without one-time items, it earned $1.98 a share, a record for this quarter.
+R|m|Costs Rose Faster Than Prices|Raw materials got more expensive faster than its prices rose. It kept about 41¢ of every $1 of sales after making its products, about a penny less than a year ago.
+R|g|Home Products Grew|Its consumer unit grew 5.2% without acquisitions, helped by more shelf space, new products and The Pink Stuff cleaners.
+R|r|Roofing Slowed|The construction products unit sold less without acquisitions. Schools and hospitals delayed projects, and a supplier shortage of a key chemical left it short of products.
+R|g|Debt Paid Down|Total debt fell $263M, and it returned $90.5M to shareholders in buybacks and dividends.
+C|Costs Climbing Again|It now expects raw material costs to rise 9% to 11% in September to November, up from 6% to 8%. It is raising prices and adding freight charges.
+C|Full-Year Forecast Trimmed|It now expects sales growth in the mid single digits, against 3% to 7% before, and cash profit growth in the mid single digits, against 5% to 10% before.
+C|Buybacks Will Continue|With the stock down, the CEO expects buybacks at current levels or higher. Debt is well below what it can carry.
+C|More Detail On November 9|The company promised more on its plans at an investor day on November 9, 2026.
+C|What Analysts Worried About|Analysts asked about weak school and hospital projects, rising costs, and whether price rises can keep up.
+D|Vertical|Was September better or worse than you expected?|They would give September only with the next results, saying nothing had changed in the outlook.|Outsiders got no early read on the new quarter.
+S|One straight answer: asked about price and volume, the CEO said prices rose about 2% overall, and construction products sold fewer units for the first time in a couple of years.
+N|Sales growth in the low to mid single digits in September to November 2026
+N|Price increases of 2.5% to 3.5% in September to November 2026
+N|$75M of overhead savings this fiscal year
+N|Getting back to 42% gross margins once the cost spike passes
+G|Expected raw material cost rise for September to November, before and now|6% to 8%|9% to 11%|r
+G|Full-year cash profit growth forecast, before and now|5% to 10%|Mid single digits|r
+@TRMB
+R|g|Sales Up 7%|Trimble makes software and precise positioning gear for construction, surveying, farming and trucking. It sold $967M in three months, 7% more than a year ago.
+R|g|Profit Per Share Above The Middle|It earned $0.86 a share without one-time items, above the middle of its forecast.
+R|m|Subscriptions Grew A Bit Slower|Yearly subscription revenue for its building and design software grew 13% without deals, against 14% in the first half.
+R|r|Farm Weakness|Its service that sends precise location signals to farm machines slowed sharply, especially in South America. Replacing a product made by another company with its own also cuts $20M of yearly subscriptions.
+R|m|A Bit Less Per Dollar|It kept 70.5¢ of every $1 of sales after the cost of making products, a little less than a year ago, because it sold more hardware.
+R|g|Strong Profit Margins|Profit before interest, taxes and write-downs was 28.8¢ of every $1 of sales, near the top of its forecast.
+C|Subscription Goal Cut|It now expects yearly subscription revenue to grow about 10% in 2026, down from 12% to 14% before.
+C|Profit Goal Nudged Up|It kept the middle of its 2026 sales forecast at $3.925B and raised profit per share to $3.66, about 17% growth.
+C|A Calendar Quirk In 2027|Its 2027 fiscal year has no January 1, the day many license renewals are counted. That moves about $90M of operating profit into 2028. Cost cuts of $80M to $90M should roughly make up for it.
+C|Trucking Unit Under Review|Asked about options for its transportation business, the CEO said it is business as usual and there is no set outcome or timeline.
+C|What Analysts Worried About|Analysts asked why subscription growth slowed, about Europe, and how AI features will be priced.
+S|One straight answer: asked whether AI will hurt profit margins, the CEO said they can pass on the costs, so at a minimum it is neutral.
+N|Sales of about $1.046B in October to December 2026, up 8%
+N|Profit per share of about $1.16 in October to December 2026, up 16%
+N|Cash profit margins of about 30% for 2026
+N|No slowdown in growth in 2027
+G|2026 subscription growth goal, before and now|12% to 14%|About 10%|r
+G|Building software unit profit margin goal, before and now|35%|36%|g
+OK|35|36% minus the 100 basis point increase
+@ZBRA
+R|g|Sales Up 22%|Zebra makes barcode scanners, label printers and handheld computers for warehouses and stores. It sold more than $1.6B in three months, 22.3% more than a year ago. Without the Elo Touch screens business it bought, sales grew 11.3%.
+R|g|Handheld Computers Led|Its devices for frontline workers grew nearly 35%, or 15% without the purchase, led by handheld computers.
+R|m|Memory Chips Cost More|Memory chips cost over $50M more than a year ago, and price increases covered about half. It kept 46¢ of every $1 of sales after making products, down from a year ago.
+R|g|Profit Per Share Up 28%|Without one-time items, it earned $4.95 a share, above the top of its own forecast.
+R|g|Cash And Buybacks|It made $661M of free cash so far this year, and bought back $75M of stock this quarter, more than $640M this year.
+C|Forecast Raised|It now expects sales growth of about 17% for 2026, two points more than before. For October to December it expects $5 to $5.40 a share.
+C|Prices Up About 15%|An October price increase lifts prices on handheld computers by about 15%. It should add about 1.5 points to 2027 sales growth.
+C|2027 Looks Strong|The CEO expects 2027 growth at the high end of its long-term range, as big shipping customers start replacing their devices.
+C|What Analysts Worried About|Most questions were about the cost and supply of memory chips, and whether customers bought early to beat price rises. The CEO said they did not.
+D|RW Baird|How big will the memory cost hit be in 2027?|The CFO said they have not said, and it is too early to give a number.|Investors cannot yet size next year's biggest cost risk.
+S|One straight answer: asked whether the strong handheld sales were customers buying ahead of price increases, the CEO said no, demand was broad across regions and industries.
+N|Sales growth of 10% to 14% in October to December 2026
+N|Profit per share of $5 to $5.40 in October to December 2026
+N|The full $145M memory cost hit covered in 2026
+N|Free cash of at least $1B in 2026
+G|Memory cost hit for 2026, before and now|$120M|$145M|r
+G|2026 sales growth forecast, before and now|About 15%|About 17%|g
+OK|15|17% minus the two point increase

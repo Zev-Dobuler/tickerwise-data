@@ -1,0 +1,223 @@
+@ARCC
+R|m|Earnings Slipped A Little|Ares Capital lends money to mid-sized private companies. Its core earnings were 46¢ a share, against 47¢ the quarter before. Fewer deals closed, so it collected fewer fees.
+R|r|Earnings Below The Dividend|It pays 48¢ a share each quarter but earned 46¢. Income left over from earlier years, $1.37 a share, covers the gap.
+R|g|Standard Profit Rose|Under standard accounting rules it earned 44¢ a share, up from 24¢ the quarter before. In dollars that was $319M.
+R|g|Few Bad Loans|Loans that stopped paying were 2.4% of the money lent, the same as last quarter and below its long-term average of about 3%.
+R|m|Lending Slowed|It made $2.1B of new loans, and the total lent dipped to $29.2B from $29.3B. Since the quarter ended it has made $1.1B more, with about $2.5B waiting.
+R|m|Value Per Share Steady|What it owns minus what it owes came to $19.31 a share, 4¢ less than three months earlier.
+C|Buying A Smaller Rival|Ares Capital agreed to buy MidCap Financial (MFIC), a similar lender with 229 borrowers. It pays less than the value MFIC puts on its own loans, and its manager Ares Management adds cash. Closing is about five or six months away.
+C|Most Of The Discount Is In A Few Loans|The boss said most MFIC loans are healthy. The price cut sits mainly in a small group of loans whose future is unsure.
+C|Higher Rates Help|Every 1 point rise in interest rates adds about 2¢ a share each quarter, the finance chief said. Borrowers earn about twice what they pay in interest, so the bosses think they can handle it.
+C|Software Loans Look Fine|Only one small software loan has stopped paying. The bosses called worries about loans coming due in 2028 overdone: about 10% of its loans come due that year.
+C|What Analysts Worried About|Most questions were about the MFIC deal: why the price is so low, whether bad loans come with it, and how much it really adds to earnings.
+S|One straight answer: asked if the fee rate changes on the loans it buys from MFIC, the boss said simply: "We do not."
+N|Keep paying 48¢ a share each quarter
+N|Close the MFIC purchase in about five or six months
+N|Keep debt between 0.9 and 1.25 times the owners' money
+N|About $2.5B of new loans waiting to close
+G|Core earnings per share, last quarter and now|47¢|46¢|m
+G|Standard profit per share, last quarter and now|24¢|44¢|g
+G|Debt for each $1 of owners' money, last quarter and now|1.12|1.06|g
+G|Money lent out, last quarter and now|$29.3B|$29.2B|m
+E|What did not change: it has paid a steady or rising dividend for 69 quarters in a row.
+@CF
+R|g|Sales Grew|CF makes nitrogen fertilizer from natural gas. It sold $1.86B in three months, against $1.66B a year ago.
+R|g|Big Profit|It earned $436M, or $2.87 a share. In the first nine months it earned about $1.8B.
+R|g|War Pushes Prices Up|Since fighting began in the Middle East in late February, the world lost about nine million tons of urea, a common fertilizer. Prices are about 10% higher than a year ago.
+R|g|Plants Ran Almost Full|Its plants making ammonia, the base of all its products, ran at 97% of what they can make this year.
+R|g|Cash For Owners|In the last 12 months it handed $1.3B to owners. It bought back about 6% of its shares in that time, and 22% over three years.
+R|r|One Plant Still Down|Its Yazoo City plant is being rebuilt. Its fixed costs, and ammonia bought from others to fill the gap, pushed costs up.
+C|Europe Is Shutting Plants|Close to 40% of Europe's fertilizer plants are off or slowed, because gas there is so expensive. The boss thinks some will close for good 12 to 18 months sooner than he expected.
+C|Supply Will Take Time To Return|Even if the Middle East fighting ended today, it would take four to six months for supply to flow normally again, the sales chief said.
+C|Farmers Are Buying|Fall orders for ammonia are among the biggest in 10 years, if the weather allows. It has already sold into the first three months of 2027.
+C|A New Plant Is Being Built|Blue Point, a new ammonia plant built with partners, should cost $3.7B and start making ammonia in 2029. CF pays 40% of it.
+C|What Analysts Worried About|Why fertilizer prices have not risen more with so much supply gone, and how long farmers can wait before they buy.
+D|BMO|Will insurance money for the Yazoo City rebuild in the next two quarters match this quarter?|That it is not giving numbers quarter by quarter. Over time, rebuild costs and insurance money should about cancel out.|Investors cannot tell yet how much this plant will weigh on cash in the coming months.
+S|One straight answer: asked when Yazoo City restarts, the boss said the plant starts ramping up in the first half of 2027, and should make ammonium nitrate again in the second half.
+N|About $1.3B spent on plants and equipment in 2026, $950M of it CF's own share
+N|Yazoo City ramping back up in the first half of 2027
+N|Carbon capture projects adding $400M to its normal yearly profit by 2030
+N|15% more nitrogen made per share by 2030
+G|Sales, against a year ago|$1.66B|$1.86B|g
+G|Profit, against a year ago|$353M|$436M|g
+G|Fertilizer price at New Orleans per short ton, a year ago and now|$360 to $380|About $430|g
+E|What did not change: Blue Point still costs $3.7B and still starts in 2029.
+@DOC
+R|g|Revenue Up|Healthpeak owns buildings for health care: doctors' offices, labs and senior housing. Revenue was $821M, against $706M a year ago.
+R|m|Small Profit Under Standard Rules|It earned $17M, after a $117M loss a year ago. By the measure property companies use, it made 44¢ a share.
+R|g|Labs Fill Up|Its lab buildings are 79.8% rented, 1.3 points more than three months earlier.
+R|g|Senior Housing Booms|Janus Living, its senior housing company, earned 26% more at the same homes than a year ago. Healthpeak owns 69% of it.
+R|g|Doctors' Offices Steady|It signed leases for 846,000 square feet, and 81.7% of tenants whose leases ended stayed.
+R|m|Buying Empty Buildings|It bought lab campuses that are only 41% rented. It expects a yearly return of 9% to 10% once they fill up, in two to three years.
+C|Forecast Raised Again|It raised its yearly forecast for the third time, to $1.76 to $1.78 a share.
+C|Biotech Money Is Back|Over $150B has flowed into biotech firms, the finance chief said, and that brings more renters.
+C|AI And Robots Rent Too|AI and robot makers now rent lab space too, most of all in San Francisco. Biotech is still over 75% of the renters it is talking to.
+C|Debt Will Cost More|It must refinance $1.4B of debt in 2027. That debt costs about 3% now, much less than new debt would.
+C|What Analysts Worried About|Why buy more empty buildings when labs are only about 80% full, and when the new leases start paying rent.
+D|BMO|Which tenants are known to be moving out, and is there news on unpaid rent?|That leasing goes well and tenants' finances have improved. He named no move-outs and gave no number.|Move-outs could cancel out some of the new leases.
+S|One straight answer: asked when the new lab leases pay, the finance chief said it takes 12 to 15 months to build out the space before rent comes in.
+N|Money from operations of $1.76 to $1.78 a share in 2026
+N|The new lab campuses fully rented in about two to three years
+N|A $500M loan drawn in the first three months of 2027 to help refinance debt
+N|Senior housing profit at the same homes up 16% to 19% this year
+G|Yearly forecast per share, last quarter and now|$1.74 to $1.76|$1.76 to $1.78|g
+G|Lab space rented, start of the year and now|77.1%|79.8%|g
+G|Profit, against a year ago|$117M loss|$17M profit|g
+OK|1.3|130 basis points is 1.3 points
+OK|1.74|the old range was 2¢ lower: $1.76 minus 2¢
+OK|77.1|79.8% minus the 270 basis points gained this year
+@EWBC
+R|g|Record Quarter|East West is a bank that serves many customers doing business between the US and Asia. It set records for revenue, loans and deposits. Revenue was $823M, against $778M a year ago.
+R|g|Profit Up A Little|It earned $382M, against $368M a year ago.
+R|g|More Deposits, Lower Cost|Customers added over $1.4B in deposits. Even so, the bank paid slightly less interest on them than the quarter before.
+R|g|Loans Grew 7%|Loans grew 7% in a year. Home loans did best, with nearly $400M of growth in three months.
+R|g|Low Costs|It spent only about 34¢ to earn each $1 of revenue.
+R|m|A Few More Problem Loans|Losses on loans fell to $22M from $27M. But a few more business loans were marked as at risk, and the bank took over some buildings from borrowers who stopped paying.
+C|The Rate Rise Helps|The central bank raised rates in September. The bank says each quarter-point rise brings about $2.5M more income a month.
+C|Knock On Every Door|The bank asks branch managers to walk their main streets and visit every business. That brought in more checking accounts that pay no interest. Those are now over 26% of deposits.
+C|Fees Grow Fast|Fees from investing, deposits and currency trades grew 11% in nine months. It expects more than 10% for the full year.
+C|Slow On AI|The boss called the bank an "early follower" on AI: it copies ideas that work elsewhere. Spending on computers and software still rose 21% in a year.
+C|What Analysts Worried About|Will deposits cost more as rates go up? And why did some business loans get riskier?
+D|Wells Fargo|How generous will the special deposit offers around Lunar New Year be this time?|That guidance for 2027 comes in 2027. He said today's offers are at the right level.|These offers bring in a lot of deposits each year and set what the bank pays for money.
+S|One straight answer: asked if a rate rise would push income toward the top of the forecast, the finance chief said: "That's correct."
+N|Income from lending up 9% to 10% in 2026
+N|Fee income up more than 10% in 2026
+N|Loans up 6% to 8% in 2026
+N|Loan losses of 15 to 20 cents for every $100 of loans in 2026
+N|A dividend of 80¢ a share this quarter
+G|Loan losses, last quarter and now|$27M|$22M|g
+G|Money set aside for bad loans, last quarter and now|$33M|$45M|r
+G|Revenue, against a year ago|$778M|$823M|g
+@GPC
+R|m|Sales Up 4%|Genuine Parts sells car parts, mostly under the NAPA name, and factory parts through Motion. It sold $6.5B, about 4% more than a year ago.
+R|g|Factory Parts Did Best|Motion sold $2.4B, up 6%. Its profit before interest, taxes and wear-and-tear rose 11% to $317M.
+R|r|Car Parts Felt Fuel Prices|Diesel costs 50% more than a year ago and gasoline 30% more, so people buy less, most of all in stores. North American car parts kept 7.6¢ of every $1 as profit, less than a year ago.
+R|m|Profit About Flat|Leaving out one-time costs, it earned $2.07 a share, 5% more than a year ago. Under standard rules it earned $224M, against $226M a year ago.
+R|r|The War Costs Money|The company says the Iran conflict cost it $16M in the quarter, mostly in freight, fuel and rent.
+R|m|Shops Buy, People Don't|NAPA sales to repair shops grew about 4%, while sales to people fixing their own cars fell about 3%.
+C|Splitting In Two|Genuine Parts will split into two companies, car parts and Motion, in the first three months of 2027. The work is on track.
+C|Iran Hurts All Year|The finance chief expects the conflict to last the rest of 2026. It now expects $30M to $40M of extra costs in the second half.
+C|Toward The Low End|It narrowed its profit forecast and expects to finish the year near the bottom of it.
+C|Cutting Costs|It has spent about $200M this year on restructuring and saved $105M so far.
+C|What Analysts Worried About|Why car parts make less profit even with higher sales, and how fast each company can grow after the split.
+D|UBS|With factory parts strong and car parts under pressure, does that change how fast each company can grow profit after the split?|That this would be answered at the investor days in December, not on this call.|Owners will soon hold two separate companies and need to know what each can earn.
+S|One straight answer: asked how much higher prices will be for the rest of the year, the finance chief said about 2.5%.
+N|Adjusted profit of $7.50 to $7.75 a share for 2026, near the low end
+N|The split done in the first three months of 2027
+N|Sales in the last three months of 2026 growing much like the quarter before
+G|Extra costs from Iran in the second half of 2026, forecast before and now|$20M to $30M|$30M to $40M|r
+G|Boost from higher prices this year, expected before and now|About 2%|About 2.5%|m
+G|Sales, against a year ago|$6.26B|$6.52B|g
+E|What did not change: the split is still planned for the first three months of 2027.
+@IP
+R|m|Sales Flat|International Paper makes cardboard boxes and the paper for them. It sold $6.20B, against $6.22B a year ago.
+R|r|A Big Loss Under Standard Rules|Under standard accounting rules it lost $1.13B, mostly from a $1.38B write-down of businesses it bought in the past. The call did not talk about this.
+R|g|Better Than Last Quarter|Its profit before interest, taxes and wear-and-tear, leaving out one-time items, rose to $843M. It kept 13.6¢ of every $1, nearly 4¢ more than the quarter before.
+R|g|Higher Box Prices Stick|In North America, prices brought in $141M more than the quarter before. Profit there rose 56% to $663M.
+R|r|Cash Went Out|It spent $267M more cash than it brought in. It had to rebuild its stock of paper after a winter storm.
+R|m|Fewer Boxes Shipped|It shipped about 2% fewer boxes than a year ago. The company says the whole market did one point worse.
+C|Europe Becomes Its Own Company|The European business, DS Smith, will become a separate company. International Paper keeps about 20% of it.
+C|Twenty Plants Closed|It has closed 20 box plants and mills in the US. Next year it sells the land and stops paying their leftover costs.
+C|Customers Are Careful|The boss says demand is flat because prices rise and families on middle and low incomes feel squeezed. Over time he expects demand to grow half a point to one point a year.
+C|Still Aiming For 20¢|The boss still believes North America can keep 20¢ or more of every $1 as profit before interest, taxes and wear-and-tear. He gave no date.
+C|What Analysts Worried About|How much of next year's gain comes from cost cuts, and how hard higher prices hit demand.
+D|Bank of America|How much did cost cuts add in North America this year, and what could they add in 2027?|That analysts can piece it together from the company's past slides. He would not put one number on cost cuts.|Cost cuts are a big part of the plan to raise profit.
+D|Citi|How much did weak West Coast farm demand cut box sales?|That the company has not broken that out.|Without that number, it is hard to tell a passing problem from a lasting one.
+S|One straight answer: asked if the September price rise could come in faster than planned, the boss said: "No."
+N|North American profit before interest, taxes and wear-and-tear of $2.27B to $2.31B in 2026
+N|Spare cash of about $100M to $200M in 2026
+N|Box sales beating the market by about 2% this year
+N|The September price rise fully in place around the end of March 2027
+N|About the same spending on North American plants in 2027
+G|North American profit forecast for 2026, middle of the range|Last quarter's number|About $110M lower|r
+G|Profit kept per $1, last quarter and now|About 9.6¢|13.6¢|g
+G|Sales, against a year ago|$6.22B|$6.20B|m
+OK|4|nearly 400 basis points is nearly 4 points
+OK|9.6|13.6% minus nearly 400 basis points
+@MAS
+R|m|Sales Up 3%|Masco makes Delta faucets and Behr paint. It sold $1.97B, 3% more than a year ago.
+R|g|Profit Jumped|Operating profit grew 13% to $351M. Profit per share grew 23% to $1.19.
+R|g|Faucets Led|Plumbing sales in North America grew 8%. Higher prices added 5% to plumbing sales, and plumbing profit grew 25% to $256M.
+R|m|Paint Was Flat|Paint sales did not grow. Paint profit stayed about the same at $126M.
+R|r|Weak Abroad|Plumbing sales outside North America fell 5%, or 1% leaving out a business it sold. China is a drag.
+R|g|Cash For Owners|It gave $322M back to owners in three months, through dividends and buying back shares.
+C|A Higher Forecast|Masco raised its profit forecast for 2026 to $4.65 to $4.75 a share. The boss said this comes from running the business well, not from tariffs.
+C|Costs Keep Rising|Materials and freight cost a mid-single-digit percent more this year. Plumbing feels new costs about two quarters later, paint about one quarter later.
+C|Tariff Money Back|It expects about $85M back from tariffs it paid. Part of that goes into its brands and digital work.
+C|Saunas Are Small But Growing|Only about 1% of US homes have a sauna. Masco sells them and calls this an early trend.
+C|What Analysts Worried About|Why profit drops at the end of the year, and whether rising costs hurt early 2027.
+D|Truist|Were price increases in North America different from total plumbing?|That the company does not give that breakdown. North American plumbing sales rose 8%.|Without it, readers can't see how much growth came from more sales and how much from higher prices.
+D|Vertical Research|How big a share of costs is freight?|That the company has not shared that, and that it is not a big driver.|Fuel costs are high, so freight matters.
+S|One straight answer: asked if one-time tariff gains lifted the numbers, the boss said the higher forecast is "entirely driven" by how the business runs.
+N|Profit of $4.65 to $4.75 a share in 2026
+N|Keep 18¢ to 18.5¢ of every $1 as operating profit in 2026
+N|About $1B for buying back shares or other companies in 2026
+N|Plumbing keeps about 20¢ of every $1 as profit this year
+G|Profit forecast for 2026, per share|$4.40 to $4.60|$4.65 to $4.75|g
+G|Operating profit per $1 of sales, forecast for 2026|About 18¢|18¢ to 18.5¢|g
+G|Paint profit per $1 of sales, forecast for 2026|About 19¢|About 19.5¢|g
+E|What did not change: sales for 2026 should still grow by a low single-digit percent.
+@OWL
+R|g|Fee Earnings Up 15%|Blue Owl manages money for big investors and wealthy families. It lends to companies and owns buildings and data centers. Fee earnings grew 15% over 12 months, to 27¢ a share this quarter.
+R|g|More Money To Manage|It manages $330B, 12% more than a year ago. It raised $12.6B in three months and $49B in a year.
+R|g|Earnings Beat The Dividend|By its own measure it earned 24¢ a share and paid 23¢.
+R|r|Little Profit Under Standard Rules|Under standard accounting rules, profit was only $20M, against $6M a year ago. Its own measure leaves out costs like $192M of pay in shares.
+R|g|Money Waiting|$36B is promised but not yet invested. Once invested, it should bring about $400M a year in fees.
+R|m|Lending Shrank A Bit|In direct lending, more loans were paid back than new ones made, so the amount lent dipped slightly.
+C|Rates Went The Wrong Way|At the start of 2026 the market expected the central bank to cut rates. It raised them in September instead.
+C|Data Centers Are Not A Bet On AI|It builds data centers for big tech firms on 15 to 20 year leases. The finance chief said its risk is Microsoft, Amazon and Meta paying rent, not AI.
+C|Fewer Investors Want Out|Requests to pull money from OCIC, its lending fund for individuals, fell for the second quarter in a row. Over 90% of its 90,000 owners stayed fully invested.
+C|Big Investors Came In|Large institutions and insurers gave about 70% of the money raised in the last year. The finance chief warned the next quarter will not be as strong.
+C|What Analysts Worried About|Whether worries about AI and data centers keep investors away, and how many investors still want their money back.
+W|Beat 2026 fee earnings of $1.02 a share and earnings of 89¢ a share|Still confident it will beat both|g|On Track
+W|Management fees grow faster in 2027 than in 2026|Still expects that|g|On Track
+N|Earnings above the dividend again this quarter and through 2027
+N|Keep a bit more than 58.5¢ of each $1 of fees as profit in 2026
+N|Less pay in shares in 2027 than in 2026
+N|Raise $10B for its new data center fund by about the middle of 2028
+G|Fee profit per $1, forecast and so far this year|58.5¢|58.6¢|g
+G|Revenue, against a year ago|$728M|$807M|g
+G|Standard profit, against a year ago|$6M|$20M|m
+@SOFI
+R|g|Sales Up 44%|SoFi is an online bank and lender. Its revenue grew 44% to $1.4B.
+R|g|Record Profit|It earned $241M under standard rules, against $139M a year ago. By its own measure it earned $243M, or 18¢ a share.
+R|g|17.1 Million Members|It added a record 1.2 million members and now has 35% more than a year ago. They hold 26.7 million products.
+R|g|Record Loans|It made $16.9B of loans in three months. $12.6B of that were personal loans.
+R|m|Tech Business Shrank|Its tech business, which runs banking software for other firms, brought in $87M, less than a year ago because a big client left. Without that client it grew 18%.
+R|m|Loan Losses Steady|About 3.4% of personal loans go bad each year. The company says that is in line with its plans.
+C|A Bigger Forecast|It now expects $5.04B of revenue in 2026, above its earlier $4.75B to $4.85B.
+C|An Early Look At 2027|It already gave a 2027 forecast: $6.4B of revenue and 90¢ a share of profit. The bosses said no money from selling new shares is needed.
+C|Rates Went Up, Not Down|Its 2026 plan assumed two rate cuts. Rates went up instead, and it still grew.
+C|100 Million Products By 2030|The boss aims for 100 million products by the end of 2030, about four times today.
+C|What Analysts Worried About|Whether personal loans have grown too fast, and how SoFi pays for its loans as rates move.
+D|Scotiabank|How much of the tech business's 25% growth next year comes from outside clients and how much from SoFi's own products?|That he doesn't look at the business that way. He gave no split.|Outside clients show whether other firms really want the software.
+S|One straight answer: asked why his own math gave a higher 2027 number, the finance chief said simply that company-wide costs go up a bit.
+W|1 million SoFi Plus members, a paid membership, by the end of 2027|Growth this quarter was below plan, but the boss still holds the team to it|m|Behind, Still The Goal
+N|Revenue of $6.4B in 2027, 27% more
+N|Profit of $1.28B in 2027, or 90¢ a share
+N|About $1.375B of revenue this quarter
+N|100 million products by the end of 2030
+G|Revenue forecast for 2026|$4.75B to $4.85B|$5.04B|g
+G|Profit per share forecast for 2026|60¢|61¢|g
+G|Products per member, a year ago and now|1.47|1.56|g
+@TYL
+R|g|Sales Grew|Tyler sells software to cities, counties and states. It took in $648M, against $596M a year ago.
+R|g|Cloud Sales Up 21%|Money from software it runs online for clients grew 21.2%. Without businesses it bought, growth was 16%.
+R|g|Record Spare Cash|It kept a record $277M of cash after its costs.
+R|g|Profit Up|It earned $95M, against $84M a year ago.
+R|g|Buying Back Shares|It spent $369M on its own shares in three months. This year it has bought back about 8.5% of its shares.
+R|m|Deals Signed Later|Some big contracts were signed later in the year than planned, so less money from them shows up this year.
+C|Moving Clients To The Cloud|Tyler wrote to clients still running its software on their own computers, asking them to plan a move to its online version. Its sales reps have talked with over 1,500 of them.
+C|AI Only In The Cloud|New AI features will only come in the online version. About 300 deals so far include AI.
+C|Shorter Contracts|New online contracts now last a little over two years, against about three years a year ago. That makes signed orders look smaller.
+C|A Big Deal In October|In October it signed probably its largest finance software deal in several years, and a whole state court system agreed to move to its cloud.
+C|What Analysts Worried About|Why cloud revenue growth slowed while orders grew, and when more clients will move to the cloud.
+D|JPMorgan|Will cloud growth speed up in 2027 as big deals close?|That the company is not ready to give any guidance for 2027. He listed good trends but no number.|Faster cloud growth is the main reason to expect more profit later.
+S|One straight answer: asked how much revenue in the last three months of 2026 comes from recent purchases, the finance chief said about $8M to $9M, mostly from FTR.
+N|Cloud revenue growing about 20% a year through 2030
+N|More clients moving to the cloud in 2027
+N|Real money from its new AI tools starting in the second half of 2027
+G|Length of new online contracts, a year ago and now|About 3 years|A little over 2 years|m
+G|Sales, against a year ago|$596M|$648M|g
+G|Profit, against a year ago|$84M|$95M|g
+E|What did not change: its forecast for profit per share in 2026 stayed the same.
