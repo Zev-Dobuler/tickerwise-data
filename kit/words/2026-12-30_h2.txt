@@ -1,0 +1,177 @@
+@FIX
+B|Work Is Already Signed|Comfort Systems puts heating, cooling and electricity into big buildings. Signed work not yet done reached $17.8B, 90% more than a year ago. That is more than one year of sales.
+B|Data Centers Need Exactly This|AI computers get hot and need a lot of power. Technology customers now bring 59% of its sales, up from 42%. It also builds parts of buildings in its own factories, and will have about 6 million square feet for that by the end of 2027.
+B|Profit And Cash Rise Fast|It earned $13.91 per share last quarter, up from $8.25. In nine months it had $2.05B of spare cash, and it owes almost nothing.
+R|Too Much Depends On Data Centers|If big tech companies build less, its best customers disappear first. On November 4th, 2026 data center stocks fell, and this one lost 15% in a day.
+R|A Pause Would Show Late|Signed work can hide a slowdown for a while. Analysts already ask if huge orders now mean fewer orders later.
+R|The Money Boss Leaves|Bill George helped found the company and retires after the 2026 results. The chief accountant takes over, so it is a planned change, but still a change.
+K|china|It works on buildings in the US. China hardly matters.
+K|tariffs|Import taxes make pipes, cables and machines more expensive. It often buys early or writes price changes into its contracts.
+K|ai|This is its biggest risk. Data centers for AI bring most of its growth. If they stop building, it feels that at once.
+K|rates_high|It has almost no debt. But when loans are expensive, customers may build less.
+K|rates_low|Lower rates would help customers build more.
+K|rare|It needs copper and steel, not rare materials. Some machines arrive late.
+K|comp|Many companies do this work. Good electricians and plumbers are hard to find, and it already has them.
+K|policy|Some states argue about new data centers. The boss said this has not delayed its work so far.
+K|recession|Offices, schools and factories get built less in bad times. Its signed work would soften the start.
+K|funding|It had $2.2B in cash and about $0.1B of debt at the end of September 2026.
+K|concentration|Its biggest customer was almost 13% of sales in 2025, and technology as a whole is 59%.
+K|valuation|About 26 times its yearly profit is a lot for a building company. The price needs data centers to keep growing.
+@ESLT
+B|The Biggest Order In Its History|In December 2026 Germany ordered missiles and a factory to make them, for about $4.9B. That is more than half a year of sales in one signature, and the work runs for up to ten years.
+B|Not Only Israel|Elbit makes drones, radios, lasers and ammunition. It had $33B of signed orders at the end of September 2026, before the German deal. About 74% of that comes from outside Israel.
+B|More Is Left From Each Sale|It kept 10.3¢ of every $1 as operating profit last quarter, up from 8.9¢. It brought in $276M of spare cash, against $101M a year ago.
+R|Peace Could Slow It Down|Much of its growth came with wars. If they end, Israel may buy less ammunition. Israel was 38% of sales last quarter.
+R|Politics Can Close Doors|Some people in Europe don't want their governments to buy from Israeli weapon makers. One new government can change a plan.
+R|The Stock Is Expensive|It costs about 59 times its yearly profit. At that price, good news is expected, and late deliveries would hurt.
+S|Quarterly results, November 17th, 2026|https://www.sec.gov/Archives/edgar/data/1027664/000102766426000025/esltq320266k.htm
+S|German missile order, December 17th, 2026|https://www.sec.gov/Archives/edgar/data/1027664/000117891326005760/exhibit_1.htm
+K|china|China is not a customer that matters here.
+K|tariffs|It sells to the US too and has factories there. Import taxes are a small worry.
+K|ai|It uses AI in its drones and weapons. That is a chance more than a danger.
+K|rates_high|It has little debt, and its interest costs fell last quarter.
+K|rates_low|Nothing to worry about here.
+K|rare|Lasers, drones and missiles need special parts and materials. It says it has overcome its supply problems.
+K|comp|Big American and European weapon makers want the same orders. Weapons tested in real wars help Elbit sell.
+K|policy|This is its biggest risk. Its customers are governments, and wars, elections and boycotts decide what they buy.
+K|recession|Governments buy weapons in bad times too.
+K|funding|It had about $1.3B in cash and short investments and $0.3B of debt at the end of September 2026.
+K|concentration|Israel's defense ministry is its biggest customer. New orders from Europe make that less of a problem.
+K|valuation|About 59 times its yearly profit is high. The big order book explains part of it, not all.
+@RKLB
+B|Its Small Rocket Works|All 26 flights of 2026 were a success, a new record. It has signed for more than 100 more launches.
+B|It Builds The Satellites Too|About half of its signed work is for spacecraft and their parts. In December 2026 it won a $591M order for 160 satellites. One customer can get the satellite and the ride from the same company.
+B|A Network That Brings In Money|On December 17th, 2026 it finished buying Iridium, a satellite phone network. That adds customers who pay all the time, not only when a rocket flies.
+R|The Big Rocket Is Late|Neutron should have flown in 2026. Part of a fuel tank had flaws, so the first flight is now planned for 2027. The boss would not name a month. Every delay costs money.
+R|It Still Loses Money|It lost $0.12 per share last quarter, more than the $0.08 of the quarter before. The money boss said real spare cash has to wait until Neutron is in production.
+R|Owners Get A Smaller Slice|It sold many new shares to pay for growth, and gave more to the owners of Iridium. The number of shares rose about 20% in a year even before that. Iridium also brought about $1.8B of debt.
+K|china|It is an American space company and doesn't need China as a customer.
+K|tariffs|Metals and parts can get more expensive. Refunds of import taxes helped it earlier in 2026, and they are gone.
+K|ai|Some hope for computers in space. That is still an idea, not a business.
+K|rates_high|It took over about $1.8B of loans with Iridium. Stocks without profit also suffer more when rates rise.
+K|rates_low|Nothing to worry about here.
+K|rare|It buys some parts from only one supplier and keeps extra stock of them.
+K|comp|SpaceX is far bigger and cheaper per pound. Rocket Lab is strong in small launches, but Neutron must prove itself.
+K|policy|The US government is a customer and also gives the permits to fly. Budget fights can delay orders.
+K|recession|Governments keep buying in bad times. Young satellite companies may run out of money.
+K|funding|It had about $4.7B in cash and investments at the end of September 2026, and Iridium took a big part of it. It is still losing money.
+K|concentration|Governments and a few satellite companies place the big orders.
+K|valuation|About 41 times its yearly sales is a very high price, even after the stock fell far below its high. Investors pay for a rocket that hasn't flown.
+@ALAB
+B|AI Chips Must Talk To Each Other|Astera makes the chips that carry data between AI chips in big computers. The more AI chips work together, the more of these they need. Sales rose 154% last quarter.
+B|It Sells More Per Machine|It can earn over $1,000 per AI chip in the busiest machines, and wants to double that with each new generation. A second big cloud company started taking its newest chips.
+B|A Lot Is Left From Each Sale|It kept about 72¢ of every $1 after making its chips. It has about $1.4B in cash and short investments and almost no debt.
+R|One Customer Is Half The Business|One customer was 53% of sales last quarter. If it buys less, or makes such chips itself, nothing can fill that hole quickly.
+R|New Rules For Chip Exports|In December 2026 Congress agreed on stricter rules for selling chips to China. The stock fell on two days in a row, 6.7% and 7.2%.
+R|Any Bad News Hits Hard|On November 5th, 2026 it lost almost 20% in a day, two days after great results. At this price, great is what everybody expects.
+K|china|Most of its machines stand in Taiwan. Trouble between China and Taiwan would hit it hard.
+K|tariffs|Chips cross many borders before they reach a customer. Import taxes could make that more expensive.
+K|ai|Almost everything it sells goes into AI computers. If cloud companies stop buying them, its sales fall.
+K|rates_high|It has almost no debt. But expensive growth stocks usually fall more when rates rise.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs no large amounts of rare materials, but some parts come from a single supplier.
+K|comp|Much bigger chip makers want this business too, and its customers could design their own chips.
+K|policy|The new US rules on chip exports may change where its customers can sell.
+K|recession|What counts is how much a few cloud companies spend. If they save, it suffers.
+K|funding|It makes spare cash and has almost no debt.
+K|concentration|One customer was 53% of sales last quarter. In 2025 the top three were about 86%.
+K|valuation|About 77 times its yearly profit is very high. Growth must stay fast for years.
+@CRWV
+B|Customers Have Signed For Years|CoreWeave rents out AI computers. Signed work not yet delivered was about $133B at the end of September 2026, up 138% in a year.
+B|Prices Went Up|It raised prices about 25% in July 2026 and another 10% later. Even older chips now rent for more than in their first contracts.
+B|Money Still Comes In|It expects about $9B from customers in advance within three months. In December 2026 it also got a $4.3B loan and sold $3B of new shares to one investor.
+R|A Mountain Of Debt|It owed $47.5B at the end of September 2026, and almost $11B must be paid back in 2027. Interest alone cost $846M last quarter, more than its operating profit.
+R|If AI Slows, It Still Must Pay|It spends $37B to $39B in 2026 to earn about $13B of sales. Its computers must stay rented. In December 2026 a report about weaker sales at OpenAI pushed the stock down 12% in one day.
+R|Owners Get A Smaller Slice|The number of shares rose about 46% in a year. The sale in December 2026 can add up to 17.6% more.
+K|china|Its AI chips are made in Taiwan. If they can't be delivered, it can't grow.
+K|tariffs|Import taxes make servers and building material more expensive.
+K|ai|This is all it does. If companies need less AI computing, nothing else is there to help.
+K|rates_high|This is a very big risk. It pays 7.9% on average for its debt, and it needs to borrow more all the time.
+K|rates_low|Lower rates would help it a lot.
+K|rare|Power for its data centers is the harder thing to get, not rare materials.
+K|comp|Amazon, Microsoft and Google rent out AI computers too, and they have far more money. Nebius does the same.
+K|policy|Some states argue about data centers and the power they use. That can delay new ones.
+K|recession|Big customers have signed contracts, but young AI companies may not be able to pay in hard times.
+K|funding|This is its biggest risk, together with AI. It spends far more than it earns and lives on loans, new shares and money paid in advance.
+K|concentration|Two customers brought 54% of its sales last quarter.
+K|valuation|It has no profit, so the price rests on hope. It expects a profit by its own count only in the first half of 2028.
+@DXCM
+B|A Sensor You Wear Every Day|Dexcom makes small sensors that show people with diabetes their blood sugar all day. They must be replaced again and again, so customers come back. Sales rose 11% last quarter.
+B|Many More People Could Use It|Medicare may soon pay for some people with type 2 diabetes who don't take insulin. In Dexcom's own study, the sensor clearly improved their blood sugar.
+B|It Keeps More Of Each Sale|After making its sensors it kept 65¢ of every $1, up from 61¢. It bought back $1B of its own shares in 2026 and has a plan for another $1B.
+R|Medicare Was Less Generous Than Hoped|The first draft of December 3rd, 2026 pays only after three months on medicine and with high blood sugar. The stock fell about 15% that day.
+R|Abbott Is A Strong Rival|Its sensor FreeStyle Libre fights for the same people. The pharmacy chain CVS also made another sensor its first choice in one of its plans.
+R|Slower Outside America|Sales abroad grew only 5% last quarter, against 14% in the US. New countries take time, because their health systems must agree to pay.
+S|Medicare draft and price drop, December 3rd, 2026|https://www.ibtimes.com.au/dexcom-shares-plunge-medicare-cgm-coverage-proposal-1879765
+K|china|Some new rivals come from China. As a market, it matters little.
+K|tariffs|It makes sensors in more than one country. Import taxes could raise its costs a little.
+K|ai|This doesn't change its business much.
+K|rates_high|It has more cash and short investments than debt.
+K|rates_low|It would earn a little less interest on its cash.
+K|rare|It buys some small parts from only one supplier, but no rare materials.
+K|comp|Abbott is a giant with a strong sensor of its own, and newcomers try to be cheaper. Dexcom says prices are not falling.
+K|policy|This is its biggest risk. Medicare and insurers decide who gets a sensor paid for.
+K|recession|People with diabetes need it in bad times too, and insurance pays most of it.
+K|funding|It made $1.1B of spare cash in 12 months.
+K|concentration|It sells one kind of product, and a few big buyers take much of it.
+K|valuation|About 32 times its yearly profit is a price for good growth. If Medicare says less, it looks high.
+@EME
+B|Buildings Can't Open Without It|EMCOR installs electricity, pipes, heating and cooling in big buildings. Signed work not yet done reached a record $18.57B, 47% more than a year ago.
+B|Data Centers And Much More|Data centers are about a third of sales. But signed work for hospitals grew 31% and for water plants 38%, so it doesn't stand on one leg.
+B|It Raised Its Forecast Again|It now expects $34.50 to $35.50 of profit per share for 2026, by its own count. It has almost no debt and buys other companies with its own cash.
+R|What If The Building Boom Ends|Data center work in its order book more than doubled to $8.74B. If tech companies build less, that part shrinks quickly.
+R|Small Mistakes Cost A Lot|It keeps about 10¢ of every $1. One big job that goes wrong can eat the profit of many good ones.
+R|It Needs More Hands|It needs skilled electricians and plumbers, and there are not enough of them. Without people, signed work turns into money more slowly.
+K|china|It works in America. China hardly matters.
+K|tariffs|Import taxes make metal, cables and machines more expensive. It passes part of that on.
+K|ai|Data centers are about a third of sales and its fastest growth. About 30% of that work is for AI, the rest for normal cloud computers.
+K|rates_high|It has almost no debt, but expensive loans can make customers wait with a new building.
+K|rates_low|Lower rates would help its customers build.
+K|rare|It needs copper and steel, not rare materials.
+K|comp|Many companies bid for the same jobs. Size and trained people help it win the big ones.
+K|policy|Some places want to stop new data centers. The boss said most projects of the next two or three years are not affected.
+K|recession|Fewer offices and factories get built in bad times. Repairs and care of old buildings go on.
+K|funding|It had $0.8B in cash and almost no debt at the end of September 2026.
+K|concentration|It has many customers in many kinds of buildings, but data centers grow bigger each year.
+K|valuation|About 20 times its yearly profit is not cheap for a building company. It counts on more data centers.
+@NBIS
+B|Everybody Wants AI Computers|Nebius rents out computing power for AI. Sales were $980.8M last quarter, almost 7 times as much as a year ago. For 2027 it expects $12B to $13B.
+B|Customers Pay Before They Use It|More than 90% of the new contracts came with money in advance. That money covered more than the full cost of building for those deals.
+B|New Kinds Of Customers|Databricks, Datadog and Snowflake signed for several years. In December 2026 Israel's government gave it a six-year deal of about $778M.
+R|It Needs Enormous Sums|It wants to spend $40B to $45B in 2027. It hopes that customers and loans will pay for 75% to 85% of that. The rest must still be found, and new shares would make each owner's slice smaller.
+R|Data Centers Are Late|Its New Jersey site and some others are behind plan, and part of the sales moved from 2026 to 2027. Two banks turned more careful on the stock in December 2026.
+R|Three Customers Are Most Of It|They brought 70% of last quarter's sales. If one of them leaves or waits, it shows at once.
+S|Quarterly results, November 12th, 2026|https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm
+S|Letter to shareholders, November 12th, 2026|https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm
+S|Deal with Israel, December 22nd, 2026|https://247wallst.com/investing/2026/12/22/nebius-falls-7-despite-landing-a-778-million-ai-computing-deal-with-israel-as-chip-curbs-rattle-ai-infrastructure-stocks/
+K|china|It doesn't depend on Chinese customers. But the chips it buys come from Asia.
+K|tariffs|Import taxes make computers and building material more expensive, and it buys a lot of both.
+K|ai|This is all that counts. If companies need less AI computing, it has expensive machines and no work for them.
+K|rates_high|It borrows a lot to build. Higher rates make every new data center more expensive.
+K|rates_low|Lower rates would help it.
+K|rare|Power and AI chips are what it needs most, not rare materials.
+K|comp|Amazon, Microsoft and Google are far richer, and CoreWeave does the same. Nebius wants to win with its own software.
+K|policy|Rules for AI chips, and local fights about power for data centers, can slow it down.
+K|recession|Young AI companies are among its customers. They depend on investors, who get careful in bad times.
+K|funding|It owed about $16.1B and had $7.4B in cash at the end of September 2026. It spent $7.3B on machines and buildings in that quarter alone.
+K|concentration|Three customers brought 70% of its sales last quarter.
+K|valuation|About 12 times its yearly sales, without a steady profit. The price counts on 2027 going as planned.
+@AFRM
+B|Pay Later, Without Tricks|Affirm lets shoppers pay in parts and shows the full cost before they agree. People spent $14.4B through it last quarter, 34% more than a year ago. It was the 12th quarter in a row above 30%.
+B|It Makes A Real Profit Now|It earned $164M last quarter, up from $81M. It has made a profit in eight quarters in a row.
+B|Soon Its Own Bank|On December 10th, 2026 a US bank regulator approved Affirm Bank, with conditions. Savings from customers could then pay for part of its loans.
+R|Some People Don't Pay Back|Loans that are 30 days or more late rose to 2.9%. It put $259M aside for bad loans, 59% more than a year ago. The bosses say credit is not getting worse.
+R|It Lends With Other People's Money|Investors and banks give it the money for its loans. If they get scared, it can lend less, even when shoppers want more.
+R|Limits On Interest|Talk of a law that caps interest came back in November 2026. Many of its loans cost interest, so a low cap would hurt.
+K|china|It works in the US, Canada and Britain. China doesn't matter.
+K|tariffs|If import taxes make things more expensive, people may buy less, or need to pay in parts more often.
+K|ai|It uses AI to decide who gets a loan. It hopes that AI shopping helpers will send people its way.
+K|rates_high|It borrows money to lend it. When rates rise, that costs more and less is left for Affirm.
+K|rates_low|Lower rates would help it.
+K|rare|It needs no materials.
+K|comp|Klarna, PayPal and the credit card companies want the same shoppers.
+K|policy|Lawmakers can cap interest or set stricter rules for loans. The new bank must still meet its conditions.
+K|recession|This is its biggest risk. When people lose their jobs, they stop paying back loans. Most of its loans are short, so it can react within months.
+K|funding|It needs investors all the time: it can use up to $31.7B of their money for loans. Its own bank would make that safer.
+K|concentration|A few large shops and partners bring many of its customers. Losing one would hurt.
+K|valuation|About 15 times next year's expected profit is a fair price for this growth, because investors fear bad loans.

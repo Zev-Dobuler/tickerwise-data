@@ -1,0 +1,15 @@
+@ECL|2026-10-27|23|https://www.sec.gov/Archives/edgar/data/31462/000162828026067418/ecl_ex99x2.htm
+L|Forecast And Big Goals|Slide 7. Two columns: what it expects for the next quarter, and what it wants every year. Profit per share should be $8.10 to $8.20 for 2026, by its own count. That is 8% to 9% more, and still below its own goal of 12% to 15% a year.
+L|Where Sales Grew|Slide 8. Every business in one table. Water for chip factories and data centers jumped 293%, but most of that is from two companies it bought. Without them it is 63%. Restaurants and hotels are at the bottom with 2%.
+L|Chips And Data Centers|Slide 10. Why this part grows so fast: AI computers get so hot that they are cooled with liquid, and chip factories need very clean water. It expects very strong growth in the next quarter too.
+L|Profit By Business|Slide 15. Cleaning for restaurants, hotels and hospitals grows slowly but keeps the most: 24.7¢ of every $1. Water is bigger and keeps 18¢. The star is the part that sells to drug makers, up from 18.3¢ to 23.3¢.
+L|The Price Of Shopping|Slide 17. Debt rose from about $8.1B to $13.2B in a year, and cash fell from about $2B to $0.7B. That is what buying other companies cost. Watch if the debt gets smaller from here.
+OK|8.1|$16.2M plus $8,052.7M on slide 17
+OK|13.2|$1,276.7M plus $11,915.3M on slide 17
+@USB|2026-10-15|40|https://www.sec.gov/Archives/edgar/data/36104/000003610426000054/a3q26earningspresentatio.htm
+L|Less Spent For Each Dollar|Slide 4. Two years ago the bank spent 60.2¢ to bring in $1. Now it is 55.9¢. The slide also shows that fees grew 14.9%, or 7.6% without BTIG, the trading and advice firm it bought.
+L|Trading And Advice|Slide 5. This business was 4% of sales three years ago and is 8% now. The bank wants more than 10% in 3 to 5 years. BTIG is a big part of the plan, so look here to see what it paid for.
+L|Loans And What They Earn|Slide 11. Loans grew 8% in a year, to about $410B. Business loans and credit cards grew about 12% each, home loans and the rest only 2.9%. The bank chose that on purpose. Watch the line on top: what it earns on loans went up again, to 5.75%.
+L|Bad Loans|Slide 16. Loans it doesn't expect to get back are 0.51% of all loans, a little less than before. But it put $131M extra aside this time, against $2M a quarter earlier. If you want to know where a bank could get hurt, look at this one.
+L|The Safety Cushion|Slide 18. When rates jumped, the bonds it owns lost value. Counted that way, its cushion shrank from 9.4% to 9.1%. The bank says such a quarter should not come again. This is why it stopped buying back shares.
+L|The Forecast|Slide 19. For 2026 it now expects sales to grow 8% to 9%. Before, it said 7% to 9%. Without BTIG it is 6% to 7%. It promises again that sales will grow faster than costs.
