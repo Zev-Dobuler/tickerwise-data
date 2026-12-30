@@ -31,6 +31,7 @@ cp /home/claude/tw2/prev/sealed/pub.json.gz /home/claude/tw2/prev/sealed/priv.bi
 cd "$R"
 [ -f /home/claude/tw2/data/qstats.json ] && cp /home/claude/tw2/data/qstats.json qs.json
 [ -f /home/claude/tw2/data/bullbear.json ] && cp /home/claude/tw2/data/bullbear.json bb.json
+[ -f bb.json ] && python3 "$K/own.py" --bb bb.json   # no Zacks / TipRanks bullets in the public bb.json (December 30th, 2026)
 # zs.json (Zacks Style) is no longer published: it lives only in own.bin (owner-only, December 30th, 2026)
 [ -f /home/claude/tw2/data/whatsup.json ] && cp /home/claude/tw2/data/whatsup.json wh.json
 [ -f /home/claude/tw2/data/qhist.json ] && cp /home/claude/tw2/data/qhist.json qh.json

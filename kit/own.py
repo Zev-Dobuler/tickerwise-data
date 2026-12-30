@@ -22,6 +22,29 @@ from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 FK = ['Zev Score', 'Zacks Score', 'Smart Score', 'Analyst Consensus']
 r2 = lambda v, d=2: None if v is None else round(v, d)
 
+def scrub(pub):
+    """Text that names Zacks or TipRanks as the source of an estimate (Zev, December 30th, 2026). News credits (WH) and fund names (NX) stay."""
+    import re
+    rep = [(re.compile(r'\bTipRanks consensus\b'), 'consensus'), (re.compile(r'\bZacks consensus\b'), 'Wall Street consensus')]
+    def fix(x):
+        if isinstance(x, str):
+            for r, w in rep: x = r.sub(w, x)
+            return x
+        if isinstance(x, list): return [fix(v) for v in x]
+        if isinstance(x, dict): return {k: fix(v) for k, v in x.items()}
+        return x
+    for k in ('R', 'FP2d', 'X'):
+        if k in pub: pub[k] = fix(pub[k])
+
+def clean_bb(path):
+    """bb.json in the repo: drop the same Bull vs Bear bullets as the public data."""
+    import re
+    BAD = re.compile(r'Smart Score|Zacks|TipRanks', re.I); d = json.load(open(path)); n = 0
+    for t, v in (d.get('T') or {}).items():
+        for k, L in list(v.items()):
+            if isinstance(L, list): keep = [x for x in L if not BAD.search(json.dumps(x))]; n += len(L) - len(keep); v[k] = keep
+    json.dump(d, open(path, 'w'), ensure_ascii=False, separators=(',', ':')); return n
+
 def cnn(macro):
     m = {r['k']: r for r in json.load(open(macro))}
     fg = m['fg']['d']; F = fg['fear_and_greed']
@@ -41,11 +64,12 @@ def split(pub, keep_old=None):
         if isinstance(a, list) and len(a) > 7:
             o['AN'][t] = a[3:8]; a[3:8] = [None] * 5
     import re
-    BAD = re.compile(r'Smart Score|Zacks Rank|Zacks Style|TipRanks', re.I)   # Bull vs Bear bullets that quote their scores: left out of the public text
+    BAD = re.compile(r'Smart Score|Zacks|TipRanks', re.I)   # Bull vs Bear bullets that quote their ratings or estimates: left out of the public text (widened December 30th, 2026)
     for t, v in (pub.get('BB') or {}).items():
         if isinstance(v, dict):
             for k, L in v.items():
                 if isinstance(L, list): v[k] = [x for x in L if not BAD.search(json.dumps(x))]
+    scrub(pub)
     if (pub.get('MK') or {}).get('aaii'): o['MK']['aaii'] = pub['MK'].pop('aaii')
     old = keep_old or {}
     for k in ('ZS', 'ZSd'):
@@ -69,6 +93,8 @@ def seal(obj, pubkey_file, out):
     print('own.bin', os.path.getsize(out), 'bytes:', len(obj['F']), 'stocks with scores,', len(obj.get('ZS') or {}), 'Zacks style,', 'CNN' if obj['MK'].get('cnn') else 'no CNN', '+', 'AAII' if obj['MK'].get('aaii') else 'no AAII')
 
 LAST = '/home/claude/tw2/own_last.json'   # plain copy kept only in the workspace (never committed), so a missing source keeps last night's numbers
+if __name__ == '__main__' and len(sys.argv) == 3 and sys.argv[1] == '--bb':
+    print('bb.json bullets dropped:', clean_bb(sys.argv[2])); sys.exit(0)
 if __name__ == '__main__':
     a = sys.argv[1:]
     if a and a[0] == '--repo':
