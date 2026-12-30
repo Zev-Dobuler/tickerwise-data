@@ -1,0 +1,191 @@
+@APLD
+R|g|Sales More Than Quadrupled|Applied Digital builds and runs huge data centers for AI companies, and also hosts Bitcoin mining. In June, July and August it took in $341.9M, up 322% from $80.9M a year ago.
+R|m|Most Of It Was Building Work|Of the $262.6M from its AI data centers, $183.5M was paid for fitting out the buildings for the tenant. Rent was $65.8M.
+R|r|A Big Loss On Paper|It lost $221M, or $0.76 per share. A big part came from $41.3M of one-time stock pay and a $67.5M drop in the value of its stake in Babcock & Wilcox, a power equipment maker. Leaving such items out, the loss was $4.1M.
+R|g|Bitcoin Sites Earned More|Bitcoin hosting took in $37.8M and made $13.3M of operating profit, more than double the $6M of the quarter before, helped by cheaper power.
+R|m|Lots Of Cash And Lots Of Debt|It had about $2.9B in cash plus $0.7B set aside, against about $6.4B of debt. More than 80% of that debt is not due before its 2031 fiscal year.
+R|m|Our Numbers Differ|Our copy of its SEC numbers for the quarter shows lower figures than the call: about $0.26B of sales and a $0.18B loss.
+C|$36B Of Signed Rent|The boss said it has about $36B of signed future rent across five campuses in three states. New deals are leases of at least 15 years with big tech companies that pay whether they use the space or not.
+C|Much More Power Coming|It plans to put over 600 MW into service in the next 12 months, versus 250 MW in the past 12 months. It expects 300 MW running in North Dakota by the end of 2026.
+C|Higher Rent On New Deals|It expects to sign about 250 MW of expansion leases by the end of 2026. The boss said rent should be more than 15% higher than on earlier deals, maybe with longer terms.
+C|A Small Bet On Finland|It bought a site in Finland that could grow to 1 GW, or 1,000 MW. The first 100 MW comes in 2028. The boss said it can walk away before the bigger payments.
+C|ChronoScale, Its Cloud Arm|ChronoScale rents out AI computers. It signed a 50 MW deal with Microsoft and is on track for a $1B yearly sales pace in 2027.
+C|What Analysts Worried About|How will it pay for the next campuses now that the bond market is harder? Can it build fast enough to reach 3.5 to 4 GW by the end of 2030? And how risky is Finland?
+S|One straight answer: does its money deal with Macquarie cover Finland? No. The boss said that partnership is North America only.
+N|Over 600 MW put into service over the next 12 months
+N|About 250 MW of expansion leases signed by the end of 2026, at rents more than 15% higher
+N|300 MW running across North Dakota by the end of 2026
+N|3.5 to 4 GW of capacity by the end of 2030
+N|ChronoScale at a $1B yearly sales pace in 2027
+G|Sales in the quarter|$80.9M a year ago|$341.9M|g
+G|Interest rate on its newest data center bonds|9.25% on the first notes last year|7% on the June notes|g
+G|Bitcoin hosting operating profit|$6M the quarter before|$13.3M|g
+@BZUN
+R|g|Sales Up 11%|Baozun runs online stores in China for global brands, and also runs brands itself, like Gap in China. It took in 2.4B yuan in July to September, 11% more than a year ago.
+R|g|Its Own Brands Grew Fastest|Brand management, mostly Gap, grew 32% to 524M yuan. Gap's store sales grew 30%: 18% from older stores and 12% from new ones.
+R|m|Store Services Flat|Fees for running online stores for brands stayed at 1.4B yuan. Goods it sells itself grew 26% to 522M yuan, helped by new clients in pets and health.
+R|r|A Loss In A Slow Quarter|It lost 41M yuan on its own adjusted count, more than the 11M yuan of a year ago. The bosses said July to September is a slow season and they are spending on new brands.
+R|g|Better For The Year So Far|Over nine months it made 42M yuan of adjusted operating profit, versus a loss of 72M yuan a year before.
+R|g|Brand Losses Shrinking|Brand management lost 28M yuan, down from 39M yuan. Gap's loss fell by more than half.
+C|AI To Cut Store Work|An AI program that began at Gap now covers the whole company. It aims to cut store work costs by 25% to 30% by the end of 2027.
+C|Higher 2028 Profit Goal|It raised its 2028 goal for adjusted operating profit to 700M yuan.
+C|More Gap Stores|It opened 22 Gap stores this quarter, its most ever, and plans about 20 more by the end of 2026, over 50 for the year. For 2027 it plans 40 to 50.
+C|Strong Singles' Day|Singles' Day, China's biggest shopping day on November 11th, went well. Electronics were the star, then sports, fashion and luxury. The bosses gave no numbers.
+C|Buying Back Shares|In September it announced buybacks of up to $10M over 12 months.
+C|What Analysts Worried About|Will AI tools from the big shopping sites make Baozun less needed? When will newer brands like Hunter and Sweaty Betty make money? And how weak are Chinese shoppers?
+S|One straight answer: will Gap break even in 2026? Yes. The bosses said they are well on track for that.
+N|Gap at 2B yuan of sales in 2026, and breaking even
+N|Over 50 new Gap stores in 2026, and 40 to 50 in 2027
+N|Store work costs down 25% to 30% by the end of 2027
+N|700M yuan of adjusted operating profit in 2028
+G|Brand management sales growth|22% the quarter before|32%|g
+G|Days of cash tied up in running the business|183 a year ago|123|g
+G|Share of e-commerce goods sales kept after their cost|13.1% a year ago|12.1%|r
+G|Adjusted operating result over nine months|Loss of 72M yuan a year before|Profit of 42M yuan|g
+@FLY
+R|g|Sales More Than Tripled|Firefly builds rockets, Moon landers and defense software. It took in $110.7M in July to September, up 259% from $30.8M a year ago.
+R|m|Almost All From Spacecraft|Spacecraft and software brought in $106M. Rockets brought only $4.7M, because no Alpha rocket flew.
+R|r|Still Losing Money|It lost $75.4M, more than the $67.7M of the quarter before, as it spends on new rockets. Cash going out was $85.3M.
+R|g|Record Order Book|Signed future work grew to $1.7B, from $1.5B last quarter and $1.3B a year ago.
+R|m|Keeping A Bit More|It kept 22.9% of sales after the direct cost of the work, up from 20.3% the quarter before.
+R|g|Plenty Of Cash|It had $839.7M ready to use: $534.7M in cash and investments plus a $305M credit line it has not touched.
+C|A $1.3B Deal With AST|AST SpaceMobile, which builds phone satellites, will pay over $1.3B over three years: about $800M in cash and AST shares to license Firefly's engine designs, $250M for support work, and $250M for engines for AST's own rocket.
+C|Next Rocket Flight Moved|Alpha Flight 8 moved to the first quarter of 2027, because a national security customer asked to change the schedule.
+C|Year Forecast Raised A Bit|It now expects $440M to $450M of sales in 2026, up from $420M to $450M.
+C|More Moon Work|Firefly joined NASA's $10B program for Moon deliveries and is waiting on at least three more Moon contracts from the older program.
+C|More Spending Ahead|The money boss said cash burn will rise through next year, as it builds up factories for the AST deal.
+C|What Analysts Worried About|What does Firefly give up by licensing its engine? How many rockets can fly in 2027? And will Eclipse, its bigger rocket, fly in 2027?
+D|JPMorgan|Will Eclipse still fly for the first time in 2027?|The boss talked about engine tests and staying focused, but gave no yes or no.|Eclipse is the bigger rocket the company is building, and it shares its engine with the AST deal.
+S|One straight answer: if AST's rocket runs late, does Firefly's money from the deal slip? No. The money boss said it is earned as Firefly does the work and ships the engines.
+N|$440M to $450M of sales in 2026
+N|Alpha Flight 8 in the first quarter of 2027
+N|A rocket launch target for 2027, given on the next call
+N|Money from the AST deal starting in earnest in 2027
+G|Sales forecast for 2026|$420M to $450M|$440M to $450M|g
+G|Signed future work|$1.3B a year ago|$1.7B|g
+G|Cash going out in the quarter|$106.3M the quarter before|$85.3M|g
+G|Loss before interest, taxes and wear, adjusted|$61.2M the quarter before|$69.5M|r
+@JOBY
+R|g|Sales Up On A Busy Summer|Joby is building electric air taxis, and owns Blade, a helicopter and seaplane ride service. It took in $55M in July to September, mostly from Blade, up $16M from the quarter before.
+R|g|Blade Had A Record|Blade flew more than 44,000 passengers, its most ever. Rides to and from New York airports grew 61%.
+R|r|Still A Big Loss|It lost $212M, less than the $245M of the quarter before. Costs were $333M, up from $300M.
+R|m|Cash Use Steady|It used about $195M of cash, close to the $202M of the quarter before. It had about $2.2B left.
+R|g|Year Forecast Raised|It now expects $135M to $140M of sales in 2026, up from $115M to $125M.
+R|g|The Factory Is Getting Better|From the first to the third quarter, output in its main shops rose 37%, and parts with a recorded defect fell 38%.
+C|Close To The FAA Flying It|The next big step is TIA, when FAA test pilots fly the aircraft themselves. Joby expects FAA pilots to train with it, and its own tests to finish, in the first half of 2027.
+C|Buying A Defense Company|Joby is buying Resonant, which had over $100M of sales in the 12 months to July 2026, growing about 40%. It will pay about $450M in cash early next year.
+C|Toyota Money Coming|A second $250M from Toyota should come in the first half of 2027, if the remaining conditions are met.
+C|Flying Without A Pilot|Joby flew a civilian plane coast to coast on its own, across 24 states and more than 6,500 miles. Its military contracts for this now total about $37M.
+C|What Analysts Worried About|How long will the cash last after paying for Resonant? How many aircraft go to the early government flight program? And how long will FAA testing take?
+D|Morgan Stanley|How long will the cash last, and how much is enough to reach service?|The money boss said he won't put out a runway number, and listed known payments and money coming in instead.|Joby uses about $195M of cash a quarter.
+D|Cantor Fitzgerald|How many aircraft go to the government flight program, and will passenger service start in the UAE or this quarter?|The boss talked about factory output and Toyota, with no number or date.|Those flights would be the first real service with its air taxis.
+S|One straight answer: has Uber's app brought riders to Blade yet? No. The Blade boss said all growth so far is its own.
+N|$135M to $140M of sales in 2026
+N|$385M to $415M of cash used in the second half of 2026
+N|FAA pilot training and Joby's own tests done in the first half of 2027
+N|Resonant bought early in 2027 for about $450M in cash
+N|The second $250M from Toyota in the first half of 2027
+G|Sales forecast for 2026|$115M to $125M|$135M to $140M|g
+G|Net loss|$245M the quarter before|$212M|g
+G|Cash used|$202M the quarter before|About $195M|g
+G|Loss before interest, taxes and wear, adjusted|$197M the quarter before|$208M|r
+@MXL
+R|g|Sales Up 72%|MaxLinear makes chips for internet gear, including chips that move data over light inside AI data centers. It took in $218.1M in July to September, up 72% from $126.5M a year ago.
+R|g|Data Centers Lead|Infrastructure chips, mostly for data centers, brought about $125M and grew 210%. That is now more than everything else combined.
+R|g|Home Internet Grew Too|Broadband brought about $53M and connectivity about $25M, both up from the quarter before, as phone companies roll out fiber and Wi-Fi 7.
+R|g|Back To Profit|It earned $0.30 per share under standard rules, and $0.62 on its own adjusted count. It kept 13.9% of sales as operating profit.
+R|m|Cash Went Into Chip Supply|Its operations used $13.6M of cash, as it paid ahead for chip wafers. It ended with $109.9M in cash and raised its credit line by $70M to $200M.
+C|Optical Forecast Raised|It now expects $250M to $270M of sales from data center optical chips in 2026.
+C|Next Quarter Bigger|It expects $240M to $260M of sales from October to December, with home internet down for the season.
+C|Booked Into 2028|Customers are ordering through 2027 and into 2028. Wait times for its optical chips are 26 to 28 weeks.
+C|Faster Chips Coming|Rushmore, its chip family for the next, faster speed, should bring first sales in the first half of 2027 and a bigger ramp in 2028.
+C|What Analysts Worried About|Are customers ordering too much because of shortages? How much will optical sales grow in 2027? And how big is its market share?
+D|Stifel|Is $400M or more of optical chip sales a good number for 2027?|The money boss said they are not giving guidance for next year, only that they expect to outgrow the market.|Optical chips are now its main source of growth.
+D|Loop Capital|How much of today's sales come from US tech giants?|The boss said they never break that down.|Readers cannot tell how much depends on a few big US buyers.
+S|One straight answer: are customers double ordering because of shortages? No. The boss said "not at all", since supply is tight and buyers only get what they need now.
+N|$240M to $260M of sales from October to December 2026
+N|$250M to $270M from data center optical chips in 2026
+N|59% to 62% of sales kept after making the chips next quarter, on its own count
+N|First Rushmore sales in the first half of 2027
+G|Sales|$168.8M the quarter before|$218.1M|g
+G|Share kept after making the chips, adjusted|58% earlier|60%|g
+G|Days of inventory|123 the quarter before|111|g
+@PLUG
+R|g|Sales Up 13%|Plug Power makes hydrogen fuel cells for warehouse forklifts and machines that make hydrogen, and sells hydrogen fuel. It took in about $201M in July to September, up about 13% from a year ago.
+R|g|Losing Much Less On Each Sale|After the cost of making and delivering things, it lost 2.7% of sales. A year ago it lost about 68%.
+R|m|A Profit On Paper Only|It reported a profit of $99.8M, or $0.07 per share. That came from $192M of paper gains on its convertible bonds and warrants. Without them it would have lost money.
+R|g|Burning Less Cash|Net cash use fell to about $28M, from $61M in the second quarter and $145M in the first. It raised no new money.
+R|m|Fuel Still Loses Money|Hydrogen fuel sales of $38M lost 52% of sales, better than 79% a year ago. Breakdowns at its plants forced it to buy more hydrogen from others.
+R|g|Service Turned Around|Service sales grew 47% to $29M, and it kept 31% of them, versus a 2% loss a year ago.
+C|A Bigger Last Quarter|It reaffirmed sales growth of 15% to 16% for 2026, which means about $280M in October to December.
+C|Aiming For A Cash Profit|It aims for positive EBITDAS, a profit before interest, taxes, wear and stock pay, in the fourth quarter.
+C|Walmart Swaps Old Units|Walmart starts replacing old fuel cells this quarter, about 2,000 to 2,500 units. About 20,000 units will be replaced over two to three years.
+C|Hydrogen Machine Deals|It signed a 280 MW supply deal with Arcadia eFuels in Denmark, and got a 50 MW order from Orica in Australia.
+C|Data Center Sale Is Slow|Selling assets to Stream, a data center company, has brought about $51M so far. It is slower than expected, and none of the rest is in the forecast.
+C|What Analysts Worried About|How will it get to a cash profit this quarter? Will big forklift customers keep buying? And what does the new Congress mean for hydrogen tax credits?
+N|About $280M of sales in October to December 2026
+N|Positive EBITDAS in the fourth quarter of 2026
+N|Net cash use about flat in the fourth quarter of 2026
+N|About $62M of restricted cash released by the end of the first quarter of 2027
+G|Sales in the quarter|$163.5M in the first quarter|About $201M|g
+G|Net cash used|$145M in the first quarter|About $28M|g
+G|Operating expenses|About $229M a year ago|About $70M|g
+G|Margin on equipment|-77% a year ago|About break-even|g
+@RCAT
+R|g|Sales Up 22%|Red Cat makes military drones and, through Blue Ops, drone boats. It took in $11.8M in July to September, up 22% from $9.6M a year ago.
+R|r|Almost Nothing Kept|Gross profit was about $0.1M, or 0.6% of sales, down from 6.6% a year ago. It is fixing scrap and warranty problems at FlightWave, one of its units.
+R|r|A Bigger Loss|It lost $40.4M, or $0.26 per share, versus $16.0M a year ago. Operating costs were about $43.5M.
+R|m|Cash Went Into Stock|It used $156.8M of cash in nine months, mostly to buy parts and products ahead of orders. Inventory was about $127M, and it has about $243M of cash.
+R|g|Nine Months Much Higher|Sales for the first nine months were $47.4M, versus $14.5M a year earlier.
+C|Year Target Withdrawn|The company no longer expects to hit its 2026 sales target and withdrew it. Funding and contracts came later than hoped, and the result of Gauntlet II, a government drone contest, removed expected sales.
+C|Buying Steyr Motors|It is buying Steyr Motors, an Austrian engine maker with an order book over EUR 300M. The first big step is December 18th, 2026, and the deal could close as early as late January 2027.
+C|Orders From Ukraine|Four letters of request from Ukraine add up to about $100M. The boss expects many shipments to Ukraine in the fourth quarter.
+C|Boat Money Waiting|The boss said about $250M of US money for drone boats is already approved. A Taiwan award is expected in March 2027.
+C|What Analysts Worried About|Will the stockpile need write-downs? When will the Ukraine requests turn into firm orders? And what will the balance sheet look like after Steyr?
+D|H.C. Wainwright|What will the balance sheet look like after buying Steyr?|The boss said they won't make assumptions or give projections until they own more than half of Steyr.|The company used $156.8M of cash in nine months.
+S|One straight answer: will the stockpile need write-downs? No. The money boss said they won't take any reserves on it.
+W|A full-year 2026 sales target (given earlier this year)|Withdrawn|r|Dropped
+N|Owning more than half of Steyr after December 18th, 2026, with closing as early as late January 2027
+N|Shipments to Ukraine in the fourth quarter of 2026
+N|Drone boat sales growing into early 2027
+G|Share of sales kept after making products|6.6% a year ago|0.6%|r
+G|Net loss|$16.0M a year ago|$40.4M|r
+G|Cash used in operations over nine months|$52.7M a year earlier|$156.8M|r
+@SERV
+R|g|Sales Up Over 300%|Serve Robotics runs sidewalk delivery robots and robots that help in hospitals. It took in $2.8M in July to September, up from roughly $700 thousand a year ago.
+R|r|Still Costs More Than It Brings In|It lost $7.6M just on running its services, before other costs. That is a loss of 266% of sales, but it was the third quarter in a row of improvement.
+R|r|A Big Loss|It lost $59.2M, or $0.68 per share. Operating costs were $53.6M, 7% lower than the quarter before.
+R|m|Uber Down, Others Up|Uber deliveries fell, as the company warned in August. DoorDash daily deliveries more than tripled from the end of June to the end of September.
+R|g|Plenty Of Cash|It ended with more than $198M in cash and investments.
+C|Year Forecast Raised|It now expects $12M of sales in 2026, up from $9M to $10M. That is about 4.5 times last year.
+C|Cheaper Robots To Run|Faster robots, about $1M of savings on parts and repairs, and cheaper setups improved fleet margin by over 100 points from the second to the third quarter.
+C|Selling Its Tech To Others|A new business, Serve Physical AI Services, sells its software and network links to other robot makers, such as Bedrock Robotics in construction.
+C|Hospitals|It serves 27 hospitals and signed multi-year extensions with 12 of them this year.
+C|What Analysts Worried About|Will the Uber deal come back? How many robots will be running at year end? And where can it save more cash in 2027?
+S|One straight answer: is the Uber deal over? Not yet. The boss said its contracts run into part of the first quarter of 2027.
+W|Sales growing 3.5 times in 2026 (said in August)|Now on track for 4.5 times|g|Better
+N|$12M of sales in 2026
+N|About $150M of adjusted operating costs in 2026, $20M below the plan at the start of the year
+N|$15M to $17M spent on equipment in 2026
+G|Sales forecast for 2026|$9M to $10M|$12M|g
+G|Adjusted operating costs|$40.4M the quarter before|$39.2M|g
+OK|40.4|$39.2M plus the $1.2M drop from the quarter before
+@UUUU
+R|g|Uranium Paid More|Energy Fuels mines uranium and is building a business in rare earths, the metals used in strong magnets. It took in $29.2M in July to September.
+R|g|Better Uranium Prices|It sold 320,000 lbs of uranium at $88.90 a pound, at a cost of about $34. The uranium business kept about 63% of its sales after costs.
+R|r|A Loss On Paper|It lost $52.2M, or $0.20 per share. Most of it came from $35.3M of paper losses on investments it holds.
+R|m|Mill Idle, Weaker Ore|It mined 385,000 lbs but processed none, because the mill was down for maintenance. Ore at Pinyon Plain, its main mine, was weaker than planned.
+R|g|Strong Balance Sheet|It had about $932M of working capital, which is short-term money on hand minus short-term bills.
+C|A Korean Metals Plant|On August 28th, 2026 it closed the purchase of ASM, which runs a plant in South Korea making rare earth alloy. The plant is growing from 1,300 to 3,600 tons a year, starting early in 2027.
+C|Magnet Maker Deal Still Coming|Its purchase of VAC, a maker of finished magnets, should close early in 2027. A dispute with a big VAC customer was known before signing and built into the price.
+C|An Australian Mine Loan|Australian government lenders conditionally committed AUD 180M of a planned AUD 200M loan for the Donald mine. It hopes to decide to build by the end of 2026, with first output in late 2028.
+C|Mill Restart|The mill should restart around December 1st, 2026, run uranium through the first quarter of 2027, then switch to rare earths around the second quarter.
+C|What Analysts Worried About|Have project dates slipped? What happens if VAC loses its big customer? And when will a US government loan close?
+S|One straight answer: did the VAC customer dispute change the deal's value? No. The boss said it was already built into the price and plans.
+N|At least 1.5 million pounds of uranium sold in 2026
+N|The VAC purchase closing early in 2027
+N|A decision to build Donald by the end of 2026, with first output in late 2028
+N|The mill restarting around December 1st, 2026
+G|Price received per pound of uranium|The quarter before|10% higher|g
+G|Cost of finished uranium per pound|About $36 in the first quarter|About $34|g
+G|Korean plant alloy capacity|1,300 tons a year|3,600 tons a year from early 2027|g

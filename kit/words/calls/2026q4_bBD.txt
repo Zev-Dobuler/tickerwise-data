@@ -1,0 +1,212 @@
+@ALB
+R|g|Sales Up 19%|Albemarle sold $1.6B of lithium and other chemicals, 19% more than a year earlier, mostly because lithium prices were higher.
+R|g|A Big Swing To Profit|It earned $297M, or $2.15 a share. A year earlier it lost $161M.
+R|g|Lithium Profit Jumped|Profit before interest, taxes and wear on equipment rose 351% in its lithium business. Its other chemicals, mostly bromine for electronics and oil fields, rose 31%.
+R|m|It Shipped Less Lithium|It shipped 56,000 tons of lithium, less than a year earlier, after an outage at CGP3, a new expansion of the Greenbushes mine in Australia.
+R|g|Lots Of Cash Coming In|So far this year it brought in $1.5B of cash from its business and kept $1.2B after paying for equipment.
+C|The Boss Is Leaving|This was Kent Masters' last call as CEO. A new CEO joins on February 1st, 2027, and Masters becomes executive chairman.
+C|A Puzzle On Prices|The bosses said demand is strong and stockpiles are low, yet lithium prices in China's trading markets are falling. They called it a gap between traders and real buyers, and said they never predict prices.
+C|Storage Batteries Drive Growth|Batteries that store power for the grid are now about 30% of lithium demand. Albemarle expects that market to grow about 25% a year through 2030.
+C|More Lithium Next Year|It expects to sell 240,000 to 260,000 tons in 2027, up from 225,000 to 235,000 tons this year. Spending on plants should go up modestly.
+C|Buybacks Are Possible|With cash piling up, the CEO said buying back shares is "part of our thinking", but it wants to see where prices settle first. Expanding its mines in Australia and Chile comes first.
+C|What Analysts Worried About|Many questions were about why lithium prices are falling while demand looks strong, and what Albemarle will do with all its cash.
+D|Scotiabank|Of the extra $100M of yearly profit you now expect from specialty chemicals, how much is lasting cost cuts and how much is temporary higher prices?|That it can't split it. It is a mix of cost cuts, higher prices and more volume.|If most of it is prices, that profit can fade when prices fall.
+S|One straight answer: asked about 2027, the finance chief gave a volume range and said spending on plants will rise modestly.
+N|Sell 240,000 to 260,000 tons of lithium in 2027
+N|Profit of $350M to $375M before interest, taxes and wear from specialty chemicals in 2026
+N|Spend $300M to $350M on plants and equipment in 2026
+N|A new CEO from February 1st, 2027
+G|Spending on plants in 2026|About $500M|$300M to $350M|g
+G|Profit under standard accounting|A $161M loss a year ago|A $297M profit|g
+E|What did not change: its 2026 sales range of 225,000 to 235,000 tons, even after the outage.
+
+@BILL
+R|g|Sales Up About 13%|BILL, which helps small businesses pay bills and get paid, took in $354M, up from $314M a year earlier. Its core sales grew 14% to $316.4M.
+R|g|A Real Profit|It earned $60M under standard accounting. A year earlier it lost $3M.
+R|g|Customers Are Worth More|Each customer brought in 4.1% more than a year earlier, and it added about 3,000 net new customers.
+R|g|Cost Cuts Showed Up|After a big shake up last year, it kept 39¢ of every $1 of sales as operating profit, before stock pay and some other costs.
+R|m|It Bought Back Shares|Our SEC numbers show it spent $312M buying back its own shares this quarter. The call did not talk about it.
+C|Growth Slows Next Quarter|For the next three months it expects sales of $353M to $363M, with core sales up 10% to 13%. It blames a very strong holiday quarter last year.
+C|Higher Profit Goal|It now expects more than $180M of profit under standard accounting this fiscal year.
+C|AI Everywhere|It launched five new AI tools. One, Risk Intelligence, flagged more than $100M of unusual or mistaken payments in its first six weeks.
+C|The Shake Up Is Not Done|The CEO said "we are not done". New salespeople are still being trained, and new sales pay plans start in the third fiscal quarter.
+C|What Analysts Worried About|Whether growth really picks up in the second half, and whether this quarter's low costs will last. The finance chief said costs will rise again.
+S|One straight answer: asked about the cost savings, the finance chief said operating profit beat the plan by about $22M, half of it from lower costs, and warned that is not the new normal.
+N|Sales of $353M to $363M next quarter
+N|Total sales of $1.4B to $1.5B this fiscal year, up 10% to 12%
+N|More than $180M of profit under standard accounting this fiscal year
+N|Stock pay of 13.5% of sales this fiscal year
+G|Stock pay as a share of sales|17.6% last fiscal year|13.5% expected this year|g
+G|Profit under standard accounting|A $3M loss a year ago|A $60M profit|g
+E|What did not change: its target customer, businesses with 20 to 250 workers.
+
+@CELH
+R|g|Sales Up 17%|Celsius, the energy drink maker, sold $847M, about 17% more than a year earlier, helped by brands it bought.
+R|g|Alani Nu Had Its Best Quarter|Alani Nu, an energy drink brand it bought, sold about $410M, up about 24%. A limited time flavor called Witch's Brew sold more than $130M in stores.
+R|r|The Celsius Brand Shrank|Sales of the Celsius brand itself fell about 6%, and store sales fell about 7%. The company held back new flavors this year on purpose.
+R|r|It Kept Less Of Each $1|It kept 46.8¢ of every $1 after making its drinks, down from 51.3¢ a year ago, because aluminum and diesel cost more.
+R|g|Profit Came Back|It earned $127M. A year earlier it lost $61M.
+R|m|Some Sales Came Early|About $20M to $25M of orders came in this quarter that it had planned for the next one. That helps this quarter and hurts the next.
+C|Celsius Should Grow Again In 2027|The bosses said "We are not calling a return to growth today", but promised new flavors, new lines and new products for the Celsius brand in 2027.
+C|Bigger Abroad|Sales outside the U.S. grew about 56%. It wants them to be more than 15% of all sales within five years, and will take Alani Nu abroad in 2027.
+C|Prices Follow The Leaders|It raises prices only where bigger rivals do, so its drinks stay premium without being priced out.
+C|A Loss In The Team|The company mourned its supply chain chief, Paul Storey, who died recently.
+C|What Analysts Worried About|How much the early orders will hurt the next quarter, and when reported sales will match store sales again.
+S|One straight answer: asked when Alani Nu's reported sales will line up with store sales, the finance chief said the second quarter of 2027 should be the cleanest.
+N|Keep a little under half of every $1 after making its drinks in 2026
+N|The Celsius brand back to growth in 2027, with new flavors and products
+N|More than 15% of sales from outside the U.S. within five years
+G|Kept after making drinks|51.3¢ of $1 a year ago|46.8¢|r
+G|Celsius brand store sales|Up about 13% a year ago|Down about 7%|r
+E|What did not change: its buybacks. It bought $45M of shares this quarter and has $91M left to spend.
+
+@DOCN
+R|g|Sales Up 40%|DigitalOcean, a cloud computing company for smaller firms and developers, took in $321M, 40% more than a year earlier. Growth has sped up five quarters in a row.
+R|g|AI Customers Grew Fast|Yearly sales from AI customers reached $376M, up 288%. All yearly sales now run at about $1.28B.
+R|m|A Loss On Paper|Under standard accounting it lost $43M. The company says that comes from a one time $57M cost of buying back some loans that turn into stock. Without it, it would have made a profit.
+R|m|It Kept Less Of Each $1|It kept about 50¢ of every $1 after running its data centers. New data centers cost money before they fill up.
+R|g|Cash Machine|Over the last 12 months it kept $220M of cash after paying for equipment.
+C|Next Year Much Bigger|It raised its 2027 goal to sales growth of 60% or more, up from 30% or more. The next quarter should grow 44% to 45%.
+C|More Data Centers|All three new data centers for 2026 are running. About 75 megawatts are active, another 75 come in 2027 and 30 more in 2028.
+C|Money For Growth|It has about $850M in cash, a $785M equipment loan, a $400M credit line, and a new plan to sell up to $1B of new shares if needed. New shares would split the company among more owners.
+C|Agents Are Customers|About half of the visitors to its website are AI agents, and more than 37,000 customers set up through an agent this year.
+C|What Analysts Worried About|Whether prices for computing power will fall as more supply arrives, and how it will pay for growth. The CEO said "We are not nervous."
+S|One straight answer: asked what new equipment costs per megawatt, the finance chief said it does not guide to that, then gave a rough number anyway, in the mid 30s of millions of dollars for 2027.
+N|Sales growth of 60% or more in 2027
+N|Fourth quarter sales of $348M to $351M, up 44% to 45%
+N|2026 sales of $1.208B to $1.211B
+N|Pay back the remaining $312M of loans due in December 2026
+G|2027 sales growth goal|30% or more|60% or more|g
+G|Sales growth|16% a year ago|40%|g
+
+@FRT
+R|g|Profit Per Share Up Nearly 6%|Federal Realty, which owns shopping centers, earned $1.87 a share of funds from operations, a common profit measure for landlords. That is nearly 6% more than a year earlier.
+R|g|Rents On New Leases Up 14%|It signed 117 leases. On comparable spaces, the new rent was 14% higher than the old one.
+R|g|Almost Full|96.5% of its space is leased, the highest since 2007. Only 93.8% is open and paying rent so far, so more rent is on the way.
+R|g|Same Centers Earned More|Income from centers it already owned grew 4% in cash terms.
+R|m|It Bought A Giant Mall|On October 1st, 2026 it closed the $508M purchase of The Summit, a 100 acre shopping center in Birmingham, Alabama.
+R|m|It Bought Back Shares|After its stock fell, it bought back nearly 870,000 shares at under $109 each in September and October 2026.
+C|Guidance Raised|It now expects $7.54 to $7.58 a share for 2026, more than 7% growth.
+C|Selling To Pay For It|It plans to sell more than $600M of properties, mostly in 2027. It says buyers are still interested despite higher rates.
+C|Higher Rates Make Building Harder|The CEO said higher interest rates make new apartment projects harder to justify.
+C|Debt Due In 2027|About $680M of debt comes due in the middle of 2027. It plans to sell new bonds to replace it.
+C|What Analysts Worried About|Higher interest rates, and what they mean for deal prices, new buildings and refinancing.
+S|One straight answer: asked when signed leases will start paying, the finance chief said about 30% in the fourth quarter, about 50% in 2027 and the rest in 2028.
+N|$7.54 to $7.58 a share of funds from operations in 2026
+N|$1.92 to $1.96 a share in the fourth quarter
+N|Open and paying space up to the mid 94% range by the end of 2026
+N|Sell more than $600M of properties, mostly in 2027
+G|Funds from operations a share for 2026|Midpoint of $7.52|$7.54 to $7.58|g
+G|Small shops leased|93.9% last quarter|94.1%|g
+OK|93.9|94.1% minus 20 basis points
+
+@IREN
+R|g|Sales Jumped|IREN, which rents out AI computing power from its own data centers, took in $228M, up 66% from last quarter. AI cloud sales nearly tripled to $200M.
+R|m|Bitcoin Is Fading Out|Bitcoin mining brought in only $28M. IREN is shutting its mining machines down to make room for AI chips.
+R|r|A Big Loss|It lost $263M after stock pay, wear on equipment and interest costs.
+R|g|A Huge Order Book|Signed contracts for future sales now top $20B, two thirds of it with customers with strong credit, like Microsoft.
+R|m|Huge Spending|It spent about $5B on data centers and chips in one quarter.
+R|m|Our SEC Numbers Differ|Our SEC data shows sales of $200M, less than the $228M total in the call.
+C|A Delay For Microsoft|In July 2026 it promised more than $4B of yearly sales running by the end of 2026. Now it says January 2027, maybe late February, because Microsoft asked for design changes and suppliers are late.
+C|Slower Spending|It cut planned spending for the rest of the fiscal year to about $15B, because raising money is hard right now. It has $9B ready, so $6B still needs funding.
+C|Chip Rents Are Rising|It rented out older H100 chips again at double the original price, on a multi year deal.
+C|Land And Power|It holds more than 30,000 acres and 5 gigawatts of secured power for future data centers.
+C|What Analysts Worried About|The Microsoft delay, how it will pay for growth, and whether local opposition could slow its projects.
+D|H.C. Wainwright|How much of the 500 megawatts you plan to add this fiscal year is already under contract?|That it has not given that number. It named Nvidia and an AI lab as customers within it.|Capacity without signed customers costs money before it earns any.
+W|More than $4B of yearly sales running by the end of 2026, said in July 2026|Now January 2027, maybe late February|r|Late
+N|More than $4B of yearly sales running in January 2027, maybe February
+N|About $15B of spending for the rest of this fiscal year
+N|0.8 gigawatts of data centers by the end of 2027
+N|$25B of data center and chip assets by June 2027
+G|Yearly sales already running|About $500M last quarter|$1B|g
+G|Profit before interest, taxes and wear, per $1 of sales|14¢ last quarter|29¢|g
+OK|500|$1B after doubling
+
+@LYFT
+R|g|Bookings Up 17%|Riders spent $5.6B on Lyft, 17% more than a year earlier.
+R|g|Record Rides|It handled 273.5 million rides, up 10%, for 31.6 million active riders.
+R|m|Sales Grew Less|Our SEC numbers show sales of $1.82B, up 8% from a year earlier.
+R|r|A Small Loss The Call Skipped|Our SEC numbers show a $10M loss under standard accounting. The call only talked about adjusted profit.
+R|g|Adjusted Profit Up 47%|Profit before interest, taxes, wear and stock pay grew 47% to $204M.
+R|g|Cash Keeps Coming|For the fifth quarter in a row, it kept more than $1B of cash over 12 months. Three years ago that number was a loss of $248M.
+C|New Membership With DoorDash|Lyft Go comes with DoorDash's DashPass and gives 8% back in credit on rides and deliveries.
+C|Cheaper Insurance Pays For Discounts|Insurance costs grew slowly, and Lyft spent the savings on discounts for riders.
+C|Robot Cars|Lyft pays for its self driving car work itself for now, and expects outside money later. It is building an operation in Nashville and preparing for London.
+C|New Finance Chief|Michael Brous, at Lyft for nearly eight years, is the new finance chief and promised "continuity, not a reset."
+C|What Analysts Worried About|Whether rider discounts can last, competition, and how much robot cars will cost.
+D|Jefferies|How should we think about money per ride in the U.S. with all the changes?|That it won't give specific guidance. The CEO told analysts to use their "best judgment".|Money per ride shows whether growth comes from cheaper rides.
+D|Goldman Sachs|What do the money terms of the DoorDash deal look like?|Only that the near term effect is in its forecast for the next quarter. No numbers.|Free credits cost money, and you can't see how much.
+N|About $500M of share buybacks in 2026
+N|More than 1 billion rides in 2026
+N|A much bigger self driving fleet in Nashville by the end of 2026
+G|Cash kept over 12 months|A loss of $248M three years ago|More than $1B|g
+G|Shares bought back in the quarter|$200M a year ago|$50M|m
+E|What did not change: its plan to buy back about $500M of shares in 2026.
+
+@OSCR
+R|g|Sales Up About 70%|Oscar Health, which sells health insurance mostly on the ACA marketplaces, took in $5.1B, about 70% more than a year earlier.
+R|g|From Loss To Profit|It earned $167M. A year earlier it lost $137M.
+R|g|Less Spent On Care Per $1|It spent 84¢ of every $1 of premiums on members' medical care, 4.5¢ less than a year ago.
+R|g|Lower Running Costs|Running costs fell to 14¢ of every $1, 3.5¢ better than a year ago, partly thanks to AI.
+R|g|More Members|It has 2.7 million members, up 27%.
+C|Guidance Raised Again|It raised its 2026 operating profit goal for the third time, to $850M to $950M.
+C|Prices Up 14% For 2027|Its average price rise for 2027 is about 14%, mostly for rising medical costs and sicker customers.
+C|Members Flat Next Year|It expects about as many members in 2027 as at the end of 2026, as new government checks remove some people.
+C|A Long Term Goal|It still aims for at least $4 of profit per share by 2029.
+C|What Analysts Worried About|Whether care costs will jump in the fourth quarter, and how new rules on who can enroll will affect members.
+D|Bank of America|Will risk payments of 17% to 18% of premiums continue into 2027, or go back to 20%?|That the number is specific to this year's members, and it won't get ahead of its full year forecast.|These payments are a big cost, and a return to 20% would cut profit.
+N|$850M to $950M of operating profit in 2026
+N|Sales of $19B to $19.3B in 2026
+N|About 2.5 million members at the end of 2026
+N|At least $4 a share of profit by 2029
+G|Operating profit goal for 2026|Midpoint of $700M|$850M to $950M|g
+G|Care costs per $1 of premiums|88.5¢ a year ago|84¢|g
+G|Risk payments as a share of premiums|20% expected|17% to 18%|g
+OK|4.5|450 basis points is 4.5 points
+OK|3.5|350 basis points is 3.5 points
+OK|700|new midpoint $900M minus $200M
+OK|88.5|84% plus 4.5 points
+
+@TAP
+R|r|Sales Down 1.2%|Molson Coors, the maker of Coors and Miller beer, sold $2.9B, 1.2% less than a year earlier.
+R|r|Profit Fell 17%|Adjusted profit before taxes fell 17.4% to $349M. Adjusted profit per share fell 12.6% to $1.46.
+R|r|Less Beer|It shipped 3% less to stores, and people bought 4.9% less of its brands.
+R|m|Losing Share More Slowly|In the U.S., Coors Light and Miller Lite still lost share, but less than in the spring.
+R|g|New Drinks Work|Monaco, a canned cocktail brand it bought, had its best quarter ever.
+R|m|Our SEC Numbers Are Old|Our latest SEC numbers are from December 2025, so we cannot check this quarter against them.
+C|Guidance Cut|It now expects 2026 sales to fall 1% to 2%, and profit before taxes to fall 21% to 24%. Both are worse than before.
+C|Aluminum Costs Hurt|A surcharge on aluminum for its cans costs about $130M more than last year.
+C|A Fight In Colorado|Some brands want to leave its own distributor in Colorado. It is fighting them in court.
+C|Money Back To Owners|This year it has paid $273M in dividends and $250M in buybacks.
+C|What Analysts Worried About|Why this cost cutting plan would lift sales when earlier ones did not, and how hard 2027 will be.
+D|Wells Fargo|How big could the hit be if the Colorado distributor loses its court fight?|That it can't say much about the case. No effect in 2026, and 2027 depends on the courts.|If big brands leave, that distributor loses business.
+N|Sales down 1% to 2% in 2026, not counting currency
+N|Adjusted profit per share down 16% to 19% in 2026
+N|About $1B of free cash in 2026, give or take 10%
+N|A 2027 forecast on the next call
+G|Sales forecast for 2026|Flat, give or take 1%|Down 1% to 2%|r
+G|Profit before taxes forecast for 2026|Down 15% to 18%|Down 21% to 24%|r
+G|Free cash forecast for 2026|$1.1B|$1B|r
+E|What did not change: price rises of 1% to 2% in North America.
+
+@VSAT
+R|m|Sales Up 3%|Viasat, a satellite internet and defense tech company, took in $1.2B, 3% more than a year earlier.
+R|g|Defense Grew 20%|Its defense and advanced technology unit grew about 20%.
+R|r|Home Internet Shrank|Home internet and other sales fell 23%. It has 100,000 home internet customers left.
+R|r|A Loss The Call Skipped|Our SEC numbers show a $129M loss under standard accounting. The call only talked about adjusted profit, which fell 4% to $370M.
+R|g|Some Cash|It kept $78M of cash after paying for equipment, up 14%.
+R|m|Debt Is Heavy|Its debt is about 3.2 times a year of adjusted profit, a bit better than a year ago.
+C|New Satellites Working|Two new ViaSat-3 satellites are in service. The bosses said the expensive building phase is behind them.
+C|Airlines Are Leaving|Recent airline decisions will affect 15% to 20% of its in-flight internet sales. It expects those sales to fall in fiscal 2028.
+C|A New Satellite Company|With Space42, it is forming Equatys, a shared satellite network that phones and other devices can connect to.
+C|More Cash This Year|It now expects more than $225M of free cash this fiscal year, and cut spending to $850M to $900M.
+C|What Analysts Worried About|Airlines switching away, when home internet will stop shrinking, and details on Equatys.
+D|New Street Research|When will you name new partners for Equatys, and what will its satellites and launches cost?|That it will share more after approvals, and it won't make predictions on timing.|Without a plan and costs, investors can't judge the project.
+D|Oppenheimer|Can communication services grow next fiscal year?|That it gives forecasts at the start of each fiscal year. It only said it expects growth "over time".|This is its biggest business, and it shrank this quarter.
+N|More than $225M of free cash this fiscal year
+N|Spending of $850M to $900M this fiscal year
+N|Adjusted profit about flat this fiscal year
+N|About $2B of defense orders this fiscal year
+G|Defense orders|$1.6B last year|About $2B planned|g
+G|Debt compared to a year of adjusted profit|3.5 times a year ago|3.2 times|g
+OK|3.5|3.2 plus the 0.3 improvement

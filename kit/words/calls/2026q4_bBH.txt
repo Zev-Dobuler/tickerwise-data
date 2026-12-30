@@ -1,0 +1,247 @@
+@ACHR
+R|m|Its First Real Sales, Still Small|Archer builds Midnight, an electric air taxi that takes off straight up like a helicopter. Sales were $5.1M this quarter, mostly from its first engines delivered to Anduril for a military drone called Omen.
+R|r|A Big Loss By The Official Rules|Our SEC numbers show a loss of $274.5M this quarter. The call only gave its own count, a loss of $178.5M, which leaves out some costs.
+R|g|Plenty Of Cash For Now|It had $1.4B of cash and short-term investments at the end of September 2026.
+R|g|A Record Quarter Of Test Flights|Midnight made over 118 test flights, up to 16 a week. It flew between seven Northern California cities at over 130 miles per hour.
+R|g|Allowed To Fly In Los Angeles|The FAA gave Midnight a permit for "market survey" flights. That lets it start flying around Los Angeles and later carry passengers.
+R|m|Buying Three Businesses From Boeing|It is buying Wisk, SkyGrid and Insitu, a drone maker with over $200M of sales a year. Boeing gets stock and becomes its largest owner. One approval is still missing.
+C|Flights Over Los Angeles Within Weeks|A Midnight already sits at Hawthorne airport. The boss said people should see it flying over the city within a couple of weeks, on the way to the 2028 Olympic Games.
+C|The Boss Wants To Be The First Passenger|Passenger flights are planned for 2027, and the boss said he plans to be the first one on board.
+C|A Military Plane That Flies Itself|With Anduril it builds Halo, a larger aircraft with a fuel engine plus electric motors. The engine already runs and the first flight is planned for 2027.
+C|Selling Planes Before Running An Airline|In the first years after approval, Archer mostly wants to sell aircraft. Running its own air taxi service has to be earned, the boss said.
+C|What Analysts Worried About|How many engines went to Anduril and at what price? How much will the Boeing businesses sell next year? And who pays for the landing sites in all the new cities?
+D|Barclays|How many engines did you deliver for Omen this quarter, and at what price?|That they can't say much, because of the kind of contract it is.|These engines are almost all of its sales right now.
+D|Deutsche Bank|What might your sales targets be for next year with the Boeing businesses?|Only that Insitu has sold over $200M a year in the past, and that more comes after the deal closes.|Insitu will soon be most of Archer's sales. Without a target, nobody can check how fast it grows.
+S|One straight answer: does Archer have to pay for the landing sites in Texas and other cities? No, said the boss. Partners pay for most of it.
+W|Close the Boeing deal by the end of 2026|Nearly 20 approvals are done, one is still missing|m|Almost There
+W|A loss of $170M to $200M this quarter by its own count|$178.5M|g|Kept
+W|Piloted flight that switches from helicopter style to plane style by the end of 2026|Over 100 test flights done for it, still on track in November 2026|m|Not Done Yet
+N|Sales of $5M to $6M in the last three months of 2026
+N|A loss of $185M to $205M by its own count in the last three months of 2026
+N|Flights around Los Angeles within weeks, passengers in 2027
+N|The first Halo flight in 2027
+G|Sales of the quarter, against last quarter|$5.0M|$5.1M|g
+G|Sales, this quarter and the forecast for the next|$5.1M|$5M to $6M|g
+G|Loss by its own count, this quarter and the forecast for the next|$178.5M|$185M to $205M|r
+E|What did not change: Midnight is still meant to fly at the 2028 Olympic Games in Los Angeles.
+
+@BETA
+R|g|Record Sales, Far Above The Forecast|BETA builds electric airplanes, the ALIA, plus chargers and parts for other aircraft makers. Sales were $17.7M this quarter, its highest ever. It had promised $8M to $12M.
+R|g|Parts For Others Sell Fast|Its parts business grows faster than planned and has its own $1B of orders. Sales of products grew 78% and sales of services 108%.
+R|g|Kept More Of Each Dollar|It kept about 300 basis points more of each dollar of sales after making its products than a year ago, so 3¢ more of every $1.
+R|r|Still A Big Loss|Our SEC numbers show a loss of $119.1M this quarter. The call only gave its own count, a loss of $97.4M, which leaves out some costs. It was still better than its own forecast.
+R|g|Over $4B Of Aircraft Orders|Firm and option orders for over 1,000 aircraft now add up to just over $4B, backed by money from the buyers.
+R|g|A First For Electric Helicopter Style Planes|On October 16, 2026, its ALIA A250 got the first FAA permit for market survey flights ever given to an electric aircraft that takes off straight up.
+C|The Year Looks Better|It raised its sales forecast for 2026 to $52M to $57M, up from $42M to $50M.
+C|We Will Be First, Says The Boss|The boss said he firmly believes BETA will be the first company to get its electric vertical takeoff plane approved, because it has fewer new things to certify.
+C|Batteries Wear Out Slower Than Planned|For the first time, the boss said its batteries lose power more slowly than forecast. That makes each flight cheaper for customers.
+C|A Military Version Comes First|The MV250, a version with a fuel engine and no pilot needed, should reach the army a bit before the electric passenger version.
+C|What Analysts Worried About|Was this quarter a one-time jump? How much more will it spend on research in 2027? And what are the goals for next year?
+D|Morgan Stanley|Were there one-time items in this quarter, or sales pulled in from later?|No number and no yes or no. Only that its forecast for the last quarter is what it is very sure of, and that work for customers and its own work compete for the same factory.|The forecast implies only $9M to $14M in the last quarter, far below this quarter.
+D|BTIG|Can you give us first thoughts on your five main goals for 2027?|That they will not give them now, only on the call for the last quarter of 2026.|Investors use these goals to judge the company, and the current ones end in December 2026.
+S|One straight answer: will spending on research rise in 2027? Yes, said the money boss. It will step up year over year.
+W|Sales of $8M to $12M this quarter|$17.7M|g|Beat
+W|A loss of $115M to $125M this quarter by its own count|$97.4M|g|Beat
+W|150 charging sites by the end of 2026|168 already|g|Done Early
+W|$4B of aircraft orders by the end of 2026|Just over $4B|g|Done Early
+N|Sales of $52M to $57M for all of 2026
+N|A loss of $400M to $445M by its own count for 2026
+N|Factory set up for 4.5 aircraft a month by the end of 2026, more tests into early 2027
+N|Goals and a forecast for 2027 on the next call
+G|Sales forecast for 2026|$42M to $50M|$52M to $57M|g
+G|Sales of the quarter, against a year ago|$8.9M|$17.7M|g
+G|Charging sites|150 planned|168|g
+E|What did not change: the yearly loss forecast stays at $400M to $445M by its own count.
+OK|9|52 minus 42.5 already sold, the low end, rounded
+OK|14|57 minus 42.5 already sold, the high end, rounded
+OK|3|300 basis points is 3 cents of each dollar
+
+@FCEL
+R|m|Sales Slipped A Little|FuelCell Energy makes power plants that turn gas into electricity without burning it. Sales from August to October 2026 were $52.7M, down 4% from a year ago. For the whole year they were $151.8M, also down 4%.
+R|r|It Loses Money On What It Builds|Making its products cost $26.4M more than it sold them for this quarter, up from $6.6M a year ago. Its own costs are above the price in its first big order.
+R|r|A Promise Taken Back|It no longer stands behind its goal of making money by its own count in the last quarter of fiscal 2027.
+R|g|A Bigger Pile Of Orders|Signed orders it cannot cancel are $1.18B, plus $2.85B of awarded projects, together $4.03B, up from $3.6B in July 2026.
+R|g|Plenty Of Cash|It ended the year with $719.1M of cash, of which $638.6M is free to use.
+R|g|The Factory Hit Its Speed|In December 2026 the factory reached a pace of 100 MW a year, up from 40.8 MW in the quarter.
+C|Data Centers Take Longer|97% of the deals it chases are for data centers. Permits, local fights and a pause in Texas permits slow them down.
+C|The Next Quarter Is Small|It expects sales of only $20M to $24M from November 2026 to January 2027, because last year's big deliveries to South Korea are done.
+C|Still Aiming For 500 MW|The goal is a factory pace of 500 MW a year by June 2028. It will spend that money step by step, as orders come in.
+C|No Longer Working With ExxonMobil|The research deal with ExxonMobil ends on December 31, 2026, and it will not be extended.
+C|What Analysts Worried About|At what factory pace does it stop losing money on each product? What holds up the Texas deal? And what really delayed the projects?
+D|UBS|At what production level will you start making money on what you sell?|That they will come back to it on the next call.|This is the big question for the company. It loses money on every product today.
+D|Yorkville|How much better did costs get already at the 100 MW pace, in basis points?|That they will come back to it once the December 2026 numbers are closed.|The faster factory is the main reason to expect lower losses.
+S|One straight answer: will it extend the deal with ExxonMobil? No.
+W|A factory pace of 100 MW a year by the end of October 2026|Reached in December 2026, a bit late|m|Late
+W|Making money by its own count in the last quarter of fiscal 2027|No longer promised|r|Taken Back
+N|Sales of $20M to $24M from November 2026 to January 2027
+N|A loss of $21M to $24M by its own count in that quarter
+N|Keep the 100 MW pace all through fiscal 2027
+N|A factory pace of 500 MW a year by June 2028
+G|Signed and awarded orders|$3.6B|$4.03B|g
+G|Loss on what it builds, against a year ago|$6.6M|$26.4M|r
+G|Loss for the year by its own count|$74.4M|$109.8M|r
+G|Profit target by its own count|Last quarter of fiscal 2027|No date|r
+
+@HSAI
+R|g|Record Sales|Hesai makes lidar, laser sensors that let cars and robots see in 3D. Sales were $159M this quarter, up about 34% from a year ago, its 10th quarter of growth in a row.
+R|g|More Sensors Sold|It shipped nearly 730,000 lidars, 65% more than a year ago, plus over 23,000 motor units for robot hands and bodies.
+R|m|Cars Bought Less Than Expected|Several carmakers cut their 2026 sales plans, so sales of lidar for cars came in a little below its own hopes.
+R|m|Profit Fell, But Only On Paper|It earned $12M. A year ago, one-time gains of 185 million yuan lifted profit. Without those, profit grew 14%.
+R|g|Robots Are Now Half The Business|Robot sensors, robot motors and Kosmo, a camera that turns rooms into 3D models for AI training, made over 50% of all sales.
+C|A Weaker Last Quarter|It expects sales of 1,100 to 1,150 million yuan from October to December 2026, because carmakers are buying less.
+C|The New Businesses Beat Their Goal|Its new businesses for robots and AI already sold 135 million yuan this year, past the goal of 100 million. It now expects 200 to 300 million for 2026.
+C|Prices Stop Falling|The money boss said price fights in car lidar are calming down. It still wants to keep close to 40¢ of each $1 of sales after making the products, in 2026 and 2027.
+C|Robot Motors Grow Fast|Shipments of robot motor units nearly doubled from last quarter. A full robot can need over 100 of them, and yearly shipments could reach six digits in 2027.
+C|What Analysts Worried About|How weak is demand from carmakers? What do car and robot lidars really sell for? And what were the one-time items behind the profit drop?
+D|Citigroup|Can you give the actual average price and margin of lidar this quarter, for cars and robots separately?|No numbers. They talked about stable prices next year and the yearly target of close to 40%.|Robots now drive much of the profit, so investors want to see the split.
+S|One straight answer: why did profit fall from a year ago? A year ago it had one-time gains of 185 million yuan. Without them, profit grew 14%.
+W|100 million yuan of sales from the new businesses in 2026|135 million yuan by September 2026|g|Beat
+W|Sales of lidar for cars this year|A little below its own hopes|r|Missed
+N|Sales of 1,100 to 1,150 million yuan from October to December 2026
+N|200 to 300 million yuan from the new businesses in 2026
+N|About $100M from the new businesses in 2027, and no losses there that year
+N|Keep close to 40¢ of each $1 after making the products in 2026 and 2027
+G|Sales of the quarter, against a year ago|$111M|$159M|g
+G|Official profit of the quarter, against a year ago|$35.8M|$12M|r
+G|New businesses, 2026 goal against sales so far|100 million yuan|135 million yuan|g
+
+@MNDY
+R|g|Sales Grew 19%|monday.com sells online software that teams use to plan and track their work. Sales were $378M this quarter, up 19% from a year ago.
+R|g|Record Profit By Its Own Count|By its own count it earned $89.4M from its business, 24¢ of every $1 of sales, up from 15¢ a year ago. It cut about 20% of its staff in July 2026.
+R|m|The Official Profit Is Smaller|Our SEC numbers show a profit of $35.2M, not the $93.6M it gave. Its own count leaves out some costs.
+R|r|Small Customers Fall Away|Fewer small businesses sign up online, and more of them leave. Big customers take longer to decide.
+R|m|AI Starts To Pay|Customers now pay $36M a year for its AI tools. It kept 88¢ of each $1 after making the products, down from 90¢.
+R|g|Plenty Of Cash|It had $1.1B of cash and investments.
+C|Growth Slows Next Quarter|It expects sales of $380M to $382M from October to December 2026, only 14% more than a year ago. For the year that means $1.473B to $1.475B, up about 20%.
+C|A Few Quarters Until It Steadies|The money boss said it is a few quarters from steadier growth, probably during 2027. It is not a quick fix.
+C|Big Customers Are The Focus|It now aims at customers who pay over $50,000 a year. 41% of them use more than one of its products, up from 29% a year ago.
+C|Helpers Inside Big Customers|It started monday Frontier, a team of engineers that helps big customers put AI to work.
+C|What Analysts Worried About|How much of the slowdown comes from the staff cuts? How long until growth steadies? And does the new helper team cost profit?
+D|Guggenheim|How much of the weak forecast comes from small customers, the staff cuts and the dollar?|That there is some impact from the cuts, but he does not want to put a number on it.|Investors want to know if the slowdown is a one-time hit or lasts.
+D|Canaccord|Can the helper team for big customers pay for itself?|That it is hard to say what its margin will be.|It will hire people for it, and that could cost profit.
+S|One straight answer: is the trouble from the staff cuts over? Not completely, said the sales boss. There is still a little hangover.
+N|Sales of $380M to $382M from October to December 2026
+N|Sales of $1.473B to $1.475B in 2026
+N|$282M to $288M of spare cash in 2026, by its own count
+N|20% fewer staff at the end of 2026 than a year earlier
+N|A forecast for 2027 on the next call
+G|Growth of sales, this quarter and next|19%|14%|r
+G|Profit from the business by its own count, against a year ago|15%|24%|g
+G|Big customers using more than one product|29%|41%|g
+G|Kept after making the products, against a year ago|90%|88%|m
+
+@OKLO
+R|m|No Sales Yet To Speak Of|Oklo is building small nuclear power plants and a reactor that makes medical isotopes. It had almost no sales, $1.9M by our SEC numbers.
+R|m|The Loss So Far This Year|It lost $123.3M in the first nine months of 2026.
+R|g|A Huge Pile Of Cash|It raised $2.3B by selling new shares in 2026 and had $3.1B of cash and investments at the end of September.
+R|g|Spending On Buildings Rises|It spent $280.9M on buildings and equipment so far this year.
+R|g|A Reactor Built Fast|Its small test reactor Groves-1 was built in 229 days and cost about $65M, plus about $10M of fuel.
+C|First Fuel In 2027|It wants to make its first full set of fuel in 2027 for the Aurora power plant in Idaho.
+C|The Idaho Plant Comes Later|Its filing now says Aurora in Idaho starts in 2028 to 2029. The boss said lessons from Groves-1 call for more time to test.
+C|Meta Is Not Bound Yet|The deal with Meta for up to 1.2 GW in Ohio does not yet bind Meta to build. Meta paid some money up front to reserve power.
+C|Isotopes Next|At Groves-2 it wants to make, treat and finish isotopes in one place, and to make its first paid isotope delivery.
+C|What Analysts Worried About|Is the Idaho start later than before? Is the Meta deal binding? And why was one power grid request in Virginia turned down?
+S|One straight answer: is the Meta deal binding to build the reactor? No, said the boss. Only some parts are.
+W|Cash used in its business of $120M to $150M in 2026|$110.9M through September 2026|g|On Track
+N|Cash used in its business of $120M to $150M in 2026
+N|$400M to $500M on buildings and equipment in 2026
+N|The first full set of fuel in 2027
+N|A pilot plant for recycling used nuclear fuel in 2027
+G|Cash used in its business, 2026 forecast and spent so far|$120M to $150M|$110.9M|g
+G|Sales, against last quarter|$1.2M|$1.9M|g
+
+@QBTS
+R|g|Sales Grew 21%|D-Wave builds quantum computers, machines that solve some hard problems in a new way. Sales were $4.5M this quarter, up 21% from a year ago.
+R|r|New Orders Were Small This Quarter|New orders were only $1.9M, down 19% from a year ago. For the first nine months they were $37.4M, up 611%.
+R|g|Much More Work Waiting|Signed work it still has to deliver is $38.3M, more than 13 times a year ago.
+R|m|Kept Less Of Each Dollar|It kept 52.9¢ of each $1 after making its services, down from a year ago, because more of the work was consulting.
+R|r|Still Losing Money|It lost $48.2M. Its running costs grew 84% to $55.9M.
+R|m|Less Cash Than A Year Ago|It had $503.4M of cash, 40% less, mostly because it paid about $253M for Quantum Circuits.
+C|A New Kind Of Machine In 2027|It is on track to finish a 17-qubit machine of a second kind, called gate model, and already talks about orders for 2027.
+C|Bigger Machines Later|The plan: the first error-free logical qubit by 2028, and 100 of them by 2032.
+C|Business Customers Grow|Businesses paid 52% of its sales, up from 31% a year ago.
+C|Government Help|The U.S. Department of Commerce gives it access to up to $100M.
+C|What Analysts Worried About|What do sales look like in 2027? Will chips from SkyWater stay safe? And what is in the pipeline?
+D|B. Riley|What is in your pipeline today, and what gives you confidence in turning signed work into sales at that pace?|That they will not give any information on deals still being worked on.|Sales are small and lumpy, so investors lean on signed work and new deals.
+D|StoneX|How will your sales mix change in 2027?|No numbers or breakdown, only that every part should grow.|Without a forecast, investors cannot check the plans.
+S|One straight answer: has the election changed demand? No, said the boss. The pipeline and the deals in talks are as strong as before.
+W|A 17-qubit gate model machine on its plan|On track|g|On Track
+N|59% of signed work becomes sales within 12 months, 71% within 24 months
+N|A 17-qubit gate model machine, orders for 2027
+N|The first error-free logical qubit by 2028
+N|100 logical qubits by 2032
+G|Signed work still to deliver|less than $3M|$38.3M|g
+G|Share of sales from businesses|31%|52%|g
+G|Cash and investments|about $839M|$503.4M|r
+OK|3|38.3 divided by 13 is under 3
+OK|839|503.4 is 40% less, so about 503.4 divided by 0.6
+
+@RGTI
+R|r|Sales Fell This Quarter|Rigetti builds quantum computers from small linked chips. Sales were $1.4M this quarter, down from $1.9M a year ago, because of when machines are delivered.
+R|g|The Year Is Better|Sales for the first nine months were $10.9M, up about 110%, and more than all of 2025.
+R|g|Kept More Of Each Dollar|It kept about 61¢ of each $1 after making its products, up from about 21¢ a year ago.
+R|m|Loss Looks Small, But Only On Paper|The official loss was $3.1M, helped by paper gains. Without those, it lost about $20.5M. The business itself lost $33.2M.
+R|g|Plenty Of Cash, No Debt|It had $497.1M of cash and investments and no debt.
+C|A Big Machine Hit Its Goal|Its 108-qubit machine reached 99.5% accuracy for its basic two-qubit steps, the goal it set.
+C|A New Step In The Plan|It now aims for a 300-qubit machine with about 99.7% accuracy by mid-2028, and about 1,000 qubits in about three years.
+C|All In One Cold Box|It thinks it can fit 1,000 qubits and more into a single super cold fridge, instead of linking several.
+C|Sales Are Not The Point Yet|The boss said quantum computing is still research, so sales will stay small until machines beat normal computers, in about three years.
+C|What Analysts Worried About|How are orders trending? How does the $100M from the government show up in the books? And how much will it spend on buildings and machines in 2027?
+S|One straight answer: did it draw any of the $100M from the government yet? No, not by the end of September 2026.
+W|99.5% accuracy on its 108-qubit machine|Reached|g|Done
+N|Sales of about $20M in 2026
+N|A 300-qubit machine with about 99.7% accuracy by mid-2028
+N|About 1,000 qubits in about three years
+N|Spending on buildings and machines in 2027 close to 2026
+G|Sales of the quarter, against a year ago|$1.9M|$1.4M|r
+G|Kept after making the products, against a year ago|21%|61%|g
+G|Cash and investments, against June 2026|$541.3M|$497.1M|r
+G|Accuracy of its 108-qubit machine|goal of 99.5%|99.5%|g
+
+@SOUN
+R|g|Record Sales|SoundHound makes voice AI that answers phones and takes orders for restaurants, car makers and others. Sales were $62.4M this quarter, up 48% from a year ago.
+R|g|Steadier Sales|One-time license deals were only about 10% of sales, down from over 33% last quarter. It prefers money that comes back every month.
+R|m|A New Company On Board|It bought LivePerson, a chat software firm. About $14M of sales came from it in this quarter.
+R|r|Still Losing Money|Our SEC numbers show a loss of $45.8M. The call did not give that number.
+R|m|Kept Less Of Each Dollar|By its own count it kept 50.3¢ of each $1 after making its products, 9¢ less than a year ago.
+R|g|Cash And No Debt|It had over $200M of cash and almost no debt.
+C|Profit Promised For 2027|For the first time it promises a lasting profit by its own count in the second half of 2027, even at the low end of its sales forecast.
+C|Big Cost Cuts|It cuts at least $120M a year of costs. At least $80M of that is done before January 1st, 2027.
+C|The 2026 Forecast Is Narrower|It now expects 2026 sales of $250M to $260M, up from $230M to $260M. Without its changes, that would have been about $290M.
+C|Dropping Bad Business|It ends contracts that lose money and turns license deals into monthly fees. That costs about $35M of 2026 sales.
+C|What Analysts Worried About|Own AI models or other companies' models? What were the costs with LivePerson added? And which numbers should investors watch now?
+D|Ladenburg|What would your costs have been this quarter with LivePerson added in?|That it was not in today's report but will be in the upcoming filing.|Without that number, nobody can check the cost cuts.
+S|One straight answer: is the 2027 sales forecast still $350M to $400M? Yes.
+W|Sales of $350M to $400M in 2027|Still the same|g|Kept
+W|Sales of $230M to $260M in 2026|Now $250M to $260M|g|Narrowed Up
+N|Sales of $250M to $260M in 2026
+N|Sales of $350M to $400M in 2027
+N|A lasting profit by its own count in the second half of 2027
+N|At least $120M of costs cut, $80M of it before January 1st, 2027
+G|One-time license deals, share of sales|33%|10%|g
+G|Sales of the quarter, against a year ago|$42.0M|$62.4M|g
+G|Sales forecast for 2026|$230M to $260M|$250M to $260M|g
+
+@VYLR
+R|m|A New Company, Its Slowest Quarter|Vylor is the seed business that left Corteva on October 1st, 2026. It sells corn and soybean seeds and licenses its seed technology. Sales were $938M, down 1%. July to September is its smallest quarter.
+R|r|A Loss In The Slow Season|By its own count it lost $269M this quarter, 33% worse than a year ago. Fewer acres of corn were planted outside North America after a drought.
+R|m|Our SEC Numbers Show The Old Corteva|The filing for this quarter still covers all of Corteva: $2.46B of sales and a loss of $570M.
+R|g|The Year So Far Is Good|In the first nine months sales grew 4% to $8.5B. It kept 31.2¢ of each $1 as profit by its own count, before some costs.
+R|g|Licensing Pays Off|After about seven years, it now earns as much from licensing its seed technology as it pays others.
+C|The Year Ends As Planned|It still expects about $10.4B of sales in 2026, up about 3%, and $2.8B of profit by its own count.
+C|Brazil Changes Its Way|In Brazil soybeans it now licenses its seeds instead of selling its own brand. That moved about $50M of sales out of this quarter, but more profit comes in the last quarter.
+C|The Plan Through 2029|Each year from 2027 to 2029, sales should grow 3% to 4% and profit by its own count 7% to 8%, to about 30¢ of each $1 by 2029.
+C|Buying Back Shares|It wants to buy back $1B of its own shares a year, about $250M a quarter, starting in early 2027.
+C|What Analysts Worried About|Is the $3B profit idea for 2027 safe? How is the weather in Brazil? And how much cash comes in by December 2026?
+S|One straight answer: when does the Brazil change stop cutting sales? After this quarter, said the money boss. It is basically zero after that.
+W|$10.4B of sales and $2.8B of profit by its own count in 2026|Still the same|g|Kept
+N|About $10.4B of sales in 2026
+N|$2.8B of profit by its own count in 2026, about 27¢ of each $1
+N|Profit per share of $2.25 to $2.35 in 2026, by its own count
+N|Sales up 3% to 4% a year from 2027 to 2029
+N|$1B of share buybacks a year from 2027
+G|Loss by its own count in the quarter, against a year ago|about $202M|$269M|r
+G|Kept as profit in the first nine months, against a year ago|about 29.9%|31.2%|g
+G|Profit by its own count for each $1 of sales, 2026 and the 2029 goal|27¢|30¢|g
+OK|29.9|31.2 minus the 130 basis points it added
+OK|202|269 is 33% worse, so 269 divided by 1.33

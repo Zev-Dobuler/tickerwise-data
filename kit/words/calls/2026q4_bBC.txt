@@ -1,0 +1,246 @@
+@ADT
+R|g|Sales Rose 4%|ADT sells home alarm systems and the monitoring that goes with them. Sales were $1.35B, up 4% from a year ago.
+R|g|Installing Grew Fast|Money from installing systems and selling equipment jumped 32% to $265M, because more customers now buy their system outright.
+R|m|Monthly Fees Slipped|Monitoring fees were $1.08B, down 1%. Monthly recurring fees ended at $360M, against $362M a year ago, mostly because it sold its apartment building business in October 2025.
+R|m|Profit Held Steady|Adjusted profit per share was $0.24, up 4%. By the official count it earned $151M, against $145M a year ago.
+R|g|Lots Of Cash|It brought in $217M of free cash this quarter and more than $1B so far this year, already more than in all of last year.
+R|m|Customers Leaving|Over the past year it lost 13.1% of customer revenue to cancellations, against 13% a year ago. More people stopped paying, but fewer chose to leave.
+C|ADT Is Being Sold|On October 29, 2026 ADT agreed to be bought by Thrive Holdings for $10 a share in cash. That is 46% above the share price before the news.
+C|When It Should Close|The bosses expect the deal to close in the first quarter of 2027, if shareholders and US antitrust officials approve.
+C|Others Could Still Bid|Until November 28, 2026 ADT may look for a better offer. It said it will not talk about that search unless it has to.
+C|No Forecast, No Questions|Because of the deal, ADT took back its forecast for the year and did not take questions.
+C|What Analysts Worried About|We can't say: analysts were not allowed to ask questions on this call.
+N|Sale to Thrive Holdings at $10 a share in cash, expected to close in the first quarter of 2027
+N|Customer data and privacy rules stay the same, with no new sharing without permission
+N|ADT runs on its own as a public company until the deal closes
+G|Monthly recurring fees, against a year ago|$362M|$360M|m
+G|Debt compared with yearly adjusted profit|2.8 times|2.7 times|g
+G|Customer revenue lost over a year|13%|13.1%|m
+G|Forecast for the year|Given|Withdrawn|m
+E|What did not change: ADT says it keeps working on its plans for customers and dealers until the deal closes.
+
+@BILI
+R|g|Sales Up 8%|Bilibili is a Chinese video site popular with young people. It took in 8.3 billion yuan, up 8% from a year ago.
+R|g|Ads Up 20%|Ads brought in 3.1 billion yuan. Ads from AI companies grew nearly 95%, and ads next to search results grew over 50%.
+R|r|Games Fell 7%|Games brought in 1.4 billion yuan, down 7%. New games come on December 24, 2026 and in 2027.
+R|g|More Profit|It kept 37.3% of sales after paying for videos and servers, up from 36.7%. Operating profit rose 32% to 469 million yuan, and profit rose 7% to 504 million yuan.
+R|g|Users Watch Longer|124 million people use it every day, up over 5%. They spend 121 minutes a day there, nine minutes more than a year ago.
+R|g|Bought Back Shares|It bought back 20.4 million shares for $300M, cutting the share count by about 4.9%. It holds $3.83B in cash and short term investments.
+C|Not Hurt By Short Videos|Asked if short video apps steal its viewers, the company said no. It said people come to Bilibili for longer, more meaningful videos.
+C|Ads Still Growing|Advertisers are careful with money, but Bilibili says it keeps winning a bigger share of their budgets. It expects AI ad growth to slow as it gets bigger.
+C|AI Tools For Creators|Videos made with UpDream, its AI video tool, were watched for over five billion minutes. It says it will spend on AI only for video.
+C|Better Games Next Year|It expects game sales in 2027 to be much better than this year. It named San Wang and Ragnarok Online 3 as its two most important new games.
+C|What Analysts Worried About|Weak shoppers in China and what that means for ads, how the new games will do, and how much AI will cost.
+D|CICC|How much will you spend on AI in the next few years, and how will it hit profit and cash?|No amount. The finance chief said it depends on early tests, called the spending one off and conditional, and said they will share more later.|Computing power is expensive. Without a number, readers can't tell how much it could cut into profit.
+W|Adjusted operating profit of nearly 2.8 billion yuan for 2026|Kept, about 40% to 50% more than last year|g|Still On Track
+N|Adjusted operating profit of nearly 2.8 billion yuan for 2026
+N|Adjusted operating margin in the high single digits in the last quarter of 2026, with gross margin flat
+N|More free cash in 2027 than in 2026
+N|New game San Wang on December 24, 2026, and three more games in 2027
+G|Share of sales kept after costs, against a year ago|36.7%|37.3%|g
+G|Adjusted operating margin, against a year ago|9.0%|9.7%|g
+G|Daily viewing time per user|112 minutes|121 minutes|g
+OK|112|121 minutes minus the nine extra minutes the company named
+
+@CAVA
+R|g|Sales Up 22%|CAVA runs Mediterranean fast casual restaurants. Sales rose 22.1% to $353.7M, helped by 24 new restaurants. It now has 500.
+R|m|Same Restaurants Grew 3.1%|Restaurants open over a year sold 3.1% more, mostly from higher prices and pricier orders. Guest visits were only slightly up. A food scare about a parasite in fresh produce cost about 150 basis points, or 1.5%.
+R|r|Restaurants Kept Less|Each restaurant kept 23.4¢ of every $1 of sales, down from 24.6¢, because of higher wages, more delivery orders and repairs.
+R|r|Profit Dipped|It earned $13.2M, against $14.7M a year ago, mostly because of wear on new equipment and more stock pay.
+R|g|No Debt, Lots Of Cash|It has no debt and $427.9M in cash and investments. The board approved up to $100M of share buybacks. None were bought yet.
+C|Sales Picked Up Again|Sales got choppy when gas prices jumped after Labor Day 2026, then got stronger, and that carried into the last quarter of 2026.
+C|Paying For People|It is spending more on staff: about 3% higher wages, more assistant managers, and training managers earlier before a restaurant opens, about $50,000 to $60,000 more per new restaurant.
+C|Cheaper Areas Do Best|Restaurants in lower income areas still grow the fastest, mostly because more people come in. A basic bowl starts at $10.65.
+C|Remodels Bring Dinner Guests|One test restaurant got a warmer, more inviting look and sold 18% more at dinner.
+C|What Analysts Worried About|Restaurant profit squeezed by labor costs, how the new quarter started, and whether new restaurants still open as strong.
+S|One straight answer: asked if office costs rise in the last quarter of 2026 compared with the third, the finance chief said yes.
+N|76 to 78 new restaurants in 2026
+N|Same restaurant sales up 6% to 7% for 2026
+N|Restaurant profit of 23.7% to 24% of sales for 2026
+N|Adjusted EBITDA of $184M to $189M for 2026
+N|At least 16% more restaurants in 2027, and at least 1,000 restaurants by 2032
+G|Restaurant profit per $1 of sales, against a year ago|24.6¢|23.4¢|r
+G|Labor costs, share of sales|25.5%|26%|r
+G|Money spent before opening new restaurants|$4.9M|$8.4M|m
+G|Profit, against a year ago|$14.7M|$13.2M|r
+OK|1.5|150 basis points is 1.5 percentage points
+OK|25.5|26% minus the 50 basis point rise the company named
+
+@DKNG
+R|g|Sales Up 16%|DraftKings runs sports betting and online casino apps. Sales rose 16% to $1.33B.
+R|g|Betting Kept More|Sportsbook revenue rose 36%. It kept 6.4% of all money bet, up from about 5.2% a year ago.
+R|r|A Big Loss|Our SEC numbers show a loss of $469M, against $257M a year ago. The call only gave adjusted EBITDA (profit before some costs), which was minus $317M.
+R|r|Spending On Predictions|Predictions lets people trade yes or no contracts on games, even in states without legal betting. It now plans to spend $650M to $700M on it in 2026.
+R|m|Online Casino Paid To Grow|New casino customers grew 76%, but casino revenue rose only 2% because of welcome bonuses.
+R|m|Cash Held Steady|Cash stayed at about $1.1B through the spending.
+C|A Smaller Year|It cut its 2026 forecast. About 60% of the cut in its core business came from game results that favored bettors, the rest from casino bonuses.
+C|Big Plans For 2027|It expects 2027 sales of $7.35B to $7.75B, up 17% at the middle, and adjusted EBITDA of $800M to $1B.
+C|A Court Risk|Its base case is a Supreme Court ruling in mid 2028 that could end sports contracts. It says its 2026 customers pay back their cost in about 20 months, before that.
+C|Non Sports Bets Surprise|Bets on things other than sports are already near 10% of volume with almost no effort, the boss said.
+C|What Analysts Worried About|Is the Predictions spending worth it if courts shut sports contracts? Are costs to win customers rising? Will the core business lose ground?
+D|UBS|How much did Predictions lose in the third quarter?|No number. The boss answered only the bigger question of why to be in the business at all.|The company gave a loss forecast for the fourth quarter, but readers can't see what Predictions cost in the quarter just ended.
+W|2026 sales of $6.5B to $6.9B|Cut to $6.35B to $6.55B|r|Cut
+W|2026 adjusted EBITDA of $700M to $900M|Cut to $175M to $275M, mostly from more Predictions spending|r|Cut
+N|2027 sales of $7.35B to $7.75B
+N|2027 adjusted EBITDA of $800M to $1B
+N|Predictions spending down to about $300M in 2027
+N|Predictions bringing in free cash in 2028
+G|2026 sales forecast|$6.5B to $6.9B|$6.35B to $6.55B|r
+G|2026 adjusted EBITDA forecast|$700M to $900M|$175M to $275M|r
+G|Share of sports bets it kept, against a year ago|about 5.2%|6.4%|g
+E|What did not change: the plan to make the core business more profitable, with a margin near 18% in 2027.
+OK|5.2|6.4% minus the 120 basis point rise the company named
+
+@FIGR
+R|g|Loans Doubled|Figure runs an online marketplace for home equity loans, recorded on a blockchain. Partners made $5.1B of loans on it, up 107%, or $5.8B with Kiavi, a lender it bought.
+R|g|Sales Up About 84%|Sales were $287M, against $156M a year ago.
+R|m|Profit Flat|It earned $89M, the same as a year ago, when a one time $31M tax gain helped.
+R|g|Adjusted EBITDA Up 91%|Profit before some costs was $164M. It kept 58¢ of every $1 that way, up from 55¢.
+R|g|More Fee Income|Fees from its marketplace are now about 40% of sales and more than tripled in a year. 74% of loans went through Figure Connect, where Figure does not keep the loan.
+R|g|Buybacks Begin|It announced a $400M share buyback, after raising $600M of rated debt this quarter.
+C|Kiavi Joins|Kiavi lends to people who fix up and resell houses. It did about $600M of those loans in September 2026. Figure has already cut $30M of yearly costs.
+C|2027 Is About Selling More|The boss called 2027 "the year of the upsell": getting more loan types from partners it already has.
+C|A New Way To Report|It will stop reporting its net cut of each loan and will talk about its gross cut and contribution margin instead.
+C|The Chairman's Side Company|Chairman Mike Cagney started a new company, Navra. He said he is still full time at Figure.
+C|What Analysts Worried About|Lower fees for big partners, whether higher rates slow loans, and how the Kiavi loans sell.
+D|Piper Sandler|What is the contribution margin for each loan type?|Not yet. The finance chief said more details come on the next call.|The company is switching to this measure, so for now readers can't compare the loan types.
+D|Jefferies|What does Kiavi earn now?|The finance chief said Kiavi made $100M of adjusted EBITDA before the deal, and that they have not given a number since.|Kiavi earns lower margins and is now a big part of Figure.
+W|Third quarter loans of $4.8B to $5.2B, without Kiavi|$5.1B|g|Delivered
+N|Fourth quarter loans of $6.2B to $6.7B
+N|Gross cut of 3.1% to 3.4% in the fourth quarter
+N|$18M to $23M more costs in the fourth quarter from Kiavi
+N|Buy back up to $400M of shares
+G|Share of loans through Figure Connect, against last quarter|65%|74%|g
+G|Adjusted EBITDA margin, against a year ago|55%|58%|g
+G|Profit, against a year ago|$90M|$89M|m
+
+@HUT
+R|r|Sales Fell|Hut 8 mines Bitcoin and is building data centers for AI. Sales were $71.1M, down from $83.5M, after it sold power plants in February 2026.
+R|g|Profit From Bitcoin's Price|It earned $131.1M for its shareholders, mostly from a $413.8M paper gain as the price of Bitcoin rose.
+R|g|Adjusted EBITDA Up|Profit before some costs was $33M, up from $30.5M.
+R|g|Big Signed Leases|In the past year it signed AI data center leases for 949 MW, worth about $27B in rent.
+R|m|Spending To Build|It spent $476M on construction this quarter. Both sites are paid for with money raised for each project.
+R|g|Bought Back Shares With Bitcoin|It sold about 3,100 Bitcoin to buy back about 3.3 million shares for $250M. The board raised the buyback limit to $1B.
+C|Building Two Sites|River Bend in Louisiana and Beacon Point Phase 1 in Texas are on schedule.
+C|A Texas Approval Date|It expects a key Texas grid approval on December 17, 2026, with 700 MW expected at Beacon Point in the first quarter of 2027.
+C|A Longer Lease|The Beacon Point Phase 2 customer agreed to a lease of 17 years instead of 15, which helps when borrowing.
+C|Cash Is King|The boss said the bigger buyback is not meant for now. It wants to keep cash for chances that come in rough markets.
+C|What Analysts Worried About|The new Texas governor, rising building costs, and how it will pay for Beacon Point Phase 2.
+D|ROTH|Who is the end customer for the River Bend expansion, and will it have the same credit backing?|The boss said he cannot speak to deals that have not been announced.|River Bend could add 1 GW, and who pays for it decides how safe that rent is.
+N|Texas grid approval expected December 17, 2026
+N|700 MW at Beacon Point in the first quarter of 2027
+N|Close the purchase of two West Texas sites, up to 230 MW, by the end of 2026
+N|Buyback limit of $1B, used slowly
+G|Buyback limit|$250M|$1B|m
+G|Beacon Point Phase 2 lease|15 years|17 years|g
+G|Sales, against a year ago|$83.5M|$71.1M|r
+
+@LW
+R|m|Sales Up 1%|Lamb Weston makes frozen fries for restaurants. Sales were $1.67B, up 1%.
+R|g|North America Grew|Sales in North America rose 5%, with 7% more fries sold. Prices and mix fell 1.7%.
+R|r|Europe Was Weak|Sales outside North America fell 8%, and profit there fell to $27M, hurt by last year's expensive potatoes.
+R|m|Adjusted Profit Held|Adjusted profit per share was $0.75, up 1%. Adjusted EBITDA was $286M, down 5%.
+R|r|Official Profit Fell By Half|Our SEC numbers show it earned $29M, against $64M a year ago. The call talked only about adjusted numbers.
+R|g|Cash Came In|It made $144M of free cash and paid $52M in dividends.
+C|Costs Keep Rising|Freight, cooking oil, packaging and other costs rose. It now expects those costs to rise about 100 basis points more than it thought.
+C|Prices Going Up|The boss said customers accept that costs are rising. It raised prices in Europe, and some big contracts pass costs through.
+C|Potatoes Are Short In Europe|Heat waves cut the European potato crop by about 15% to 20%. With plant closures, that may tighten the market.
+C|Answers In 2027|It will share its plan for outside North America at an Investor Day in early 2027.
+C|What Analysts Worried About|Whether North American growth lasts, rising costs, and Europe.
+D|BNP Paribas|How much profit can the business outside North America make in the long run?|They said it is too early and that details come at the Investor Day in early 2027.|That business is the weak part, so its goal matters for the whole company.
+D|Stephens|How much will the simpler management overseas save?|The boss said they are not going to disclose a number now.|Savings are a big part of the plan to grow profit.
+W|Sales for the year flat to up 1%|Now up by a low single digit|g|Raised
+N|Sales up by a low single digit this fiscal year
+N|Adjusted profit per share of $3.05 to $3.35 this fiscal year
+N|Adjusted EBITDA of $1.125B to $1.215B
+N|Cash from operations of $750M to $800M
+N|Next dividend of $0.38 a share
+G|Sales forecast for the year|Flat to up 1%|Up a low single digit|g
+G|Price and mix, against last quarter|Down 2.4%|Down 1.7%|m
+G|Expected rise in other costs|About 3%|About 4%|r
+OK|4|3% plus the 100 basis points the finance chief named
+
+@NIO
+R|g|More Cars Delivered|NIO makes electric cars in China under three brands: NIO, ONVO and FIREFLY. It delivered 109,178 cars, up 25.4%.
+R|g|Sales Up 55.8%|Sales reached 34 billion yuan.
+R|m|Car Margin Slipped|It kept 17.2% of each car sale after making it, down from 18.5% last quarter, as memory chips and materials cost more.
+R|g|Almost Break Even|It lost 32.8 million yuan, far less than a year ago. Leaving out stock pay and a US lawsuit cost, it earned 0.8 billion yuan.
+R|g|Cash Grew|It holds 63 billion yuan of cash and short term investments, and more cash came in than went out.
+C|Fewer Cars Next Quarter|It expects 101,000 to 104,000 deliveries in the last quarter of 2026, fewer than this quarter, with no big new model.
+C|A Smaller Market|The boss said China's car market fell about 22% in the first 10 months of 2026. He expects it to stay around 18 million cars a year.
+C|New Models In 2027|A new ET5T and ES6 come in the first half of 2027, and ONVO gets a new model.
+C|Swap Stations|It has 4,388 stations that swap empty batteries for full ones, and aims for 10,000 by the end of 2030. Geely, another car maker, will join.
+C|What Analysts Worried About|Competition, rising chip costs, whether growth targets hold, and spending.
+D|Deutsche Bank|Do you still expect 40% to 50% growth a year?|No number. The boss said 2026 will be up more than 25% and growth will beat the industry.|Growth was the big promise, and the new target is now unclear.
+D|Bank of America|When does a swap station break even?|No number and no date. They talked about Geely and the 10,000 station goal instead.|Swap stations cost a lot to build, so their payback matters.
+W|Growth of 40% to 50% a year|More than 25% in 2026|r|Lower
+N|101,000 to 104,000 deliveries in the last quarter of 2026
+N|Adjusted operating profit for all of 2026
+N|Gross margin about flat in 2027
+N|Research spending of 2 billion to 2.5 billion yuan a quarter in 2027, plus a pool of 1 billion yuan
+N|200 Sky Stores, shared by all three brands, by the end of 2027
+G|Car margin, against last quarter|18.5%|17.2%|r
+G|Car margin, against a year ago|14.7%|17.2%|g
+
+@TAL
+R|g|Sales Up 15%|TAL runs after school classes and sells learning tablets in China. Sales were $995M, up 15% in dollars and 9% in yuan.
+R|g|Classes Grew|Its in person classes, called Peiyou, grew by double digits, mostly from more students.
+R|r|Learning Tablets Hurt|The learning tablet market shrank by double digits, and chip costs rose. It slowed the company's growth.
+R|g|Much Better Operating Profit|Adjusted operating profit was $248M, against $108M a year ago. It kept 24.9% of sales that way, up from 12.5%.
+R|r|But A Loss|Investments lost value and taxes rose, so it had an adjusted loss of $36M. Our SEC numbers show a loss of $47M.
+R|r|Cash Went Out|It used $179M of cash in its operations.
+C|Growth Will Slow|The company expects overall sales growth to slow from here.
+C|Tablets Won't Lose Much|It does not expect big losses from the tablets this fiscal year.
+C|A Special Dividend|It will pay $0.30 a share, about $55.2M in all. It plans to make dividends and buybacks a more regular habit.
+C|Higher Margins This Year|It expects a better operating margin this fiscal year than last.
+C|What Analysts Worried About|Slower growth, the tablet business, and the drop in other income.
+N|Better operating margin this fiscal year than last
+N|Special dividend of $0.30 a share, or $0.10 per ADS
+G|Adjusted operating margin, against a year ago|12.5%|24.9%|g
+G|Adjusted profit, against a year ago|$136M|minus $36M|r
+G|Share of sales kept after costs|57.0%|59.8%|g
+
+@VIPS
+R|r|Sales Fell|Vipshop sells discounted brand clothes online in China. Sales were 20.4 billion yuan, against 21.4 billion a year ago, at the low end of its forecast.
+R|m|Margins Held|It kept 22.9% of sales after costs, about the same as the 23.0% of a year ago.
+R|m|Profit Down A Little|It earned 1.1 billion yuan, against 1.2 billion a year ago.
+R|g|Loyal Members Grow|Its paying members, called SVIP, grew 9% and made 55% of online spending.
+R|g|Outlets Grow|Shan Shan Outlets, its outlet malls, sold 12% more, and their operating income rose 36%.
+R|g|Cash Back To Owners|It will return $938M to shareholders in 2026 through buybacks and dividends.
+C|October Was Bad|The company said October 2026 was "really bad" for sales and November got only a little better. A warm winter could hurt coat sales.
+C|Next Quarter Down|It expects sales of 29.2 to 30.9 billion yuan, down about 5% to 10%.
+C|Hopes For 2027|It hopes for flat sales or a return to growth in 2027, with profit margins like past years.
+C|More Outlets|It has 23 outlets and plans one to two more each year.
+C|What Analysts Worried About|Sales so far this quarter, 2027, and whether members spend less.
+W|Third quarter sales within its forecast range|At the low end|m|Low End
+W|Return at least 75% of 2025 adjusted profit to shareholders|$938M in 2026|g|Done
+N|Fourth quarter sales of 29.2 to 30.9 billion yuan
+N|One to two new outlets a year
+N|Profit margin in 2027 similar to past years
+G|Sales, against a year ago|21.4 billion yuan|20.4 billion yuan|r
+G|Marketing, share of sales|3.1%|3.6%|r
+G|Operating margin|5.9%|6.4%|g
+
+@ZETA
+R|g|Sales Up 46%|Zeta sells marketing software and data. Sales were $493M, up 46%, or 30% without Marigold, a business it bought, and election ads.
+R|g|Adjusted EBITDA Up 55%|Profit before some costs was $121M, or 24.6% of sales.
+R|g|A Real Profit|By the official count it earned $0.14 a share, against a loss of $0.02 a year ago.
+R|g|Free Cash Up 73%|It made $82M of free cash.
+R|g|More Requests|Requests from companies asking for its offers more than doubled from a year ago.
+C|Athena Drives Growth|Athena is its AI helper that you can talk to. Its top 25 users grew their spending more than 70%.
+C|Raised The Year Again|For 2026 it now expects $1.855B of sales, $37M more than before, up 42%.
+C|Google Search Is Weaker|The boss said fewer Google searches end in a click to a brand, now 32%, so brands turn to Zeta.
+C|Hints For 2027|The finance chief said the first 2027 forecast comes in February 2027, with the same safety cushion as usual.
+C|What Analysts Worried About|2027, how fast clients use Athena, deals with Palantir, and competition after Salesforce buys Braze.
+W|2026 sales of $1.818B|Raised to $1.855B|g|Raised
+N|2026 sales of $1.855B
+N|Fourth quarter sales of $523M
+N|2026 adjusted EBITDA of $414.6M
+N|2026 free cash of $271M
+N|AthenaOS for all customers in the first quarter of 2027
+G|Growth without Marigold and election ads, against last quarter|28%|30%|g
+G|2026 sales forecast|$1.818B|$1.855B|g
+G|Adjusted EBITDA margin, against a year ago|23.2%|24.6%|g
+OK|1.818|$1,855 million minus the $37 million raise the company named
+OK|1.855|$1,855 million, as said in the call
+OK|23.2|24.6% minus the 140 basis point rise the company named

@@ -1,0 +1,256 @@
+@ACI
+R|m|Sales Were Flat|Albertsons sold $18.89B in three months, almost the same as the $18.92B a year earlier.
+R|r|Stores Sold A Little Less|Sales at stores open at least a year fell 0.8%. Lower drug prices under a federal law, a produce outbreak and cheaper eggs took about 2.1% off.
+R|g|Online Orders Grew|Online sales rose 11%. Online is now 10.5¢ of every $1 it sells.
+R|m|It Kept A Bit Less Of Each $1|After paying for the goods it kept 26.8¢ of every $1, a little less than a year before. Spoiled produce and the online mix cost it.
+R|r|Thin Final Profit|The company's own profit measure was 36¢ a share. Our SEC numbers show a final profit of only about $50M on $18.89B of sales, a number the call did not mention.
+R|m|Cash For Owners|It spent $175M buying back its own shares this quarter and $83M on dividends.
+C|No Forecast For Now|Albertsons stopped giving a forecast for the year. It will come back with a full turnaround plan and a forecast for several years at its fourth quarter call.
+C|A New Chair Speaks Up|Meg Whitman, the new executive chair, opened the call. She said results have fallen short and that everything is on the table, including the mix of store brands, regions and assets.
+C|Cut Costs, Then Cut Prices|It had already raised its savings goal to $2B over three years. The bosses said there is room for more, faster, and much of it should go into lower prices.
+C|Shoppers Are Squeezed|Customers with less money are trading down to cheaper store brands. Costs rose about 2.5%, and it passed only about 2% on to shoppers.
+C|What Analysts Worried About|Many asked how long the turnaround will take and how much of the business could be sold or closed. The answer was mostly: wait for the plan.
+D|Oppenheimer|How long will the turnaround take?|That it will give more clarity at the fourth quarter call, and that the company is moving with speed.|Investors have no timeline to judge the plan against until then.
+D|Roth Capital|How much did loyalty members grow this quarter?|That members keep growing and active ones spend 3x to 4x more. No number.|The company calls loyalty a key tool, but did not give the figure it shared before.
+D|Northcoast Research|How are the different store brands and regions doing?|That it does not share results by store brand. The West is under more pressure.|Without this, you can't see which parts of the chain might be sold or closed.
+S|One straight answer: asked whether the plan depends on its lawsuit against Kroger, the finance chief said no, after the CEO declined to talk about the case.
+N|A full turnaround plan and a forecast for several years at the fourth quarter call
+N|An investor day in spring 2027
+N|A dividend of 17¢ a share next quarter
+G|Sales in three months|$18.92B a year ago|$18.89B|m
+G|Interest it paid|$105M a year ago|$125M|r
+G|Forecast for the year|A revised forecast|No forecast for now|r
+E|What did not change: the dividend stays at 17¢ a share, and $1.7B is still set aside for buying back shares.
+
+@AVAV
+R|g|Record Sales|AeroVironment, which makes military drones and anti-drone weapons, sold a record $549M, up from $470M a year earlier.
+R|g|Drones Led The Way|Its drone and strike weapons unit sold $395M, 31% more than a year before. Small spy drones alone grew 61%.
+R|r|Space Unit Shrank|The space, cyber and laser weapons unit sold $154M, 10% less, after the government ended one large contract.
+R|g|Orders Piled Up|It booked $1.2B of new orders, more than twice what it sold. Paid-for orders waiting to be filled hit a record $2B, up 80% in a year.
+R|r|Little Final Profit|Its own profit measure was 89¢ a share, double a year ago. Our SEC numbers show a final profit of only about $10M, which the call did not spell out.
+R|r|Cash Went Out|It spent $99M more cash than it took in, mainly on new factories and land in Southern California.
+C|Forecast Raised|It now expects sales of $2.175B to $2.275B this fiscal year, 13% more than last year at the middle, and says signed contracts already cover the middle of that range.
+C|Lasers Against Drones|LOCUST, its laser that shoots down drones, is moving into full production. Nearly $500M of LOCUST orders sit in the backlog at better prices.
+C|A $940M Contract|It won a contract worth up to $940M for drone systems. The first $315M is already paid for.
+C|A Charge On An Old Model|It took a $17M charge for parts it no longer needs as it updates the Switchblade 600, a drone that dives onto its target.
+C|What Analysts Worried About|Several asked about government budget fights and a possible shutdown. The bosses said their products have support from both parties.
+D|Stifel|Once cash turns positive, will you buy back shares, since you call the stock undervalued?|That he would not speculate on the future, and that factories and research come first.|The CEO called the stock severely undervalued, but gave no plan to act on it.
+D|BTIG|How long a government shutdown could the business handle?|That it does not expect a shutdown and would not speculate.|The forecast assumes no shutdown, so this is a real risk to the numbers.
+D|RBC Capital Markets|How much of this year's orders were pulled forward from later?|That it does not forecast orders, only that they will not stay at this pace.|Strong orders made the quarter look great. Readers can't tell how much is borrowed from later.
+N|Sales of $2.175B to $2.275B this fiscal year
+N|Profit of $3.50 to $3.82 a share by its own measure
+N|About 45% of the second half sales next quarter and 55% in the last quarter
+N|Fix the last weakness in its financial controls in the first half of 2027
+G|Sales in three months|$470M a year ago|$549M|g
+G|Kept of every $1 after making its products|27¢ a year ago|31¢|g
+G|Its own profit per share|44¢ a year ago|89¢|g
+OK|470|our SEC numbers show $0.47B a year ago
+E|What did not change: it still expects to spend more cash than it brings in this fiscal year, because it is building factories.
+
+@CAR
+R|r|Sales Slipped|Avis Budget sold $3.44B of car rentals, 2% less than the $3.52B a year earlier.
+R|r|Profit Fell Short Of Its Own Plan|Its main profit measure fell 8% to $513M, about $50M below what it expected in July.
+R|r|Fewer Travelers|Fewer people flew, and visitors to the US from abroad fell 8%. Its fleet was 6.5% smaller, so rental days fell almost 3%.
+R|g|Cars Worked Harder|Its cars were rented 74% of the time, the best in 20 years in the Americas, even with about 14,000 cars still parked for safety recalls.
+R|m|Prices Barely Moved|The daily price in the Americas rose just 0.3%. By the end of September it was up nearly 4%.
+R|m|A Heavy Debt Load|Its debt is 7.9x its yearly profit by its own measure, high because that profit fell.
+C|The Low End For The Year|It now expects about $850M of its main profit measure in 2026, the bottom of the range it gave in July.
+C|Higher Prices Next|The fourth quarter plan counts on $60M to $65M more from higher prices, plus cost cuts.
+C|A Better Pricing System|Its pricing software is more than 15 years old. It is rebuilding it and expects results by summer 2027.
+C|$1B Is The Floor|The CEO said about $1B a year of its main profit measure is the bare minimum the business should earn, and that it is not off the table for 2027.
+C|What Analysts Worried About|Most questions were about prices and when the new plans will show up in profit. Details for 2027 wait for the next call.
+D|Northcoast Research|How much could the new pricing work add?|That it is too early, and he did not want to give a range.|It is the main plan to lift profit, and there is no number to measure it against.
+D|Barclays|How much will bringing toll charges in house save?|That it will not share the savings from each plan.|Toll fees were a profit source that got corrected. Readers can't see its size.
+N|About $850M of its main profit measure in 2026
+N|Car costs of $310 to $320 per car per month in the fourth quarter
+N|Benefits from the new pricing work by summer 2027
+N|A forecast for 2027 at the next call
+G|Sales in three months|$3.52B a year ago|$3.44B|r
+G|Its main profit measure|About $563M planned in July|$513M|r
+G|Car costs per car per month|$310 to $320 planned|$315|g
+OK|563|$513M plus the $50M shortfall the call named
+E|What did not change: car costs for the full year are still planned at $315 to $325 per car per month.
+
+@DBX
+R|m|Sales Barely Grew|Dropbox, the online file storage company, sold $637M, up just 0.5% from a year earlier. It was still a bit more than it had forecast.
+R|g|More Paying Users|It ended with 18.2M paying users, about 20,000 more than three months before.
+R|m|Each User Paid About The Same|The average paying user brought in $138.76 a year, almost the same as $139.07 a year ago, as more people chose its cheaper Simple plan.
+R|g|Very Profitable|It kept 81.8¢ of every $1 after running its service. By its own measure, 42.2¢ of every $1 was left as profit before taxes.
+R|g|Lots Of Spare Cash|It made $303.9M of spare cash by its own measure, and spent $150M buying back 4.7M of its own shares.
+C|Buying Tigris|Dropbox plans to buy Tigris, a small, fast growing company that stores data for apps built with AI. It expects the deal to close in the fourth quarter of 2026.
+C|A New Look With AI|A new version of Dropbox that can sort and act on your files with AI has reached about 70,000 teams. More than 90% stayed with it when given the choice to go back.
+C|Job Cuts|It announced a workforce reduction and expects to pay about $30M in severance, mostly in 2026.
+C|Next Year Looks Flat|Leaving Tigris out, it expects 2027 sales to be roughly flat, and profit to grow 1.5 points as a share of sales.
+C|What Analysts Worried About|Most questions were about Tigris and the new AI business: how big it is and why Dropbox should be in it.
+D|JPMorgan|How big is Tigris, and what will it cost to run?|That it would be careful about sizing the business until the deal closes, and give details in February.|It is Dropbox's biggest bet for growth, and readers don't know its size.
+N|Sales of $630M to $633M next quarter
+N|Sales of $2.528B to $2.531B for 2026
+N|Spare cash of at least $1.075B for 2026 by its own measure
+N|Roughly flat sales in 2027, leaving out Tigris, and a full forecast in February
+G|Average yearly payment per user|$139.07 a year ago|$138.76|m
+G|Sales forecast for 2026|$12M lower at the middle|$2.528B to $2.531B|g
+E|What did not change: Dropbox still makes far more cash than it needs, and keeps using much of it to buy back shares.
+
+@FIG
+R|g|Sales Jumped 42%|Figma, the design software company, sold $391M, 42% more than a year earlier and $16M more than the top of its own forecast.
+R|g|Customers Spend More Each Year|Customers who stayed spent 131% of what they spent a year before. It has been above 130% five quarters in a row.
+R|g|More Big Customers|It added more than 600 customers paying over $10,000 a year and more than 80 paying over $100,000.
+R|m|AI Costs Ate Into Margin|Running its new AI tools cost more. The share of each $1 it kept after running the service fell 3 points from the quarter before.
+R|r|A Real Loss|By its own measure it made $47M of profit. Our SEC numbers, which count pay in shares, show a loss of about $80M. The call talked only about its own measure.
+R|g|Lots Of Cash|It ended with $1.7B in cash and investments.
+C|Forecast Raised|It now expects $1.497B to $1.499B of sales this year, up 42%, and raised its own profit forecast to $158M to $163M.
+C|Slower Growth Next Quarter|It expects $402M to $404M of sales next quarter, 33% more than a year ago. That is slower than this quarter.
+C|The AI Helper Is Live|Its Figma Agent, an AI helper that designs for you, became fully available on October 6, 2026. Use of paid AI credits rose 2.5x after that.
+C|Spending First, Profit Later|The bosses said they will keep spending ahead of AI sales. The goal is more profit dollars over time, not a higher profit share right away.
+C|What Analysts Worried About|Many asked when fast growth will turn into wider profit margins, and how AI credits will be paid for over time.
+D|Bank of America|Sales grew 42% but the profit share fell. How long until growth lifts margins?|That the plan has worked this year and it will stick by it. No timeline.|Investors can't tell when the spending on AI is supposed to pay off.
+D|Morgan Stanley|Will the things slowing growth fade enough for growth to steady next year?|That it is not commenting on 2027.|Growth is slowing into next quarter, and there is no view past that.
+N|Sales of $402M to $404M next quarter
+N|Sales of $1.497B to $1.499B this year
+N|Profit of $158M to $163M this year by its own measure
+G|Sales growth against a year ago|42% this quarter|33% expected next quarter|m
+G|Its own profit forecast for the year|$31M lower at the middle|$158M to $163M|g
+G|Its own profit share of sales|12.4% a year ago|12%|m
+E|What did not change: customers who stay keep spending more, above 130% of last year's level for five quarters in a row.
+
+@HUBS
+R|g|Sales Up 17%|HubSpot, which makes software for marketing and sales teams at smaller companies, sold about $950M, 17% more than a year earlier.
+R|m|Fewer New Customers|It added 5,300 customers, down from 7,000 the quarter before. It now has over 311,000.
+R|r|Customers Add Less|Existing customers spent 101% of what they spent a year before. That was about 1 point lower than last quarter, as they watch budgets.
+R|g|More Profit|By its own measure it kept 23¢ of every $1 as profit before taxes, 3 points more than a year ago. Final profit by the usual rules was $83M.
+R|g|Big Buybacks|It bought back more than $237M of its own shares, nearly $1B so far this year.
+C|AI Is Changing How People Buy|The CEO said customers now want to see AI work with their own data before they buy, and that this is slowing sales, mostly at small companies.
+C|A Shake-Up|In October 2026 it reorganized its staff and cut jobs. It expects a $60M to $70M charge for severance next quarter.
+C|Slower Growth Ahead|It expects sales of $945M to $947M next quarter, up 12%. New yearly sales it signs will fall this year, and the trouble should last into 2027.
+C|New Pricing Test|In Europe it is testing simpler pricing for new customers, with one seat type plus AI credits. It will decide on a wider rollout after the tests.
+C|What Analysts Worried About|Most asked how bad things got, whether they have stopped getting worse, and how long the switch to AI will take.
+D|JPMorgan|How many customers will you add next quarter?|That it is not giving a number, only that it will be below 5,000.|Customer adds are one of the clearest signs of demand, and the company has stopped guiding them.
+D|Jefferies|Is the 12% growth expected next quarter a good starting point for 2027?|That it is not giving a 2027 forecast until February.|Growth is slowing fast, and investors have no view of next year yet.
+N|Sales of $945M to $947M next quarter, up 12%
+N|Sales of $3.685B to $3.687B for 2026
+N|About $720M of spare cash in 2026
+N|A profit share of 23% to 24% of sales in 2027 by its own measure
+G|Customers added in three months|7,000 last quarter|5,300|r
+G|Customer spending against a year ago|About 102% last quarter|101%|r
+G|Its own profit share of sales|20% a year ago|23%|g
+E|What did not change: customers rarely leave. Before upgrades, it keeps nearly 90¢ of every $1 that existing customers paid a year ago.
+OK|950|our SEC numbers show $0.95B
+OK|102|101% plus the 1 point drop the call named
+OK|20|23% minus the 3 point rise the call named
+
+@LUMN
+R|r|Sales Kept Shrinking|Lumen, a company that runs a big fiber network for businesses, said it sold $2.72B. Sales to businesses were $2.35B, 4.5% less than a year earlier.
+R|r|Our Numbers Show Less|Our SEC numbers show sales of $2.38B, down from $2.81B a year earlier, and a final loss of about $270M. The call did not mention a loss.
+R|g|The Newer Services Grew|Its newer services, like fast fiber links and network services you order online, sold $1.28B, up 10%. They are now 55¢ of every $1 of business sales.
+R|g|Online Services Took Off|Network services that customers buy online, the digital part, sold $56M, up 86.7%, helped by a company it bought.
+R|m|Profit By Its Own Measure|Profit before interest, taxes and wear on equipment, by its own measure, was $715M, better than it expected because costs were lower.
+R|r|Cash Went Out|It spent $76M more cash than it took in this quarter, by its own measure. It spent $796M on its network.
+C|Building Fiber For AI|Big tech companies pay Lumen up front to build fiber between their data centers. It signed $700M more of these deals, over $13.5B in total.
+C|Pulling Out Old Copper|It will shut down old copper phone lines faster, starting in four states, and sell the copper. It expects $1B to $1.5B before taxes over five years.
+C|Growth Still Years Away|The finance chief said total business sales should start growing again in 2028, and asked investors to watch the newer services instead.
+C|Fewer Details Next Year|It will stop sharing some usage numbers and fold them into one digital sales figure from 2027.
+C|What Analysts Worried About|Several asked how much of the online growth came from the company it bought, and when the copper savings will show up.
+D|JPMorgan|How fast did digital sales grow without the company you bought?|That he did not want to break out every piece. Only very healthy double digit growth.|Most of the 86.7% jump may come from the purchase, so readers can't see the real growth.
+D|JPMorgan|How much will costs fall as copper is shut down, and when?|That it does not guide those numbers each quarter and will not start. It will say more with next year's forecast.|The copper plan is a big part of its cash story, and the savings have no number yet.
+N|Profit of $3.1B to $3.3B this year by its own measure
+N|Spending on its network of $3.2B to $3.4B this year
+N|Spare cash of $1.9B to $2.1B this year by its own measure
+N|Total business sales growing again in 2028
+G|Newer services as part of business sales|48¢ of every $1 a year ago|55¢|g
+G|Business sales against a year ago|Down|Down 4.5%|r
+E|What did not change: Lumen still plans for business sales to start growing in 2028.
+
+@NCLH
+R|m|Sales Flat|Norwegian Cruise Line sold $2.95B of cruises in three months, about the same as the $2.94B a year earlier.
+R|r|Less Money Per Guest Day|What it earned per guest per day, after costs like travel agent fees, fell 6.7%. That was still better than the 8.9% drop it had warned of.
+R|g|Ships Were Full|Ships sailed at 106.5% full, more than the 104% it expected. Over 100% means more than two guests in some cabins, like families with kids.
+R|g|Costs Came Down|Its cost per guest day, leaving out fuel, fell 2.3%, better than planned.
+R|g|Profit Beat Its Own Plan|Its main profit measure was $937M, $63M more than it guided. Its own profit per share was $1.12.
+C|A New Finance Chief|Mark Kempa, finance chief for many years, steps down at the end of 2026. Meghan Montana, head of strategy, takes over on January 1, 2027.
+C|Next Year Should Be Better|It expects earnings per guest day to rise 1% to 2% in 2027, with most of the gain in the second half.
+C|More Savings|It found another $100M a year in savings, $325M in total this year, and says more is coming.
+C|A New Water Park|A big water park opened on September 4, 2026 on its private island in the Bahamas. About 1.4M guests will visit the island next year.
+C|What Analysts Worried About|Many asked why early bookings for 2027 are still weak, and whether it can fill ships without cutting prices.
+D|Morgan Stanley|What share of guests on the island buy a water park ticket?|That it has not given exact numbers. Only that it meets expectations.|The water park is one of its biggest new bets, and there is no number to judge it.
+S|One straight answer: asked whether it might sell new shares to cut its debt, the CEO said it does not see the need at all.
+N|Earnings per guest day down about 6.5% next quarter
+N|A loss of 12¢ a share next quarter by its own measure
+N|About $2.55B of its main profit measure for 2026
+N|Earnings per guest day up 1% to 2% in 2027
+N|An investor day in the first half of 2027
+G|Earnings per guest day against a year ago|Down 6.7% this quarter|Up 1% to 2% expected for 2027|g
+G|Its main profit measure this quarter|$874M planned|$937M|g
+G|Savings found this year|$225M last quarter|$325M|g
+OK|8.9|6.7% plus the 2.2 points the call said it beat its guidance by
+OK|874|$937M minus the $63M beat the call named
+E|What did not change: its debt is still high, and it plans to bring it down slowly over several years.
+
+@SNAP
+R|g|Sales Up 14%|Snap, the company behind the Snapchat app, sold $1.72B, 14% more than a year earlier and inside its own forecast.
+R|r|Ads Grew Only 4%|Ad sales, still most of its money, grew just 4%. Ads from big brands fell, mostly because food and household goods makers spent less.
+R|g|Subscriptions Took Off|Other sales, mostly paid extras like Snapchat+, grew 84%. It now has more than 30M paying subscribers.
+R|g|A Real Profit|Costs grew just 1%. After running the app it kept 62¢ of every $1, about 7¢ more than a year ago, and earned $56M of final profit.
+R|g|More Spare Cash|It made $164M of spare cash, 76% more than a year before.
+C|Counting Users Differently|From early 2027 it will lead with monthly users, now 977M, instead of daily users, now 495M. It says it no longer chases daily use at any cost.
+C|Bigger Holiday Quarter|It expects $1.950B to $1.985B of sales next quarter, and its main profit measure at $490M to $525M.
+C|Glasses Coming|Specs, its smart glasses that show images over what you see, had more than 10,000 tryouts at a store in Los Angeles. Shipping starts later this fall.
+C|Keeping Share Count Steady|After it finishes its current buyback this quarter, it plans to buy enough shares to keep the total share count stable in 2027.
+C|What Analysts Worried About|Most questions were about weak brand ads and how ad growth can speed up from 4%.
+S|One straight answer: asked how big performance ads are, the sales chief said they are about 77% of the business.
+N|Sales of $1.950B to $1.985B next quarter
+N|Its main profit measure of $490M to $525M next quarter
+N|Computers and data costs of $1.65B to $1.66B for 2026
+N|A stable total share count in 2027
+G|Kept of every $1 after running the app|About 55¢ a year ago|62¢|g
+G|Computers and data costs for 2026|$1.65B to $1.70B planned|$1.65B to $1.66B|g
+OK|55|62% minus the 7 points the call named
+E|What did not change: ads that ask people to buy or install something keep growing strongly, while brand ads stay weak.
+
+@VICR
+R|g|Sales Up 78.5%|Vicor, which makes small power parts that feed AI chips, sold $197.1M, 78.5% more than the $110.4M a year earlier.
+R|g|Patent Fees Doubled|Fees from companies that pay to use its patents were $66.6M, up 119.1% from the quarter before. Part of that was back pay for past use.
+R|g|It Kept Much More Of Each $1|After making its products it kept 68.3¢ of every $1, about 10.8¢ more than a year ago, thanks to the patent fees.
+R|g|Big Profit|Final profit was $63.3M. Cash grew to $513.1M.
+R|m|Lawyers Cost More|Legal costs rose by about $11.1M from last quarter, since lawyers get a share of patent fees it collects.
+R|m|Orders Steady|Orders waiting to be filled for the next year rose 7% to $406M.
+C|Two New Factories|Its only factory is nearly full. It will start adding machines at a second site in the second quarter of 2027 and bought land for a third. Together they could give about 5x today's capacity.
+C|A Fight Over Patents|A US trade court agreed to look into whether others copy its newest power design. The CEO said the price of a license rises the longer companies wait.
+C|Next Quarter|It expects product sales to grow about 10% and patent fees of at least $43M, if no new deals are signed.
+C|Big Demand|The CEO said one major customer sees its needs doubling every year for several years.
+C|What Analysts Worried About|Most questions were about how steady the patent fees are and when new factories will add sales.
+D|Needham|How much of the $66.6M of patent fees was one-time back pay?|To think of $43M as the base for next quarter. No size for the back pay.|Without it, you can't tell how much of the jump will repeat.
+D|ROTH Capital|How much will the new factories cost, and when?|That it is not prepared to share any details today, maybe next call. It will not need to raise money.|Factories are a big cash outlay, and there is no number yet.
+D|DMB Capital|Are prices per part going up with the new design?|Let's not get into that.|Prices matter as much as volume for future sales.
+N|Product sales up about 10% next quarter
+N|At least $43M of patent fees next quarter without new deals
+N|Machines at a second factory starting in the second quarter of 2027
+N|Numbers on factory costs, possibly at the next call
+G|Sales in three months|$143.4M last quarter|$197.1M|g
+G|Kept of every $1 after making its products|58¢ last quarter|68.3¢|g
+G|Patent fees in three months|About $30.4M last quarter|$66.6M|g
+OK|58|68.3% minus the 10.3 points the call named
+OK|10.8|the 1,080 basis points the call named
+OK|30.4|$66.6M divided by 2.191, from the 119.1% rise
+E|What did not change: its main factory is still the limit. It can't sell much more until new space is running.
+
+@Z
+R|g|Sales Up 7%|Zillow, the home search website, sold $724M, 7% more than a year earlier.
+R|g|Rentals Are The Star|Sales from rental listings grew 26% to $220M. Rentals are now 30¢ of every $1 it sells.
+R|m|Home Sales Business Flat|Money from home buying and selling was flat. Agent fees fell 4%, while home loans grew 32% even though the loan market shrank 4%.
+R|g|Profit By Its Own Measure|Its own profit measure was $182M, 25¢ of every $1 of sales, and costs came in below plan.
+R|r|A Big Loss By The Usual Rules|It reported a final loss of $158M, mostly from one-time costs, many of them legal cases it settled.
+C|Mortgage Rates Jumped|Rates rose from the mid 6% range in June to the mid 7% range by early October 2026, one of the fastest jumps since the 1980s. Fewer people can afford to buy.
+C|A Weak Holiday Quarter|It expects $635M to $665M of sales next quarter, about flat. It expects home loans across the industry to fall 10% to 15%.
+C|Moving Agents To A New Deal|Zillow Preferred is a deal where agents pay Zillow only when a sale closes. It should cover more than 75% of buyer leads by year end and all of them in the first half of 2027.
+C|Renters Keep Coming|Rental demand on Zillow rose nearly 20% in September 2026 as buying got harder.
+C|What Analysts Worried About|Many asked whether the weak home loan forecast means something broke. The finance chief said no, the market just got worse.
+S|One straight answer: asked whether its home loan weakness was more than the market, the finance chief said nothing structural changed and the rate jump was the main cause.
+N|Sales of $635M to $665M next quarter
+N|More than 75% of buyer leads on Zillow Preferred by the end of 2026
+N|All buyer leads on Zillow Preferred in the first half of 2027
+N|More than $300M of 2026 sales from newer seller tools and listing media
+G|Rental sales in three months|About $175M a year ago|$220M|g
+OK|175|$220M divided by 1.26, from the 26% rise
+G|Industry home loan forecast for next quarter|Down mid single digits|Down 10% to 15%|r
+G|Rentals as part of all sales|21¢ of every $1 two years ago|30¢|g
+E|What did not change: about 80% of visitors still come straight to Zillow, not through search engines or AI tools.

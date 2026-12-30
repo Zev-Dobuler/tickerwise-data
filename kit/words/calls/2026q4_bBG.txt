@@ -1,0 +1,197 @@
+@AAOI
+R|g|Sales More Than Doubled|Applied Optoelectronics makes the laser parts that move data over light inside data centers and cable TV networks. It took in a record $269.9M, up 127.5% from a year ago.
+R|g|Data Centers Lead The Way|Sales of its data center parts were $155.6M, up 254% from a year ago. Its fastest 800G parts, which move 800 gigabits a second, nearly quadrupled from last quarter to $47.5M.
+R|g|Cable TV Hit A Record Too|Parts for cable TV networks brought in a record $110.9M, up 57% from a year ago.
+R|m|A Small Profit, Thin Margins|It earned $6.3M under normal accounting rules, after a loss of $17.9M a year ago. It kept about 29¢ of every $1 of sales after making its products, a bit less than it planned, because it sold a less profitable mix.
+R|r|Its Biggest Factory Is Late|The second stage of its new factory in Texas will be several months late, because getting enough electric power is taking longer. By the end of 2026 it now expects to make more than 500,000 fast parts a month, not the 650,000 it planned.
+C|A Three Year Deal With A Giant|In October it signed a deal with one of the biggest data center owners. The customer agreed to buy at least 10% of its 1.6T parts, the next faster kind, from June 2026 to May 2029. The company thinks that could mean $1B to $1.5B in sales.
+C|More Orders Than It Can Fill|The boss said it already holds about $450M of orders for 1.6T parts, but can ship only $50M to $70M of them this quarter. A key chip from suppliers is short, and the customer switched to 1.6T faster than expected.
+C|An Even Bigger Deal May Come|The boss said a second long deal is in its final stage and could be five times bigger than the first.
+C|Borrowing More, Selling Fewer Shares|It took a $200M bank loan after the quarter. The money boss said it is leaning more on loans than on selling new shares.
+C|What Analysts Worried About|How fast can the new factory grow? Is the chip shortage easing? Will customers pull back on data center spending? And how will it pay for the growth?
+S|One straight answer: will it spend more on buildings and machines next year? No. The boss said next year could be lower, not higher.
+N|Total sales of $385M to $420M this quarter, about 200% more than a year ago
+N|Data center sales of $270M to $300M this quarter
+N|Cable TV sales of $105M to $115M this quarter
+N|Keeping 29.5¢ to 31¢ of every $1 of sales after making its products this quarter
+N|Data center sales of about $470M a month by the end of 2027, as the boss put it
+G|Fast parts it can make per month by the end of 2026|650,000 planned|More than 500,000|r
+G|Profit under normal accounting rules|Loss of $17.9M a year ago|Profit of $6.3M|g
+E|What did not change: the bosses still say demand is far bigger than what they can make, through 2027.
+@AXTI
+R|g|Sales Up 162%|AXT makes the thin crystal discs, called substrates, that laser and chip makers build on. It took in $73.4M, up 162% from $28.0M a year ago and 54% from last quarter.
+R|g|AI Data Centers Drive It|Indium phosphide discs, a material used for lasers that move data with light, brought in $54.3M, mostly from data centers.
+R|g|Much More Profit Per Sale|It kept 56¢ of every $1 of sales after making its products. A year ago it kept about 22¢.
+R|g|A Real Profit Now|It earned $25.7M, or 39¢ a share, under normal accounting rules. A year ago it lost $1.9M.
+R|g|Signed Orders Topped $500M|Its pile of signed orders passed $500M. Last quarter the company only said it was above $100M.
+R|g|Lots Of Cash|Cash and investments rose by $77M to $825.9M.
+C|Margins May Go Higher Still|The money boss said profit per sale has not peaked. He said it could start with a 6 next quarter, meaning above 60¢ of every $1, though not a high 6.
+C|Every Customer Is On A Waiting List|A sales boss said all customers are on allocation, meaning they get only part of what they ask for. Waits for some orders now run over 9 months.
+C|Growing Its Factories Fast|The boss said capacity at the end of 2026 will be about 2.75 to 3 times the end of 2025. The goal is to double it again in 2027.
+C|Raising Money In China|Its Chinese unit, Tongmei, agreed to sell its own shares to an investor, for up to $545M. AXT would still own about 73.4% of it. Tongmei still plans to list in Hong Kong.
+C|What Analysts Worried About|Will too many new factories flood the market? How high can profit per sale go? And how much of the orders come from long contracts?
+S|One straight answer: is it worried about too much supply next year? No. A sales boss said demand is growing faster than anyone can add capacity.
+N|About $90M of sales this quarter that it already has permits for, or that need no permit
+N|Keeping more than 60¢ of every $1 of sales, said as likely, not a promise
+N|Doubling its indium phosphide capacity again in 2027
+N|Costs of running the business of about $13M this quarter, not counting some items
+G|Share of sales kept after making products|45¢ last quarter|56¢|g
+G|Signed orders waiting to be filled|More than $100M last quarter|More than $500M|g
+G|Profit under normal accounting rules|$11.1M last quarter|$25.7M|g
+E|What did not change: the company still says it will not lock itself into many long contracts, to keep its prices and its freedom.
+@DPRO
+R|r|Sales Slipped A Little|Draganfly makes drones for armies, police and businesses in Canada and the US. It took in about CAD 2.0M, 5% less than a year ago, mostly because it did less drone service work.
+R|r|Little Left After Making Products|It kept about 6¢ of every $1 of sales after making its products. Without a one time write down of old stock worth CAD 367,000, it would have been about 24¢.
+R|r|A Bigger Loss|It lost about CAD 13M in the quarter, more than the CAD 5.4M a year ago. The company said higher office costs, stock pay, fees, wages and travel were the main reasons.
+R|g|A Big Cash Pile|It had CAD 128M of cash, up from CAD 90.2M at the end of 2025, after selling new shares twice this year. It has almost no debt.
+R|g|A First Canadian Army Win|It won the first contract under Canada's Defence Drone Initiative, worth CAD 25M for up to 5,000 drones. The first 100 drones go out soon.
+C|The Turn Is A Year Late|The boss said the real jump in sales should come around the second or third quarter of 2027. He said that is about a year later than he thought.
+C|Many Bids In Canada|It is in 19 bids with Canada's military. The boss said he expects at least two more wins announced before the end of 2026.
+C|Clearance To Fly Over People|Its Heavy Lift drone, which carries up to about 67 pounds, got US approval to fly beyond the pilot's sight, over highways and people.
+C|Buying While Others Struggle|The boss said it is looking at several purchases of smaller drone and parts makers, using its cash.
+C|What Investors Worried About|There were no analysts. Shareholders sent questions in. They asked when sales will really grow, how Canada's drone budget helps, and how it will stop selling new shares to pay its bills.
+N|Deliveries for Canada picking up from the first quarter of 2027, with a big jump in sales around the second or third quarter of 2027
+N|At least two more Canadian military wins announced before the end of 2026
+N|Well over CAD 100M of Canadian work over the next couple of years
+N|Going full speed on its campus program, which has a list of 1,500 interested schools, after next quarter
+G|Sales compared with a year ago|CAD 2.1M|CAD 2.0M|r
+G|Cash|CAD 90.2M at the end of 2025|CAD 128M|g
+G|Loss for the quarter|CAD 5.4M a year ago|CAD 13M|r
+@GDS
+R|g|Sales Up About 12%|GDS builds and rents out data centers in China. Leaving out assets it sold and one time items, its sales grew 11.9% from a year ago. Its cash profit grew about 6%.
+R|g|Strong Signings|In the first nine months of 2026 customers signed up for 686 MW of new space. It aims for about 1 GW for the whole year.
+R|g|Big Clients, Fixed Terms|Over 80% of the new business is with China's top three internet and cloud companies. All contracts are take or pay, so customers pay even if they use less.
+R|g|Fuller Than Ever|The money boss said the share of space in use is the highest it has ever been.
+R|m|Heavy Debt, Lots Of Cash|Its debt minus cash was 5.1 times its yearly cash profit. It had about CNY 19B in cash and time deposits.
+C|A Plan Through 2028|The company laid out how signed contracts alone grow its cash profit to about CNY 6.7B a year by late 2028, 21% more than late 2026.
+C|Paying Builders Later|It cut what it will pay out this year for building to CNY 8.5B from CNY 10B. The money boss said it is only paying suppliers later. The work done stays at about CNY 12B.
+C|No Shortage Fears|The boss said its own supplies face no bottleneck, and its customers rely on Chinese chips, so their move in plans will not change.
+C|Selling Buildings To Its Own Fund|It runs one of only two data center funds listed in Shanghai. It plans to put more buildings into that fund early in 2027 to free up cash.
+C|What Analysts Worried About|Is the lower spending a sign of delays? Will the share of space in use drop as new buildings open? And can customers get enough chips?
+S|One straight answer: are customers delaying move ins? No. The money boss said there is no change at all to any of its plans.
+N|About 1 GW of new signed space in 2026
+N|Cash profit of about CNY 5.5B a year, based on the last quarter of 2026
+N|Debt minus cash of about CNY 32B at the end of 2026
+N|Spending CNY 8.5B on building in 2026, down from CNY 10B
+N|More than 2.4 GW of space billed by the end of 2028
+G|Building money paid out in 2026|CNY 10B planned|CNY 8.5B|m
+G|Share of space in use|Rising each quarter|Highest ever, with a dip back into the 70s% as new buildings open, then up to the mid to high 80s%|m
+E|What did not change: the company kept its 2026 forecasts for sales and cash profit.
+@LUNR
+R|g|Record Sales|Intuitive Machines builds Moon landers and satellites. It took in a record $269M, 31% more than last quarter. A year ago it took in about $50M, before it bought the satellite maker Lanteris.
+R|g|Cash Profit Turned Positive|Its cash profit, before some costs, was $8M. Last quarter it was a loss of $14M.
+R|g|More Kept Per Sale|It kept 26¢ of every $1 of sales after making its products, up from 11¢ a year ago. Satellite building helped most.
+R|m|Still A Loss On Paper|Our SEC numbers show it still lost about $4M under normal accounting rules. The call did not mention that.
+R|g|Signed Work Of $1.9B|Its pile of signed work reached a record $1.9B, helped by over $450M of new orders and two purchases, Goonhilly and COMSAT.
+R|g|More Cash|Cash grew to $464M from $367M last quarter.
+C|Next Moon Trip In 2027|Its third Moon landing, IM-3, should launch toward the end of the first quarter of 2027, maybe April. It will also carry its first Moon relay satellite, Altus.
+C|All Moon Satellites By 2028|The other four Altus satellites will fly together on one rocket in 2028, so the full set is up by about mid 2028, a year earlier than the old plan.
+C|A Bigger NASA Moon Program|NASA's new Moon delivery program, CLPS 2.0, has room for $10B over 10 years. The boss expects its orders to start in 2027, with bigger cargo landers.
+C|Work For The Military|It is building satellites for the Space Development Agency's missile tracking network. The boss said that work moves ahead whatever happens with Golden Dome, the planned missile shield.
+C|What Analysts Worried About|Will there be enough rockets after 2029? When does money from the Moon satellites start? And does the yearly forecast mean lower sales next quarter?
+S|One straight answer: did its view on when CLPS 2.0 orders start change? No. The boss still expects them to pick up in 2027.
+N|Sales of $920M to $950M in 2026
+N|About 13% to 15% of signed work turning into sales this quarter, and 40% to 45% in 2027
+N|IM-3 launching around April 2027
+N|All five Altus Moon satellites in space by about mid 2028
+N|A 2027 forecast with next quarter's results
+G|Cash profit before some costs|Loss of $14M last quarter|Profit of $8M|g
+G|Share of sales kept after making products|11¢ a year ago|26¢|g
+G|Altus Moon satellites fully in space|Late 2029|About mid 2028|g
+@NVTS
+R|g|Growth Is Back|Navitas makes power chips that waste less electricity, now mainly for AI data centers. It took in $14.0M, up 33% from last quarter and 38% from a year ago, its first growth from a year ago since 2024.
+R|g|High Power Is Almost Everything|Sales of chips for high power uses grew more than 50% from last quarter. It has nearly left phone chargers, which were most of its sales last year.
+R|g|A Little More Kept Per Sale|It kept 40¢ of every $1 of sales after making its products, not counting some items, up from 39.5¢ last quarter.
+R|r|Still Losing Money|Our SEC numbers show it lost about $37M under normal accounting rules, and about $34M from running the business. The call did not give that loss.
+R|m|Cash Down A Bit|Cash fell to $531.5M from $557.4M. It also put $12.9M more into stock for future AI orders.
+C|Orders Pile Up|For each $1 of chips it shipped, it got about $2 of new orders this quarter. Signed orders reach into mid 2027.
+C|A Big New Order|It got an order for 1 million GaN chips, a fast type of power chip, for a power box in 800 volt data center racks.
+C|Buying Claros|It bought Claros, which makes tiny power regulators that sit right next to AI chips. Its main customer should buy in a big way in late 2028 and 2029.
+C|A Path To Profit|The boss sketched how it could break even: keep more than 50¢ of every $1 once Claros chips sell, and let costs grow slower than sales.
+C|What Analysts Worried About|How much of 2027 is already ordered? How much profit per sale on each chip type? And when does it stop losing money?
+D|Jefferies|How do profit margins differ between your silicon carbide, GaN and Claros chips?|The boss said they do not give that split.|Investors cannot tell which business pays best.
+D|Craig-Hallum|Where do you stand in the patent fights you are part of?|The boss said he would point back to what he said last quarter.|Patent fights can cost money or block sales.
+N|Sales of about $16.0M this quarter, give or take $0.5M, more than 100% up from a year ago
+N|Keeping about 40.5¢ of every $1 of sales after making products this quarter
+N|Sales from AI data centers and the power grid above 40% of the total at the end of 2026
+N|AI data center sales tripling in 2027, with the rest about flat
+N|Chips for 800 volt racks in production before the end of 2027
+G|Sales growth from last quarter|22% last quarter|33%|g
+G|Share of sales kept after making products|38.7¢ a year ago|40¢|g
+OK|38.7|40% minus the 1.3 points it said margin rose from a year ago
+OK|39.5|40% minus the 0.5 point it said margin rose from last quarter
+@PONY
+R|g|Sales Up 75%|Pony AI runs self driving taxis and trucks, mostly in China. It took in $44.6M, up 75% from a year ago.
+R|g|Robotaxis More Than Doubled|Robotaxi rides brought in $17.8M, up 165% from a year ago. That is 40% of all sales.
+R|g|Trucks Grew Too|Self driving trucks brought in $18M, up 76%, helped by freight work with Sinotrans, a big Chinese shipping firm.
+R|r|A Big Loss|It lost $136.3M under normal accounting rules. About $77M of that was a paper loss on investments it holds. It lost $68.7M from running the business.
+R|g|Cash Still Large|It had about $1.15B in cash and similar investments. Spending on equipment fell 22% to $17.7M.
+C|Over 2,700 Robotaxis|The fleet passed 2,700 cars. In Guangzhou its service now covers one connected area of over 1,000 square kilometers.
+C|Taxis That Make Money Per Car|The money boss said each robotaxi already earns more than it costs to run in Guangzhou and Shenzhen. Insurance per car is now 40% of what a human taxi pays.
+C|Going Abroad|It is working on robotaxis in Europe, including London, and in the Middle East, such as Dubai.
+C|Chips Are Not A Problem|The tech boss said its cars run on car grade chips, and it has tested Chinese made chips for training if US chips get blocked.
+C|What Analysts Worried About|Can it win in London against many rivals? How does China's rulebook look? And can AI giants copy its self driving tech?
+S|One straight answer: is it held back by a lack of AI computer chips? No. The tech boss said it is not.
+N|Robotaxi sales in 2026 at 3.5 times the year before
+N|A fleet of 3,500 robotaxis by the end of 2026
+N|Robotaxis in 20 cities worldwide by the end of 2026
+N|More truck growth in 2027 from new truck models
+G|Insurance per robotaxi compared with a human taxi|50% last year|40%|g
+G|Robotaxis and trucks as a share of sales|66% a year ago|80%|g
+@RDW
+R|m|Sales Up 5%|Redwire builds parts for spacecraft and military drones. It took in $109M, 5.4% more than a year ago, and a bit less than last quarter.
+R|g|Twice The Margin|It kept 32.3¢ of every $1 of sales after making its products. A year ago it kept 16.3¢.
+R|m|Still Losing Money|It lost $23.2M under normal accounting rules, $18M less than a year ago. It is spending much more on its own research.
+R|g|Orders Beat Sales|It took in $1.73 of new orders for each $1 it sold. Signed orders reached a record $619.7M, the sixth quarter in a row of growth.
+R|r|Drone Sales Slipped|Its military drone business sold less than a year ago, because some deliveries slid. The company said a late export approval or a late supplier can move a big order to the next quarter.
+R|g|A Strong Balance Sheet|It has $538.9M of cash and borrowing room, and only $47.8M of debt.
+C|New Wins|It won a $20M DARPA contract to test SabreSat, a satellite that flies very low. It also sold its ELSA solar wings to a second customer, for $15M.
+C|A Drone Sale To The National Guard|It won a $13.8M order for Stalker drones for the US National Guard.
+C|Not Worried About Washington|The boss said space and defense have support from both parties. He expects maybe a short slowdown in Washington, but most of its programs are not new.
+C|What Analysts Worried About|Why did drone sales fall? When does it stop losing money? And will the new Congress slow orders?
+S|One straight answer: is the growth in its stock of half built and finished goods a rough sign of sales pushed into this quarter? Yes. The money boss said that is right.
+N|Sales of $450M to $500M in 2026, about 41.6% more than 2025 at the middle
+N|Pushing to ship delayed drone orders before the end of 2026, helped by $46.8M of half built and finished goods
+G|Share of sales kept after making products|16.3¢ a year ago|32.3¢|g
+G|Share of sales kept after making products this year|24¢ in the first quarter, 28¢ in the second|32.3¢|g
+G|Loss under normal accounting rules|About $41.2M a year ago|$23.2M|g
+OK|41.2|$23.2M plus the $18M it said the loss improved
+E|What did not change: it kept its 2026 sales forecast of $450M to $500M.
+@SMR
+R|r|Almost No Sales|NuScale designs small nuclear power plants. It took in only $0.3M, down from $8.2M a year ago, when it still had paid work for a project in Romania.
+R|m|Costs Held Steady|Costs to run the business were $65M. A year ago they were $549M.
+R|r|Still Losing Money|Our SEC numbers show it lost about $44M under normal accounting rules. The call did not give the loss.
+R|g|A Lot Of Cash|It had about $1.9B of cash and similar money, up from about $916M a year ago.
+R|g|Building The First Real Parts|It signed a deal with Doosan, a Korean maker, to build the first real parts of its power module. The boss called it a move from planning to doing.
+C|Waiting On TVA|Its partner ENTRA1 is still working on a power deal with TVA, a big US power company. That deal would lead to orders for NuScale's modules.
+C|A Power Deal Is Not An Order|The money boss said a power deal between ENTRA1 and TVA is not itself a sale of modules. Module sales come later, under a separate supplier deal with ENTRA1.
+C|Ready To Move|It has more than 60 suppliers. It holds the only approved small reactor design in the US, so it says it can start fast.
+C|Romania Is Waiting|Work for the Romanian project is on hold under a new government there. The boss asked for a meeting to learn more.
+C|What Analysts Worried About|When will a TVA deal be signed? How much cash will go into parts before orders arrive? And what happens if big tech spends less on data centers?
+D|Canaccord Genuity|When can we expect a commercial deal with TVA, and the others you mentioned?|The boss gave no date. He said it is a process and has been lengthy.|A signed deal is what turns NuScale's design into sales.
+D|Wedbush Securities|What other big investments do you plan besides Doosan, and when?|The money boss said they do not have any they are sharing publicly.|Big spending ahead of orders would use up its cash.
+S|One straight answer: will costs to run the business keep growing? No. The money boss said they should stay fairly flat until a project starts.
+N|Costs to run the business staying fairly flat, near $65M a quarter, until a project starts
+N|Profit guidance once it has an order and a supplier deal
+G|Sales for the quarter|$8.2M a year ago|$0.3M|r
+G|Cash and similar money|About $916M a year ago|About $1.9B|g
+@VOYG
+R|g|Sales More Than Doubled|Voyager builds parts for missiles and spacecraft, and is building Starlab, a private space station. It took in a record $89M, up 124% from a year ago and 68% from last quarter.
+R|g|Record Orders|New orders were a record $116M, up 135%. Signed work grew to a record $742M, nearly four times a year ago, helped by its purchase of Astrobotic, a Moon lander maker.
+R|m|Margins Improving From A Low Base|It kept 11.5¢ of every $1 of sales after making its products, up from 8.5¢ last quarter. In the first quarter it lost money on each sale.
+R|r|Still Losing Money|Its cash loss before some costs was $45M. Our SEC numbers show a loss of about $56M under normal accounting rules. The call did not give that number.
+R|g|Plenty Of Money|It had $816M of cash and borrowing room at the end of September. It also sold new bonds that can turn into shares.
+C|A Higher Forecast|It raised its sales forecast for 2026 to $285M to $305M.
+C|A Peek At 2027|The money boss expects $150M to $200M of sales from Astrobotic in 2027. On top of that, he sees the rest growing at least 25%.
+C|A Moon Landing Soon|Astrobotic's Griffin-1 lander, the biggest sent to the Moon since Apollo, is being readied to ship to the launch site. The December investor day was put off.
+C|Space Station Contest|NASA asked for bids for the next stage of private space stations. Bids are due in December, with a winner expected in spring 2027.
+C|What Analysts Worried About|How big is the work with Anduril, a defense tech company? What does Griffin-1 unlock? And when does the company stop losing money?
+D|BTIG|What could the new Colorado factory bring in at 15,000 to 20,000 propulsion systems, small rocket motors, a month?|The money boss said he would not put a dollar figure on one factory.|That factory is a big part of next year's growth plan.
+S|One straight answer: is a positive cash profit by the end of 2027 still the plan? Yes. The money boss said they will exit 2027 on that path.
+N|Sales of $285M to $305M in 2026
+N|$150M to $200M of sales from Astrobotic in 2027
+N|The rest of the business growing at least 25% in 2027
+N|A positive cash profit before some costs by the last quarter of 2027, and cash flow turning positive in 2028
+N|Full year margins in the low double digits for 2026
+G|Share of sales kept after making products|Loss in the first quarter, 8.5¢ last quarter|11.5¢|g
+G|Sales growth from a year ago|48% for the first nine months|124% this quarter|g

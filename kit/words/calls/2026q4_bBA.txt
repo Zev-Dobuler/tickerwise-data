@@ -1,0 +1,254 @@
+@AAL
+R|g|Sales Grew 19%|American took in $16.3B in three months, 19.3% more than a year ago. That was above the top of its own forecast.
+R|g|Fliers Paid More For Each Seat|Money per seat flown rose 14.5%. Latin America led, up 21.1%. The roomier, pricier seats rose 18.5%.
+R|g|Business Travel Is Strong|Sales to companies with travel contracts rose 28%. Cargo rose 29%.
+R|r|Fuel Ate The Gains|Higher fuel prices added $1.9B to costs, nearly 70% more than a year ago.
+R|r|Still A Loss|Without one-time items, it lost $0.28 a share. Our SEC numbers show a loss of $269M under standard accounting, which the call did not mention.
+R|m|Cash And Debt|It had $11.8B of cash and credit ready to use. It expects to end 2026 owing about $30.5B after cash, the same as at the end of 2025.
+C|Fuel Will Slow Growth In 2027|Because fuel costs so much, American will grow more slowly in 2027. The first step is flying each plane fewer hours a day.
+C|Fuel Costs $7B More This Year|For 2026, it expects to spend more than $7B more on fuel than in 2025. It expects to pay about $4.70 a gallon from October to December 2026, nearly double a year ago.
+C|Another Loss Coming|For October to December 2026, it expects sales up 19.5% to 22.5% and a loss of $0.50 to $1.10 a share, before one-time items. For all of 2026, a loss of $1 to $1.60.
+C|Profit In 2027 Is Possible|CEO Robert Isom said American can make a profit in 2027. Without the jump in fuel, he said, it would be solidly profitable now.
+C|A Big Plane Order Is Close|American is close to an order for large long-distance planes, to replace its 777-200s in the next decade. It hopes to finish it in 2026.
+C|What Analysts Worried About|How much American will slow its growth in 2027, and whether its debt of about $36B can come down while fuel stays high.
+D|CNBC|For the big plane order, will you buy from one maker or two?|No comment, other than that the order is going well.|An order this size shapes American's costs for many years.
+D|The Wall Street Journal|Will you raise bag fees or other fees?|That it does not talk about prices or fees, and that its basic fares are good value.|Fees are one way an airline can make up for high fuel costs.
+S|One straight answer: asked if it could cut spending on planes, the finance chief said it will spend $4B to $4.5B this year, maybe slightly more next year, with only small trims.
+W|Sales growth this quarter, forecast in July 2026|19.3%, above the top of the range|g|Beat It
+W|Costs per seat this quarter, forecast in July 2026|Up about 3%, better than the middle of the range|g|Beat It
+N|Sales up 19.5% to 22.5% in October to December 2026
+N|A loss of $0.50 to $1.10 a share this quarter, and $1 to $1.60 for all of 2026, before one-time items
+N|About $30.5B of debt after cash at the end of 2026
+N|Nearly $1B a year of savings by the end of 2026
+N|Slower growth in 2027
+G|Sales, a year ago and this quarter|$13.7B|$16.3B|g
+G|Total debt, during the pandemic and now|$54B|About $36B|g
+G|Debt after cash, end of 2025 and end of 2026|About $30.5B|About $30.5B|m
+E|What did not change: the goal of bringing debt down to 3 times a year of earnings before interest, taxes and plane rent.
+@AUR
+R|m|Tiny Sales So Far|Aurora makes software that drives big trucks with no one in the cab. It took in $3M in three months, from loads with and without a safety driver.
+R|r|A Big Loss|It lost $257M from operations. Research cost $160M, not counting pay in shares.
+R|r|Cash Going Out|About $170M of cash went out to run the business, plus $36M for equipment.
+R|m|More Shares Sold|It sold 6 million new shares for $41M. More shares means each one owns a little less.
+R|g|Over $1B In The Bank|It ended September 2026 with more than $1B in cash and short-term investments.
+C|Truck Building Is Six Weeks Late|Problems with parts and their quality slowed the start of production. It now expects to build 20 trucks a week in early December 2026.
+C|Lower Sales Forecast|Because of the delay, it now expects about $9M of sales in 2026.
+C|A Big New Customer|Charger Logistics plans to run 500 driverless trucks, delivered in 2027 and 2028, starting between Dallas and Laredo.
+C|More Than 1,000 Trucks By The End Of 2027|It expects over 200 driverless trucks by the end of February 2027, and more than 1,000 on the road at the end of 2027. Volvo trucks with its system start in early 2027.
+C|What Analysts Worried About|Why production was late, how much cash it will burn, and how many of the trucks planned for 2027 are already sold.
+D|Wolfe Research|How big is your pipeline of near-term customers, and when will they turn into purchases?|That now is not the right time to talk about the backlog. The finance chief added that it expects its two signed letters of intent, for 1,000 trucks, to become deals.|Without the pipeline, outsiders can't judge demand beyond the deals already announced.
+S|One straight answer: asked if the parts problems raise costs, the finance chief said no. It changed some suppliers for quality, not price.
+W|Building 20 trucks a week, on its earlier plan|Now early December 2026, about six weeks late|r|Late
+N|About $250M of cash used in October to December 2026
+N|About $9M of sales in 2026
+N|More than 200 driverless trucks by the end of February 2027
+N|More than 1,000 driverless trucks on the road at the end of 2027
+G|Production plan|On the earlier schedule|About six weeks behind|r
+G|Cash used to run the business, this quarter and next|About $170M|About $250M|r
+E|What did not change: the cash it expects to spend in 2026 is still inside the range it gave earlier.
+@CAG
+R|m|Sales Slipped A Little|Conagra makes packaged foods like Birds Eye, Slim Jim and Swiss Miss. Our SEC numbers show it sold $2.6B in June to August 2026, a little less than the $2.63B a year earlier.
+R|g|Profit Beat Its Own Plan|Profit was higher than it expected. Office costs were lower (half one-time, half just late), its share of the flour miller Ardent Mills did better, and a tariff refund helped a little.
+R|m|What Was Left|It kept 11.5¢ of every $1 as operating profit.
+R|g|Sweet Treats Sell Well|Snack Pack puddings and Swiss Miss cocoa did very well.
+R|r|Meat Snacks Lag|Slim Jim and seeds sell a lot at gas stations, where fewer people shop now that gas costs more. The CEO said it is not where it wants to be.
+R|m|Debt Is High|Debt is 3.99 times a year of earnings. The goal is 3 times.
+C|Trucking Costs Doubled|Inflation stays at the high end of 5% to 6% for the year. Trucking costs rise at double the planned rate, with too few drivers and high oil prices.
+C|Next Quarter Is Weaker|It expects sales down 2%, not counting currency moves, and a smaller profit margin, in the high single digits, because of costs, the late office bills and more ads.
+C|More Money For Ads|Ads and promotion go up to 3% of sales next quarter, from 2.3%, mostly for single-serve meals, meat snacks and popcorn.
+C|Fewer Products|It has more than 400 single-serve meals and wants far fewer. It already dropped Celeste pizza. Most of the savings come in its 2028 fiscal year.
+C|What Analysts Worried About|How higher prices on frozen foods will change how much people buy, and how fast debt will come down.
+D|Bernstein|How quickly will you get debt down to 3 times earnings?|That it will make great progress in its 2028 fiscal year, but "we are not going to give you that number today."|Conagra cut its dividend to pay down debt. Without a date, you can't track the progress.
+S|One straight answer: asked about interest rates, the finance chief said almost all its debt has a fixed rate. It already borrowed $500M at 5.4% to repay two bonds due in September 2026.
+W|Debt at about 4 times earnings this fiscal year|3.99 times now, better than it expected|g|On Track
+N|Sales down 2% in September to November 2026, not counting currency moves
+N|About $250M of debt paid off this fiscal year
+N|Ads at 3% of sales next quarter
+G|Profit margin, this quarter and next|11.5%|High single digits|r
+G|Ads and promotion as part of sales, this quarter and next|2.3%|3%|m
+G|Sales, a year ago and this quarter|$2.63B|$2.6B|r
+E|What did not change: the forecast for the whole fiscal year, and the goal of debt at 3 times earnings.
+@CROX
+R|g|Sales Grew 5%|Crocs sold more than $1B of shoes in three months, 5% more than a year ago. The Crocs brand grew 4%, HEYDUDE 6%.
+R|g|HEYDUDE Is Growing Again|HEYDUDE, its casual slip-on brand, sold $170M. Sales to stores rose 14%. It is the brand's return to growth.
+R|g|Strong Abroad|Crocs sales outside North America grew by double digits. Its own shops and websites abroad grew 24%. China, India and Japan led.
+R|m|North America Fell A Little|Crocs sales in North America fell about 2%, partly because the company moved some sales from its own channels to store partners.
+R|g|It Kept More Of Each $1|It kept 60.3¢ of every $1 after making its shoes, 1.8¢ more than a year ago, helped by lower import taxes and cost cuts.
+R|g|Profit Up 26%|Profit was $3.69 a share before one-time items, 26% more than a year ago and above its forecast of $3.20 to $3.30. It bought back $250M of shares.
+C|Forecast Raised|Crocs now expects 2026 sales up about 3%, from 1% to 2% before, and profit of $14.45 to $14.65 a share, up from $13.70 to $14.
+C|A Strong Holiday Quarter Ahead|For October to December 2026, it expects sales up 7% to 9%, with HEYDUDE up 10% to 12%.
+C|A New Way To Sell In America|Crocs moves some sales from its own channels to store partners. It earns less per pair but more profit overall. Without the change, its own North American sales would have grown about 2%.
+C|Shoppers Are Split|The CEO sees weak spending by people with less money and strength among richer ones. Most of its shoes sell for $50 to $60.
+C|What Analysts Worried About|Whether Crocs can grow again in North America, and how long HEYDUDE's comeback can last.
+S|One straight answer: asked how much of the moved sales stores pick up, the finance chief said about half the dollars.
+W|2026 sales up 1% to 2%|Now about 3%|g|Raised
+W|Profit of $3.20 to $3.30 a share this quarter|$3.69|g|Beat It
+W|HEYDUDE sales down 2% to 4% in 2026|Now about flat|g|Better
+N|Sales up 7% to 9% in October to December 2026
+N|Profit of $3.25 to $3.45 a share this quarter, and $14.45 to $14.65 for 2026
+N|About 20.5¢ of operating profit from every $1 this quarter
+N|More sandal charms in 2027
+G|2026 profit forecast per share|$13.70 to $14|$14.45 to $14.65|g
+G|HEYDUDE sales against a year ago|Falling|Up 6%|g
+E|What did not change: Crocs still uses most of its spare cash to buy back shares and pay down debt.
+OK|1.8|180 basis points in the call
+@ETSY
+R|g|Sales Rose 11%|Etsy is an online market for handmade, vintage and unusual items. It took in $692M in three months, 10.9% more than a year ago.
+R|g|More Shopping|Shoppers bought $2.6B of goods on the Etsy market, 8.8% more than a year ago.
+R|g|Buyers Are Back|Active buyers grew for the first time in two years, by 1%, to about 88 million.
+R|g|A Bigger Cut|Etsy kept 26.2¢ of every $1 spent on its market, mostly from ads that sellers buy.
+R|g|Profit Before Some Costs|$210M before interest, taxes and some other costs, or 30.4¢ of every $1 of sales.
+R|m|A Huge Profit On Paper|Our SEC numbers show a profit of $854M, far more than the business earned. The call did not explain it. It did say the sale of Depop, a resale app, closed on July 30, 2026.
+C|Buying Back Lots Of Shares|It spent about $395M on its own shares in three months, about 5.2 million shares. It has $2.2B left to spend on more.
+C|Old Debt Paid Off|On October 1, 2026, it paid $649M to repay old 2019 loans.
+C|Holiday Forecast|For October to December 2026, it expects $3.46B to $3.52B of sales on its market, up 5% to 7%.
+C|Smarter Suggestions|Etsy says better personal suggestions added about 2 points to its growth. About 30% of sales are gifts.
+C|Finance Chief Leaves|Finance chief Lanny Baker leaves in early March 2027.
+C|What Analysts Worried About|Why buyers don't shop more often. Etsy said how often they shop is still down a little.
+D|Evercore|How much of Etsy's sales and ads come from digital goods?|That it has not shared that before and won't today.|Digital downloads sell for less. Without the split, you can't see how much the change in mix helps.
+S|One straight answer: asked if new rules on AI-made items will cut sales, the finance chief said no big effect is expected soon.
+N|$3.46B to $3.52B of sales on its market in October to December 2026, up 5% to 7%
+N|About 7% more sales on its market in all of 2026
+N|About 30¢ of every $1 as profit before interest, taxes and some costs in 2026
+N|More share buybacks at a fast pace
+G|Active buyers against a year ago|Shrinking|Up 1%|g
+G|Etsy's cut of every $1 spent, a year ago and now|25.7¢|26.2¢|g
+E|What did not change: the bet on personal suggestions and on the human touch behind Etsy items.
+OK|854|our SEC net income of $853.5M, rounded
+OK|25.7|26.2 minus the 0.5 point rise (50 basis points), both from the call
+@HSIC
+R|g|Sales Grew 4%|Henry Schein sells supplies and equipment to dentists and doctors. It sold $3.5B in three months, 4.0% more than a year ago.
+R|g|US Dental Supplies Jumped|US dental supply sales rose 8.6%, mostly because customers bought more, not because of higher prices.
+R|m|Medical Was Slow|US medical sales grew 1.0%. Fewer quick tests and vaccines sold. Home health products grew 11.4%.
+R|g|Profit Rose|Under standard accounting it earned $119M, against $101M a year ago. Without one-time items and a tariff refund, profit per share rose 19.1% to $1.37.
+R|m|A Tariff Refund Helped|Refunds of import taxes lowered its costs by about $28M.
+R|m|Shares Bought Back|It bought $125M of its own shares, and $450M so far in 2026.
+C|Forecast Raised|It now expects profit of $5.50 to $5.56 a share for 2026, up from $5.29 to $5.39, partly thanks to the tariff refund.
+C|Savings Plan On Track|It still expects to raise operating profit by more than $200M, with savings at a pace of $125M a year by the end of 2026.
+C|A New Finance Chief|Emmanuel Caprais took over as finance chief on November 4, 2026, from Ron South, who retires.
+C|More Software Customers|About 13,500 dental offices use its online office software, about 200 more each month.
+C|Double-Digit Growth Promised|The CEO said profit per share should grow by double digits in 2027.
+C|What Analysts Worried About|Whether the one-time tariff refund should count in the starting point for 2027. Several analysts asked about it.
+D|Stifel|Should double-digit growth in 2027 start from the $5.53 midpoint, or from about $5.34 without the tariff refund?|That this will be considered with the new finance chief when they give guidance, and that the business underneath will keep growing by double digits.|The refund adds about $0.19 a share. Which base they use changes what "double-digit growth" means.
+S|One straight answer: asked how the tariff refund shows up, the finance chief said about $28M lowered costs, $20M in distribution and $8M in specialty products.
+W|Profit of $5.29 to $5.39 a share in 2026|Now $5.50 to $5.56|g|Raised
+W|2026 sales growth of 4.5% to 5.5%|Unchanged|m|Kept
+N|Profit of $5.50 to $5.56 a share in 2026, before one-time items
+N|Sales up 4.5% to 5.5% in 2026
+N|Savings at a pace of $125M a year by the end of 2026
+N|Double-digit profit growth per share in 2027
+G|2026 profit forecast per share|$5.29 to $5.39|$5.50 to $5.56|g
+G|Profit under standard accounting, a year ago and now|$101M|$119M|g
+E|What did not change: the 2026 sales forecast of 4.5% to 5.5% growth.
+@LEVI
+R|g|Sales Grew 4%|Levi's sold $1.61B of clothes in June to August 2026, 4% more than a year ago, or 5% without currency moves.
+R|g|Stores Bought More|Sales to other stores rose 6%. Sales outside the US rose 8%, and China rose 13%.
+R|r|Its Own Stores Were Weak|Its own shops and websites grew only 2%, with fewer shoppers in the US and a warm summer in Europe.
+R|g|It Kept More Of Each $1|It kept 66.2¢ of every $1 after making its clothes, 4.5¢ more than a year ago. Most of that, 3.7¢, came from a refund of import taxes.
+R|g|Profit Rose|Profit was $0.48 a share before one-time items. $0.11 of that came from the tax refund.
+R|m|A Refund Spent Again|It got about $80M of import tax refunds and is spending most of it, about $60M, on ads, warehouses and holiday discounts.
+C|A Slightly Lower Sales Forecast|For 2026 it now expects sales up about 7%, against 7% to 7.5% before, because of currency moves. Without currency, about 6%.
+C|Next Quarter|For September to November 2026, it expects sales up about 3%, and profit of $0.36 to $0.38 a share.
+C|A Warehouse Problem|The move to a new US warehouse in Groveport took longer than planned, and a fire hit during busy weeks. Savings now start in 2027.
+C|New Finance Chief|John Vandemore, who was finance chief at Skechers, takes over from Harmit Singh.
+C|More Share Buybacks|Levi's will buy back another $100M of shares in one quick program.
+C|What Analysts Worried About|Why its own US stores were weak, and whether spending the refund will hurt profit margins in 2027.
+D|Raymond James|What is the lowest sales growth you need for profit to grow faster than sales?|That this is not about guiding next year, and that it cannot be more specific because its plan is not finished.|If the extra spending lasts, profit growth depends on how fast sales grow.
+S|One straight answer: asked how the refund is spent, the finance chief said about a third each on ads, on warehouses and shipping, and on discounts.
+W|2026 sales up 7% to 7.5%|Now about 7%|m|A Bit Lower
+N|Sales up about 3% in September to November 2026
+N|Profit of $1.54 to $1.56 a share in 2026, including $0.04 from the refund
+N|About 63¢ of every $1 kept after making its clothes in 2026
+N|Operating profit of 15¢ from every $1 over time
+G|2026 sales growth forecast|7% to 7.5%|About 7%|m
+G|Office and marketing costs as part of sales in 2026|49.7% to 49.9%|About 51%|r
+E|What did not change: the long-term goal of sales growing by a mid-single-digit percentage each year.
+OK|4.5|450 basis points in the call
+OK|3.7|370 basis points in the call
+@MTCH
+R|r|Sales Slipped|Match Group owns dating apps like Tinder and Hinge. Our SEC numbers show it took in $891M in three months, against $914M a year ago. The call itself gave no sales total.
+R|g|Tinder Daily Users Turned Up|Daily Tinder users grew in September 2026 against a year ago, the first time in three and a half years.
+R|m|Fewer Monthly Users|Monthly Tinder users were still down 6%, better than down 7% the quarter before. Paying users were down 4%.
+R|g|Hinge Grows|Hinge monthly users grew about 12%. A Hinge payer pays about $30, almost twice as much as a Tinder payer.
+R|g|Lots Of Spare Cash|It made $832M of spare cash so far in 2026 and handed out $591M through buybacks and dividends. Shares outstanding fell 4% in a year.
+C|Tinder Sales Should Grow In 2027|Match expects Tinder sales to grow in 2027, paying users to grow by the end of 2027, and monthly users flat by then.
+C|Hinge Still Aims For $1B|Hinge still expects $1B of sales in 2027.
+C|App Store Fees Go Up|Apple raised its fees in Europe to 26% from the low 20s on October 1, 2026, and a deal with Google ends in early 2027. That costs about 1 point of profit margin in 2027, and $20M from Apple alone.
+C|Fewer Giveaways Needed|It planned $60M of free perks for Tinder users in 2026 but used only $25M.
+C|What Analysts Worried About|How long until monthly Tinder users stop falling, and what 2027 profit will look like.
+S|One straight answer: asked how much marketing was moved, the finance chief said about $8M, from July to September into October to December 2026.
+W|Tinder sales in 2026, as forecast in February 2026|Now a small decline, better than expected|g|Better
+W|Hinge within its 2026 range|Still expected within it|g|On Track
+N|Tinder sales growth in 2027
+N|Tinder paying users growing and monthly users flat by the end of 2027
+N|$1B of Hinge sales in 2027
+N|About 1 point less profit margin from app store fees in 2027
+G|Tinder monthly users against a year ago|Down 7%|Down 6%|g
+G|Tinder paying users against a year ago|Down 5%|Down 4%|g
+G|Free perks for Tinder users in 2026|$60M planned|$25M used|g
+E|What did not change: Match plans to hand all its spare cash back to owners over time.
+@RIOT
+R|m|Sales Flat|Riot mines Bitcoin and is turning its sites into data centers for AI. It took in $181M in three months, 1% more than a year ago.
+R|r|Bitcoin Paid Less|Bitcoin cost 38% less on average than a year ago, so mining brought in less. Data center work grew by $46M.
+R|m|A Tiny Profit, Thanks To Paper Gains|It earned $4M. That only happened because the Bitcoin it held rose $172M in value on paper.
+R|m|Bitcoin Sold|It sold most of its Bitcoin to pay for data centers. It held 2,418 at the end of September 2026, worth $202M.
+R|g|Cash On Hand|It repaid a $200M loan from Coinbase and had $950M of cash and Bitcoin ready to use.
+C|Its Biggest Lease Yet|A top AI lab will rent the whole Corsicana site for 15 years: 910 MW of computer power (MW, megawatts, measure electric power).
+C|Lots Of Rent Promised|Riot expects about $28B over the 15 years, or about $1.8B a year. The tenant pays most running costs.
+C|Less Money Up Front|Riot spends about $6M per megawatt, about half of a normal data center build.
+C|Rent Grows Fast|It expects rent of about $23M in 2026, $250M in 2027, $1.8B in 2028 and $2.3B in 2029.
+C|No New Shares|Riot sold no new shares in 2026 and does not expect to need any for the projects it announced.
+C|What Analysts Worried About|Whether building costs could run over, and whether the election could put its sites at risk. Riot said its power is already approved.
+S|One straight answer: asked when Bitcoin mining at Corsicana stops, the CEO said it will likely start to wind down in the summer of 2027.
+W|Full 50 MW for AMD by May 2027|Still on track|g|On Track
+N|First part of Corsicana ready in September 2027, all of it by July 2028
+N|First 96 MW at Rockdale ready in December 2027
+N|Rent of about $250M in 2027
+N|No new shares to pay for the announced projects
+G|Bitcoin price on average, a year ago and now|Higher|38% lower|r
+G|Power leased to tenants|None at the start of 2026|1,151 MW|g
+E|What did not change: Riot still wants to be paid as a landlord and leave running the computers to its tenants.
+@VIAV
+R|g|Sales Jumped 57%|Viavi makes test equipment for networks and data centers, and special optical coatings. It sold $469.3M in three months, 56.9% more than a year ago.
+R|g|Data Centers Drive It|Its network testing business grew 74.1%, to $376.1M. About $52.7M came from Spirent, a company it bought.
+R|g|Coatings Grew Too|Its optical coatings unit, used in 3D face sensors and anti-fake labels, grew 12.2% to $93.2M.
+R|g|Much More Profit|It kept 29¢ of every $1 as operating profit, 12.7¢ more than a year ago. Profit was $0.47 a share, above its forecast of $0.40 to $0.42.
+R|m|A Tariff Refund Helped|About $11M came from a refund of import taxes.
+R|m|Shares Bought Back|It spent about $150M on its own shares. The board approved $500M more.
+C|Next Quarter Even Bigger|For October to December 2026, it expects $505M to $515M of sales and $0.50 to $0.52 a share.
+C|$2B A Year|It expects to reach a pace of $2B of sales a year this quarter, sooner than planned.
+C|A New Market In Chip Testing|It made its first shipment, about $1M, of testers for chips that use light to send data. The CEO thinks it could become a $100M+ business.
+C|Low Taxes|Old losses keep its tax rate low, 8% this quarter.
+C|What Analysts Worried About|Whether the AI data center boom could slow. The CEO said he sees no slowdown.
+S|One straight answer: asked if profit from each extra dollar of sales was really 70%, the CEO said no, more like the high 50s to low 60s this quarter.
+W|Sales of $450M to $460M this quarter|$469.3M|g|Beat It
+W|Profit of $0.40 to $0.42 a share this quarter|$0.47|g|Beat It
+N|Sales of $505M to $515M in October to December 2026
+N|Profit of $0.50 to $0.52 a share this quarter
+N|Coatings sales lower this quarter, $79M to $81M
+N|Strong growth in data center demand in 2027
+G|Network test sales, a year ago and now|$216M|$376.1M|g
+G|Cash and short-term investments, three months ago and now|$656.7M|$535.3M|r
+G|Shares outstanding, a year ago and now|227.9 million|266.2 million|r
+E|What did not change: the plan to keep growing every quarter of this fiscal year.
+@YMM
+R|g|Sales Rose 6.8%|Full Truck Alliance runs a Chinese app that matches truck drivers with loads. It took in CNY 3.59B (Chinese yuan) in three months, 6.8% more than a year ago.
+R|g|Fees Grew Faster|Fees on deals rose 25%, to CNY 1.82B.
+R|g|More Orders|Completed orders rose 11.3%, to 70.6 million. Road freight in all of China grew only 2.5%.
+R|g|Profit Up 49%|It earned CNY 1.37B, 49% more than a year ago.
+R|g|Cash Came In|CNY 3.16B of cash came in from running the business.
+C|Weather And Holidays Slowed Orders|Typhoons, heavy rain and a shift in holiday dates weighed on order growth in July to September 2026.
+C|More Help For Drivers|It paid drivers more extra money from July 2026, which lowered fee growth.
+C|A Smaller Loan Book|Loans where it carries the risk fell 42% in three months, to CNY 2.5B. Bad loans rose to 4.7% of them, from 3.8%, mainly because the total shrank.
+C|Growing Abroad|Daily orders outside China doubled from the quarter before, led by Turkey, Indonesia and the UAE.
+C|What Analysts Worried About|Why order growth slowed, why bad loans rose, and the outlook for the end of 2026 and for 2027.
+D|Goldman Sachs|What is the outlook for orders in the fourth quarter and in 2027?|That there is a lot of room to bring more long-distance freight online. No number.|The company gave no forecast at all, so you can't tell how fast it expects to grow.
+S|One straight answer: asked why bad loans rose, the company said the loan book shrank fast while bad loans stayed about the same.
+N|Shipper users keep growing in October to December 2026
+N|A higher share of posted orders filled
+N|Fees in more markets abroad
+G|Loans where it carries the risk, end of June and end of September 2026|CNY 4.3B|CNY 2.5B|g
+G|Bad loans as a share of them|3.8%|4.7%|r
+G|Share of posted orders that got filled, a year ago and now|40.6%|44.7%|g
+E|What did not change: the plan to run its loan business with less risk, as a side service.
+OK|40.6|44.7 minus the 4.1 point rise, both from the call

@@ -1,0 +1,220 @@
+@AA
+R|g|Sales Up 24% From A Year Ago|Alcoa sold $3.7B of aluminum and alumina, the white powder that aluminum is made from. That is 24% more than a year earlier, though a bit less than last quarter because metal prices fell.
+R|g|A Solid Profit|It earned $483M, or $1.81 a share, up from $407M last quarter.
+R|g|Cash Kept Coming In|After paying for equipment and repairs, $472M of spare cash was left in three months.
+R|m|A Big Pile Of Cash, For A Reason|It ended with $4.4B in the bank. $2.6B of that is borrowed money, set aside to pay for a big purchase.
+R|m|Alumina Did Better, Aluminum Did Worse|Alumina sales grew 7%, to $680M, on higher prices. Aluminum sales were $3B, down on lower prices. Higher costs for carbon, a key material, also cut its profit.
+R|r|A Worker Died|The call opened with the death of a worker at its Alumar plant in Brazil on September 16th, 2026.
+C|A Big Purchase Is Coming|Alcoa is buying a business called AliGroup from South32 for 3.1 billion dollars in cash and more. It expects to close in the first half of 2027. About a dozen government approvals are needed, and it sees no red flags so far.
+C|Paying Down Debt Comes First|Asked about buying back shares, the boss said the first job after the purchase is to pay down debt quickly.
+C|Selling Old Land To Data Centers|It agreed to sell part of an old site in Massena for up to 315 million dollars. Only 50 to 65 million dollars comes at closing. The rest depends on how big the data center there grows. Two more such sales could follow.
+C|A Permit Delay In Australia|Approvals for new mining areas in Western Australia now look like they will slip into 2027. Alcoa says it can keep mining where it is for six more months without hurting supply.
+C|What Analysts Worried About|Many questions were about the AliGroup purchase and the land sales. Others asked about new aluminum plants in Indonesia, which could add about 1.5 million tons of supply next year.
+W|Carbon costs about $15M higher this quarter|Just over $20M|r|Worse Than Said
+N|Close the AliGroup purchase in the first half of 2027
+N|Raise $500M to $1B by 2030 by selling land and old sites
+N|About $30M higher aluminum costs next quarter, alumina costs flat
+N|Free up about 10 days of cash tied up in goods next quarter
+G|Profit, against last quarter|$407M|$483M|g
+G|Carbon costs this quarter|Seen at about $15M more|Just over $20M more|r
+G|When the Australian approvals come|Earlier|Now expected in 2027|r
+@APTV
+R|m|Sales Grew 2%|Aptiv sold $3.2B of car electronics, wiring parts and software. That is 2% more than a year earlier, not counting currency moves.
+R|r|Europe Was Weak|Sales in Europe fell 5%. Two German luxury carmakers are buying less.
+R|r|Software Fell|Its software and services sales dropped 11%, as it had warned.
+R|m|Profit Dipped|Profit was $1.42 a share, 6¢ less than a year ago. It kept 18¢ of every $1 before interest, taxes and wear on equipment, down from a year earlier.
+R|g|New Orders Were Strong|It won about $4B of new business this quarter and more than $13B this year. Orders from outside the car world more than doubled, to $3.8B.
+R|g|It Is Buying Back Shares|It spent more than $230M buying back its own shares this quarter.
+C|Chips Will Cost More In 2027|Memory chips are getting much more expensive. Aptiv expects to pass about 700 million dollars of higher chip costs on to carmakers next year. That raises sales but adds no profit.
+C|Two German Carmakers Hurt|Lost programs and weaker exports at two German luxury carmakers will cut 2027 sales by about 250 to 300 million dollars. Aptiv expects growth to come back in 2028.
+C|All Spare Cash To Owners|It plans to return all of its spare cash to shareholders through at least the end of 2027, mostly by buying back shares.
+C|A Look At What It Owns|The company is reviewing which businesses and products to keep. It will say more in the first quarter of 2027.
+C|What Analysts Worried About|Most questions were about 2027: how sure the 700 million dollars of chip costs is, how weak Europe will be, and how much cash will be left.
+D|UBS|What spare cash do you expect next year, and what about spending on equipment and cash tied up in goods?|That it will not give a cash number, then it listed things that will help or hurt.|It promises to hand all spare cash to owners. Without a number, you can't tell how big that will be.
+N|Fourth quarter sales of about $3.2B and profit of about $1.45 a share
+N|At least $650M of share buybacks in 2026
+N|Return all spare cash to owners through the end of 2027
+N|An update on which businesses it keeps in the first quarter of 2027
+G|Spare cash forecast for 2026|Higher|Middle of the range cut by $25M, to $650M|r
+G|Orders from outside the car world|About half as much a year ago|$3.8B this quarter|g
+G|Kept of every $1 before interest, taxes and wear|18¢ this quarter|19.4¢ expected next quarter|g
+E|What did not change: Aptiv kept its forecast for this year's sales and profit.
+@BZ
+R|g|Sales Grew 12%|Kanzhun runs BOSS Zhipin, China's big job app. It sold CNY 2.42B, about 12% more than a year earlier.
+R|g|Profit Grew Faster|Operating profit, not counting stock pay, rose 19.1% to CNY 1.08B. That is 44.5¢ of every 1 yuan it took in, a record.
+R|g|More People Use It|73 million people used the app each month, up 14.4%. 7.2 million employers paid over the past year, up 6%.
+R|g|Costs Grew Slower|Costs rose 7%, to CNY 1.6B, even with spending on sports sponsorships and AI computing.
+R|g|Big Returns To Owners|This year it bought back more than $300M of shares, nearly 5% of the company, and paid a $230M dividend. It added a new $500M buyback plan.
+C|Free Job Ads Are Gone In Big Cities|In China's biggest cities about 20% of job listings used to be free, which drew poor listings and complaints. It ended free and very cheap listings. Most now cost CNY 4 to 6 a day. It says few employers left.
+C|Smaller Cities Drive Growth|New users in smaller cities, many going online to hire for the first time, drive most of the growth. Factory and blue collar jobs are growing fastest.
+C|Hiring Is Slowing|The company calls hiring demand for the end of 2026 challenging. There are more job seekers than jobs, and small businesses pulled back most.
+C|AI Helps Match People|An AI chat helps workers describe what they want, and AI search lets employers type long requests. It also released its own AI model, Nanbeige 4.3-33B.
+C|What Analysts Worried About|Four analysts asked questions: how weak hiring is, how far prices can rise, how much it will spend, and what it will hand back to owners.
+N|Fourth quarter sales of CNY 2.19B to 2.23B, 5.3% to 7.3% more than a year ago
+N|About $600M of share buybacks over the next 12 months
+N|Keep its profit share stable, or a little higher, over time
+N|Bring its Hong Kong job app, OfferToday, to Singapore
+G|Sales growth against a year ago|11.7% this quarter|5.3% to 7.3% expected next quarter|r
+G|Operating profit share, not counting stock pay|41.7¢ a year ago|44.5¢, a record|g
+OK|41.7|44.5 minus the 2.8 point rise the company gave
+G|Money set aside for buybacks|$400M plan from March|$500M more added|g
+@CPB
+R|m|Sales Slipped A Little|Campbell's sold $2.64B of soup, sauces and snacks, about 1.5% less than a year earlier. That was a bit better than it expected.
+R|g|Cooking Products Did Well|Sales of broth, sauces and soups used for cooking grew about 6.8%, helped by extra promotions.
+R|r|Snacks Fell 8%|Sales of snacks like Goldfish and Kettle chips fell 8%. On snacks it kept 3.7¢ less of every $1 after making them.
+R|m|What Was Left|Profit was $99M. It kept 25¢ of every $1 after making its products.
+R|r|Shipping Costs Jumped|Trucking costs rose even more than the double digit jump it planned, mostly because there are too few drivers.
+C|The Year Is On Plan|Campbell's kept its forecast for the year. Sales should land at the better end, and profit margins a bit lower, so the dollars come out about the same.
+C|Higher Prices Are Coming|Price increases start to show up now and fully in the second half of the fiscal year. Campbell's expects shoppers to buy less in return, so prices may lower sales.
+C|Cutting Costs|It saved about 30 million dollars this quarter, half from fewer staff, and expects over 100 million dollars this year.
+C|Cash Is A Focus|It plans to free up 100 million dollars tied up in day to day operations and cut spending on plants to 300 million dollars. It already cut its dividend by about 35%.
+C|What Analysts Worried About|Questions were about how fast profit margins recover and how long the snack turnaround takes. The boss said snacks will improve slowly and not in a straight line.
+D|Evercore ISI|What is your share of online grocery sales, and are you keeping up with its growth?|That online buying is growing everywhere and that it now runs it from one central team. It gave no share number.|Online is where much of the food industry's growth comes from. Without a number, you can't tell if Campbell's is winning there.
+N|Sales down 1% to 2% next quarter, leaving out brands bought or sold
+N|Over $100M of cost savings this fiscal year
+N|Spend $300M on plants and equipment this fiscal year
+N|Free up $100M of cash tied up in day to day operations
+G|Freight costs|Planned to rise by double digits|Rose even more|r
+OK|3.7|370 basis points is 3.7¢ of every $1
+G|Spending on plants and equipment|About $400M a year normally|$300M this year|m
+G|The yearly forecast|Last quarter|The same|m
+@ELF
+R|g|Sales Jumped 51%|e.l.f. Beauty sold $520.8M of makeup and skin care, 51% more than a year earlier. It has now grown 31 quarters in a row.
+R|g|Not Just From A Purchase|Counting only brands it owned a year ago, sales still grew 35%. The rest came from rhode, a skin care brand it bought about a year ago.
+R|g|It Keeps A Lot|It kept 71¢ of every $1 after making its products, up about 1.6¢ from a year ago.
+R|g|Profit Grew Faster|Profit before interest, taxes and wear, its own measure, grew 86%. Final profit was $30M.
+R|m|Ad Spending Shifted|It spent 21% of sales on marketing, less than planned. That spending moves to the next six months, so profit there will be lower.
+R|g|Europe Loved Rhode|rhode launched in Sephora stores in 19 European countries. Sephora calls it its biggest launch ever.
+C|A Bigger Forecast|e.l.f. now expects sales to grow 22 to 24 percent this fiscal year, up from 18 to 20 percent.
+C|Tariff Money Goes Back Out|It got 52 million dollars of import tax refunds. It is spending all of it on lower prices for some products and more marketing.
+C|New Products Are Working|e.l.f. Hair, six products at 10 dollars or less, is selling well at Target. About half its buyers are new to e.l.f.
+C|Room To Grow|rhode is still in only about 40% of Sephora stores worldwide. e.l.f. has about 13% of its market in America, and more than 20% at Target.
+C|What Analysts Worried About|Many questions were about rhode: how long the strong sales last, and what selling in stores does to profit.
+D|Piper Sandler|How much of the 51% growth came from filling Sephora shelves in Europe for the first time?|That it does not disclose that, only that there was a lot.|First shipments to fill new shelves don't repeat. Without the number, it is hard to see how fast the business grows on its own.
+D|Baird|Should next year's profit grow from this year's level?|That it does not give next year's forecast until its May call.|Part of this year's spending is one time, using the tariff refunds. Without a forecast, you can't tell what profit looks like after that.
+N|Sales growth of 22% to 24% this fiscal year
+N|Sales growth of 7% to 10% in the second half of the fiscal year
+N|Spend at the high end of 23% to 25% of sales on marketing this year
+N|Profit before interest, taxes and wear up 26% to 27% this year
+G|Sales growth forecast for the year|18% to 20%|22% to 24%|g
+G|Growth forecast not counting rhode|6% to 7%|9% to 11%|g
+G|Profit before interest, taxes and wear, forecast growth|20% to 21%|26% to 27%|g
+OK|1.6|160 basis points is 1.6¢ of every $1
+@HRB
+R|g|Sales Up 10%|H&R Block took in $224.3M, 10.2% more than a year earlier. This quarter is quiet, usually only about 5% of the year's sales.
+R|m|A Loss, As Usual|Outside tax season it loses money. On its own measure the loss was $172.1M. Under standard accounting it was $188M.
+R|m|Australia Helped, Mostly From Currency|Sales outside America rose 12.5%, mostly because of exchange rates.
+R|g|Side Services Grew|Tax protection and identity services grew 17.6%. Small business tools, mostly the Wave app, grew 12.4%.
+R|m|Costs Rose|It spent $6M more on new projects this quarter and plans $12M more next quarter.
+C|A New Way To Do Taxes|Tax pros will spend less time typing in data and more time advising clients. After testing it in five offices, H&R Block will try it in about 650 offices this coming tax season.
+C|Second Looks Keep Clients|New clients who had their old returns checked came back at a rate 600 basis points, or 6 percentage points, higher.
+C|AI Brings New Clients|A tool inside ChatGPT lets people book appointments, find offices and estimate their taxes.
+C|More At Investor Day|Bosses kept pointing to an investor day in a few weeks, where they will share plans for the next three years.
+C|What Analysts Worried About|Questions were about whether the new model saves money or gets spent again, and where growth comes from.
+D|Stephens|How much did sales outside America grow without the currency boost, and was it more clients or higher prices?|That it does not give the number without currency moves. It said most of the growth was currency.|Currency can swing back. Without the number you can't see how the business itself is doing.
+N|Sales of $4.11B to $4.16B this fiscal year
+N|Profit of $6.04 to $6.24 a share, by its own measure
+N|About $400M of share buybacks this fiscal year
+N|A dividend of 46¢ a share
+G|Loss per share, its own measure|$1.20 a year ago|$1.40|r
+G|Offices testing the new model|5|About 650|g
+G|The yearly forecast|Set in August|The same|m
+@KTOS
+R|g|Sales Jumped 36%|Kratos, a maker of drones, missile parts and defense electronics, sold $471.8M. That is 35.7% more than a year earlier, and 23.2% more not counting purchases.
+R|g|A Record Order Book|It signed $1.04B of new orders, more than twice what it sold. Its backlog of signed orders hit a record $2.6B.
+R|m|Thin Profit|Its own profit measure, before interest, taxes and wear, was $50.9M, or 10.8¢ of every $1.
+R|r|Standard Accounting Shows No Profit|Under standard accounting it lost $4.9M before interest and taxes and about broke even after. The call did not mention this.
+R|m|Spending Ahead|Kratos is spending heavily on new factories. It says it will start making more cash than it spends in 2029.
+C|2027 Should Grow About 20%|Kratos expects 2.1 to 2.2 billion dollars of sales next year, up 18 to 22 percent. Its own internal numbers are higher. It is careful because Congress has not passed a budget.
+C|Engines For Missiles|Its small jet engine was picked for a long range Air Force bomb. It plans to deliver about 1,500 engines in 2027 and 1,500 more in 2028.
+C|Hypersonics Look Strong|About 600 million dollars of funding is already in for its very fast missile business. It expects about 700 million dollars of sales there in 2027.
+C|Drone Production Triples|It plans to triple how many Firejet drones its Oklahoma plant can build by the end of 2027. It also expects more orders for its larger Valkyrie drone.
+C|What Analysts Worried About|Questions were about budget delays in Washington, the Valkyrie drone, and how long the big spending lasts before cash comes in.
+D|Barclays|How much Valkyrie drone business is in the 2027 forecast?|That it gave no forecast by business, only that Valkyrie is starting to be included.|Valkyrie is its best known product. Without a number you can't tell how much of the forecast depends on it.
+W|Sales of $460M to $480M this quarter|$471.8M, a little above the middle|g|Delivered
+N|Sales of $2.1B to $2.2B in 2027
+N|Profit before interest, taxes and wear of $230M to $240M in 2027
+N|About 1,500 missile engines delivered in 2027
+N|About $700M of sales from very fast missiles in 2027
+N|More cash coming in than going out by 2029
+G|Sales forecast for 2026|Lower|Raised|g
+G|Share of work where the government pays costs plus a fee|About 22% to 23% last year|About 30%|m
+@MP
+R|g|Sales Nearly Tripled|MP Materials, an American rare earth miner and magnet maker, sold $147.7M, about 176% more than a year earlier.
+R|g|It Sold Twice As Much|It sold 1,020 tons of NdPr, the metal used in strong magnets, 94% more than a year ago. It made 1,018 tons, up 41%.
+R|g|The Mine Business Made Money|The mining part earned $47.8M before interest, taxes and wear, counting government price support payments.
+R|m|Magnets Are Small So Far|The magnet business took in $18.6M and earned $5.3M on the same measure.
+R|r|A Loss By Standard Accounting|Under standard accounting MP lost $20.7M. The call only talked about its own profit measure.
+R|m|Big Spending|It spent $413.8M on building so far this year. It still has $1.34B of cash and short term investments.
+C|Magnets For GM And Apple|Its Independence magnet plant passed General Motors' quality checks and starts selling magnets this quarter. Magnets for Apple should start in 2027.
+C|Profit From Magnets Takes Time|Magnets will add only a little profit in 2027. The full earning power should show in 2028.
+C|Demand Is Real|The boss said customers now ask for more magnets than its second plant, called 10X, can make. 10X is due to start in late 2028.
+C|Rare Metals For Itself|It starts making two rarer metals, dysprosium and terbium, this quarter, mostly for its own magnets.
+C|What Analysts Worried About|Questions were about how fast magnet sales grow, when costs come down, and whether it will buy back shares after the stock fell.
+D|Bank of America|In 2028, will your Independence magnet plant run at its full size of about 3,000 tons a year?|That it won't give volume numbers because of its customer contracts.|The plant is the main reason to expect profit growth. Without volumes, you can't check the plan.
+D|Morgan Stanley|What did the one time sale of rare metals cost you, and will that product come back to you?|That it won't share contract details. It did say the product is gone for good and is not for magnets.|The sale helped this quarter's sales. Without the cost, you can't tell how much profit it added.
+W|NdPr production in line with the August forecast|1,018 tons, as forecast|g|Delivered
+N|About 1,000 tons of NdPr sold next quarter, at about $100 a kilogram
+N|Building spending of $500M to $600M this year
+N|Magnet production for Apple starting in 2027
+N|The 10X magnet plant starting in late 2028
+G|NdPr sold, against a year ago|About half as much|1,020 tons|g
+G|Magnets|Samples and early parts|Sales start this quarter|g
+@POOL
+R|m|Sales Grew 4%|Pool Corporation, the largest seller of pool supplies to pool builders and stores, sold $1.5B, 4% more than a year earlier.
+R|g|Pumps And Filters Sold Well|Pool equipment grew 5%. Sales to store customers grew 3% and to commercial customers 7%.
+R|r|It Kept A Little Less|It kept 29¢ of every $1 after buying its products, down about 0.6¢, mostly because freight got more expensive.
+R|m|Buybacks Held Up Profit|Profit was $3.40 a share, 1¢ more than a year ago. Buying back shares made the difference.
+R|g|Less Stock On Shelves|Inventory was down 3% while sales grew 4%, which freed up cash.
+C|The Year Is On Plan|PoolCorp kept its yearly profit forecast of 10.87 to 11.17 dollars a share, and now expects sales to grow 3 to 4 percent.
+C|October Was Slower|Sales in October grew about 2%. Part of the reason is that prices rose more last year.
+C|No Help From The Economy|The boss does not expect 2027 to look very different from 2026, and said the market will not give anything for free.
+C|More Details Later|It will share more about its plans with its year end results on February 18th, 2027, and at an investor day in the first half of 2027.
+C|What Analysts Worried About|Questions were about freight costs, extra sales bonuses, and what prices will do next year.
+D|Deutsche Bank|How much did higher insurance and outside fees cost this quarter, and how long will they last?|That the company is working on all its priorities. No number and no time frame.|These costs pushed up spending faster than sales. Without numbers, you can't tell how much is one time.
+N|Profit of $10.87 to $11.17 a share in 2026
+N|Sales up 3% to 4% this year, with about 3% from higher prices
+N|Spending growing slower than sales for the full year
+N|One less selling day in 2027, in the fourth quarter
+OK|0.6|58 basis points is about 0.6¢ of every $1
+G|Sales growth against a year ago|2% last quarter|4% this quarter|g
+G|Sales growth forecast for the year|Lower|3% to 4%|g
+G|Yearly profit forecast|$10.87 to $11.17|The same|m
+@VFC
+R|m|Sales Grew 1% By Its Own Count|VF, owner of The North Face, Vans and Timberland, sold $2.7B. Leaving out Dickies and currency moves, sales grew 1%. Counted the standard way, sales were about 4% lower than a year earlier.
+R|g|More Profit|Operating profit was $364M, about $50M more than it forecast. Profit was 70¢ a share, up over 40%.
+R|g|It Kept More Of Each $1|It kept 55.4¢ of every $1 after making its products, almost 3¢ more than a year ago.
+R|g|Two Brands Grew|The North Face and Timberland each grew 4%.
+R|r|Vans Still Shrinks|Vans fell 9.8%, a little worse than it said. Its own stores and website grew, but sales to other shops fell more.
+C|Vans Should Turn Soon|VF says orders from shops for the coming months are strong. It expects Vans to be down 4% or less next quarter, and better after that.
+C|Bigger Profit Goals|It expects to keep about 8¢ of every dollar as operating profit this fiscal year, and 10¢ or more in fiscal 2029.
+C|Paying Down Debt|VF is paying off debt, which lowers interest costs. Its tax rate should also fall over the next few years.
+C|Quick Numbers|VF filed its quarterly report with the SEC on the same day as the call. The boss said he had never seen that before in his career.
+C|What Analysts Worried About|Nearly every question was about Vans, and whether sales to shops really recover.
+D|Goldman Sachs|How do you see Vans and its profit improving next fiscal year?|The boss said, in his own words, he would dodge the question for now, and repeated the 10% profit goal for fiscal 2029.|Vans is the key to the turnaround. Without a view of next year, its recovery is still a promise.
+W|Sales flat this quarter|Up 1%|g|Beat
+W|Operating profit of about $315M|$364M|g|Beat
+N|Sales down 2% or better in the second half of the fiscal year
+N|Operating profit of about $390M next quarter
+N|Keep about 8¢ of every $1 as operating profit this fiscal year
+N|Keep 10¢ or more of every $1 as operating profit in fiscal 2029
+G|Vans sales against a year ago|Down 9% in the first half|Down 4% or better expected next quarter|g
+G|Tax rate this year|Low 30s|High 20s|g
+@XPEV
+R|g|Sales Up 19%|XPeng, a Chinese electric car maker, sold CNY 24.28B, 19.1% more than a year earlier.
+R|g|More Cars|It delivered 118,390 cars, 15% more than last quarter. In October it delivered over 50,000 in one month for the first time.
+R|r|It Kept Less|It kept 18.9¢ of every 1 yuan after making its cars and services, down from 20.1¢ a year ago.
+R|r|The Loss Grew|It lost CNY 0.87B, more than twice the CNY 0.38B loss a year ago, but less than last quarter's CNY 1.34B.
+R|g|Lots Of Cash|It has CNY 45.41B of cash. Cash from running the business was more than CNY 2B this quarter.
+C|Selling Abroad Is The Engine|Overseas sales reached 13,000 cars in October, up 166%. XPeng expects more than 100,000 overseas this year and twice as many in 2027. After making them, it keeps more than twice as much on each car sold abroad as on cars sold at home.
+C|A Big Next Quarter|It expects 169,000 to 174,000 deliveries and CNY 30.4B to 31.8B of sales, up 36.6% to 42.9%.
+C|Robots Next|XPeng is building a human shaped robot called IRON. The first ones should work in some of its stores in early 2027.
+C|Costs Are Rising|Memory chips cost more, China is cutting a tax refund on exports, and a new battery tax is coming.
+C|What Analysts Worried About|Questions were about overseas growth, profit margins in 2027, and the robot business. XPeng said it is too early for a 2027 profit forecast.
+N|169,000 to 174,000 cars delivered next quarter
+N|Sales of CNY 30.4B to 31.8B next quarter
+N|More than 100,000 cars sold overseas in 2026, and twice that in 2027
+N|First IRON robots at work in some stores in early 2027
+G|Kept of every 1 yuan after making its products|20.1¢ a year ago|18.9¢|r
+G|Loss against a year ago|CNY 0.38B|CNY 0.87B|r
+G|Share of cars sold abroad|Below 20%|Above 20%|g

@@ -1,0 +1,174 @@
+@AMPX
+R|g|Record Sales|Amprius makes very light, high energy batteries, mostly for drones. Sales were a record $39.1M this quarter, up 83% from a year ago and 15% from the spring.
+R|g|North America Is Growing Fast|North America was 31% of sales, up from 19% in the spring, as US drone makers buy more. Europe is still the biggest market at nearly 60%.
+R|m|Profit Per Sale Held Steady|It kept about 27¢ of every $1 of sales after making the batteries, close to the spring. More of its cheaper round cells sold than it planned, which held that number back.
+R|m|A Small Loss|It lost $3.5M this quarter, 10% less than a year ago. By its own adjusted measure it was about break even.
+R|g|Cash And No Debt|It had $60.7M in cash and no debt. It used some cash to lock in supply for the end of 2026 and early 2027.
+C|A New US Factory Deal|The US defense department picked Amprius for a $75M contract to turn part of an electric car battery line, run by a big South Korean battery maker, into a line for its drone batteries. It should be done in early 2028 and make 12 million cells a year.
+C|A Bigger 2030 Goal|Its goal for 2030 sales went up from $600M to $800M, mostly from new factory space in South Korea and the US.
+C|New Kinds Of Customers|It started selling to a European maker of underwater drones that dive more than 3,000 meters, and a new cell called SiCore 500 is made for aircraft that fly for weeks high in the sky.
+C|Few Rivals Can Deliver|The finance chief said rivals often announce cells that "only exist in a slide", and that the next two competitors can make at most $80M and $40M of sales a year.
+C|What Analysts Worried About|Analysts asked whether defense budgets after the US midterm elections could slow drone orders, how firm the 2030 goals are, how prices are holding up, and how fast its partners in South Korea can grow.
+N|Sales of $145M for all of 2026, about $43.3M next quarter
+N|At least 28% kept after making the batteries for all of 2026
+N|Adjusted profit (EBITDA) of at least $2.5M for 2026
+N|US made cells that meet defense rules in 2027
+N|About $6M of work on its $18.1M defense contract by the end of 2026
+G|Sales goal for 2026|at least $140M in August|$145M|g
+G|Adjusted profit goal for 2026|more than $4M in August|at least $2.5M|r
+G|Sales from North America|19% last quarter|31%|g
+
+@BKSY
+R|g|Sales More Than Doubled|BlackSky runs a group of small satellites that photograph places on Earth many times a day and sells the pictures and AI analysis, mostly to governments. Sales were $42.8M this quarter, up 118% from a year ago.
+R|g|Pictures And AI Lead|Its picture and AI service brought in $32.7M, more than double. Building satellites for other countries brought in $4.7M, five times more than a year ago.
+R|g|A Real Profit|It made $18.5M this quarter, after a $15.3M loss a year ago. Its adjusted profit was $12.8M, or 30¢ of every $1 of sales.
+R|g|Cash Came In|It took in more cash from its business than it spent on running it, without help from customer prepayments. It had $231M in cash and short term investments.
+R|m|Satellites Cost Money|It spent $15.4M on satellites and equipment this quarter and $46.5M so far this year.
+C|A $1B Space Project|It was picked as the only supplier of very sharp picture satellites for a $1B international project to build a large AI system in space, with about 50 satellites.
+C|New Kinds Of Buyers|It signed a test deal with Robinhood, through a partner app, and a longer deal to watch objects in space for an Australian company at night, when its satellites are not busy.
+C|More Of Each Sale Is Profit|The boss said about 95¢ of every extra $1 from its picture service goes to profit, because the satellites are already paid for.
+C|Signed Work Waiting|It has $355M of signed work waiting, and about $45M of it should turn into sales next quarter.
+C|What Analysts Worried About|Analysts asked how much of the $1B space project BlackSky will get, why adjusted profit may fall next quarter even as sales rise, how lumpy its test deals are, and what 2027 looks like.
+D|Deutsche Bank|What is the first contract for the $1B space project worth, and how much of the whole project could BlackSky win?|The boss said it is "a small initial contract" and that he will wait until the deal is firm before giving a size.|This is the biggest new deal it talked about, and investors cannot yet tell how big it is for BlackSky.
+N|Sales of $140M to $150M for all of 2026
+N|Adjusted profit of $18M to $24M for 2026
+N|Spending of $50M to $60M on satellites and equipment in 2026
+N|Two more new satellites in space by the end of 2026 and an eighth in early 2027
+N|Its picture and AI service to grow 50% in 2026, with the orders already signed
+G|Sales|$19.6M a year ago|$42.8M|g
+G|Profit|a $15.3M loss a year ago|$18.5M|g
+G|Adjusted profit|$4.8M last quarter|$12.8M|g
+OK|4.8|$12.8M now, up $8M from last quarter: 12.8 minus 8
+
+@FISV
+R|m|Sales Were Flat|Fiserv runs payment and banking computer systems for shops and banks, including Clover card machines. Its adjusted sales were $4.85B this quarter, down 1% from a year ago, and flat without businesses it sold.
+R|r|A Huge Write Down|Our SEC numbers show a loss of about $5.9B this quarter, mostly from a $6.5B write down of the value of businesses it bought in the past. The finance chief mentioned it in one sentence, as $12.04 per share, caused by the falling share price.
+R|m|Profit By Its Own Measure|Without that write down and other items, it made $1.75 per share and kept 31.2¢ of every $1 of sales as operating profit.
+R|r|Shop Payments Shrank|Sales from shops and merchants fell 3%. Clover sales grew just 1%, hurt by Argentina and lower sales of card machines.
+R|g|Banks Grew A Little|The bank business grew 2% without the businesses it sold. Fewer banks are leaving, but that will take 9 to 12 months to show up in sales.
+R|g|Cash And Less Debt|It made $679M of free cash and paid down over $800M of debt.
+C|Twice The Savings|Its cost cutting plan, Project Elevate, now aims to save $1B, up from $500M. Most of the extra savings come after 2027.
+C|Buying Back Shares Again|It plans to buy back $500M of its own shares next quarter.
+C|Fewer People|Since the new boss took over, it has cut 3,000 workers and contractors, including more than 10% of senior managers.
+C|Back To Growth Next Quarter|The finance chief said both main businesses should grow next quarter at the pace of its medium term goals, as last year's one time sales drop out.
+C|What Analysts Worried About|Analysts asked when banks will stop leaving, how cost cuts and sold businesses could upset customers, how long Argentina will hurt, and what 2027 will look like. Several 2027 questions were pushed to the next call.
+N|Adjusted sales for 2026 down 0.5% to 1.5%
+N|Adjusted profit of $7.20 to $7.40 per share for 2026
+N|$500M of share buybacks next quarter
+N|Shop and merchant sales up 6% to 8% next quarter
+N|Debt of about 3x yearly profit by the end of 2026
+G|Cost savings goal|$500M|$1B|g
+G|Share buybacks|paused|$500M planned next quarter|g
+
+@INFQ
+R|g|Sales Up From A Year Ago|Infleqtion builds quantum computers and quantum sensors, which use single atoms to measure or compute. Sales were $9.1M this quarter, up 25% from a year ago, but down from the spring.
+R|r|Sales Did Not Cover Costs|Our SEC numbers show that making what it sold cost $10.3M, more than its $9.1M of sales. It said this came from the timing of one government contract and low profit on another one that ended.
+R|r|Bigger Losses|Its operating loss was $34.5M, up from $6.7M a year ago, as it hired more people and paid more in stock to workers.
+R|g|Lots Of Cash|It had $560M in cash and investments, down $22M in the quarter. It used $16.3M of cash to run the business.
+R|g|Much More Signed Work|Signed work waiting to become sales rose to $51.2M.
+C|30 Working Qubits Early|It reached its 2026 goal early: 30 error checked qubits, the basic units of a quantum computer, built from only 80 atoms. It had planned to need up to 10 atoms for each one.
+C|Next Goal In 2028|It aims for 100 such qubits that can run 1 million steps without errors in 2028, using about 2,000 atoms.
+C|New Sensor Deals|NASA added $20M to a contract to fly a quantum gravity sensor in space, now worth $40M. It also won about $12M from the UK for a tiny radio receiver.
+C|More Computers For Sale|The boss said buyers mostly want computers on their own site, not over the cloud. It plans to deliver a computer to a quantum park in Illinois by the end of 2027, worth about $10M.
+C|What Analysts Worried About|Analysts asked how much of the new signed work is for computers, how it will build more machines, how hard the 2028 goal is, and whether the election changes government deals.
+N|Sales of about $45.1M for all of 2026
+N|Sales and profit per sale to improve next quarter
+N|Up to $100M from the US Commerce Department, with a deal to be signed by the end of 2026
+N|100 error checked qubits in 2028
+G|Signed work waiting|$21M last quarter|$51.2M|g
+G|Operating loss|$6.7M a year ago|$34.5M|r
+G|Atoms needed per working qubit|up to 10 planned|fewer than 3|g
+
+@MNSO
+R|g|Sales Up 14%|MINISO runs low price shops that sell toys, gifts and household goods, now with many cartoon and character products. Sales were 6.63B yuan this quarter, up 14.3% from a year ago.
+R|g|China Is Strong|Sales in China rose 29.6% to 3.77B yuan, even though shop sales in all of China grew only 1.1%. Shops open for a year sold high single digits more.
+R|r|Abroad Is Slow|Sales outside China rose just 1.7% to 2.35B yuan. The boss said its own shops abroad grew sales but not profit, because many newer shops are not working well yet.
+R|r|The Toy Chain Shrank|Its TOP TOY chain sold 500M yuan, down 12.5%, as it chose to sell fewer products made by others.
+R|m|Profit Barely Grew|Its adjusted operating profit was 1B yuan, up just 2.5%. It kept 15.1¢ of every $1 of sales as operating profit.
+R|g|Cash And Buybacks|It had 7.38B yuan in cash. It has bought back more than 1B yuan of its shares this year, nearly double all of 2025.
+C|Bigger Fun Stores|It is opening big themed shops full of toys and blind boxes, called the Paradise series. More than 100 are open in China, and none lose money.
+C|A Big Store In Ohio|Its first US MINISO LAND store opened in Columbus, Ohio, in October 2026. It sold more than $140,000 on its first day and about $500,000 in its first week.
+C|Closing Weak Shops|The boss said it will close several hundred weak regular shops in China and focus on bigger, better stores.
+C|Members Buy Most|Members made more than 80% of sales in China. It has 140 million members there.
+C|What Analysts Worried About|Analysts asked about the store plan for 2027, the profit on its own characters, how fast the US business can be fixed, and whether the shops run by partners abroad are recovering.
+N|Sales growth in the high single digits for the second half of 2026 and mid teens for the year
+N|Adjusted operating profit down in the high single digits for 2026
+N|Shops open a year in China to beat their goal next quarter
+N|140 to 150 million members in China this year
+G|Sales growth abroad|19% for the whole year so far|1.7% this quarter|r
+G|Sales from items above 50 yuan in China|about 14% a year ago|nearly 20%|g
+OK|14|nearly 20% is 6 points higher than a year ago: 20 minus 6
+
+@ONDS
+R|g|Sales Jumped|Ondas sells drones, anti drone systems, and robots for armies and police, mostly through companies it bought. Sales were a record $167.5M this quarter, more than 16 times a year ago and nearly double the spring.
+R|g|Real Growth Too|Counting the companies it owns now in both years, sales grew about 64%.
+R|r|Big Losses The Call Did Not Name|Our SEC numbers show an operating loss of about $189.5M and a net loss of about $64.7M. The call talked only about its adjusted loss of $59.7M, which grew by $13.4M from the spring.
+R|r|Less Profit Per Sale|It kept about 34.8¢ of every $1 of sales after making its products, on its own measure, because cheaper strike weapons were a bigger part of sales.
+R|g|Orders Piling Up|New orders were about $214M this quarter. Signed work waiting reached about $835M.
+R|m|Spent On Buying Companies|It spent about $431M of cash to buy companies this quarter. It still had about $820M in cash and investments.
+C|A Cheap Drone Killer|IonStrike, a small interceptor to shoot down drones like the Shahed, should cost under $50,000 each. It plans hundreds a month in early 2027 and thousands later in 2027. The prepared remarks called it "fire-and-forget", but in the Q&A a division boss said users can stop or redirect it in flight.
+C|A Big Market For ULTRA|ULTRA is a large drone that flies for days. A division boss said serving less than half of the world's long air patrols could bring $1B of sales a year.
+C|Fewer New Purchases|The boss said it will be "more moderate" in buying companies and spend more on factories.
+C|What Analysts Worried About|Analysts asked whether low profit per sale will improve, whether US budget fights could slow orders, how fast IonStrike can grow, and how much of sales will repeat each year.
+D|Northland|What share of 2027 sales could be repeat sales?|The boss said he "can't put any more precision on it", only that it is a small piece today.|Repeat sales are steadier than one time orders, so this matters for how reliable the growth is.
+N|Sales above $250M next quarter
+N|Sales of at least $550M for all of 2026
+N|Sales of at least $1.1B in 2027, not counting new purchases
+N|Adjusted profit for the whole company in the third quarter of 2027
+N|Profit per sale back to 45% to 50% in 12 to 24 months
+G|Break even on adjusted profit|fourth quarter of 2027|third quarter of 2027|g
+G|Organic growth|64% this quarter|at least 75% expected next quarter|g
+
+@QUBT
+R|g|Record Sales|QCi makes light based chips and machines, including a quantum style computer that solves planning problems. Sales were a record $9.5M this quarter, up from $384,000 a year ago, mostly from photonics businesses it bought.
+R|r|Almost No Profit Per Sale|It kept only 4.5¢ of every $1 of sales after making its products, $428,000 in all.
+R|r|A Loss|It lost $15.1M this quarter, after a $2.4M profit a year ago. Costs to run the company rose to $29M from $10.5M.
+R|g|A Big Cash Pile|It had about $1.3B in cash and investments, and earned $13M in interest on it.
+R|m|Signed Work Slipped|Signed work waiting was about $39.1M, a bit lower than in the spring.
+C|A Bigger Machine|Its new Dirac-3S machine handles problems with up to 9,980 variables. The first one ships to a customer next quarter. The boss said it beats the best normal software on most tests it tried.
+C|Its Own Chip Factory Sooner|Buying NHanced Semiconductors speeds up its second chip factory, once planned for the end of 2028. It will spend $70M to $80M on it, mostly by March 31, 2027.
+C|From Lab To Factory|The boss said the company is changing from an inventor into a maker at scale, with 11 sites in eight states working together.
+C|What Analysts Worried About|Analysts asked why signed work fell, how its machine compares with rivals, how many sales come from the government, and how it will spend its large cash pile.
+N|First Dirac-3S shipped to a customer next quarter
+N|$70M to $80M spent on its second chip factory, mostly by March 31, 2027
+N|Costs to run the company close to this quarter's level next quarter
+G|Sales|$384,000 a year ago|$9.5M|g
+G|Profit|a $2.4M profit a year ago|a $15.1M loss|r
+G|Workers|310 to 320 last quarter|over 330|m
+
+@SATL
+R|g|Sales Grew Fast|Satellogic builds small picture taking satellites and sells both the pictures and whole satellites to countries. Sales were $16M this quarter, up 342% from a year ago and about the same as the spring.
+R|g|Selling Satellites|Selling satellites brought $9.5M, 59% of sales, mostly from handing a second satellite to a Portuguese customer. Pictures and data brought $6.6M.
+R|g|Adjusted Profit Again|Its adjusted profit was $1.2M, the second positive quarter in a row. Its operating loss shrank to $2.3M from $8.1M.
+R|m|Profit Mostly On Paper|Its net profit was $28.3M, but $30M of that came from a paper gain on the value of its warrants, not from the business.
+R|m|Still Using Cash|It used $10.4M of cash to run the business. It had $106.5M in cash at the end of September 2026.
+C|Its Biggest Satellite Deal|After the quarter, it signed a deal of about $37M to hand over three satellites to a country, its largest yet. Two of them are already in space.
+C|Countries Want Their Own Satellites|The boss said demand from countries that want to own satellites is beating its plans. It has signed about $67M of these deals in 2026.
+C|A New Group Of Satellites|Merlin.01 launched on October 1, 2026, on time and on budget. It expects real sales from Merlin only in the second half of 2027, with most of the gain from 2028.
+C|What Analysts Worried About|Analysts asked about the size of its deals waiting to close, when Merlin starts paying off, and how its new AI picture service is selling.
+N|The $37M deal added to signed work next quarter
+N|Satellite transfers in that deal done by mid 2027
+N|More Merlin satellites launched in the first half of 2027
+N|Merlin service working in the second half of 2027
+G|Sales in the first nine months|$11.5M a year ago|$38.1M|g
+G|Operating loss|$8.1M a year ago|$2.3M|g
+G|Profit kept before depreciation|68% a year ago|78%|g
+
+@USAR
+R|r|Tiny Sales|USA Rare Earth is building a supply chain for rare earth metals and magnets outside China, from a mine in Brazil to a magnet plant in Oklahoma. Sales were just $3M this quarter, down from the spring, because it could not get enough raw materials.
+R|r|Costs Above Sales|Our SEC numbers show that making what it sold cost about $23M, much more than its $3M of sales.
+R|m|Profit Only On Paper|It reported a $12M profit, but only because of a $137M paper gain on its warrants. Without that, it lost $126M.
+R|g|Lots Of Cash|It had $1.2B in cash. It spent $190M to buy the Serra Verde mine in Brazil and $106M on building.
+R|g|First Magnet Sales|It sold its first magnets made at its plant in Stillwater, Oklahoma. These are small test orders for now.
+C|Raw Material Shortage|The boss said dysprosium oxide, a key ingredient, is "hand-to-mouth" because it is hard to get out of China. New furnaces for samarium metal arrive around mid 2027.
+C|Mine Prices Are High|The finance chief said the Serra Verde mine is getting about $97 per kilogram, more than double the floor price, because heavy rare earth prices are at records.
+C|Interest From Buyers|It has letters of intent and early deals for about 2,500 tons of magnets.
+C|A US Mine Later|At its Round Top mine in Texas, the boss hopes to make the final decision to build in the second half of 2027.
+C|What Analysts Worried About|Analysts asked how fast magnet sales can grow, when Round Top gets a final decision, whether politics could delay government money, and whether its profit goal for the end of 2027 has changed.
+D|Cantor Fitzgerald|Has its goal of $550M to $650M of yearly profit by the end of 2027 changed?|The finance chief did not give a number and told analysts to "make your own assumptions" from production goals and prices.|That goal came from the deal plans shown to investors earlier in 2026, and the call did not repeat it.
+N|At least 325 tons of rare earths sold from Serra Verde next quarter
+N|A second magnet line in the second quarter of 2027, bringing Stillwater to 1,200 tons a year
+N|Serra Verde at 4,000 tons a year by the second quarter of 2027 and about 6,400 tons by the end of 2027
+N|A detailed report on Round Top in the third quarter of 2027
+G|Magnet capacity at Stillwater|600 tons a year now|1,200 tons after the second line|g
+G|Mine price per kilogram|about $43 at the floor|about $97|g

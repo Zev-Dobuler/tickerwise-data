@@ -1,0 +1,233 @@
+@AOS
+R|m|Sales Were Flat|A. O. Smith makes water heaters, boilers and water filters. From July to September 2026 it sold $941M, about the same as a year earlier. Profit per share was $0.93.
+R|g|Boilers Led The Way|North America sales grew 3% to $762M. Boilers grew 13% and water treatment grew 5%. Leonard Valve, a valve maker it bought this year, added $15M.
+R|r|Water Heaters Slipped|Water heater sales fell 1%. Fewer homes are being built or sold, so fewer old heaters get replaced, and price increases did not make up for that.
+R|r|China Is Being Sold|China sales were well below plan. The company agreed to sell 81% of its China business to CPE, an investment firm, at a value of about $400M. With future brand royalties, it puts the total value above $500M.
+R|m|Steel And Trucking Costs Jumped|Higher steel, freight and other costs cut profit by $18M. A one-time tariff refund of about $10M helped. North America kept 23.6¢ of every $1 of sales as profit, a little less than a year ago.
+R|g|Cash Back To Owners|It has returned $410M to owners so far this year: $261M in buybacks and $149M in dividends. It raised the dividend 6%.
+C|A 9.5% Price Rise|To cover steel and freight, it will raise prices on most water heaters by up to 9.5% in December. The boss said rivals have announced similar increases.
+C|China Money Goes To Buybacks|After the sale closes in the first half of 2027, about $350M from the sale and cash brought home from China will go mainly to buying back shares.
+C|Forecast Without China|For 2026, not counting China, sales should grow about 4% and profit per share by its own measure should be $3.42 to $3.52.
+C|A Backlog In Water Filters|It closed its Groveport factory and moved the work to two other plants. Orders piled up while those plants ramp up, and should turn into sales in 2027.
+C|What Analysts Worried About|Will customers accept such a big price rise? Will stores stock up before it and then buy less early in 2027? And why not start bigger buybacks now?
+S|One straight answer: will more tariff refunds come from October to December 2026? No. The finance chief said about $10M came in this quarter and nothing material is expected next.
+W|Boiler sales up 6% to 8% in 2026 (said in July)|Now 10% to 12%|g|Raised
+W|North America water treatment sales up 5% to 6% in 2026 (said in July)|Now 3% to 4%|r|Lowered
+W|Leonard Valve sales of about $70M in 2026 (said in July)|Now about $65M|r|Lowered
+N|Sales growth of about 4% in 2026, not counting China
+N|Profit per share of $3.42 to $3.52 in 2026 by its own measure, not counting China
+N|Boiler sales up 10% to 12% in 2026
+N|About $39M more in buybacks from October to December 2026, finishing a $300M plan
+N|About $350M from the China sale used mainly for buybacks after it closes in the first half of 2027
+G|Debt compared with all the money in the company|9.2% a year ago|27%|m
+G|Cash from running the business, first nine months|$434M a year earlier|$429M|m
+G|Dividends paid, first nine months|$145M a year earlier|$149M|g
+
+@BROS
+R|g|Sales Up 30%|Dutch Bros runs drive-through coffee and energy drink shops. From July to September 2026 sales were $550M, up 30% from a year earlier.
+R|g|Old Shops Still Growing|Sales at shops open a while grew 4.4% across all shops and 5.4% at shops it runs itself. It was the 14th quarter in a row of growth at existing shops.
+R|g|Profit Up|Profit by its own measure (adjusted EBITDA) was $101M, up 30%. Profit per share by its own measure was $0.25, up from $0.19. Under standard rules it also made a profit.
+R|g|Shops Kept More|Shops it runs kept 28.1¢ of every $1 after shop costs, a little more than a year ago.
+R|g|Record Pace Of Openings|It opened 48 shops, reaching 1,273. Over the past 12 months it opened more shops than in any 12 months before.
+R|m|Energy Drinks And Phone Orders Grew|Energy drinks are now 27% of the mix, up from about 25% in early May. Orders placed ahead on the phone were about 17% of visits, up from a year ago.
+C|About 250 New Shops In 2027|It plans to open about 250 shops in 2027, mostly in states where it already is. Its goal is 2,029 shops in 2029, and the boss said the sites are lined up.
+C|A Careful Last Quarter|It now expects sales at existing shops to grow at least 5% in 2026. The boss said October started well, but gas and power prices weigh on customers, and last year's quarter was very strong.
+C|Coffee Costs Stay High|Coffee beans remain expensive and take two to three quarters to show up in costs. The finance chief said shops will keep more than 28¢ of every $1 in 2026 anyway, and the long term goal is 30¢.
+C|New Things To Sell|A new matcha green tea drink returns in 2027, hot food is spreading to franchise shops, and it is testing delivery with DoorDash.
+C|What Analysts Worried About|Will new shops take sales from old ones nearby? How tough are look-alike chains such as 7 Brew? And why is the forecast for the last quarter so wide?
+D|BNP Paribas|Will each new shop cost about $1.4M to build in 2027, or more?|The finance chief said they are not giving guidance on that yet.|With about 250 openings planned, building costs decide how much cash the plan needs.
+D|Mizuho|How much do new shops take from nearby shops now, and how much more in 2027?|The finance chief said they have not put a number on it.|Most 2027 openings are in existing states, so this could slow growth at old shops.
+S|One straight answer: will shops keep as much of each dollar from October to December as in July to September? No. The finance chief said margins will be lower, because a $4M tariff refund will not repeat and the season changes the mix.
+N|Sales of at least $2.1B in 2026
+N|Sales at existing shops up at least 5% in 2026
+N|Profit by its own measure of about $380M in 2026
+N|At least 185 new shops in 2026 and about 250 in 2027
+N|$370M to $390M spent on shops and equipment in 2026
+G|Sales in one quarter|$0.42B a year ago|$0.55B|g
+G|Profit per share by its own measure|$0.19 a year ago|$0.25|g
+G|Energy drinks as a share of the mix|About 25% in early May|27%|g
+
+@CLF
+R|g|Profit Doubled From Last Quarter|Cleveland-Cliffs makes steel in the US and Canada, much of it for cars. From July to September 2026 its profit by its own measure (adjusted EBITDA) was $612M, more than double the $286M of the quarter before.
+R|g|Sales Up From A Year Ago|By our SEC numbers, sales were $5.61B, up from $4.73B a year earlier, and it made a profit of about $0.15B under standard rules.
+R|g|Higher Prices, More Steel|It got $1,177 a ton on average, $53 more than the quarter before. It shipped 4.2 million tons, up from 4 million.
+R|g|Costs Fell|Cost per ton fell $17, better than the $10 it had expected, mostly because the mills made more steel.
+R|g|Car Makers Bought More|Shipments to car makers were the highest since the third quarter of 2023, even though North American car production fell from the quarter before.
+R|r|A Canadian Line At Risk|Its Stelco plant in Canada now earns money on plain steel. But the line making coated steel for cars, under 20% of Stelco's output, is still at risk and workers there were temporarily laid off. The boss blamed imports into Canada.
+C|New Contracts Pay Much More|Yearly customer contracts reset on January 1st, 2027. The boss said the changes should add more than $1B to yearly profit, and nearly all customers want more steel under contract.
+C|A Big 2027 Goal|It sees a path to more than $4B of profit by its own measure in 2027, more than $1B a quarter, if markets stay like this quarter. That would be its best year since 2021.
+C|Paying Down Debt First|Paying down debt stays the top use of cash. It expects debt below 2.5 times yearly profit by the middle of 2027, and the finance chief said it does not need to sell new shares.
+C|A Big Repair Moves|The rebuild of a blast furnace (the huge oven that makes iron) at Burns Harbor moves from mid 2027 to April 2028. That adds about half a million tons of steel in 2027.
+C|What Analysts Worried About|How much of the contract gains is price versus more tons? Why did shipments rise only about 125,000 tons when 300,000 were planned? And when will the idle Dearborn mill restart?
+D|Goldman Sachs|The expected gain from new contracts rose from $500M to about $850M. How much is higher prices versus more tons?|The boss said he is not going to go into specifics.|Price gains and extra tons carry different risks if the market cools.
+D|JPMorgan|How much more steel will you ship next year, compared with the market?|The boss talked about tariffs, imports and new plants, but gave no number.|Shipping more is a big part of the 2027 profit goal.
+W|Profit by its own measure of $575M this quarter (said last quarter)|$612M|g|Beat
+W|About 300,000 more tons shipped than the quarter before (said last quarter)|About 125,000 more|r|Missed
+N|Profit by its own measure of $715M from October to December 2026
+N|Prices up another $45 to $55 a ton from October to December 2026
+N|More than $4B of profit by its own measure in 2027 if markets stay like this quarter
+N|Spending on plants of about $700M in 2026 and just over $1B in 2027
+N|Debt below 2.5 times yearly profit by mid 2027
+G|Profit by its own measure in one quarter|$286M last quarter|$612M|g
+G|Average price per ton|$1,124 last quarter|$1,177|g
+G|Steel shipped|4 million tons last quarter|4.2 million tons|g
+G|Spending on plants for the year|About $560M in 2025|About $700M planned for 2026|m
+OK|1,124|$1,177 minus the $53 increase
+
+@EDU
+R|g|Record Sales|New Oriental is a big Chinese education company: tutoring, test prep for study abroad, and East Buy, an online shop that sells through live video. From June to August 2026 sales rose 23.1% to $1.87B.
+R|g|Profit Up|Profit by its own measure (non-GAAP) was $300.9M, up 16.5%. Our SEC numbers show about $0.27B of profit under standard rules.
+R|g|New Programs Grew Fastest|New programs, such as classes outside school subjects and learning devices, grew 25%. Courses for adults and college students grew 22%.
+R|m|Study Abroad Was Slower|Test prep for study abroad grew about 8% and study abroad advice about 7%. The finance chief blamed the economy and world tensions.
+R|m|Margins Held Steady|Both teaching and East Buy kept more of each dollar than a year ago. But East Buy, which earns less per dollar in this season, grew faster, so the total stayed about the same.
+R|g|Cash Collected Ahead|Money paid in advance for future classes and goods was $2.12B, up 11.2% from a year ago.
+C|Forecast Kept|For the year to May 2027 it still expects sales of $6.45B to $6.68B, up 14% to 18%.
+C|Next Quarter Should Grow Faster|The finance chief said sales growth from September to November 2026 should beat this quarter's, with East Buy speeding up.
+C|More Learning Centers|It plans 10% to 15% more learning centers this year, about 15% for kids' classes, mostly in cities it already serves.
+C|A $300M Dividend|The board approved a dividend of $2 per American share, about $300M in total, paid in two parts. The first part goes out around December 4th, 2026.
+C|What Analysts Worried About|Can margins keep growing? Why did enrollment in new programs fall about 10% while sales rose 25%? And will the yearly forecast go up?
+S|One straight answer: why did enrollment drop while sales rose? Timing. Many students signed up earlier this year, so last quarter's enrollment jumped more than 25% and this quarter's fell. Taken together they match.
+D|CICC|How much did the teaching business improve its margin, and what is the outlook for each part?|The finance chief said both improved, but gave no numbers.|Investors cannot see how much each business earns.
+N|Sales of $6.45B to $6.68B in the year to May 2027, up 14% to 18%
+N|Study abroad test prep sales up more than 5% this year
+N|High school classes up about 15% and college courses about 20% this year
+N|10% to 15% more learning centers this year
+N|A dividend of $2 per American share, about $300M in total
+G|Sales in one quarter|$1.52B a year ago|$1.87B|g
+G|Money paid ahead for future classes and goods|$1.91B a year ago|$2.12B|g
+
+@HL
+R|g|Record Cash|Hecla mines silver and gold in Alaska, Idaho and Canada's Yukon. From July to September 2026 it took in a record $203M from operations and a record $151M of spare cash after investments, nearly triple a year earlier.
+R|g|Sales And Profit|Sales were $395M. Profit from continuing businesses was $150M, or $0.22 a share, up from $118M the quarter before.
+R|g|A Wide Margin On Silver|It sold silver at $63.62 an ounce. Its full cost to keep mining, after money from other metals, was $14.34, so it kept about 77% of the price.
+R|m|Mixed Mines|It produced 4.2 million ounces of silver. Greens Creek in Alaska made 1.9 million, lower than the quarter before because of extra maintenance. Keno Hill in the Yukon made a record 963,000.
+R|g|No Real Debt|It ended with almost $700M of cash and no long term debt besides leases, plus a new $500M credit line it has not used.
+R|m|A Mix-Up On The Call|The boss first read some numbers from an earlier quarter by mistake, then corrected himself.
+C|Keno Hill Slows Down|Keno Hill is short of room for leftover crushed rock and waste until new permits arrive around mid 2029. It will process about 300 tons a day from October to December 2026, and much less from January 2027.
+C|Silver In Old Waste|Greens Creek's waste pile holds about 51 million ounces of silver. Hecla is testing ways to get it out, starting with a test shipment of about 5,500 tons.
+C|Lower Costs At Lucky Friday|At the Lucky Friday mine in Idaho, cash cost per ounce is now expected at $8.50 to $9.
+C|Cash Back To Owners Later|The boss said the board will seriously discuss buybacks or dividends in the first half of 2027. A dividend tied to the silver price is unlikely.
+C|What Analysts Worried About|Should Keno Hill pause while silver is near $50? Do the slowdowns hurt the goal of more than 20 million ounces a year? And what will Hecla do with its growing cash?
+S|One straight answer: does the Keno Hill slowdown hurt the 20 million ounce goal? No. The boss said it lasts about three years, and then output should rise above past levels.
+W|Lucky Friday cash cost of $9 to $9.75 an ounce in 2026 (earlier plan)|Now $8.50 to $9|g|Better
+N|Greens Creek output of 8 million to 8.3 million ounces of silver in 2026
+N|Lucky Friday output of 5 million to 5.2 million ounces of silver in 2026
+N|New Keno Hill permits around mid 2029
+N|More than 20 million ounces of silver a year in the medium term
+N|A board talk on buybacks or dividends in the first half of 2027
+G|Profit from continuing businesses|$118M last quarter|$150M|g
+G|Sales|$0.32B a year ago|$0.39B|g
+G|Keno Hill silver per ton of rock|About 19 ounces last quarter|About 26 ounces|g
+
+@KRMN
+R|g|Sales Up 66%|Karman makes parts for missiles, rockets, submarines and spacecraft, such as rocket nozzles and nose covers. From July to September 2026 sales were $202M, up 66%. Without companies it bought, sales grew 25%.
+R|g|Profit Rose|It kept 43¢ of every $1 after making its products. Profit by its own measure was $61M, up 60%, and profit per share by its own measure was $0.19, nearly double.
+R|g|Orders Piled Up|Signed orders not yet delivered reached $1.7B, more than double the end of 2025. New orders in the quarter were nearly $465M.
+R|g|Missiles Led|Parts for tactical missiles and drone defense grew 52% to $68M. Missile defense parts grew 40% to $51M. Submarine and ship parts were $45M.
+R|r|Space Dipped|Space and launch sales fell 7% to $38M. The company expects them to bounce back in 2027.
+R|g|Cash Came In|It made $13M of spare cash after investments, even while growing fast.
+C|A Seven Year THAAD Deal|It signed a $218M long term deal with Lockheed Martin for parts of the THAAD missile defense system. It expects two more seven year deals with rocket motor makers this year.
+C|Forecast Raised|It now expects 2026 sales of $755M to $760M and profit by its own measure of $225M to $227M. Most of the raise comes from its own results, some from buying Walker, now Karman Europe.
+C|Margins Should Hold|The boss said the long deals will not hurt margins. It still expects 20% to 25% growth without purchases and about 30% margins in 2027.
+C|Debt Coming Down|It expects debt below three times yearly profit by the end of 2026, and lower during 2027.
+C|What Analysts Worried About|Can it keep 30% margins when prices are capped near the last price plus inflation? How much of the backlog is the long deals? And how much will it spend on new factories?
+D|Evercore ISI|How much of the $1.7B backlog comes from the long deals, and how much of 2027 is covered?|The finance chief gave no numbers and said there will be more detail later.|Long deals turn into sales over many years, so the backlog may say less about next year.
+D|Oppenheimer|How do tactical missile sales split between drones, drone defense and classic missiles?|The operations chief said all are growing, but gave no split.|It would show how much depends on the drone boom.
+N|Sales of $755M to $760M in 2026
+N|Profit by its own measure of $225M to $227M in 2026
+N|At least $20M of spare cash in the second half of 2026
+N|20% to 25% growth without purchases and about 30% margins in 2027
+N|Spending on plants of 5% to 6% of sales in 2027
+G|Sales in one quarter|$0.12B a year ago|$0.20B|g
+G|Profit under standard rules, first nine months|$10M a year earlier|$43M|g
+G|Profit per share by its own measure, first nine months|$0.25 a year earlier|$0.44|g
+
+@MOS
+R|r|Sales Fell|Mosaic mines and sells fertilizer: phosphate and potash. From July to September 2026 sales were $3.10B, down from $3.45B a year earlier, by our SEC numbers.
+R|r|A Loss The Call Skipped|Our SEC numbers show a net loss of about $0.07B for the quarter. The call did not mention it.
+R|r|Sulfur Squeezed Phosphate|Making phosphate takes sulfur, which became scarce and costly after the conflict in the Persian Gulf. Mosaic cut output at plants in the US and Brazil. Its sulfur cost $715 a ton, below the $1,100 market average.
+R|m|Potash Fell Short|Potash sales hit their target, but output was below plan because of surprise salt features in a mine and long maintenance. It cut its yearly potash plan.
+R|g|Some Costs Fell|The cash cost of making potash fell $11 a ton from the quarter before, as more came from the cheaper Esterhazy mine.
+C|The Worst Quarter Is Next|The finance chief said profit will hit bottom from October to December 2026, as sulfur at $800 to $850 a ton flows into costs.
+C|Cheaper Sulfur Ahead|Its sulfur contract for the last quarter was signed at $615 a ton. That helps cash right away, but is not enough to restart idle plants.
+C|Cutting Costs|It expects overhead below $500M in 2027 and plant spending below $1B, about $200M less than 2026. It is also selling land and other assets.
+C|Strong Potash Demand|The boss sees world potash demand near a record 75 million tons this year. Shipments from Russia and Belarus by sea should fall about 1.5 million tons in the last quarter, and China wants to talk early about 2027.
+C|What Analysts Worried About|When will idle phosphate plants restart? Can farmers afford phosphate at today's prices? And are the old cost goals still in reach?
+D|Scotiabank|Is the 2027 cost goal of $90 to $95 a ton still in reach, and if not, what is?|The boss said the goal was not adjusted for inflation and depends on more volume, but gave no yes or no.|Phosphate profits depend on bringing costs down.
+N|Overhead below $500M in 2027
+N|Plant spending below $1B in 2027, about $200M less than in 2026
+N|Sulfur at $800 to $850 a ton and ammonia at $590 to $610 a ton in costs from October to December 2026
+N|Potash output above 9 million tons a year over the longer term, with Esterhazy over 5 million tons in 2027
+N|Nearly $135M of sales in 2026 from Mosaic Biosciences, its crop boosters made from natural ingredients
+G|Sales in one quarter|$3.45B a year ago|$3.10B|r
+G|Sulfur price per ton|$715 this quarter|$615 contract for October to December|g
+G|Money spent cleaning up old sites, first nine months|$201M a year earlier|$133M|g
+
+@PODD
+R|g|Sales Up Nearly 20%|Insulet makes the Omnipod, a small insulin pump stuck on the skin with no tubes. From July to September 2026 sales were $842M, up nearly 20%. US sales grew about 15%.
+R|g|More Customers|Its customer base grew more than 20% from a year ago. Over 85% of new users come from daily insulin shots.
+R|g|Kept More Of Each Dollar|By its own measure it kept 74.2¢ of every $1 after making products, up from a year ago. Its operating margin was 22%, and profit per share by its own measure rose 60%.
+R|g|Fixing Type 2 Quits|Last quarter more people with type 2 diabetes stopped using the pod. It tightened free samples and improved the first 90 days, and type 2 retention improved modestly.
+R|g|Strong Outside The US|International sales grew more than 35% so far this year and are on track to pass $1B in 2026.
+C|A Slower 2027|Insulet expects growth to slow in 2027 as competitors arrive. Total growth should be modestly below the mid teens, US growth at the low end of the 9% to 14% range it gave before, and international growth much slower.
+C|Omnipod 6 Coming|It has filed the last approval papers for Omnipod 6 and expects to launch it in 2027.
+C|$400M Of Buybacks|The board added $1B to the buyback plan. It plans to spend $400M buying back shares from October to December 2026, from cash on hand.
+C|Profit Goal Kept|The finance chief said it still aims to grow profit per share 25% a year over its planning period.
+C|What Analysts Worried About|How much of the slower 2027 view is caution versus real competition? Why will US sales grow only 10% to 13.5% next quarter when users grew in the high teens? And how many type 2 users quit?
+D|Baird|Is the type 2 quit rate still around 25% to 30%, and how much did it improve?|The boss said it improved modestly, but gave no number.|Keeping type 2 users matters more as competition grows.
+D|Baird|Will 2027 growth still be in the double digits worldwide?|The finance chief said they will not give specifics until the February forecast.|Investors must guess how much growth slows.
+S|One straight answer: will US prices hold? Yes. The boss said one of three big insurance deals for 2027 is done, and US pricing should be stable.
+W|US sales growth of 9% to 14% in 2027 (said last quarter)|Now the low end of that range|r|Lowered
+N|Sales growth of 21% to 22% in 2026 without currency moves
+N|Sales growth of 13.5% to 17% from October to December 2026
+N|Omnipod 6 launch in 2027
+N|$400M of buybacks from October to December 2026
+N|Profit per share growth of 25% a year over its planning period
+G|Sales in one quarter|$0.71B a year ago|$0.84B|g
+G|Kept of every $1 after making products, by its own measure|72.2¢ a year ago|74.2¢|g
+OK|72.2|74.2% minus the 200 basis point rise
+
+@URBN
+R|g|Record Sales|URBN owns Urban Outfitters, Anthropologie, Free People and Nuuly, a clothing rental service. From August to October 2026 sales grew 9% to a record $1.7B.
+R|g|Profit Up 21%|Profit was $134M and profit per share rose 21% to $1.54. Operating profit was a record $172M, up 19%.
+R|g|Free People And Nuuly Shone|Free People sales grew 15%. Nuuly rental sales grew 28% with over 109,000 more subscribers on average, and it earned $14M. Sales to other stores grew 19%.
+R|m|Anthropologie Lagged|Anthropologie sales grew only 3%, with flat store sales. Old best sellers faded faster than new styles took over, so it needed more markdowns.
+R|r|Fewer Store Visits|Store visits dipped below last year in October across all brands. Bigger baskets kept store sales up, but growth slowed.
+R|g|Kept A Bit More|It kept 37.1¢ of every $1 after product and store costs, a little more than a year ago, helped by lower tariffs.
+C|A More Careful Holiday|The company is more cautious than in August. It plans mid single digit sales growth from November 2026 to January 2027, with flat comparable sales at Anthropologie.
+C|More Markdowns At Anthropologie|Instead of fewer markdowns, Anthropologie now expects more than a year ago this holiday. The chairman said its recovery will be gradual.
+C|Fuel Costs Bite|Higher fuel charges on shipping cost about 75 basis points of margin, and will last into early 2027.
+C|Trends Close To Plan|The chairman expects a slightly more promotional holiday but said customers are in good shape. He said sales so far are close to the forecast.
+C|What Analysts Worried About|What will fix Anthropologie? Why are store visits falling? And what happens if new tariffs come?
+D|Goldman Sachs|How much of Anthropologie's business comes from the fading old styles?|The brand boss said new items drive most of the business, but gave no share.|It shows how big a hole the new styles must fill.
+S|One straight answer: did the weather hurt sales? No. The chairman said days were a bit warmer, and outerwear was one of the best sellers.
+E|What did not change: the company still expects high single digit sales growth for the year to January 2027.
+W|Fewer markdowns at Anthropologie this holiday than last (earlier plan)|Now more than a year ago|r|Reversed
+N|Mid single digit sales growth from November 2026 to January 2027
+N|Margins about 25 basis points better from November 2026 to January 2027
+N|High single digit sales growth for the year to January 2027
+N|About 47 new stores and 14 closings this year
+G|Sales in one quarter|$1.53B a year ago|$1.67B|g
+G|Kept of every $1 after product and store costs|About 36.8¢ a year ago|37.1¢|g
+OK|36.8|37.1% minus the 26 basis point rise
+
+@WYNN
+R|r|Sales Down From A Year Ago|Wynn runs luxury casino hotels in Las Vegas, Boston and Macau. From July to September 2026 sales were $1.69B, down from $1.83B a year earlier, by our SEC numbers.
+R|r|A Thin Profit|Our SEC numbers show a profit of only about $0.02B under standard rules. The call did not discuss it.
+R|m|Las Vegas Was Unlucky|Las Vegas made $158.8M of profit by its own measure on $575.2M of sales. Gamblers won more than usual, costing just under $24M. Room prices rose 3%.
+R|g|Macau Held Up|Macau made $255.3M on $919.2M of sales. Lucky results at high roller tables added about $12M.
+R|m|Boston Had A Strike|Encore Boston Harbor made $50.1M. A strike kept 1,300 workers out through September.
+R|g|Cash Back To Owners|It bought back $58.1M of stock and pays a dividend of $0.25 a share. It has about $4B of cash and unused credit.
+C|October Was Strong|In Las Vegas, October gambling, room prices and shop sales were all up. Formula 1 race weekend is ahead of last year.
+C|UAE Resort On Track|Wynn Al Marjan Island in the United Arab Emirates stays on schedule for September 2027. Most costs are locked in, and room sales start soon.
+C|Summer Is The Slow Season|The boss said summer will likely be the weakest quarter in Las Vegas, because big events and conventions come at other times.
+C|Remodels Wrapping Up|The Encore Tower remodel should finish in the first half of 2027, and spending in Las Vegas should fall.
+C|What Analysts Worried About|Is the Las Vegas weakness about the market or about Wynn? Is Macau slowing? And how does the conflict in the region affect the UAE resort?
+D|Barclays|What share of Las Vegas gambling comes from Far East customers?|The boss said they do not disclose that split.|Big gamblers from Asia can swing results.
+D|Stifel|Can Las Vegas profit grow from October to December, with the remodel still going on?|The boss said they don't guide and would not compare it to last year.|The last quarter is Las Vegas's strongest season.
+N|Wynn Al Marjan Island opens in September 2027
+N|Encore Tower remodel done in the first half of 2027
+N|$350M to $400M of Macau expansion spending in 2026
+N|$465M to $590M more of its own money into the UAE resort
+G|Sales in one quarter|$1.83B a year ago|$1.69B|r
+G|Macau midyear dividend|$125M a year earlier|$150M|g
