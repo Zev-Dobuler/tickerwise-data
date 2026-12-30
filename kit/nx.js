@@ -28,6 +28,13 @@
    (0e) FORWARD P/E 2Y EPS (added Dec 6, 2026; weekly is enough: run it on Mondays, or whenever eps_fy.json in the repo is over 7 days old): in the
        Browser pane open https://www.nasdaq.com/market-activity/stocks/amd/earnings and run pullEPS() (block below) with window.TK set; save window.__OUT to
        /home/claude/tw2/data/eps_fy_raw.json. run.sh then runs kit/fpe2.py (Forward P/E 2Y) and keeps the pull in the repo as eps_fy.json.
+   (0n) SALES BY BUSINESS / BIG CUSTOMERS (December 30th, 2026, every stock): on a www.sec.gov tab paste kit/sec_seg.js and run secNew(MAP, ACC) (MAP = kit/cik.json,
+       ACC = output of python3 kit/seg.py --acc). It reads only companies with a new 10-Q / 10-K / 20-F since the last read, so each company updates within 24 hours of
+       filing. Copy JSON.stringify(window.__S) out (245,000-character pieces if long), save it, run python3 kit/seg.py <file>, commit fin/seg.json. EVERY RUN, about 5 minutes.
+   (0o) REPORTS AND TEAM DEBATES (December 30th, 2026): for EVERY stock in kit/featured.json "all" (about 124: the 50 biggest companies plus popular themes; never say why a
+       stock is on it), rewrite report/<T>.json (kit/report_rules.md, check with kit/report_check.py) and debates/<T>.json (kit/debate_rules.md, DEBATE_T=<T> with
+       kit/debate_brief.py and kit/debate_check.py). EVERY RUN. Use parallel helpers (about 8 stocks each). A stock whose check never says GOOD keeps yesterday's file.
+       Commit report/ and debates/ (debate.json is AMD's old address and is updated by the checker too).
    (0m) NEW COMPANIES (December 29th, 2026): new listings for Markets > Calendar > New Companies: follow the header of kit/ipo.js. EVERY RUN, about a minute; write the words it asks for.
    (0l) FULL CHART (every stock since December 30th, 2026): candles, 5 days and before/after hours for EVERY covered stock: follow the header of kit/ohlc_all.js (pull, pack, copy out in 245,000-character pieces with javascript_tool, then kit/ohlc_unpack.py and kit/ohlc.py). EVERY RUN, after the US close, about 10 minutes of pulling plus about 40 short copy steps.
    (0k) OWNERS, DIVIDENDS, OPTIONS for every stock (December 28th, 2026): follow the header of kit/roll.js on a finance.yahoo.com tab, then python3 kit/roll.py. EVERY RUN: options (whole list, about 25 minutes, start it early and let it run while other steps go on in another tab; if time is short, skip it: the pages show the time of their prices). FRIDAYS: owners and dividends too. New stock: also add its two sentences to kit/about2.txt.

@@ -71,7 +71,7 @@ const sync = h => redraw(h.dataset.t);
 function draw(h) {
   const t = h.dataset.t, w = Math.floor(h.clientWidth); if (!w) return; if (!h.firstChild) shell(h); need(t); let G = build(t, C.r); if (!G && C.r !== '1Y') G = build(t, '1Y'); if (!G) { h.querySelector('.tch-g').innerHTML = '<p class="tch-n">Price history is not available for this stock yet.</p>'; return; }
   const R = G.k === '1D' ? '1D' : G.k === '5D' ? '5D' : build(t, C.r) ? C.r : '1Y', q = s => h.querySelector(s), L = G.L, n = L.length, full = !!h.dataset.full, ph = small(), dayly = G.k === 'D' || G.k === 'W', id = 'tch' + (++uid);
-  q('.tch-r').innerHTML = RNG.filter(r => r !== '5D' || fresh(t)).map(r => `<button type="button" data-r="${r}" class="${r === R ? 'on' : ''}" aria-pressed="${r === R}">${r}</button>`).join('');
+  q('.tch-r').innerHTML = RNG.filter(r => r !== '5D' || fresh(t)).map(r => { const off = r === '1D' && R !== '1D' && !build(t, '1D'); return `<button type="button" data-r="${r}" class="${r === R ? 'on' : ''}" aria-pressed="${r === R}"${off ? ' disabled title="The 1-day view comes back after the next update" style="opacity:.45;cursor:default"' : ''}>${r}</button>`; }).join(''); /* a range with no data is greyed out, never a silent jump to 1Y (December 30th, 2026) */
   const cq = other(C.cmp, G), pct = C.pct || !!cq, st = C.st === 'cd' && !L.some(p => num(p.o)) ? 'rg' : cq && C.st !== 'cd' ? 'ln' : C.st, lv = LV[t];
   /* lines that are switched on */
   const ov = []; if (dayly) { MAS.forEach(([k, c]) => { if (C.ma[k] && L.some(p => num(p['m' + k]))) ov.push({ k: 'm' + k, c, n: k + '-Day' }); }); if (C.bb && L.some(p => num(p.bu))) { ov.push({ k: 'bu', c: '#64748B', n: 'Upper Band', th: 1 }, { k: 'bl', c: '#64748B', n: 'Lower Band', th: 1 }); } }
