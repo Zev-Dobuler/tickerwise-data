@@ -1,0 +1,176 @@
+@RDDT
+B|Ads Sell Very Well|Reddit is a website full of discussion groups. Ad sales grew 54% last quarter, to $847M. People buy or sign up after seeing the ads more often than before, so companies come back.
+B|Almost Every Sale Turns Into Cash|The users write the posts, so Reddit needs few buildings and machines. It kept $283M of $895M in sales as profit last quarter, and spare cash almost doubled to $363M.
+B|Real Opinions Are Worth Something|AI companies like Google and OpenAI pay to use its posts. Google keeps paying while the two talk about a new contract. The current one runs until about April 2027.
+R|Google Sends Fewer People|Google now answers many questions itself, so fewer people click through to Reddit. In October 2026 it lost over 1 million search visits a week on average.
+R|Daily Users Could Fall|It had 130 million daily users last quarter. If search visits keep falling, that number could drop by more than a tenth. Fewer users can mean fewer ads later.
+R|A Big Contract Is Open|Nobody knows yet if Google signs again or how much it pays. The boss even said that no deal at all is possible.
+K|china|It has little business in China.
+K|tariffs|It sells ads, not goods. Import taxes would hurt only if its advertisers spend less.
+K|ai|AI cuts both ways. AI companies pay for its posts, but AI answers on Google take visitors away.
+K|rates_high|It has no debt. Higher rates mostly make investors pay less for fast growing stocks.
+K|rates_low|Nothing to worry about here.
+K|rare|It is a website and needs no raw materials.
+K|comp|This is a big risk. It fights Google, Meta, TikTok and others for people's time, and Google also decides how many visitors it gets.
+K|policy|New rules in Europe and other places add work, and some shareholders are suing over what it said about Google. It can afford both.
+K|recession|Companies cut ads early in bad times, and ads are almost all of its sales.
+K|funding|It had $3.1B in cash and investments and no debt at the end of September 2026.
+K|concentration|No single advertiser is more than 10% of sales. But it leans on one kind of income, ads, and on one source of visitors, Google.
+K|valuation|About 21 times its yearly profit is not extreme for this growth. But the growth must go on while visits from Google fall.
+@SMCI
+B|Sales Exploded|Supermicro builds the computers that fill AI data centers. It sold $19.9B in one quarter, almost four times as much as a year ago. For its full business year it expects $72B to $82B.
+B|It Builds Fast And Complete|It delivers whole cabinets of computers with cooling and cables, ready to switch on. Customers in a hurry like that, and some now pay in advance.
+B|Real Profit, Even With Thin Prices|It earned $1.59B last quarter, against $168M a year ago. When you sell this much, even a small piece of each sale adds up.
+R|It Keeps Little Of Each Sale|After making its products it kept 12.7¢ of every $1, down from 17.5¢ the quarter before. Big buyers push prices down, and rivals sell almost the same thing.
+R|A Court Case About China|US prosecutors say people tied to the company helped send servers to China against the rules. The company is not charged and says it cooperates. A trial is planned for March 2027.
+R|One Customer Is Almost Half|A single customer made up 44% of sales last quarter. If it buys less or goes elsewhere, there is a big hole.
+S|Server case, December 8th, 2026|https://marketscreener.com/news/super-micro-shares-fall-after-executive-added-to-illegal-china-trade-charges-ce7850dadd8dfe20
+K|china|This is a big risk. US prosecutors are looking at servers that allegedly went to China against the rules. The company itself is not charged.
+K|tariffs|Its parts come from many countries, so import taxes hit hard. Some were paid back to it last quarter, but new ones can come any time.
+K|ai|AI brings most of its growth. If big companies slow down their data centers, its sales can fall as fast as they rose.
+K|rates_high|It owes $8.6B in loans and notes and has $6.9B in cash. Higher rates make its growth more expensive.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs scarce chips and memory more than raw materials. Missing parts already limit what it can deliver.
+K|comp|This is its biggest risk. Dell, HPE and makers from Asia build similar machines, and buyers choose the best price.
+K|policy|The US decides which computers may be sold to which countries, and prosecutors have asked the company for documents.
+K|recession|Its customers could delay big computer orders. It has promised to buy $33.3B of parts, so a sudden stop would hurt.
+K|funding|It used $6.5B more cash than it made in the last 12 months. Customers that pay in advance now help, and it says it has no plans to sell new shares.
+K|concentration|One customer was 44% of sales last quarter. That is a lot for one buyer.
+K|valuation|About 5 times its yearly profit looks very cheap. Investors pay so little because they don't trust that the profit will last.
+@CRDO
+B|Its Cables Are Everywhere In AI|Credo makes smart cables and chips that connect computers inside data centers. Sales doubled in a year to $540.2M in one quarter, and it shipped about 1 million of its main cable.
+B|It Keeps A Lot Of Each Sale|It keeps about 64¢ of every $1 after making its products. It has $872.6M in cash and short investments and no debt.
+B|More Than One Product|Its new cables that send data with light should grow more than 10 times this business year. More big cloud companies are testing them.
+R|One Customer Is Half|About half of last quarter's sales came from one buyer that sped up its orders. When that buyer slows down, sales will feel it.
+R|A Strong New Rival|In December 2026 Marvell showed cables of the same kind, ready early in 2027. More choice for customers usually means lower prices.
+R|Light Could Replace Copper|Its best known product is a copper cable. Analysts asked if data centers will switch to light. The boss says he isn't worried. Credo sells both, but it keeps less of each $1 from the light ones at first.
+K|china|Almost nothing goes straight to China now. But all its chips were made in Taiwan last year, so trouble there would stop it.
+K|tariffs|Its chips come from Taiwan. Import taxes can raise costs, but customers need the cables.
+K|ai|This is its biggest risk. Almost all its growth comes from AI data centers. When news says that spending may slow, this stock falls hard.
+K|rates_high|It has no debt, but higher rates make investors pay less for fast growing stocks.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs chips and copper, not rare materials.
+K|comp|Marvell and Broadcom are much bigger, and Marvell now goes after its best product.
+K|policy|US rules about chips for other countries can change. It sells most of its products to big American companies.
+K|recession|Data centers are planned years ahead, but big companies can still delay orders.
+K|funding|It has $872.6M in cash and short investments, no debt, and makes more cash than it spends.
+K|concentration|This is a very big risk. One customer was about half of sales last quarter.
+K|valuation|About 28 times its yearly profit is a lot when half of sales hang on one buyer. Any bad quarter would hurt.
+@SOFI
+B|Customers Stream In|SoFi is a bank that lives in an app. It won a record 1.2 million new members last quarter and now has 17.1 million, 35% more than a year ago.
+B|One Customer, Many Products|People come for a loan or a savings account and then take more. They hold 26.7 million products, 44% more than a year ago. Selling to someone you already know is cheap.
+B|It Makes Real Money Now|Profit grew 73% to $241M last quarter. It expects $1.28B of profit in 2027, after $840M in 2026.
+R|Rates Go The Wrong Way|Its plan for 2026 counted on two rate cuts. The Fed raised rates instead, in December 2026 too. Borrowing gets more expensive, so people may take fewer loans.
+R|Many Loans Have No Safety Net|It made $12.6B of personal loans in three months. There is no house or car behind them. If many people lose their jobs, SoFi loses money quickly.
+R|Your Slice Gets Smaller|It has about 12.5% more shares than a year ago. It says it needs no new share sales for its 2027 plan, but it has sold many before.
+K|china|It is an American bank. It has a small business in Hong Kong.
+K|tariffs|It sells no goods. Import taxes hurt only if they leave its customers with less money.
+K|ai|In 2026 it bought an investing app that uses AI. For now AI is a small part of the story.
+K|rates_high|This is a big risk. The Fed raised rates to between 4% and 4.25% in December 2026. Loans get more expensive, and SoFi pays more for its money.
+K|rates_low|Lower rates would bring more people who want to replace old loans. That would help.
+K|rare|A bank needs no raw materials.
+K|comp|Big banks and other apps want the same customers. SoFi often wins them with good savings rates, and that costs money.
+K|policy|As a bank it follows strict rules, and Washington can change the rules for student loans or crypto.
+K|recession|This is a big risk. About 3.4% of its personal loans go bad each year now. In bad times that number rises, and investors buy fewer of its loans.
+K|funding|Customers have $51.3B in accounts with it, and that pays for most of its loans. It also owes $3.9B.
+K|concentration|It has millions of customers, but lending is still more than half of sales.
+K|valuation|About 22 times its yearly profit is much more than people pay for a normal bank. It must keep growing fast.
+@GIS
+B|Brands In Almost Every Kitchen|Cheerios, Pillsbury, Totino's and Blue Buffalo pet food are names people know. They buy them again and again, in good and bad years.
+B|It Still Brings In Cash|It had $1.3B of spare cash in the last 12 months. The finance chief said the dividend stays where it is.
+B|Fresh Start On January 1st, 2027|Dana McNabb takes over as boss and has already split the company into three parts. It also wants to save at least $750M this business year.
+R|People Buy Less|Sales fell 4% last quarter, and 2% without the businesses it sold. Shoppers with little money choose cheaper store brands or look for discounts.
+R|Costs Rise Faster Than Prices|Its main ingredients cost about 6% more. By its own count, profit from its business fell 15% last quarter. It says the year will likely end near the low end of its plan.
+R|The Dividend Takes All The Cash|It paid $1.3B in dividends in 12 months, the same as all its spare cash. It also owes $12.2B, so there is little room for mistakes.
+K|china|It is selling its ice cream shops there. China hardly matters.
+K|tariffs|Import taxes make cans, oats, nuts and other goods more expensive. It can't always raise its prices for that.
+K|ai|People don't eat AI. It uses it to plan its factories and ads.
+K|rates_high|It owes $12.2B, so new loans at higher rates would cost more. It wants to bring the debt down.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs grain, milk and packaging, not rare materials.
+K|comp|This is its biggest risk. Cheaper store brands stand on the same shelf, and it offers more discounts to keep shoppers.
+K|policy|Rules about sugar, food colors and food aid for poor families can change what people buy.
+K|recession|People still eat, but they switch to cheaper brands. That is happening already.
+K|funding|Cash comes in every month. But dividends use all of it, so debt goes down slowly.
+K|concentration|Walmart buys 22% of everything it sells. No other customer is above 10%.
+K|valuation|The price is low, because sales are shrinking. It gets better only if people buy more again.
+@MTZ
+B|Two Years Of Work In Sight|MasTec builds power lines, pipelines, phone networks and clean energy sites. Signed work for the next 18 months reached a record $24.5B, against $17.3B of sales in the last 12 months.
+B|America Needs More Electricity|Data centers and new factories need power, so new lines must be built. Its power line sales rose 65% last quarter, partly thanks to a company it bought.
+B|Growth In Several Places|Sales rose 30% last quarter. If one kind of work is slow, another can help. Its building work grew from about $300M to over $1.2B in a year.
+R|Permits Can Stop Everything|Several pipeline jobs began about 60 days late because permits were missing. Its workers and machines waited, and that costs money. It would not say how much moved to 2027.
+R|Phone Companies Hold Back|They delayed spending in the second half of 2026. MasTec is closing some offices for this work.
+R|It Shops With Borrowed Money|It owed $4.2B at the end of September 2026. It bought a company called Murphy for about $1.25B in cash and sold $1.5B of notes in December.
+S|New notes, December 7th, 2026|https://www.sec.gov/Archives/edgar/data/0000015615/000119312526489854/d193180d8k.htm
+K|china|It works in North America. China hardly matters.
+K|tariffs|Import taxes make steel, aluminum and copper more expensive, and that can make projects cost more.
+K|ai|Data centers bring a lot of new work, for power lines and for buildings. Some places now want to ban new data centers, and the stock fell on that news.
+K|rates_high|This is a real risk. It borrows to buy companies. In December 2026 it took notes at fixed rates of 5.875% and 6.25%, so at least those can't get more expensive.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs steel, cables and good workers. Workers are the hardest to find.
+K|comp|Several big builders want the same jobs. Trained crews and its own machines help it win.
+K|policy|This is its biggest risk. Permits decide when pipelines start, and tax help for wind and solar power is ending early.
+K|recession|Customers can delay new networks and pipelines. The record list of signed work helps for a while.
+K|funding|It expects over $1B of cash from its business in 2026, and it also buys back shares. The debt is high, and it wants to bring it down.
+K|concentration|Its ten biggest customers bring about 30% of sales, and none is above 10%.
+K|valuation|About 31 times its yearly profit is a lot for a builder. Investors expect much more profit in 2027.
+@IONQ
+B|Sales Jump|IonQ builds quantum computers, a new kind of machine for problems that normal computers can't solve. It sold $173.8M last quarter, over four times as much as a year ago. Half came from a chip factory it bought.
+B|Customers Already Signed|It has $1.2B of signed orders for later. All the newest big machines it can build in 2027 are sold.
+B|Plenty Of Money In The Bank|After selling new shares for $2B in October 2026 it had about $3.7B in cash and investments. That pays for years of research.
+R|Its Business Loses A Lot|It lost $433M from running the business last quarter. The books show a profit of $564M, but that came from a change in the value of old share promises, not from customers.
+R|Nobody Knows Who Wins|Google, IBM, Microsoft and others build quantum computers in other ways. If another way turns out better, its machines could lose their value.
+R|You Pay For A Dream|The stock costs about 39 times its yearly sales, not profit. It fell almost 10% in one day in December 2026 and rose over 8% on another.
+S|New shares for sale, December 22nd, 2026|https://www.sec.gov/Archives/edgar/data/0001824920/000119312526506084/ionq-20261222.htm
+S|Joining the S&P MidCap 400, December 29th, 2026|https://finance.yahoo.com/markets/stocks/article/ionq-to-join-sp-midcap-400-lifting-quantum-stocks-155636082.html
+K|china|China builds its own quantum computers and is one of its rivals.
+K|tariffs|Import taxes on chips and parts could cost a little more. So far it was not much.
+K|ai|Nvidia will use one of its machines for research. But when technology stocks fall, quantum stocks can fall with them.
+K|rates_high|Its big profits are far in the future, and higher rates make such stocks worth less today. With $3.7B it doesn't need loans, so the business itself is safe.
+K|rates_low|Nothing to worry about here.
+K|rare|Some parts come from only one supplier. It now owns a chip factory, and that helps.
+K|comp|Google, IBM, Microsoft and Amazon have far more money. IonQ must stay ahead with better machines.
+K|policy|Governments are important customers. One US test program could bring up to $300M, or stop early.
+K|recession|Companies can wait with experiments when money is tight. Its signed orders help for a while.
+K|funding|It uses a lot of cash and sells new shares to get it. That makes each old share worth a smaller slice. For now it has plenty.
+K|concentration|One customer was 30% of sales last quarter. A year ago three customers made 61%, so it is getting better.
+K|valuation|This is its biggest risk. At about 39 times its yearly sales, even good news may not be enough.
+@ASTS
+B|Internet From Space On Your Own Phone|AST builds huge satellites that talk to normal phones, with no special device. In December 2026 calls moved between AT&T's network and its satellites without breaking.
+B|Phone Companies Want It|It works with more than 60 phone companies that have over 3 billion customers. In December 2026 AT&T, Verizon and T-Mobile picked it as the first satellite partner of their joint company. The final contract is still missing.
+B|Money To Build|It had over $3.2B in cash at the end of September 2026. Japan also agreed to give about $1B for satellites, and that doesn't have to be paid back.
+R|Almost No Sales Yet|It sold $42.3M last quarter and lost about $130M. It works with 13 satellites, and it wants about 45 by the middle of 2027.
+R|It Waits For Other People's Rockets|Finished satellites stood at the launch site for months waiting for a date. Its own rocket should fly in late 2028, and building one is hard and costs a lot.
+R|Lots Of Debt, Lots Of Spending|It owes about $4.1B and used $1.8B more cash than it made in 12 months. If paying customers come late, it will need more money.
+S|Calls between AT&T and its satellites, December 2026|https://finviz.com/news/432815/ast-spacemobile-and-att-advance-us-service-readiness-with-seamless-voice-and-data-handoff-integration
+K|china|It has little to do with China.
+K|tariffs|It builds its satellites itself in Texas. Import taxes on parts have not cost much so far.
+K|ai|This hardly matters for phone calls from space.
+K|rates_high|It owes about $4.1B and will need money for years. The rates on two of its newest loans are fixed and low, but future loans would cost more.
+K|rates_low|Nothing to worry about here.
+K|rare|Some parts come from only one supplier. It makes many parts itself.
+K|comp|SpaceX already has thousands of satellites and its own rockets, and it wants the same customers.
+K|policy|This is a real risk. In every country the government must allow it to use the airwaves. The US must also approve its satellites.
+K|recession|People keep their phones in bad times. But investors may not want to pay for big plans.
+K|funding|This is a big risk. It plans to spend $400M to $500M on satellites and launches in one quarter. It has over $3.2B, but it brings in very little.
+K|concentration|A few big phone companies and the US government decide if it works out.
+K|valuation|This is its biggest risk. It costs about 74 times its yearly sales. The price counts on a service that has hardly started.
+@SCI
+B|Everybody Needs It One Day|SCI is the biggest owner of funeral homes and cemeteries in North America. People need this service in good years and bad ones.
+B|$18B Is Already Promised|Many people choose and pay for their funeral or grave early. That is over four years of sales, and it turns into sales step by step.
+B|It Shares The Cash|It had about $0.7B of spare cash in 12 months. It bought back $0.4B of shares and paid $0.2B in dividends. There are almost 3% fewer shares than a year ago.
+R|Fewer Funerals Than Planned|Its funeral homes held 0.5% fewer services last quarter, and it had expected a small rise. It cut its profit forecast for 2026 from $4.20 to about $3.99 per share.
+R|More People Choose Cremation|58.2% of its customers now do, a little more than a year ago. A cremation often brings in less money than a burial.
+R|A Lot Of Debt|It owes $5.2B, over seven years of spare cash. Interest takes a big bite every year.
+K|china|It works in the US and Canada only.
+K|tariffs|Caskets and stones may cost a little more. That is small.
+K|ai|No computer can replace a funeral.
+K|rates_high|It owes $5.2B. About 79% has a fixed rate, so higher rates hurt slowly, not at once.
+K|rates_low|Lower rates would make its debt cheaper. That is good news.
+K|rare|It needs no rare materials.
+K|comp|Most rivals are small family businesses. Families often stay with the home they know.
+K|policy|The US has rules about honest funeral prices and is reviewing them. So far nothing big has changed.
+K|recession|People die in bad times too. Some families choose a simpler funeral or wait before buying a grave early.
+K|funding|Cash comes in every month and pays for the dividend, the buybacks and the interest.
+K|concentration|It serves families all over the US and Canada. No single customer matters.
+K|valuation|About 18 times its yearly profit is a fair price for a steady company that grows slowly.
