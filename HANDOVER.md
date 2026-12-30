@@ -703,3 +703,8 @@ Last card on `#/alerts`: every alert that happened, newest first, kept until the
 
 ## Weekly debates for the other 676 companies (December 30th, 2026)
 - Scheduled task "Tickerwise: weekly debates", every morning Israel time, after the nightly run. `kit/debweek.py list` picks who is due (new earnings first, then everything 7 days old, then the oldest up to 97); `kit/debweek.py done` remembers the newest quarter each debate knows in `debates/due.json`. Steps: last section of `kit/debate_rules.md`. The page says "Rewritten every week and after earnings" for them.
+
+## Stock chart: Compare With on the front, on/off boxes (December 30th, 2026)
+- app103: the gear and the full-screen button sit beside the range buttons on computers; under them "Compare With": S&P 500, or any stock with the search-style list (`data-twpick`). It left Chart Settings. Hidden on 1D and 5D, where comparing doesn't work.
+- The row of numbers has a checkbox for the 50-day and 200-day averages, Volume and RSI (always there) and for any other line that was once on (`TG`, `KEPT`). Same settings as the gear, saved in `tw_chart1`.
+- app117's "Compare With S&P 500" checkbox under the chart now does the same job; asked Zev whether to remove it.
