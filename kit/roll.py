@@ -58,6 +58,16 @@ for t,v in OWN.items():
     if inst is None or not so or (us and len(big)<3): # too little reported yet (new or just merged)
         no.append(t); os.path.exists(f'{R}/own/{t}.json') and os.remove(f'{R}/own/{t}.json'); continue
     inst=min(inst,100.0); ins=min(ins,100-inst)
+    # Yahoo's pctHeld is sometimes measured against an old, much smaller share count (QUBT, December 2026: BlackRock "59%", top ten 231% vs 49% held by
+    # all institutions). When the percentages can't be true, recompute them from the shares held (z[4], pulled since December 30th, 2026) and today's count;
+    # with no share numbers, leave the file out rather than show impossible numbers.
+    pos=lambda z,i=4:z[i] if len(z)>i and isinstance(z[i],(int,float)) and z[i]>0 else None   # holders: shares at [4]; funds: at [2]
+    sane=lambda b,f:sum(z[1] or 0 for z in b)<=min(100,inst*1.25)+2 and sum(z[1] or 0 for z in f)<=inst+2
+    if not sane(big,fu):
+        if all(pos(z) for z in big) and all(pos(z,2) for z in fu):
+            big=[[z[0],round(pos(z)/so*100,2)]+list(z[2:]) for z in big]; fu=[[z[0],round(pos(z,2)/so*100,2)] for z in fu]
+        if not sane(big,fu):
+            bad.append('own '+t+' holder % add up past the institutional total'); no.append(t); os.path.exists(f'{R}/own/{t}.json') and os.remove(f'{R}/own/{t}.json'); continue
     seen={};B=[]
     for z in big:
         n=org(z[0])
