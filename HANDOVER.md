@@ -677,3 +677,8 @@ Last card on `#/alerts`: every alert that happened, newest first, kept until the
 - Indexes `@spx`, `@ndx` (Nasdaq Composite), `@dji`: price rules from dow.json (TW37), levels, VIX and 10-year yield from strip.json, forward P/E from `NX.SPE` (S&P 500), `MK.val.fpen` (Nasdaq 100) and `MK.val.wsj` (Dow), Market Temperature from `MK.fg`. Loaded only when needed (`TWAL.ready()`).
 - `past1()` looks at every close since the last visit (indexes: all price rules; stocks: price and one-day move), so a drop that came and went is still reported, with its date. Other rules see only the newest night.
 - Purple "Free For Now" band at the bottom of the box: smart alerts will be part of the Upgraded Plan. On the Plans page (app5) under Pro and in the table, marked Free For Now (Zev, December 30th, 2026).
+
+## Alert Buttons Everywhere (December 30th, 2026)
+- `window.TWPWT(k)` (app31) ends with a blue "🔔 Add Alert" button: `data-alopen` = `@port`, `@wl` or `@built`. Left of the portfolio dropdown on computers, its own full-width row on phones.
+- `MKP` + `mkBtn()` (app111) put "🔔 Add Market Alert" in the head of the market pages. Each opens the Market tab on that page's measure (`data-alk`: ath, mt, fpe, vix, y10). To add a page, add its hash to `MKP`.
+- The alert box has a fifth item, "Agent Hunt →": a link to `#/my-agents/hunt` (rules on every stock we cover), not a tab.
