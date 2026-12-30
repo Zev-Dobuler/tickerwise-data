@@ -1,13 +1,13 @@
 /* Tickerwise app115: READABLE PHONE TEXT (Zev approved December 30th, 2026, brutal scan run 4 item 5).
    On screens up to 640 px wide, no text inside #app is smaller than 12 px. Chart labels inside <svg> are left alone
-   (they scale with the chart). Runs after each redraw; each element is touched once. */
+   (they scale with the chart). Runs after each redraw. */
 (function () {
 if (window.TW115) return; window.TW115 = 1;
 const MIN = 12, done = new WeakSet();
 function floor() {
   if (window.innerWidth > 640) return; const app = document.getElementById('app'); if (!app) return;
   const all = app.getElementsByTagName('*');
-  for (let i = 0; i < all.length; i++) { const el = all[i]; if (done.has(el)) continue; done.add(el);
+  for (let i = 0; i < all.length; i++) { const el = all[i]; if (el.style.fontSize === MIN + 'px') continue;
     if (el instanceof SVGElement || el.closest('svg')) continue;
     let has = false; for (const n of el.childNodes) if (n.nodeType === 3 && n.textContent.trim()) { has = true; break; } if (!has) continue;
     const fs = parseFloat(getComputedStyle(el).fontSize); if (fs && fs < MIN) el.style.setProperty('font-size', MIN + 'px', 'important'); }
