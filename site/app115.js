@@ -12,7 +12,7 @@ function floor() {
     let has = false; for (const n of el.childNodes) if (n.nodeType === 3 && n.textContent.trim()) { has = true; break; } if (!has) continue;
     const fs = parseFloat(getComputedStyle(el).fontSize); if (fs && fs < MIN) el.style.setProperty('font-size', MIN + 'px', 'important'); }
 }
-let tt; const run = () => { clearTimeout(tt); tt = setTimeout(floor, 300); };
+let tt = 0; const run = () => { if (tt) return; tt = setTimeout(() => { tt = 0; floor(); }, 300); }; /* throttle, not debounce: some pages redraw every few hundred ms */
 new MutationObserver(run).observe(document.body, { childList: true, subtree: true }); window.addEventListener('hashchange', run); window.addEventListener('resize', run); run();
 })();
 /* Tickerwise app115 part 2: FEWER, FULLER PAGES (Zev approved December 30th, 2026, brutal scan run 4 item 1).
