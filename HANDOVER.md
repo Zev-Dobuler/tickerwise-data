@@ -695,3 +695,8 @@ Last card on `#/alerts`: every alert that happened, newest first, kept until the
 - Bodyguard (app68 `picks()`): with no portfolio, paper trades or watchlist (`none`) the three empty tabs are hidden and the 10 popular stocks come first (December 30th, 2026).
 
 - Chart events (app22 `CGN`): members of Congress read "Congressman Greg Steube (Republican)"; Congresswoman, Senator, or Representative when the first name is unknown. Alert measures are named "Tickerwise Score Moves Up Or Down" and "Tickerwise Score Reaches A Number".
+
+## Debates Showed The Wrong Stock (fixed December 30th, 2026)
+- `script()` in app64 kept the last debate under a key without the ticker, so any second stock showed the first one's debate. The key is now stock + panel + date. Test after touching it: open several stocks in a row in both tabs and compare the first turns, the verdict and the sample questions with debates/<T>.json.
+- The 124-stock drop-down is now a stock box (`#dr-tk`, `data-twpick`): any of the 800 companies with a debate. Funds get "There Is No Debate On X Yet". The written date also shows above the debate once it starts (`#dr-wd`).
+- My Agents tabs are a 3 x 3 grid on computers.
