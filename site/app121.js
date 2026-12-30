@@ -22,4 +22,9 @@ document.head.appendChild(st);
 /* The search box read "Search any stock or the" on phones and small laptops */
 const ph = () => { const q = document.getElementById('navq'); if (q && q.placeholder !== 'Search stock or theme') { q.placeholder = 'Search stock or theme'; if (window.innerWidth <= 640) { q.style.fontSize = '16px'; q.style.letterSpacing = '-.2px'; } } };
 ph(); setTimeout(ph, 1500); setTimeout(ph, 4000); window.addEventListener('hashchange', () => setTimeout(ph, 300));
+/* Any search box whose hint doesn't fit loses its "e.g. ..." part instead of being cut mid-word */
+const cv = document.createElement('canvas').getContext('2d');
+const hints = () => document.querySelectorAll('#app input[placeholder]').forEach(e => { if (e.dataset.h121 || !e.clientWidth || !/e\.g\./.test(e.placeholder)) return; const c = getComputedStyle(e); cv.font = c.fontWeight + ' ' + c.fontSize + ' ' + c.fontFamily;
+  if (cv.measureText(e.placeholder).width <= e.clientWidth - parseFloat(c.paddingLeft) - parseFloat(c.paddingRight)) return; e.dataset.h121 = 1; const v = e.placeholder.replace(/[\s,.…(:]*e\.g\..*$/, ''); if (v.length > 3) e.placeholder = v; });
+let ht = 0; new MutationObserver(() => { if (ht) return; ht = setTimeout(() => { ht = 0; hints(); }, 350); }).observe(document.body, { childList: true, subtree: true }); hints();
 })();
