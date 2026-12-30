@@ -1,0 +1,221 @@
+@AIG
+R|g|Premiums Grew 8%|AIG sells insurance to big companies and wealthy families around the world. The money it took in for new and renewed policies grew 8% from a year ago, or 10% leaving out property insurance in North America.
+R|g|Profit Per Share Was $2.06|Its main profit measure was $2.06 per share, or $1.1B. Under standard accounting rules it earned $0.84B.
+R|g|It Kept About 9¢ Of Every $1|For every $1 of insurance it sold, it paid out about 91¢ in claims and costs. Storms and other disasters cost it $283M, which AIG called modest.
+R|m|Profit Before Tax Dipped|Profit before tax was $1.4B, down from $1.6B a year ago, when disaster losses were unusually light.
+R|g|Its Investments Pay More|It earned $1.1B on the money it holds. New money now earns about 5.6%, against 4.86% on the whole pile, so this keeps rising.
+R|g|$787M Back To Owners|It spent $527M buying back its own shares and $260M on dividends.
+C|The Growth Goal Is Gone|In February AIG expected premiums to grow in the low to mid teens this year. It stepped back from that, saying it will not chase growth where prices are too low.
+C|Big Deals Are Getting Cheaper|New players with lots of money are pushing prices down, mostly for big property risks and now some liability risks too. AIG is moving toward midsize and smaller businesses.
+C|Costs Keep Coming Down|It expects its costs to be about 30.5¢ of every $1 of premium this year, and below 30¢ in 2027.
+C|Small Buys In Latin America|It bought the Colombia business of Everest, another insurer, and agreed to buy its Chile business too, expected to close in the first half of 2027.
+C|What Analysts Worried About|Why did the growth goal go away, and what does that mean for 2027? Will cheaper property insurance hurt profit? And will AIG spend its extra money on buybacks or on purchases?
+S|One straight answer: is AIG holding back cash for a big purchase? No. The boss said the focus is growing the business it already has.
+N|Buybacks in the last quarter of 2026 about the same as the third, about $2.2B for all of 2026
+N|Costs of about 30.5¢ per $1 of premium in 2026
+N|Costs below 30¢ per $1 of premium in 2027
+N|The Everest Chile purchase closing in the first half of 2027
+G|Premium growth expected for 2026|Low to mid teens, said in February|No number now|r
+G|Return on owners' money, first nine months|About 10.9% a year ago|11.4%|g
+G|Costs per $1 of premium this quarter|30.9¢ a year ago|30.6¢|g
+E|What did not change: the boss said claims costs in US liability insurance are still rising, pushed by lawsuits, so AIG keeps raising prices there.
+OK|10.9|11.4% now, improved 50 basis points (0.5 points)
+OK|30.9|30.6% now, improved 30 basis points
+@CARR
+R|g|Sales Up 12%|Carrier makes heating and cooling systems for homes, offices and data centers. Sales were $6.26B, up 12% from a year ago, or 15% leaving out businesses it sold.
+R|g|Data Centers Are Booming|It sold more than $550M of cooling for data centers. Data center orders grew 300%, and its backlog of signed orders hit a record of more than $8.5B.
+R|r|A Big Loss On Paper|Under standard accounting rules it lost $2.59B, because it wrote down the value of its European heating business, bought as Viessmann. The boss called the write down disappointing but gave no amount on the call.
+R|m|Higher Costs Hurt Home Systems|Tariffs, metals and supply problems will cost it about $800M this year. It got only small price rises on home systems, less than the medium ones it planned.
+R|g|A Tariff Refund Helped|About $130M of tariffs paid back by the government lifted profit. Its adjusted profit per share grew 30%, or about 15% without the refund.
+R|g|Strong Spare Cash|It had close to $700M of spare cash this quarter, and $1.5B so far this year.
+C|A Bigger Year|It now expects sales of nearly $24B this year, up from a little over $23B, and adjusted profit of $2.85 to $2.90 per share.
+C|Prices Go Up Again|Costs are still rising, so it announced price increases of up to 10% on its American products. The boss said this year they were chasing prices, and next year they want to get ahead.
+C|A New Factory In Texas|A new plant near Fort Worth should run by mid to late summer of 2027, with about 1,500 jobs, because demand is more than it can build.
+C|Europe Is Waking Up|In Europe, heat pump and air conditioner sales each grew about 35%. Old style boilers keep falling, as expected.
+C|What Analysts Worried About|Why can't it raise prices on home systems like before? How fast will margins recover in 2027? And is foreign competition getting tougher?
+D|JPMorgan|How quickly can profit margins in the Americas improve next year?|The money boss said they would rather not talk about margins for next year at this point, only a goal of double digit growth in profit per share.|Rising costs squeezed margins this year, so the speed of the recovery matters.
+D|Wells Fargo|How is the deal with Midea, its partner for ductless units, set up?|The boss said he could not get too into the details.|Ductless units are about 20% of the US home market and growing.
+S|One straight answer: is commercial cooling getting cheaper because of new rivals? No. The boss said prices have been fair and good, and the money boss said prices rose in every part of the business.
+N|Sales of nearly $24B in 2026
+N|Adjusted profit of $2.85 to $2.90 per share in 2026
+N|About $2B of data center sales in 2026
+N|The Texas factory running by mid to late summer of 2027
+N|Double digit growth in profit per share in 2027
+G|Sales expected for 2026|A little over $23B|Nearly $24B|g
+G|Price rises on US home systems this quarter|Mid single digits expected|Low single digits|r
+G|US home market this year|Below 7 million units expected|7.5 to 8 million units|g
+@CNC
+R|m|Sales Barely Grew|Centene sells health insurance paid for mostly by government programs like Medicaid. It took in $45.1B, about the same as the $44.9B of a year ago.
+R|r|A Loss Under Standard Rules|Under standard accounting rules it lost $71M this quarter, or $0.14 per share, by our SEC numbers. The call talked only about adjusted profit and never mentioned the loss.
+R|g|Adjusted Profit Beat Its Plan|Adjusted profit was $0.58 per share, better than it expected. It spent 92.7¢ of every $1 of premiums on members' care, also better than planned.
+R|m|Fewer Medicaid Members|It ended September with 11.9 million Medicaid members, down 5% this year, as states check who still qualifies before a new federal law takes effect.
+R|g|Less Debt|Its debt is $15.0B, down from $18.5B at the end of 2024.
+R|r|Cash Went Out|Its business used $3.7B of cash this quarter, mostly because it paid out over $3B of state money it had been holding.
+C|A Better Year|It raised its 2026 forecast to more than $5.20 of adjusted profit per share, up from more than $4.80.
+C|Medicare Breaks Even Early|Its Medicare Advantage plans, private plans for older Americans, should break even this year, a year earlier than planned.
+C|New Medicaid Rules Are Coming|At least one state starts work requirements this quarter. Centene expects members to keep falling into 2027 and early 2028, and says states are talking openly about raising rates to match.
+C|Growth In 2027, From A Lower Base|It says $0.50 of this year's profit won't repeat, so the real starting point is about $4.70 per share. It expects 2027 profit to beat both that and $5.20. The full 2027 forecast comes in early February 2027.
+C|What Analysts Worried About|Will sicker members be left in Medicaid as others lose coverage? Will states pay high enough rates? And how much will the job cuts save?
+D|Barclays|How much will the $480M spent on job cuts and other changes save each year?|The money boss said it will lower its spending rate next year, but they are not prepared yet to map it out.|Without a number, outsiders cannot tell how fast the cuts pay back.
+D|Deutsche Bank|How much better will Medicare Advantage margins be next year?|The boss said it is still too early to comment on 2027.|This business is only now reaching break even.
+S|One straight answer: is the extra spending on Marketplace plans, the ones people buy on government exchanges, unusual for the last quarter? No. The boss said it is normal for the season.
+N|More than $5.20 of adjusted profit per share in 2026
+N|Medicaid members down 8% to 9% by the end of 2026
+N|About 3.2 million Marketplace members at the end of 2026
+N|Medicare Advantage at break even in 2026
+N|2027 profit above $5.20 per share, with the full forecast in early February 2027
+G|Adjusted profit per share expected for 2026|More than $4.80|More than $5.20|g
+G|Spending on running the company|7.0¢ per $1 a year ago|6.5¢|g
+G|Debt|$18.5B at the end of 2024|$15.0B|g
+E|What did not change: it still expects Medicaid rates to rise about 5% this year, and Medicaid care to cost about 93.5¢ of every $1.
+@DXCM
+R|g|Sales Up 11%|Dexcom makes small sensors that people with diabetes wear to track their blood sugar all day. It sold $1.34B, 11% more than the $1.21B of a year ago.
+R|g|The US Grew Faster|US sales grew 14% to $970M. Sales abroad grew 5% to $375M, held back because last year had several new payment wins.
+R|g|It Keeps More|After making its sensors, it kept 65¢ of every $1, up from 61¢ a year ago.
+R|g|Solid Profit|Profit was $275M, or $0.73 per share. Operating profit was 25¢ of every $1 of sales.
+R|g|$1B Of Buybacks Done|It has already finished buying back $1B of its own shares this year, and the board added another $1B.
+C|A Little Better Forecast|It now expects sales of $5.20B to $5.25B this year, up 12% to 13%.
+C|Waiting On Medicare|Dexcom expects Medicare to decide this year whether to pay for sensors for people with type 2 diabetes who don't take insulin, with coverage starting around the middle of 2027.
+C|A Strong Study|In its CONNECT study, people with type 2 diabetes using the sensor cut their A1C, a long term blood sugar measure, by 1.6 points in six months.
+C|Losing One Pharmacy Contract|CVS picked another sensor as its preferred one. That plan is less than 4% of Dexcom's US sales, and Dexcom expects little effect next year.
+C|What Analysts Worried About|Are sensor prices falling, as a rival said? What does the CVS loss cost? And when will Medicare decide?
+S|One straight answer: are prices dropping? No. The money boss said they have not seen prices fall anywhere in the world.
+N|Sales of $5.20B to $5.25B in 2026
+N|A Medicare decision on type 2 patients without insulin by the end of 2026
+N|Nearly half of US users on the 15 day G7 sensor by the end of 2026
+N|The 15 day sensor launching in Japan in early 2027
+N|G8, its next sensor, launching at the end of 2027 or early 2028
+G|What it keeps after making sensors|61¢ of every $1 a year ago|65¢|g
+G|Operating profit per $1 of sales|23¢ a year ago|25¢|g
+G|US sales|$852M a year ago|$970M|g
+@FOXA
+R|g|Sales Up 22%|Fox owns the Fox TV network, Fox News, Fox Sports and Tubi, a free streaming service. From July to September 2026 it took in $4.6B, 22% more than a year ago.
+R|g|The World Cup Paid Off|Money from ads grew 47%, led by the men's soccer World Cup and ads for the midterm elections.
+R|g|Profit Jumped|Profit was $943M, or $2.20 per share, up from $1.32. Leaving out one time items it was $2.54 per share, up 68%.
+R|g|Tubi Keeps Growing|Tubi's sales grew 35%, and people watched it 23% more.
+R|g|Fees From TV Providers Rose|Money from cable companies and FOX One, its new streaming app, grew 9%.
+R|m|Studio Sales Fell|Sales from making shows for others fell 4%. Costs rose 10%, mostly for the World Cup.
+C|FOX One Brings New Viewers|About 97% of people joining FOX One don't have cable. Counting them, Fox had more paying viewers than a year ago.
+C|A Record For Election Ads|Ads from political campaigns passed $350M, a record for a midterm year.
+C|Buying Roku|Fox agreed to buy Roku, a streaming platform. Shareholders of both have approved it. Fox took no questions on the deal.
+C|Buybacks Return|Fox did not buy back shares this quarter, but plans to restart this quarter and expects a normal amount for the year.
+C|What Analysts Worried About|Why are Fox News ratings down? Can FOX One keep making up for people leaving cable? And will Fox bid for the 2030 World Cup?
+S|One straight answer: does restarting buybacks say when the Roku deal will close? No. The money boss said they are two separate decisions.
+N|Buybacks restarting this quarter, within its usual range for the year
+N|Tubi growth continuing into this quarter
+N|Tubi eventually keeping about 20¢ of every $1 as profit
+G|Profit per share, leaving out one time items|$1.51 a year ago|$2.54|g
+G|Profit|$599M a year ago|$943M|g
+@JBL
+R|g|Sales Up 51%|Jabil builds electronics for other companies, from AI data center racks to medical devices. From September to November 2026 it sold about $12.5B, 51% more than a year ago and $1.5B more than it planned.
+R|g|AI Data Centers Nearly Doubled|Its data center and networking group sold $7.6B, up 97%.
+R|m|Other Parts Grew Slower|Cars, health care and energy grew 14% to $3.5B. Consumer devices and robots grew 4% to $1.4B.
+R|g|Profit Per Share Up 74%|Its main profit measure was $4.96 per share, up 74%. Under standard rules it was $3.88.
+R|m|Thin But Rising Margins|It kept 5.9¢ of every $1 of sales as operating profit, a bit more than a year ago.
+R|g|Big Buybacks|It spent $699M buying back its own shares, and had $428M of spare cash.
+C|A Much Bigger Year|It now expects about $50.4B of sales this fiscal year, up about 40% and $6B more than it said in September. Profit should be about $22.25 per share.
+C|AI Sales Nearly Double|AI related sales should reach about $27.6B this year, up 92%.
+C|Parts Are Hard To Get|Chips and other parts are scarce. Jabil says it gets more than its fair share, and customers have paid $2.7B in deposits to help cover the stock.
+C|Home Gadgets Shrink|Connected Living, its home device business, should fall about 11%, hurt by parts shortages and careful shoppers.
+C|What Analysts Worried About|What happens if AI spending slows in 2028? Do customers protect Jabil if their plans change? And how long can it keep getting scarce parts?
+D|Bank of America|Do customers give volume promises or pay you back if their data center plans change?|The boss talked about Jabil's strengths and said they will not give 2028 numbers, but did not say whether such protections exist.|Most of the growth comes from AI data centers.
+S|One straight answer: is the newest $1B a year customer new to Jabil? No. The boss said it is an existing customer in data center work.
+N|About $50.4B of sales in the fiscal year to August 2027
+N|About $22.25 of core profit per share in the fiscal year to August 2027
+N|More than $1.8B of spare cash this fiscal year
+N|Sales of $11.5B to $12.5B from December 2026 to February 2027
+N|Operating margin of 7% and above over time
+G|Spare cash expected for the year|About $1.6B|More than $1.8B|g
+G|Operating margin expected for the year|About 6.1% in September|About 6.5%|g
+G|Customers with more than $1B of sales each|6|7|g
+OK|6.1|6.5% now, raised 40 basis points (0.4 points) from September
+@NTAP
+R|g|Sales Up 35%|NetApp sells systems and cloud services that store companies' data. From August to October 2026 it sold $2.30B, 35% more than a year ago.
+R|g|Fast Storage Sold Best|Sales of its all flash systems, fast storage built on memory chips, grew 45% to $1.48B. Cloud sales grew 19% to $204M.
+R|r|It Keeps Less Of Each Dollar|After making its products it kept 66.5¢ of every $1, down 6.1 points from a year ago. Hardware is a bigger part of sales, and parts cost more.
+R|g|Profit Per Share Up 39%|It earned $2.84 per share on its adjusted measure. Under standard rules profit was $0.45B.
+R|g|Money Back To Owners|It returned $349M: $247M in buybacks and $102M in dividends. Spare cash was $347M.
+R|g|Signed Future Work Grew|Contracts not yet delivered reached $5.73B, up 17%.
+C|A Much Bigger Year|It raised its forecast again. Sales should be $8.925B to $9.175B this fiscal year, up 31% at the middle and $950M more than before.
+C|Next Quarter|For November 2026 to January 2027 it expects about $2.325B of sales and $2.85 to $2.95 of profit per share.
+C|Customers Spend More|The boss said companies are spending more on data centers and storage to get ready for AI. It won about 450 AI deals this quarter.
+C|Novus, Its New AI Storage|Novus is a new, very fast storage system for the biggest AI computers. It won its first customer this quarter. A software only version should come in the first half of 2027.
+C|What Analysts Worried About|How much of the growth is just higher prices? Will margins keep shrinking as parts cost more? And will demand hold into 2028?
+D|Bank of America|How much of the growth came from higher prices on the same products?|The boss said pointing to any one element would be simplistic. He said prices helped in flash, but gave no number.|It shows how much of the growth is customers buying more storage.
+D|TD Cowen|When will margins on its hardware hit bottom?|The money boss said they typically don't guide on product margins.|Hardware margins fell this quarter as parts cost more.
+S|One straight answer: is most of the raised forecast from new AI products? No. The money boss said most comes from its core business, with the bigger new ramp in fiscal 2028.
+N|Sales of $8.925B to $9.175B in the fiscal year to April 2027
+N|Profit of $11.10 to $11.40 per share in the fiscal year to April 2027
+N|Sales of about $2.325B from November 2026 to January 2027
+N|A software only version of Novus in the first half of 2027
+G|Sales expected for the fiscal year|About $8.1B|About $9.05B|g
+G|Profit per share expected for the fiscal year|About $9.88|About $11.25|g
+G|What it keeps after making products|72.6¢ per $1 a year ago|66.5¢|r
+G|Hardware as a share of sales|46% a year ago|57%|m
+OK|8.1|$9.05B midpoint minus the $950M raise
+OK|9.88|$11.25 midpoint minus the $1.37 raise
+OK|72.6|66.5% plus the 6.1 point drop
+@RKLB
+R|g|Record Sales, Up 73%|Rocket Lab launches small rockets and builds spacecraft and their parts. It took in a record $267.8M, 73% more than a year ago.
+R|g|Record Signed Orders|Its backlog of signed work hit a record $3.57B. Spacecraft work is $1.7B of it.
+R|m|Kept 34¢ Of Every $1|After building its products it kept 33.6¢ of every $1, less than last quarter, because of a newly bought laser business and no more tariff refunds.
+R|r|Still Losing Money|It lost $0.12 per share under standard rules, worse than $0.08 last quarter, partly from costs of buying Iridium. Its cash based profit measure showed an $18M loss.
+R|g|Lots Of Cash|It had about $4.7B in cash after selling $2.4B of new shares.
+R|m|Neutron Slipped To 2027|Neutron, its new, bigger reusable rocket, will first fly in 2027, after flaws were found in part of a fuel tank.
+C|Buying Iridium|It is buying Iridium, which runs a satellite phone network. The money for the deal is fully in place.
+C|Neutron Rides Cost More|It signed 8 Neutron launches worth about $515M, some at a new base price of $70M. It turned down some orders at lower prices.
+C|Next Quarter|It expects $270M to $290M of sales from October to December 2026, and an adjusted loss of $14M to $20M.
+C|Cash Waits On Neutron|The money boss said nothing will really turn the cash flow positive until Neutron is in production.
+C|What Analysts Worried About|When exactly will Neutron fly? Can customers cancel Neutron orders? And when will the company stop burning cash?
+D|Barclays|What month or quarter of 2027 are you aiming at for Neutron's first launch?|The boss said they have not given a date and won't until the tank passes its tests, because he does not want to keep being wrong.|Neutron is key to the plan for positive cash flow.
+S|One straight answer: can Neutron customers walk away easily? No. The money boss said they paid real deposits and face cancellation fees.
+N|Sales of $270M to $290M from October to December 2026
+N|An adjusted loss of $14M to $20M from October to December 2026
+N|Neutron's first launch in 2027
+N|First launches from its two Alaska pads in 2027
+G|Loss per share, standard rules|$0.08 last quarter|$0.12|r
+G|What it kept per $1 of sales|29¢ to 31¢ in its forecast|33.6¢|g
+G|Neutron's first launch|2026|2027|r
+@SYY
+R|m|Sales Up 2.8%|Sysco delivers food and supplies to restaurants, hospitals and schools. From July to September 2026 it sold $21.7B, up 2.8%.
+R|g|More Cases To Local Restaurants|Cases sold to local restaurants grew 2.7%, even though restaurant visits fell about 2% and a Cyclospora outbreak, a food illness, hurt August.
+R|m|Food Got Cheaper|Its food prices rose only 0.3% overall and fell 0.3% in the US. That helps diners but squeezes Sysco.
+R|g|Kept A Bit More|After buying the food, it kept 18.6¢ of every $1, up a little. Adjusted profit was $1.19 per share, up 3.5%.
+R|g|Strong Abroad|Its international business grew adjusted operating profit 12.2%, the 12th quarter in a row of double digit growth.
+R|g|Cash Came In|Spare cash was $230M, and cash from the business grew more than 220%.
+C|Buying Restaurant Depot|Sysco is buying Jetro Restaurant Depot, warehouse stores for restaurant owners. It raised the money in September and expects to close by the end of its third fiscal quarter.
+C|AI To Cut Costs|A new AI and technology program should save $100M this fiscal year and $500M by fiscal 2029.
+C|Same Profit Goal|It still expects adjusted profit per share to grow 9% to 11% this year. Sales growth should be at the low end of 6% to 7%, because food prices are rising less.
+C|Prices Turning Up Again|Food prices rose about 1% in October, and Sysco expects 1% to 1.5% for the year.
+C|What Analysts Worried About|Can local sales keep growing once last year's purchase drops out? What do low food prices do to profit? And will regulators approve Restaurant Depot?
+D|BMO|How much of Restaurant Depot's volume growth comes from old stores versus new ones?|The boss said they have not split that out and he is not going to put a number on it.|Restaurant Depot is a big purchase, and buyers want to know how healthy its stores are.
+S|One straight answer: will Restaurant Depot stores take the Sysco name? No. The boss said they stay Restaurant Depot.
+N|Adjusted profit per share up 9% to 11% in the fiscal year to June 2027
+N|Sales growth at the low end of 6% to 7% this fiscal year
+N|$100M of savings this fiscal year, $500M by fiscal 2029
+N|Restaurant Depot deal closing by the end of its third fiscal quarter
+N|Local case growth of 2.5% for the year
+G|Food price rises expected for the year|1.5% to 2%|1% to 1.5%|r
+G|Sales growth expected for the year|6% to 7%|The low end of 6% to 7%|r
+E|What did not change: profit per share is still expected to grow about 10% this year.
+@VRSN
+R|m|Sales Up 5.7%|VeriSign runs the main registry for .com and .net website names. It took in $443M, up 5.7%.
+R|g|Record New Names|A record 13.1 million new names were registered, against 10.6 million a year ago. There are now 182.5 million .com and .net names, up 6.1%.
+R|m|Fewer Renewals|About 74.3% of names up for renewal were renewed, down from 75.4%, because more names are in their first year, when people renew less.
+R|m|Profit Flat|Profit was $213M, the same as a year ago. Profit per share rose to $2.35 from $2.27, thanks to fewer shares. A $7.5M one time loss took off $0.06.
+R|m|Spare Cash Fell|Spare cash was $261M, down from $303M a year ago, mostly because of higher taxes.
+R|g|Money Back To Owners|It paid out $1.14B in the last 12 months through buybacks and dividends, and declared a dividend of $0.81 per share.
+C|More Names Than Expected|It now expects the number of names to grow 6.5% to 7% this year.
+C|.web Is Coming|Its new .web ending opens to trademark owners in mid December, then to a limited group from January, with wide sale around April 2027.
+C|A New Security Service|VeriSign Informed checks whether digital certificates, the ID cards websites use, can be trusted. Prices should be set by year end, with service in the first half of 2027.
+C|A Small Price Increase|The wholesale price of a .com name went up $0.71. About half of that shows up in 2027 sales, most of the rest in 2028.
+C|What Analysts Worried About|Will the flood of new names stick around? Will sellers raise prices for buyers? And how will the new security service make money?
+D|JPMorgan|Will VeriSign Informed charge per check or per certificate?|The boss told them to follow the company's website for updates and did not answer.|Without a price model, outsiders cannot size the new business.
+S|One straight answer: are buyers renewing early to beat the price rise? No. The money boss said they have not seen much early renewing.
+N|Revenue of $1.755B to $1.760B in 2026
+N|Name base growth of 6.5% to 7% in 2026
+N|.web open to everyone around April 2027
+N|VeriSign Informed prices by the end of 2026, service in the first half of 2027
+G|New names in the quarter|10.6 million a year ago|13.1 million|g
+G|Renewal rate|75.4% a year ago|74.3%|r
+E|What did not change: people renew first year names at a rate in the mid 40s percent and older names in the mid 80s, as before.

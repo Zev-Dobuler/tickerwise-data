@@ -1,0 +1,215 @@
+@AMP
+R|g|Sales Up To $5.2B|Ameriprise helps people invest through its own financial advisors and runs investment funds. By its own count, which leaves out a yearly update of its insurance assumptions, sales grew 10% to $5.1B. Our SEC numbers show $5.2B, up 6.1%.
+R|g|Profit Per Share Up 22%|Its own profit measure grew 14%, and 22% per share, because it keeps buying back shares. The yearly insurance update cost $74M after tax.
+R|g|Client Money Grew 8%|Money it manages, holds or advises on reached $1.8 trillion, up 8%. Each advisor brought in $1.2M of revenue over a year, up 13%.
+R|g|A Big Bank Deal|About 260 advisors from Huntington Bank joined in October, bringing $28B of client money. About 29 more, with $4B, come in mid-2027.
+R|m|Fund Clients Pulled Money|The fund arm earned $308M before tax, up 18%, but large institutions took money out, mostly because they changed how they spread their investments.
+R|g|Record Payout To Owners|It returned $1B to owners this quarter, 93% of its profit, mostly by buying back shares. The board approved $5.5B more for buybacks through September 30th, 2028.
+C|No Program To Keep Advisors|Press reports said it was paying advisors to stay. The boss said there is no such program. Deals are made one advisor team at a time, often to help them buy other practices.
+C|Rivals Pay Too Much, It Says|The money boss said some rival offers to hire advisors take seven or eight years to pay back, and that higher interest rates may push rivals to offer even more.
+C|More Bank Deals Possible|The boss said the Huntington deal shows other banks it can handle large groups of advisors, and he expects more chances like it.
+C|Margins Should Hold|The money boss expects the advice business to keep a steady share of each dollar as profit. Cash in client accounts usually dips in the summer quarter and builds again at year end.
+C|What Analysts Worried About|Three of them asked about the press reports on paying advisors to stay. Others asked about money leaving the funds, interest rates and the bigger buybacks.
+S|One straight answer: is there a broad program to pay advisors to stay, as press reports said? No, said the boss. There is no program.
+N|Another 29 advisors with $4B of client money from the Cadence Bank deal in mid-2027
+N|A new $5.5B buyback plan through September 30th, 2028
+N|More tools for advisors in 2027, with more data and more guided steps
+G|Return on owners' money, a year ago and now|52.8%|over 56%|g
+G|Sales by our SEC numbers, a year ago and now|$4.9B|$5.2B|g
+G|Shares bought back in the first nine months, 2025 and 2026|3.7 million|4.9 million|g
+E|What did not change: clients still rate it 4.9 out of 5.
+@CBRE
+R|g|Sales Up 13% To $11.4B|CBRE helps companies rent, buy, sell and run buildings. Sales grew 13% to $11.4B, and its own profit per share measure grew 28%.
+R|g|Data Center Work Boomed|Its business building and running data centers and other critical sites grew 80%. It expects that business to bring in nearly $4.5B in 2027.
+R|m|Renting Out Space Grew Slowly|Leasing fees grew 6% worldwide and 4% in the US. Office leasing in the US dipped 2%, while warehouses grew 16%.
+R|g|Building Sales Jumped|Fees from selling buildings grew 28%, and 37% in the US. But deals slowed in September as interest rates rose.
+R|g|Its Own Projects Earned More|Profit from its own property investments and developments rose to $166M from $73M a year ago.
+R|r|Two Bad Contracts|Two large contracts to run buildings for big companies do not work as written. Fixing them will weigh on profit in the last quarter of 2026.
+C|Buying Onnec|It agreed to buy Onnec, which does technical work inside data centers in places like Malaysia, the Nordics and Australia. If Onnec's owners hit their goals, they can earn a little over $1B more.
+C|Deals Are Being Put Off|Higher and shakier interest rates mean buyers renegotiate or wait. The money boss expects building sales to be about flat in the last quarter and in the first half of 2027, and hopes rates settle later in the year.
+C|Leasing Should Pick Up|The boss expects leasing to grow by double digits in the last quarter, as some big deals slipped from the summer, then mid to high single digits in 2027.
+C|Fewer Buybacks For Now|It slowed buying back shares to pay for Onnec and expects buybacks to drop a lot while it keeps buying companies.
+C|What Analysts Worried About|Can it still grow profit per share 15% in 2027 with deals slowing? What went wrong with the two contracts? And will high rates slow data center building?
+S|One straight answer: does the path to 15% growth in 2027 include Onnec? Yes, said the money boss, and likely more purchases on top.
+N|A path to 15% more profit per share in 2027
+N|About $7B of building services work in 2027, more than 40% above 2026
+N|Spare cash of 75% to 85% of profit for 2026
+G|Sales, a year ago and now|$10.1B|$11.4B|g
+G|Profit from its own property projects, a year ago and now|$73M|$166M|g
+G|New money raised for its investment funds, last quarter and this quarter|$1.6B|$2B|g
+E|What did not change: its forecast of $7.80 to $7.90 profit per share for 2026.
+@CPNG
+R|g|Sales Up 11% Without Currency Swings|Coupang is an online store, mostly in South Korea, with very fast delivery. Sales grew 7% to $10B, or 11% without currency swings, above its own forecast of 8% to 9%.
+R|r|A Loss Of $501M|It lost $450M on its operations and $501M in all. A fire at one of its warehouses in July cost about $248M. Without the fire, the loss was $321M.
+R|m|Still Hurt By Last Year's Data Incident|After a data incident last year, some paying members left. Most came back and spend more than before, but a small group has not returned. That leaves it with costs built for more orders than it has.
+R|m|Kept Less Of Each Dollar|Without the fire, its main store kept 29.5¢ of every $1 after paying for goods, 2.6¢ less than a year ago.
+R|g|Taiwan Is Growing Fast|Newer businesses, mostly Taiwan, grew 27% without currency swings to $1.6B. Paying members in Taiwan more than doubled in a year. These businesses lost $269M by its own measure.
+R|r|Spare Cash Turned Negative|Over the last 12 months it spent $409M more than it took in, after paying for warehouses and other buildings. It also bought back $201M of shares this quarter.
+C|Margins Hit Bottom, It Says|The boss said this quarter was the low point for the main store's margins, and that they should get back near pre-incident levels by the middle of 2027.
+C|More Money Into Taiwan|It raised the top of its loss forecast for newer businesses by $50M to $100M, to build warehouses and supply lines in Taiwan ahead of demand.
+C|Food Delivery Beyond Food|Its Eats food delivery in Korea now brings other goods in minutes too. Eats in Korea and Japan runs at about break-even.
+C|Less Spending To Win Members Back|Much of the extra marketing went to winning back members who left after the data incident. It expects to spend less on marketing in the last quarter.
+C|What Analysts Worried About|How fast margins recover, how much more Taiwan will cost, and whether returning members keep spending.
+D|Goldman Sachs|Will losses in the newer businesses, like Taiwan, peak this year or next?|The boss explained why it builds ahead of demand but gave no direction. Later the money boss said the yearly forecast comes with the next report.|Taiwan losses are growing, and readers cannot tell when they stop.
+W|Sales growth of 8% to 9% without currency swings|11%|g|Beat
+W|A profit squeeze of 3 to 4 points against a year ago|About 3.3 points, in the range|m|As Promised
+N|Sales growth of 13% to 14% without currency swings next quarter
+N|Its own profit measure up 0.5 to 1.5 points of sales next quarter
+N|Main store margins back near pre-incident levels by the middle of 2027
+N|Losses in newer businesses of $950M to $1B for 2026, with the top end raised by $50M to $100M
+G|Total profit, a year ago and now|$95M profit|$501M loss|r
+G|Sales, a year ago and now|$9.3B|$10B|g
+OK|2.6|260 basis points = 2.6¢ per $1
+OK|3.3|330 basis points = 3.3 points
+OK|0.5|50 basis points = 0.5 points
+OK|1.5|150 basis points = 1.5 points
+@EME
+R|g|Record Sales Of $5.54B|EMCOR does the electrical, plumbing, heating and cooling work inside big buildings. Sales grew 28.8% to a record $5.54B, or 25.5% without the companies it bought.
+R|g|Profit Per Share Up 46%|By its own count it earned $9.60 per share, 46% more. It kept 10.5¢ of every $1 of sales as operating profit.
+R|g|Signed Work Hit $18.57B|Work it has signed but not yet done reached a record $18.57B, up 47% in a year. Data center work in that pile more than doubled to $8.74B.
+R|g|Not Just Data Centers|Signed work for hospitals grew 31%, water plants 38% and schools and similar buildings 25%.
+R|m|Mechanical Margin Slipped|Its heating, cooling and plumbing arm kept 12.1¢ of every $1 as profit, less than a year ago, because it now runs more big jobs as lead contractor, which pay smaller markups.
+R|g|Strong Cash|It took in $797M of cash from its operations this quarter.
+C|Forecast Raised Again|It now expects 2026 sales of $20.6B to $21B and profit of $34.50 to $35.50 per share by its own count.
+C|Data Centers Are A Third Of Sales|Data centers are about a third of sales so far this year, spread across many customers. About 65% to 70% of that work is for cloud storage and computing, and about 30% for AI.
+C|Not Worried About Data Center Bans|The boss said most data centers due in the next two or three years are not affected by proposed bans, and that Loudoun County in Virginia is already booked for years.
+C|Fuel Costs Barely Hurt|It uses about 20 million gallons of fuel a year, so each $1 rise costs about $20M, but it passes at least half of that on to customers.
+C|What Analysts Worried About|How long the data center boom lasts, whether margins hold, bans on new data centers, and whether it can hire enough workers.
+D|Goldman Sachs|With signed work up 47%, how much can you grow in 2027?|That it does not give forecasts for the year ahead, only its long-term aim to grow faster than other building work.|Readers have no company number for 2027.
+N|2026 sales of $20.6B to $21B
+N|2026 profit of $34.50 to $35.50 per share, raised again
+N|An operating margin for the year of at least 10%
+N|About $1.5B to $1.7B of cash from operations in 2026
+G|Sales, a year ago and now|$4.3B|$5.54B|g
+G|Electrical profit per $1 of sales, a year ago and now|11.3¢|13.3¢|g
+G|Mechanical profit per $1 of sales, a year ago and now|12.9¢|12.1¢|r
+OK|11.3|13.3% minus the 200 basis points of growth
+OK|12.9|12.1% plus the 80 basis point drop
+@HIG
+R|g|Core Profit Of $3.50 Per Share|The Hartford sells insurance to businesses and families, plus workplace benefits like disability coverage. By its own count it earned $956M, or $3.50 per share.
+R|m|Official Profit Was Higher|Our SEC numbers show $1.32B of total profit, more than its own count. The call named a one-time gain of $497M before tax from ending an old insurance deal that covered asbestos and pollution claims.
+R|g|Small Business Insurance Shines|Premiums from small businesses grew 7%. Leaving out storms and changes to old claims, it paid out and spent only about 85¢ of every $1 of premium.
+R|m|More Workplace Injury Claims|Workplace injury claims came more often in its mid-size and large business lines. On the same basis, payouts and costs there rose to 99.5¢ per $1 of premium.
+R|r|Car Insurance Shrinking|Premiums from families fell 4%. Car insurance fell 9% while home insurance grew 6%.
+R|g|Investments And Dividend Up|Investment income rose 13% to $850M. It raised its quarterly dividend 12% to $0.67 per share and bought back $475M of shares.
+C|A New Boss Coming|Chris Swift, CEO for nearly 13 years, is handing over to Mo Tooker. He stays CEO during the transition.
+C|Injury Claims A One-Time Jump, It Hopes|Leaders pointed to higher health care costs, among other things. The boss called it a one-time step up in 2026 and does not expect another such year in 2027.
+C|Equitable Deal Closed|It bought Equitable's workplace benefits business, about $500M of yearly premium. It brings about $30M a year of accounting charges. Leaving those out, it should slightly lower profit in 2027, then improve each year.
+C|AI Not Taking Customers Yet|Asked about AI shopping agents, the president said only 3% of small business policies are sold directly, a share that has not moved for years.
+C|What Analysts Worried About|Most questions were about rising workplace injury and disability claims, and whether small business prices hold up as competition grows.
+S|One straight answer: did the review of old claims change its reserves? No. The money boss said the review found no need to add money.
+N|Quarterly dividend of $0.67 per share from January 5th, 2027
+N|About $500M of yearly premium from the Equitable deal
+N|Workplace benefits profit of 6% to 7% of sales over the long run
+N|Higher prices for workplace injury insurance in its 2027 filings
+G|Storm losses, a year ago and now|$70M|$198M|r
+G|Investment income, a year ago and now|$755M|$850M|g
+G|Quarterly dividend per share, now and from January 2027|about $0.60|$0.67|g
+OK|755|$850M minus the $95M rise
+OK|0.60|$0.67 after a 12% raise
+@KR
+R|m|Sales Barely Grew|Kroger runs supermarkets across the US. Sales were $34.9B, 3% more than a year ago. Without fuel, sales at stores open a year grew just 0.1%.
+R|m|Drug Price Rules Took A Bite|New government drug price rules and the switch to cheaper generic drugs cut that store sales growth by about 1.55 points. Slower food price rises also played a part.
+R|g|Profit Per Share Up 17%|By its own count it earned $1.23 per share, up from $1.05. Its own operating profit was $1.1B, up 3%.
+R|g|Online Grew 16%|Online sales grew 16% and now make a profit. Ad sales on its sites and apps grew 27%.
+R|g|Store Brands Sell Well|Its Private Selection brand grew 17% and Smart Way grew 20%.
+R|g|Buybacks Done|It finished a $2B buyback this year, and the board approved $2B more.
+C|Lower Prices In More Stores|Its plan of lower prices and fewer promotions now covers more than 240 stores in two markets. The boss said the first stores get more trips and sell more items.
+C|Big Cost Cuts|It says it is ahead of plan on savings and on track for about $4B of yearly savings by 2029.
+C|Food Prices Should Rise More|Food price rises slowed by about 0.5 points this quarter, but it expects them to build again in 2027.
+C|Robots And AI In Stores|Camera robots now check shelves in over 1,000 stores, and over 2 million customers have used its AI shopping helper.
+C|Giant Eagle Deal Still Under Review|Its deal with Giant Eagle is still going through government review, and it still expects it to close in 2027.
+C|What Analysts Worried About|Why it still sells fewer items, how much more price cutting is ahead, and whether the boost from online partners fades.
+D|BMO|What changes are you making as the lower prices reach more markets?|That they would not go into detail beyond what they already shared.|Readers cannot tell how the price plan will change or what it costs.
+W|A yearly charge for rising costs of about $170M|About $115M now|g|Lower
+N|Profit of $5.20 to $5.35 per share for the year, up from $5.10 to $5.30
+N|Store sales growth without fuel at the low end of 0.2% to 0.8%
+N|Its own operating profit near the low end of $5B to $5.2B
+N|About $4B of yearly savings and $500M more online profit by 2029
+G|Profit per share, a year ago and now|$1.05|$1.23|g
+G|Yearly profit forecast per share, last quarter and now|$5.10 to $5.30|$5.20 to $5.35|g
+G|Debt compared with yearly profit, its target and now|2.3 to 2.5 times|2.06 times|m
+OK|1.55|155 basis points = 1.55 points
+OK|0.5|50 basis points = 0.5 points
+@OKTA
+R|g|Sales Up 12%|Okta sells software that checks who is logging in to work apps and websites. By our SEC numbers sales were $834M, up 12.4% from $742M. The call itself gave no sales figure.
+R|g|Biggest Deals Ever|It signed the two largest deals in its history. One was a new Fortune 100 customer for worker logins.
+R|g|New Products Help|Newer products, led by tools that control who may access what, were over 30% of new sales. Deals that include them are about 40% bigger.
+R|g|Profit Rising|By our SEC numbers it made $103M of operating profit and $121M in all, up from $23M and $43M a year ago.
+R|g|Signed Orders Over $5B|Work customers have signed for but not yet received passed $5B. Customers paying over $1M a year grew over 20%.
+R|m|Small Buyback|It bought back $60M of shares and had $2.25B of cash and short-term investments.
+C|Securing AI Agents|Okta now sells logins for AI agents. Those customers doubled this quarter, but the boss says it is not yet big enough to matter in the numbers, and may be sometime next year.
+C|A Careful Forecast|It expects growth to slow next quarter. The money boss said the last two quarters were unusually strong and the forecast follows its usual careful approach.
+C|More Salespeople|It is hiring more salespeople in the last quarter of its year because demand looks strong, while keeping profits healthy.
+C|Selling Through Amazon|Sales through Amazon's cloud store passed $2B in total, after $1B in early 2025.
+C|What Analysts Worried About|Why the forecast for signed orders slows so much next quarter, and whether AI agent logins will add to growth next year.
+D|Oppenheimer|What share of yearly renewals falls in the fourth quarter, and why should signed orders slow so much?|No share was given. The money boss said the last two quarters were unusually strong and the forecast follows its usual approach.|Without the renewal share, readers cannot judge if the slowdown is real or just caution.
+N|Sales growth of 10% to 11% next quarter
+N|Signed orders due within a year up 12% to 13% next quarter
+N|Its own operating margin of 24% to 25% next quarter and 26% for the year
+N|Spare cash of 28% to 30% of sales next quarter and 30% for the year
+G|Sales, a year ago and now|$742M|$834M|g
+G|Operating profit, a year ago and now|$23M|$103M|g
+G|Lifetime sales through Amazon's cloud store, early 2025 and now|$1B|over $2B|g
+@ROIV
+R|g|First Drug Sales|Roivant develops new medicines. Its drug LISRAYA, for the muscle and skin disease dermatomyositis, was approved in August. It sold $31M in about five weeks.
+R|m|Some Of It Sat On Shelves|It books a sale when specialty pharmacies buy the drug. A meaningful amount was still on their shelves on September 30th, 2026, though all of it has since gone to patients.
+R|r|Still Losing Money|The call put the loss from continuing businesses at $153M after tax. Our SEC numbers show a total loss of $192M, up from $114M a year ago.
+R|g|About $4.2B Of Cash|Cash stood at about $4.2B, helped by money won in a lawsuit against Moderna. It bought back about $280M of shares over six months.
+R|g|Good Arthritis Results|Its drug 1402 passed its main goal in a second stage of a rheumatoid arthritis study: 92.5% of patients on the high dose kept their response, against about 75% on a dummy drug.
+R|m|One Study Dropped|It will likely stop work on Sjögren's disease after rival drugs did poorly in it.
+C|More Uses Coming|It plans to file for a second use of LISRAYA, in an eye inflammation called NIU, and has big results due in 2027 for 1402 in Graves' disease and MG.
+C|A Lung Drug Too|Mosliciguat, for high blood pressure in the lungs of people with lung disease, cut the main measure by 56% against a dummy drug. A large final study is enrolling patients.
+C|Next Step With The FDA|It still has to agree with the FDA on how to run the final arthritis study. The boss does not yet know if one study is enough.
+C|What Analysts Worried About|How much of the $31M was pharmacies stocking up, how many patients pay, and how the arthritis study will be designed.
+D|Jefferies|Did most of the $31M come from pharmacies stocking up?|That they will not break out how the numbers add up yet, since the drug had only been on sale about five weeks.|Without this, readers cannot tell how much of the first sales will repeat.
+D|LifeSci|How much more did the high dose lower the antibodies behind the disease than the low dose?|That they have not shared those numbers, to keep an edge over rivals.|This measure explains why the high dose works better.
+N|An investor day on December 9th, 2026 with more on the LISRAYA market
+N|Results for 1402 in Graves' disease and MG in 2027
+N|A filing for LISRAYA in NIU
+G|LISRAYA sales, last quarter and this quarter|none|$31M|g
+G|Total loss by our SEC numbers, a year ago and now|$114M|$192M|r
+@TER
+R|g|Sales Up 70%|Teradyne makes machines that test computer chips, and factory robots. Sales were $1.31B, up 70% from $769M a year ago.
+R|g|AI Is Most Of It|AI-related work was over 60% of sales. Chip testing brought in over $1B, up 77%.
+R|g|Memory Testing Hit A Record|Testing memory chips brought in a record $301M, helped by HBM, the stacked memory used with AI chips.
+R|g|Profit Per Share More Than Doubled|By its own count it earned $2.29 per share, up over 150%. It kept 59¢ of every $1 after making its machines.
+R|m|Robots Still Small|Robots brought in $96M, up 28%. The boss expects the big growth there more in 2028 than in 2027.
+R|g|Strong Spare Cash|It had $227M of spare cash this quarter and $806M over nine months.
+C|Bigger Chip Customers Ahead|Its first big tech customer making its own AI chips buys steadily, with the next big ramp in the middle of 2027. A second one plans large buys in the second half of 2027.
+C|Growth Every Quarter In 2027|The money boss expects sales to grow from this quarter into the next, and in each quarter of 2027.
+C|Building More Capacity|It can build about 4 times as many of its main chip testers as 18 months ago, added a second outside factory, and is adding more.
+C|More Parts In Stock|Its stock of parts grew, about half to prepare for growth and half because parts take longer to arrive.
+C|What Analysts Worried About|Whether 2027 sales come mostly late in the year, how fast it wins share from its rival, and how long parts shortages last.
+S|One straight answer: will sales grow from the last quarter of 2026 into the first quarter of 2027, unlike past years? Yes, said the money boss.
+W|2027 will be another year of healthy growth|Said again this quarter|g|Kept
+N|Sales of $1.25B to $1.35B next quarter
+N|Profit of $1.95 to $2.25 per share next quarter, by its own count
+N|About $5.2B of sales for 2026, up over 60%
+N|A new long-term profit plan on the next call
+G|Sales, a year ago and now|$769M|$1.31B|g
+G|Car and factory chip testing sales, 2025 and 2026|under $400M|over $600M|g
+G|Operating profit, a year ago and now|$145M|$402M|g
+@WEC
+R|g|Profit Of $1.18 Per Share|WEC Energy sells power and gas, mostly in Wisconsin. It earned $1.18 per share, up from $0.83 a year ago.
+R|g|Sales Up 9%|By our SEC numbers sales were $2.29B, up 8.9%.
+R|g|A Much Bigger Spending Plan|It plans to spend $47.5B on power plants, lines and pipes from 2027 to 2031, $10B more than in its last plan.
+R|g|Data Centers Drive It|Microsoft and Oracle data centers near Milwaukee lead the demand. It now expects power demand to grow 4.9 GW by 2031, 1 GW more than before.
+R|g|Forecast Raised|It raised its 2026 forecast to $5.60 to $5.64 per share.
+R|m|Not Much More Stock To Sell|Even with $10B more spending, it plans to raise about the same $5B to $5.5B by selling new shares, because big data center customers pay returns in cash during building.
+C|Faster Growth Hoped For|It expects profit per share to grow 7% to 9% or more a year through 2031. The boss said the extra is most likely in 2028 or 2029.
+C|A Key Power Line Waits|The power line to the Oracle site is still under review by state regulators, who asked 35 questions. The boss expects building to take about 12 to 15 months once approved.
+C|A New Big Customer|The plan includes 400 MW for one more large customer still to be named.
+C|Biggest Customers Pay Their Way|By 2031, about 29% of its assets could serve very large customers, who sign long contracts with strong credit terms.
+C|What Analysts Worried About|What the plus in the growth forecast means, how new share sales stay flat, and how much it depends on a few data centers.
+S|One straight answer: does the plan count on upfront payments from data center customers? No, said the money boss. They pay returns in cash while plants are built.
+W|Profit forecast of $5.51 to $5.61 per share for 2026|Raised to $5.60 to $5.64|g|Raised
+N|Profit of $5.60 to $5.64 per share for 2026
+N|$47.5B of building from 2027 to 2031
+N|Profit per share growth of 7% to 9% or more a year through 2031
+N|Dividend growth of 6.5% to 7% a year, with the 2027 plan due in December
+G|Profit per share, a year ago and now|$0.83|$1.18|g
+G|Five-year spending plan, before and now|$37.5B|$47.5B|g
+G|Expected growth in power demand through 2031, before and now|3.9 GW|4.9 GW|g
+OK|37.5|$47.5B minus the $10B increase
+OK|3.9|4.9 GW minus the added 1 GW
