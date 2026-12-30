@@ -1,5 +1,6 @@
-"""Earnings reports with a wrong date or listed twice (Zev, December 30th, 2026: "fix the 11 report dates").
-TipRanks' earnings history sometimes repeats another quarter's date, or lists one report twice (the official profit beside the adjusted one).
+"""Earnings reports with a wrong date or listed twice (Zev, December 30th, 2026: "fix the 11 report dates", then 19 more the same day).
+TipRanks' earnings history sometimes repeats another quarter's date, gives the last day of the quarter as the report date,
+lists one report twice, or misses the newest one.
 The right dates, each checked against the company's own press release, live in kit/erfix.json:
   date: [ticker, quarter, EPS, right date, "pre" (reported before the market opened) or "post"]
   drop: [ticker, quarter, EPS]                       the copy with the official (GAAP) profit
@@ -33,13 +34,26 @@ def core(t, H, M):
             for h in H:
                 if same(h, x[1], x[2]) and h['d'] != x[3]: h.update(d=x[3], mv=react(t, x[3], x[4])[1])
     for x in FX['add']:
-        if x[0] == t and not any(h['q'] == x[1] for h in H): H.append(dict(q=x[1], d=x[2], e=x[3], ee=x[4], ra=x[5], re=x[6], mv=None))
+        if x[0] == t and not any(h['q'] == x[1] for h in H): H.append(dict(q=x[1], d=x[2], e=x[3], ee=x[4], ra=x[5], re=x[6], mv=react(t, x[2], x[7])[1], new=1))
     H = sorted(H, key=lambda h: h['d'], reverse=True)[:8]; W = {x[3]: x[4] for x in FX['date'] if x[0] == t} | {x[2]: x[7] for x in FX['add'] if x[0] == t}
     if M: old = {m[0]: m for m in M if m[0] not in W}; M = [([h['d']] + react(t, h['d'], W[h['d']])) if h['d'] in W else old[h['d']] for h in reversed(H) if h['d'] in W or h['d'] in old]
     return H, M
-def rate(H, n, a='e', b='ee'):
-    v = [h[a] >= h[b] for h in H[:n] if h[a] is not None and h[b]]
-    return int(sum(v) / len(v) * 100 + .5) if len(v) >= min(n, 2) else None
+def won(h, tie): return None if h['e'] is None or h['ee'] is None else h['e'] > h['ee'] or (h['e'] == h['ee'] and tie)
+def ties(H, l8):
+    """The estimates are rounded, so 0.08 against 0.08 can be a small beat or a small miss. Use the answer that gives the old beat rate."""
+    return next((t for t in (True, False) if l8 is not None and abs((pc([won(h, t) for h in H[:8]]) or 0) - l8) <= 1), True)
+def pc(v): v = [x for x in v if x is not None]; return int(sum(v) / len(v) * 100 + .5) if len(v) > 1 else None
+def rates(old, H, get):
+    """New values only for what the changed list of reports really changes. get(name) = the old value"""
+    key = lambda L, n: sorted((h['e'] or 0, h['ra'] or 0) for h in L[:n]); t = ties(old, get('l8')); E = [won(h, t) for h in H]
+    S = [h['ra'] >= h['re'] if h['ra'] is not None and h['re'] else None for h in H]; o = {}
+    if key(old, 4) != key(H, 4): o.update(l4=pc(E[:4]), rl4=pc(S[:4]))
+    if key(old, 8) != key(H, 8): o.update(l8=pc(E), rl8=pc(S), cb=pc(E + S), r8=pc(S), bp=pc([a and b for a, b in zip(E, S) if a is not None and b is not None]))
+    h = H[0]
+    if h.get('new'):
+        e, v = E[0], S[0]; n = next((k for k, z in enumerate(E) if not z), len(E))
+        o.update(last='Beat' if e else 'Miss', streak=n, div='Beat Both' if e and v else 'EPS Beat / Rev Miss' if e else 'Rev Beat / EPS Miss' if v else 'Missed Both')
+    return o
 def dup(rows):
     o = [t for t, ds in rows if t not in T and len(set(ds)) < len(ds)]
     if o: print('erfix CHECK: two reports on one date, look them up and add them to kit/erfix.json:', o)
@@ -56,15 +70,17 @@ if MODE == 'pre':
             mm = lambda v: None if v is None else v / 1e6; keep = {(q.get('fp'), q.get('fy'), q.get('eps')): q for q in r['q8']}
             H = [dict(q=f"Q{q.get('fp')} {q.get('fy')}", d=q['d'], e=q.get('eps'), ee=q.get('est'), ra=mm(q.get('rev')), re=mm(q.get('rest')), mv=None, o=q) for q in r['q8'] if q.get('d')]
             mq = {q['d']: q for q in ((r.get('mv8') or {}).get('q') or []) if q and q.get('d')}
-            H, M = core(t, H, [[q['d'], q.get('m7'), q.get('m'), q.get('m30')] for q in mq.values()])
+            old = [dict(h) for h in sorted(H, key=lambda h: h['d'], reverse=True)]; H, M = core(t, H, [[q['d'], q.get('m7'), q.get('m'), q.get('m30')] for q in mq.values()])
             new = []
             for h in reversed(H):
-                a, b = re.match(r'Q(\d) (\d+)', h['q']).groups(); o = h.get('o') or {'eps': h['e'], 'est': h['ee'], 'rev': h['ra'] * 1e6, 'rest': h['re'] * 1e6}
+                a, b = re.match(r'Q(\d) (\d+)', h['q']).groups(); o = h.get('o') or {'eps': h['e'], 'est': h['ee'], 'rev': h['ra'] and h['ra'] * 1e6, 'rest': h['re'] and h['re'] * 1e6}
                 num_ = lambda v, like: type(like)(v) if like is not None else int(v)
                 l = next((q for q in r['q8'] if q.get('fp') is not None), {}); new.append({**o, 'fp': num_(a, l.get('fp')), 'fy': num_(b, l.get('fy')), 'd': h['d']})
             r['q8'] = new
             if mq: r['mv8']['q'] = [{**mq.get(m[0], {}), 'd': m[0], 'm7': m[1], 'm': m[2], 'm30': m[3]} for m in M]
-            for k, c in (('l4', 4), ('l8', 8)): r[k] = rate(H, c)
+            for k, v in rates(old, H, r.get).items():
+                k = {'cb': 'comb', 'r8': 'rev8', 'bp': 'bothp'}.get(k, k)
+                if k not in ('rl4', 'rl8') and (r.get(k) is not None or k in ('last', 'streak', 'div')): r[k] = v
             n.append(t)
         json.dump(d, open(p, 'w'), separators=(',', ':'), ensure_ascii=False)
     dup(seen); print('erfix pre:', sorted(set(n)))
@@ -76,11 +92,14 @@ else:
         t = r[0]; seen.append((t, [h[1] for h in e[11] if h[1]]))
         if t not in T: continue
         before = json.dumps(e); x = e[14] if isinstance(e[14], dict) else {}
-        H, M = core(t, [dict(q=h[0], d=h[1], e=h[2], ee=h[3], mv=h[7], ra=h[8], re=h[9]) for h in e[11] if h[1]], x.get('mv'))
+        old = [dict(q=h[0], d=h[1], e=h[2], ee=h[3], mv=h[7], ra=h[8], re=h[9]) for h in e[11] if h[1]]; H, M = core(t, [dict(h) for h in old], x.get('mv'))
         ge = lambda a, b: None if a is None or not b else int(a >= b); I = lambda v: None if v is None else int(round(v))
         was = {(h[0], h[2]): h[4:7] for h in e[11]}
         e[11] = [[h['q'], h['d'], h['e'], h['ee'], *(was.get((h['q'], h['e'])) or (ge(h['e'], h['ee']), ge(h['ra'], h['re']), I((h['ra'] / h['re'] - 1) * 100) if h['ra'] is not None and h['re'] else None)), I(h['mv']), h['ra'], h['re']] for h in H]
-        l4, l8 = e[0], e[1]; e[0], e[1], e[12], e[13] = rate(H, 4), rate(H, 8), rate(H, 4, 'ra', 're'), rate(H, 8, 'ra', 're')
+        l4, l8 = e[0], e[1]; IX = {'l4': 0, 'l8': 1, 'last': 2, 'streak': 3, 'div': 4, 'rl4': 12, 'rl8': 13}
+        for k, v in rates(old, H, {'l4': l4, 'l8': l8}.get).items():
+            if k in IX: e[IX[k]] = v
+            elif k in x: x[k] = v
         if M: x['mv'] = M
         if 'le' in x: x['le'] = H[0]['e']
         if (l4, l8) != (e[0], e[1]) and isinstance(r[15], list):  # the Earnings part of the score, same formula as b1.py

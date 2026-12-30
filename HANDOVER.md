@@ -637,7 +637,6 @@ Window behind the 🔔 Alert button next to Compare (**AMD only**: `ON` in app11
 - **Alerts tab card** (app110 `insCard`): "Insider Trades In Your Stocks", informative trades only, newest first, from TW.X[t].i[5] (latest trades per company) and i[9] (12-month totals). MAP lines in app79 / app80 put it in the Alerts tab.
 - **Alerts on events** (app111): new rule kinds `ins` (Buys Or Sales / Buys Only / Sales Only) and `dil` (share sales, convertibles, ATM programs from shares.json). v = the date of the newest event already seen, and every newer one fires (there is no 10-day quiet).
   - Group alerts use t = `@port`, `@wl` or `@built`. Tickers live in a.T and in localStorage `tw_alert_groups`; app110 refreshes them (TWAL.group) every time the page opens. They are made from the "🔔 Alert Me When There's A New One" buttons on the Insider and Share Sales cards, or by typing "My Portfolio" / "My Watchlist" in the #/alerts stock box.
-- **Compare With S&P 500** (app117, December 30th, 2026): a checkbox at the bottom of the visible stock chart card (the "Price Chart + Timeline" card #ptl on computers, the Price Chart on phones). Ticking it opens a chart of the stock vs SPY in % change from the same day, with 1M to 5Y buttons and a hover read-out. Off by default; the choice is remembered in `tw-vs-spx`. Class names are `sx-*`, because app74's Returns Vs The S&P 500 card already uses `vs-*`. AMD's new chart (app103) has its own Compare With menu. Portfolio, watchlist and built portfolios already had their own S&P 500 charts (app31 bench, app80 wq-ix).
 - **NVDA / AMD audit (December 30th, 2026)**:
   - The Alert button at the top of the stock page is on for every stock (app111 ON).
   - Phones: a ready-made screen picked in the menu moves to the front of the screen row (app30 sets window.TW_PREFIRST, app28 orders PRE).
@@ -707,10 +706,14 @@ Last card on `#/alerts`: every alert that happened, newest first, kept until the
 ## Stock chart: Compare With on the front, on/off boxes (December 30th, 2026)
 - app103: the gear and the full-screen button sit beside the range buttons on computers; under them "Compare With": S&P 500, or any stock with the search-style list (`data-twpick`). It left Chart Settings. Hidden on 1D and 5D, where comparing doesn't work.
 - The row of numbers has a checkbox for the 50-day and 200-day averages, Volume and RSI (always there) and for any other line that was once on (`TG`, `KEPT`). Same settings as the gear, saved in `tw_chart1`.
-- app117's "Compare With S&P 500" checkbox under the chart now does the same job; asked Zev whether to remove it.
 
 ## Wrong report dates (December 30th, 2026)
 - TipRanks repeated another quarter's date for 9 stocks (BEKE, CPB, MOH, MOS, PFE, PNC, SCHW, SPG, UAL) and listed one report twice for AFL and BKR. The right dates, from the companies' own releases, are in `kit/erfix.json`; `kit/erfix.py pre` applies them to erscore.json / wishx.json as the first step of run.sh (dates, order, beat rates, price reactions). `erfix.py pub <repo>` does the same on pub.json.gz between runs.
 - "erfix CHECK" in the run log = another stock has two reports on one date: look up the company's release and add a line to erfix.json.
-- Seen but NOT fixed, waiting for Zev: the same report listed twice a day apart (PSX, TFC, WY); a quarter-end date in place of the report date (BROS, CDE, CPNG, DIS, DLTR, GME, HSIC, KHC, KMX, LEVI, QXO, SKYD, SMR, SOUN); latest reports missing (AMCR, FDX).
-- app117's "Compare With S&P 500" checkbox is hidden by app103 (`#ptl.has-tch>*:not(.tch)`): nobody sees it. Zev was told; removal waits for his yes.
+- 19 more fixed the same evening (30 stocks in all): PSX, TFC and WY listed one report twice; BROS, CDE, CPNG, DIS, DLTR, GME (three), HSIC, KHC, KMX, LEVI, QXO, SKYD, SMR and SOUN had a quarter-end or wrong date; AMCR and FDX lacked the newest report. FDX is written out in full (8 reports as first published, freight business included until June 2026), because TipRanks mixes restated profits with old estimates and showed beats as misses. A tie with the rounded estimate keeps its old beat or miss (`ties()`). PSX Q4 2024: sources disagree on the estimate (-0.03, -0.22); -0.22 is used.
+- `date` rows only match the same quarter and EPS, so a later correction by TipRanks is not overwritten.
+
+## Stock chart, December 30th, 2026 evening
+- Volume and RSI share one panel when both are on (`duo` in app103 `draw`); RSI is now on by default on phones too. One of them off = the other keeps its own panel.
+- $ | % buttons left of the gear (`.tch-u`, `C.pct`) replace "Show % Instead Of Price" in Chart Settings. While comparing, only % works. On phones the big number has its own line and the small text sits beside the buttons.
+- app117 (the old hidden "Compare With S&P 500" checkbox) is removed: file deleted and out of bundle.sh.
