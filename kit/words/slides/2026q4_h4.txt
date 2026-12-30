@@ -1,0 +1,15 @@
+@FITB|2026-10-19|44|https://www.sec.gov/Archives/edgar/data/35527/000003552726000229/fifththirdbancorppresent.htm
+L|Two Sets Of Numbers|Slide 4. The left column is what the books say, the right column leaves out the one-time costs of buying Comerica. Profit per share is $0.90 on the left and $1.13 on the right. When the move is paid for, the two should come close together.
+L|Its Main Income|Slide 5. The money it earns on loans rose from $1.53B a year ago to $2.28B, mostly because Comerica joined. The line on top is the margin, now 3.34%. It slipped a little because the bank held extra cash during the move.
+L|Costs After The Big Purchase|Slide 7. The most useful line is the percentage. For every $1 that comes in, the bank spends 54.6¢ to run itself, without one-time costs. At the start of 2026 it was 61.9¢. The goal is 53¢.
+L|Ten Years Of Bad Loans|Slide 11. Four small charts, and the dotted line is the normal level. The bank now loses 0.31% of its loans a year, less than normal. The tall spike a year ago came from loans to companies. Watch if one comes back.
+L|The Safety Cushion|Slide 12. Look at the bank's own money against its risks. It was 10.6% a year ago and is 10% now, because Comerica made the bank much bigger. Under rules that are still coming it would be 9.2%.
+L|What Comes Next|Slide 13. The forecast for the last three months of 2026. Income from lending should rise 2.5% to 3.5% and costs should fall 2% to 3%. If both happen, profit grows from two sides at once.
+OK|54.6|on the slide as 54.6%
+@AVAV|2026-12-08|19|https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-ex99d2.htm
+L|The Quarter On One Page|Slide 4. Sales were $549.5M, 16% more than a year ago. Look at the small print too. The company likes to show profit of $0.89 per share, but the books say $0.25. The difference is mostly the cost of companies it bought.
+L|Sales Go Up And Down|Slide 5. Five quarters next to each other. Sales jumped to $641.6M in the spring of 2026 and fell to $480.5M right after. Big military orders come in lumps, so one quarter says little.
+L|Drones Grow, Space Shrinks|Slide 6. Sales of drones rose 61% and flying weapons 22%. Space and lasers fell 12%, partly because a big contract ended early. Watch if the new laser orders turn that around.
+L|The New Forecast|Slide 8. It raised its sales forecast to between $2.175B and $2.275B for the year that ends in April 2027. The box on the right matters most. Two thirds of the profit it still expects should come in the very last quarter, so a delay would hurt.
+L|How Much Is Already Sold|Slide 9. The blue part is sold already, $1,030M. The gray parts are orders it expects to deliver this fiscal year. Together they reach the middle of the forecast. In June 2026 they covered only 69%.
+L|The Big Orders|Slide 10. The newest wins in one picture. The largest are $940M over several years for drones and $465M for army lasers. Of the $940M only $315M was ordered at the start.
