@@ -12,7 +12,8 @@ const get = u => fetch(BASE + u + '?h=' + HR).then(r => { if (!r.ok) throw 0; re
 /* Sales by business, what drives the growth, big customers: every stock from its latest 10-Q / 10-K XBRL (fin/seg.json, kit/sec_seg.js + kit/seg.py, December 30th, 2026). NVIDIA keeps its hand-read rows. Each box says which report it is from and when it was read. */
 /* Only show the SEC split when it adds up: its total must match our own quarterly sales (within 20%) and the parts must add up to the total (within 15%). December 30th, 2026: ADM, MET, AMT and some banks picked a sub-line as "revenue". */
 function segOK(f, s) { if (!s) return s; const o = Object.assign({}, s), Q = (f && f.Q) || {}, E = Q.end || [], R = ((Q.r || {}).rev) || [], i = E.indexOf(s.end), T0 = (s.tot || [])[0];
-  if (i >= 0 && R[i] > 0 && T0 > 0 && (T0 / R[i] < .8 || T0 / R[i] > 1.25)) { delete o.seg; delete o.prod; delete o.tot; }
+  const ours = i < 0 || (s.cur && s.cur !== 'USD') ? 0 : s.q ? R[i] : (i >= 3 && R.slice(i - 3, i + 1).every(v => v > 0) ? R.slice(i - 3, i + 1).reduce((a, v) => a + v, 0) : 0);   /* a yearly filing is compared with the 4 quarters that make up its year */
+  if (ours > 0 && T0 > 0 && (T0 / ours < .8 || T0 / ours > 1.25)) { delete o.seg; delete o.prod; delete o.tot; }
   const adds = z => z && z.r && T0 > 0 && Math.abs(z.r.reduce((a, r) => a + (r[1] || 0), 0) / T0 - 1) <= .15;
   if (o.seg && !adds(o.seg)) delete o.seg; if (o.prod && !adds(o.prod)) delete o.prod; return o; }
 function segX(t, x0, s, read) { const x = Object.assign({}, x0); if (!s) return x; x.src2 = s; x.read2 = s.read || read;
