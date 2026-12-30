@@ -17,7 +17,7 @@ def brief():
     with tempfile.TemporaryDirectory() as td:
         subprocess.run(['python3', R + 'kit/debate_facts.py', td + '/f.json'], check=True, stdout=subprocess.DEVNULL); F = json.load(open(td + '/f.json'))
     P = json.load(gzip.open(R + 'pub.json.gz'))['PX']; x = P['T'][T]; u = 10 ** x[0]; c = [v * u for v in itertools.accumulate(x[4])]
-    D = [datetime.date(1970, 1, 1) + datetime.timedelta(k) for k in P['cd'][-len(c):]]; mv = [(D[i], c[i], (c[i] / c[i - 1] - 1) * 100) for i in range(len(c) - 252, len(c))]
+    D = [datetime.date(1970, 1, 1) + datetime.timedelta(k) for k in P['cd'][-len(c):]]; mv = [(D[i], c[i], (c[i] / c[i - 1] - 1) * 100) for i in range(max(1, len(c) - 252), len(c))]
     old = json.load(open(OLD)) if os.path.exists(OLD) else {}
     L = [f"FACTS ON {T} (as of {F['asof']})", F['T'][T]['f'], '', 'LAST 15 CLOSES: ' + '; '.join(f'{d} ${p:.1f} ({m:+.1f}%)' for d, p, m in mv[-15:]),
          'BIGGEST ONE-DAY MOVES, PAST YEAR: ' + '; '.join(f'{d} {m:+.1f}% to ${p:.1f}' for d, p, m in sorted(mv, key=lambda z: -abs(z[2]))[:10]), '', f'FACTS ON {PEER}, FOR COMPARISON ONLY', F['T'][PEER]['f']]
