@@ -7,10 +7,13 @@ T = os.environ.get('DEBATE_T', 'AMD').upper()   # any stock since December 30th,
 def _peer(t):
     if os.environ.get('DEBATE_PEER'): return os.environ['DEBATE_PEER'].upper()
     if t == 'AMD': return 'NVDA'
-    d = json.load(gzip.open(R + 'pub.json.gz')); ind = {r[0]: r[2] for r in d['R']}; F = d['F']
+    d = json.load(gzip.open(R + 'pub.json.gz')); G = {r[0]: (r[2], r[3]) for r in d['R']}; F = d['F']
     mc = lambda k: ((F.get(k) or {}).get('Market Cap') or [0])[0] or 0
-    same = sorted([k for k in ind if ind[k] == ind.get(t) and k != t], key=lambda k: -mc(k))
-    return same[0] if same else ('AMD' if t == 'NVDA' else 'NVDA')
+    g = G.get(t, (None, None))   # same industry and group first, then same group, then same industry (December 30th, 2026: AAL was compared with NVIDIA)
+    for ok in (lambda k: G[k] == g, lambda k: G[k][1] == g[1], lambda k: G[k][0] == g[0]):
+        same = sorted([k for k in G if k != t and ok(k) and mc(k)], key=lambda k: -mc(k))
+        if same: return same[0]
+    return 'AMD' if t == 'NVDA' else 'NVDA'
 PEER = _peer(T)
 OLD = R + ('debate.json' if T == 'AMD' and not os.path.exists(R + 'debates/AMD.json') else f'debates/{T}.json')
 def brief():
