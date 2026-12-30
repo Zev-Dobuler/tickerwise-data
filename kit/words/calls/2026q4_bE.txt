@@ -1,0 +1,223 @@
+@ADBE
+R|g|Sales Beat The Plan|Adobe sold $6.87B in the three months to late November 2026, 11% more than a year ago. Profit per share also came in above its own targets.
+R|m|Creative Apps Grew Slowly|Subscriptions to Photoshop and the other creative apps brought in $3.01B, only 6% more. This is the oldest and biggest part of Adobe.
+R|g|Marketing Software Grew Fastest|Tools that big companies use to run their marketing brought in $1.69B, 20% more. Part of that came from Semrush, a company Adobe bought.
+R|g|PDF Tools Kept Growing|Acrobat and Express, its PDF and simple design apps, brought in $1.95B, 14% more. Together they have more than 1 billion users a month.
+R|r|The Yearly Subscription Number Missed|At year end, customers were paying $28.1B a year, 9.5% more. Adobe had aimed for 10.2%. Fewer single users signed up, and big companies added less.
+R|g|It Keeps A Lot|For the full year it kept 45¢ of every $1 of sales as profit, before some costs. It spent $8.84B buying back 7% of its shares.
+C|A New Boss And A New Report|Anil Chakravarthy led his first call as CEO, next to an interim money boss. Adobe will now report sales in three parts: creative apps, PDF tools and marketing tools.
+C|AI Products Nearly Double|Sales of its newest AI products passed $450M this year. Adobe expects more than $850M next year.
+C|Creative Sales Go Flat|For the year to November 2027, Adobe expects creative subscriptions to stay roughly flat. PDF tools should grow high single digits and marketing tools low double digits.
+C|People Find Adobe In New Places|More visitors now come from AI chatbots, social media and phones. The money boss said those visitors take longer to start paying.
+C|Big Customers Want Proof First|Large companies test the products before they sign, and their contracts are getting a bit shorter.
+C|What Analysts Worried About|Why did the yearly subscription number miss? Will free users turn into paying ones? And why keep profits steady instead of spending more on AI?
+D|Wolfe Research|How much of the 20% growth in marketing tools came from Semrush, and how much from the rest?|That the forecast includes a full year of Semrush and that Semrush is doing nicely. No split.|Without the split, nobody outside can tell how fast the older marketing business grows on its own.
+S|One straight answer: will Adobe raise prices for everyone next year? No. Prices went up in 2025 and 2026, and the plan for 2027 assumes no broad price rise.
+W|Grow the yearly subscription number 10.2% in fiscal 2026|It grew 9.5%|r|Missed
+N|Sales of $27.9B to $28.1B for the year to November 2027, helped by about $520M from one extra week
+N|Sales of $7.3B to $7.35B in the three months to February 2027
+N|The yearly subscription number growing only about 3%
+N|About 45¢ of every $1 kept as profit before some costs, and about $11B of cash from the business
+N|AI product sales above $850M
+G|Growth of the yearly subscription number|9.5% in fiscal 2026|About 3% expected for fiscal 2027|r
+G|Creative app subscriptions|6% growth this quarter|Roughly flat next year|r
+G|AI product sales|Over $450M in fiscal 2026|Over $850M expected for fiscal 2027|g
+E|What did not change: the profit goal. Adobe still aims to keep about 45¢ of every $1, even if running AI raises its own costs by about one point.
+@APO
+R|g|Record Fees|Apollo earned a record $802M from fees for managing money in July to September 2026, 23% more than a year ago.
+R|m|The Retirement Business Grew Slowly|Athene, its retirement savings company, earned $909M from the gap between what its investments earn and what it pays savers. On the company's preferred long term basis it was $963M, 9% more than a year ago.
+R|g|Lending Hit A Record|It arranged $114B of new loans and deals in three months, and $356B over 12 months. Most of it was safe, highly rated debt.
+R|g|New Money Kept Coming|Clients and savers brought in $53B. Wealthy individuals added $4B while the industry slowed.
+R|r|The Official Numbers Look Different|Under standard accounting rules, total revenue was $4.74B, down from $9.82B a year ago, and it lost $1.06B. The call talked only about the company's own measures.
+C|A $350M Bet On Daily Prices|Apollo will spend about $350M over 24 months on new systems, so its private loans can get a price every day and be traded more easily, like bonds.
+C|A New Product Grew Fast|AMAPS, a fund of private loans that trades almost like a bond, reached $40B in about a year together with a longer version.
+C|Big Deals|It led a $40B loan for SpaceX's AI chips and put $2.6B into the company that owns the New York Yankees.
+C|Rivals May Face Tougher Rules|The boss pointed to an October 26, 2026 memo from US insurance regulators against insurers abroad that hold too little capital. He sees that as good for Apollo.
+C|What Analysts Worried About|Does the $350M of spending hurt profits? Why is Athene growing slowly while its costs for savers rise? And how much AI lending is too much?
+D|Jefferies|How will more deal fees change profit margins next year?|That the company will say more about margins on its next call.|Margins show how much of the fee growth reaches owners.
+S|One straight answer: is the 10% growth goal for Athene in 2027 counted from the higher, adjusted 2026 number? Yes, the money boss said.
+W|Fee earnings up 20% or more in 2026|On track, the boss said|g|On Track
+N|Fee earnings up 20% or more in 2027, with management fees up 15% or more
+N|Athene earnings up 10% in 2027, if its other investments return 11%
+N|About $1B of Athene earnings in the last three months of 2026
+N|About $350M of extra spending over the next 24 months
+G|Fee earnings in three months|About $652M a year ago|$802M|g
+G|Funds with a price every day|Only the safest loan funds, since June 30, 2026|All its loan funds, since September 30, 2026|g
+E|What did not change: Apollo still assumes its other investments return 11% a year over time, even though they have earned less for about five years.
+OK|652|802 divided by 1.23
+@CL
+R|g|Sales Up 5%|Colgate sold $5.37B in July to September 2026, about 5% more than a year ago. Sales grew in all four product groups and in four of its five regions.
+R|g|It Kept More After Making Products|It kept 60¢ of every $1 after making its products, 1.7 points more than a year ago. Higher prices and savings in factories beat higher costs for materials.
+R|g|Pet Food Was Strong|Hill's, its pet food business, grew 6.5% without store brand products, led by cat food and wet food.
+R|g|Poorer Countries Led|Latin America grew 6% and Asia about 5%. Brazil grew by double digits, but Mexico slowed.
+R|m|The US Is Still A Fix|Its share of US toothpaste sales got a bit better, but the boss called the US turnaround a work in progress.
+R|g|Cash For Owners|Free cash grew 7%, and it has returned $2.2B to shareholders so far this year. Profit was $751M in three months.
+C|Prices Went Up Steadily|Colgate raised prices by about 2% in the quarter, after similar rises earlier in the year.
+C|Costs Stay High|Higher costs for materials, many made from oil, should add up to about $300M this year. Tariffs should peak in the last three months of 2026.
+C|AI Helps Plan Discounts|PromoAI, its own tool, studies past discounts to see which ones pay off. It now runs in many big markets.
+C|No Word On 2027 Yet|The company will give its 2027 forecast in early 2027. It expects higher costs to last into the start of the year.
+C|What Analysts Worried About|Can Colgate keep raising prices while shoppers are squeezed? How long will high costs last? And when will the US business turn?
+D|Bank of America|What can you tell us about 2027, especially about costs?|That Colgate won't share its 2027 forecast until the first quarter of 2027. It only said costs stay high into early 2027.|Costs are the biggest risk to profits, so investors have to wait for the numbers.
+S|One straight answer: did stores cut their stock of Colgate products in North America? No, the boss said there was no real cut in the quarter.
+N|Higher costs to peak in the last three months of 2026
+N|A forecast for 2027 in the first quarter of 2027
+N|More new premium products in the US in 2027
+G|Price increases|1.6% in the second quarter of 2026|About 2% in the third quarter|g
+G|Extra costs this year|A little under $300M, it hoped last quarter|About $300M again|r
+E|What did not change: Colgate keeps spending more on ads. It sees that as the way to keep sales growing.
+OK|1.7|170 basis points
+OK|1.6|160 basis points
+@DLR
+R|g|Record Leasing|Digital Realty signed new leases that will bring in $855M of rent a year, a record for one quarter.
+R|g|Regular Companies Came Back|Leases under one megawatt plus connections, used by regular companies, hit a record $165M, 40% more than last quarter.
+R|g|Old Customers Pay More|When leases came up for renewal, rents rose almost 12%. Only 0.7% of rent was lost to customers who left, a record low.
+R|g|Profit Per Share Up 11%|Core funds from operations, the main profit measure for property companies, was $2.10 per share, 11% more than a year ago.
+R|g|A Big Backlog|Signed leases that have not started paying yet add up to $2.5B of rent a year, a record.
+R|m|Building A Lot, Borrowing More|It has 1.5 GW of data centers under construction for $22B. Its debt rose to 5.2 times its yearly profit before some costs.
+C|AI Moves Into Smaller Sites|44% of the small deals were tied to AI. One AI lab took network space in 15 of its sites in Europe.
+C|New Land, New Countries|It bought land for a 1 GW campus near Indianapolis and entered Türkiye, its 65th city.
+C|Outside Money Helps Pay|Investors promised $1.4B to a new fund that will own finished data centers in North America. It also borrowed $1.7B at about 4%.
+C|A Fast Start To The Next Quarter|By late October 2026 it had already signed 60% of last quarter's small deal total.
+C|What Analysts Worried About|Can rents keep rising faster than building costs? Are projects getting delayed? And is there room for more purchases?
+W|Core profit per share for 2026, a range $0.15 lower|Raised to $8.30 to $8.35|g|Raised
+N|Core profit of $8.30 to $8.35 per share in 2026, almost 13% more than in 2025
+N|Rent rises of 10% to 12% on renewals in 2026
+N|Spending of $4.25B to $4.75B on buildings and land in 2026, after partners pay their share
+N|Double digit growth in core profit per share in 2027
+G|Small deals and connections|A record last quarter|$165M, 40% more|g
+G|Data centers in the building pipeline|$10B at the start of 2026|$22B|g
+E|What did not change: more than 63% of what it is building is already rented out ahead of time.
+@FDX
+R|g|Profit Per Share Up 28%|FedEx earned $3.74 per share by its own measure in July to September 2026, 28% more than a year ago.
+R|g|Sales Up 12%|Sales grew 12%. Part of that came from fuel fees, which rise with fuel prices.
+R|g|Overseas Jumped|International profit rose 52% on sales 17% higher, with more packages and freight from Asia and the US.
+R|m|US Profit Grew, Margin Did Not|US operating profit rose 7%, but it kept a little less of each dollar. Higher fees for outside trucks and fuel hurt.
+R|m|Extra Costs|A new contract with its pilots cost $100M more than a year ago, and bonuses cost $75M more.
+R|g|$2B Of Shares Bought Back|Since June 2026 it bought back $2B of its own shares, and $4.3B more is approved.
+C|A New Calendar And A Smaller FedEx|This was its first call on a calendar year. FedEx Freight became its own company on June 1, 2026. FedEx kept 19.9% of it and must sell that within 24 months.
+C|Savings From A New Network|Network 2.0 merges its delivery networks. It should save nearly $1B by the end of 2026 and $2B in total by the end of 2027.
+C|Europe Is The Big Fix|FedEx wants $650M more profit from Europe by 2029, mostly from cutting costs. Overseas, it aims to keep 8¢ of every $1 as profit by 2029.
+C|A Steady Holiday Season|Its 30 biggest US customers expect about 2% more packages per day this holiday season.
+C|What Analysts Worried About|Why does profit growth slow in the last quarter of 2026? When do US margins turn up? And what will it do with its Freight shares?
+D|Goldman Sachs|Will the US margin turn up in the first half or the second half of 2027?|That the plan is still being made and the money boss won't give the timing now.|Higher truck costs hurt now, so the timing of the turn matters.
+S|One straight answer: does the 4% yearly growth goal include fuel fees? No. It is 2% more packages and 2% higher prices, without fuel.
+W|Nearly $1B of Network 2.0 savings by the end of 2026|Still expected|g|On Track
+N|Profit of $18 to $18.60 per share by its own measure in 2026
+N|About $4B of spare cash in 2026, and $6B by 2029
+N|Sales about 12% higher in 2026, about 4 points of it from fuel fees
+N|About 10% sales growth in October to December 2026
+N|$2B of Network 2.0 savings in total by the end of 2027
+G|Leftover costs from the Freight split|$350M at the start of 2026|About $250M by the end of 2026|g
+G|Extra cost of outside trucks|Smaller in July to September|About $130M in October to December|r
+@HPE
+R|g|Sales Up 50%|HPE sold $14.5B in August to October 2026, 50% more than a year ago. Juniper Networks, which it bought, is now included. Orders rose 88%.
+R|g|Servers Almost Doubled|Server sales grew 95%. Memory and parts cost more, and HPE raised its prices to match.
+R|g|Profit Doubled|Operating profit was $2.5B, up 108%. It kept 38¢ of every $1 after making its products.
+R|g|Networking Grows Steadily|Networking sales were $3.1B, 12% more, and orders rose 56%.
+R|g|AI Orders Surge|Orders for AI systems reached $4.5B, up over 130%. Orders for networking gear for AI hit a record $1.2B.
+R|m|Lots Of Parts On Hand|Inventory reached $14.1B as it bought parts early. Spare cash in the quarter was $1.9B.
+C|Parts Stay Scarce|The boss expects memory and other parts to stay short until at least the second half of 2028.
+C|Bigger Savings From Juniper|Savings from merging Juniper should reach $800M a year by fiscal 2028, up from the $450M first promised.
+C|More For Owners|The dividend rises 19% to $0.17 a share, and HPE plans about $3B of buybacks in fiscal 2027.
+C|Margins Will Come Down|As more AI servers ship and parts cost more, HPE expects to keep less of each dollar later in 2027, but more dollars in total.
+C|What Analysts Worried About|What happens if memory prices fall? Why does the cloud and AI margin drop from 18.4% to about 14%? And can networking keep up with orders?
+D|Bank of America|If memory prices go back to normal, what happens to sales and margins?|They talked about selling more units next year and did not answer the memory part.|Higher prices drove much of this year's growth.
+D|Goldman Sachs|What are the margins in storage?|That HPE does not break out storage margins.|Storage grew 34%, and nobody outside can tell how profitable it is.
+S|One straight answer: did customers order less after the elections or because loans got harder to get? No, the boss said.
+W|Savings of $450M a year from Juniper by fiscal 2028|Raised to $800M|g|Raised
+N|Sales of $59B to $63B in fiscal 2027, 27% to 35% more
+N|Profit of $5.05 to $5.35 per share by its own measure in fiscal 2027
+N|Sales of $14B to $14.6B in November 2026 to January 2027
+N|At least $5.5B of spare cash in fiscal 2027
+N|AI networking orders of $7.5B to $8B in total by the end of fiscal 2027
+G|Cloud and AI profit margin|18.4% this quarter|About 14% in fiscal 2027|r
+G|Networking profit margin|22.1% this quarter|Mid to high 20s in fiscal 2027|g
+G|Spare cash for the year|$4.5B in fiscal 2026|At least $5.5B in fiscal 2027|g
+@MELI
+R|g|Sales Up 44%|MercadoLibre took in $7.51B in July to September 2026, 44% more than a year ago. Without currency swings it grew 41%.
+R|g|Brazil Leads|Sales of goods in Brazil grew 36%. Each buyer bought 16% more items than a year ago.
+R|g|The Bank Side Keeps Growing|Mercado Pago, its payments and banking app, had 29% more active users. Loans grew 62% to $19B, and late payments stayed at 7%.
+R|r|A Thinner Slice Of Profit|Operating profit was $676M. It kept less of each dollar than last quarter, because of shipping costs and more marketing.
+R|m|Warehouses Before Orders|It added almost 20% more warehouse space before the holidays. That cost comes before the extra orders do.
+R|g|Cheaper Per Package|In Brazil, each shipment cost 5% less than a year ago, without currency swings.
+C|Selling Through Social Media|It works with over 12 million affiliates, people who post its product links on social media. Orders from them grew 240%.
+C|No Products For Outside AI Shops|For now, it won't list its products on outside AI shopping tools. It wants to build its own AI shopping helper first.
+C|A Shorter Work Week In Brazil|Brazil is moving to five work days a week. MercadoLibre switched its warehouses to five days in August 2026 and expects no big extra cost.
+C|Lower Profit On Purpose|The boss said again that it accepts thinner margins to win more shoppers and users.
+C|What Analysts Worried About|When will margins rise again? Is lending in Brazil getting riskier? And can it keep its high profits in Argentina against rivals from Asia?
+D|UBS|How much did Desenrola, a Brazilian government program to settle old debts, help this quarter?|That the effect is small and was not disclosed.|It helps to know how much of the good loan results came from a one-off.
+D|Santander|Will profits in Argentina stay higher than in the rest of the region?|That the company does not give forecasts for margins.|Argentina has been one of its most profitable markets.
+S|One straight answer: are its loans going bad faster? No. Late payments stayed at 7%, the same as last quarter and a year ago.
+N|Sales and marketing costs kept at 11% to 12% of revenue, its range for years
+N|More warehouse space every quarter, at a slower pace than in this quarter
+N|More spending on affiliates and AI
+G|Items bought per buyer|Single digit growth before the shipping change|16% growth|g
+G|Sales and marketing costs|About 11.2% of revenue last quarter|11.6%|r
+G|New warehouse space in a third quarter|About 10% a year ago|Almost 20%|m
+OK|11.2|11.6 minus 0.4
+@NU
+R|g|Record Profit|Nu, a digital bank in Brazil, Mexico and Colombia, earned a record $1.1B in July to September 2026, 31% more without currency swings. It earned 32% on its owners' money.
+R|g|143 Million Customers|It added 3.7 million customers. In Brazil it serves more than 65% of all adults.
+R|g|Cheap To Run|It spent only about 19¢ to run the business for each $1 of revenue.
+R|m|More Late Payments|Loans more than 90 days late rose to 7.3% from 6.9%. Nu says more of its loans now earn interest, which changes this number.
+R|r|A One-Time Hit|Brazil's central bank shut down some payment companies whose money Nu was owed. That cost Nu a one-time charge.
+R|g|Deposits Grew|Customers held $47.5B of deposits, 19% more without currency swings.
+C|Nu Goes To The US|On September 10, 2026, it launched Nu U.S., with a 3.5% savings rate and a no-fee card with 1.5% cash back.
+C|Mexico Is Now A Bank|Mexico had its first quarter as a full bank and reached 16.6 million customers.
+C|Careful With Loans|The boss said Nu assumes the future will be worse than the past whenever it lends.
+C|An Investor Day|Nu said it would hold its first Investor Day on December 8, 2026.
+C|What Analysts Worried About|Are Brazilians borrowing too much? Will Nu buy a big company? And can its profits from loans stay this high in 2027?
+D|HSBC|How fast will loans grow in 2027?|That Nu is not giving forecasts for next year.|Loan growth drives most of its profit.
+S|One straight answer: did Brazil's ban on sports betting change spending or late payments? No, not in any real way, the money boss said.
+W|Costs of about 20% of revenue for 2026|Now 19% to 19.5%|g|Better
+N|Costs of 19% to 19.5% of revenue in 2026
+N|Taxes of a low to mid 20% share of profit in 2027
+N|The US and global launches add at most 1 point to the cost share in 2026 and 2027
+G|Loans 15 to 90 days late|4.8% last quarter|4.9%|m
+G|What deposits cost, next to the interbank rate|88% last quarter|87%|g
+G|Money set aside for bad loans, next to loans 90 days late|244% last quarter|234%|r
+OK|88|87 plus one point
+@ROST
+R|g|Sales Up 12%|Ross sold $6.3B in August to October 2026, 12% more. Sales in stores open a year or more rose 8%, on top of 7% last year.
+R|g|More Shoppers|Most of the growth came from more purchases, not from higher prices.
+R|g|Profit Up|It earned $1.91 a share, up from $1.58. It kept 12.3¢ of every $1 as operating profit, up from 11.6¢.
+R|g|Every Region Grew|The Midwest was strongest. Every region grew at least by mid single digits.
+R|g|New Stores|It opened 41 Ross and 10 dd's DISCOUNTS stores, finishing 115 new stores this year.
+R|m|Fuel Costs Bite|Freight cost more, mostly because of fuel. That trimmed the profit forecast for the last quarter.
+C|Growth On Top Of Growth|The boss said sales grew by double digits on a two-year basis in every month of the quarter.
+C|Keeping Prices Low|Ross did not raise prices with tariffs, and the boss says rivals are now moving back toward its prices.
+C|Better Brands|New vendors now sell to Ross, sometimes at higher price points.
+C|Spending On Stores|It moves money into marketing and store staff when tests show that it lifts sales.
+C|What Analysts Worried About|Does growth slow in the last quarter? How much will fuel cost? And how high can profits go?
+D|Baird|How many of the new shoppers come back in their second year, and how often?|That he has no specific number to share. He said they look like current shoppers.|New shoppers drove the growth, so whether they stay matters.
+S|One straight answer: are rivals' price cuts hurting Ross? No, the boss said.
+W|Two-year growth of 14% in older stores this quarter|It was 15%|g|Better
+N|Sales in older stores up 4% to 5% in November 2026 to January 2027
+N|Profit of $2.16 to $2.25 a share in that quarter, against $2 a year ago
+N|Profit of $8.75 to $8.84 a share for 2026, including about $0.60 from tariff refunds
+N|$1.275B of share buybacks in 2026
+G|Two-year growth in older stores|12% in the second quarter|15% in the third|g
+G|Operating profit per $1 of sales|11.6¢ a year ago|12.3¢|g
+E|What did not change: the long term plan. 5% more stores a year, 3% to 4% growth in older stores, and double digit growth in profit per share.
+@TGT
+R|g|Sales Up 7%|Target sold $27.1B in August to October 2026, 7.1% more. Sales at stores and online open a year or more rose 5.6%, with 5% more visits.
+R|g|Toys And Trading Cards Boomed|Fun 101, its toys, games and collectibles, grew 27%. Beauty grew 9% and food nearly 7%.
+R|m|Clothes Still Weak|Clothing sales have been flat this year. Women's clothes and shoes lag. Home goods turned slightly positive.
+R|g|Profit Per Share Up|It earned $2.65 a share, up from $1.78. About $0.50 of that came from tariff refunds. Without them it grew about 21%.
+R|m|Paying More For Staff|Costs to run the business rose about 10%, for more store hours, training and bonuses.
+R|g|Online Grew 10%|Online sales grew 10%. Stores grew 4.6%.
+C|A Better Year Than Planned|Target now expects sales to grow about 6% this year, 1 point more than before.
+C|Spending More Next Year|It plans $5B to $6B for new stores, remodels and technology in 2027, up from about $5B this year.
+C|New Beauty Corners|Target Beauty Studio, a new beauty section, is now in more than 600 stores.
+C|A Better Start To November|After a softer October, sales picked up in November 2026.
+C|What Analysts Worried About|Can growth last once trading cards cool down? When do costs stop growing faster than sales? And when do clothes and home recover?
+D|UBS|How much must sales grow in 2027 for costs to grow slower than sales?|No number. The money boss pointed to this year's results and said profit grows when sales grow.|Costs rose 10% this quarter, so this decides future profits.
+S|One straight answer: how much of this year's growth in toys and collectibles came from trading cards? About 40%. Without them it still grew by double digits.
+W|Sales growth of about 5% this year|Raised to about 6%|g|Raised
+N|Sales about 6% higher in 2026
+N|Profit of $10.65 to $11.40 a share in 2026, including about $2.14 from tariff refunds
+N|About 6.2% of sales kept as operating profit in 2026
+N|$5B to $6B of spending on stores and technology in 2027
+N|About $250M of share buybacks in the last three months of 2026
+G|Growth in toys and collectibles|High teens so far this year|27% this quarter|g
+G|Inventory|8% less a year ago|$16.1B|m
