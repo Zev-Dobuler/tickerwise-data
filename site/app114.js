@@ -118,9 +118,9 @@ function earnings() { $$('#app table').forEach(t => { const hr = t.tHead ? t.tHe
 /* Grades beside the score (Zev approved December 30th, 2026, brutal scan run 4 item 3): a one-line strip under the score
    on phones (.ph-s) and inside the desktop score panel (.sp-score), on every stock tab. Tap = the full Scorecard. */
 const SCSS = `.tg-strip{display:block;margin:8px 0 0;padding:8px 10px;border:1px solid #E2E8F0;border-radius:12px;background:#fff;text-decoration:none;color:#0B1B3F;font-size:13px;line-height:1.2;cursor:pointer}
-.tg-strip .tg-st{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:#334155;margin:0 0 6px}.tg-strip .tg-st b{color:#0B1B3F}.tg-strip .tg-st span:last-child{white-space:nowrap}
+.tg-strip .tg-st{display:flex;justify-content:space-between;gap:8px;font-size:13px!important;color:#334155;margin:0 0 6px}.tg-strip .tg-st b{color:#0B1B3F}.tg-strip .tg-st span:last-child{white-space:nowrap}
 .tg-strip .tg-sg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.tg-strip .tg-si{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:0}
-.tg-strip .tg-si small{font-size:12px;color:#475569;white-space:nowrap}.tg-strip .tg-g{display:inline-block;min-width:28px;padding:3px 6px;border-radius:7px;font-weight:800;font-size:14px;text-align:center}.sp-score .tg-strip{margin-top:12px}`;
+.tg-strip .tg-si small{font-size:12px!important;line-height:1.2!important;color:#475569;white-space:nowrap;margin:0!important}.tg-strip .tg-g{display:inline-block;min-width:28px;padding:3px 6px;border-radius:7px;font-weight:800;font-size:14px;text-align:center}.sp-score .tg-strip{margin-top:12px}`;
 function stripHTML(t, g) { const ar = g[11], ir = g[8] && g[9] ? `#${g[8]} of ${g[9]} in industry` : '';
   return `<div class="tg-st"><span><b>Grades</b> · All-Round <b>${esc(ar || '—')}</b></span><span>${esc(ir)} ›</span></div><div class="tg-sg">${NAMES.map((n, i) => `<span class="tg-si">${chip(g[i])}<small>${n}</small></span>`).join('')}</div>`; }
 function strip() { const m = /^#\/stock\/([A-Z0-9.\-]+)/i.exec(location.hash); if (!m) return; const t = m[1].toUpperCase(), g = GR(t); if (!g) return;
