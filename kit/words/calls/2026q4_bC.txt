@@ -1,0 +1,212 @@
+@MMM
+R|g|Sales Grew A Little|3M sold $6.58B, up from $6.52B a year earlier. Not counting deals and currency, sales grew 3.3%.
+R|r|Phone And Screen Parts Fell|Sales of films and parts for phones, tablets and screens fell by a mid-teens percentage. The rest of that group grew about 5%.
+R|m|Home Products Were Flat|The consumer business, about 20% of sales, was flat. U.S. shoppers bought over 2% more in stores, but a few big retailers kept less on their shelves.
+R|g|It Kept More Of Each $1|Before one-time items, 3M kept 26.2¢ of every $1 as operating profit, 1.1¢ more than a year ago. Factory savings did most of the work.
+R|g|Profit Per Share Up 12%|Profit was $2.50 a share before one-time items, up 12%. Net profit was $1.37B.
+R|m|Cash|$1.2B of cash was left after factory spending. It gave $600M back to owners: $400M in dividends and $200M in share buybacks.
+C|A Deal With Amazon|3M gave Amazon the right to buy up to 3.2 million 3M shares, about 0.6% of the company. Amazon only gets them if it buys $6B of 3M data center products over seven years. 3M said Amazon has not promised to buy any amount.
+C|A New Data Center Part|EBO is a 3M part that joins light-based cables inside data centers. It brings in about $40M this year, and 3M expects $80M to $100M next year. A partner company, GSEO, will help make it, and 3M bought 4.7% of GSEO.
+C|Data Centers Overall|3M expects about $700M of data center sales this year, up from about $550M last year.
+C|Oil Costs Passed On|Oil-based materials will cost 3M $185M more this year, up from its July estimate of $150M to $175M. Price increases since the spring cover all of it.
+C|Fewer Factories|3M closed 16 factories and warehouses this year and will act on 10 more in the next 12 months.
+C|What Analysts Worried About|Many questions were about the Amazon deal and how big EBO can get. 3M would only size EBO through next year.
+D|Mizuho|Which satellite makers or projects use 3M's space materials?|That it can't talk about who it works with, only that the market is broad.|3M showed space as a growth area. Without names, it is hard to judge how big it is.
+S|One straight answer: asked if the $6B Amazon number is a promise to buy, the boss said plainly that there are no volume promises.
+N|Sales growth, not counting deals and currency, of more than 3.5% for 2026, and just over 4% in October to December 2026
+N|Profit of $9.10 to $9.15 a share for 2026, before one-time items
+N|About $4.8B of cash left after factory spending in 2026
+N|A formal 2027 forecast in January 2027
+G|Its profit forecast for 2026|$8.95 to $9.10 a share|$9.10 to $9.15 a share|g
+G|Kept of every $1 as operating profit|25.1¢ a year ago|26.2¢|g
+G|Extra oil costs this year|$150M to $175M|$185M|r
+OK|25.1|26.2 this quarter minus the 1.1 point gain
+@MNST
+R|g|Sales Up 16.7%|Monster sold $2.56B, up from $2.20B a year earlier, with growth in every region.
+R|g|Abroad Did Best|Sales outside the U.S. grew 28.1%. They are now 47% of all sales, up from 43% a year ago.
+R|g|Home Market Grew Too|Sales in the U.S. and Canada grew 9.5%.
+R|r|It Kept Less Of Each $1|It kept 54.7¢ of every $1 after making its drinks, down from 55.7¢. Cans cost more, and sales abroad keep less per $1.
+R|m|Profit Grew Slower Than Sales|Operating profit rose 6.4%, to $718.7M, because running costs jumped to $682M from $549.1M. Profit per share was 29¢, up from 27¢.
+R|r|Alcohol Shrank|The beer and alcohol brands sold $28.5M, 13.6% less than a year ago.
+C|Energy Drinks Keep Growing|Store data showed U.S. energy drink sales up 12.4% in the 13 weeks to October 24, 2026. The Americas chief said recent weeks were over 15%.
+C|Aluminum Is The Big Cost|Raw aluminum is up 36% in a year, and import taxes pushed can prices up further. Monster expects can costs to keep rising a little until at least early 2027.
+C|Higher Prices|Monster raised U.S. prices on November 1, 2026, and some prices in Europe. It expects few lost sales.
+C|October Started Well|October 2026 sales were about 11.6% higher than a year before, not counting the alcohol brands.
+C|What Analysts Worried About|Several asked about the shrinking share of each $1 Monster keeps, and whether U.S. growth is slowing.
+D|Bank of America|How much of the lower share kept per $1 comes from faster growth abroad?|That the boss did not have the numbers in front of him, and that analysts could work it out or call later.|This is the main reason Monster gives for lower margins. A number would show how much is mix and how much is cost.
+S|One straight answer: asked about new products, the boss admitted Monster may have launched too many in 2026, and said 2027 will be quality over quantity.
+N|Can costs rising a little through at least early 2027
+N|U.S. prices up from November 1, 2026, with few lost sales expected
+N|More price increases in some European markets in October to December 2026
+G|Kept of every $1 after making drinks|55.7¢|54.7¢|r
+G|Share of sales outside the U.S.|43%|47%|g
+G|Profit per share|27¢|29¢|g
+E|What did not change: Monster still says that selling more abroad means keeping less of each $1.
+@MPC
+R|g|Sales Jumped|Marathon sold $56.03B, up from $34.81B a year earlier, as fuel prices and refining profits soared.
+R|g|Refineries Ran Full|Its refineries ran at 100% of capacity, nearly 3.2 million barrels a day, a record for the season.
+R|g|A Huge Profit|Net profit was $7.45B, or $26.93 a share. Earnings before interest, taxes and wear on equipment were $11.7B, up $8.5B from a year ago.
+R|g|Each Barrel Paid Well|The refining business earned $34.15 for every barrel it processed, before interest, taxes and wear.
+R|g|Cash To Owners|It returned $3.3B, mostly $3B of share buybacks, and raised its dividend 10%.
+C|Selling Two Refineries|It is selling the St. Paul Park and Mandan refineries and their pipelines to CVR Energy for $4.2B. Marathon gets $3.4B, and the rest goes to MPLX, its pipeline partner company.
+C|The World Is Short Of Refineries|About 10 million barrels a day of refining is offline, around 3 million more than normal, because of the Persian Gulf conflict and attacks on Russian plants. Marathon expects high profits until at least mid-2027.
+C|Cheap Canadian Oil|Heavy Canadian oil sells far below U.S. oil. Marathon buys a lot of it and expects to run record amounts in October to December 2026.
+C|Gulf Coast Projects|New units at Galveston Bay and Garyville should start by the end of 2027. One will turn 90,000 barrels a day of cheaper high-sulfur diesel into cleaner, pricier diesel.
+C|What Analysts Worried About|Many asked what Marathon will do with its growing cash, $12.3B at the end of September before the sale money. The answer: buybacks and Gulf Coast projects.
+S|One straight answer: asked if the sale money will be taxed, the finance chief said yes, for the refinery part.
+N|High refining profits through at least mid-2027
+N|Gulf Coast projects working by the end of 2027
+N|$3.1B a year in payments from MPLX, more than its dividend and building costs
+N|Less planned repair work in 2027 than in 2026
+G|Sales against a year ago|$34.81B|$56.03B|g
+G|Earnings before interest, taxes and wear|$3.2B a year ago|$11.7B|g
+OK|3.2|11.7 minus the 8.5 increase the company gave
+@MRNA
+R|g|Sales Up 29%|Moderna sold $1.3B, mostly COVID vaccines, 29% more than a year ago. About 60% came from the U.S.
+R|g|A Profit Instead Of A Loss|It earned $162M, or 38¢ a share. A year ago it lost 51¢ a share.
+R|g|Less Research Spending|Research spending fell 27%, to $583M, as old vaccine studies wound down.
+R|m|Making Vaccines Cost More|Making them cost $318M, 24¢ of every $1 of sales. That is 54% more than a year ago, mostly because it sold more.
+R|g|More Cash|Cash and investments rose to $8B, from $6.9B in June. A $3B loan that pays no interest and can turn into shares brought in about $2.6B, while a $950M court settlement went out.
+C|Better Forecast For 2026|Moderna now expects sales to grow 15% to 25% this year, up from up to 10%. Part of the strong quarter was shipments that moved between the summer and fall quarters.
+C|A Skin Cancer Vaccine Works|In a large study, intismeran, a custom cancer vaccine made with Merck, cut the risk of melanoma coming back or death by 42% after surgery. Moderna plans to file for approval this year.
+C|Kidney Cancer Is Next|Results from a kidney cancer study could come at the end of 2026 or early 2027.
+C|Stomach Bug Vaccine On Hold|The norovirus vaccine missed its early success goal. Moderna will talk to regulators before doing more.
+C|What Analysts Worried About|Most questions were about the cancer vaccines: the kidney cancer study, the price, and the filing. Moderna gave few details.
+D|Bank of America|How much of the higher forecast is just timing, and does it take sales from 2027?|It said growth was broad, in the U.S. and abroad, but gave no number for timing.|If sales moved out of 2027, next year starts from a weaker place.
+D|UBS|Do the public kidney and bladder study plans use the same statistics as the melanoma study?|That it was not aware of those plans and would pass.|The answer shapes how hard it is for the next studies to succeed.
+D|RBC|Are deaths and relapses in the kidney cancer study coming in as you expected?|"We don't comment on that."|The timing of those events decides when results arrive.
+N|Sales growth of 15% to 25% in 2026
+N|Research spending of $2.7B in 2026, $200M less than planned
+N|Cash and investments of $8.1B to $8.3B at the end of 2026
+N|A filing for approval of the melanoma vaccine in 2026, with approval hoped for in 2027
+G|Sales growth forecast for 2026|Up to 10%|15% to 25%|g
+G|Profit per share|Loss of 51¢ a year ago|38¢|g
+G|Cash and investments|$6.9B in June|$8B|g
+@MRSH
+R|g|Sales Up 8%|Marsh sold $6.86B, up from $6.35B a year earlier. Not counting deals and currency, growth was 5%.
+R|m|Insurance Broking Grew Slowly|The insurance broking side sold $4.2B, up 3% on that same basis. Prices for business insurance fell 5%, which means smaller fees.
+R|r|Reinsurance Fell|The reinsurance business, which places insurance for insurance companies, shrank 6%.
+R|g|Consulting Boomed|Management consulting grew 14%. Some success fees came earlier than planned.
+R|m|Profit|Profit was $2.03 a share before one-time items, up 10%. On standard accounting it was $1.69. Margins were flat.
+C|A Bigger Savings Plan|A cost program called Thrive should now save $600M, up from $400M. It will cost about $750M, with most steps taken by the end of 2028.
+C|Prices Keep Falling|Marsh expects falling insurance prices to last through the January 1, 2027 renewals. That helps clients but slows Marsh's growth.
+C|Buybacks|It bought back $500M of stock in the quarter and $2B this year. It plans to put about $5.5B to work in 2026 on dividends, purchases and buybacks.
+C|AI Inside The Firm|Marsh built its own AI tool, LenAI, and adds new tools every week. The boss said it is still early.
+C|What Analysts Worried About|Many asked about AI: whether it will cut costs, push consulting prices down, or replace old work.
+D|KBW|How much did the early success fees add to sales and profit?|That they were a factor but not most of the growth. No number.|Without it, you can't tell how much of the 14% will repeat.
+D|Wells Fargo|How much did deals and data center work add to U.S. and Canada growth?|That it would not give exact numbers.|If one hot area drove growth, it may not last.
+N|Growth, not counting deals and currency, similar to 2025 for 2026, with wider margins
+N|Thrive savings of $600M, with most steps taken by the end of 2028
+N|About $5.5B put to work in 2026 on dividends, purchases and buybacks
+N|Consulting growth in the high single digits for 2026, about flat in October to December
+G|Thrive savings goal|$400M|$600M|g
+G|Sales against a year ago|$6.35B|$6.86B|g
+@MSI
+R|g|Sales Up 12%|Motorola Solutions sold a record $3.38B, up from $3.01B. $211M of that came from companies it bought.
+R|g|Record Orders|Orders grew over 20%. Signed work still to deliver reached $16.6B, about $1B more than three months earlier.
+R|g|It Kept More Of Each $1|Before one-time items, it kept 32.5¢ of every $1 as operating profit, 2¢ more than a year ago, even with costlier parts.
+R|m|Two Profit Numbers|Profit was $4.69 a share before one-time items, up 16%. On standard accounting it was $3.06, down from $3.33, because of an $87M charge: it owes more to the sellers of Silvus since Silvus did so well.
+R|g|Drone Radios Sell Well|Silvus, which makes radios that link drones and troops, sold near $300M this quarter.
+C|Forecast Raised Again|It now expects 2026 sales of about $13.05B and profit of $17.94 to $17.99 a share. This is its third raise this year.
+C|A First Look At 2027|The boss expects about $14.25B of sales in 2027, with faster growth and wider margins.
+C|Memory Chips Cost More|Memory chips will cost about $150M this year, up from about $50M in 2025. That could double in 2027.
+C|New Purchases|It bought D-Fend, which stops hostile drones. It should add about $45M this year and grow 40% to 50% in 2027. Silvus should grow about 30% in 2027.
+C|What Analysts Worried About|Many asked why the yearly raise was smaller than the quarter's beat, and about chip costs.
+D|Truist|Did some sales move from October to December into this quarter, given the small raise?|That the forecast is a prudent view and would include its best final quarter ever. No yes or no.|If sales were pulled forward, the last quarter has less room.
+S|One straight answer: asked about memory chips, the boss gave numbers: about $50M in 2025, about $150M in 2026, maybe double in 2027.
+N|2026 sales of about $13.05B
+N|Profit of $17.94 to $17.99 a share for 2026, before one-time items
+N|About $14.25B of sales in 2027, with wider margins
+N|$3.05B of cash from operations in 2026
+N|Silvus sales up about 30% in 2027
+G|2026 sales forecast|$12.975B|$13.05B|g
+G|2026 profit forecast|$17.62 to $17.72 a share|$17.94 to $17.99 a share|g
+G|Kept of every $1 as operating profit|30.5¢ a year ago|32.5¢|g
+G|Memory chip costs|About $50M in 2025|About $150M in 2026|r
+OK|30.5|32.5 this quarter minus the 2 point gain
+@NOC
+R|g|Sales Up 7%|Northrop Grumman sold $11.1B, with growth in all four parts of the company.
+R|g|Planes Grew Most|Aircraft sales rose 14%, on F-35 work and the new B-21 bomber. Defense Systems grew 12%.
+R|m|Space And Mission Systems Grew Slowly|Both grew 2%.
+R|g|Profit|The business units kept 12.1¢ of every $1 as profit. Profit was $7.89 a share, up 3%, held back by lower gains on investments.
+R|g|Record Order Book|It won over $16B of new orders, 1.5 times what it billed. Its backlog reached a record $110B, up 20%.
+C|A Higher Profit Forecast|Northrop raised its 2026 profit forecast by 70¢ a share. It still expects 2026 sales of $43.75B to $44.25B.
+C|2027 Should Grow Faster|It expects 5% to 7% sales growth in 2027, faster growth again in 2028, and $3.3B to $3.7B of cash left over in 2027.
+C|Spending Big On The B-21|It expects about $2.1B of spending on factories and equipment in 2027, much of it to build the B-21 bomber faster.
+C|Chips For Sale|Northrop showed a tiny new chip called FORTITUDE and its quantum chip work. It may keep, share or split off its chip business.
+C|What Analysts Worried About|Many asked about growth in 2027 and 2028, and the risk of more losses on the fixed-price B-21.
+D|Deutsche Bank|How much would it cost to grow the chip business alone?|That it is too early to say.|It could become a new spending need.
+S|One straight answer: asked if faster growth in 2028 means 8% or more, the boss said she would not go that far, but growth will be higher than in 2027.
+N|2026 sales of $43.75B to $44.25B
+N|2026 cash left over of $3.1B to $3.5B
+N|2027 sales growth of 5% to 7%, with slightly wider margins
+N|2027 cash left over of $3.3B to $3.7B
+N|Double international sales by 2031
+G|Sales against a year ago|$10.42B|$11.12B|g
+G|2026 business unit profit forecast, middle of the range|$4.925B|$4.99B|g
+OK|4.99|middle of the new $4.94B to $5.04B range
+OK|4.925|4.99 minus the $65M raise
+@NOW
+R|g|Sales Up 21%|ServiceNow sold $4.11B, up from $3.41B. Subscription sales were $3.988B, up 20.5% not counting currency.
+R|g|Signed Work Grew|Signed contracts for the next 12 months reached $13.65B, up 21%. All signed work totals $30B.
+R|g|AI Sales Speed Up|New yearly AI contracts grew 65%. It signed 19 deals worth over $5M a year each, up 135%.
+R|g|Profit Beat Its Plan|Before one-time items, it kept 32.5¢ of every $1 as operating profit, 1.5¢ more than it had planned.
+R|m|Standard Accounting Is Lower|On standard accounting, operating profit was $0.39B and net profit $0.28B.
+C|Signed Work Will Grow Slower|For October to December, ServiceNow expects signed work for the next 12 months to grow 18.5%. It says customers renewed early, more government buyers run it on their own computers, and accounting rules leave some out.
+C|Setup Help For Big Customers|For some large deals it now includes help setting up AI. Those dollars count as services, not subscriptions, which cuts subscription growth by about 0.25 points this quarter and 0.5 points next quarter.
+C|AI Saves It Money Too|It says using its own AI tools saved over $1B, so it hires fewer people for support jobs.
+C|What Analysts Worried About|The shares fell after the report. Analysts asked why the yearly forecast rose less than the beat, and when AI will lift overall growth.
+D|Morgan Stanley|When will AI growth turn into faster growth for the whole company?|The boss said the business has never been in better shape. The finance chief pointed to a 2030 goal. No date.|AI is the main reason to expect faster growth. Without a date, it is hard to check.
+S|One straight answer: asked why it did not raise the yearly forecast by the full beat, the finance chief gave the reasons and their size.
+W|$1.5B of yearly AI contracts by the end of 2026, raised in May 2026|Raised again to $1.7B or more|g|Ahead
+N|Subscription sales of $4.245B to $4.255B in October to December 2026, up 21.5%
+N|Signed work for the next 12 months up 18.5% in October to December 2026
+N|Cash left over of 36¢ of every $1 of sales in 2026
+N|$1.7B or more of yearly AI contracts by the end of 2026
+G|AI contract goal for the end of 2026|$1.5B|$1.7B or more|g
+G|Growth of signed work for the next 12 months|21% this quarter|18.5% expected next quarter|r
+G|Cash left over per $1 of sales, 2026 goal|35¢|36¢|g
+OK|0.25|the finance chief said 25 basis points, which is 0.25 points
+OK|0.5|the finance chief said 50 basis points, which is 0.5 points
+@PNC
+R|g|Profit Of $2.1B|PNC earned $2.08B, or $5.09 a share before one-time items. That is a return of more than 18% on owners' money.
+R|g|Loans Grew Fast|Average loans grew $9B in three months, to $372B. Business loans rose 4%, and half of all the growth came in the last two weeks of September.
+R|m|Revenue Dipped From Last Quarter|Revenue was $6.6B, 5% less than the quarter before. Leaving out one-time items, it fell 1%. Against a year ago, revenue rose from $5.92B to $6.56B, helped by the FirstBank purchase.
+R|m|A Thinner Lending Margin|The gap between what it earns on loans and pays for money slipped to 2.94%, down 0.02 points. Safer loans pay less.
+R|g|Costs Fell|Costs fell 8%, to $3.8B. It gave $1.4B back to owners: about $800M in dividends and $560M in buybacks.
+C|Loans Beat Its Plans|Loans grew $47B in nine months, 14%. About $15B came with FirstBank and over $30B on its own.
+C|Rates Up Again|PNC expects the Fed to raise rates in December 2026 and March 2027, to 4.25% to 4.5%.
+C|Next Year's Interest Income|The finance chief said 2027 interest income will beat the pace PNC ends 2026 at, as old low-yield bonds are replaced.
+C|No Big Mergers|The boss does not want a big purchase now, because it would slow PNC's work on AI.
+C|What Analysts Worried About|Many asked about the thinner margin, and whether higher rates will slow borrowing. The boss said not yet.
+S|One straight answer: asked what its capital ratio would be if bond losses counted, the finance chief said it would drop to the low 9s, still above 9%.
+N|For 2026: average loans up about 13.5%, interest income up 15.5%, revenue up about 13.7%, costs up about 9.5%
+N|A lending margin of 3% or more in October to December 2026
+N|Cost cuts of $350M in 2026
+N|Capital markets fees up about 15% in October to December 2026 against this quarter
+N|About $250M of loans written off in October to December 2026
+G|Revenue against a year ago|$5.92B|$6.56B|g
+G|Lending margin|2.96% last quarter|2.94%|r
+G|Average loans|$363B last quarter|$372B|g
+OK|2.96|2.94 plus the 0.02 point drop
+OK|363|372 minus the $9B growth
+@PSX
+R|g|Sales Jumped|Phillips 66 sold $50.54B, up from $34.52B a year earlier.
+R|g|A Big Profit|Profit was $5.6B, or $14.08 a share before one-time items.
+R|g|Refineries Ran Hard|Its refineries ran at 98%, and 41% of what they made was diesel and jet fuel, a record for the season.
+R|g|Pipelines Were Full|It handled over 1 million barrels a day of gas liquids, and its export dock ran at 105% of its rated size.
+R|g|Cash Came In|$7.3B of cash came from operations. It cut debt by $2B, to $18.5B.
+C|Two Dividend Raises|It raised the dividend twice in 2026, to 10.8% above late 2025. The finance chief said high single digit yearly growth in the dividend per share is reasonable.
+C|Catching Up On Payouts|Its goal is to return over 50% of cash from operations to owners. It was at 40% through September and plans more than 50% in October to December.
+C|A New Pipeline|The Western Gateway pipeline will cost Phillips $2.5B, mostly spent from 2027 to 2029, with 2028 the heaviest year.
+C|A Strong Market Ahead|Its marketing chief expects strong refining profits through most of next year, because of the wars in Iran and Ukraine.
+C|What Analysts Worried About|Many asked how long high fuel profits will last and how much cash will go to buybacks.
+S|One straight answer: asked about dividend growth, the finance chief named a pace: mid to high single digits per share each year.
+N|Return over 50% of cash from operations to owners for 2026
+N|Debt down to $17B
+N|Planned repair costs of $140M to $170M in October to December 2026
+N|Two chemical plants in full operation in 2027
+N|Midstream profit growing about 5% a year
+G|Share of cash returned to owners this year|33% through June|40% through September|g
+G|Debt|$20.5B|$18.5B|g
+OK|20.5|18.5 plus the $2B paid down

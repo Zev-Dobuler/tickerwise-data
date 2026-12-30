@@ -1,0 +1,226 @@
+@PWR
+R|g|Sales Jumped 57%|Quanta, which builds power lines, substations and power plants, took in $12B. A year ago it was $7.6B.
+R|g|Profit Grew Even Faster|Profit per share, before some costs, was $6.06, up 82%. It kept about 12¢ of every $1 of sales as profit before interest, taxes and wear on equipment.
+R|g|A Record Pile Of Signed Work|Work that is signed but not yet done reached about $64B. That is $10B more than at the end of June, with growth in every main market.
+R|g|Record Cash|It brought in $1.2B of spare cash after paying for equipment, a record for one quarter. It ended with $2.3B in the bank.
+R|m|It Keeps Hiring|It has about 95,000 workers and added 25,000 to 26,000 this year. Training costs money, but the boss said it now starts to pay off.
+C|The Year Looks Bigger|Quanta now expects 2026 sales of $41.3B to $41.6B, about $1.9B more than it said before. Profit per share should be $17.90 to $18.30, before some costs.
+C|More Work Than It Can Take|The boss said data center customers have so much planned that Quanta can't even take on 25% to 30% of it. He said new requests come in faster than ever in his career.
+C|Waiting On Parts, Not People|The boss said growth now depends more on the makers of poles, wires and transformers than on workers. Quanta bought a pole factory this quarter and is adding factories in 10 states.
+C|Steady Margins On Purpose|In its work for power companies, the boss said it will keep profit at 10% to 12% of sales by design, to be fair to the people who pay power bills.
+C|What Analysts Worried About|Could data center projects slip or stop? What limits growth in 2027: customers, workers or parts? And why can't profit margins rise like those of rivals?
+S|One straight answer: when do the big new power line projects get signed? The boss expects good bookings in about the first half of 2027, with Texas and Ohio likely first.
+N|Sales of $41.3B to $41.6B in 2026
+N|Profit per share of $17.90 to $18.30 in 2026, before some costs
+N|Spare cash of $2.5B to $3B in 2026, a record
+N|Strong double digit growth in profit per share again in 2027
+N|The goal of 15% to 20% yearly growth in profit per share through 2030
+G|Signed work not yet done|About $54B at the end of June|About $64B|g
+G|Sales in three months|$7.6B a year ago|$12B|g
+G|Profit per share, before some costs|$3.33 a year ago|$6.06|g
+E|What did not change: Quanta wants to grow by doing more work, not by charging more. The boss said margins will rise only a little over time.
+OK|54|64 minus 10
+@RCL
+R|g|Sales Up 9%|Royal Caribbean took in $5.59B. It had 8% more room on its ships, and each passenger day brought in a bit more, 0.6%.
+R|g|Better Than It Promised|Profit per share, before some items, was $6.57, 26¢ more than the middle of its forecast. Last minute bookings were stronger than expected, mostly in Europe and the Caribbean.
+R|g|Big Profit|Net profit was $1.73B. Before interest, taxes and wear on the ships, it kept 45¢ of every $1.
+R|m|Costs Fell A Little|Costs per passenger day, without fuel, fell 1.8%. Part of that was only timing: some costs move into the last three months of the year.
+R|r|Fuel Costs More|It now expects to spend about $1.35B on fuel this year. The boss said that at the fuel prices of the start of its plan, 2027 profit would beat the goal by about a dollar per share.
+C|Half Of Sandals|It agreed to buy 50% of Sandals and Beaches, all inclusive beach resorts in the Caribbean, for about $3B. The deal should close early in 2027.
+C|Why Resorts?|About 30% of its guests also took all inclusive beach holidays in the last two years. Today it gets only 20% to 25% of what its guests spend on vacations each year.
+C|2027 Bookings Run Hot|Since July, bookings grew by a mid teens percent from a year ago. Bookings for 2027 sailings grew by a high teens percent, at record prices.
+C|About $20 Per Share In 2027|The bosses still expect profit per share around $20 in 2027 if fuel follows today's forward prices. Sandals and buybacks are not in that number.
+C|What Analysts Worried About|Are people booking later because money is tight? What does the Sandals deal really add? And how much will prices per trip rise next year?
+D|Wells Fargo|Is the high teens growth in 2027 bookings compared with a year ago or with last quarter, and are prices up too?|That it is just a way to show how demand has grown, and that customers will pay more. No clear answer to the first part.|It was a new way of counting, so it is hard to compare without knowing what it measures.
+D|Mizuho|How many of its guests who take all inclusive holidays already go to Sandals, and the other way around?|"A good portion," with room to grow. No number.|This overlap is the main reason given for the $3B deal.
+D|UBS|Could it own more than 50% of Sandals later?|The boss said he will not get into future ownership.|It is a big new business, and nobody knows if it stays at half.
+W|Prices per passenger day up 4.2% to 4.7% in the last three months of 2026, as said in July|Still 4.2% to 4.7%|g|Kept
+N|Profit per share of $17.85 to $17.95 for 2026, before some items, 14% more than last year
+N|Profit per share of $3.48 to $3.58 in the last three months of 2026
+N|4.5% more room on its ships in 2027
+N|Closing the Sandals deal early in 2027
+G|Sales in three months|$5.14B a year ago|$5.59B|g
+G|Profit per share, before some items|$6.31 in the middle of its forecast|$6.57|g
+E|What did not change: the goal of 20% yearly growth in profit per share by 2027. The bosses said they are still on track despite fuel.
+OK|6.31|6.57 minus 0.26
+@SHW
+R|g|Sales Grew About 8%|Sherwin-Williams, the paint maker and store chain, took in $6.86B, up from $6.36B a year ago. Higher prices did most of it, and Suvinil, a Brazilian paint maker it bought, added more.
+R|g|Paint Stores Grew|Its own paint stores sold a mid single digit percent more. Paint for factories, bridges and big buildings grew by a mid teens percent.
+R|r|Home Painters Bought Less|In the part that sells through stores like Lowe's, the amount sold fell by a mid single digit percent. People who paint their own homes still hold back.
+R|r|Costs Rose Faster Than Prices|Raw materials, shipping and fuel cost more. Profit per share, before some items, grew only about 1%. The boss said turning sales into profit was "below our standards."
+R|m|It Kept About 48¢ Of Every $1|After making the paint, it kept $3.28B. Net profit was $821M.
+C|An 8% Price Rise|Prices in its stores went up 8% on September 1st, 2026. The bosses said it works as planned and will fully show in the first half of 2027.
+C|Cost Cuts|Cuts should save about $25M this year and about $75M in 2027.
+C|No Help Expected From Housing|The money boss said the 2027 plan assumes things stay "softer for longer." It does not count on more home sales.
+C|More Stores Again|It plans 80 to 100 more stores a year from 2027, after closing some this year.
+C|What Analysts Worried About|When will prices catch up with costs? Will there be another price rise in January? And how weak are people who paint their own homes?
+D|Melius Research|How much of the sales growth came from higher prices, and how much from selling pricier products?|That the company generally does not break that out.|Without it, readers cannot tell how much of the growth is just higher prices.
+D|RBC|How much will prices rise across the company in 2027?|The money boss said he will not give a company wide percentage.|Raw materials should cost a low to mid single digit percent more, so price rises matter a lot.
+D|Deutsche Bank|Should we expect the usual price rise on January 1st, 2027?|The boss said they are not announcing anything today, and will raise prices if they need to.|Paint stores usually raise prices in January, so this shapes next year's profit.
+N|Profit per share of $11.85 to $12.15 for 2026, before some items
+N|About $75M of cost savings in 2027
+N|80 to 100 more stores a year from 2027
+N|Raw materials up a low to mid single digit percent in 2027, mostly in the first half
+G|Sales in three months|$6.36B a year ago|$6.86B|g
+G|Profit per share forecast for 2026|Middle of the range $12|$11.85 to $12.15, same middle|m
+E|What did not change: the middle of its 2026 profit forecast, $12 per share.
+@SNDK
+R|g|Sales Almost Five Times Bigger|Sandisk, which makes flash memory chips that store data, took in $11B in the three months to early October 2026. That is 378% more than a year ago and 23% more than the quarter before.
+R|g|Data Centers Lead|Sales for data centers were $4.8B, up 61% from the quarter before. The boss said that is about 17 times more than a year ago.
+R|g|It Kept 85¢ Of Every $1|After making the chips, it kept 85.1% of sales, before some costs. Profit per share was $49.51.
+R|m|Devices Mixed|Sales for phones, PCs and other devices were $5.8B, up 7%. Memory cards and drives sold to shoppers fell 29% to $397M, as prices rose.
+R|g|Big Buybacks|It made $5.7B of spare cash and spent $5B buying back its own shares.
+C|Long Deals With Big Buyers|Sandisk signs multi year deals with big customers. About 50% of its chips for 2027 and about two thirds for 2028 are already promised that way, and 95% of these deals are with very safe borrowers.
+C|Customers Want More|The boss said customers found they need more storage than they thought, and some came back for a second deal.
+C|A Stock Split|The board approved an 8 for 1 split. Trading at the new share count was set to start on November 20, 2026.
+C|All Spare Cash Goes Back|The boss said 100% of spare cash goes back to shareholders, and the company stays free of debt.
+C|What Analysts Worried About|How long can prices keep rising? Will it sign more long deals? And how fast will new kinds of memory for AI, like HBF, bring in money?
+D|Melius Research|Are PC makers, who are short of memory, now asking for long deals?|That it cannot talk about specific customers, but the deals are open to anyone.|PC makers' deals would change who Sandisk depends on.
+D|BNP Paribas|Can it reach a low to mid teens share of data center storage in 2027?|The boss said he tries hard not to put share goals out there.|Data centers are now the biggest part of its growth.
+S|One straight answer: are AI customers having money trouble? The money boss said no, and that demand is, if anything, getting stronger.
+N|Sales of $12.2B to $12.6B next quarter
+N|Keeping 84.5% to 85.5% of sales after making the chips, before some costs
+N|Profit per share of $55 to $57 next quarter, counted before the split
+N|Spending on factories of a mid single digit percent of sales this fiscal year
+N|Data center demand for storage up about 40% in 2027
+G|Kept after making the chips|84.6% last quarter|85.1%|g
+G|Data center sales|About $3B last quarter|$4.8B|g
+G|Sales to shoppers|About $560M last quarter|$397M|r
+E|What did not change: the plan to make a mid to high teens percent more chips each year. The boss said there is no rush to newer chip designs.
+OK|3|4.8 divided by 1.61
+OK|560|397 divided by 0.71
+@SPG
+R|g|More Rent Coming In|Simon, the biggest US owner of malls and outlet centers, took in $1.81B, 13% more than a year ago.
+R|g|Cash Profit Per Share Up 4.7%|Its main profit measure for property owners, before some items, was $3.37 per share, up from $3.22.
+R|g|Shoppers Spent More|Stores in its malls and outlets sold $852 per square foot over a year, up 14.8%. Sales at the same stores grew 4.9% this quarter.
+R|g|Nearly Full|96.5% of its mall and outlet space was rented. That ties its best level since 2016.
+R|g|Better Deals For Simon|It signed about 1,200 leases. Starting rents on new deals are 17% higher this year, while the money it gives tenants to fix up stores fell 10%.
+C|A Seattle Buy|It agreed to buy University Village, an open air shopping center in Seattle. The boss said it adds a little to profit next year.
+C|A New Center Near Nashville|It will start building Sagefield, with over 80 shops on 100 acres. It should open by the end of 2028.
+C|Building Pays About 9%|It is building $1.2B of projects that should earn about 9% a year, with about $4B more in its plans.
+C|A Higher Dividend|The dividend is $2.30 per share for the last quarter of 2026, 4.5% more than a year ago.
+C|What Analysts Worried About|How much growth is left with malls nearly full? Do higher interest rates hurt? And what did it pay for the Seattle center?
+D|UBS|What yearly return does University Village earn at the price paid, and later on?|The boss said that, based on the agreement, he cannot give any detail on pricing.|Without a price, nobody can judge if it was a good buy.
+D|JPMorgan|What will Sagefield cost, and what return does it expect?|The boss said he does not feel comfortable saying the cost. The return is in line with its other projects.|It is a big project built from scratch.
+D|Ladenburg|How much of the rent from signed leases that have not opened yet comes from its big rebuilds?|The money boss said they won't go into the pieces.|That rent is a big part of next year's growth.
+W|Main profit measure of $13.20 to $13.30 per share for 2026|Now $13.30 to $13.40|g|Raised
+N|Main profit measure of $13.30 to $13.40 per share for 2026
+N|Sagefield open by the end of 2028
+N|Buying back the last 450,000 or so shares it handed out in the Taubman deal
+N|More details on 2027 early next year
+G|Main profit measure per share|$3.22 a year ago|$3.37|g
+G|Rented mall and outlet space|96.4% a year ago|96.5%|g
+G|Rent from signed leases not open yet, share of rent|3.1% last quarter|2.9%|m
+OK|13.20|13.30 minus the 0.10 raise
+OK|96.4|96.5 minus 10 basis points
+OK|3.1|310 basis points
+OK|2.9|290 basis points
+@TT
+R|g|Orders Up 20%|Trane, which makes heating and cooling systems for buildings, homes and trucks, got 20% more new orders. Orders for big systems used in large buildings and data centers rose over 40%.
+R|g|Sales Up 16%|Sales were $6.76B. Without deals and currencies, they grew 16%, with growth in every region.
+R|g|Profit Up 25%|Profit per share, before some items, grew 25%. Without a 10¢ tax help that was only timing, it grew 23%.
+R|g|Homes Surprised|Home heating and cooling sales and orders both grew about 20%. That beat the company's own plan.
+R|m|Prices Rose Less Than Hoped|Prices rose only about 0.5%, while parts, metals and fuel cost more. In China, prices fell about 1%.
+C|A Record Backlog|Orders not yet delivered reached $12.5B, up more than 70% from a year ago. Over $8B of it is for 2027 and later.
+C|Not Worried About Lumpy Orders|Orders in the Americas slowed from last quarter. The boss said data center orders are big and lumpy, and that it now tracks 1,700 big projects, up from 1,400.
+C|Buying A Parts Maker|It is buying Cancoil, which makes coils for large cooling machines. Trane already bought about 40% of what Cancoil makes.
+C|Truck Cooling Comes Back|Orders for Thermo King, its truck and trailer cooling business, rose over 30% in the Americas. It expects a recovery in 2027.
+C|What Analysts Worried About|Are orders slowing? Can prices beat rising costs? And how long will the war in the Middle East hurt that business?
+S|One straight answer: how much of the backlog is for 2027 and later? Over $8B, up from about $6B last quarter.
+W|Prices up 1.5 points in 2026|Now about 1 point|r|Lower
+N|Profit per share of $15.20 to $15.30 for 2026, before some items
+N|Sales growth of about 11% for 2026, without deals and currencies
+N|Profit per share of about $3.40 to $3.50 in the last three months of 2026
+N|Prices up about 1.5 points in the last three months of 2026
+N|More than $3.4B put to use in 2026 for buybacks, dividends and deals
+G|Backlog for 2027 and later|About $6B last quarter|Over $8B|g
+G|Price rise for 2026|1.5 points|About 1 point|r
+G|Profit kept from each extra $1 of sales, 2026|25¢ or more|Low 20s¢|r
+E|What did not change: the 2026 profit forecast of $15.20 to $15.30 per share.
+OK|0.5|50 basis points
+@UPS
+R|g|Sales Up 6.7%|UPS took in $22.9B. Sales grew in all three parts of the company.
+R|g|US Profit Up 14%|The US business made over $1B, 14.3% more than a year ago. It kept 7¢ of every $1 as profit, up from 6.4¢.
+R|m|Fewer Packages, Better Ones|US packages per day fell 3.3%, because UPS chose to carry far fewer for Amazon. Packages from small and mid sized firms grew 3.7%.
+R|g|Each Package Pays More|Money per US package rose 6.1%. About half came from fuel charges, and half from prices and better customers.
+R|m|Abroad: Less Volume, More Profit|International packages per day fell 8.7%, but profit rose to $746M. It kept 14.9¢ of every $1.
+R|r|A Write Down|It took a $182M charge, because a supply chain business is worth less than it paid.
+C|Peak Season|The biggest customers expect about 25% more packages per day in the last three months than in this quarter. Because of Amazon, the total will still be slightly lower than a year ago.
+C|$3B Of Cost Savings|It saved $1.8B so far and still expects the full $3B. About 1,600 drivers took a buyout and left by the end of September.
+C|Margins Rise Step By Step|The boss said profit margins should get better every year, with no big jump.
+C|Amazon As A Rival|Amazon now delivers for other firms too. The boss said UPS has seen no real effect so far.
+C|What Analysts Worried About|How fast can profit margins rise? When will total volume grow again? And what happens when the drivers' union contract ends on August 1st, 2028?
+S|One straight answer: what did the driver buyout cost this year? $1.4B.
+N|Sales of about $92.6B for 2026
+N|Operating profit of about $8.75B for 2026, and profit per share of about $7.28
+N|Sales of about $25.7B in the last three months of 2026, about 5% more
+N|Spare cash of about $6.1B in 2026, and about $5.4B of dividends
+N|About $3B of cost savings in all
+G|US profit kept from each $1|6.4¢ a year ago|7¢|g
+G|Small firms, share of US packages|About 32.7% a year ago|35.1%|g
+E|What did not change: about $3B of spending on trucks, planes and buildings this year.
+OK|6.4|7 minus 0.6, the 60 basis points gain
+OK|32.7|35.1 minus 2.4, the 240 basis points gain
+@USB
+R|g|Record Sales|U.S. Bancorp, a big US bank, took in a record $8B, 8.7% more than a year ago. BTIG, a trading and advice firm it bought in June, added $226M.
+R|g|Profit Per Share Up 10%|It earned $1.34 per share. Without the extra money set aside for bad loans, growth would have been 16%.
+R|g|Costs Grew Slower Than Sales|Costs rose 7.1%, or only 2% without BTIG.
+R|g|Fees Grew Fast|Fee income rose 14.9%. Trading and advice for companies grew 69%, mostly thanks to BTIG. Spending on its company cards grew about 19%.
+R|g|Earns More On Loans|The gap between what it earns on loans and pays on deposits rose to 2.84%. Loans grew 1% and deposits 2.2% from the quarter before.
+C|Buybacks Paused, For Now|It stopped buying back shares after interest rates jumped and loans grew. The money boss said buybacks restart this quarter or next.
+C|Eyes On 3%|It still sees a path to a 3% gap between loan and deposit rates at some point in 2027.
+C|More Branches|Spending on new branches rose from about $200M to $300M a year.
+C|AI Helps Cut Costs|The boss said AI is one reason costs grow slowly. The bank swaps costly AI models for cheaper ones.
+C|What Analysts Worried About|When do buybacks come back? Will rising rates hurt borrowers? And could AI tools move people's savings to other banks?
+S|One straight answer: do clients want its new digital dollar token? The boss said there is "not much client demand at all" yet, only curiosity.
+W|Sales growth of 5% to 7% in 2026|Now 8% to 9%|g|Raised
+N|Sales growth of 8% to 9% for 2026, or 6% to 7% without BTIG
+N|Fee income up 13% to 14% in the last three months of 2026, from a year ago
+N|Interest income up 6% to 7% in the last three months of 2026
+N|Buybacks restart this quarter or next, back toward paying out 70% to 75% of profit
+N|A 3% gap between loan and deposit rates at some point in 2027
+G|Sales growth forecast for 2026|5% to 7%|8% to 9%|g
+G|Gap between loan and deposit rates|2.79% last quarter|2.84%|g
+G|Sales growth minus cost growth, 2026|About 2 points|About 3 points|g
+OK|2.79|2.84 minus 5 basis points
+@WM
+R|g|Sales Up 6.3%|WM, the biggest US trash and recycling company, took in $6.85B. Profit before interest, taxes and wear grew 5.8%.
+R|g|Prices Up|Prices for trash pickup and dumps rose 5.8%. The amount of trash fell a little.
+R|g|The Medical Waste Business Turned|Sales at WM Healthcare Solutions, its medical waste and paper shredding business, grew 3.7%. Its profit before interest, taxes and wear rose 33%.
+R|g|Recycling Did Well|Recycling profit before interest, taxes and wear rose 40% to $91M.
+R|g|Lots Of Cash Back|It made over $3B of spare cash in nine months, up more than 42%. It spent $1.58B on its own shares and $1.14B on dividends.
+R|m|Fuel And Insurance Hurt|Diesel cost much more. Accident and insurance costs were about $63M higher than a year ago, mostly from a yearly accounting check that went the wrong way.
+C|A New Boss|Jim Fish retires as CEO in a few months. John Morris, now the president, takes over.
+C|Buying Small Trash Firms|It did $239M of deals so far this year, plans another $140M by year end, and signed a $250M deal for early 2027.
+C|Gas From Dumps|It opened its 18th plant that turns gas from dumps into fuel. It has already sold about 40% of the gas it will make in 2027.
+C|Office Costs Shrink|Office and admin costs fell to 9.3% of sales. The boss said it should go below 9% one day.
+C|What Analysts Worried About|Why is the amount of trash falling? How high can fuel go? And when will the medical waste business grow again?
+D|JPMorgan|Will the medical waste business end the year growing at a mid single digit percent?|The president talked about cost and price progress and gave no growth number.|Sales there grew only 3.7%, and it was a big purchase.
+N|Sales and spare cash at the high end of the 2026 forecast
+N|Profit before interest, taxes and wear within the 2026 forecast
+N|Office and admin costs of about 10% of sales for 2026
+N|About $140M of deals in the last three months of 2026, and a $250M deal early in 2027
+N|The medical waste savings target reached by the middle of 2027
+G|Office costs of the medical waste business, share of sales|19.1% a year ago|15.2%|g
+G|Office costs, share of sales|10% a year ago|9.3%|g
+E|What did not change: WM still aims to raise prices faster than its costs rise.
+OK|19.1|15.2 plus 3.9, the 390 basis points gain
+@WMB
+R|g|A Record Quarter|Williams, which runs big gas pipelines like Transco, made $2.04B of profit before interest, taxes and wear. That is 6% more than a year ago and a record for this quarter.
+R|g|Pipelines Lead|Its pipeline, power and Gulf businesses made $83M more, about 9%.
+R|g|More Gas In The Northeast|Gas gathering there grew $37M, or 7%, on higher volumes.
+R|m|A Sold Business Is Gone|Its own gas wells business made about $28M less, because it sold its Haynesville wells.
+R|g|Profit Per Share Up 10%|Profit per share, before some items, and cash left for dividends both grew 10%.
+C|Power For Data Centers|Williams builds gas power plants right next to data centers. It expects to announce one or two more of these projects by the end of 2026.
+C|New Pipelines Opened|Four projects started this quarter. Together they added over 400 million cubic feet of gas a day, all fully booked by customers who pay either way.
+C|A Bought Business|It closed the Momentum Midstream deal in September, a month early. Savings come sooner than planned.
+C|A Court Setback|A court sent back the New Jersey permit for its NESE pipeline. The lawyer said the project is not at risk, but it may miss next winter.
+C|What Analysts Worried About|How will it pay for so many projects without too much debt? Will new power deals be bigger? And do elections slow anything?
+N|Profit before interest, taxes and wear in the top half of $8.3B to $8.5B for 2026
+N|One or two more power projects by the end of 2026
+N|Debt of about 3.75 times yearly profit at the end of 2026
+N|Profit growth of 11% or more a year through 2030
+N|The pipeline for Louisiana LNG ready around the end of 2028
+G|Profit before interest, taxes and wear|$1.92B a year ago|$2.04B|g
+G|Cost of outside money for power projects|6.35% in July|Higher now, as rates rose|r
+E|What did not change: the debt goal of 3.5 to 4 times yearly profit.

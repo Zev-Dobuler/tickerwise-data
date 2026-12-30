@@ -1,0 +1,222 @@
+@AMT
+R|m|Sales Grew A Little|American Tower rents space on cell towers to phone companies and also runs data centers. It took in $2.79B, a bit more than the $2.72B of a year ago.
+R|r|DISH Leaving Still Hurts|DISH, a phone company that went bankrupt, stopped paying for its spots on the towers. Because of that, tower rent in the US and Canada did not grow at all. Without DISH it would have grown about 4%.
+R|g|Data Centers Are The Bright Spot|CoreSite, its data center business, grew about 16%. The boss said demand is higher than they have ever seen.
+R|m|Profit Per Share Barely Moved|Its main cash profit per share grew a little over 1%, leaving out currency swings. Without DISH and the cost of new loans, it would have been about 6%.
+R|g|Buying Back Its Own Shares|It spent about $315M on its own shares in three months. The board then added $2B more for future buybacks.
+R|m|Mixed Around The World|Africa and Asia grew over 8%. Europe grew over 4%. Latin America fell about 2%, mostly because customers in Brazil left.
+C|2026 Should Be The Low Point|The bosses said this year is the bottom for tower growth. With DISH gone, they expect growth to speed up in 2027.
+C|Satellite Companies May Need Towers|Satellite companies like Starlink also want phone networks on the ground. The boss said they talk to anyone who has wireless plans.
+C|Selling Canada|It agreed to sell its towers in Canada for about $202M. The deal should close in the last quarter of 2026.
+C|One Customer Pushed Back Work|Work it does for customers, like building and permits, should bring in about $220M this year, less than planned. The boss said it is a delay, not a lost deal.
+C|What Analysts Worried About|Why did new tower rentals slow down? When will satellite companies build? And how will the fights with DISH and AT&T Mexico end?
+D|Raymond James|How many of DISH's 24,000 sites were on your towers?|The boss said they are not going to put out specific numbers.|DISH leaving is the main reason tower growth stalled this year.
+D|Citi|In the talks with DISH, what are the best and worst outcomes?|The boss said he is not going to speculate on a range of outcomes.|Money from DISH could come back or not. The company counts on none.
+S|One straight answer: who owns the DISH equipment left on the towers? American Tower does, since a bankruptcy court order, and it can let others use it.
+W|Data center sales up 15% this year (said last quarter)|Now about 16%|g|Better
+N|Data center sales up about 16% in 2026
+N|Tower rent up about 1% in 2026, about 4% without DISH
+N|Faster tower growth in 2027
+N|The sale of the Canada towers closing in the last quarter of 2026
+G|Data center growth expected for 2026|13% at the start of the year, 15% last quarter|About 16%|g
+G|What it keeps from work for customers|About 50¢ of every $1 before|A bit over 40¢|r
+E|What did not change: the company still expects tower rent to grow about 4% without DISH, as it said all year.
+@BNY
+R|g|Sales Up 12%|BNY keeps and services investments for big clients like funds, banks and companies. It took in $5.7B, 12% more than a year ago.
+R|g|Profit Per Share Up 24%|It earned $2.34 per share. It kept 39¢ of every $1 of sales as profit before taxes.
+R|g|More Earned On Interest|What it earns on deposits and loans grew 15%. It is reinvesting older bonds at higher rates.
+R|g|Fees Grew Almost Everywhere|Fees for servicing investments grew 15%. The part that handles company debt grew 43%, partly because of its new role as agent for Trump Accounts.
+R|m|Costs Rose Too|Costs grew 8% to $3.5B. That is slower than sales, so profit grew faster.
+R|g|Money Back To Owners|It returned about $1.4B to shareholders in three months, through buybacks and dividends.
+C|A Better Year Again|BNY raised its forecast once more. It now expects sales to grow by about the middle of 12% to 13% this year.
+C|AI Means More Capacity|The boss said they spend $4B a year on technology. He sees AI as a way to let people do more work, not just to cut jobs.
+C|Everyone Works The New Way|The whole company now works in its new setup, built over four years, where similar jobs sit together.
+C|The Wealth Business Gains Clients|Wealth Solutions, once called Pershing, brought in $48B of new assets, a 7% yearly pace.
+C|What Analysts Worried About|How much does AI cost and when does it pay off? Will new rivals push prices down? And how long can interest income keep growing?
+D|Wells Fargo|How much are you spending on AI, and when will it show in the results?|The boss said they spend $4B a year on technology, but are not breaking out AI.|AI is central to its plan, so outsiders cannot weigh the cost against the gain.
+D|Morgan Stanley|Will deposits that pay no interest stay near the high teens as a share of all deposits?|The money boss said they don't guide on that.|Those deposits are cheap money for the bank, so they matter for profit.
+S|One straight answer: will fees drop in the last quarter of 2026? No. The money boss said they should be flattish, not down.
+W|Sales growing about 4 points faster than costs this year (said three months ago)|Now nearly 5 points|g|Better
+N|Sales up around the middle of 12% to 13% in 2026, not counting one-time items
+N|Interest income up 15% in 2026
+N|Costs up around the middle of 7% to 8% in 2026
+N|Deposits rising a bit in the last quarter of 2026
+G|How much faster sales grow than costs this year, in points|Slightly over 1 at the start of the year|Nearly 5|g
+G|Growth from new business alone|0% in 2022 and 2023|4.5% in the first half of 2026|g
+G|Profit before taxes per $1 in securities services|21¢ in 2021|36¢|g
+@CEG
+R|g|Profit Jumped|Constellation runs nuclear power plants and sells electricity. By its own count it earned $5.06 per share, $2.02 more than a year ago. Most of the jump came from buying Calpine, another power company.
+R|g|The Plants Ran Almost Nonstop|In June, July and August its nuclear plants ran at 99.2% of full power, with no unplanned stops, while the grid set records.
+R|g|Big New Long Deals|Since last quarter it signed long deals for about 4,560 MW of power. This year it has signed more than 8,500 MW, with deals lasting into the 2040s.
+R|g|Buying Back Shares|It spent about $3B on its own shares in about seven months, $800M of it in this quarter.
+R|g|More Power From The Same Plants|It will upgrade plants to add nearly 1,200 MW of nuclear power for about $4.3B. Most of it should be done between 2029 and 2032.
+R|g|Cheap Loans From The Government|The Department of Energy promised loans of up to $5B for plant upgrades, at low rates.
+C|A New Product Called Peak+|Constellation Peak+ mixes power from its nuclear plants with extra power for the few hours when the grid is busiest. The boss says that costs a customer less than a new gas plant.
+C|Crane Opens Early|Crane, a closed nuclear plant it is reopening, should restart in the second half of 2027, a year early and under budget.
+C|Rules Still Being Written|The rules for putting data centers right next to power plants are not final. The bosses hope for answers in the first half of 2027.
+C|Politics After The Election|The boss said both parties want guardrails on data centers, but neither wants to stop them and the jobs they bring.
+C|What Analysts Worried About|How much can it earn from Peak+? How much power is left to sell in long deals? And how will new rules change things?
+S|One straight answer: how much of its 113 million megawatt hours can it still sell in long deals? Largely all of it, the boss said. Most current contracts run about three years.
+W|Profit per share forecast for 2026 (raised last quarter)|The new low end equals the old top end|g|Raised again
+N|Profit of $12.50 to $12.80 per share in 2026, by its own count
+N|Crane restarting in the second half of 2027
+N|New forecasts for 2027 and 2028 at the year-end call
+N|Finishing $5B of share buybacks by the end of 2027
+G|Long deals signed this year|920 MW announced last quarter|More than 8,500 MW so far this year|g
+G|Crane restart|Planned for 2028|Second half of 2027|g
+G|Top of the 2026 profit forecast|$12.00 per share in March|$12.80|g
+OK|12.00|12.50 minus 0.50
+@CMCSA
+R|m|Sales Flat|Comcast sells home internet, phone plans and TV, and owns NBCUniversal. Counted the same way as last year, sales were flat and profit by its own count grew about 1%. It earned $1.07 per share.
+R|r|Losing Internet Customers|It lost 144,000 home internet customers. Rivals keep offering fast internet for $30 to $40 a month.
+R|g|Phone Lines Keep Growing|It added 368,000 phone lines and now has 10.6 million, 18% more than a year ago. Sales from phone service grew nearly 15%.
+R|g|Peacock Made Money Again|Peacock, its streaming service, earned $261M before some costs, its second profitable quarter in a row. It has 48 million subscribers.
+R|g|A Record Film|Universal's movie The Odyssey made $1.8B around the world, the studio's biggest film ever.
+R|r|Theme Parks Slowed|Park sales fell 4% and park profit 17%, mostly because of Orlando and Japan.
+C|Splitting In Two|NBCUniversal and Sky will become a separate company, by the middle of 2027. Share buybacks are paused until then.
+C|A Big Charge Is Coming|It expects a charge of over $1B in the last quarter of 2026, mostly to change how it works and cut costs.
+C|Growth Should Come Back|The bosses expect results to improve through 2027, with growth again in the second half of that year.
+C|Peacock Joins YouTube|Peacock will be sold in a bundle with YouTube Premium early next year, to reach younger viewers.
+C|What Analysts Worried About|Is the internet price war ending? Can AI helpers push customers to cheaper plans? And when will Orlando get better?
+D|UBS|What profit margin do you aim for at Peacock over the long run?|The co-boss talked about the strategy and the YouTube deal, but gave no target.|Peacock just started making money, so how much it can earn matters a lot.
+S|One straight answer: have the recent price rises by rivals changed anything yet? No. The money boss said it is still very competitive.
+N|A charge of over $1B in the last quarter of 2026
+N|NBCUniversal and Sky split off by the middle of 2027
+N|Growth again in the second half of 2027
+N|No share buybacks until the split
+G|Premium unlimited plans among new phone customers|About 30% last quarter|About 40%|g
+G|Home internet customers on gig speed or faster|About 35% a year ago|About 45%|g
+G|Peacock profit before some costs|A loss of about $217M a year ago|$261M|g
+OK|35|45 minus nearly 10 points
+OK|217|261 minus 478
+@COF
+R|g|Profit Of $3.5B|Capital One, the credit card bank that bought Discover, earned $3.5B, or $5.61 per share. Without one-time items it was $6.69.
+R|g|Sales Up 6%|It took in $16.3B, 6% more than a year ago and 3% more than the quarter before.
+R|g|Fewer Card Loans Go Bad|It wrote off 3.98% of its US card loans as lost, less than the quarter before and a year ago.
+R|g|More Card Spending|People spent 11% more on its cards. Card loans grew about 2%, while Discover's card loans shrank about 3%.
+R|m|Marketing Costs More|It spent about $1.6B on marketing, 14% more than a year ago.
+R|g|Shares Bought Back|It spent $2.6B on its own shares in three months.
+C|The Discover Deal Shows Up|The boss said the profit power they promised from buying Discover can now be seen in the results, after a few adjustments.
+C|More Payments On Its Own Network|Payments on the Discover network grew 25% to about $191B, after Capital One moved its debit cards onto it.
+C|Spending More In 2027|It plans to push harder on marketing in 2027 and keep spending on AI and technology.
+C|Brex Is On Board|Brex, a young tech company for business payments that it bought, is now part of Capital One. The boss praised its technology.
+C|What Analysts Worried About|Will heavy marketing eat into profit? What does a new deal between shops and Visa and MasterCard cost it? And when will Discover card loans grow again?
+D|Wells Fargo|Do you plan to put numbers on the benefits from AI?|The boss said they certainly do not intend to.|It spends a lot on AI, so outsiders cannot weigh the cost against the gain.
+S|One straight answer: do rate changes move its interest income much? No. The money boss said it is relatively neutral to rates.
+N|Marketing up from the third to the fourth quarter by about as much as in 2025
+N|More marketing in 2027
+N|More spending on the Discover network
+G|US card loans written off|4.71% last quarter|3.98%|g
+G|Interest earned minus interest paid, per $100 of assets|$8.01 last quarter|$8.41|g
+G|Cash on hand|About $55B on average|Just under $50B at the end|m
+OK|4.71|3.98 plus 0.73
+OK|8.01|8.41 minus 0.40
+@CSX
+R|g|Sales Up 12%|CSX runs freight trains in the eastern US. It took in $4.02B, 12% more than a year ago. About half of the growth came from higher fuel prices that it passes on.
+R|g|More Freight|It moved 5% more freight. Containers that switch between trucks and trains set a record, up 7%.
+R|g|Profit Up 30%|It earned 57¢ per share, 30% more than a year ago, leaving out a charge it took last year.
+R|g|It Keeps More Of Each $1|It kept 39¢ of every $1 as operating profit, about 4¢ more than a year ago.
+R|g|Costs Fell|Costs other than fuel fell 3%, even with more freight to move.
+R|m|Fertilizer Was Weak|Metals grew 12% and chemicals 7%, but fertilizer shipments fell 13%.
+C|More Than 100 Plans To Save|The boss said over 100 projects to work smarter are lined up for 2027. Savings won't be as big as in 2026, but still large.
+C|The Operations Boss Retires|Mike Cory retires after 45 years. His two deputies will now report straight to the CEO.
+C|Trucks Cost More, Trains Win|Trucking is short of drivers and fuel is expensive, so more customers move freight to trains.
+C|Hiring For Growth|It will add train crews to keep up with more freight in 2027.
+C|What Analysts Worried About|How long can growth last? Can it raise prices in 2027? And how much will winter hurt?
+D|Bernstein|How much extra money did the new fuel charges on carload freight bring in this quarter?|The sales boss said they are not going to put a precise number out there.|Fuel was half of the sales growth, so it matters how much of it stays as profit.
+S|One straight answer: can the railroad handle more freight? Yes. The boss said they feel very confident, and they are adding some people.
+W|Sales growth in the mid to high single digits in 2026 (said before)|Now high single digits|g|Raised
+N|Operating margin up more than 3.5 points in 2026
+N|Spending on track and equipment below $2.4B in 2026
+N|Spare cash up more than 80% in 2026
+N|Fourth quarter margin more than 3.5 points better than a year ago
+G|Sales growth expected for 2026|Mid to high single digits|High single digits|g
+G|Operating profit per $1|About 35¢ a year ago|39¢|g
+OK|3.5|350 basis points
+OK|35|39.1 minus 4.2
+@CTAS
+R|g|Sales Up 9.5%|Cintas rents and cleans work uniforms, and sells first aid and fire safety services to businesses. It took in $3.07B, 9.5% more than a year ago.
+R|g|First Aid Leads|Without deals and currencies, first aid and safety grew 15.9%. Uniform rental grew 8.5% and fire protection 6.7%.
+R|g|Profit Per Share Up|It earned $1.36 per share, 12.4% more. Without costs for the UniFirst deal, it was $1.41.
+R|g|It Kept More|After making and delivering its services, uniform rental kept 50.7¢ of every $1, a bit more than a year ago.
+R|g|Owners Got Paid|It bought back $498M of its shares and raised its dividend 15.6%.
+R|m|One Big Order Helped|A one-time large sale of safety gear lifted first aid this quarter. It will not repeat.
+C|A Better Year|It raised its forecast for sales and profit for this fiscal year.
+C|The UniFirst Deal|Cintas wants to buy UniFirst, a rival uniform company, and is going through the approval process. The boss said customers do not seem worried.
+C|A New Computer System Slowed Fire|Fire protection grew slower, partly because of a new company wide computer system. The bosses expect growth to improve in the second half.
+C|Lots Of Room To Grow|It serves a little over a million customers, out of 16 to 18 million businesses in the US and Canada.
+C|What Analysts Worried About|Why does growth seem to slow in the second half? Does the UniFirst fight distract the company? And when will fire protection speed up again?
+D|Goldman Sachs|How high can profit margins go in the long run, with all the technology and AI?|The boss said he will not give a specific number.|Better margins drive much of its profit growth.
+D|AllianceBernstein|Do customers have more or fewer workers wearing uniforms?|The boss said he won't give specific numbers, only that customers are healthy.|Uniform rental grows when customers hire more people.
+S|One straight answer: are customers holding back because of the UniFirst deal? No. The bosses see no hesitancy.
+W|Sales of $12.15B to $12.27B this fiscal year (said last quarter)|Now $12.24B to $12.30B|g|Raised
+W|Profit of $5.45 to $5.54 per share this fiscal year (said last quarter)|Now $5.55 to $5.61|g|Raised
+N|Sales of $12.24B to $12.30B this fiscal year, 8.7% to 9.2% growth
+N|Profit of $5.55 to $5.61 per share this fiscal year, 12.3% to 13.6% growth
+N|Fire protection growth improving in the second half of the fiscal year
+G|Operating profit per $1 of sales, without UniFirst costs|23.4¢ a year ago|24.1¢|g
+G|Profit per share|$1.21 a year ago|$1.41 without deal costs|g
+@CVNA
+R|g|Record Sales|Carvana sells used cars online. It sold 217,385 cars, 39% more than a year ago, and took in $8.04B, 42% more.
+R|g|Record Profit|Net income was $483M, $220M more than a year ago.
+R|m|Less Per Car From Loans|Carvana earns money on the car loans it makes. That fell $299 per car, as it gave customers lower rates and market rates rose.
+R|m|Fuel Cost More|Running costs rose $109 per car, mostly fuel and transport. Overhead fell $159 per car, and ads cost $45 more per car.
+R|g|Profit Per Car Sold Rose|It earned $85 more per car on the cars themselves, because retail and wholesale prices drifted further apart.
+R|g|Stronger Balance Sheet|Its debt is now only 0.8 times a year of profit before some costs, a record low.
+C|A Huge Goal|It aims for 3 million cars a year, keeping 13.5¢ of every $1 as profit before some costs.
+C|AI Helpers May Help|The boss thinks AI helpers that act for buyers make online buying easier, and that this favors Carvana.
+C|Fixing Up Cars Is The Limit|Growth is limited by how fast it can get cars ready. It got more than 200,000 ready in one quarter for the first time.
+C|A New Way Of Reporting|From 2027 it will focus on normal accounting profit, not its own adjusted measure.
+C|What Analysts Worried About|Smaller loan profits, the cost of ads and fuel, and whether AI helpers will push buyers to shop around for loans.
+D|North Coast Research|Is your work with franchise car dealers opening doors with other carmakers?|The boss said they don't have a ton more detail to add.|Selling through dealers could be a big new path, so investors want to know.
+S|One straight answer: has a stronger rival hurt Carvana? No. The boss said nothing from any competitor had a notable impact.
+W|Profit before some costs of $2.7B to $3.0B for 2026 (said before)|Now expected at the higher end of that range|g|On track
+N|Profit before some costs at the higher end of $2.7B to $3.0B for 2026
+N|More cars sold in the last quarter of 2026 than in this one
+N|A focus on normal accounting profit from 2027
+G|Net profit per $1 of sales|4.7¢ a year ago|6¢|g
+G|Profit before some costs, per $1 of sales|11.3¢ a year ago|10¢|r
+@DUK
+R|g|Profit Per Share Up|Duke Energy sells electricity and gas in the Carolinas, Florida, Indiana and other states. It earned $1.99 per share, up from $1.81 a year ago.
+R|g|The Electric Business Led|The electric business added 20¢ per share. Gas added 1¢, and other parts cost 3¢.
+R|g|More Power Used|Demand for power grew 2%, the most in one quarter since 2022. The number of homes it serves grew nearly 2%.
+R|g|Weather Helped|Weather added 22¢ per share so far this year. Part of that goes into strengthening the system.
+R|m|Building A Lot|It now invests about $1.5B a month, rising to about $2B a month in 2027.
+R|m|New Shares To Pay For It|It needs $10B of new shares for its plan and has about a third covered. It sold $2B of units that must later turn into shares.
+C|Data Centers On The Way|5.2 GW of data centers being built should start using power in the second half of 2027.
+C|Florida Must Refile|Florida regulators sent back its rules for very big power users. Duke will fix them and refile, and says nothing slows down.
+C|A Setback In North Carolina|The state turned down a small gas plant called Smith. Duke still plans two bigger gas plants at its Davie-Davidson site and expects to file early in 2027.
+C|A Partner Pays Earlier|Brookfield will pay $1B of its Florida investment this December instead of in 2028. That means less borrowing.
+C|What Analysts Worried About|Will big power users like data centers pay their fair share? Will regulators approve new gas plants? And will the election change anything?
+D|Mizuho|How much of this year's weather gain are you spending early to protect future years?|The money boss said they are not going to disclose that, only that it is a modest part of the 22¢.|Spending it now can make next year easier, so the size matters.
+S|One straight answer: does the Florida setback slow down work there? No, the boss said.
+N|Profit of $6.70 to $6.80 per share in 2026, near the top of that range
+N|Profit per share up 5% to 7% a year through 2030, in the top half from 2028
+N|Signed contracts for the full 15.4 GW pipeline of big customers by the first half of 2027
+N|New rates in the Carolinas starting January 2027
+N|$5B to $10B more investment once the big contracts are signed
+G|Profit per share in the quarter|$1.81 a year ago|$1.99|g
+G|Big customer power signed|Nothing counted until a contract|7.8 GW of 15.4 GW signed|m
+G|Brookfield payment of $1B|Planned for 2028|This December|g
+@ECL
+R|g|Sales Up 13%|Ecolab sells water treatment, cleaning and hygiene products and services to businesses. It took in $4.7B, 13% more than a year ago, helped by buying CoolIT and Ovivo.
+R|g|Growth Without Deals|Without deals and currencies, sales grew 7%. It kept 19.6¢ of every $1 as operating profit.
+R|g|Chip And Data Center Water Took Off|Its high tech unit, which treats water and cooling for chip factories and data centers, grew 63%.
+R|g|Drug Makers Buy More|Its life sciences business, which sells to drug makers, grew 17%. It is close to $1B in sales.
+R|m|Restaurants Are Tough|Restaurant visits in North America fell by a mid single digit percentage. Its business with restaurants and hotels sold slightly less.
+R|g|Pest Control Picked Up|Pest elimination grew 8%, up from 7% last quarter. It now has 800,000 connected traps and devices.
+C|The 2027 Promises Stand|The boss said 2027 sales growth should be at the upper end of 5% to 7%, with 20¢ of every $1 kept as operating profit.
+C|A Big Goal For High Tech|It aims for over 25% growth a year there, $4B in sales by 2030, and 25¢ of profit per $1.
+C|Paying For CoolIT|Interest and accounting costs from buying CoolIT cut profit per share by about 10% this quarter and about 12% next quarter.
+C|Prices Up 5% To 6%|It raises prices about 5% to 6% now, more than the usual 2% to 3%, because its own costs rose.
+C|What Analysts Worried About|How long can high tech grow this fast? Will customers accept more price rises? And will it buy more companies?
+D|Deutsche Bank|How fast will CoolIT grow in 2027?|The boss said they will share more at the Investor Day, and that it looks really good.|CoolIT is now a big part of its growth.
+S|One straight answer: will it buy more companies soon? No. The boss said it will focus on making CoolIT and Ovivo work and on paying down debt.
+W|Keep 20% of sales as operating profit in 2027 (promised before)|Still on track, the boss said|g|On track
+N|Sales growth at the upper end of 5% to 7% in 2027
+N|20% of sales kept as operating profit in 2027
+N|Profit per share up 12% to 15% or more in 2027
+N|High tech sales of $4B by 2030
+G|High tech growth|29% last quarter|63%|g
+G|Pest elimination growth|7% last quarter|8%|g
+G|Price increases|2% to 3% in normal times|5% to 6% now|m
