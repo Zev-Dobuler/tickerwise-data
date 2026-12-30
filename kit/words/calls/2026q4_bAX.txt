@@ -1,0 +1,205 @@
+@ASTS
+R|g|Sales Still Small But Growing|AST SpaceMobile builds big satellites that connect straight to normal phones. Sales were $42.3M this quarter, mostly from ground stations it sells to phone companies and from US government work.
+R|r|Still Losing Money|Our SEC numbers show a loss of about $130M this quarter. The call talked only about adjusted costs: $109.4M before the cost of sales, up from $95.9M in the spring, and inside its own plan.
+R|g|A Big Pile Of Cash|It had over $3.2B in cash. Japan also agreed to give about $1B, through a joint company with Rakuten called J-LEO, to help build satellites. That money does not have to be paid back.
+R|m|Satellites Still Waiting To Fly|13 satellites work in space today. Three more have been at the launch site since September 2026, waiting for a SpaceX date. Three more ship in November for a Blue Origin launch early in 2027.
+R|g|New Government Work|It won a new US government contract worth about $100M.
+C|Its Own Rocket|It announced Blacklift, a reusable rocket built with Firefly that can carry up to five satellites. First launches are planned for late 2028. It will spend several hundred million dollars more on it in 2027.
+C|Six Satellites A Month|The boss said production is at satellite 51 and will reach six satellites a month in December. A new chip that handles 10 times more traffic now starts at satellite 34.
+C|Service Starts Slowly|It expects on and off coverage across key US markets by the end of 2026. Tests with real customers come early in 2027, best with about 25 satellites up.
+C|Cheaper Satellites Later|Each satellite costs $21M to $23M today, and launch is most of that. The president said owning a rocket should bring that much lower.
+C|What Analysts Worried About|Analysts asked how firm the launch dates are, why satellites were late, whether Firefly engines can be trusted, what the Japan deal is really worth after AST buys about $1.4B of shares in it, and what 2027 sales could look like.
+S|One straight answer: Asked about the Japan deal, the president said the net help to AST is "that $1 billion figure".
+N|Sales of $150M to $200M for all of 2026
+N|Adjusted costs of $130M to $140M next quarter
+N|Spending of $400M to $500M on satellites and launches next quarter
+N|About 45 satellites in space by the middle of 2027
+N|Sales approaching $1B in the 12 months after paid service starts
+G|First satellite with the faster chip|satellite 50 in the old plan|satellite 34|g
+G|Adjusted costs before cost of sales|$95.9M last quarter|$109.4M|r
+OK|130|our SEC numbers show a quarterly loss of $0.13B
+
+@BXP
+R|g|Profit Measure Beat Its Plan|BXP owns top office towers in Boston, New York, San Francisco, Los Angeles and Washington. Its profit measure for landlords (FFO) was $1.89 per share, $0.08 above the middle of its forecast. About $0.04 of that is costs that slip into the next quarter.
+R|g|Buildings Are Fuller|89.4% of its office space was rented, up for the fourth quarter in a row. That already beats its 89% goal for the end of 2026.
+R|g|Lots Of New Leases|It signed 1.2 million square feet of leases this quarter, and over 4 million this year.
+R|g|Selling Buildings Faster|It has raised over $520M from sales this year. It is negotiating to sell Times Square Tower, which would happen in early 2027 if the buyer gets its money.
+R|r|West Los Angeles Is Weak|The president said demand in West Los Angeles is slow, hurt by job cuts at media companies and AI changing how video is made.
+R|m|Interest Cost A Bit Higher|Interest cost was $0.02 per share above plan, because a bond sale came earlier than expected.
+C|Rents Are Rising|The president said every market it is in has seen rents rise by double digits in less than 12 months, and no market is giving bigger discounts.
+C|Tech Firms Want Space|In San Francisco, tech companies make up about 62% of the 8.6 million square feet tenants are looking for. In New York, 59 big tenants are looking, with only 26 good spaces open.
+C|2027 Will Grow, With Some Drag|The finance chief expects profit to grow again in 2027. Buildings already sold cut about $0.08 per share, and Times Square Tower would cut about $0.06 more.
+C|New Buildings Over Buybacks|Asked about buying back shares, the bosses said it is on the table, but building pre-rented towers earns more.
+C|What Analysts Worried About|Analysts asked about West Los Angeles, a big tenant in the news, what higher interest rates do to building prices, how fast rents will rise, and whether 2027 growth will be slower than 2026.
+N|FFO of $7.06 to $7.08 per share for 2026
+N|About 90% of space rented by the end of 2026
+N|Income from the same buildings up 2.35% to 2.75% in 2026
+N|A goal of 91% rented in 2027
+N|FFO growing again in 2027
+G|Share of space rented|89% goal for the end of 2026|89.4% now|g
+G|FFO forecast for 2026, middle|$7.02 last quarter|$7.07|g
+G|Same building income growth forecast|2.00% to 2.40% last quarter|2.35% to 2.75%|g
+OK|7.02|7.07 midpoint minus the $0.05 raise named in the call
+OK|7.07|middle of $7.06 to $7.08
+OK|2.00|2.35% minus the 35 basis point raise named in the call
+OK|2.40|2.75% minus the 35 basis point raise named in the call
+
+@CRCL
+R|g|Sales Up 17%|Circle issues USDC, a digital dollar backed by cash and US government bonds. Revenue plus interest income was $865M, up 17%. $182M of that came from an early sale of ARC tokens, the coin of its new blockchain called Arc.
+R|m|Less Interest Earned|Most of its money is interest on the cash behind USDC. That was $658M, down 8%, because the rate it earned fell to 3.54%. The average amount of USDC out grew 8% to $73.3B.
+R|m|USDC Out Is Flat, But Used More|USDC in circulation ended at about $74B, flat from a year ago. But people moved $13.9 trillion of it, up 49%, and it carried 79% of all stablecoin volume.
+R|g|Profit Up|Adjusted profit before interest, taxes and other items (EBITDA) was $317M, up 85%, helped by the token sale. Our SEC numbers show a profit of $0.23B.
+R|g|Payment Network Grows Fast|CPN, its network for banks and payment firms to send money with USDC, was moving money at a $41B a year pace, over 15 times a year ago. By October 30, 2026 it passed $58B.
+R|m|Kept A Bit Less|Leaving out the token sale, it kept 39.7% of its revenue after paying partners like Coinbase, down about 1.5 points from last quarter.
+C|New Deal With Binance|It signed a five-year deal with Binance, the biggest crypto exchange, which also invested $100M in Circle. Paying partners like Binance and Hyperliquid will cut what it keeps next quarter.
+C|Buying Tazapay|It is buying Tazapay for $400M in stock, closing in 2027. Tazapay pays money out to local banks in more than 100 markets.
+C|Arc Is Live|Its own blockchain, Arc, went live on September 16, 2026 with more than 100 apps. The finance chief expects real revenue from CPN in 2027.
+C|Finance Chief Leaving|Finance chief Jeremy Fox-Geen is leaving after five and a half years.
+C|What Analysts Worried About|Analysts asked about new rival stablecoins, the Binance deal terms and recent events at Binance, hacking risks, AI shopping agents, and how CPN will make money.
+D|Compass Point|Why did payments to partners other than Coinbase go down this quarter?|The finance chief said they do not comment on the details of each partner deal. He did say the Binance deal has no upfront cost.|Payments to partners are Circle's biggest cost, so readers cannot see which deals got cheaper.
+N|Other revenue of $310M to $330M for 2026
+N|Keeping 41.7% to 43.7% of revenue after paying partners in 2026
+N|Adjusted costs near the top of $570M to $585M for 2026
+N|More CPN revenue in 2027, with numbers at the next call
+G|Rate earned on the cash behind USDC|4.15% a year ago|3.54%|r
+G|CPN yearly payment pace|$23B on July 31, 2026|$58B on October 30, 2026|g
+OK|4.15|3.54% plus the 61 basis point drop named in the call
+
+@DRS
+R|g|Sales Up 11%|Leonardo DRS makes military electronics: radars, heat cameras and sensors, and electric power systems for Navy ships. Sales were $1.1B, up 11%, led by small radars, ship power and space sensors.
+R|g|Profit Grew Faster|It kept 14¢ of every $1 as adjusted profit before interest, taxes and other items, up 1.8 points. Net earnings were $115M, up 60%, and adjusted profit was $0.46 per share, up 59%.
+R|g|Record Orders|New orders passed $1.6B, 1.5 times what it sold. Its funded backlog of work reached a record $5.6B.
+R|g|More Cash Than Planned|Free cash flow was $61M. Last time it only expected a small positive number.
+R|g|A Big Counter Drone Contract|It won a $500M contract from the Pentagon's counter drone office, called JIATF 401, and an order for more than 50,000 of its heat camera cores from a low cost drone maker.
+C|First Navy Ship Deal Abroad|South Korea picked DRS to supply the electric motors for its new KDDX destroyer. The boss expects future ship classes to go fully electric.
+C|Buying Raft|It is buying Raft, a maker of AI software for military commanders, and expects to close in the fourth quarter. The finance chief said Raft adds about 2 to 3 points of sales growth.
+C|2027 Looks Strong|The finance chief said 2027 is heading toward low double digit sales growth with Raft. Profit margins should still rise, but more slowly than in 2026.
+C|Budget Fights Not A Big Worry|The government is running on a temporary budget through December 11. The boss said that is not a material risk, since the 2027 request raises drone and counter drone spending by over 400%.
+C|What Analysts Worried About|Analysts asked whether high profit margins can last, about supply problems for parts and metals, how fast the new contracts grow in 2027, how big radars are, and what a long budget fight would mean.
+D|CJS Securities|What share of sales do radars make up, and where is it going?|The finance chief said they have not disclosed it, only that it is "becoming a sizable piece".|Radars are much of the growth story, so readers cannot size them.
+N|Sales of $3.95B to $3.985B for 2026, up 8% to 9%
+N|Adjusted profit before interest, taxes and other items of $545M to $555M for 2026
+N|Adjusted profit of $1.50 to $1.53 per share for 2026
+N|Free cash flow equal to about 75% of adjusted net earnings
+N|A 2027 forecast in February 2027
+G|Adjusted profit forecast for 2026|$525M to $540M before|$545M to $555M|g
+G|Quarterly sales|$0.96B a year ago|$1.07B|g
+
+@FN
+R|g|Sales Up 51%|Fabrinet builds optical parts and other precise products for tech companies, mostly in Thailand. Sales for the quarter to September 25, 2026 were $1.474B, up 51% and well above its forecast. It was the 14th quarter of growth in a row.
+R|g|Data Center Parts Lead|Data center products grew 78% to $777M, 53% of sales. Network gear for phone and cable firms grew 35% to $444M. Cars, factories and other grew 20% to $253M.
+R|m|Thin Slice Kept|It kept about 12.1¢ of every $1 after making the products, down a little because of yearly pay raises.
+R|g|Record Adjusted Profit|Adjusted profit was a record $4.34 per share. Under standard rules profit was $103M, or $2.86 per share, cut by a $20M tax charge and a $21M paper loss on a stake in another company.
+R|r|Cash Went Out|It spent $137M more cash than it brought in, mostly for a campus it bought in Santa Clara. Cash fell $119M to $757M.
+C|Much More Factory Space|Building 10 in Thailand opens in January with room for about $3.5B more yearly sales. Building 11 starts right after and adds about $3B more.
+C|New Products Coming|It expects first sales of new optics that sit right next to chips (NPO and CPO) toward mid 2027. The boss said these and light based switches could each be worth several hundred million dollars.
+C|Two Customers Merging|Lumentum and Marvell announced a deal that morning. The boss said both are customers and such deals have tended to help Fabrinet.
+C|More Buybacks|It bought $29M of its shares at about $380 each, and the board raised the buyback program to $200M.
+C|What Analysts Worried About|Analysts asked what drove the big beat, how many new customers are ramping, whether new chip optics will replace its current products, why it borrowed, and how big Building 11 is.
+D|BNP Paribas|Which business lines drive next quarter's forecast?|The boss said they do not give forecasts by business line, only that growth is broad.|Data center parts are over half of sales, so readers cannot see how much of the forecast rests on them.
+N|Sales of $1.6B to $1.65B next quarter, up 43% at the middle
+N|Adjusted profit of $4.77 to $4.92 per share next quarter
+N|Room for about $10B of yearly sales by January 2027
+N|Spending on buildings and machines near 5% of sales, plus the big new buildings
+G|Room for yearly sales|$5.8B at the end of fiscal 2026|about $10B in January 2027|g
+G|Quarterly sales|$0.98B a year ago|$1.474B|g
+
+@HII
+R|g|Record Sales|HII builds Navy ships: aircraft carriers and submarines at Newport News in Virginia, and destroyers and landing ships at Ingalls in Mississippi. Sales were a record $3.5B. Shipbuilding sales were $2.8B, up 14%.
+R|g|Profit Up|Net earnings were $217M, or $5.48 per share, up from $145M a year ago. It kept 7¢ of every $1 as operating profit, up from 5¢.
+R|g|$32B Of New Orders|It won over $32B of new contracts, mostly Virginia and Columbia class submarines. Its backlog of work reached $86.2B.
+R|m|One Yard Lags|Newport News earned $132M, up from $80M. Ingalls earned $59M, down from $65M, because destroyer work went worse.
+R|m|Building Faster, But Not Fast Enough|Work speed is up about 9% this year, short of the 15% goal. It hired over 6,000 shipbuilders this year.
+C|Carrier Kennedy Nearly Done|The aircraft carrier Kennedy passed its first sea trials and is on track for delivery in 2027.
+C|Margins To Keep Rising|The boss still expects shipbuilding to reach 9% to 10% profit margins over time. The finance chief noted 5.2% in 2024 and 5.9% in 2025.
+C|New Frigate On Schedule|The boss said the new frigate is on track to be in the water by the end of 2028, but it needs a contract in early 2027.
+C|Robot Boats Growing|Sales of unmanned boats and underwater vehicles pass $200M this year, at better margins than the rest of that unit.
+C|What Analysts Worried About|Analysts asked whether new shipyards will fight over the same workers, whether the 6% yearly growth goal is too low, how fast margins rise, why Ingalls lags, and about cash in 2027.
+N|Shipbuilding sales of $10.5B to $10.7B in 2026
+N|Shipbuilding profit margin of 6% to 6.5% in 2026
+N|Sales of $3B to $3.2B in the technology unit in 2026
+N|Free cash flow of $1.2B to $1.3B for 2026 and 2027 together
+N|Shipbuilding margins improving again in 2027
+G|Operating profit per $1 of sales|5¢ a year ago|7¢|g
+G|Newport News profit|$80M a year ago|$132M|g
+G|Ingalls profit|$65M a year ago|$59M|r
+G|Faster ship work this year|15% goal|about 9% so far|r
+
+@LI
+R|g|Sales Up 5.4%|Li Auto makes large family SUVs and vans in China, many with a small gas engine that charges the battery. Sales were 28.8 billion yuan, up 5.4% from a year ago and 12.3% from last quarter.
+R|g|More Cars Delivered|It delivered 7.2% more cars than a year ago, even while it swapped old models for new ones.
+R|g|Kept More Per Car|It kept 16.7¢ of every 1 yuan of sales after making the cars, up from 11¢ last quarter. The new i6, i9 and MEGA electric models helped.
+R|m|Still A Small Loss|It lost 309.7 million yuan, but that is about half the loss of a year ago.
+R|g|Cash Came In Again|Free cash flow was 2 billion yuan, against minus 8.9 billion a year ago. It holds 88.2 billion yuan of cash.
+C|Electric Models Now Over Half|Fully electric cars are now over 50% of its deliveries. The i6 SUV reaches 20,000 a month in November, and the i9 van passed 10,000 deliveries.
+C|Its Own Batteries And Chips|It now makes its own battery, electric motor and self driving chip. It has shipped over 210,000 of its own chips, and a big software update comes at the end of 2026.
+C|Going Abroad|The i6 starts deliveries in Norway and the Netherlands early in 2027. It expects sales outside China to double next year.
+C|Profit Expected Next Quarter|The finance chief expects to turn profitable next quarter, helped by cheaper battery metals.
+C|What Analysts Worried About|Analysts asked how the new electric models are selling, which new models come in 2027, about self driving and robots, sales abroad, and whether profit can turn positive. Many answers on the call were given in Chinese only.
+N|110,000 to 115,000 cars delivered next quarter
+N|Sales of 31.7 to 33.1 billion yuan next quarter
+N|A profit next quarter
+N|Sales outside China doubling in 2027
+G|Share of sales kept after making the cars|11% last quarter|16.7%|g
+G|Free cash flow|minus 1.3 billion yuan last quarter|2 billion yuan|g
+
+@OC
+R|r|Sales Down 7%|Owens Corning makes roof shingles, insulation and doors for homes and buildings. Sales were $2.5B, down $195M from a year ago.
+R|r|A Big Write Down|It lost $248M, because it cut the book value of its doors business by $476M as that market weakened. Leaving that out, adjusted profit was $2.44 per share.
+R|r|Roofing Hit By Calm Weather|Roofing sales fell 16% to about $1B, and its profit before interest, taxes and other items fell $124M to $299M. Few big storms meant fewer new roofs, and stores cut their stock.
+R|g|Insulation Grew|Insulation sales rose 6% to $1B, helped by data centers and factories, and it kept 21% as profit before interest, taxes and other items.
+R|r|Doors Weak|Doors sales fell 11% to $483M, and profit before interest, taxes and other items was only $25M.
+R|g|Strong Cash|Free cash flow was $622M. It paid out $337M in dividends and share buybacks this quarter.
+C|Worst Roofing Market In Years|The boss agreed roofing shipments could fall about 10% this year, back to 2015 and 2016 levels. It is the first time since 2009 and 2010 with two weak storm years in a row.
+C|Costs Rising Fast|The finance chief said rising costs hurt by over $100M next quarter compared with a year ago, about the same as this quarter. A door price increase starts January 1, 2027.
+C|Paying Down Debt First|It repaid $400M of bonds. It will finish the last part of its $2B payout promise for 2025 and 2026 in 2027 instead.
+C|Spending To Fall Later|Spending on plants is high now but should drop to about 4% of sales. At that level it expects $1.5B or more of free cash flow a year.
+C|What Analysts Worried About|Analysts asked how long the roofing slump lasts, whether a spring price increase is coming, how big the stock cutting by stores is, why it trailed the market, and whether its long term profit goals still hold.
+N|Sales of $2B to $2.2B next quarter
+N|Profit before interest, taxes and other items of about 10% to 12% of sales next quarter
+N|Roofing margin of 18% to 20% next quarter
+N|Finishing its $2B payout promise in 2027
+N|$1.5B or more of free cash flow a year once plant spending falls
+G|Quarterly sales|$2.68B a year ago|$2.49B|r
+G|Roofing profit before interest, taxes and other items|$423M a year ago|$299M|r
+OK|423|299 plus the $124M drop named in the call
+
+@RMBS
+R|g|Sales Up 22%|Rambus designs chips that help computer memory talk to processors in data center servers, and licenses its chip designs to others. Sales were $218M, up 22%.
+R|g|Record Chip Sales|Sales of its own chips hit a record $114M, up 22% from a year ago and 15% from last quarter, led by its main memory control chips (RCDs).
+R|m|Fees Steady|Licensing fees (royalties) were $77M. Contract and other work was $27M, up 35%.
+R|m|Chip Margin At The Low End|It kept about 60.4¢ of every $1 of chip sales after making them, near the bottom of its 60% to 63% range, because supply costs rose.
+R|g|Profit Up 35%|Adjusted profit was $0.84 per share, up 35%. Our SEC numbers show a net profit of $0.07B.
+R|g|Bought Back Shares|It finished a $100M share buyback during the quarter.
+C|Another Record Coming|It expects chip sales to grow more than 30% from a year ago next quarter, another record.
+C|Demand Up, Supply Tight|The boss said demand is getting stronger into 2027 and supply will stay tight. It is building extra stock of parts, about $12M more this quarter and a similar amount next quarter.
+C|A New Kind Of Memory Is Slower|A faster memory module type called MRDIMM is a market it sizes at $600M, but the boss said it will grow more slowly than past products.
+C|Design Licensing Growing|The finance chief said the design licensing business, about $130M a year, is growing near the top of its 10% to 15% goal.
+C|What Analysts Worried About|Analysts asked where next quarter's growth comes from, why chip margins sit at the low end, how long supply delays are, whether customers are stocking up, and about chips for newer memory modules.
+N|Sales of $227M to $233M next quarter
+N|Chip sales of $127M to $133M next quarter, up 34% at the middle
+N|Adjusted profit of $0.84 to $0.92 per share next quarter
+N|2026 sales up about 18% and chip sales up about 24%
+N|Chip margins in the 60% to 63% range
+G|Adjusted profit per share|$0.62 a year ago|$0.84|g
+OK|0.62|0.84 divided by 1.35, the 35% growth named in the call
+G|Quarterly sales|$0.18B a year ago|$0.22B|g
+
+@TXRH
+R|g|Sales Up 9.5%|Texas Roadhouse runs steakhouses under the Texas Roadhouse, Bubba's 33 and Jaggers names. Sales were $1.6B, up 9.5%, helped by new restaurants.
+R|g|Same Restaurants Sold More|Restaurants open over a year sold 4.3% more. Checks were 3.6% bigger and 0.7% more guests came in.
+R|r|A Weak September|Same restaurant sales grew 5.9% in July and 6.8% in August, but only 1% in September. The company blamed a false social media story at the end of August.
+R|g|Profit Up|Profit was $1.36 per share, up 8.6%. Restaurants kept 14.6¢ of every $1 of sales, up 0.3¢.
+R|m|Cash Spent On Growth|Cash from the business was $147M, but it spent $197M on new restaurants, dividends and buybacks. It ended with $141M of cash.
+C|Slow Start To The Holiday Quarter|In the first five weeks of the fourth quarter, same restaurant sales grew 1.5%. The finance chief said sales left October stronger than they entered it, and November is better still.
+C|Small Price Rise|It raised menu prices 1% at the start of the quarter and has seen no big change in what guests order.
+C|New Menu Item|It added chicken Alfredo pasta at over 600 restaurants. The boss said it went well in tests.
+C|More Restaurants|It plans about 35 new restaurants in 2026 and about 35 more in 2027, with 18 already being built. Franchise partners plan about 10, mostly abroad.
+C|What Analysts Worried About|Analysts asked why September slowed and how fast sales are recovering, whether cheaper beef at stores will pull guests away, beef costs in 2027, and how Bubba's 33 is doing.
+N|About 35 new restaurants in 2026 and about 35 in 2027
+N|Beef and other food costs up about 5% in 2026 and about 4% in 2027
+N|Wages and other labor costs up 3.5% to 4% in 2026 and about 3% in 2027
+N|Spending on restaurants of about $440M in 2026 and $425M in 2027
+N|Tax rate of about 13% in 2026 and 2027
+G|Spending forecast for 2026|about $400M before|about $440M|m
+G|Same restaurant sales growth|6.8% in August 2026|1.5% early in the fourth quarter|r

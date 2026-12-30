@@ -1,0 +1,210 @@
+@BF-B
+R|m|Sales Slipped 2%|Brown-Forman, the maker of Jack Daniel's, sold $1.0B of drinks from August to October, 2% less than a year earlier.
+R|g|Canned Cocktails Keep Growing|New Mix, a canned tequila cocktail that is big in Mexico, grew 22% in the first half. It is now sold in 15 U.S. markets too.
+R|r|Jack Daniel's Is Flat|The main whiskey fell 1% in the first half. Sales in the U.S. fell 3%, and in rich countries outside the U.S. they fell 6%.
+R|g|Poorer Countries Grew|Sales in growing markets such as the UAE and Mexico rose 6% in the first half.
+R|r|Old Barrels Stopped Selling|Selling used whiskey barrels once brought in over $100M a year, at a very high profit. That fell to about $30M, and it dropped another 55% in the first half.
+R|m|Profit Held Up|Profit was $221M this quarter, close to $224M a year ago. Profit per share rose 4% in the first half, to $0.86, helped by fewer shares.
+C|The Year Plan Stays|Brown-Forman still expects sales to be about flat this fiscal year. Operating profit should fall 3 to 5 percent, near the better end of that range.
+C|The Second Half Should Be Easier|The barrel drop and a dispute with a customer in Poland are mostly behind it, it says. That is why it expects a better second half.
+C|Costs Hurt Less Than Feared|Older, more expensive whiskey is coming out of storage, but savings programs are beating the plan, so the hit is smaller than it first thought.
+C|Germany Raises Taxes On Spirits|A big tax increase on spirits in Germany, planned for January 1, 2027, will likely weigh on sales there for about six months.
+C|Owners Got A Raise|The dividend went up 2%. It is the 43rd yearly increase in a row.
+C|What Analysts Worried About|How a flat year is possible after a weaker first half. Several asked about the U.S. spirits market, which the company says is only just starting to grow again.
+S|One straight answer: asked whether New Mix is running out of factory space, the finance chief said no. A shortage of carbon dioxide caused the gaps, and that is fixed.
+W|Sales about flat this fiscal year, not counting currency and deals|Repeated. The first half was below that, so the second half must be better|m|Still The Plan
+N|Sales about flat this fiscal year, not counting currency and deals
+N|Operating profit down 3% to 5%, near the better end
+N|$60M to $70M spent on buildings and equipment this year
+N|Advertising back to about 12% of sales by the end of the year
+G|Sales against a year ago|$1.04B|$1.0B|r
+G|Profit for the quarter|$224M|$221M|m
+G|Kept of every $1 after making its drinks, first half|59.5¢|59.2¢|r
+E|What did not change: Jack Daniel's is still at the center of everything, and the U.S. is still its biggest test.
+OK|59.5|59.2% plus the 0.3 point drop the call gave
+@CDE
+R|g|Sales Jumped 77%|Coeur Mining sold $984M of gold, silver and copper from July to September, 77% more than a year earlier. Two new Canadian mines did most of that.
+R|g|More Gold|It produced 45% more gold than a year earlier.
+R|m|Metal Prices Dipped|Gold sold for 4% less than the quarter before and silver for 13% less. That pulled sales down from $1.09B in the spring.
+R|g|Still A Profit|Profit was $109M, even after large accounting costs tied to buying the new mines.
+R|g|Spare Cash Went Back To Owners|About $240M of cash was left after spending on the mines. It used $111M of that, 46%, to buy back its own shares. It ended with $1.2B in cash.
+R|r|Bumps At Three Mines|Rain slowed two mines, and a broken conveyor belt slowed New Afton in Canada for weeks.
+C|A Big Finish Is Needed|To reach even the low end of its yearly goals, it must produce about 29% more gold and 36% more silver from October to December than in this quarter.
+C|A Record Year Expected|It expects over 2 billion dollars of profit before interest, taxes and wear on equipment in 2026, and over 1.3 billion dollars of spare cash, at current prices.
+C|Insurance Money Is Coming|An insurance claim for last year's fire at its Wharf mine will bring 70 million dollars before the year ends.
+C|No New Deals For Now|After buying two companies, it wants to digest them. Buying more is not the priority.
+C|What Analysts Worried About|Whether the last quarter asks too much. One asked why it did not cut its goals instead. The boss said the low end still looks reachable.
+S|One straight answer: asked why it did not lower its goals, the boss explained how it checked each mine and pointed everyone to the low end.
+W|16,000 tons a day at New Afton by the end of October|Reached, despite the broken belt|g|Done
+N|Gold, silver and copper near the low end of its 2026 goals
+N|Over $2B of profit before interest, taxes and wear in 2026, at current prices
+N|Over $1.3B of spare cash in 2026
+N|$70M of insurance money from October to December
+N|Another record year in 2027
+G|Sales against a year ago|$555M|$984M|g
+G|Sales against last quarter|$1.09B|$984M|r
+G|Cash in the bank against a year ago|$266M|$1.2B|g
+E|What did not change: Coeur still says 2026 will be a record year.
+@CSGP
+R|g|Sales Up 14%|CoStar, which runs Apartments.com and real estate data services, sold $952M, 14% more than a year earlier. Without companies it bought, growth was 7%.
+R|g|Record Profit By Its Own Measure|Profit before interest, taxes and wear hit a record $229M, double a year earlier.
+R|g|A Real Profit Again|Net profit was $74M. A year earlier it lost $31M.
+R|r|New Orders Fell Hard|New yearly subscriptions signed were worth $37M, down from $84M a year earlier and below its own hopes.
+R|m|Apartments Slowed|Apartments.com grew 6%, down from 9% the quarter before. Paying properties fell 2% since June.
+R|g|Homes.com Grew 50%|Homes.com, its home-buying website, brought in $31M, 50% more than a year earlier.
+C|Too Few Salespeople|CoStar cut its sales team to about 2,000, 10% fewer than a year ago. The boss says that is why orders fell, and it will hire again in 2027.
+C|Lower Sales, Higher Profit|Not counting Zonda, a company it just bought, it cut its sales forecast for the year by 35 million dollars. It raised its profit goal to about 830 million dollars.
+C|Big Savings|Costs this year are 150 million dollars below its February plan. It found 200 million dollars more to save over the next 12 to 18 months.
+C|Pictures From The Sky|It agreed to buy Vexcel, which flies its own planes to take the aerial photos used in Bing Maps.
+C|What Analysts Worried About|Most asked about the sales team: did CoStar cut too deep, and why are some customers leaving Apartments.com.
+D|Huber Research Partners|How much did Homes.com lose this quarter?|That it may not share that level of detail. It said the loss was slightly better than its goal, and on track for no more than $550M this year.|Homes.com is CoStar's biggest bet. Without the number you cannot see how fast the loss is shrinking.
+N|Sales of $976M to $996M from October to December
+N|Sales of $3.75B to $3.77B in 2026
+N|Profit before interest, taxes and wear of about $830M in 2026
+N|A Homes.com loss of no more than $550M in 2026
+N|$1.25B of that profit measure in 2028
+G|New yearly subscriptions signed|$84M|$37M|r
+G|Net profit against a year ago|Loss of $31M|$74M|g
+G|Apartments.com growth|9% last quarter|6%|r
+E|What did not change: CoStar still aims for $1.25B of its profit measure in 2028.
+@DVA
+R|g|Sales Up 5%|DaVita, which runs kidney dialysis centers, took in $3.58B, 5% more than a year earlier.
+R|g|Profit Rose|Net profit was $223M, up from $150M a year earlier.
+R|m|Slightly More Treatments|It gave 1.2% more treatments than a year earlier, mostly because patients live longer.
+R|g|Its Own Profit Measure|Adjusted operating profit was $561M, or $3.82 a share.
+R|g|Cash Left Over|$276M of spare cash was left after spending on clinics.
+R|r|Missed Sessions|More patients skipped treatments than DaVita expected this quarter.
+C|A Better Filter|A new type of dialysis filter is going into nearly all its centers. Studies suggest it may cut deaths by more than 20%. DaVita expects the money effect only from the second half of 2028.
+C|Medicare Pays A Bit More|Medicare's final rates for 2027 should raise what DaVita gets by 1.5 to 2 percent. Each 1 percent is worth about 30 million dollars a year.
+C|Early Kidney Care Pays Off|Its program that manages care before patients need dialysis should earn at least 65 million dollars this year. A new deal with Humana adds about 10,000 patients.
+C|Narrower Forecast|It narrowed its forecast for the year, and still expects 1 to 1.25 billion dollars of spare cash.
+C|What Analysts Worried About|Next year: Medicare rates, fewer patients with insurance bought on government exchanges, and what the new filter does to profit. DaVita said it is too early for 2027 numbers.
+N|Adjusted operating profit of $2.175B to $2.25B in 2026
+N|Adjusted profit of $14.30 to $15.20 a share in 2026
+N|$1B to $1.25B of spare cash in 2026
+N|More treatment growth in 2027 than in 2026
+N|At least $65M from its early kidney care program in 2026
+G|Net profit against a year ago|$150M|$223M|g
+G|Early kidney care profit forecast for 2026|At least $40M|At least $65M|g
+E|What did not change: DaVita still expects $1B to $1.25B of spare cash this year.
+OK|40|$65M minus the $25M increase over the old forecast that the call gave
+@FNF
+R|r|Sales Fell|Fidelity National Financial, which sells title insurance (it protects buyers if a property's ownership papers have problems), took in $3.6B, down from $4.0B a year earlier.
+R|g|Official Profit Almost Doubled|Net profit was $633M, against $358M a year earlier.
+R|r|Its Own Measure Fell|Leaving out one-off gains and losses, profit was $352M, or $1.32 a share, down from $439M.
+R|g|Title Insurance Held Up|The title business made $422M before taxes, 3% more, and kept 17.1¢ of every $1, down from 17.8¢.
+R|g|Big Buildings Are Busy|Title sales for commercial property were $1.2B in the first nine months, up 22%. Data centers help.
+R|r|October Got Slower|Orders fell to 4,700 a day in October, from 5,800 in the summer. Refinance orders were 35% below a year earlier.
+C|Mortgage Rates Rule|Home sales and refinances follow mortgage rates. The boss said rates fell from 7.6 percent at the end of September to under 7.2.
+C|Margins Will Dip|From October to December it expects to keep near 15¢ of every $1, the low end of its normal range of 15 to 20.
+C|Hiring For Later|It added about 300 people this quarter, through hiring and buying a 200-person agency. They cost money now, and it expects them to help profit in 2027.
+C|The Annuity Arm Feels Undervalued|F&G, its retirement savings business, says its share price does not show what it is worth, and it is looking for ways to fix that.
+C|What Analysts Worried About|Next year: a smaller mortgage market, the cost of new hires, and how cash will be used. The company does not give yearly forecasts.
+N|Interest and investment income of about $105M from October to December, then about $5M more each quarter through 2027
+N|About $28M a quarter of dividends from F&G for the next two quarters
+N|A title margin near the low end of its 15% to 20% range from October to December
+N|Another strong year for commercial business in 2027
+G|Title margin|17.8%|17.1%|r
+G|Adjusted profit per share|$1.63|$1.32|r
+G|Daily refinance orders|1,600|1,400|r
+E|What did not change: the company still says it has the best margins in its industry.
+@HNGE
+R|g|Sales Up 52%|Hinge Health, which sells physical therapy through an app to employers and health plans, took in $235M, up from $154M a year earlier.
+R|g|It Keeps Most Of Each $1|It kept 88¢ of every $1 after the cost of care, up from about 83¢.
+R|g|Big Profit By Its Own Measure|Its own operating profit measure was $77M, or 33¢ of every $1. The official figure, which counts more costs like stock paid to staff, was $50M.
+R|g|Lots Of Spare Cash|$120M of spare cash, about 51¢ of every $1 it sold, not counting payments for a company it bought.
+R|g|More Clients|It has 3,270 employer clients, up 28%. Three more of the 15 biggest U.S. companies signed up.
+R|g|Net Profit|Net profit was $57M. A year earlier it lost $2M.
+C|Migraines Are Next|Early users of its migraine program had 23% fewer migraine days. About 800 clients covering 9 million people added it, mostly starting early 2027.
+C|Stomach Care In Summer 2027|It bought Cylinder, a stomach care company. The full program inside the Hinge app is planned for summer 2027, so real sales come in 2028.
+C|Raised Forecast|Sales for 2026 should reach 879 to 881 million dollars. More eligible people use it: 4.6 out of every 100, up from 4.45 in its last forecast.
+C|A Leader Steps Back|President Jim Pursley is moving to the board. Aaryn Pure, who runs sales, takes over that work.
+C|What Analysts Worried About|Whether the price per member will rise. The finance chief said it stays about flat in 2027, with a lift possible from 2028.
+N|Sales of $249M to $251M from October to December
+N|Sales of $879M to $881M in 2026
+N|Its own operating profit measure of $266M to $268M in 2026
+N|About 85¢ of every $1 kept after cost of care in 2027
+G|Sales against a year ago|$154M|$235M|g
+G|Eligible people using it, per 100, forecast for 2026|4.45|4.6|g
+G|Net profit against a year ago|Loss of $2M|$57M|g
+E|What did not change: Hinge still aims to keep about 85¢ of every $1 after the cost of care.
+OK|83|88% minus the 480 basis point rise the call gave
+@LII
+R|g|Sales Up 10%|Lennox, which makes heating and cooling systems, sold $1.6B, 10% more than a year earlier. Companies it bought helped.
+R|g|Big Buildings Boomed|Sales for commercial buildings rose 24%, or 15% without the bought companies.
+R|r|Homes Were Weak|Home heating and cooling sales rose 3%, but fell 1% without bought companies. Profit there fell $46M, as import taxes raised costs.
+R|r|A Price Rise Did Not Stick|It raised prices near the end of June, but competition and tight homeowner budgets meant it could not keep most of it.
+R|r|Profit Fell|Net profit was $221M, 15% less than $260M a year earlier. Its own profit per share fell 7%, to $6.84.
+R|m|Shares Bought Back|It bought back $151M of its own shares this quarter.
+C|Forecast Cut|It now expects profit of 21 to 21.50 dollars a share this year, by its own measure. Sales should grow about 6 percent, not 8.
+C|Home Business Shrinks|Home sales should fall about 4 percent this year. It had expected 1 percent growth.
+C|Cheaper Models Coming|In early 2027 it launches cheaper basic units to fight new rivals from overseas. It says it can keep similar margins on them.
+C|A Bigger Price Rise In 2027|It plans a price rise early in 2027, bigger than the usual 1 to 2 percent, to cover steel, copper and import taxes.
+C|What Analysts Worried About|Lost pricing and customers in homes. Several asked how cheaper products and higher prices can both help profit.
+D|Deutsche Bank|How big could the cuts to the business be, and how much would they save?|That it would rather tell its own employees first. More details come in January.|Cuts can save a lot of money, but they also mean lost jobs and closed sites. Without a size, you cannot judge either.
+N|Profit of $21 to $21.50 a share this year, by its own measure
+N|Sales up about 6% this year
+N|$700M to $750M of spare cash this year
+N|Higher sales, profit and profit per share in 2027, with a harder first half
+G|Sales growth forecast for the year|8%|6%|r
+G|Spare cash forecast for the year|$750M to $850M|$700M to $750M|r
+G|Home sales forecast for the year|Up 1%|Down 4%|r
+E|What did not change: Lennox still expects to spend about $225M on factories and equipment this year.
+@OGE
+R|g|Profit Jumped|OGE Energy, the power company for much of Oklahoma, earned $316M from July to September, against $231M a year earlier. That is $1.52 a share, up from $1.14.
+R|g|A Very Hot Summer|Its area had more than 45 days of triple-digit heat, against just one a year earlier. People ran air conditioning more.
+R|g|Cheaper Power, More Use|Home customers paid 7% less per unit of power in August and September than a year earlier, but used more of it.
+R|m|Slow, Steady Growth|Customers and power use in normal weather both grew about 1%.
+R|g|New Units Opened Early|Two new gas units at Horseshoe Lake finished early and $12M under budget. That saves up to $16M of power it would have bought this winter.
+C|Raised Forecast|It now expects 2.62 to 2.68 dollars a share for 2026, thanks to the hot weather.
+C|A Big New Plant|It asked Oklahoma to approve a 755 megawatt gas plant at Horseshoe Lake, costing about 1.75 billion dollars and ready in 2031.
+C|New Shares To Pay For It|It plans to raise about 200 million dollars by selling new shares over time, through a program that allows up to 750 million.
+C|More To Build|It still needs about 1.1 gigawatts more power, and it intends to own most of the new plants itself.
+C|What Analysts Worried About|How it will pay for all the building, and when it will raise its goal for yearly profit growth of 5 to 7 percent. It said it will look again next year.
+N|Profit of $2.62 to $2.68 a share in 2026
+N|Horseshoe Lake 15 working in 2031
+N|About $200M of new shares over the plan
+N|A goal of 5% to 7% profit growth per share a year
+G|Profit per share for the quarter|$1.14|$1.52|g
+G|Days of triple-digit heat|1|More than 45|m
+G|Growth of what it builds and earns on, per year|9%|9.6%|g
+@RYAN
+R|g|Sales Up 4.7%|Ryan Specialty, a middleman that finds insurers for hard-to-insure risks, took in $790M by its own count, 4.7% more than a year earlier. Its official SEC filing shows $775M.
+R|m|Slower Growth|Growth without bought companies was 4%. The same quarter a year ago grew 15%, its toughest comparison this year.
+R|m|Kept A Bit Less|Its own profit measure was $244M. It kept 30.9¢ of every $1, down from 31.2¢.
+R|m|Net Profit|Net profit was $37M, up from $31M a year earlier.
+R|g|Shares Bought Back|It bought back $150M of shares this quarter and $50M more in October.
+R|r|Property Prices Are Falling|Insurers are fighting hard for property business, so prices keep dropping. That shrinks the fees Ryan earns.
+C|Prices Will Keep Falling|It expects property insurance prices to keep falling through the end of 2026 and into 2027.
+C|Margin Goal Improved|It now expects its margin for the year to be down about half a point, better than the half to one point it said before.
+C|Insurance For AI Chips|A new unit, Tera, offers up to 625 million dollars of cover for computer chips in data centers and crypto mining sites.
+C|More Deals Next Year|The founder expects more good companies to come up for sale in 2027.
+C|What Analysts Worried About|Falling prices, and whether its big late 2025 hiring class will pay off in 2027.
+D|Wolfe Research|How much of this quarter's growth came from big infrastructure projects?|That it would not put a specific amount on it, and that construction was at a normal level.|Big one-off projects can make growth look better or worse than the steady business underneath.
+N|Growth without bought companies toward the high end of a mid-single digit range in 2026
+N|A margin down about half a point in 2026
+N|Interest cost of about $59M from October to December
+N|A tax rate of about 26% from October to December
+G|Margin forecast for 2026|Down half to one point|Down about half a point|g
+G|Its own profit margin|31.2%|30.9%|r
+G|Growth without bought companies|15% a year ago|4%|r
+E|What did not change: Ryan still says new business keeps flowing in, even as prices fall.
+@UHAL
+R|g|Profit Up|U-Haul earned $137M from July to September, against $106M a year earlier. That is $0.71 a share, up from $0.54.
+R|g|Record Sales|Sales were $1.77B, 3% more than a year earlier.
+R|g|More Rentals|Truck and trailer rental revenue rose $37M, with more local rentals and better prices.
+R|m|Storage A Bit Emptier|Storage sites that were open a year ago were 89.5% full, a little less than before. Rent per occupied foot rose almost 3%.
+R|g|Spending Less On Trucks|It spent $466M on new rental equipment, $275M less than a year earlier.
+R|r|Costs Rose|Moving and storage costs rose $54M, partly because shipping U-Box moving containers got more expensive.
+C|Wear On Trucks Is Easing|The yearly cost of trucks wearing out finally turned lower, and used trucks still sell for good prices.
+C|Less Building|It has fewer storage projects in the works than a year ago, and spending on U-Box warehouses should keep falling.
+C|More Customers Lately|Rentals grew in the last two months or so. The finance chief sees that as a sign that business is improving.
+C|More Dealers|It added over 500 independent dealers in a year, to reach more customers.
+C|What Analysts Worried About|Shipping costs for U-Box, and when growth will return to the moving business.
+N|Net spending on the rental fleet down a little over $500M this fiscal year
+N|Spending on U-Box warehouses keeps falling
+G|Profit per share|$0.54|$0.71|g
+G|Spending on new rental equipment|$741M|$466M|g
+G|Storage space being built|6.5 million square feet|5.5 million square feet|m
+E|What did not change: U-Haul still sees no big outside event that will lift moving demand.
+OK|741|$466M plus the $275M drop the call gave

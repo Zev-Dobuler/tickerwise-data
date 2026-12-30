@@ -1,0 +1,223 @@
+@AM
+R|g|More Gas Moved Through Its Pipes|Antero Midstream gathers and moves natural gas for Antero Resources in West Virginia. The gas it gathered rose 19% from a year earlier, and the gas it compressed rose 17%.
+R|m|Some Gas Was Held Back|About 10 BCF (billion cubic feet) of gas was held back from the system this quarter, which kept volumes lower than they could have been.
+R|m|Profit Before Costs Grew A Little|Profit before interest, taxes and wear on equipment was $291M, up 3% from a year earlier.
+R|g|A Court Case Paid Off|Cash left after dividends was $449M. Of that, $377M came from winning a court case known as Clearwater.
+R|g|Debt Came Down|It paid back more than $400M of debt. Debt is now 2.8 times a year of profit, below its goal of 3 times, so it sped up buying back its own shares.
+R|m|Our SEC Numbers|Sales were $327M, up from $295M a year earlier. Net profit was $393M, more than its sales, because of the court case money.
+C|Next Year Should Grow By More Than 10%|The bosses expect profit before costs to grow by double digits in 2027. New wells being finished and joining two water systems should drive it.
+C|The Fourth Quarter Should Be A Record|The CEO said the fourth quarter will be the highest profit in the company's history, up by a high single digit percent from the third.
+C|New Pipelines For New Buyers|Gas export plants, power companies and more use of electricity now pull for gas. It is chasing several billion dollars of projects, including a North South pipeline it will likely approve in 2027.
+C|One Pipeline Is Already Planned|Asked about a planned East West pipeline, the finance chief said its cost is still $200M to $300M, with about seven links to other pipelines, on schedule for late 2028 or 2029.
+C|What Analysts Worried About|Only one analyst asked questions in a 10 minute call. He asked about the size of the new pipelines and whether the soft third quarter would last.
+S|One straight answer: asked if the fourth quarter would be soft, the CEO said no, it will be an all time high.
+N|Profit before costs up by double digits in 2027
+N|More than $100M of extra spending in 2027 on East Side Express and other gas projects
+N|Finish joining the HG water system by the end of 2026
+N|A go decision on a North South pipeline, likely in 2027
+G|Sales, from our SEC numbers|$295M a year ago|$327M|g
+G|Debt against a year of profit|About the same a year ago|2.8 times|m
+E|What did not change: the planned cost of the East West pipeline, $200M to $300M.
+
+@BWXT
+R|g|Sales Up 10%|BWX Technologies builds nuclear reactors for Navy submarines and aircraft carriers, plus parts and fuel for power plants. It sold $953M, 10% more than a year earlier, or 7% without companies it bought.
+R|g|Profit Grew Faster Than Sales|Profit before interest, taxes and wear on equipment rose 19% to $180M. Profit per share rose 26% to $1.26, before one time items.
+R|g|Navy Work Got More Efficient|Government sales rose 4%. It kept 22.6¢ of every $1 there as profit before interest, taxes and wear, as Navy contracts ran smoothly.
+R|g|Commercial Nuclear Jumped|Sales to power plants and other companies rose 25%, or 15% without a company called PCG that it bought in July.
+R|g|Plenty Of Cash|It brought in $151M of free cash this quarter and raised the low end of its 2026 cash forecast, now $350M to $360M.
+C|Big Goals For 2030|At an investor day a month earlier, it set goals of $5.5B to $6B of sales and $1.1B to $1.2B of profit before interest, taxes and wear by 2030.
+C|Waiting For Reactor Orders|The CEO had said he expected orders for new U.S. reactor builds by the end of 2026. He still thinks that is possible, and no later than about the first half of 2027.
+C|More Factory Room|It grew its plant in Cambridge, Ontario by about 50% for big reactor parts. It is also going ahead with a new U.S. plant, with or without firm orders.
+C|Small Reactors For Bases|Its BANR microreactor (a small reactor built in a factory) makes about 20 MW of power. The Army's Janus program wants more than 20 microreactors at five bases, and a Canadian project picked BANR too.
+C|What Analysts Worried About|Many questions were about when commercial reactor orders will come. The CEO said the holdup is who carries the risk if a project runs over, not money.
+D|Alembic Global|How big is the New Brunswick microreactor deal, and when will a contract be signed?|That it will not share pricing because of competitors, and that there is a long road ahead on this one.|It could be one of the first commercial sales of its microreactor. Without a size or a date, you can't tell what it is worth.
+S|One straight answer: asked if the new U.S. factory needs firm orders first, the CEO said simply "No."
+W|Orders for new U.S. reactor builds by the end of 2026|None yet. Now "no later than about the first half" of 2027|m|Running Late
+N|Profit before interest, taxes and wear of about $667M in 2026
+N|Profit per share of $4.72 to $4.77 in 2026, before one time items
+N|Free cash of $350M to $360M in 2026, flat to slightly higher in 2027
+N|Spending on buildings and machines of about 6% of sales in 2026 and 2027
+G|Sales, from our SEC numbers|$866M a year ago|$953M|g
+G|2026 free cash forecast|A lower bottom of the range|$350M to $360M|g
+E|What did not change: its 2026 profit forecast. It is still in the middle of the old range.
+
+@CPT
+R|g|It Beat Its Own Forecast|Camden owns apartments, mostly in Sunbelt cities like Houston, Dallas and Atlanta. Its main profit measure for landlords, core FFO, was $1.71 a share, 2¢ above the middle of its forecast.
+R|m|Rents Barely Rose|New tenants paid 2% less than the ones before them. Tenants who stayed paid 3.6% more. Together, rents rose 1%.
+R|g|Better Than Last Quarter|That 1% compares with a drop of 0.2% last quarter. Camden said it was the only big apartment owner to improve every quarter this year.
+R|g|Fewer People Moved Out|People moved out at a yearly rate of 42%, down from 44% a year earlier. In October, 95.2% of its apartments were rented, the same as a year earlier.
+R|m|Costs Stayed Low|It now expects costs at its older buildings to rise only 1.75% this year, down from its earlier guess of 2.5%. That offsets weaker rents.
+C|California Is Sold|It sold all its California apartments for $1.625B on July 29. It used $900M to pay off debt and put the rest into newer Sunbelt buildings.
+C|It Thinks Its Own Shares Are Cheap|It bought back $50M of its shares this quarter, at an average of $105.34, and $740M since mid 2025. The chairman called its shares the best value it sees.
+C|It Walked Away From Purchases|After interest rates moved, sellers would not cut their prices, so it canceled buying two apartment communities and a piece of land. No more purchases are planned in 2026.
+C|September Was Weak|Fewer people came to look at apartments, and new buildings nearby kept offering free weeks of rent. It now expects rents at older buildings to grow 0.0% this year, down from 0.5%.
+C|What Analysts Worried About|Most questions were about 2027. Camden would not give a 2027 forecast until its next results call.
+D|Goldman Sachs|What rent growth do you expect in your markets next year?|That it is not giving 2027 guidance yet and is in the middle of its budget work.|Rent growth is what drives a landlord's profit. Investors have to wait for the next call to see the number.
+S|One straight answer: asked how low it will let occupancy go, the CEO said the low 95% range in the fourth quarter, and no lower.
+W|Rents up about 1% or slightly better in the second half of 2026|1% in the third quarter, but only slightly positive expected in the fourth|m|Half Kept
+N|Core FFO of $1.63 to $1.67 a share in the fourth quarter
+N|Core FFO of $6.73 to $6.77 a share for 2026
+N|Renewal offers for December and January up 4.5% on average
+N|About 95% of apartments rented in the fourth quarter
+G|Rent growth forecast at older buildings this year|0.5%|0.0%|r
+G|Cost growth forecast at older buildings this year|2.5%|1.75%|g
+G|Combined rent change|Down 0.2% last quarter|Up 1%|g
+E|What did not change: the middle of its 2026 core FFO forecast, $6.75 a share.
+
+@DPZ
+R|m|Old U.S. Stores Barely Grew|Sales at U.S. Domino's stores open a year or more rose just 0.3%. All U.S. store sales rose 2.1%, mostly thanks to new stores.
+R|m|Pickup Up, Delivery Down|Orders people picked up rose 1%. Delivery fell 0.3%.
+R|m|Abroad, Growth Came From New Stores|Store sales outside the U.S. rose 4.3%, not counting currency moves, with 149 new stores in the quarter. Older stores grew 0.2%, held back by its biggest foreign franchise owner, DPE.
+R|g|Operating Profit Up 8.5%|Profit from operations rose 8.5%, not counting currency moves and a small one time item.
+R|m|Our SEC Numbers|Sales were $1.19B, up from $1.15B a year earlier. Net profit was $152M.
+R|g|Buying Back Shares|It bought back about 849,000 of its own shares for $305M so far this year.
+C|A New Boss|Joe Jordan became CEO. Russell Weiner, the CEO before him, becomes executive chairman in April 2027.
+C|Customers Order Less Each Time|More people ordered, especially those with lower incomes, but each order had fewer items in it. Domino's blames tight wallets.
+C|Fewer New U.S. Stores|It now expects only 125 to 150 net new U.S. stores this year, because store owners earn less. The finance chief said this is about fewer openings, not closures.
+C|Forecast Trimmed|U.S. sales at older stores should still grow by a low single digit percent this year, but toward the low end. Abroad, about flat.
+C|What Analysts Worried About|Many asked how to turn more orders into bigger orders, and whether store growth will slow again in 2027.
+D|JPMorgan|Will fewer new U.S. stores open in 2027 than in 2026?|That there will be more pressure until store owners earn more, and that it will update after the fourth quarter.|New stores are most of its U.S. growth right now. A yes or no would show where growth goes next year.
+D|TD Cowen|Does "low end of low single digits" mean about 1%, or flat to 1%?|That it is on the lower side, and that it will not calculate exactly what that means.|This is the main sales forecast for the U.S. The gap between flat and 1% matters.
+N|125 to 150 net new U.S. stores in 2026
+N|About 800 net new stores outside the U.S. in 2026
+N|U.S. sales at older stores up a low single digit percent, toward the low end
+N|Sales at older stores outside the U.S. about flat for the year
+N|8,500 or more U.S. stores in the long run
+G|Sales, from our SEC numbers|$1.15B a year ago|$1.19B|g
+G|New U.S. stores expected this year|More, earlier in the year|125 to 150|r
+E|What did not change: Domino's still sees room for 8,500 or more stores in the U.S.
+
+@FLS
+R|g|Orders Up 14%|Flowserve makes pumps, valves and seals for oil, chemical and power plants. New orders rose 14% to $1.4B, or 8% without companies it bought.
+R|g|A Record Order Book|Orders waiting to be filled hit a record $3.5B, up 20% from a year earlier.
+R|m|Sales Up 5%|It sold $1.24B. Without companies it bought, sales fell about 1%, because of the war in the Middle East and products it chose to drop.
+R|g|More Profit From Each $1|It kept 16.5¢ of every $1 as operating profit, before one time items, 1.7¢ more than a year earlier.
+R|g|Profit Per Share Up 19%|$1.07 a share before one time items, better than it expected.
+R|g|Nuclear Keeps Coming|Nuclear orders were over $115M, mostly to keep old U.S. reactors running longer.
+C|The Middle East Hurts|The war cut about $40M of sales this quarter, a bit more than expected. Rebuilding could bring more than the $50M of orders it guessed in the summer, but likely in 2027.
+C|A Better Profit Forecast|It raised the low end of its profit forecast to $4.10 to $4.20 a share, but now expects sales without purchases to fall 1.5% to 2.5% this year.
+C|Cash Is Slower|Delayed Middle East shipments and slower payments mean free cash of only about 80% of profit this year.
+C|Fewer, Bigger Factories|The CEO said many of its factories are too small. Combining them is a big part of its plan to keep 20¢ of every $1 as operating profit by 2030.
+C|What Analysts Worried About|Questions were about the Middle East, higher steel and freight costs, and whether data centers can become a real business.
+D|Mizuho|How much refinery maintenance work got pushed out in the third quarter, and what do you expect in the fourth?|That it will not give an exact number and that it is hard to calculate.|Delayed maintenance could come back as sales in 2027. Without a size, you can't tell how much.
+W|Middle East rebuild orders of about $50M (its estimate last quarter)|Few came in. The chance is now bigger, but likely in 2027|m|Delayed
+N|Profit of $4.10 to $4.20 a share in 2026, before one time items
+N|Total sales up 2% to 3% in 2026
+N|Sales without purchases up a mid single digit percent in the fourth quarter
+N|About 16¢ of every $1 kept as operating profit this year, and 20¢ by 2030
+G|Sales, from our SEC numbers|$1.17B a year ago|$1.24B|g
+G|Kept of every $1 as operating profit|14.8¢|16.5¢|g
+OK|14.8|16.5% minus 1.7 points (170 basis points)
+
+@GWRE
+R|g|Yearly Subscriptions Up 19%|Guidewire sells software that insurance companies use for policies, billing and claims. The yearly value of its subscriptions reached $1.262B, up 19% not counting currency moves.
+R|g|Sales Up 15%|It sold $381M. Subscriptions and support rose 29% to $288M.
+R|r|Licenses Down, Services Below Plan|Licenses fell 28% to $30M. Services were $63M, below plan, because a big project started late.
+R|g|It Kept More Of Each $1|It kept 78¢ of every $1 of subscription sales after the cost of running them, up from 73¢ a year earlier.
+R|g|Operating Profit Up 40%|$89M before stock pay and one time items. Our SEC numbers, which count those, show $32M of operating profit and $35M of net profit.
+R|m|Cash Went Out|$76M of cash went out of the business, as it paid yearly bonuses in this quarter.
+C|Buying An AI Pricing Company|It is buying hyperexponential (hx), a British company whose software helps insurers price business insurance. It will pay with cash and new debt.
+C|A Big Deal With Farmers|Farmers Insurance agreed to move its policy and billing systems to Guidewire's cloud, right after the quarter.
+C|AI Makes Projects Faster And Cheaper|AI tools make moves to its cloud 30% to 50% faster. Good for customers, but it cut its services forecast by $15M to $270M.
+C|Forecast Mostly Kept|Yearly subscription value of $1.45B to $1.46B by the end of the fiscal year, unchanged. Sales of $1.698B to $1.718B.
+C|What Analysts Worried About|Why it did not raise its subscription forecast after a strong start, and whether AI lets insurers build their own software.
+D|Guggenheim|How much does the Farmers deal add to yearly subscription value once it is fully running?|That there is not a lot it can say about the deal, only that it is meaningful.|Big deals like this drive the next few years. Without a size, you can't judge it.
+S|One straight answer: asked if AI security worries are slowing deals, the CEO said they have not seen any deals pushed out.
+N|Yearly subscription value of $1.45B to $1.46B this fiscal year
+N|Sales of $1.698B to $1.718B this fiscal year, before hx
+N|Operating profit of $405M to $425M, before stock pay and one time items
+N|Next quarter sales of $403M to $409M
+G|Kept of every $1 of subscription sales|73¢|78¢|g
+G|Services sales forecast for the year|$285M|$270M|r
+G|Sales, from our SEC numbers|$333M a year ago|$381M|g
+OK|285|$270M plus the $15M cut
+
+@JKHY
+R|g|Sales Up 7%|Jack Henry sells the main computer systems that small banks and credit unions run on. Sales were $682M before one time items, up 7%.
+R|g|More Profit From Each $1|It kept 28¢ of every $1 as operating profit, before one time items, about 1¢ more than a year earlier.
+R|g|Payments Led|Payment sales rose 8%, other services 8%, and its main banking systems 5%. Without one time work, the main systems grew 8.6%.
+R|g|Wins More Than Doubled|It won 9 banks away from competitors, up from 4 a year earlier.
+R|g|More Cash|Cash from the business was $161M, up 34%.
+R|m|Our SEC Numbers|Sales were $702M, up from $645M a year earlier. Net profit was $160M.
+C|It Raised Its Forecast|It now expects profit of $7.47 to $7.51 a share this fiscal year, 7% to 8% more than last year.
+C|Banks Spend On Security|It sold 367 Gladiator security services, triple a year earlier. 88% of its clients say they will spend more in the next two years, mostly on AI, digital banking and data.
+C|Some Costs Rise|Medical costs, security against new AI models, and moving out of its own data centers will weigh on profit margins this year.
+C|New Ways To Pay|Its Tap2Local card payments for small shops did more transactions in October than in all of last year. A person to person payment service called Moov Money starts in March 2027.
+C|What Analysts Worried About|Why its main banking systems grew slower even as wins rose, and whether rivals will cut prices. The bosses said they sell on value, not price.
+S|One straight answer: asked if it could keep its prices up against rivals, the CEO said "Short answer is yes."
+W|58 to 65 new core wins in fiscal 2027|9 in the first quarter. Still "very confident"|g|On Track
+N|Profit of $7.47 to $7.51 a share this fiscal year
+N|Sales up 6.6% to 7.4% this fiscal year, before one time items
+N|58 to 65 new core wins this fiscal year
+N|Free cash of 85% to 100% of net profit
+G|Sales, from our SEC numbers|$645M a year ago|$702M|g
+G|Banks won from competitors in the first quarter|4|9|g
+E|What did not change: its forecast of 58 to 65 new core wins this year.
+
+@NYT
+R|g|Sales Up 10%|The New York Times Company sold $769M, 10% more than a year earlier.
+R|g|420,000 New Digital Subscribers|It now has 13.8 million subscribers. Digital subscription money rose 14.6% to $421M.
+R|g|Each Subscriber Pays A Bit More|The average digital subscriber paid $9.93 a month, up 1.4%.
+R|m|Ads Grew, But A Bit Less Than Promised|Digital ads rose 12% to $110M, slightly below its own forecast. All ads rose 7.8% to $143M.
+R|g|Profit Up 14%|Operating profit before one time items rose 14% to about $150M. Profit per share rose to $0.68 from $0.59.
+R|m|Costs Rose 8.7%|Costs were $619M, as it spent more on video, office costs and marketing.
+C|Big Tech Sends Fewer Readers|The CEO said a few big tech companies keep sending less traffic to news sites. The Times is betting on things only it has.
+C|AI Agents Not Hurting Yet|Asked about AI helpers that could cancel or shop for subscriptions, the CEO said she sees no effect so far, and that the Times can block such tools.
+C|Cash Back To Shareholders|It made $436M of free cash so far this year and returned $276M: $171M in buybacks and $105M in dividends.
+C|Next Goal: 15 Million|It is on track for 15 million subscribers and beyond.
+C|What Analysts Worried About|Several asked why digital ads came in under the forecast. The CEO said ads are hard to predict quarter to quarter.
+D|Huber Research|Did The Athletic grow faster or slower than the rest in subscriptions and ads?|Praise for The Athletic and its role in ads, but no comparison.|The Athletic is a big bet on sports. Without numbers, you can't tell if it pulls its weight.
+D|Citigroup|Leaving out swings in bonus pay, how fast are costs really growing?|That it is hard to say where bonus pay lands, and that its approach has not changed.|Costs rose 8.7% this quarter. Without the real trend, readers cannot judge next year.
+N|Digital subscription money up 12% to 15% in the fourth quarter
+N|Digital ads up a high single digit to low double digit percent in the fourth quarter
+N|Costs up 6% to 8% in the fourth quarter
+N|Return at least half of free cash to shareholders over time
+G|Profit per share, before one time items|$0.59|$0.68|g
+G|Sales, from our SEC numbers|$701M a year ago|$769M|g
+E|What did not change: the plan to keep growing subscribers toward 15 million.
+
+@R
+R|g|Profit Per Share Up 21%|Ryder leases and rents trucks, maintains fleets, and runs warehouses and delivery for other companies. Profit per share was $4.33, up 21%, before one time items.
+R|g|Sales Up 6%|Operating sales rose 6% to $2.8B. Counting everything, our SEC numbers show $3.43B, up from $3.17B.
+R|g|Rental Trucks Got Busy|77% of its rental trucks were in use, up 7 points, even with 12% fewer of them.
+R|g|Used Trucks Sell For More|Used tractor prices rose 19% and smaller trucks 5% from a year earlier. It sold 5,100 used vehicles.
+R|g|Fleet Unit Profit Up 21%|Its truck leasing and rental unit earned $177M before taxes, up 21%.
+R|m|Dedicated Driving Slipped|Its business supplying trucks with drivers fell 1%, with fewer trucks than a year earlier.
+C|A Higher Forecast|It raised its 2026 profit forecast to $14.85 to $15.05 a share, from $14.40 to $14.80.
+C|Betting On A Truck Upturn|It now plans to spend $500M on rental trucks this year, $300M more than before, and expects the rental fleet to grow 8% in the fourth quarter.
+C|Drivers Cost More In Some Places|Driver pay is rising by a mid single digit percent in some regions. Its contracts let it pass that on to customers, sometimes with a delay.
+C|New Trucks Will Cost More In 2027|New engine rules will raise truck prices in 2027. Customers did not rush to buy before the change.
+C|What Analysts Worried About|Questions were about how fast its fleets will grow in 2027 and how long used truck profits can last.
+S|One straight answer: asked how much selling more trucks to end buyers puffed up the 19% tractor price gain, the fleet boss said about 7 points.
+W|About $40M of profit from used truck sales in 2026 (said last quarter)|Now closer to $50M|g|Beat
+N|Profit of $14.85 to $15.05 a share in 2026, before one time items
+N|Profit of $4.25 to $4.45 a share in the fourth quarter, up from $3.59
+N|Free cash of $700M to $800M in 2026
+N|About $2.4B of spending on trucks and equipment in 2026
+G|Rental trucks in use|70%|77%|g
+G|Free cash so far this year|$496M|$992M|g
+G|2026 profit forecast|$14.40 to $14.80|$14.85 to $15.05|g
+OK|70|77% minus 7 points (700 basis points)
+
+@SMTC
+R|g|Record Sales|Semtech makes chips that move data through cables and light inside data centers, plus chips for wireless sensors (LoRa). It sold a record $423M, up 24% from last quarter and 58% from a year earlier.
+R|g|Data Centers Up 158%|Data center sales were $145M, 158% more than a year earlier.
+R|g|It Kept More Of Each $1|It kept 59.3¢ of every $1 after making its products, before one time items. Without a phone module business it is selling, 64¢.
+R|g|Profit Per Share More Than Doubled|$1.17 a share before one time items, up 144% from a year earlier.
+R|g|Debt Down|Debt minus cash is now 0.7 times a year of profit, down from 1.1 times last quarter.
+C|A Big Next Quarter|It expects $480M of sales next quarter, which has 14 weeks instead of 13, up 75% from a year earlier.
+C|Data Center Sales Beat The Plan|In October it promised data center sales would more than double this fiscal year. Now it expects about 2.3 times, roughly $520M, and over $1B next fiscal year.
+C|Copper And Light|Its chips for short copper cables (ACC) are shipping to one big cloud company, with new wins at a second. Chips for optics next to the main chip (NPO) should bring sales in the second half of next fiscal year.
+C|A 70¢ Goal|The finance chief said 64¢ is "not a holding point" and it sees a clear path to keeping 70¢ of every $1.
+C|What Analysts Worried About|Whether demand holds in 2028 and how much the extra week helps. The CEO said customers keep asking for parts sooner.
+D|Needham|Will you reach about half of the market for 1.6T light receiver chips by the end of 2026?|That it depends on which point in time you look at, only that its share will be higher at year end.|Market share in the newest chips decides who wins the next wave of data center spending.
+D|StoneX|Can you size the copper cable business for next fiscal year?|No number. The CEO said some customers skipped its cables because they ran out of time to redesign.|Copper cables are one of its big growth stories. Without a size, you can't tell how big.
+W|Data center sales more than double this fiscal year (October 15, 2026)|Now about 2.3 times|g|Beating It
+N|Sales of $480M, plus or minus $5M, next quarter
+N|About 58.9¢ of every $1 kept after making its products next quarter
+N|Data center sales over $1B next fiscal year
+N|Keep 70¢ of every $1 after making its products in the long run
+G|Debt minus cash, against a year of profit|1.1 times|0.7 times|g
+G|Kept of every $1 after making its products, before one time items|53¢ a year ago|59.3¢|g
+OK|53|59.3% minus 6.3 points (630 basis points)
+E|What did not change: the CEO's goal of growing about 70% a year over four years. He said he is even more sure of it.

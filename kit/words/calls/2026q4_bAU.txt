@@ -1,0 +1,238 @@
+@ALGN
+R|m|Sales Barely Grew|Align makes Invisalign clear braces and iTero mouth scanners for dentists. Sales were $1.015B this quarter, up 1.9% from a year ago and in line with its own forecast.
+R|g|More Clear Braces Shipped|It shipped 691,000 sets of clear braces, up 6.6%. A record 91,000 doctors sent in cases.
+R|r|Each Case Brought In Less|It got $1,215 per case, down 2.3%. More sales came from cheaper countries and cheaper products, and discounts were bigger.
+R|r|Scanner Sales Fell|Sales of scanners and services fell 7.6% to $175.5M. More dentists now lease or rent a scanner, or buy a cheaper one.
+R|g|Profit Per Share Up|Profit was $1.90 per share, up $1.12 from a year ago. On the company's adjusted measure it was $2.80, up 7.3%.
+R|g|Cash Keeps Coming In|It turned about $138M of cash into free cash this quarter, and plans about $500M of share buybacks this year, up from $466M in 2025.
+C|The Boss Is Retiring|CEO Joe Hogan is stepping down. Jennifer Davis, who led Procter & Gamble's global health care business, becomes CEO on December 31st, 2026.
+C|Forecast Trimmed|For 2026 it now expects sales of $4.11B to $4.13B, lower than its last forecast. Most of the cut comes from scanners, where buyers keep moving to cheaper models.
+C|A New Sports Mouth Guard|It is testing a custom mouth guard made on its 3D printers from a mouth scan. The boss called it a $6 billion to $8 billion market. It will sell through dentists, not sports stores.
+C|Shoppers Are Holding Back|The bosses said patients around the world are careful with money, so more of them use payment plans. They do not expect that to change in 2027.
+C|What Analysts Worried About|Many asked about 2027: can growth stay near this year's pace, and will scanner prices keep falling? The bosses said the full 2027 forecast comes after the new CEO finishes a review of the business. Others asked about price limits set by China's government; only about 15% of its China business is in public hospitals.
+N|Sales of $1B to $1.02B in October to December 2026
+N|Clear braces volume and sales up about 5% to 6% for all of 2026
+N|Operating profit of about 16.2% of sales in 2026, up about 2.7 points
+N|At least 1 more point of adjusted operating profit per dollar of sales in 2027
+N|Up to $300M of share buybacks in October to December 2026
+G|Profit per share|$0.78 a year ago|$1.90|g
+G|Clear brace sets shipped|about 648,000 a year ago|691,000|g
+G|Scanner and services sales|about $190M a year ago|$175.5M|r
+G|Money per case|about $1,244 a year ago|$1,215|r
+OK|0.78|$1.90 minus the $1.12 rise named in the call
+OK|648,000|691,000 divided by 1.066 (up 6.6%)
+OK|190|$175.5M divided by 0.924 (down 7.6%)
+OK|1,244|$1,215 divided by 0.977 (down 2.3%)
+OK|1.02|$1,020,000,000 in the call
+
+@BSY
+R|g|Sales Up 12%|Bentley makes software that engineers use to design and run roads, bridges, power lines and mines. Sales were $422M this quarter, up 12.2% from a year ago.
+R|g|Subscriptions Lead|Subscriptions are 92% of sales and grew 12.4%.
+R|g|Contract Growth Speeds Up|The yearly value of its subscription contracts grew 13%, not counting currency moves. That beat the top of its own range for the year, and growth sped up for the second quarter in a row.
+R|g|Customers Spend More|For every $1 existing customers paid a year ago, they now pay $1.10, a record.
+R|g|More Profit Per Dollar|Its adjusted operating profit was $135M, or 32.1% of sales, up from 28.1% a year ago. Profit under standard accounting rules was $123M.
+R|m|Cash A Bit Lower So Far|Free cash flow so far this year was $353M, down 8%. Customers paid unusually early at the end of 2025, and it spent earlier in the year.
+C|Bought One Business, Sold Another|It bought Eliis, whose software reads underground sound wave scans, mostly for oil and gas. It sold Cohesive, a business that was mostly services. That sale cuts fourth quarter sales by about $12M.
+C|Forecast Raised|Not counting the Cohesive sale, it now expects contract value to grow 12.5% to 13.5% this year, up from 10.5% to 12.5% at the start of the year. Eliis adds about 1 point of that.
+C|AI Is Already Paying|The CEO said AI money is already coming in through software that checks images of cell towers and roads for damage. Later, it may charge extra when AI tools use its programs "at machine speed".
+C|Engineers May Stop Billing By The Hour|A survey it cited found 63% of the largest engineering firms expect to move away from billing by the hour. The bosses think that will push them to use more AI.
+C|What Analysts Worried About|Analysts asked how AI will be paid for, what Eliis adds, and whether the U.S. election could slow data center and road projects. The chairman said building roads and power lines usually wins support from both parties.
+N|Total 2026 sales of $1.673B to $1.703B
+N|Free cash flow of $500M to $570M in 2026
+N|Services below 3% of total sales through 2027
+G|Adjusted operating profit per $1 of sales|28.1¢ a year ago|32.1¢|g
+G|Contract value growth goal for 2026|10.5% to 12.5% at the start of the year|12.5% to 13.5%|g
+G|Sales|$0.38B a year ago|$0.42B|g
+OK|1.673|$1,673,000,000 in the call
+OK|1.703|$1,703,000,000 in the call
+OK|1.10|110% net revenue retention
+
+@CLX
+R|g|Sales Jumped|Clorox makes bleach, Glad bags, Brita filters, Kingsford charcoal and Hidden Valley Ranch. Our SEC numbers show sales of $1.91B this quarter, up from $1.43B a year ago, when a switch to a new company computer system disrupted the business. It has since also bought GOJO, the maker of Purell.
+R|g|Profit Came Back|Our SEC numbers show $0.17B of profit. It kept about 40¢ of every $1 of sales after making its products.
+R|g|Winning Back Shoppers|Its home cleaning brands gained over half a point of market share. Hidden Valley Ranch gained almost two points, and Brita also gained.
+R|r|Costs Are Rising Fast|It now expects costs for materials and shipping to rise $240M this fiscal year, $40M more than it thought. That is about 2.5 times a normal year. Plastic for bags is a big part.
+R|g|Big Savings|Cost savings this quarter were among the highest on record.
+R|r|Cat Litter Still Weak|The CEO named litter as the business that needs the most work. It cut prices on part of it to win buyers back.
+C|New Boss In January|This was CEO Linda Rendle's last call. Fabian Garcia takes over in January 2027.
+C|Prices Go Up Where Costs Hit|It raised prices on Glad trash bags by a high single digit percent in July. More targeted price rises come later in the fiscal year.
+C|Purell Deal Ahead Of Plan|It expects about $50M of yearly savings from buying GOJO and now sees a clear path to all of it, sooner than planned. It now says the deal adds to profit per share in year one, where before it expected no effect.
+C|Back To 18%|The long goal is to again keep about 18¢ of every $1 of sales as operating profit, as it did in the past.
+C|What Analysts Worried About|Rising costs, how much prices will rise, and whether sales can grow from January 2027. The bosses said profit per dollar will be weakest in October to December 2026 and better in the first half of 2027.
+N|Organic sales up 3.5% to 4.5% in the year to June 2027, or flat to up 1% without the computer system effect
+N|Organic sales flat to down 2% in October to December 2026
+N|Material and shipping costs up about $240M this fiscal year, mostly offset by savings
+N|About $50M of yearly savings from the Purell deal, maybe more
+G|Expected cost rise this fiscal year|about $200M at the start of the year|about $240M|r
+G|Purell deal effect on profit per share in year one|About neutral|Positive|g
+G|Sales|$1.43B a year ago|$1.91B|g
+OK|40|$0.77B kept after making products divided by $1.91B of sales
+OK|200|$240M minus the $40M increase named in the call
+
+@DECK
+R|g|Sales Up 3.5%|Deckers owns HOKA running shoes and UGG boots. Sales were $1.48B this quarter, up 3.5%. HOKA grew 7% to $677M and UGG grew 4% to $786M.
+R|r|Shipping Trouble In Europe|A switch to a new warehouse company in Europe held up about $22M of shipments. Some of those orders may be canceled.
+R|r|Own Online Sales Weak|Stores bought more, but UGG sales on its own website and shops fell 8%. In America it refused to match rivals' discounts.
+R|g|Kept More Of Each Dollar|It kept 60.5¢ of every $1 after making its shoes, up from 56.2¢ a year ago. About 3.1¢ of that came from refunds of tariffs it had paid.
+R|g|Profit Per Share Up|Profit was $2.31 per share. Without the tariff refunds it was $2.03, up 11.5%.
+R|g|Big Buybacks|It bought back $299M of stock this quarter and $637M in six months, about 5% of its shares.
+C|Sales Forecast Cut|It now expects $5.7B to $5.725B of sales in the year to March 2027. HOKA should grow by a high single digit percent and UGG by a low single digit percent, both less than before.
+C|Profit Forecast Includes Refunds|It expects $7.80 to $7.95 per share this year, including about $88M of tariff refunds. Without them, it would keep about 57¢ of each $1 after making its shoes.
+C|Some New Shoes Missed|The CEO said some 2026 shoe updates did not catch on, naming Transport, Kawana and Solimar. A bigger update, Bondi 10, arrives in January 2027.
+C|No Race To The Bottom|The bosses said rivals are discounting hard and they will not chase sales that hurt the brand.
+C|What Analysts Worried About|Whether long term growth goals still hold, and how much of the better margin is one-time refunds. The CEO said "our vision remains largely intact".
+N|Sales of $5.7B to $5.725B in the year to March 2027
+N|Profit of $7.80 to $7.95 per share, with $1B of share buybacks
+N|October to December 2026 profit of $3.52 to $3.60 per share, including about $0.24 of refunds
+G|Kept per $1 after making shoes|56.2¢ a year ago|60.5¢|g
+G|Profit per share without tariff refunds|about $1.82 a year ago|$2.03|g
+OK|3.1|310 basis points
+OK|1.82|$2.03 divided by 1.115 (up 11.5%)
+
+@EVR
+R|g|Another Record Quarter|Evercore advises companies on mergers and on raising money. Its adjusted sales were nearly $1.2B, up 13%, its sixth record quarter in a row.
+R|g|Merger Advice Fees Up 14%|Advisory fees were $1B, a record for a third quarter.
+R|g|Profit Per Share Up 23%|Adjusted profit was $4.28 per share. Under standard accounting rules it was $3.93.
+R|m|Trading Commissions Dipped|Commissions were $61M, down 4%, as markets were calmer.
+R|g|Less Of Each Dollar Goes To Pay|Pay was 63% of adjusted sales, down from 65% a year ago.
+R|g|More Senior Bankers|It added 14 senior bankers this year, for 191 in total. More than 50 are new and still building up their business.
+C|Two New Co-Presidents|Nigel Dawn and Naveen Nataraj become co-presidents on January 1st, 2027.
+C|Record Backlog|The bosses said deals still waiting to close are at a record. Fees from the Warner Bros. Discovery deal, which closed October 6th, 2026, count in the next quarter.
+C|Over $1B Returned|It paid out over $1B in buybacks and dividends in nine months, more than in any full year before.
+C|Not Buying Rivals|Asked about deals, the CEO said "we are not going to be doing something". It grows by hiring bankers one by one.
+C|What Analysts Worried About|Whether the wave of big mergers can keep going, how much of sales goes to pay, higher interest rates, and rivals merging. The CEO said rates have not changed talks with clients so far.
+N|Non-pay costs near or below last year's 14.2% of sales
+N|Keep cutting the share of sales paid to staff from 63%
+G|Share of sales paid to staff|65% a year ago|63%|g
+G|Adjusted profit per share|about $3.48 a year ago|$4.28|g
+OK|3.48|$4.28 divided by 1.23 (up 23%)
+OK|65|63% plus the 200 basis point drop named in the call
+
+@GL
+R|m|Profit Per Share Slightly Down|Globe Life sells life and health insurance, mostly to middle income families. Profit was $361M, or $4.62 per share, down from $4.73. On its own measure it was $4.84, up from $4.81.
+R|g|Premiums Up 7%|Life insurance premiums rose 2% to $865M. Health premiums rose 16% to $447M.
+R|r|Health Claims Hurt|A Medicare paperwork change brought in nearly $7M of old claims. Evry, its young group health plan business, lost nearly $16M on a handful of very large claims, like cancer and heart attacks.
+R|m|Fewer Agents, Each Selling More|Its biggest sales force, American Income, has 7% fewer agents than a year ago, but sales held flat at $97M because each agent sold more.
+R|g|Book Value Up|What the company is worth on paper rose to $85.35 per share, up 23%.
+R|g|Buybacks|It bought back $185M of stock this quarter.
+C|2026 Forecast Cut|It now expects $15.35 to $15.65 of operating profit per share in 2026, lower than before because of the health claims.
+C|First Look At 2027|It expects $16.10 to $17.10 per share in 2027, up 7% at the middle. The finance chief said 5 to 6 points of that comes from buying back shares.
+C|Evry Is Still Small|Evry had about $11M of premiums this quarter and should reach about $100M a year next year. It has about 30 employer groups now and expects about 50. It turned down over 70% of the groups it looked at.
+C|Cash From Bermuda|Moving some policies to a Bermuda unit frees up cash. It expects $850M to $950M of spare cash in 2027.
+C|What Analysts Worried About|Most questions were about Evry and whether its losses will stop. The bosses said results should steady around the end of 2027 or into 2028. Others asked about one-time accounting gains and the shrinking agent count.
+D|KBW|How much of a one-time accounting gain is built into the 2027 profit forecast?|"No specifics." It wants to see results for the last quarter of 2026 first, and said any gain would likely be smaller than in 2026.|Part of the 2027 forecast may come from an accounting update, not from selling more insurance.
+N|Operating profit of $15.35 to $15.65 per share in 2026
+N|Operating profit of $16.10 to $17.10 per share in 2027
+N|Share buybacks of $725M to $775M in 2026
+N|Health premiums up 13% to 15% in 2027
+N|American Income sales up by a mid to high single digit percent in 2027
+G|Operating profit per share|$4.81 a year ago|$4.84|g
+G|Book value per share|about $69.39 a year ago|$85.35|g
+G|Health premiums|about $385M a year ago|$447M|g
+OK|69.39|$85.35 divided by 1.23 (up 23%)
+OK|385|$447M divided by 1.16 (up 16%)
+
+@IT
+R|m|Sales Up A Little|Gartner sells research and advice to company leaders, plus conferences and consulting. Sales were $1.5B, which the company called up 2%. That figure leaves out a business it sold. Our SEC numbers, which include it, show $1.50B against $1.52B a year earlier.
+R|g|Profit Per Share Up 30%|Adjusted profit was $3.59 per share, up 30%.
+R|m|Contracts Grow Slowly|Its yearly research contracts were worth $5.3B, up 2.5%. That is a bit faster than last quarter.
+R|g|Conferences Strong|Conference sales were $86M. The same conferences as last year brought in about 8% more.
+R|g|Big Buybacks|It bought back $138M of stock this quarter and $1.7B over the past year, cutting its share count by close to 15%.
+C|Forecast Raised|For 2026 it now expects sales of at least $6.405B, adjusted profit of at least $14.65 per share, and free cash flow of at least $1.235B.
+C|A Growth Target Slips|The finance chief said contract growth outside the U.S. government is unlikely to reach 4% by the end of 2026. He still expects growth to speed up.
+C|War Hurts In The Gulf|The bosses said the Iran war made selling harder in the Middle East, which had been a fast growing region.
+C|AI Brings Clients Back|The CEO said firms that bought AI tools for all their staff are often "not getting any benefit" and now ask Gartner for help. AI is the top topic for every type of client.
+C|What Analysts Worried About|How fast contract growth will recover, whether AI hurts demand, and pricing. Its yearly price rise is close to 3% this year, a bit lower than last year.
+D|Truist Securities|If contract growth won't reach 4% by year end, what number should we expect?|That it has a "longstanding practice" of not forecasting contract value. It only said growth should keep speeding up.|Contract value is the best early sign of future research sales, and the company had just said the 4% mark was out of reach.
+N|2026 sales of at least $6.405B
+N|2026 adjusted profit of at least $14.65 per share
+N|2026 free cash flow of at least $1.235B
+N|October to December 2026 EBITDA of at least $390M
+N|Adjusted profit per share growing more than 12% a year on average over three years from 2025
+G|Full year EBITDA forecast|about $1.57B last quarter|at least $1.615B|g
+G|Adjusted profit per share|about $2.76 a year ago|$3.59|g
+G|Sales|$1.52B a year ago|$1.50B|r
+OK|1.57|$1.615B minus the $45M raise named in the call
+OK|2.76|$3.59 divided by 1.30 (up 30%)
+
+@MOG-A
+R|g|Sales Up 20%|Moog makes precise motion controls for planes, missiles, spacecraft and factory machines. Sales in July to September 2026 were $1.3B, up 20%, and every one of its four groups grew by double digits.
+R|g|Missiles And Space Lead|Space and defense sales rose 27% to $389M. Military aircraft rose 20% to $283M, commercial aircraft 13% to $286M, and industrial 17% to $297M.
+R|g|Profit Per Share Up|Adjusted profit was $3.37 per share, up $0.81. For the full year it was $12.36, up 42%, helped by tariff refunds.
+R|g|A Record Year|Orders rose 31% and the backlog of signed work rose 29%, both records.
+R|g|Data Center Pumps Take Off|Sales of pumps that cool data center chips almost quadrupled from 2025 to 2026. They should be about 3% of sales next year.
+R|g|Cash Improved|Free cash flow was over $300M for the year, about 78% of profit, inside its target range.
+C|Next Year's Plan|For the year to fall 2027 it expects sales of $5.0B, up 9%, and adjusted profit of $13.30 per share, give or take $0.25, up 8%.
+C|Spending On Buildings|It plans $360M of spending on buildings and machines, including $120M for new space in Western New York. Free cash flow should be about $250M.
+C|Less Helicopter Work|Work on the MV-75, the Army's new tiltrotor aircraft built by Bell, peaked this year and will slow in 2027.
+C|Budget Delays Possible|Congress may run the military on a stopgap budget for months. The CEO said that could delay new programs, but those are not a big part of the forecast.
+C|What Analysts Worried About|Defense budgets, the big building plan, whether limits on new data centers could hurt pump sales, and Airbus jet orders. The CEO said most pumps go into data centers already being built or approved.
+D|TD Cowen|How many parts a month are you shipping for the Airbus A350 jet?|That it has "not issued" shipment rates for a while. It said rates match customer plans and real demand.|Airbus deliveries have been slow this year, and the analyst wanted to know if Moog is building more than planes need.
+N|Sales of $5.0B in the year to fall 2027
+N|Adjusted profit of $13.30 per share, give or take $0.25
+N|October to December 2026 profit of $2.65 per share, give or take $0.10
+N|Free cash flow of about $250M after $360M of spending on buildings and machines
+N|Commercial aircraft sales up 20% to $1.3B
+G|Adjusted profit per share, quarter|$2.56 a year ago|$3.37|g
+G|Sales, quarter|$1.05B a year ago|$1.25B|g
+OK|2.56|$3.37 minus the $0.81 rise named in the call
+
+@PNR
+R|r|Sales Down 4%|Pentair makes pool pumps and filters, plus water treatment and pipe flow equipment. Sales were $976M, down from $1.02B a year ago in our SEC numbers. Pool sales fell 18% to $291M as pool dealers cut their stock.
+R|g|Profit Beat Its Own Forecast|Adjusted profit was $1.18 per share, above its forecast of $1.05 to $1.08. That included $8M of tariff refunds.
+R|g|Water Businesses Grew|Water Solutions sales rose 1% to $422M and its profit rose 16% to $121M. Flow sales rose 4% to $262M.
+R|g|Pool Stock Cut Is Done|Dealers cut about $280M of Pentair stock over two quarters. Sales from dealers to pool owners grew by a mid single digit percent.
+R|g|Cash Keeps Coming|It made $153M of free cash this quarter and $620M in nine months.
+C|Bought Taco|On October 1st, 2026 it bought Taco, which sells water equipment mostly for commercial buildings, using $1.4B of loans at about 5.25%. Taco expects about $560M of sales in 2026 and more than $620M in 2027.
+C|Pool Should Grow In 2027|If pool owners buy the same $1.45B as this year, Pentair's pool sales would grow about $180M, or 14%, because dealers stopped cutting stock. It wants to keep about 30¢ of each $1 of pool sales as profit.
+C|New Leaders|Josh Cowley now runs the pool business, and Bob Hau became finance chief on November 1st, 2026.
+C|Prices Up 3% To 4%|It told dealers to expect price rises of 3% to 4% for 2027, smaller than last year.
+C|What Analysts Worried About|Lost pool customers, Taco and the new debt. The CEO admitted a cost-cutting tool "was probably misutilized" and pushed some dealers away, and said it is now calling on them one by one.
+N|Adjusted profit of about $4.70 per share in 2026
+N|October to December 2026 profit of about $1.15 per share, with sales up 7% to 9%
+N|Taco sales above $620M in 2027
+N|Debt back to 1.5 to 2 times yearly profit within 24 months
+G|Pool sales|about $355M a year ago|$291M|r
+G|Sales|$1.02B a year ago|$0.98B|r
+G|Adjusted profit per share|forecast of $1.05 to $1.08|$1.18|g
+OK|355|$291M divided by 0.82 (down 18%)
+OK|4|$0.98B against $1.02B in our SEC numbers
+
+@SEIC
+R|g|Sales Up 14%|SEI runs back office technology and investment services for banks, fund managers and financial advisers. Revenue grew 14% from a year ago.
+R|g|Profit Grew Faster|Adjusted operating profit rose 25% and adjusted profit per share rose 24%.
+R|m|A One-Time Charge|Profit under standard accounting rules was cut by $32.5M for ending a planned purchase of NSC, a Mexican advice firm owned by its partner Stratos.
+R|g|New Sales Keep Coming|It signed $47M of new yearly business this quarter and $157M so far this year.
+R|m|LSV Saw Money Leave|LSV, a stock picking firm it partly owns, saw $5B of net outflows. Its assets fell 1%.
+R|g|Big Buybacks|It bought back $215M of stock at an average of $105 a share.
+C|ETFs Are Growing Fast|Its exchange traded funds now hold more than $9B, up from $4B last year. The CEO hopes that can double again next year.
+C|Stratos Adds Sales|Stratos, an adviser network it bought into, added $23M of revenue this quarter.
+C|New Fund Record Keeping|Its new service that tracks who owns fund shares went live on August 3rd, 2026. It expects it to bring in more than $10M a year by the end of 2027, and one boss said that may be "a little bit light".
+C|$50B Looking For A Home|A rival told big clients they must leave within nine months. SEI thinks about $50B of client money may be looking for a new home.
+C|What Analysts Worried About|Whether it can handle all the new business, signs of trouble in private credit, and costs. The bosses saw "no cracks" in private credit and said a $6M bonus catch-up this quarter will not repeat.
+N|Share buybacks in October to December 2026 similar to the $215M of this quarter
+N|More than $10M a year from the new fund services by the end of 2027
+N|ETF assets doubling again from more than $9B in 2027, as a hope
+G|ETF assets|$4B last year|more than $9B|g
+G|Sales|$0.58B a year ago|$0.66B|g
+G|New yearly business signed so far this year|$110M after the first half|$157M|g
+OK|110|$157M year to date minus $47M this quarter
+
+@VIRT
+R|g|Strong Trading Quarter|Virtu is a high speed trading firm that buys and sells stocks and other assets all day. It made $11M a day after trading costs, or $704M for the quarter.
+R|g|Kept 62% As Profit|Its adjusted profit before interest, taxes and wear on equipment was $438M, 62% of that trading income. Adjusted profit was $1.77 per share.
+R|g|Best 12 Months Ever|Over the past 12 months it made $1.8B of that adjusted profit and $7.69 per share, both all-time highs.
+R|g|Sales Up In Our Numbers|Our SEC numbers show revenue of $1.15B against $0.82B a year ago, and profit of $0.15B.
+R|m|Pay As Planned|Cash pay was 23% of trading income, as planned.
+C|Borrowed $500M To Trade More|It raised $500M of new debt in July 2026, bringing its trading money to $3.4B. Its near term goal is "$4 billion plus".
+C|Less Tied To U.S. Stocks|Market making brought in $9M a day, down about 4% from last quarter, while U.S. stock trading fell by mid teens. It said crypto and chip stocks abroad helped.
+C|Still Hiring|It has just under 1,100 people and expects to pass 1,100 soon.
+C|What Analysts Worried About|A news report that it may sell its trading services unit, whether it takes more risk under its new CEO, and spending on technology.
+D|Piper Sandler|Are you exploring a sale of your Execution Services business, as news reports said?|"We don't comment on rumors." It called the unit strategic and said it does not need to sell anything to reach its goals.|A sale would change what kind of company Virtu is.
+D|Bank of America|How many days did you lose money in the past year?|That it does not break that out. The CEO said its results swing more than they did when it first sold shares to the public, because the business has changed.|Losing days show how much risk the firm is taking.
+N|Trading money of "$4 billion plus" in the near term
+N|Quarterly dividend kept at $0.24 per share
+N|Cash pay near 23% of trading income in the near term
+G|Trading money|about $2.9B before the July debt|$3.4B|g
+G|Sales|$0.82B a year ago|$1.15B|g
+OK|2.9|$3.4B minus the $500M of new debt

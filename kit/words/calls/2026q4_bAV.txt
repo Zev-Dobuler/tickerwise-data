@@ -1,0 +1,241 @@
+@ALLY
+R|g|Income Up 9%|Ally, a car lender and online bank, brought in $2.3B, 9% more than a year earlier. Its running costs stayed flat, so more of each dollar was left over.
+R|g|Profit Per Share Up 16%|Adjusted profit was $1.34 a share. Our SEC numbers show a final profit of $0.43B for the quarter.
+R|g|More Car Loans|It made $12.9B of new car loans, 10% more than a year earlier. It looked at 4.8 million loan applications, up 20%.
+R|r|More Money Set Aside For Bad Loans|$529M went to cover loans that may not be paid back, $114M more than a year earlier. Most of it follows a rule: lend more, and you must set more aside up front.
+R|m|Late Payments Ticked Up|4.96% of its borrowers were at least 30 days late, a little more than a year ago. Loans made in late 2025 and early 2026 are going bad faster than the others.
+R|g|A Bigger Dividend|It raised the dividend to $0.35 a share, its first raise since 2022.
+C|The Interest Gap Holds|Ally earned 3.66% more on its loans than it paid on deposits. For the full year it now expects 3.6% to 3.65%, inside the range it gave in January.
+C|Growing Faster Than Planned|It now expects the loans and other assets that earn interest to grow 5% to 6% this year. It said 3% to 5% before, and 2% to 4% at the start of the year.
+C|Losses On Track|Car loan losses are running near the middle of its forecast of 1.8% to 2% for the year. The bosses said the newer loans are doing about as they expected.
+C|Higher Rates Cut Both Ways|Higher interest rates let Ally charge more on new loans. But leased cars coming back sold for less, a $16M loss in the quarter, and that will last into the last quarter of the year.
+C|What Analysts Worried About|Bad loans. Three analysts asked about late payments and the newer loans, and others asked how higher rates will change its interest gap.
+S|One straight answer: asked whether rivals are fighting harder for car loans, the finance chief said Ally has seen no measurable change.
+W|An interest gap of 3.6% to 3.7% for 2026 (its January forecast)|Now 3.6% to 3.65%, still inside the range|m|Kept, Narrowed
+N|An interest gap of 3.6% to 3.65% for 2026
+N|Loans and other assets that earn interest up 5% to 6% in 2026
+N|Running costs flat to up 1% for the year
+N|An interest gap in the upper 3% range over time
+G|Growth forecast for assets that earn interest|3% to 5%|5% to 6%|g
+G|Forecast for other income|Flat to up 5%|Up 2% to 4%|m
+G|Borrowers at least 30 days late, a year ago vs now|4.90%|4.96%|r
+OK|4.90|4.96% minus the 6 basis point rise the call gives
+@BWA
+R|m|Sales Slipped|BorgWarner, which makes car engine and electric drive parts, sold just under $3.5B. That is a little less than the $3.59B of a year earlier, because fewer cars were built.
+R|g|Electric Car Parts Jumped 33%|Parts for electric and hybrid cars brought in $630M, up 33%, mostly in Europe.
+R|r|The Battery Unit Shrank|Its battery business cost it $54M of sales compared with a year ago.
+R|g|It Kept A Bit More|Adjusted operating profit was $381M, or 10.9¢ of every $1 it sold, up from 10.7¢ a year earlier.
+R|g|Profit Per Share Up 12%|Lower taxes and fewer shares helped. Over the past four quarters it bought back about $725M of its own shares.
+R|g|Cash Back To Owners|About $210M went to buybacks and dividends this quarter, more than all the spare cash it made.
+C|A New Business: Power For Data Centers|BorgWarner is building turbine generators, machines that make electricity on site, with a partner called Endeavour. It expects $300M of sales from them in 2027.
+C|Forecast: A Bit Lower Sales, Higher Profit|It now sees 2026 sales of $14.0B to $14.2B, against $14.0B to $14.3B before. Profit per share should be $5.20 to $5.35, up from $5.05 to $5.30.
+C|About $1B Of Spare Cash|It expects $900M to $1.1B of spare cash this year and plans to return over $700M to owners.
+C|Electronics Cost More|The finance chief said prices for electronic parts are rising. He said BorgWarner will not get stuck paying for it between suppliers and customers.
+C|What Analysts Worried About|The data center business. Most analysts asked how big it can get, how fast, and at what profit.
+D|Evercore|What could the turbine generator sales look like after 2027, for example in 2028?|That it will not give any more detail until early 2027.|This new business is a big part of the growth story. Without a number, you cannot tell how big it will be.
+D|Morgan Stanley|Are prices for energy storage at data centers better than you expected a few months ago?|That it was not ready to comment, only that demand is very strong.|Better prices would mean more profit from the new business. The question stayed open.
+W|Profit of $5.05 to $5.30 a share in 2026 (said in July)|Raised to $5.20 to $5.35|g|Raised
+N|Sales of $14.0B to $14.2B in 2026
+N|Adjusted profit of $5.20 to $5.35 a share in 2026
+N|Spare cash of $900M to $1.1B in 2026
+N|$300M of turbine generator sales in 2027
+G|Sales forecast for 2026|$14.0B to $14.3B|$14.0B to $14.2B|m
+G|Profit forecast per share|$5.05 to $5.30|$5.20 to $5.35|g
+G|Kept as operating profit of every $1, a year ago vs now|10.7¢|10.9¢|g
+@COO
+R|m|Sales Up 1%|CooperCompanies sold $1.075B in its fiscal fourth quarter (August to October 2026), 1% more than a year earlier, or 2% without currency moves.
+R|m|Contact Lenses Flat|The lens business, CooperVision, sold $705M, down 1%. Asia fell 9% as it drops older lens types.
+R|g|Women's Health Grew|CooperSurgical, which sells fertility and women's health products, sold $370M, up 4%.
+R|g|Kids' Lenses Grew 11%|MiSight, a lens that slows worsening eyesight in children, grew 11%.
+R|r|Less Profit Left|Adjusted operating profit was 23.9¢ of every $1, down from 27¢ a year earlier, because it spent more on sales staff and new products. Our SEC numbers show a final profit of $0.11B, well below the adjusted figure.
+R|m|Cash And Debt|Spare cash was $181M, not counting lawsuit payments. It bought 2.9 million shares for $166M, and debt rose to $2.65B.
+C|No CEO Yet|Board member Walt Rosebrough is running the company as executive chair while the board looks for a new CEO, "as soon as possible".
+C|Only A Short Forecast|Because of the CEO change, it gave a forecast only for next quarter: sales of $1.027B to $1.037B and profit of $1.00 to $1.04 a share.
+C|A Savings Plan|New cost cuts should save at least $50M a year once done. Details come in the next call.
+C|Currency Hurts|A weaker euro will cut sales by about 2% and profit per share by about 7% in fiscal 2027.
+C|Open To Selling Parts|Asked about selling the women's health business, the chairman said a public company is "for sale every day" and the board is open to anything that adds long term value.
+C|What Analysts Worried About|Whether profit per share will fall this fiscal year, and whether the lens business can finally grow as fast as the market.
+D|JPMorgan|Will profit per share be lower this fiscal year than last?|That it would not comment, only that growth will be hard if currencies stay where they are.|With no full year forecast, this was the one question that mattered most for owners.
+D|William Blair|How much could a new rival to Paragard hurt your business?|That it doesn't want to guess, and that it expects "some disruption" if the rival launches.|Paragard, a birth control device without hormones, is one of its best known products.
+S|One straight answer: asked why there is no full year forecast, the chairman said it is to give the new CEO a free hand.
+N|Sales of $1.027B to $1.037B next quarter
+N|Adjusted profit of $1.00 to $1.04 a share next quarter
+N|Contact lens sales growing in line with the market, which it sees growing 4% to 5% in fiscal 2027
+N|About $2.5B of spare cash over fiscal 2027 to 2029
+N|At least $50M a year of savings from the new cost cuts
+G|Kept as operating profit of every $1, a year ago vs now|27¢|23.9¢|r
+G|Forecast given|A full year|Only the next quarter|r
+OK|27|23.9% plus the 310 basis point drop the call gives
+@DKS
+R|g|Sales Up 23% With Foot Locker|Dick's Sporting Goods sold $5.13B. Most of the jump is Foot Locker, which it bought on September 8, 2025 and now owned for the whole quarter.
+R|g|Dick's Stores Keep Growing|Sales at Dick's stores open a year rose 2.6%, on top of 5.7% a year earlier. Shoppers spent 3.7% more per visit but came 1.1% less often.
+R|m|Foot Locker Barely Moved|Foot Locker stores grew 0.5%, and 4.1% in the U.S. Foot Locker lost $40.9M before interest and taxes.
+R|r|Profit Per Share Fell|Adjusted profit was $1.94 a share, down from $2.07. Under standard accounting it was $1.87.
+R|m|It Kept A Little Less|After buying its products, it kept 32.4¢ of every $1, a bit less than a year earlier, partly because Foot Locker earns less.
+R|m|A Big Buyback|It bought 6.7 million of its own shares for over $900M, and borrowed $1B by selling bonds.
+C|Forecast Raised|It now expects adjusted profit of $11.45 to $12.30 a share for the year, up from $11 to $12.
+C|Too Many Old Sneakers|Stores across the industry hold too many older shoe models. Foot Locker's stock of goods is up 15.8%, and clearing it will take through 2027.
+C|Nike's Jordan Cut Will Hurt First|Nike is making fewer Jordan models. The chairman called it painful in the short term, more for Foot Locker than for Dick's, but good in the long run.
+C|Some Foot Locker Stores Will Close|Stores that cannot make enough money will close, in North America, Europe, Australia and New Zealand.
+C|A Youth Sports App Is Growing|GameChanger, an app for scores and video of kids' games, grew from $8M of yearly sales when Dick's bought it to about $150M in 2025, and nearly $200M this year.
+C|What Analysts Worried About|How long it will take to clear old shoes at Foot Locker, and how much Nike's Jordan cut will hurt next year.
+D|UBS|How much did warm weather cut sales in October?|That it would not break that out, only that fleece and coats did not sell.|October is a big month for cold weather clothes. Without a number, you cannot tell weather apart from weaker demand.
+S|One straight answer: asked whether some Foot Locker stores will close, the chairman said yes, around the world, and that talks with landlords have started.
+W|Better shoe launches in the third quarter than the second (said last quarter)|It happened, the chairman said|g|Kept
+N|Adjusted profit of $11.45 to $12.30 a share this fiscal year
+N|Dick's store sales up 3.3% to 4% this fiscal year
+N|Dick's operating profit of $1.56B to $1.61B
+N|A Foot Locker loss of $40M to $80M for the year
+N|$100M to $125M of yearly savings from the merger over time
+G|Profit forecast per share|$11 to $12|$11.45 to $12.30|g
+G|Dick's store sales forecast|Up 2.5% to 4%|Up 3.3% to 4%|g
+G|Adjusted profit per share, a year ago vs now|$2.07|$1.94|r
+@FDS
+R|g|Sales Up 6%|FactSet, which sells financial data and research tools, brought in $643.8M from September to November 2026, 5.9% more than a year earlier.
+R|g|Subscriptions Up 7%|The yearly value of all its subscriptions passed $2.57B, up 7%.
+R|g|Profit Per Share Up 16%|Adjusted profit was $5.25 a share. About 10% came from higher earnings and the rest from having nearly 6% fewer shares.
+R|g|It Kept More|Adjusted operating profit was 37.9¢ of every $1, up from 36.2¢. A one time refund of medical costs added about 1¢ of that.
+R|m|Fewer People|It had over 5% fewer staff than a year earlier, as it streamlines and automates more of its work.
+R|m|Cash To Owners|It paid $41M of dividends and bought back $59M of shares. The board approved a new $1B buyback.
+C|AI Is Selling|AI products made a double digit share of new subscription sales over the last 12 months. Over 800 clients now plug FactSet data straight into AI tools.
+C|Forecast Unchanged|It still expects subscriptions to grow 5% to 6.5% this fiscal year.
+C|A Savings Target|It aims for over $100M of savings in the coming years and an adjusted margin of 36% or higher by fiscal 2029.
+C|Debt Due In March|$500M of bonds come due in March 2027. It is weighing its options, because new debt will cost more.
+C|What Analysts Worried About|Why the forecast is below this quarter's 7%. The finance chief said almost all new sales come later in the year: 96% came in quarters two to four last year.
+D|Wolfe Research|How much of your AI sales come from plugging into AI tools, and how much from other AI products?|That it does not break that out, only that the plug-in part is not the majority.|AI is the main growth story here. Without the split, you can't see which part is working.
+S|One straight answer: asked if the one time medical refund will reverse later, the finance chief said no.
+N|Subscriptions up 5% to 6.5% this fiscal year
+N|Adjusted margin up a quarter to three quarters of a point this fiscal year
+N|An adjusted margin of 36% or higher by fiscal 2029
+N|Over $100M of gross savings in the coming years
+G|Sales growth without deals or currency, last quarter vs now|A little over 7%|6.1%|m
+G|Subscription growth, last quarter vs now|7%|7%|m
+G|Adjusted operating profit of every $1, a year ago vs now|36.2¢|37.9¢|g
+OK|36.2|37.9% minus the 170 basis point rise the call gives
+@GLPI
+R|g|Rent Income Up|Gaming and Leisure Properties, a landlord that owns casino buildings, brought in $0.43B. That is up from $0.40B a year earlier, almost $38M more from its real estate.
+R|g|New Deals Add Rent|Purchases and rent increases added $47M of cash rent, including $14M from Bally's Lincoln and $12M from the Chicago casino lease.
+R|g|Cash Profit Up Over 10%|Its main cash profit measure for landlords grew more than 10% again.
+R|r|A Bigger Charge For Bad Debts|Costs rose $65M, mostly a charge, with no cash paid, for money that tenants may not repay. Our SEC numbers show a final profit of $0.21B.
+R|g|Tenants Cover The Rent|Its tenants earn 1.61 to 2.46 times their rent. Nine of its 13 leases held steady or got better.
+C|Worry About Bally's|Bally's, a big tenant, warned in its own filing about whether it can keep going. GLPI says its two biggest Bally's leases are covered about 2 times over, and its view has not changed.
+C|Chicago Casino On Track|The Bally's casino in Chicago should open in the first half of 2027. The project is about 2/3 done, and GLPI is paying $467M toward it.
+C|No Buyback, No New Shares|The CEO called a buyback a "last resort". The finance chief said its shares are priced too low to sell new ones, so growth is paid with cash and debt.
+C|Forecast|It expects $1.22B to $1.225B of cash profit this year, or $4.11 to $4.12 a share.
+C|A First Step Outside Casinos|It formed a venture with Prologis, a big warehouse builder, on old casino land it owns in Joliet, Illinois.
+C|What Analysts Worried About|Bally's. Most questions came back to Bally's money troubles and the Chicago casino.
+D|KeyBanc|What could your 20% stake in the Prologis venture be worth once it is built?|That it can't disclose that yet, because the tenant is not known.|It turns idle land into income. How much is still a guess.
+S|One straight answer: asked if delays in Chicago would hurt GLPI, the president said it gets paid on every dollar as it is spent, so there is virtually no direct impact.
+N|Cash profit of $1.22B to $1.225B in 2026, or $4.11 to $4.12 a share
+N|Bally's Chicago casino open in the first half of 2027
+N|Debt kept at no more than 5.5 times yearly earnings
+G|Debt compared with yearly earnings|Target of 5 to 5.5 times|4.8 times|m
+G|Return buyers want on casino deals|7.5% (the last big deal)|At least 8% today|m
+G|Revenue, a year ago vs now|$0.40B|$0.43B|g
+@IVZ
+R|g|Revenue Up 14%|Invesco, a big fund company known for the QQQ fund, brought in $1.87B, up from $1.64B a year earlier.
+R|g|New Money Kept Coming|Clients added $35.1B more than they took out of long term funds, plus $47B into money market funds.
+R|g|Profit Jumped|Adjusted operating profit rose to $562M, or 40.7¢ of every $1, its best since 2021. Adjusted profit was $0.72 a share, up from $0.61.
+R|g|ETFs Led|Its ETFs and index funds reached a record $775B. The QQQ fund alone took in nearly $7B.
+R|r|Stock Picking Funds Still Shrink|Funds run by stock pickers lost $1.5B, less than before. Bond funds lost $2.6B, mostly from a few large clients.
+R|m|Buying Out An Old Partner|It is buying back another $1.5B of special shares held by MassMutual, with a loan. That makes $3B in 18 months, with $1B left.
+C|Paying Off The Loan|The buybacks should add $0.17 to profit per share in 2027, and $0.41 a year once the loans are repaid, which it expects by 2031.
+C|A Modest Margin Goal|It aims to keep operating profit in the high 30s per $1, even though it hit 40.7¢. Markets have been kind, and they won't always be.
+C|Next Quarter's Costs|It expects $830M to $840M of costs if markets stay flat.
+C|About 60% Back To Owners|It wants dividends and buybacks together to be near 60% of profit.
+C|What Analysts Worried About|Whether the high margin can last, and how it will use its spare cash.
+D|UBS|Which old computer systems will you shut down, and how much will that save in 2027 and 2028?|That it won't name the systems, and that savings numbers will come in January.|Shutting old systems is one of the main ways it can keep costs down.
+N|Costs of $830M to $840M next quarter, if markets stay flat
+N|Pay costs of 39% to 40% of revenue for 2026
+N|$0.17 more profit per share in 2027 from the special share buybacks
+N|Loans for the buybacks repaid by 2031
+N|Dividends plus buybacks near 60% of profit
+G|Operating profit of every $1, a year ago vs now|34.2¢|40.7¢|g
+G|Adjusted profit per share, a year ago vs now|$0.61|$0.72|g
+G|Debt compared with earnings, a year ago vs now|2.5 times|1.6 times|g
+OK|34.2|40.7% minus the 650 basis point rise the call gives
+@MOH
+R|r|Sales Down A Little|Molina, a health insurer mostly for Medicaid, brought in $11.08B, down from $11.48B a year earlier.
+R|r|A Thin Profit|Adjusted profit was $0.89 a share. It kept just 0.6¢ of every $1 before taxes. Our SEC numbers show a final profit of $0.04B.
+R|m|Medical Bills Took 92.9¢|Of every $1 of premiums, 92.9¢ went to members' medical care.
+R|m|A Big New Contract Starts At A Loss|In Florida it now covers 115,000 children with complex medical needs, worth about $6B a year. It expects a loss on it at first.
+R|m|Fewer Members|Its Medicaid members are down about 4.5% so far this year, as states check who still qualifies.
+C|Forecast Kept|It still expects adjusted profit of at least $5.25 a share in 2026, on about $42B of premiums.
+C|A Bigger Next Year|It expects at least $45B of premiums in 2027. Known items add up to more than $9.50 a share of profit.
+C|States Are Paying More|Rates it already knows for January average about 7%, and all 2027 rates may rise about 6%.
+C|Leaving Some Plans|It is leaving one type of Medicare plan in 2027, which loses $1 a share this year. Its marketplace plans lose about $0.75 a share, and it has shrunk them for 2027.
+C|New Work Rules|New Medicaid work rules may cut its members about 6% next year. So far, most states are working to keep people covered.
+C|What Analysts Worried About|The new work rules: how many members will leave, and whether those who stay will be sicker and cost more.
+S|One straight answer: asked how the Florida contract gets to break even, the finance chief gave the numbers: a 5% loss in the last quarter of 2026, and 500 basis points to find.
+N|Adjusted profit of at least $5.25 a share in 2026
+N|At least $45B of premiums in 2027
+N|The Florida children's contract at break even or better in 2027
+N|A Medicaid profit margin of 2.5% by 2029
+G|Medical cost growth forecast for 2026|5% to 5.5%|5.5%|r
+G|Medicaid members since the start of 2026|Start of the year|Down about 4.5%|r
+G|Premiums for the year|About $42B in 2026|At least $45B in 2027|g
+@PNW
+R|g|Profit Up|Pinnacle West, the parent of the Arizona power company APS, earned $3.49 a share, $0.10 more than a year earlier.
+R|g|Power Use Jumped|Taking weather out, it sold 9.5% more electricity. Businesses and factories used 14.5% more, and homes 4.5% more.
+R|g|A Hot Summer Without Trouble|It served customers through 12 record days of peak demand.
+R|g|Revenue Up|It brought in $1.97B, up from $1.82B a year earlier.
+R|m|Heavy Building|Our SEC numbers show it spent $0.73B on power plants and lines this quarter, so it needs new loans and shares.
+C|Forecast Raised|It now expects profit of $5.05 to $5.25 a share this year, up from $4.55 to $4.75.
+C|A Big Chip Plant Contract|It signed a 25 year deal to supply TSMC's chip factories in Arizona with about 1.88 GW of power. Regulators must still approve it.
+C|Demand Will More Than Double|By 2041 it expects customers to need more than twice today's power. It raised its yearly sales growth outlook through 2030 to 8% to 10%.
+C|Price Decision Due|State regulators should decide on its rate request in mid-December 2026. A new plan comes with the February call.
+C|What Analysts Worried About|How it will pay for so many new plants, and how many new shares it may need to sell.
+S|One straight answer: asked how much of the raised forecast came from weather, the finance chief said mostly sales growth, with a modest weather boost.
+W|Profit of $4.55 to $4.75 a share in 2026|Raised to $5.05 to $5.25|g|Raised
+N|Profit of $5.05 to $5.25 a share in 2026
+N|Electricity sales growing 8% to 10% a year through 2030
+N|Customer growth of 1.5% to 2.5% a year
+N|A rate decision in mid-December 2026
+G|2026 profit forecast per share|$4.55 to $4.75|$5.05 to $5.25|g
+G|Yearly sales growth outlook through 2030|5% to 7%|8% to 10%|g
+G|Profit per share, a year ago vs now|$3.39|$3.49|g
+OK|3.39|$3.49 minus the $0.10 rise the call gives
+@SIRI
+R|m|Sales Flat|Sirius XM, the satellite radio and Pandora company, brought in $2.15B, about the same as the $2.16B of a year earlier.
+R|g|Subscribers Stopped Shrinking|It gained 5,000 paying subscribers, nearly 45,000 better than a year earlier.
+R|g|It Kept More|It kept 60¢ of every $1 after paying for shows, music rights and service, up 1¢.
+R|g|Spare Cash Up 14%|It had $293M of spare cash in the quarter and $1.1B so far this year, up 48%.
+R|m|Ads Barely Grew|Ad sales rose 1% to $419M. Podcasts grew 20%, but ads on music streaming fell.
+R|g|Savings Almost Done|It has saved $96M of the $100M it planned for 2026.
+C|Forecast Raised Again|It now expects $8.55B of revenue, $2.65B of profit before interest, taxes and wear, and $1.4B of spare cash in 2026.
+C|A Deal With YouTube|Sirius XM now sells ads on YouTube audio. It expects real money from that in the second half of 2027.
+C|More Buybacks Next Year|Debt is now 3.3 times yearly profit, within its target. The finance chief expects "meaningful increases" in buybacks from next year.
+C|Its Airwaves Could Be Sold|It is still weighing ways to get value from its radio airwaves, and talks with possible partners are going on.
+C|What Analysts Worried About|Subscriber numbers and the YouTube deal: how many subscribers it will end the year with, and how much YouTube will bring in.
+D|Wells Fargo|How much do the long dealer trial plans add to subscriber growth this year?|It talked about engagement, new packages and partners, but gave no number.|These plans help the subscriber count look better. Without a number, you can't tell how much.
+N|Revenue of about $8.55B in 2026
+N|$2.65B of profit before interest, taxes and wear in 2026
+N|$1.4B of spare cash in 2026
+N|Paying subscribers about in line with 2025, when it lost about 300,000
+N|Its next satellite, SXM-12, launching in 2027
+G|2026 revenue forecast|$8.525B|$8.55B|g
+G|Paying subscribers gained in the quarter, a year ago vs now|About 40,000 lost|5,000 gained|g
+G|Kept of every $1 after direct costs, a year ago vs now|59¢|60¢|g
+OK|8.525|$8.55B minus the $25 million raise the call gives
+OK|40,000|5,000 gained, nearly 45,000 better than a year earlier
+OK|59|60% minus the one point rise the call gives
+@WSO
+R|g|Record Sales|Watsco, a big seller of heating and air conditioning gear to installers, sold a record $2.22B, up 7%, or 4% at stores open a year.
+R|g|Home Air Conditioners Up 7%|Its biggest product group grew in both units and prices.
+R|r|It Kept Less Of Each $1|It kept 26.4¢ of every $1 after buying its products. Last year a refrigerant shortage helped prices, and bigger customers pay less.
+R|m|Profit|Operating profit was $225M, or 10.1¢ of every $1. Profit was $3.77 a share.
+R|g|No Debt|It ended the quarter with $649M of cash and no debt.
+R|g|Buying Rivals|Jackson Supply, bought in June, grew 16%. In October it bought The Granite Group, with about $500M of yearly sales from 82 stores in the Northeast.
+C|A 30% Goal|It keeps about 27¢ of every $1 so far this year and aims for 30¢. The president said the path will not be a straight line.
+C|October Was Better|Sales have improved every month since May, and October beat September.
+C|Bigger Customers Grow|Installers are merging into bigger firms. They buy more but pay lower prices, which pulls the margin down a little.
+C|Prices May Rise|Steel, metal and freight cost more. It expects price increases this fall and into next year.
+C|What Analysts Worried About|The margin. Almost every analyst asked why Watsco kept less of each dollar and when that will improve.
+D|UBS|How much will the new purchases weigh on margins, and for how long?|That it doesn't think about cutting costs at the companies it buys, and keeps them as they are.|Granite adds a lot of sales. How it affects profit per $1 was left open.
+S|One straight answer: asked about new home building, an executive said its sales there were up by low double digits this quarter.
+N|A gross margin of 30% over time
+N|The switch to the new refrigerant largely over by the end of 2026
+N|Year end stock of goods about equal to last year, not counting the two purchases
+G|Sales at stores open a year, a year ago vs now|Down|Up 4%|g
+G|Equipment sales for new homes, a year ago vs now|Down by double digits|Up by double digits|g
+G|Kept of every $1 after buying products|Helped by a refrigerant shortage|26.4¢|r
