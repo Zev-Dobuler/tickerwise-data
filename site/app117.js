@@ -32,8 +32,10 @@ function chart(t) {
 }
 function put() {
   const m = location.hash.match(/^#\/stock\/([^/?#]+)/); if (!m) return; const t = decodeURIComponent(m[1]).toUpperCase(); if (t === 'SPY') return;
-  const px = document.getElementById('px-' + t), card = px && px.closest('.card'); if (!card || card.querySelector('.sx-box[data-t="' + t + '"]')) return;
-  card.querySelectorAll('.sx-box').forEach(x => x.remove());
+  /* the visible chart card: on computers the "Price Chart + Timeline" copy (#ptl, app30), on phones the Price Chart itself (app72) */
+  const cards = [document.getElementById('px-' + t + '-ptl'), document.getElementById('px-' + t)].map(e => e && e.closest('.card')).filter(c => c && c.offsetHeight > 0), card = cards[0];
+  if (!card || card.querySelector(':scope>.sx-box[data-t="' + t + '"]')) return;
+  app.querySelectorAll('.sx-box').forEach(x => x.remove());
   const on = get(), box = document.createElement('div'); box.className = 'sx-box'; box.dataset.t = t;
   box.innerHTML = `<label class="sx-ck"><input type="checkbox" data-sxck${on ? ' checked' : ''}> Compare With S&amp;P 500</label><div class="sx-body">${on ? chart(t) : ''}</div>`;
   card.appendChild(box);
