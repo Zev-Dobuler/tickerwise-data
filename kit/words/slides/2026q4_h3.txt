@@ -1,6 +1,6 @@
 @PNC|2026-10-15|28|https://www.sec.gov/Archives/edgar/data/713676/000162828026065997/a3q26earningsslides_vfx2.htm
 L|The Safety Cushion|Slide 5. The whole bank in one table. Look at the line called CET1, its own money against its risks. A year ago it was 10.7%, now it is 9.8%. The bank grew fast and bought FirstBank, and that uses up some of the cushion.
-L|Who Borrows|Slide 6. Loans to businesses grew 19% in a year, loans to people only 4%. What the bank earns on all its loans went from 5.76% to 5.5% in a year. Watch if that keeps falling.
+L|Who Borrows|Slide 6. Loans to businesses grew 19% in a year, loans to people only 4%. What the bank earns on all its loans fell from 5.76% to 5.5% in a year, but it rose a little in the last three months. Watch if that goes on.
 L|Its Main Income|Slide 10. The money it earns on loans rose 15% in a year, to $4.2B. Trading and advice brought 25% less than the quarter before. The bank expects its lending margin to go back to 3% or more in the last quarter of 2026.
 L|Bad Loans|Slide 12. It gave up on $257M of loans, 0.28% of all loans counted over a full year. That looks like more than the $226M before, but $35M came from moving student loans. Without that it was $222M, so a little less.
 L|The Forecast For 2026|Slide 13. Old plan on the left, new plan on the right. Sales should now grow 13.7% and not 13%. But costs should also grow more, 9.5% and not 8.5%. FirstBank is a part of both numbers.
