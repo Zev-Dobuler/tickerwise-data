@@ -3,6 +3,7 @@
    Address: #/stock/<T>/overview/report (app74 TF keeps it valid without a button). Door: a banner on Overview. Text: report/<T>.json; {px} {pe} {pe:AMD} {off} {tgt} are filled live so the words never show an old price. Meant to become what "Get The Full Report" unlocks. */
 (function () {
 'use strict';
+let F91 = []; fetch('https://raw.githubusercontent.com/Zev-Dobuler/tickerwise-data/main/kit/featured.json?h=' + Math.floor(Date.now() / 36e5)).then(r => r.ok ? r.json() : null).then(j => { F91 = (j && j.all) || []; }).catch(() => {});   /* only the free list is rewritten every night (December 30th, 2026) */
 window.TW91 = t => !!(window.TWNV && window.TWNV(t)); /* every stock: hand-written text when report/<T>.json exists (the free list), otherwise locked (December 30th, 2026) */
 const app = document.getElementById('app'), BASE = 'https://raw.githubusercontent.com/Zev-Dobuler/tickerwise-data/main/', C = {}; if (!app) return;
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -14,7 +15,7 @@ function fill(t) { const P = S(t), px = P.length ? P[P.length - 1].c : 0, hi = M
 const lights = d => { const n = { g: 0, m: 0, r: 0 }; d.q.forEach(z => n[z[1]]++); return n; };
 function page(t, d) { const f = fill(t), n = esc(nm(t)), L = lights(d), P = S(t), px = P.length ? P[P.length - 1].c : d.px, mv = (px / d.px - 1) * 100, u = p => `#/stock/${t}/${p}`;
   const e = document.createElement('div'); e.id = 'n91'; e.className = 'v91'; e.innerHTML = `
-  <div class="hr9"><div><span class="tg">${n} In 5 Minutes</span><h2>${f(d.head)}</h2><p>${f(d.sum)}</p><small>${d.auto ? 'Updated every night from the numbers on this site' : `Written ${dl(d.read)}, when the stock was $${d.px.toFixed(2)}. Rewritten every night.`}</small></div><div class="tl" role="img" aria-label="${L.g} good, ${L.m} mixed, ${L.r} worrying">${['g', 'm', 'r'].map(k => `<div style="--c:${LT[k][0]}"><b>${L[k]}</b><span>${LT[k][2]}</span></div>`).join('')}</div></div>
+  <div class="hr9"><div><span class="tg">${n} In 5 Minutes</span><h2>${f(d.head)}</h2><p>${f(d.sum)}</p><small>${d.auto ? 'Updated every night from the numbers on this site' : `Written ${dl(d.read)}, when the stock was $${d.px.toFixed(2)}.${F91.includes(t) ? ' Rewritten every night.' : ''}`}</small></div><div class="tl" role="img" aria-label="${L.g} good, ${L.m} mixed, ${L.r} worrying">${['g', 'm', 'r'].map(k => `<div style="--c:${LT[k][0]}"><b>${L[k]}</b><span>${LT[k][2]}</span></div>`).join('')}</div></div>
   <div class="card"><div class="card-h"><h3>${d.q.length} Questions To Ask Before You Buy</h3></div><div class="qs">${d.q.map((z, i) => { const l = LT[z[1]]; return `<div class="q" style="--c:${l[0]};--b:${l[1]}"><i>${l[3]}</i><div><span>${i + 1}. ${esc(z[0])}</span><h4>${f(z[2])}</h4><p>${f(z[3])}</p><a href="${u(z[4])}">${esc(z[5])} →</a></div></div>`; }).join('')}</div></div>
   ${d.other ? `<div class="card ag"><h3>${esc(d.other[0])}</h3><p>${f(d.other[1])}</p></div>` : ''}
   <div class="card"><div class="card-h"><h3>What Would Change Our Mind?</h3></div><div class="ud"><div style="--c:#00875A"><h4>We'd Like It More If…</h4><ul>${d.up.map(z => `<li>${f(z)}</li>`).join('')}</ul></div><div style="--c:#C62828"><h4>We'd Like It Less If…</h4><ul>${d.down.map(z => `<li>${f(z)}</li>`).join('')}</ul></div></div></div>
