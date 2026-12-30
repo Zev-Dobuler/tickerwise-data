@@ -700,3 +700,6 @@ Last card on `#/alerts`: every alert that happened, newest first, kept until the
 - `script()` in app64 kept the last debate under a key without the ticker, so any second stock showed the first one's debate. The key is now stock + panel + date. Test after touching it: open several stocks in a row in both tabs and compare the first turns, the verdict and the sample questions with debates/<T>.json.
 - The 124-stock drop-down is now a stock box (`#dr-tk`, `data-twpick`): any of the 800 companies with a debate. Funds get "There Is No Debate On X Yet". The written date also shows above the debate once it starts (`#dr-wd`).
 - My Agents tabs are a 3 x 3 grid on computers.
+
+## Weekly debates for the other 676 companies (December 30th, 2026)
+- Scheduled task "Tickerwise: weekly debates", every morning Israel time, after the nightly run. `kit/debweek.py list` picks who is due (new earnings first, then everything 7 days old, then the oldest up to 97); `kit/debweek.py done` remembers the newest quarter each debate knows in `debates/due.json`. Steps: last section of `kit/debate_rules.md`. The page says "Rewritten every week and after earnings" for them.

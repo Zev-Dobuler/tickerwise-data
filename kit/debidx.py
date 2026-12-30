@@ -4,7 +4,7 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
 I = {}
 for f in glob.glob(R + 'debates/*.json'):
     t = os.path.basename(f)[:-5]
-    if t == 'index': continue
+    if t in ('index', 'due'): continue
     try: j = json.load(open(f)); I[t] = (j.get('written') or j.get('asof') or '')[:10]
     except Exception: pass
 json.dump(dict(sorted(I.items())), open(R + 'debates/index.json', 'w'), separators=(',', ':')); print(len(I), 'debates indexed')

@@ -22,3 +22,9 @@ Steps: `python3 kit/debate_brief.py > /tmp/brief.txt` (first line `STATUS: SAME`
 - `qa`: 3 questions people would ask that night, each {`q` 3 to 9 words in Title Case, `duel` [bull answer, bear answer], `team` [[agent, answer], ...] 2 to 5}. Every answer answers the question directly in its first sentence.
 
 The current `debate.json` is a good example of the level.
+
+## The weekly debates (December 30th, 2026)
+The 676 companies that are not in `kit/featured.json` are rewritten once a week, about 97 a day, by the scheduled task "Tickerwise: weekly debates". A company that reported is rewritten first, the morning its new quarter is in our data.
+1. `git pull`; `python3 kit/debweek.py list` prints WRITE (who is due). Nothing due = stop.
+2. Split WRITE between parallel helpers, about 10 companies each. Each helper reads this file, then for each company T: `DEBATE_T=T python3 kit/debate_brief.py > /tmp/T.txt`, write `/tmp/T.json`, `DEBATE_T=T python3 kit/debate_check.py /tmp/T.json --save`, up to 4 tries. Never GOOD = keep the old one. After a new earnings report, both debates open with that report.
+3. `python3 kit/debweek.py done` (updates `debates/due.json` and `debates/index.json`). Commit and push only `debates/`, about every 30 companies, with `git pull --rebase` first.
