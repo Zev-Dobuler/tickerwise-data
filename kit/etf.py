@@ -1,7 +1,7 @@
 """Scores of the 26 funds (Zev, approved December 29th, 2026): a fund is graded by the companies inside it.
   python3 etf.py <pub.json or pub.json.gz> <repo> [--blank]     run.sh, after bundles.py and BEFORE snap.py. Safe to rerun.
 Earnings, Growth, Profitability, Financial Health = average of the holdings' own pillars, weighted by size, rescaled to the graded part. Momentum = the fund's own price (b1.py, not changed here).
-Score = average of the five / 10, one decimal. Under 80% graded, or IAU, BITX, TQQQ: no score (None, the site shows a dash). Cash, futures and swaps count as not graded.
+Score = average of the five / 10, a whole number like the companies (Zev, December 30th, 2026). Under 80% graded, or IAU, BITX, TQQQ: no score (None, the site shows a dash). Cash, futures and swaps count as not graded.
 A pillar b1.py had no data for (it writes 50) is left out, never averaged. Holdings: etf_hold.json, refreshed weekly by kit/etf_hold.py. Method and first results: project doc claude/etf-scores-preview.md.
 Writes R[15], R[16] of the funds and NX.EF = {from, T: {fund: {g: graded %, d: holdings date, n: graded companies, w: why no score}}}. --blank: the calculation failed, so no fund keeps an old-method 50.
 The Score Record (rec.py) leaves funds out."""
@@ -38,7 +38,7 @@ def main():
             a = [(w, pil(rows[k])[i]) for k, w in W.items()]; a = [x for x in a if x[1] is not None]; sw = sum(w for w, _ in a)
             P.append(sum(w * v for w, v in a) / sw if sw >= .8 * sum(W.values()) else None)
         if None in P or r[15][0] is None: o['w'] = 'data'; continue
-        r[15] = [r[15][0]] + [round(v) for v in P]; r[16] = max(1, min(10, round((r[15][0] + sum(P)) / 50, 1))); n += 1
+        r[15] = [r[15][0]] + [round(v) for v in P]; r[16] = max(1, min(10, int((r[15][0] + sum(P)) / 50 + .5))); n += 1
     p.setdefault('NX', {})['EF'] = {'from': FROM, 'T': out}
     s = json.dumps(p, separators=(',', ':'), ensure_ascii=False)
     open(F0, 'wb').write(gzip.compress(s.encode(), 9, mtime=0) if F0.endswith('.gz') else s.encode())

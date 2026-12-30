@@ -524,7 +524,7 @@ Rule from Zev: no table with a Forward P/E may miss P/E. `window.twPE` (app5) gi
 - **`site/app26.js`**: the Valuation page showed forward P/E 20.1 on a direct visit, 17.2 everywhere else. Fixed.
 
 ## Fund scores (Zev, approved December 29th, 2026)
-- A fund is graded by the companies inside it. `kit/etf.py` runs in run.sh between bundles.py and snap.py: Earnings, Growth, Profitability and Financial Health = weighted averages of the holdings, Momentum = the fund's own price, one decimal. Under 80% graded, or IAU, BITX, TQQQ: no score (`ws` null). Results in `pub.NX.EF`. Full method: project doc claude/etf-scores-preview.md.
+- A fund is graded by the companies inside it. `kit/etf.py` runs in run.sh between bundles.py and snap.py: Earnings, Growth, Profitability and Financial Health = weighted averages of the holdings, Momentum = the fund's own price. A whole number, like the companies (Zev, December 30th, 2026; it had one decimal for a day). Under 80% graded, or IAU, BITX, TQQQ: no score (`ws` null). Results in `pub.NX.EF`. Full method: project doc claude/etf-scores-preview.md.
 - If the log says "etf FAILED", every fund shows a dash that night. Fix it and rerun; never put the old 5s back.
 - Holdings: `etf_hold.json`, refreshed weekly (scheduled task "Tickerwise: weekly fund holdings") with `kit/etf_hold.js` in the browser and `kit/etf_hold.py`. Zacks has the full lists but runs up to a month behind, so the newest top 25 from stockanalysis.com go on top. "etf WARNING: holdings older than 45 days" = the weekly task is failing.
 - Same letters, other company: PRU in GDX is Perseus Mining. etf_hold.py prints "CHECK names" when it meets a new one.
