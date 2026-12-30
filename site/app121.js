@@ -15,9 +15,14 @@ st.textContent = `
  /* Grades line: "Industry #49 of 51" ran 15 px past the box */
  #app .tg-st{gap:6px;font-size:.875rem!important;letter-spacing:-.2px}#app .tg-st>span{white-space:nowrap;font-size:inherit!important}
  #app .tg-swhy{font-size:.8rem!important;line-height:1.35!important;margin-top:4px!important}
+ /* Large text (the A button) on phones: rows that must fit side by side keep the normal size, everything else grows */
+ #app.r5-z1 :is(.ph-s .p,.tg-sg,.tg-st,.scr-views,.ph-act){zoom:.91}#app.r5-z2 :is(.ph-s .p,.tg-sg,.tg-st,.scr-views,.ph-act){zoom:.82}
+ #app:is(.r5-z1,.r5-z2) .sp-px small{white-space:normal}#app:is(.r5-z1,.r5-z2) .sp-id h1{white-space:normal}
  /* Compare: "Smart Money" was cut to "Smart Mo…" */
  #app .cmp-r{grid-template-columns:128px minmax(0,1fr)!important}
 }
+ /* Key numbers strip on computers with large text: labels touched the borders */
+@media(min-width:641px){#app:is(.r5-z1,.r5-z2) .kn74 *{letter-spacing:-.02em}}
 `;
 document.head.appendChild(st);
 /* The search box read "Search any stock or the" on phones and small laptops */
