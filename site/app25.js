@@ -11,6 +11,11 @@ window.TWRATS = (() => { const C = {}, RU = [["^(jpm|j ?p ?morgan)", "jpm"], ["^
     A.filter(r => end - Date.parse(r.d) <= 366 * 864e5).sort((a, b) => a.d < b.d ? 1 : a.d > b.d ? -1 : 0).forEach(r => { r.k = key(r.f); const o = K[r.k]; if (!o) { K[r.k] = r; return; } if (o.p == null && r.p != null) o.p = r.p; if (!o.g && r.g) o.g = r.g; if (!o.n && r.n) o.n = r.n; });
     return (C[t] = Object.values(K).sort((a, b) => a.d < b.d ? 1 : a.d > b.d ? -1 : 0)); }; })();
 window.TWRAT = t => { const L = window.TWRATS(t).filter(r => r.g), n = g => L.filter(r => r.g === g).length; return L.length ? [n('Buy'), n('Hold'), n('Sell'), L.length] : null; };
+/* December 30th, 2026: the rating counts AN[t][3..7] (all, buy, hold, sell, word) left the public data, and every Analysts tab said "null Of null Say Buy".
+   They are counted here from our own list of each firm's latest rating, only when asked for. The owner's sealed values (app113) still overwrite them. */
+(() => { const AN = (window.TW || {}).AN || {}, C = {}; Object.keys(AN).forEach(t => { const a = AN[t]; if (!Array.isArray(a)) return;
+  const v = i => { if (!(t in C)) { const r = window.TWRAT(t); C[t] = r ? [r[3], r[0], r[1], r[2], r[0] / r[3] >= .6 ? 'Mostly Buy' : r[2] / r[3] >= .4 ? 'Mostly Sell' : r[1] / r[3] >= .5 ? 'Mostly Hold' : 'Mixed'] : [null, null, null, null, null]; } return C[t][i - 3]; };
+  for (let i = 3; i < 8; i++) if (a[i] == null) Object.defineProperty(a, i, { configurable: true, enumerable: true, get: () => v(i), set: x => Object.defineProperty(a, i, { value: x, writable: true, configurable: true, enumerable: true }) }); }); })();
 (function () {
 if (window.TWCMP) return;
 const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
