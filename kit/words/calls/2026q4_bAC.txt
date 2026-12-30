@@ -1,0 +1,190 @@
+@BR
+R|g|Sales Up 5%|Broadridge runs the back office for Wall Street: it mails shareholder votes and reports and runs trading software for banks and brokers. Total sales grew 5% to $1.7B.
+R|g|Steady Fees Grew 11%|Fees that come back every year, which are most of the business, grew 11% leaving out currency swings. About 9 points of that came without buying other companies.
+R|m|Fewer One-Time Jobs|Income from one-off events, like big proxy fights, fell back to normal after a record quarter a year ago. That cost about 3 points of growth.
+R|m|Profit Per Share Up 3%|Its adjusted profit was $1.56 per share, 3% more than a year ago. A lower tax rate of 14% helped. The share of sales kept as operating profit fell 2 points to 13.8%.
+R|g|More Funds And Stock Positions|The number of fund positions it handles grew 16%, against 6% for all of last year. Stock positions grew 16% too.
+R|g|Buying Back Shares|It bought back $200M of its own shares in three months, bringing the total since January 2026 to $650M. It also paid $111M in dividends.
+C|Tokens Could Be A Big Chance|The boss called stocks turned into digital tokens a possible generational opportunity. Broadridge wants to handle shareholder votes and reports for every version, and expects to earn the same or more per position.
+C|AI Is Already Saving Money|AI cut $6M of costs this quarter. The company expects $25M for the year. In the part where it runs operations for over 70 clients, AI has made work about 25% more efficient so far.
+C|No Clients Lost To AI|The boss said it renewed nearly $800M of contracts last year with zero clients lost to AI tools.
+C|Margins Should Rise Later In The Year|The finance chief said the first half of the year always earns less, and that profit margins should climb in the second half to about 21% for the year.
+C|What Analysts Worried About|Analysts asked how much money tokenized stocks will make, whether AI savings will be passed on to clients, and whether a new SEC rule on electronic delivery could cut its fees.
+N|Steady fees up 6% to 8% for the fiscal year ending June 2027
+N|Adjusted profit per share up 8% to 12% for the fiscal year
+N|New signed sales of $290M to $330M for the fiscal year
+N|AI cost savings of $25M for the fiscal year
+N|One-time event income back to about $60M to $70M a quarter
+G|Fund position growth|6% for all of last year|16% this quarter|g
+G|Sales|$1.59B a year ago|$1.67B|g
+G|Operating profit kept from sales|15.8% a year ago|13.8%|r
+E|What did not change: the company kept every part of its forecast for the year.
+OK|15.8%|13.8% plus the 200 basis point decrease the finance chief named
+
+@CHD
+R|m|Sales Up Just 1%|Church & Dwight makes Arm & Hammer baking soda, laundry soap and cat litter, TheraBreath mouthwash and Hero acne patches. Sales grew 1% to $1.60B, because it sold about $400M a year of weaker brands in 2025.
+R|g|Brands It Kept Grew 5.1%|Without the sold brands and currency swings, sales grew 5.1%, above the 3% it expected. Most of that came from selling more items, not raising prices.
+R|g|Better Profit On Each Sale|It kept 46.8¢ of every $1 after making its products, up 1.7 points. Adjusted profit per share was $0.92, up 13.6%.
+R|g|TheraBreath Keeps Winning|TheraBreath reached a record 26.8% of the mouthwash market, up 3.5 points. Cat litter also gained share, to 24%.
+R|r|Touchland Slowed|Touchland, a hand sanitizer brand it bought, will end the year about flat. It dipped a bit this quarter.
+R|g|Online Sales Grew 20%|Online sales grew 20% and are now 25.9% of what shoppers buy from it.
+C|Costs Keep Going Up|It now expects about $150M of higher costs this year from materials and trucking, $50M more than it planned in January 2026. The plan assumes oil near $100 a barrel.
+C|Truck Drivers Are Scarce|The finance chief said new US rules for drivers have created a driver shortage that is pushing up shipping costs.
+C|Shoppers Are Stretched|The boss said high gas prices leave people with less money. Rivals are running more deals, but he expects those deals to shrink if high costs last.
+C|More News In January|Many questions about 2027 were left for its Analyst Day in late January 2027.
+C|What Analysts Worried About|Analysts asked whether profit margins can still grow in 2027 with costs this high, why the forecast for the last quarter is lower, and how fast Touchland can grow again.
+D|Jefferies|What profit margin target is right for 2027, given costs?|The boss said they will not get into that level of detail yet and to ask again in January.|Costs are the biggest risk to profit next year.
+W|Sales of kept brands up about 3% this quarter (said in July 2026)|Up 5.1%|g|Better
+W|Adjusted profit of $0.89 per share this quarter (said in July 2026)|$0.92|g|Better
+N|Sales of kept brands up about 5% in 2026, the top of the old 4% to 5% range
+N|Adjusted profit per share up about 7% in 2026
+N|Sales of kept brands up about 4% in the last three months of 2026, with profit per share up 17% to 19%
+N|About $1.175B of cash from the business in 2026
+N|Touchland growing again in 2027
+G|Expected higher costs for 2026|$100M in January 2026|About $150M|r
+G|Share of the mouthwash market|23.3% a year ago|26.8%|g
+OK|$100M|$150M minus the $50M more than the original outlook
+OK|23.3%|26.8% minus the 3.5 share points gained
+
+@DOV
+R|g|Sales Up 7%|Dover makes industrial equipment: pumps, cooling parts for data centers, gas station fuel systems and supermarket fridges. Sales grew 7% without counting deals and currency, to $2.23B.
+R|g|Orders Up 16%|New orders grew 16%, in all five parts of the company. The pile of orders waiting to be built is 35% bigger than a year ago, and about half of it ships in 2027.
+R|g|Profit Per Share Up 10%|Adjusted profit was $2.88 per share, 10% more than a year ago.
+R|g|Cooling And Clean Energy Lead|The cooling and fridge part grew 18%. Clean energy and fueling grew 12%, with the best quarter in years for US gas station equipment.
+R|m|Pumps And Labels Grew Slowly|Pumps grew just 1% and the marking and labeling part grew 2%. Both still earned more on each sale.
+R|g|Buying Back Shares|It bought back over $330M of its own shares in three months.
+C|Customers Are Lining Up|The boss said customers order early to reserve factory space because some products are sold out. Dover is doubling its capacity for the heat exchangers it sells to data centers.
+C|Fast Growing Markets Are Bigger|Fast growing areas like data centers, power and space now make over 25% of sales, up from 18% in 2024.
+C|Moving A Plant Cost Money|Closing a fridge factory and paying extra workers during the move cost about $40M so far this year. The boss expects those costs to stop by about March 2027.
+C|Prices Went Up Earlier|To get ahead of rising costs, it raised some prices earlier than usual.
+C|What Analysts Worried About|Analysts asked if the big order pile means faster growth in 2027, whether growth slows in the last quarter, and when the fridge business will earn more.
+D|UBS|Orders run about 9% to 10% above sales. Does that hint at growth next year?|The boss said doing that math without knowing when orders ship is a fool's game, and he would not go there.|It is the main clue to how fast sales could grow in 2027.
+D|Wolfe Research|Is the cooling business on track for its 20% profit margin goal by 2028?|The boss said it is well on track and the change will be material, but that guidance comes at the end of the year.|That part has been held back by the factory move.
+N|Sales up 5% to 6% in 2026 without deals
+N|Adjusted profit of $10.60 to $10.75 per share in 2026
+N|Free cash of 14% to 16% of sales in 2026
+N|$200M to $220M spent on new factories and machines in 2026
+N|Fridge business profit better than a year earlier starting January to March 2027
+G|Fast growing markets as a share of sales|18% in 2024|Over 25%|g
+G|Sales|$2.08B a year ago|$2.23B|g
+
+@FFIV
+R|g|Sales Up 13%|F5 sells gear and software that keep big companies' websites and apps fast and safe from attacks. Sales grew 13% to $917M, above its own forecast.
+R|g|Hardware Up 29%|Sales of its network boxes grew 29% to $239M, as customers replace old models. Software grew 19% to $271M.
+R|m|Service Fees Barely Grew|Fees for support and upkeep grew only 3%, to $408M.
+R|g|Big Profit Per Share|It earned $3.23 per share, or $4.42 on its adjusted measure. It kept 84¢ of every $1 after making its products.
+R|m|Cash Went Into Parts|Free cash was only $91M, because it stocked up on parts like memory chips ahead of time to be sure it can build next year.
+R|g|Buying Back Shares|It bought back $100M of shares in three months and $600M over the year.
+C|AI Orders Tripled|Orders tied to AI reached well over $100M this year, up nearly 300%. Most of that is for moving data to AI systems.
+C|Spending More On Sellers|F5 will double its team of AI security sellers in 2027 and more than double marketing there. That is why costs grew faster than sales.
+C|Part Costs Squeeze Margins|Higher prices for memory and other parts mean it expects to keep 80.5¢ to 82.5¢ of every $1 next year. It keeps raising its own prices once a year.
+C|The Upgrade Wave Will Fade|Many customers are replacing old boxes. That part should slow in the second half of the year, while new uses keep growing.
+C|What Analysts Worried About|Analysts asked why profits grew slower than sales, whether hardware sales will drop when the upgrade wave ends, and if F5 has enough parts.
+N|Sales up 8% to 9% in the fiscal year ending September 2027
+N|Adjusted profit of $18.00 to $18.30 per share for the fiscal year
+N|Sales of $875M to $895M in October to December 2026
+N|At least half of free cash spent on buybacks
+G|Top 1,000 customers using 3 or more of its products|22% in 2025|29%|g
+G|Sales|$0.81B a year ago|$917M|g
+
+@INCY
+R|g|Sales Up 14%|Incyte is a drug company. Its biggest drug, Jakafi, treats rare blood cancers. Total revenue grew 14% to $1.56B.
+R|m|Jakafi Grew Slowly|Jakafi sales grew 4% to $827M. Its patent ends in 2029, so the company is working to replace it.
+R|g|Newer Drugs Grew 30%|Sales of its other drugs grew 30% to $490M. Opzelura, a skin cream for eczema and vitiligo, sold $255M, up 36%.
+R|r|A Loss From A Purchase|It bought a company called Vega and booked a one-time $1.23B cost for its research. Because of that, our SEC numbers show a loss of $0.79B for the quarter.
+R|g|Plenty Of Cash|It still had $3.9B in cash at the end of the quarter.
+C|Replacing Jakafi|Incyte wants the drugs other than Jakafi to bring in $3B to $4B a year by 2030. A once-a-day version of Jakafi should sell about $50M this year.
+C|Six Drugs In Final Tests|It has six drugs in the last stage of testing, for blood cancers, skin disease, pancreas and colon cancer.
+C|A Skin Pill Is Coming|Povorcitinib, a pill for a painful skin disease called HS, could be approved in the US in early 2027. It is already spending to prepare the launch.
+C|What Analysts Worried About|Most questions were about 989, a drug for a bone marrow cancer: which patients it works for, how it will be tested against Jakafi, and new data due in December 2026.
+D|Cantor Fitzgerald|Which target does the new blood cancer drug INCA036978 go after?|The research head said they are not going to disclose the target yet.|Investors want to know how strong the pipeline after Jakafi is.
+N|Total drug sales of $5.21B to $5.30B in 2026
+N|Opzelura sales of $1.10B to $1.12B in 2026
+N|US approval of the HS skin pill expected in early 2027
+N|First data for 989 in newly diagnosed patients by the end of 2026
+G|Opzelura sales in the quarter|About $188M a year ago|$255M|g
+G|Revenue|$1.37B a year ago|$1.56B|g
+OK|188|$255M divided by 1.36, since it grew 36%
+
+@MTB
+R|m|Revenue Flat|M&T is a big regional bank in the US Northeast. Revenue was about $2.54B, close to a year ago.
+R|m|Profit Dipped|It earned $775M, down from $818M three months before. That is $5.04 per share, against $5.32.
+R|g|More Loans|Average loans grew 2% to $143.3B. Loans for office and apartment buildings grew 7%.
+R|m|Costs Rose|Costs rose $44M from the quarter before, to $1.39B.
+R|m|Bad Loans Stay Low|It wrote off $127M of loans it will not get back, about 0.35% of loans a year. Five borrowers made up about $40M of that.
+R|g|Buying Back Shares|It bought back $323M of its own shares in three months.
+C|Higher Rates Are Here|Rates went up in September 2026 and the bank expects another rise in December. That makes deposits cost more and slows mortgages.
+C|Some Loans Look Riskier|Loans on the watch list rose, mostly business loans. One auto leasing company caused a big part of it, which the bank called a one-off.
+C|More Fees Wanted|Fees are about 28% of revenue. The finance chief said getting that into the 30s would be a great goal.
+C|AI Money Moving Bots|The finance chief does not expect AI agents that move savings to the best rate to be a big problem soon, because people must trust them first.
+C|What Analysts Worried About|Analysts asked how higher rates will affect deposit costs, loan growth and loan quality, and whether the bank will buy another bank.
+N|Interest income of $1.83B to $1.85B in October to December 2026
+N|Average loans of $145B to $146B in that quarter
+N|Fee income of $710M to $730M in that quarter
+N|Write-offs of 0.35% to 0.40% of loans in that quarter
+OK|0.35|35 basis points, as said in the call
+N|A return of 17% on its own money in 2027, which the finance chief called challenging
+G|Net income|$818M last quarter|$775M|r
+G|Profit per share|$5.32 last quarter|$5.04|r
+
+@PPG
+R|g|Sales Up 7%|PPG makes paints and coatings for homes, cars, planes and factories. Sales grew 7% to $4.4B, a record for a third quarter.
+R|g|Profit Per Share Up 6%|Adjusted profit was $2.25 per share, 6% more than a year ago.
+R|g|House Paint Earned More|Paint for buildings grew 4% to about $1.1B. It kept 24¢ of every $1 as cash profit, up 3 points, helped by Mexico and price rises.
+R|g|Planes And Ships Are Strong|Coatings for planes, cars in repair shops and ships grew 10% to $1.6B. Plane coatings should pass $2B in sales this year.
+R|r|Factory Coatings Squeezed|Factory coatings grew 5% to $1.7B, but profit there fell 11%. Its prices follow cost indexes with a delay, so they lag the rise in costs.
+R|g|Buying Back Shares|It bought back about $150M of shares in three months.
+C|Prices Now Cover Costs|Across the company, price rises now cover higher material costs. Factory coatings will catch up mostly in January to June 2027.
+C|Costs Keep Rising|Material costs rose by a mid single digit percent this quarter, less than PPG feared. It expects a high single digit rise in the last quarter.
+C|Repair Shops Are Back|Shops that repaint crashed cars cut their stock of paint for four quarters. The boss said that is now over.
+C|Closing Plants In Europe|PPG is closing four paint plants in Europe. Cost cuts of about $100M over 2026 and 2027 should show up mostly in early 2027.
+C|What Analysts Worried About|Analysts asked why the last quarter of 2026 looks weaker, how fast prices will catch up with costs, and how weak Europe will be.
+W|Material costs up by a high single digit percent this quarter (said in July 2026)|Up by a mid single digit percent|g|Better
+N|Adjusted profit of $7.90 to $8.10 per share in 2026
+N|Sales up a low to mid single digit percent in the last three months of 2026, without deals
+N|About $100M of cost cuts over 2026 and 2027
+N|Its 2027 forecast in late January 2027
+G|Profit kept on house paint|21% a year ago|24%|g
+G|Profit kept on factory coatings|17% a year ago|14.4%|r
+G|Collision claims at repair shops|Down 6% last quarter|Down 4%|g
+OK|21%|24% minus the 300 basis point expansion
+OK|17%|14.4% plus the 260 basis point decrease
+
+@TPR
+R|g|Sales Up 12%|Tapestry owns the handbag brands Coach and Kate Spade. Sales grew 12% to $1.9B, not counting the brand it sold.
+R|g|Coach Up 16%|Coach grew 16% leaving out currency swings. China grew 41%, Europe 27% and North America 7%.
+R|r|Kate Spade Down 10%|Kate Spade sales fell 10%, as planned. The company is closing weak stores and cutting discounts.
+R|g|Profit Per Share Up 32%|It earned $1.82 per share, 32% more than a year ago and about $0.27 above its own forecast.
+R|g|Keeping More Of Each Sale|It kept 78.7¢ of every $1 after making its goods, up 2.2 points. Lower tariffs helped a bit.
+R|g|Money Back To Owners|It returned about $700M in three months: $600M in buybacks and over $90M in dividends.
+C|Young Shoppers Come In|It won 2.6 million new customers in three months, about 35% of them Gen Z.
+C|Fewer Cheap Bags|Coach is focusing on bags between $200 and $500, and on purpose sells fewer bags under $200.
+C|Fewer Holiday Deals|The Coach boss said they will run even fewer discounts this holiday and use limited colors instead.
+C|Kate Spade Will Take Time|The company expects a small loss at Kate Spade this year and improvement later in the year.
+C|What Analysts Worried About|Analysts asked if Coach can keep growing in North America, how long China stays strong, and when Kate Spade will turn around.
+W|Kate Spade sales down about 10% this quarter (forecast given before)|Down 10%|m|As Planned
+N|Sales of $8.5B to $8.6B for the year ending June 2027
+N|Profit of $8.25 to $8.35 per share for the year
+N|Sales up 5% to 6% in October to December 2026, without currency
+N|$1.7B of buybacks and about $2B returned to owners this year
+N|A small loss at Kate Spade this year
+G|Profit forecast for the year|$7.80 to $7.90 per share|$8.25 to $8.35|g
+G|Planned buybacks for the year|$1.35B|$1.7B|g
+OK|1.35|$1.7B minus the $350M increase
+
+@VLTO
+R|g|Sales Up 7.5%|Veralto sells tools that test and clean water, plus labeling and packaging design tools for factories. Sales grew 7.5% to $1.51B.
+R|g|Water Led The Way|Without deals, water sales grew 6.4%. Labeling and packaging grew 3.2%. Both grew faster than three months before.
+R|g|Profit Per Share Up 19%|Adjusted profit per share grew 19.2%. It made $304M of free cash.
+R|g|Buying Companies And Shares|This year it spent over $1.65B on four smaller companies and bought back 2.4% of its own shares.
+R|g|Data Centers Doubled|Sales to data centers doubled this quarter, but they are still a small part of the business.
+C|Most Sales Come Back Every Year|About 60% of sales come from refills, service and software, so business stays steady.
+C|Cost Cuts Started Early|Its cost cutting plan should save $10M to $15M in 2026, with half the savings by the end of 2027.
+C|China Still Weak|China, about 6% of sales, is still not spending on water. Latin America projects waited for elections.
+C|What Analysts Worried About|Analysts asked how much they can see of 2027, whether profit margins keep growing with rising costs, and about the new water company Cleanwater1.
+N|Adjusted profit of $4.49 to $4.52 per share in 2026, up 15% to 16%
+N|Sales up about 10% to 11% in October to December 2026
+N|Half of the planned cost savings by the end of 2027
+N|$550M of its $750M buyback plan already used
+G|Sales|$1.40B a year ago|$1.51B|g
+G|Data center sales|Last year's level|Doubled|g
