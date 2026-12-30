@@ -2,7 +2,7 @@
 Usage: python3 kit/ph.py <repo> [--backfill]   run.sh, after fpe2.py. Same file for every visitor: all stocks we cover, no portfolio in it. The browser multiplies it with the visitor's own holdings (site/app100.js).
 T[t].q  [day known, gross margin, net margin, sales growth, profit growth, EPS], last 12 months each time: fin/<T>.json fiscal years and quarters. "Day known" = period end + 40 days.
 T[t].f  [day, forward P/E] at each quarter end (qh.json).  T[t].u [day, average price target] month ends (nx.json TH).  T[t].b [report day, beat EPS 1/0, beat sales 1/0] (pub.json.gz R).
-S       values nobody publishes a history of: saved here every night from December 24th, 2026 on: forward P/E 2Y, PEG, Earnings Signal, guidance above (1/0), rated Buy (1/0). Never fill older days in.
+S       values nobody publishes a history of: saved here every night from December 24th, 2026 on: forward P/E 2Y, PEG, Earnings Signal, guidance above (1/0), rated Buy (share of the latest ratings, from December 29th, 2026). Never fill older days in.
 B       the S&P 500: the members we cover, weighted by company size, with the same formulas. P/E and forward P/E of the index itself come from the site (TW.MK.val)."""
 import json, gzip, os, sys, datetime, subprocess, bisect
 R = sys.argv[1].rstrip('/') + '/'; E0 = datetime.date(1970, 1, 1)
@@ -69,12 +69,17 @@ for t in px['T']:
     if o: T[t] = o
 # nightly values
 S = old['S']; 
+def rated(an):  # share of the latest ratings (up to 6) that say Buy, same count as TWRAT in site/app25.js. The average rating left our data on December 28th, 2026
+    r = [str(x[2] or '').lower() for x in (an[10] if len(an) > 10 else None) or []]; return round(sum(any(k in x for k in ('buy', 'outperform', 'overweight')) for x in r) / len(r), 3) if r else None
+for a in S['T'].values():  # the old yes/no values are another number: never mix them
+    for i, v in enumerate(a):
+        if v and S['d'][i] < 20816: v[4] = None
 def snap(Pb, d):
     if d in S['d']: return
     S['d'].append(d); n = len(S['d'])
     for r in Pb['R']:
         t = r[0]; F = Pb['F'].get(t) or {}; x = ((r[7] or [None] * 15)[14:15] or [None])[0] or {}; g = str(x.get('gd') or ''); an = (Pb['AN'].get(t) or [None] * 8)
-        fp = (Pb.get('FP2') or {}).get(t); v = [r1(fp[0], 1) if fp and nz(fp[0]) else None, (F.get('PEG Ratio') or [None])[0], x.get('s'), (1 if 'above' in g.lower() or 'raise' in g.lower() else 0) if g else None, (1 if 'buy' in str(an[7]).lower() else 0) if len(an) > 7 and an[7] else None]
+        fp = (Pb.get('FP2') or {}).get(t); v = [r1(fp[0], 1) if fp and nz(fp[0]) else None, (F.get('PEG Ratio') or [None])[0], x.get('s'), (1 if 'above' in g.lower() or 'raise' in g.lower() else 0) if g else None, rated(an)]
         if not nz(v[1]): v[1] = None
         a = S['T'].setdefault(t, []); a += [None] * (n - 1 - len(a)); a.append(v)
     for a in S['T'].values(): a += [None] * (n - len(a))

@@ -1,6 +1,8 @@
 /* Tickerwise app25: Compare Scorecard.
    Scores every metric head-to-head for the 2–4 stocks on the Compare page (#/compare/A,B,C,D), groups them into 8 categories,
    and shows who wins each category and overall, next to the Tickerwise Score. Also feeds the Compare Arena banner (app24). */
+/* Rated Buy (Zev, December 30th, 2026): the average analyst rating is no longer in our data, so everywhere we count the latest ratings themselves, up to 6 per stock: [buy, hold, sell, all]. Same count in kit/ph.py */
+window.TWRAT = t => { const a = (((window.TW || {}).AN || {})[t] || [])[10] || []; if (!a.length) return null; const n = r => a.filter(x => r.test(x[2] || '')).length, b = n(/buy|outperform|overweight/i), s = n(/sell|underperform|underweight/i); return [b, a.length - b - s, s, a.length]; };
 (function () {
 if (window.TWCMP) return;
 const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
@@ -19,7 +21,7 @@ const M = [
   ['Momentum', '1-month return', s => n((s.ret || {}).r1m), 1, pc], ['Momentum', '6-month return', s => n((s.ret || {}).r6m), 1, pc], ['Momentum', '1-year return', s => n((s.ret || {}).r1y), 1, pc], ['Momentum', 'vs 200-day average', s => n((s.tech || {}).v200), 1, pc], ['Momentum', 'Momentum pillar', s => n((s.P || {}).m), 1, f0],
   ['Earnings', 'Beat rate (8 quarters)', s => n((s.earn || {}).l8), 1, v => f0(v) + '%'], ['Earnings', 'Beat streak', s => n((s.earn || {}).streak), 1, f0], ['Earnings', 'Earnings pillar', s => n((s.P || {}).e), 1, f0],
   ['Safety', 'Financial health pillar', s => n((s.P || {}).b), 1, f0], ['Safety', 'Beta (swings vs market)', s => n(s.beta), -1, f1], ['Safety', 'Short interest', s => { const sh = ((TW.X || {})[s.t] || {}).sh; return sh ? +sh[0] : null; }, -1, v => f1(v) + '%'], ['Safety', 'Drop from 52-week high', s => n((s.tech || {}).off), 1, pc],
-  ['Analysts', 'Consensus', s => { const A = (TW.AN || {})[s.t]; return A ? CONS[A[7]] || null : null; }, 1, v => ['', 'Sell', 'Sell', 'Hold', 'Buy', 'Strong Buy'][v] || '—'], ['Analysts', 'Number of analysts', s => { const A = (TW.AN || {})[s.t]; return A ? n(A[9]) : null; }, 1, f0],
+  ['Analysts', 'Latest ratings that say Buy', s => { const r = window.TWRAT(s.t); return r ? r[0] / r[3] * 100 : null; }, 1, v => nz(v) ? Math.round(v) + '%' : '—'], ['Analysts', 'Number of analysts', s => { const A = (TW.AN || {})[s.t]; return A ? n(A[9]) : null; }, 1, f0],
   ['Smart Money', 'Famous investors who own it', s => { const F = window.TWFI; return F && F.OWN ? ((F.OWN[s.t] || {}).who || []).length : null; }, 1, f0],
   ['Smart Money', 'Funds adding minus trimming', s => { const v = (NX.SI || {})[s.t]; if (!v || !v[3]) return null; let x = 0; v[3].forEach(r => { const a = String(r[2] || ''); if (/^(Buy|Add)/i.test(a)) x++; else if (/^(Reduce|Sell)/i.test(a)) x--; }); return x; }, 1, f0],
   ['Smart Money', 'Insider buys minus sells', s => { const i = ((TW.X || {})[s.t] || {}).i; return i ? i[1] - i[2] : null; }, 1, f0],
