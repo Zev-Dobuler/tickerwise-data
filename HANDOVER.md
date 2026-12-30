@@ -688,8 +688,10 @@ Last card on `#/alerts`: every alert that happened, newest first, kept until the
 - Put `data-twpick` on any text input (app58, part 1b) and it gets the search-bar list: logo, ticker, name (computers), price, day move, score. All matches, tickers first, scrolls; an empty box shows Recently Viewed. A pick writes the ticker and fires `input` and `change`. Used in the alert box (`#al-t`) and on Agent Hunt, One Stock (`#ag-ot`). Every other stock box with a datalist of our tickers becomes the same picker on first focus (`old()`), plus `#tg-q` and the chart's Compare With box. Tickerdle keeps the plain list on purpose. The list is `position:fixed` on body (or the open dialog).
 - Alert box, One Stock tab: quick buttons and rules show before a stock is chosen. `S.t` is then '' and a price rule keeps a percent in `pc`; `adopt(t)` fills in the stock's own numbers when it is picked.
 
-## Agent Hunt Head In Two Columns (December 30th, 2026)
-- app65 `render()`: `.ag-hd` puts title, text, tabs and the "Open to everyone" line on the left and the robot banner on the right (`TWBOT.scene('hunt', '240 0 890 290')`, a fixed view). Under 1000 px it is one column with a 115 px banner. Only Agent Hunt so far; the other My Agents pages keep the full-width banner.
+## Agent Pages: Head In Two Columns (December 30th, 2026)
+- `TWMA.head(h1, sub, tab, scene, extra)` (app64) draws the top of all nine My Agents pages: title, text and tabs on the left, the robot scene on the right (fixed views in `VW`). Under 1000 px it is one column with a 115 px banner. New scenes in app67: `morning`, `debate`, `duel`.
 - Your Agents moved under the results. `#ag-jump` next to Which Stocks shows the count and jumps there.
 
 - Bodyguard (app68 `picks()`): with no portfolio, paper trades or watchlist (`none`) the three empty tabs are hidden and the 10 popular stocks come first (December 30th, 2026).
+
+- Chart events (app22 `CGN`): members of Congress read "Congressman Greg Steube (Republican)"; Congresswoman, Senator, or Representative when the first name is unknown. Alert measures are named "Tickerwise Score Moves Up Or Down" and "Tickerwise Score Reaches A Number".
