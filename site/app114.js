@@ -99,8 +99,23 @@ function render() { css(); document.title = 'How We Score — Tickerwise'; app.i
   const ps = $('#tg-psty'); if (ps) ps.onchange = () => { STY = ps.value; try { localStorage.setItem('tw_style', STY); } catch (e) {} bestList(); };
   const go = () => { const t = ($('#tg-q').value || '').trim().toUpperCase(); const o = $('#tg-out'); if (!t) return; o.innerHTML = GR(t) ? scorecard(t, { id: 'tg-ex' }).replace('class="card tg-card"', `class="card tg-card" data-t="${esc(t)}"`) : `<p class="tg-p">We don't grade ${esc(t)} yet.</p>`; wire(o); };
   $('#tg-go').onclick = go; $('#tg-q').onkeydown = e => { if (e.key === 'Enter') go(); }; window.scrollTo(0, 0); }
+/* ---------- Compare and Upcoming Earnings (base pages on Wix): add our grades where the Zacks and TipRanks rows/columns were ---------- */
+const GI = [['Value Grade', 0], ['Growth Grade', 1], ['Momentum Grade', 2], ['Quality Grade', 3], ['Calm Grade', 4], ['Goodwill Check', 5], ['Debt & Cash', 6], ['All-Round Grade', 11]];
+const tkOf = el => { const a = el && el.querySelector('a[href^="#/stock/"]'); return a ? decodeURIComponent(a.getAttribute('href').split('/')[2] || '').toUpperCase() : null; };
+function compare() { if (!/^#\/compare/.test(location.hash)) return; $$('#app table.tw').forEach(t => { if (t.dataset.tg) return; const hr = t.rows[0]; if (!hr) return;
+  const T = [...hr.cells].slice(1).map(tkOf); if (!T.some(x => x && GR(x))) return;
+  const sr = [...t.rows].find(r => r.cells.length > 1 && /^Tickerwise Score/.test((r.cells[0].textContent || '').trim())); if (!sr) return; t.dataset.tg = 1;
+  const rows = GI.map(([n, i]) => `<tr data-tg="1"><td>${n}</td>${T.map(x => `<td>${x && GR(x) ? chip(GR(x)[i]) : '—'}</td>`).join('')}</tr>`).join('')
+    + `<tr data-tg="1"><td>Tickerwise Industry Rank</td>${T.map(x => { const g = x && GR(x); return `<td>${g && g[8] ? '#' + g[8] + ' of ' + g[9] : '—'}</td>`; }).join('')}</tr>`;
+  sr.insertAdjacentHTML('afterend', rows); css(); }); }
+function earnings() { $$('#app table').forEach(t => { const hr = t.tHead ? t.tHead.rows[0] : t.rows[0]; if (!hr) return;
+  const orig = [...hr.cells].filter(c => !c.dataset.tg), H = orig.map(c => (c.textContent || '').trim());
+  const wi = H.findIndex(h => /^Tickerwise Score/.test(h)); if (wi < 0 || !H.some(h => /^EPS Beats/.test(h))) return; css();
+  if (!hr.querySelector('[data-tg]')) orig[wi].insertAdjacentHTML('afterend', '<th data-tg="1">All-Round</th><th data-tg="1">Debt &amp; Cash</th>');
+  [...t.rows].forEach(r => { if (r === hr || r.querySelector('[data-tg]') || r.cells.length !== H.length) return; const g = GR(tkOf(r)), c = r.cells[wi];
+    if (c) c.insertAdjacentHTML('afterend', `<td data-tg="1">${g ? chip(g[11]) : '—'}</td><td data-tg="1">${g ? chip(g[6]) : '—'}</td>`); }); }); }
 function route() { if (/^#\/how-we-score/.test(location.hash)) render(); }
 window.addEventListener('hashchange', () => { route(); setTimeout(stockPage, 400); setTimeout(stockPage, 1500); }); route();
-let tt; new MutationObserver(() => { clearTimeout(tt); tt = setTimeout(stockPage, 120); }).observe(document.body, { childList: true, subtree: true });
+let tt; new MutationObserver(() => { clearTimeout(tt); tt = setTimeout(() => { stockPage(); compare(); earnings(); }, 120); }).observe(document.body, { childList: true, subtree: true });
 window.TWGR = { scorecard, GR, fit };
 })();
