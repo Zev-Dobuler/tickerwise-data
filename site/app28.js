@@ -140,12 +140,53 @@ const PEX = {
   'Short Squeeze Watch': 'Over 10% of shares are sold short, and the price is above the 50-day average. If the rise continues, short sellers may be forced to buy back.',
   'Beaten-Down Quality': '30% or more below the 52-week high, with a score of 7+. Strong companies on sale.'
 };
+Object.assign(PEX, {
+  'Bargains With Cash': 'Cheap for what you get (A or B in Value), with little debt and plenty of cash (A in Debt & Cash).',
+  'Steady Growers': 'Among the fastest growers (A in Growth), with a price that moves calmly (A or B in Calm).',
+  'Strong And Cheap': 'A Tickerwise Score of 8 or more, and still cheap for what you get (A or B in Value).',
+  'Clean Books': 'Little goodwill, so few old deals that could be written down, plus low debt and good cash. An A in both checks.',
+  'Trend Leaders': 'An A in Momentum, inside an industry that ranks in the strongest third.',
+  'Analyst Upside': 'The average analyst target is at least 20% above today\'s price, and our own score is 6 or more.' });
+/* Why It's Here (Zev approved, December 30th, 2026): a ready-made screen opens with the columns that explain it, first after the stock name, best match on top.
+   Then price, 1 day and score. People add any group with the pills; leaving the screen brings back their own columns and order. */
+const WHY = {
+  'Top Scores': [['ws', 'm', 'e', 'g', 'p', 'b'], [['ws', -1]]],
+  'Bargains With Cash': [['tgv', 'tgd', 'fpe', 'de'], [['tgv', -1], ['ws', -1]]],
+  'Steady Growers': [['tgg', 'tgc', 'rg', 'beta'], [['tgc', -1], ['ws', -1]]],
+  'Strong And Cheap': [['ws', 'tgv', 'fpe', 'peg'], [['ws', -1], ['tgv', -1]]],
+  'Clean Books': [['tgw', 'tgd', 'de', 'z'], [['ws', -1]]],
+  'Trend Leaders': [['tgm', 'tgi', 'r3m', 'r6m', 'v200'], [['tgi', 1], ['r6m', -1]]],
+  'Analyst Upside': [['up', 'tgt', 'na', 'ws'], [['up', -1]]],
+  'Deep Value': [['fpe', 'pe', 'tgv', 'ws'], [['fpe', 1]]],
+  'Cheap Growth': [['peg', 'rg', 'fpe', 'epsg'], [['peg', 1]]],
+  'Momentum': [['v200', 'r3m', 'rsi', 'v50'], [['r3m', -1]]],
+  'Oversold Bounce': [['rsi', 'ws', 'off', 'v200'], [['rsi', 1]]],
+  'Fast Growers': [['rg', 'rfc', 'r3'], [['rg', -1]]],
+  'Profitable Growth': [['rg', 'nm', 'om', 'fcf'], [['rg', -1]]],
+  'Quality Compounders': [['roic', 'de', 'nm', 'roe'], [['roic', -1]]],
+  'Beat Machines': [['l8', 'stk', 'brec', 'nx'], [['l8', -1], ['stk', -1]]],
+  'Earnings Soon': [['nx', 'es', 'l8', 'rsize'], [['nx', 1]]],
+  'Smart Money': [['fam', 'up', 'off'], [['fam', -1]]],
+  'Insider Buying': [['ins', 'off', 'v200'], [['ins', -1]]],
+  'Short Squeeze Watch': [['sh', 'dtc', 'v50', 'r3m'], [['sh', -1]]],
+  'Beaten-Down Quality': [['off', 'ws', 'up', 'fpe'], [['off', 1]]]
+};
+const STD = GROUPS.filter(x => !['Overview', 'Scores', 'Performance', 'Valuation'].includes(x)); /* hidden until someone chooses columns */
+const isStd = h => h.length === STD.length && STD.every(x => h.includes(x));
+let BASE = null, LASTP = '';
+const swap = () => { if (ST.pre === LASTP) return false; const w = WHY[ST.pre];
+  if (w && !BASE) BASE = { hide: ST.hide, sort: ST.sort };
+  if (w) { ST.hide = GROUPS.slice(); ST.sort = w[1].map(x => x.slice()); } else if (BASE) { ST.hide = BASE.hide; ST.sort = BASE.sort; BASE = null; }
+  LASTP = ST.pre; return true; };
+const cols = () => { const w = WHY[ST.pre]; if (!w) return C.filter(c => !ST.hide.includes(c[2]));
+  const as = (k, gn, wy) => { const c = CK[k].slice(); c[2] = gn; c.wy = wy; return c; }, a = w[0].filter(k => CK[k]), b = ['price', 'd1', 'ws'].filter(k => !a.includes(k));
+  return [...a.map(k => as(k, 'Why It’s Here', 1)), ...b.map(k => as(k, 'The Basics')), ...C.filter(c => !ST.hide.includes(c[2]) && !a.includes(c[0]) && !b.includes(c[0]))]; };
 /* ---------- state ---------- */
 const FKEYS = C.filter(c => c[5]).map(c => c[0]);
 let ST = { q: '', th: '', sec: '', f: {}, cons: [], acc: [], ch: {}, pre: '', sort: [['ws', -1]], hide: [], open: false };
 const CHIPS = [['gd', 'Guidance', ['Raised', 'Above Consensus', 'Maintained', 'In Line', 'Mixed', 'Lowered', 'Below Consensus', 'None Given']]];
-try { const o = JSON.parse(localStorage.getItem('tw_scr2_st') || 'null'); if (o) ST = Object.assign(ST, { hide: o.hide || [], sort: o.sort || ST.sort }); } catch (e) {}
-const save = () => { try { localStorage.setItem('tw_scr2_st', JSON.stringify({ hide: ST.hide, sort: ST.sort })); } catch (e) {} };
+try { const o = JSON.parse(localStorage.getItem('tw_scr2_st') || 'null'); ST.hide = STD.slice(); if (o) ST = Object.assign(ST, { hide: (o.hide || []).length || o.v ? o.hide : STD.slice(), sort: o.sort || ST.sort }); } catch (e) {}
+const save = () => { try { localStorage.setItem('tw_scr2_st', JSON.stringify({ hide: (BASE || ST).hide, sort: (BASE || ST).sort, v: 2 })); } catch (e) {} };
 const inB = (v, b) => v != null && (b[1] == null || v >= b[1]) && (b[2] == null || v < b[2]);
 function pass(s, skip) {
   NOF.forEach(k => { if (ST.f[k]) delete ST.f[k]; }); Object.keys(ST.f).forEach(k => { if (!CK[k]) delete ST.f[k]; }); /* retired filters can't stay on unseen */
@@ -214,6 +255,7 @@ const css = `
 #s2 th:first-child,#s2 td:first-child{position:sticky;left:0;background:#fff;z-index:2;text-align:left;box-shadow:1px 0 0 #E2E8F0}
 #s2 thead th:first-child{z-index:4;background:#F8FAFC}
 #s2 td:first-child a{font-weight:800;color:#2F6BFF;text-decoration:none}#s2 td:first-child small{display:block;color:#64748B;max-width:150px;overflow:hidden;text-overflow:ellipsis}
+#s2 td.wy{background:#FFFAF3}#s2 thead th.wy{background:#FFF1DE;color:#7C2D12}#s2 thead tr.gr th.wy{color:#C2410C}
 #s2 tbody tr:hover td{background:#F8FAFC}
 #s2 th .ar{color:#2F6BFF;font-size:10px;margin-left:3px}
 #s2 .up{color:#059669}#s2 .dn{color:#DC2626}
@@ -245,7 +287,7 @@ function panel() {
 }
 const mine = () => { try { return JSON.parse(localStorage.getItem('tw_scr2_saved') || '[]'); } catch (e) { return []; } };
 function view() {
-  const vis = C.filter(c => !ST.hide.includes(c[2])), L = sorted(S.filter(s => pass(s))), act = Object.values(ST.f).reduce((a, x) => a + x.length, 0) + ST.cons.length + ST.acc.length + Object.values(ST.ch || {}).reduce((a, x) => a + x.length, 0) + (ST.pre ? 1 : 0) + (ST.th ? 1 : 0) + (ST.sec ? 1 : 0) + (ST.q ? 1 : 0);
+  const vis = cols(), L = sorted(S.filter(s => pass(s))), act = Object.values(ST.f).reduce((a, x) => a + x.length, 0) + ST.cons.length + ST.acc.length + Object.values(ST.ch || {}).reduce((a, x) => a + x.length, 0) + (ST.pre ? 1 : 0) + (ST.th ? 1 : 0) + (ST.sec ? 1 : 0) + (ST.q ? 1 : 0);
   const grp = []; vis.forEach(c => { const l = grp[grp.length - 1]; if (l && l[0] === c[2]) l[1]++; else grp.push([c[2], 1]); });
   const arrow = k => { const i = ST.sort.findIndex(x => x[0] === k); return i < 0 ? '' : `<span class="ar">${ST.sort[i][1] > 0 ? '▲' : '▼'}${ST.sort.length > 1 ? i + 1 : ''}</span>`; };
   const M = mine();
@@ -257,9 +299,9 @@ function view() {
       <button type="button" class="s2-btn${ST.open ? ' pri' : ''}" id="s2f" title="${ST.open ? 'Hide the extra filters' : 'Open more filters: valuation, growth, earnings, analysts, technicals and more'}"><span style="font-size:13px;margin-right:2px">⚙︎</span> ${ST.open ? 'Hide Filters' : 'More Filters'}${act ? ' (' + act + ')' : ''} ${ST.open ? '▴' : '▾'}</button>
       ${act ? clrAll() : ''}<span class="s2-cnt">Showing <b>${L.length}</b> of ${S.length}${CNT}</span></div>
     ${ST.open ? panel() + `<div style="display:flex;justify-content:flex-end;align-items:center;gap:12px;margin:8px 2px 2px">${clrAll()}<span class="s2-cnt" style="margin-left:0">Showing <b>${L.length}</b> of ${S.length}${CNT}</span></div>` : ''}
-    <div class="s2-cols"><span class="l">Show Columns:</span>${GROUPS.map(gn => `<button type="button" data-grp="${esc(gn)}" class="${ST.hide.includes(gn) ? '' : 'on'}" title="Click to ${ST.hide.includes(gn) ? 'show' : 'hide'} the ${esc(gn)} columns">${esc(gn)}</button>`).join('')}<button type="button" data-cola="all"${ST.hide.length ? '' : ' hidden'}>Show All</button>${ST.hide.length && ST.hide.length < GROUPS.length ? '<span class="s2-dot">·</span>' : ''}<button type="button" data-cola="none"${ST.hide.length >= GROUPS.length ? ' hidden' : ''}>Hide All</button>
+    <div class="s2-cols"><span class="l">Show Columns:</span>${GROUPS.map(gn => `<button type="button" data-grp="${esc(gn)}" class="${ST.hide.includes(gn) ? '' : 'on'}" title="Click to ${ST.hide.includes(gn) ? 'show' : 'hide'} the ${esc(gn)} columns">${esc(gn)}</button>`).join('')}<button type="button" data-cola="all"${ST.hide.length ? '' : ' hidden'}>Show All</button>${ST.hide.length && ST.hide.length < GROUPS.length ? '<span class="s2-dot">·</span>' : ''}<button type="button" data-cola="none"${ST.hide.length >= GROUPS.length ? ' hidden' : ''}>Hide All</button>${!WHY[ST.pre] && !isStd(ST.hide) ? '<span class="s2-dot">·</span><button type="button" data-cola="std" title="Overview, Scores, Performance and Valuation">Standard Columns</button>' : ''}
       <span style="margin-left:auto;display:flex;gap:6px"><button type="button" class="s2-btn" style="height:30px;font-size:12px" data-paid="Saved screens" data-paid-sub="Save your filters and sorts as named screens, synced to your account on every device.">🔒 Save screen</button></span></div>
-    <div class="s2-wrap"><table><thead><tr class="gr"><th></th>${grp.map(([n, k]) => `<th colspan="${k}">${esc(n)}</th>`).join('')}</tr><tr><th data-k="t">Stock ${arrow('t')}</th>${vis.map(c => `<th data-k="${c[0]}">${esc(c[1])}${arrow(c[0])}</th>`).join('')}</tr></thead>
+    <div class="s2-wrap"><table><thead><tr class="gr"><th></th>${grp.map(([n, k]) => `<th colspan="${k}"${n === 'Why It’s Here' ? ' class="wy"' : ''}>${esc(n)}</th>`).join('')}</tr><tr><th data-k="t">Stock ${arrow('t')}</th>${vis.map(c => `<th data-k="${c[0]}"${c.wy ? ' class="wy"' : ''}>${esc(c[1])}${arrow(c[0])}</th>`).join('')}</tr></thead>
     <tbody>${(REST = { L, vis, i: 40 }, L.slice(0, 40)).map(s => rowH(s, vis)).join('') || `<tr><td colspan="${vis.length + 1}" style="text-align:center;padding:30px" class="muted">No stocks pass every filter. Clear a filter to see more.</td></tr>`}</tbody></table></div>
     <div id="s2-hunt"></div>
     ${act ? `<div style="display:flex;justify-content:flex-end;align-items:center;gap:12px;margin:10px 2px 0">${clrAll()}<span class="s2-cnt" style="margin-left:0">Showing <b>${L.length}</b> of ${S.length}${CNT}</span></div>` : ''}
@@ -277,14 +319,14 @@ function rules() { const L = [], out = [], F = (window.TWAG || {}).F || {}, add 
 function hunt() { const b = $('#s2-hunt'); if (!b) return; if (!window.TWBOT || !window.TWBOT.banner || !window.TWAG) { setTimeout(hunt, 300); return; } const R = rules(), any = nAct() > 0, ok = R.L.length, later = 'New matches wait for you under the bell when you come back. Email alerts are planned for the <a href="#/plans">Upgraded Plan</a>.';
   b.innerHTML = window.TWBOT.banner(['hunt'], ok ? 'Want To Know When A New Stock Joins This List?' : 'Let An Agent Watch The Market For You', (ok ? `Agent Hunt checks every stock with your filters after each nightly update.${R.out.length ? ` It can’t use ${esc(R.out.join(', '))} yet.` : ''}` : any ? `Agent Hunt can’t use ${esc(R.out.join(', '))} yet, but it can check every stock for other rules, like a high score or a low price tag.` : 'Set your rules once, like a score of 8 and a forward P/E under 30. Agent Hunt checks every stock after each nightly update.') + ' ' + later, `<a href="#/my-agents/hunt" data-s2hunt>${ok ? 'Watch This Screen For Me' : 'Try Agent Hunt'} ›</a>`); }
 document.addEventListener('click', e => { if (!(e.target.closest && e.target.closest('[data-s2hunt]'))) return; const R = rules(); try { if (R.L.length) sessionStorage.setItem('tw_hunt', JSON.stringify(R)); } catch (x) {} }, true);
-let REST = null; const rowH = (s, vis) => `<tr><td><a href="#/stock/${esc(s.t)}">${esc(s.t)}</a><small>${esc(s.n)}</small></td>${vis.map(c => `<td>${c[4](c[3](s), s)}</td>`).join('')}</tr>`;
+let REST = null; const rowH = (s, vis) => `<tr><td><a href="#/stock/${esc(s.t)}">${esc(s.t)}</a><small>${esc(s.n)}</small></td>${vis.map(c => `<td${c.wy ? ' class="wy"' : ''}>${c[4](c[3](s), s)}</td>`).join('')}</tr>`;
 const more = w => { const b = w && $('tbody', w); if (!b || !REST || REST.i >= REST.L.length || w.scrollHeight - w.scrollTop - w.clientHeight > 1600) return; b.insertAdjacentHTML('beforeend', REST.L.slice(REST.i, REST.i + 60).map(s => rowH(s, REST.vis)).join('')); REST.i += 60; };
 document.addEventListener('scroll', e => { const w = e.target; if (w && w.classList && w.classList.contains('s2-wrap')) more(w); }, { capture: true, passive: true });
 /* the base page's old 800-row table is swapped out at once, so it is not filled any more */
 if (typeof window.screener === 'function') { const old = window.screener; window.screener = function (list, title, sub, opts) { return old(!list && !(opts && opts.noFilter) && /^#\/screener\/?$/.test(location.hash) ? [] : list, title, sub, opts); }; }
 function draw() {
   const box = $('#s2'); if (!box) return; const y = window.scrollY, sx = ($('.s2-wrap', box) || {}).scrollLeft || 0, openK = ($('details.s2-dd[open]', box) || {}).dataset;
-  box.innerHTML = view(); window.scrollTo(0, y); const w = $('.s2-wrap', box); if (w) w.scrollLeft = sx; if (openK && openK.k) { const d = $(`details.s2-dd[data-k="${openK.k}"]`, box); if (d) d.open = true; }
+  const sw = swap(); box.innerHTML = view(); window.scrollTo(0, y); const w = $('.s2-wrap', box); if (w) w.scrollLeft = sw ? 0 : sx; if (openK && openK.k) { const d = $(`details.s2-dd[data-k="${openK.k}"]`, box); if (d) d.open = true; }
   wire(box); hunt();
 }
 function wire(box) {
@@ -300,7 +342,7 @@ function wire(box) {
     $$('input[type=checkbox]', d).forEach(cb => cb.onchange = () => { const k = d.dataset.k, i = +cb.dataset.i, a = ST.f[k] = ST.f[k] || []; if (cb.checked) { if (!a.includes(i)) a.push(i); } else ST.f[k] = a.filter(x => x !== i); draw(); }); });
   $$('[data-cons]', box).forEach(b => b.onclick = () => { const v = b.dataset.cons; ST.cons = ST.cons.includes(v) ? ST.cons.filter(x => x !== v) : ST.cons.concat(v); draw(); });
   $$('[data-acc]', box).forEach(b => b.onclick = () => { const v = b.dataset.acc; ST.acc = ST.acc.includes(v) ? ST.acc.filter(x => x !== v) : ST.acc.concat(v); draw(); });
-  $$('[data-cola]', box).forEach(b => b.onclick = () => { ST.hide = b.dataset.cola === 'all' ? [] : GROUPS.slice(); save(); draw(); });
+  $$('[data-cola]', box).forEach(b => b.onclick = () => { ST.hide = b.dataset.cola === 'all' ? [] : b.dataset.cola === 'std' ? STD.slice() : GROUPS.slice(); save(); draw(); });
   $$('[data-grp]', box).forEach(b => b.onclick = () => { const v = b.dataset.grp; ST.hide = ST.hide.includes(v) ? ST.hide.filter(x => x !== v) : ST.hide.concat(v); save(); draw(); });
   $$('thead tr:not(.gr) th[data-k]', box).forEach(th => th.onclick = e => { const k = th.dataset.k, d0 = LOWFIRST.includes(k) || k === 't' ? 1 : -1, i = ST.sort.findIndex(x => x[0] === k);
     if (e.shiftKey) { if (i >= 0) ST.sort[i][1] *= -1; else ST.sort.push([k, d0]); ST.sort = ST.sort.slice(-3); } else ST.sort = i === 0 && ST.sort.length === 1 ? [[k, -ST.sort[0][1]]] : [[k, d0]]; save(); draw(); });
