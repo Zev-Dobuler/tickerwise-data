@@ -7,7 +7,7 @@ if (window.TWA) return;
 const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
 const X = window.TWX || {}, { BY, esc, nz, dfmt } = X, app = $('#app'); if (!app) return;
 const CID = '5883ec70-a62e-4258-806c-af065b13f4c9', API = 'https://www.wixapis.com', MK = 'tw_member', PK = 'tw_pkce';
-const KEYS = ['tw-watchlist', 'tw_paper', 'tw_alerts', 'tw_journal', 'tw_replay', 'tw_streak', 'tw_inv_follow', 'tw_follow', 'tw_xray', 'tw_comm', 'tw_ps', 'tw_groups', 'tw_leagues', 'tw_orders', 'tw_opts', 'tw_dash', 'tw_votes', 'tw_thesis', 'tw_riskpf', 'tw_preds', 'tw_pred_res', 'tw_acad', 'tw_tdl', 'tw_pick5', 'tw_legend', 'tw_follow_m', 'tw_upv', 'tw_wl_at', 'tw_port', 'tw_port_at', 'tw_cols', 'tw_mp_view', 'tw_wl_view', 'tw_ins_follow', 'tw_agents', 'tw_agents_at', 'tw_guards', 'tw_guards_at', 'tw_second', 'tw_back', 'tw_strat', 'tw_strat_at', 'tw_built', 'tw_built_at', 'tw_drill'];
+const KEYS = ['tw-watchlist', 'tw_paper', 'tw_alerts', 'tw_alert_log', 'tw_journal', 'tw_replay', 'tw_streak', 'tw_inv_follow', 'tw_follow', 'tw_xray', 'tw_comm', 'tw_ps', 'tw_groups', 'tw_leagues', 'tw_orders', 'tw_opts', 'tw_dash', 'tw_votes', 'tw_thesis', 'tw_riskpf', 'tw_preds', 'tw_pred_res', 'tw_acad', 'tw_tdl', 'tw_pick5', 'tw_legend', 'tw_follow_m', 'tw_upv', 'tw_wl_at', 'tw_port', 'tw_port_at', 'tw_cols', 'tw_mp_view', 'tw_wl_view', 'tw_ins_follow', 'tw_agents', 'tw_agents_at', 'tw_guards', 'tw_guards_at', 'tw_second', 'tw_back', 'tw_strat', 'tw_strat_at', 'tw_built', 'tw_built_at', 'tw_drill'];
 const jget = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, jset = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 const b64u = buf => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const rand = n => b64u(crypto.getRandomValues(new Uint8Array(n)));
@@ -76,7 +76,7 @@ async function pull() { let L = await ask(12); if (L.length === 12 && !L.some(x 
 function merge(k, a, b) { // a = remote, b = local
   if (a == null) return b; if (b == null) return a;
   if (k === 'tw-watchlist') return [...new Set(a.concat(b))];
-  if (k === 'tw_alerts') { const o = {}; a.concat(b).forEach(x => { o[x.id] = Object.assign(o[x.id] || {}, x); }); return Object.values(o); }
+  if (k === 'tw_alerts' || k === 'tw_alert_log') { const o = {}; a.concat(b).forEach(x => { o[x.id] = Object.assign(o[x.id] || {}, x); }); return Object.values(o); }
   if (k === 'tw_paper') { const L = {}; (a.list || []).concat(b.list || []).forEach(P => { const ex = L[P.id]; if (!ex || (P.lots || []).length >= (ex.lots || []).length) L[P.id] = P; }); return { prof: b.prof || a.prof, list: Object.values(L) }; }
   if (k === 'tw_replay') return { runs: Math.max(a.runs || 0, b.runs || 0), best: Math.max(nz(a.best) ? a.best : -1e9, nz(b.best) ? b.best : -1e9), beat: Math.max(a.beat || 0, b.beat || 0) };
   if (k === 'tw_streak') return b.d >= (a.d || '') ? Object.assign(b, { best: Math.max(a.best || 0, b.best || 0) }) : Object.assign(a, { best: Math.max(a.best || 0, b.best || 0) });
