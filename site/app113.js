@@ -40,7 +40,7 @@ function cnnCards() { const c = (TW.MK || {}).cnn; if (!window.TW_OWNER || !c ||
   else if (/^#\/markets\/sentiment/.test(h)) { const hh = $$('#app .card-h h3').find(x => /^Market Temperature History/.test(x.textContent)); at = hh && hh.closest('.card'); if (!at) { const m = $$('#app .card-h h3').find(x => /^Market Temperature$/.test(x.textContent.trim())); at = m && m.closest('.card'); } }
   if (at) at.insertAdjacentHTML('afterend', cnnCard(c)); }
 /* ---------- everyone else: hide ---------- */
-const LAB = /^(zev score( change)?|zacks( rank| score)?|zacks rank \(.*\)|smart score|tipranks smart score|zacks style( scores?)?( \(vgm\))?|zacks (value|growth|momentum|vgm) score|value grade|growth grade|momentum grade|(zacks )?industry rank|analyst consensus|vgm)\b/i;
+const LAB = /^(zev score( change)?|zacks( rank| score)?|zacks rank \(.*\)|smart score|tipranks smart score|zacks style( scores?)?( \(vgm\))?|zacks (value|growth|momentum|vgm) score|zacks (value|growth|momentum) grade|(zacks )?industry rank|analyst consensus|vgm)\b/i;
 const CARD = /^(zacks style scores|aaii investor survey|analyst consensus)/i;
 const txt = e => (e.textContent || '').replace(/\s+/g, ' ').trim();
 function hide(root) {

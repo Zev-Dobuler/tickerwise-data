@@ -24,6 +24,7 @@ python3 "$K/mk2.py" /home/claude/tw2/data/ "$R/mk2.json" || echo "mk2 failed: ma
 python3 bundles.py | tail -1
 python3 "$K/etf.py" /home/claude/tw2/prev/pub.json "$R" || { echo "etf FAILED: funds show a dash instead of a score tonight, fix before calling the run done"; python3 "$K/etf.py" /home/claude/tw2/prev/pub.json "$R" --blank; }
 python3 "$K/snap.py" /home/claude/tw2/prev/pub.json "$R/scores_hist.json"
+python3 "$K/grades.py" /home/claude/tw2/prev/pub.json "$R" || echo "grades FAILED: visitors see no Tickerwise grades tonight"
 python3 "$K/own.py" /home/claude/tw2/prev/pub.json "$R" "$R/owner_pub.json" || { echo "own FAILED: stopping before publish so Zacks, TipRanks, Zev Score, CNN and AAII never go public"; exit 1; }
 python3 seal.py /home/claude/tw2/prev /home/claude/tw2/prev/sealed "$R/owner_pub.json"
 cp /home/claude/tw2/prev/sealed/pub.json.gz /home/claude/tw2/prev/sealed/priv.bin "$R/"

@@ -22,6 +22,8 @@ const pc = 1, F = {
   rbeats: { n: 'Sales Beats In A Row', g: 'Earnings', f: s => streak(s, 'rb'), d: ['>=', 8], h: 'We track the last 8 quarters, so 8 is the most', r: /(sales|revenue) beats?/, pre: 1 },
   days: { n: 'Days Until Earnings', g: 'Earnings', f: days, d: ['<=', 14], r: /days? (until|to|before) (its )?(next )?earnings|earnings (in|within)/ },
   ws: { n: 'Tickerwise Score', g: 'Scores', f: s => nz(s.ws), d: ['>=', 8], h: '1 to 10', r: /tickerwise( score)?/ },
+  /* Tickerwise grades (December 30th, 2026): 4 = A, 3 = B, 2 = C, 1 = D, 0 = F */
+  ...Object.fromEntries([['gv', 'Value Grade', 0, /value grade|cheap grade/], ['gg', 'Growth Grade', 1, /growth grade/], ['gm', 'Momentum Grade', 2, /momentum grade/], ['gq', 'Quality Grade', 3, /quality grade/], ['gc', 'Calm Grade', 4, /calm grade|calm/], ['gw', 'Goodwill Check', 5, /goodwill (check|grade)/], ['gd', 'Debt & Cash', 6, /debt (and|&) cash|cash (check|grade)/]].map(([k, n, i, r]) => [k, { n, g: 'Tickerwise Grades', f: s => { const x = ((((window.TW || {}).X || {})[s.t] || {}).gr || [])[i]; return x ? 'FDCBA'.indexOf(x) : null; }, d: ['>=', 3], h: '4 = A, 3 = B, 2 = C, 1 = D, 0 = F', r }])),
   ...(SHOW_PAID ? { smart: { n: 'TipRanks Smart Score', g: 'Scores', f: s => fv(s, 'Smart Score'), d: ['>', 8], h: '1 to 10', r: /tip ?ranks?( smart)?( score)?|smart score/ }, zacks: { n: 'Zacks Rank', g: 'Scores', f: s => fv(s, 'Zacks Score'), d: ['<=', 2], h: '1 is best, 5 is worst', r: /zacks( rank| score)?/ } } : {}),
   fpe: { n: 'Forward P/E', g: 'Price Tag', f: s => pos(fv(s, 'Forward P/E')), d: ['<', 30], r: /(forward|fwd|future)[ -]*(p\/?e|pe|price.to.earnings)( ratio)?/ },
   pe: { n: 'P/E', g: 'Price Tag', f: s => pos(fv(s, 'P/E')), d: ['<', 30], r: /\b(p\/e|pe)\b( ratio)?/ },
