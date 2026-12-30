@@ -1,0 +1,204 @@
+@BRO
+R|m|Sales Grew 7%|Brown & Brown, an insurance broker, took in $1.7B this quarter, 7.4% more than a year ago. Most of the growth came from Accession, a big broker it bought on August 1st, 2025.
+R|r|Little Growth From The Old Business|Leaving out companies it bought, sales grew only 1.2%. Prices for property insurance are falling fast.
+R|m|Local Business Did Better|The part that sells insurance to local businesses and families grew 2.6%. The part that works through other brokers and special programs shrank 0.8%.
+R|r|It Kept Less Of Each Dollar|It kept 34.6¢ of every $1 of sales as cash profit before some costs, 2¢ less than a year ago. It earned less interest on cash and spent money to grow in Europe.
+R|g|Profit Per Share Edged Up|It earned $1.07 a share, nearly 2% more than a year ago. Our SEC numbers show a profit of $0.24B.
+R|g|Buying Back Shares|It bought back $750M of its own shares in the first nine months of 2026. It also raised its dividend by 9%, the 33rd raise in a row.
+C|Accession Is Now Part Of The Team|One year after the purchase, the bosses say the hardest part of joining the two companies is done. They now aim for yearly cost savings of $175M by the end of 2028, up from $150M.
+C|Cheaper Insurance Hurts For Now|Property insurance for hard-to-place risks got 15% to 35% cheaper. Big regular insurers are also taking back customers that brokers like Brown & Brown used to place elsewhere.
+C|A Better 2027 Is The Plan|For 2027 the bosses expect the local business to grow 2% to 4% and the special programs 1% to 3%, leaving out companies they buy.
+C|Late Loans Moved Revenue|About $10M of revenue from a program that insures loans slipped again, because a batch of loans came in later than planned. The bosses expect it in 2027.
+C|What Analysts Worried About|Can the special programs really grow again in 2027 while prices fall? And why not buy back more shares with all the cash coming in?
+D|TD Cowen|How many more salespeople did Brown & Brown hire this year?|The CEO said "we don't discuss the specifics in terms of numbers" and only said they are hiring more.|Salespeople bring in future growth, so the number shows how hard the company is pushing.
+S|One straight answer: asked about profit margins, the finance chief said they expect them to be lower in the fourth quarter of 2026 than a year earlier.
+N|Growth of 2% to 3% in the local business in the fourth quarter of 2026, and a drop of 2% to 4% in the special programs
+N|About $50M of cost savings from Accession in 2026
+N|Yearly savings from Accession of $175M by the end of 2028
+N|A full plan for technology spending in 2027 at the January 2027 call
+G|Cost savings from Accession in 2026, before and now|$30M to $40M|About $50M|g
+G|Yearly savings goal for the end of 2028, before and now|$150M|$175M|g
+G|Cash profit per $1 of sales, against a year ago|36.6¢|34.6¢|r
+OK|36.6|34.6 plus the 2 point drop the call gave
+E|What did not change: the expected 2026 cost of the fight with a new rival broker stays at $50M to $60M.
+
+@CINF
+R|g|Profit Held Up|Cincinnati Financial, an insurer, earned $459M this quarter. Profit without gains on its stocks was $443M, only $6M less than a year ago.
+R|r|More Storm Damage|Storms and other disasters cost $146M more after tax than a year ago. Even so, it paid 90.9¢ in claims and costs for every $1 of insurance, so it still made money on insurance itself.
+R|m|Slow Growth In Sales|Insurance sold, after the part it passes on to other insurers, grew 2%. Business insurance grew less than 1%, and home and car insurance grew 1%.
+R|g|Smaller Units Grew Fast|Its unit for hard-to-place risks grew 5%. Cincinnati Re, its unit that insures other insurers, grew 34%.
+R|g|Investments Paid More|Income from its investments rose 10%. It bought $1.1B more bonds this quarter.
+R|r|Total Revenue Looks Lower|Our SEC numbers show total revenue of $3.05B, against $3.73B a year ago. The call did not discuss this total. It talked about insurance sales, which grew.
+C|Net Worth Dipped|Its main yardstick, the change in net worth per share plus dividends, was minus 2.1% this quarter, because the stocks and bonds it owns lost value. Each share is backed by $105.42 of net worth.
+C|Big Clients Are Harder To Win|The CEO says competition is toughest for large business clients, while prices for small and mid-size firms stay rational. It is "profit first," he said, and it will not grow just to grow.
+C|Faster Quotes With AI|It uses AI to read requests for new business that arrive by email. That makes quotes more than 30% faster.
+C|Careful With Claims Money|The bosses say they set aside money for future claims the same way they have for 30 years, and aim for the upper half of the actuaries' range.
+C|What Analysts Worried About|Can the company keep growing while insurance prices soften? And is it holding back too much money for future claims?
+S|One straight answer: asked whether prices are falling below the cost of claims, the CEO said no for most lines, with workers' compensation and general liability under pressure.
+N|Keep costs in business insurance under 30¢ of every $1 of insurance sold
+N|Keep growing wealthy home owners as a bigger part of home insurance
+G|Profit without stock gains, against a year ago|$449M|$443M|m
+OK|449|443 plus the $6M drop the call gave
+G|Claims and costs per $1 of insurance, against a year ago|88.2¢|90.9¢|r
+OK|88.2|90.9 minus the 2.7 point rise the call gave
+G|Claims before storms per $1, first nine months against a year ago|86.7¢|86.5¢|g
+
+@DRI
+R|g|Sales Grew 6%|Darden, which runs Olive Garden and LongHorn Steakhouse, took in $3.3B in the three months to late November 2026. That is 6% more than a year ago, with 51 more restaurants.
+R|g|Olive Garden Led|Olive Garden restaurants open a year sold 5.2% more. The Never-Ending Pasta Bowl was the big draw, and nearly 70% of those guests paid $4.99 extra for unlimited meat or chicken.
+R|m|LongHorn Slowed|LongHorn grew 3% in restaurants open a year, its 23rd quarter of growth in a row, but slower than before. Ruth's Chris steakhouses sold less, against a strong promotion a year ago.
+R|r|Supplier Trouble Cost Money|Trouble with produce and a distributor that stopped early cost more than $10M this quarter.
+R|g|Profit Per Share Up 6%|It earned $2.21 a share, against $2.08 a year ago.
+R|g|Cash Back To Owners|It paid $351M to shareholders: $183M in dividends and $168M to buy back shares.
+C|Olive Garden Joins Uber Eats|Darden signed a long exclusive deal with Uber. Olive Garden food will be on the Uber Eats app, and guests will see both the delivery price and the restaurant price. Tests start after the holidays, and the bosses expect no big effect on sales this fiscal year.
+C|A Cheaper Lunch Test|Olive Garden tests sandwiches and flatbreads from $9.99 at lunch in 60 restaurants. The bosses do not expect it to lift sales before next fiscal year.
+C|Food Still Costs More|The finance chief expects food costs to rise about 3.5% this winter and close to 3% after that. Beef cost only 1% more this quarter.
+C|A Good Start To December|November was the best month at its casual restaurants, and the first two and a half weeks of December looked the same.
+C|What Analysts Worried About|Most analysts asked about Uber: how much extra money it brings, how much more food costs on the app, and how long the deal lasts.
+D|Deutsche Bank|How long is the exclusive Uber deal?|The CEO said "I won't answer" that part, only that it is long and longer than the old delivery deal.|The length decides how long the extra sales can last and how long Darden is tied to one partner.
+D|Bank of America|How much more will Olive Garden food cost on Uber Eats than in the restaurant?|The finance chief said they "don't want to get specifics" on the markup. Later the CEO said only that it will not be huge.|A big markup could keep guests away from the app.
+D|Guggenheim|What customer data does Darden get from Uber, and does it share data back?|The CEO said they won't talk about it, only that Darden's data is protected.|Data about guests is a big part of what such a deal is worth.
+N|Sales of about $13.75B this fiscal year
+N|Same-restaurant sales growth of about 3.5% this fiscal year, and 75 to 80 new restaurants
+N|Earnings of $11.20 to $11.35 a share this fiscal year
+N|About $875M spent on new restaurants and equipment this fiscal year
+N|Uber Eats in all Olive Garden restaurants by the end of the fiscal year
+G|Earnings per share, against a year ago|$2.08|$2.21|g
+G|Restaurant cash profit per $1 of sales, against a year ago|18.7¢|19¢|g
+OK|18.7|19 minus the 0.3 point rise the call gave
+G|Olive Garden to-go share of sales, an old goal and now|20%|About 26%|g
+
+@FWONK
+R|g|Sales Grew|Liberty Media owns Formula 1 and MotoGP. Our SEC numbers show revenue of $1.23B this quarter, against $1.08B a year ago. Formula 1 held seven races, one more than a year ago.
+R|g|A Profit|Our SEC numbers show operating profit of $0.24B and net profit of $0.16B this quarter.
+R|m|Fewer Races This Year|Through September 2026 Formula 1 held 15 races, two fewer than in 2025, after changes to the calendar. Sales for the year so far were about flat, and a key profit measure fell 5%.
+R|g|VIP Areas Sell Well|The Paddock Club, the VIP area at each race, grew at most races. Madrid, a new race that sold out in its first year, has one of the larger ones.
+R|r|MotoGP Shrank|MotoGP, the motorcycle series, held five races this quarter against seven a year ago, and its sales fell for the year so far.
+R|m|Cash And Debt|Liberty had about $2.3B of cash and investments and $5.5B of debt at the end of September 2026.
+C|Malone Gives Up Control|John Malone swapped his high-vote shares for low-vote and no-vote shares, and his voting power fell to about 3%. The company also set up a rights plan, a defense against takeovers, that runs to November 2027.
+C|Back To 24 Races|Formula 1 plans a full 24-race season in 2027, with 10 Sprint races, the short extra races.
+C|More Places To Race|A race in Rwanda is planned early next decade, and F1 Live, a fan event, goes to Milan in 2027. The Bahrain race was held in Malaysia in October 2026 with record crowds.
+C|Las Vegas Looks Strong|The Formula 1 boss said the Las Vegas race in November 2026 should be the best yet for revenue and for costs.
+C|What Analysts Worried About|What the Malone deal means for the two share classes, and whether trouble in the Middle East could hurt races in 2027.
+D|Morgan Stanley|What were the outside offers Malone got for his shares?|The CEO said "We won't comment any further on specifics."|It shows whether others wanted control of the company.
+D|Wells Fargo|How much did VIP revenue grow this year?|The finance chief gave no number. He said they would show it on its own once SEC rules require it.|VIP sales grow fast, but investors cannot see how big they are.
+N|A full 24-race Formula 1 season in 2027
+N|10 Sprint races in 2027
+N|Payments to Formula 1 teams stay about the same share of profit from 2027 through 2030
+N|Louise Young becomes chief operating officer in January 2027
+G|Formula 1 races in the quarter, against a year ago|6|7|g
+G|Formula 1 races through September, against a year ago|17|15|r
+G|Revenue, against a year ago|$1.08B|$1.23B|g
+
+@IOT
+R|g|Sales Grew 30%|Samsara took in $541M this quarter, 30% more than a year ago. It sells cameras, sensors and software that help companies run trucks, machines and work crews.
+R|g|Yearly Subscriptions Grew 30%|What customers pay per year reached $2.3B, up 30%. New yearly business added this quarter was $138M.
+R|g|Bigger Customers|It added 24 customers that pay $1M or more a year, a record, and 227 that pay more than $100,000.
+R|g|A Small Profit|By official accounting rules it earned 9¢ a share, its fifth profitable quarter in a row.
+R|m|Less Cash Than Profit|It kept 11¢ of every $1 of sales as free cash, 3¢ less than a year ago, because it buys parts and devices early while prices rise.
+R|g|Abroad Grows|18% of new business came from outside the US, tied for a record.
+C|AI Helpers Catch On|More than 2,700 customers use Agent Studio, a tool to build AI helpers, and use grew 13 times in one quarter. Some use is included in the price, and heavy users pay more.
+C|A Camera For Diggers And Forklifts|A new 360 camera for open machines like excavators and forklifts went on sale in November 2026.
+C|Parts Cost More|Memory and other parts cost more. The finance chief says higher prices per device and savings make up for it, so it still kept about 79¢ of every $1 after making its products.
+C|A Big Tax Gain Ahead|Samsara expects to book a one-time tax gain of about $600M soon, because it can now count on using past tax losses. It brings no cash.
+C|What Analysts Worried About|Can the faster growth last into next year, and will costly parts eat into profit and cash?
+S|One straight answer: asked whether deals were pulled in from the next quarter to make this one look better, the finance chief said no.
+N|Sales of $547M to $549M next quarter, 23% to 24% more than a year ago
+N|Sales of $2.075B to $2.077B for the fiscal year, 28% growth
+N|A profit by official accounting rules for the full fiscal year
+N|No big changes to how it sells abroad next year
+G|Sales, against a year ago|$0.42B|$0.54B|g
+G|Free cash per $1 of sales, against a year ago|14¢|11¢|r
+OK|14|11 plus the 3 point drop the call gave
+G|Profit per $1 of sales on its own measure, against a year ago|19¢|25¢|g
+OK|19|25 minus the 6 point rise the call gave
+
+@NBIS
+R|g|Sales Grew Almost 7 Times|Nebius rents out computing power for AI. It took in $980.8M this quarter, 571% more than a year ago and 68% more than last quarter.
+R|m|A Big One-Time Sale|About $325M came from a one-time deal: partners pay for the machines, and Nebius sets up its system on them.
+R|g|Cash Profit Margin Rose|It kept 47.5¢ of every $1 of sales as cash profit before some costs, up from 40.6¢ last quarter.
+R|r|Still A Loss|Our SEC numbers show a net loss of about $0.04B. The call did not mention it. The bosses expect to break even before tax only in the fourth quarter of 2027.
+R|r|Huge Spending|Our SEC numbers show $7.3B spent on computers and buildings this quarter. It held $7.4B of cash at the end of September 2026.
+R|g|Customers Pay Up Front|More than 90% of the contracts signed this quarter came with money paid in advance. That money now covers more than the full cost of building what was sold.
+C|Some Data Centers Are Late|The New Jersey site is late because its temporary power was shut off early. Nebius brought in Bloom fuel cells, and power is now on site.
+C|2026 Trimmed, 2027 Big|Sales for 2026 are now expected at $3B to $3.2B, down from up to $3.4B. For 2027 Nebius expects about 4 times more, $12B to $13B.
+C|Much More Spending|It now expects to spend about $27B on computers and buildings in 2026 and $40B to $45B in 2027. Prepayments and loans backed by its contracts should pay for 75% to 85% of the 2027 spending.
+C|Big New Customers|Databricks, Datadog and Snowflake signed multi-year deals for the first time. Customers committed more than $12B since the start of July 2026.
+C|What Analysts Worried About|How Nebius will pay for all the building, why data centers are late, and why signed orders grew only 3% when customers committed $12B.
+D|Baird|How much more money does Nebius need for its backlog and buildings?|The finance chief talked about prepayments and flexibility, but gave no amount.|Prepayments and contract loans cover 75% to 85% of 2027 spending, so the rest still has to be found.
+D|Citi|How much of the $12B in new contracts is not yet in signed orders, and why?|The sales chief said several deals were signed after the quarter ended, but gave no number.|It shows how much of the new business is truly locked in.
+N|Sales of $3B to $3.2B in 2026
+N|Sales at a yearly pace above $7B in February 2027
+N|Sales of $12B to $13B in 2027
+N|Break even before tax in the fourth quarter of 2027
+N|5 GW of signed power by the end of 2026
+G|Sales forecast for 2026, before and now|$3B to $3.4B|$3B to $3.2B|r
+G|Spending forecast for 2026, before and now|$20B to $25B|About $27B|m
+G|Share of building costs paid in advance, last quarter and now|50% to 60%|More than 100%|g
+G|Time to earn back the money on new deals, last quarter and now|1 year 10 months|1 year 7 months|g
+
+@PPL
+R|g|Profit Per Share Grew|PPL, a power and gas utility, earned 54¢ a share this quarter without one-time items, 6¢ more than a year ago. By official rules it earned 49¢, against 43¢.
+R|g|Higher Rates Helped|Rate increases approved in all three of its areas and more power sold drove the gain. Higher interest, upkeep and wear costs ate part of it.
+R|g|Nine Months Up 7%|For the first nine months of 2026, profit without one-time items grew more than 7%.
+R|m|More Spending|It invested $3.6B through September 2026, more than 20% above the same months of 2025.
+R|m|Kentucky Adds A Little|Kentucky regulators added $7M a year to the rate increase they had approved, for about $240M in all.
+C|A Big Data Center Deal|Invitium, a power plant venture that PPL owns 51% of, agreed key terms with QTS to supply about 2 GW of power for a data center site in Pennsylvania for 20 years. PPL's share of the cost would be about $2.5B to $3.5B.
+C|Faster Growth Goal|PPL raised its yearly profit growth goal by 1 point, to 7% to 9% through at least 2030. It expects the top half of that range each year from 2027.
+C|More Spending, More Shares|The plan spends $25B from 2027 through 2030, $2B more than before, mostly for another gas power plant in Kentucky. It expects to sell about $3B of new shares through 2030.
+C|Costs Kept Low|Upkeep costs should grow only about 0.5% a year through 2030, the finance chief said.
+C|What Analysts Worried About|How firm the QTS deal is before a final contract, and how it will be paid for.
+D|Barclays|What return does PPL expect on the QTS deal?|The CEO said "We are not going to get into disclosing the specific returns", only that they sit above a normal utility's and below a pure power producer's.|The return decides how much the deal adds to profit.
+N|Earnings of $1.92 to $1.96 a share for 2026, at least $1.94
+N|Earnings of $2.06 to $2.14 a share for 2027, 8.2% growth
+N|Dividend growth at the low end of 4% to 6% a year
+N|A new Kentucky power plant request once a data center contract is signed, now expected in the first quarter of 2027
+G|Yearly profit growth goal, before and now|6% to 8%|7% to 9%|g
+OK|6|7 minus the 100 basis point raise the call gave
+G|Profit per share without one-time items, against a year ago|48¢|54¢|g
+OK|48|54 minus the 6¢ rise the call gave
+G|Four-year spending plan, before and now|$23B|$25B|g
+OK|23|25 minus the $2B rise the call gave
+
+@TW
+R|g|Sales Grew 15%|Tradeweb runs electronic markets where big investors trade bonds, swaps and funds. Sales grew 14.9% this quarter, and our SEC numbers show $0.58B.
+R|g|Abroad Leads|Sales from outside the US grew more than 22% and brought more than 60% of the growth.
+R|g|Government Bonds Strong|Revenue from US government bonds rose nearly 20%, and its share of that market rose to 23.6%.
+R|m|Company Bonds Grew Slower|Revenue from company bonds grew 10%. Revenue from its retail bond channel fell 1%.
+R|g|Profit|Our SEC numbers show a profit of $0.20B. It kept 54.5¢ of every $1 as cash profit before some costs.
+R|m|Lower Fees Per Trade|Fees per $1M traded fell about 10% in long swaps and in company bonds, as more trading moved to cheaper kinds of trades.
+C|Buying Trumid|Tradeweb agreed to buy Trumid, a bond trading platform, for $1.89B in cash. It brings more hedge fund clients and new bonds that now trade mostly by phone.
+C|October Started Fast|Revenue per day in October 2026 was up 26% from October 2025.
+C|More Buybacks, Bigger Dividend|It bought back about 2 million shares for $210M and raised the quarterly dividend 16.7% to 14¢.
+C|Higher Rates Help|The Fed raised rates for the first time since 2023. The bosses say higher rates are good for bond trading.
+C|What Analysts Worried About|Can Tradeweb keep its lead in swaps as rivals push, and how will higher rates change trading and fees?
+N|Costs of $1.155B to $1.175B for 2026, near the middle
+N|Close the Trumid deal and pay $1.89B in cash
+N|Keep buying back shares to make up for new stock given to staff
+G|Quarterly dividend, against a year ago|12¢|14¢|g
+OK|12|14¢ divided by 1.167, the 16.7% rise the call gave
+G|US government bond market share, against a year ago|22%|23.6%|g
+OK|22|23.6 minus the 1.6 point rise the call gave
+G|Revenue, against a year ago|$0.51B|$0.58B|g
+
+@VRSK
+R|m|Sales Grew 5%|Verisk sells data and tools to insurance companies. It took in $809M this quarter, 5% more than a year ago, or 7.4% without currency swings and deals.
+R|g|Subscriptions Carried It|Subscription sales grew 8.2%. Sales paid per use grew 3.2%, better than expected, but the company does not expect that to repeat next quarter.
+R|r|Net Profit Fell 3%|Net profit was $219M, 3% less than a year ago, because of losses on two investments and higher interest costs.
+R|g|Profit Per Share Rose|With fewer shares, profit per share rose 6% to $1.70. On its own adjusted measure it rose 14%.
+R|m|Quiet Weather|Fewer storms meant less work for the contractors and claims adjusters who use its tools. They bring about 10% of sales.
+R|g|Cash To Owners|It raised the dividend 11% to 50¢ a share and bought back 10.5 million shares in the first nine months of 2026.
+C|The AccuLynx Purchase Is Back|Delaware's top court upheld a ruling on Verisk's purchase of AccuLynx, and Verisk will follow the order. The deal still needs a review by the FTC, the US competition regulator, and Verisk said it might not close.
+C|AI Raises Demand For Data|The CEO says AI makes insurers want more of Verisk's industry-wide data. A big client that tried to build its own fraud tool came back and signed a large multi-year deal.
+C|Slow Decisions|Insurers take longer to sign new contracts while they work out how to use AI.
+C|AI Access Lifts Prices|Its data now reaches users through AI tools from Anthropic, Microsoft and Amazon. For now this is part of existing contracts and helps it raise prices.
+C|What Analysts Worried About|Does AI help or hurt Verisk, and will quiet weather and a soft insurance market slow sales?
+N|Revenue of $3.19B to $3.24B for 2026, likely near the middle
+N|Adjusted earnings of $7.45 to $7.75 a share for 2026
+N|Cash profit of $1.79B to $1.83B for 2026
+G|Revenue, against a year ago|$0.77B|$0.81B|g
+G|Net profit, against a year ago|$226M|$219M|r
+OK|226|219 divided by 0.97, the 3% drop the call gave
+G|Industry data on hard-to-place insurance, July and now|$18B|$36B|g
+G|Images in its claims photo library, March and now|600 million|800 million|g
+E|What did not change: the forecast for 2026 stays as it was.
