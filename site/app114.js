@@ -29,7 +29,7 @@ function plain(g) { const L = NAMES.map((n, i) => [n, g[i]]), best = L.filter(x 
   let s = best.length ? `Top grades for ${j(best)}` : 'No top grade in any style';
   if (worst.length) s += `; weak on ${j(worst)}`; if (g[6] === 'F' || g[6] === 'D') s += '. Watch the debt and cash.'; else if (g[6] === 'A') s += ', with more cash than debt.'; else s += '.';
   return s; }
-const CSS = `.tg-card .tg-top{display:flex;flex-wrap:wrap;gap:18px;align-items:center}.tg-ws{font:800 54px/1 'Space Grotesk',Inter,sans-serif;color:#0B1B3F}.tg-ws small{font-size:22px;color:#64748B}
+const CSS = `.tg-card p.tg-ws,.tg-card .tg-t p{margin:0!important}.tg-card p.tg-h{margin:14px 0 0!important}.tg-card p.tg-why{margin:10px 0 0!important}.tg-card .tg-top{display:flex;flex-wrap:wrap;gap:18px;align-items:center}.tg-ws{font:800 54px/1 'Space Grotesk',Inter,sans-serif;color:#0B1B3F}.tg-ws small{font-size:22px;color:#64748B}
 .tg-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:10px}.tg-row.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:420px}
 .tg-t{border:1px solid #E2E8F0;border-radius:12px;padding:8px 6px;text-align:center;background:#fff;cursor:pointer;min-width:0}.tg-t p{margin:0 0 5px;font:700 12.5px Inter,sans-serif;color:#334155;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tg-g{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:9px;font:800 18px 'Space Grotesk',Inter,sans-serif}.tg-g.big{width:46px;height:46px;font-size:24px}
