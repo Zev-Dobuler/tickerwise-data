@@ -9,9 +9,11 @@ Zev's call: replace CNN's Fear & Greed Index everywhere on the site with Tickerw
   app35 (Off The High "Fear & Greed: What Happened Next"), app61 (tab name), app73 (Strategy Lab texts),
   app76 (market bar link), app98 (Sentiment explainer), app99 (gauge CSS).
 - `kit/` bm.py (built MK.fg from the report's CNN `fear` dataset), mk2.py (Off The High `oh.fg` + `oh.fear`), strat.py (Fear Buyer on CNN, 25/60), run.sh.
-- `data/pub_MK_fg.json` the last CNN block published in pub.json.gz (reading 52, December 28th, 2026, weekly history from October 2024, the seven CNN components, put/call).
-- `data/mk2_fg.json` the last Off The High CNN episodes (`oh.fg`) and the CNN `fear` block.
-- `snapshots/` screenshots of the Sentiment page, Off The High and the status line as they looked with CNN.
+- `cnn-archive.bin` (sealed, opens only with the owner key, like own.bin; moved out of the public repo December 30th, 2026):
+  `pub_MK_fg` the last CNN block published in pub.json.gz (reading 52, December 28th, 2026, weekly history from October 2024,
+  the seven CNN components, put/call); `mk2_fg` the last Off The High CNN episodes (`oh.fg`) and the CNN `fear` block;
+  `snapshots` the three screenshots (Sentiment page, Off The High, status line), base64 JPEGs.
+  The plain copies were also removed from the repo history.
 
 ## Not touched
 - The Wix base file app2.js still holds its CNN code (Sentiment cards, home Market Pulse tile). It now renders our

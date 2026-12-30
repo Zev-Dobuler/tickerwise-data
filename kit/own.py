@@ -12,7 +12,7 @@ rules from everyone else. The list of what lives only here is the "Owner-only" s
 
 usage: python3 own.py PUB.json OUTDIR OWNER_PUB.json [MACRO.json]   nightly, before seal.py (run.sh)
        python3 own.py --repo REPO                                    between runs: pub.json.gz in the repo, CNN from the last pull
-                                                                     (archive/cnn-fear-greed/data/pub_MK_fg.json when no macro file)
+                                                                     (the CNN archive is sealed in archive/cnn-fear-greed/cnn-archive.bin, owner key only)
 """
 import json, gzip, os, sys, base64
 from cryptography.hazmat.primitives.asymmetric import ec
@@ -105,8 +105,7 @@ if __name__ == '__main__':
         if os.path.exists(macro):
             try: o['MK']['cnn'] = cnn(macro)
             except Exception as e: print('own: CNN not in macro.json:', e)
-        if 'cnn' not in o['MK']:
-            arch = json.load(open(os.path.join(R, 'archive/cnn-fear-greed/data/pub_MK_fg.json'))); o['MK']['cnn'] = arch['MK.fg']
+        if 'cnn' not in o['MK']: print('own: no CNN reading available (the old archive is sealed in archive/cnn-fear-greed/cnn-archive.bin)')
         open(p, 'wb').write(gzip.compress(json.dumps(pub, separators=(',', ':'), ensure_ascii=False).encode(), mtime=0))
         json.dump(o, open(LAST, 'w')); seal(o, os.path.join(R, 'owner_pub.json'), os.path.join(R, 'own.bin'))
     else:
