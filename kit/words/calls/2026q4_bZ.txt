@@ -1,0 +1,208 @@
+@ALNY
+R|g|Sales Rose 52%|Alnylam makes medicines that switch off a faulty gene with a few shots a year. It sold about $1.29B of them in three months, 52% more than a year ago.
+R|g|Its Main Heart Drug Grew Fast|AMVUTTRA treats a rare disease where a bad protein builds up in the heart and nerves. Sales of this drug family reached $1.15B, 59% more than a year ago.
+R|m|Part Of The Jump Was One-Time|Sales of the drug family rose about $100M since last quarter. Real demand brought $81M of that. $17M came from distributors keeping more stock, and about $10M from a one-time price correction.
+R|m|Less Profit From Running The Business|Without one-time items, it made $425M from its operations, 11% less than a year ago. The main reason: payments from partners fell 80% to $71M.
+R|g|A Big Tax Gain On Paper|It reported a profit of $2.2B. But about $1.9B of that was a tax benefit on paper, not money from customers.
+R|g|More Cash|It had $3.6B in cash and investments, up from $2.9B at the end of 2025.
+C|The Boss Is Not Satisfied|CEO Yvonne Greenstreet said demand for AMVUTTRA is not growing as fast as she wants. Only about a third of the doctors who treat this disease have tried it, but those who try it tend to keep using it.
+C|A Government Rule Could Cut Prices|A US rule about a discount program for hospitals that treat many poor patients, called 340B, could cut what Medicare pays for the drug. It would start on January 1, 2027, and the company expects hospitals to fight it in court.
+C|A Big Insurer Made Access Harder|Since October 1, 2026, UnitedHealth's Medicare plans make it harder for doctors to choose AMVUTTRA as the first treatment.
+C|The Next Drug Gets A Bigger Test|Its next heart drug, nucresiran, gets 500 more patients in its main study, 2,250 in all. The company still hopes to launch it around 2030.
+C|No 2027 Forecast In January|Usually it gives next year's sales forecast in January. This time it waits until mid-February 2027, after it sees how the new rule works.
+C|What Analysts Worried About|Most questions were about the hospital discount rule: how much of the business it touches, and whether it could hurt prices or demand.
+D|Goldman Sachs|How much of the business goes through the 340B hospital discount program?|That it is "a meaningful portion", but they would not be more exact today.|If the rule cuts prices there, outsiders cannot tell how big the hit could be.
+S|One straight answer: asked why results for an obesity drug moved to February 2027, the research chief said nothing slipped. The studies end late in the year, and February is simply the next report.
+W|Sales of $4.2B to $4.5B for this drug family in 2026|Now expected at the low end, $4.2B|m|At The Low End
+N|About $4.2B of sales for this drug family in 2026, nearly 70% more than in 2025
+N|First 2026 sales numbers in January 2027, and a 2027 forecast in mid-February 2027
+N|First results for an obesity drug and a drug for a rare bleeding disease in February 2027
+N|A large study of a Huntington's disease drug starting in 2027
+G|2026 sales goal for this drug family, before and now|$4.2B to $4.5B|The low end, $4.2B|m
+G|Cash and investments, end of 2025 and now|$2.9B|$3.6B|g
+E|What did not change: the hoped-for launch of nucresiran around 2030, even with the bigger study.
+@CCJ
+R|m|Sales About Flat|Cameco mines uranium, the fuel for nuclear power plants. It took in C$442M (Canadian dollars) in three months, against C$446M a year ago. The company had expected a weaker year.
+R|r|A Mill Stop Raised Costs|Work at its Key Lake mill stopped production for a while. Cameco made less uranium, and each pound cost more to make.
+R|r|Less Left After Costs|After paying for what it sold, it kept C$87M, against C$124M a year ago. Profit from operations fell to C$48M from C$68M.
+R|g|Back To A Profit|It earned C$31M. A year ago it was about break-even.
+R|m|Production Goal Narrowed|It now expects 19.5 million to 20.5 million pounds of uranium from its two biggest Canadian mines in 2026, and to deliver 29.5 million to 30.5 million pounds to customers.
+R|m|Some Spending Moves To 2027|It will spend less on mines and plants this year, because some projects slipped past the end of 2026.
+C|Prices Are Too Low For New Mines|Asked about uranium at $90 to $100, President Grant Isaac said the price must go higher to pay for new mines. That is why Cameco keeps some mines closed and does not run its biggest mine at full speed.
+C|Power Companies Buy Too Little|Since 2012, power companies have signed long contracts for less uranium than they use each year. Cameco thinks they will have to buy more later, and it waits for that.
+C|Its Share Of A Reactor Maker|Cameco owns part of Westinghouse, which designs the AP1000 nuclear reactor. A Korean investment plan could speed up new US reactors. Westinghouse has filed draft papers to sell shares on the stock market.
+C|The Dividend Stays The Same|The board set the 2026 dividend at C$0.24 per share, the same as for 2025.
+C|A New Finance Chief|Finance chief Heidi Shockey retires on March 31, 2027. Leah Hipperson takes over on January 1, 2027.
+C|What Analysts Worried About|Why costs went up, and what Cameco will do with its growing pile of cash: higher dividends, buybacks or new mines.
+S|One straight answer: asked if higher mining costs point to a deeper problem, the CEO said no. The ore and the reserves have not changed; the causes are inflation and the mill stop.
+W|Double the C$0.12 dividend of 2023 by 2026|Done a year early: C$0.24 per share for 2025, and again for 2026|g|Done Early
+N|19.5 million to 20.5 million pounds of uranium from its two main Canadian mines in 2026
+N|29.5 million to 30.5 million pounds delivered to customers in 2026
+N|A dividend of C$0.24 per share for 2026
+G|Sales, against a year ago|C$446M|C$442M|m
+G|Profit, against a year ago|About zero|C$31M|g
+G|Profit from operations, against a year ago|C$68M|C$48M|r
+E|What did not change: Cameco still produces about 30% less than its mines are allowed to, and says it will wait for better prices.
+@CPRT
+R|g|Sales Up 4.8%|Copart sells damaged and used cars online, mostly for insurance companies. It took in $1.2B in August through October 2026. Without ACV, a company it just bought, sales grew about 2.1%.
+R|r|Fewer Cars Sold In The US|It sold 1.6% fewer cars worldwide. In the US it sold 4.4% fewer, partly because it lost one large insurance customer. Outside the US it sold 11.4% more.
+R|r|Each Car Costs More To Handle|Costs per car rose 12.9%. More than half of the extra cost comes from new businesses it invests in. Its core costs grew only about 2%.
+R|r|Profit Fell|Profit from operations was $364.6M, 15.4% less than a year ago. It earned $327M, or $0.35 per share, against $0.41 a year ago.
+R|g|It Bought ACV And Many Shares|It paid $1.9B in cash for ACV, an online car auction for dealers, on October 16, 2026. It also bought back $720M of its own shares in the quarter, and $895M more after.
+R|g|Still No Debt|It ended October with about $2.25B in cash and investments and essentially no debt.
+C|Low-Profit Side Businesses Will Go|CEO Jay Adair said some small, low-profit businesses were the wrong path and will be closed. He promised lower costs per car over the next two, three quarters.
+C|Two Auction Sites, One Network|Copart and ACV stay separate websites with their own fees. Copart's land and trucks will serve both. It picks up about 1/3 of cars the same day.
+C|ACV Should Not Hurt Earnings|In the first full year, ACV should leave earnings per share about the same, and add to them in fiscal 2028. ACV brought in $32M in its first two weeks.
+C|More Cars Are Total Losses|Insurers wrote off 23.3% of claimed cars as a total loss so far this year, a record. More wrecks means more cars for Copart to sell.
+C|What Analysts Worried About|Why costs per car keep rising, and how Copart and ACV will share customers and fees.
+D|Northcoast Research|Is the US government investigation over, after the news about Bank of America?|That they do not comment on it on the call, and pointed to their filings.|An open investigation is a risk that shareholders cannot size.
+D|JPMorgan|Will share buybacks become regular, or stay occasional?|That Copart has never said when or at what price it buys, and only reports afterwards.|Buybacks were huge this year. Investors cannot tell if that goes on.
+D|JPMorgan|Why did ACV sell 6% fewer cars than a year ago?|ACV's boss said he would not "get into the math" and only pointed to a weak dealer market.|ACV is Copart's big new bet.
+S|One straight answer: asked if Copart plans another big purchase, the CEO said no; it has its hands full with ACV.
+N|ACV about neutral to earnings per share in its first full year, adding to them in fiscal 2028
+N|Lower costs per car over the next two to four quarters
+N|Some low-profit side businesses closed
+G|Cars sold in the US, change last quarter and now|Down 5.7%|Down 4.4%|m
+G|Earnings per share, a year ago and now|$0.41|$0.35|r
+G|Kept from each $1 of sales after direct costs, a year ago and now|46.5¢|41.5¢|r
+@ES
+R|r|Earnings Fell|Eversource delivers electricity, gas and water in New England. It earned $0.92 per share, against $1.19 a year ago without one-time items.
+R|r|A Lower Allowed Profit Rate|On March 19, 2026, the federal energy regulator (FERC) cut the profit rate it may earn on its power lines to 9.57%.
+R|r|Some Storm Costs Rejected|Connecticut regulators refused about $40M of its storm repair costs. Eversource now fights parts of that decision in court.
+R|m|A Big Refund Hangs Over It|The regulator also ordered refunds to customers going back more than 10 years. Eversource appeals, but it may have to book the refund as a cost before the court decides. It gave no amount.
+R|g|Forecast Narrowed Upward|It now expects $4.62 to $4.70 per share for 2026, a midpoint of $4.66.
+R|g|Rating Agencies Stay Calm|All three rating agencies keep a stable outlook. It got $1.7B from selling its water business, Aquarion.
+C|Connecticut Decides On Rates|Eversource asked Connecticut for higher rates for its main power company there. 66% of the extra money is for new equipment. A draft decision is due in May 2027 and a final one in June 2027.
+C|$26.5B For The Grid|The five-year plan to spend $26.5B on its networks through 2030 is unchanged. Its $700M share of a new power line project would come on top.
+C|The Refund Is Hard To Work Out|It has to work out who used how much power each month for 154 months. The finance chief said finishing by the May 2027 deadline will be hard.
+C|Smart Meters|It has put in over 500,000 smart meters in Massachusetts, one-third of the plan.
+C|What Analysts Worried About|The refund: how it can be done in time, and whether it shows up as a charge in the results.
+S|One straight answer: asked if it needs to sell new shares soon, the finance chief said no. The plan is still $800M to $1.1B of new shares through 2030, and the $1.7B from Aquarion covers the near term.
+N|$4.62 to $4.70 per share in 2026
+N|Earnings growth in the upper half of 5% to 7% a year by 2028
+N|About $1.1B of storm costs paid back through special bonds by the middle of 2027
+N|A Connecticut rate decision in June 2027
+G|Earnings per share without one-time items, a year ago and now|$1.19|$0.92|r
+G|Earnings per share by standard accounting, a year ago and now|$0.99|$0.92|r
+@HBAN
+R|g|Income Up 31%|Huntington is a bank from Ohio that bought banks in Texas and the South. It took in $2.79B, against $2.13B a year ago.
+R|g|Interest Income Up 37%|It earned about $2.1B from the gap between what it charges on loans and what it pays on deposits, 37% more than a year ago, mostly thanks to the banks it bought.
+R|g|Profit Rose|It earned $721M, against $629M a year ago.
+R|m|Loans Grew Slowly|Loans at the end of the quarter were 1.1% higher than three months before. It pulled back from car loans and home loans, where it earns too little.
+R|m|A Few More Problem Loans|Loans it watches closely rose to 4.26% of the total, from 4.18%. Losses rose a little, mostly from one business borrower.
+R|g|Costs Flat|Costs were $1.7B, about the same as last quarter.
+C|Next Year's Goal Was Cut In September|At a conference in September 2026 the bank lowered its 2027 goal. It now expects $1.75 to $1.83 per share in 2027, and says it is on track.
+C|Rates And Rivals Changed|The bosses expected lower interest rates in 2026. Instead rates went up, and banks fight harder for loans and deposits.
+C|Fewer Loans For Buildings|It lends less for commercial buildings and construction, to keep risk down. The CEO said he is not calling for a downturn.
+C|Big Buybacks Planned|It plans to buy back about $1.8B to $1.9B of its shares in 2026 and 2027 together.
+C|What Analysts Worried About|Are the cuts to the forecast over? And why does competition hurt Huntington more than other banks?
+S|One straight answer: asked if next year's profit counts on releasing money set aside for bad loans, the bank said plainly no. It expects to add to that money as loans grow.
+N|$1.75 to $1.83 per share in 2027
+N|About $750M of fees in the last three months of 2026
+N|Loans up about 6% in 2026 without the bought banks
+N|A return of 17% to 18% on its own capital in 2027
+G|Income, against a year ago|$2.13B|$2.79B|g
+G|Loans it watches closely, last quarter and now|4.18%|4.26%|r
+G|Profit, against a year ago|$629M|$721M|g
+@MDB
+R|g|Sales Up 24%|MongoDB sells database software that stores the data for apps. It took in $782M in August through October 2026, 24% more than a year ago.
+R|g|Its Cloud Service Grew 29% Again|Atlas, its database that runs in the cloud, grew 29% for the sixth quarter in a row.
+R|m|The Older Product Grew 10%|Sales of software that customers run on their own computers grew 10%.
+R|g|A Profit|It earned $61M. A year ago it lost $2M. Without one-time items and stock pay, it earned $1.68 per share, against $1.32.
+R|g|More Customers|It had 71,900 customers, up from 62,500 a year ago. But fewer small new customers joined.
+R|g|More Cash|It had $2.4B in cash and investments. Free cash flow was $169M, against $140M a year ago.
+C|AI Tools Bring Fewer Small Customers|Fewer new customers signed up for its cheapest paid plan. The company says developers now ask AI tools instead of searching the web. These customers bring very little money.
+C|It Bought Firebolt|On November 16, 2026, it bought Firebolt, which makes software for fast data analysis, for about $164M in cash.
+C|The Old CEO Is Back For Now|Dev Ittycheria returned as interim CEO. The search for a permanent boss is now public.
+C|A Slower Next Quarter|It expects $814M to $819M of sales next quarter, 17% to 18% more than a year ago, slower than the 24% now.
+C|What Analysts Worried About|Can Atlas keep growing near 29%, and will AI tools change how developers find MongoDB?
+D|Wells Fargo|Was business with young AI companies as strong as last quarter?|That MongoDB shows that number only once a year, not every quarter.|AI is a big part of the growth story, and investors cannot track it.
+N|$814M to $819M of sales in November 2026 to January 2027
+N|$3.055B to $3.06B of sales for the fiscal year, about 24% growth
+N|$6.64 to $6.68 per share for the year, without one-time items
+N|New tools for its customers from early fiscal 2028
+G|Profit per share without one-time items, a year ago and now|$1.32|$1.68|g
+G|Customers, a year ago and now|62,500|71,900|g
+G|Sales growth, a year ago and now|19%|24%|g
+@OMC
+R|g|Sales Jumped After A Big Merger|Omnicom is one of the world's biggest advertising groups. It bought its rival Interpublic on December 1, 2025. Sales reached $6.42B, against $4.04B a year ago.
+R|g|Real Growth Of 7.2%|Without businesses bought or sold, sales grew 7.2%. Buying ads for clients led, and the World Cup and the US elections helped.
+R|g|It Keeps More Of Each Dollar|It kept 18.2¢ of every $1 of sales as profit from its main businesses, up from 16.2¢ a year ago.
+R|g|Profit Almost Doubled|It earned $656M, against $341M a year ago. Without one-time items, profit per share was $2.73, 22% more.
+R|m|Some One-Time Items|It booked $85M of charges for offices it no longer needs and $40.4M of merger costs, and a $106.8M gain from selling businesses.
+R|g|Big Buybacks|Of a $5B buyback plan, it has done $3.2B. The rest should be done by April 2027.
+C|$900M Of Savings This Year|The merger should cut $900M of costs in 2026, and Omnicom says it is on track.
+C|Selling Off Pieces|It sells businesses with about $3.6B of yearly sales. Most deals should close by the end of 2026, some maybe early in 2027.
+C|Mercedes Stays, Pepsi Left|It extended its Mercedes-Benz contract through 2029 and won work for the 2028 Olympics in Los Angeles. Analysts asked about a report that it won Coca-Cola in North America, after losing Pepsi.
+C|A Deal With Amazon's Cloud|A five-year deal with Amazon Web Services should help clients use AI in their marketing.
+C|What Analysts Worried About|How much of the growth comes from merger savings and how much from the business itself, and what the Coke and Pepsi news means.
+D|Goldman Sachs|Can Omnicom keep Pepsi's ad work if it wins Coca-Cola?|That comments on Coke are left to the client. No yes or no.|Accounts this big move sales a lot.
+D|Wells Fargo|Without the merger savings, how much profit does the new growth bring?|The CEO said he does not do "the math" that way, and gave no number.|Without it, nobody can tell if the business itself got more profitable.
+N|$900M of cost savings from the merger in 2026
+N|The rest of the $5B buyback finished by April 2027
+N|About $325M of sales from businesses up for sale in the last three months of 2026
+N|Most business sales done by December 31, 2026, some maybe early 2027
+G|Sales, against a year ago|$4.04B|$6.42B|g
+G|Profit, against a year ago|$341M|$656M|g
+G|Sales expected from businesses up for sale in October to December 2026, last call and now|$225M|$325M|m
+OK|16.2|18.2 minus the 200 basis points increase the company gave
+@STE
+R|g|Sales Up 9%|STERIS sells equipment and services that clean and sterilize tools for hospitals and drug makers. It took in $1.59B in July through September 2026, against $1.46B a year ago.
+R|g|Hospital Supplies And Service Up 10%|Its hospital business grew 7%. Supplies that hospitals use up and service work each grew 10%.
+R|r|Sterilizing Services Grew Slower|AST, which sterilizes products for medical device makers, grew 5%. It lowered its forecast for this unit.
+R|g|Drug Maker Business Up 18%|Sales to drug makers grew 18%. Equipment sales there jumped 53%, helped by one order of more than $10M.
+R|g|Profit Up, Helped By Tariff Refunds|It earned $214M, against $192M a year ago. Without one-time items, profit per share rose 19% to $2.94. About $20M of refunds of import taxes helped; without them it grew 13%.
+R|m|Cash Flow A Bit Lower|In the first six months, free cash flow was $492.5M, against $527.7M a year ago.
+C|It Buys Xodus Medical|STERIS will buy Xodus, which makes products that keep patients and staff safe during surgery. It gives STERIS a sales team in the operating room. It pays with debt, and the forecast does not include it yet.
+C|Customers Stopped Cutting Stock|The CEO said device makers have stopped running down their stocks. Growth picked up in September and October.
+C|Hospitals Keep Buying|He sees no slowdown in hospital equipment orders. The backlog is $456M, near a record.
+C|A Small Cleanup|It drops a single-use scope for urology and moves some production. That costs $45M and should save about $9M a year.
+C|What Analysts Worried About|Is the slowdown in sterilizing services about fewer surgeries? And how much will Xodus add to profit?
+S|One straight answer: asked if customers are still cutting stock, the CEO said that has ended.
+N|$11.35 to $11.55 per share for the fiscal year ending March 2027, without one-time items
+N|Total sales up 7% to 8% this fiscal year
+N|Sales to drug makers up 9% to 10%
+N|A new forecast with Xodus after the deal closes
+G|Yearly profit per share goal, before and now|$11.10 to $11.30|$11.35 to $11.55|g
+G|Sterilizing services growth goal, before and now|7% to 8%|6% to 7%|r
+G|Drug maker business growth goal, before and now|6% to 7%|9% to 10%|g
+@ULTA
+R|g|Sales Up 7.8%|Ulta sells makeup, skin care, hair care and perfume. It took in $3.1B in August through October 2026.
+R|g|More Shoppers|Stores and websites open at least a year sold 5.8% more. Most of that came from more purchases; each bill grew a little.
+R|g|Profit Up|It earned $252M, 9% more than a year ago. Profit per share rose 14.8% to $5.90, because there are fewer shares.
+R|m|Same Share Of Each Dollar|It kept 40.5¢ of every $1 of sales after the cost of products, against 40.4¢ a year ago.
+R|m|It Borrowed For Buybacks|It bought back $370M of its own shares, partly with borrowed money. It had $239M in cash and $700M of short-term debt.
+R|g|Nearly 30 New Brands|It launched nearly 30 new brands and has 47 million active loyalty members, 3% more than a year ago.
+C|Forecast Raised Again|For the year it now expects about $13.4B of sales, 7.9% to 8% more, and $29.05 to $29.25 per share.
+C|Selling On TikTok|Ulta sells through its own TikTok shop, with live selling events. 16 new brands launched there.
+C|The Target Deal Ended|Its partnership with Target ended, so it gets less royalty income. Some of those shoppers came back to Ulta's own stores.
+C|A British Chain Helps|Space NK, a British beauty chain it bought, grew sales at a low double-digit pace.
+C|What Analysts Worried About|Can the growth in shoppers last, and how much do discounts and TikTok cost?
+D|Guggenheim|How much do TikTok sales cost Ulta in fees and commissions, against its own website?|The CEO said they "don't really break down" TikTok numbers and would not share it today.|If TikTok orders earn less, more of them could squeeze profit.
+N|About $13.4B of sales this fiscal year, ending January 2027
+N|$29.05 to $29.25 per share for the year
+N|Sales up 4.8% to 5.3% in November 2026 to January 2027
+N|The rest of its buyback program, $644M, done this fiscal year
+G|Yearly profit per share growth goal, before and now|11.9% to 13.1%|13.3% to 14.1%|g
+G|Sales, against a year ago|$2.86B|$3.08B|g
+G|Kept from each $1 after the cost of products, a year ago and now|40.4¢|40.5¢|m
+@XYL
+R|r|Sales Slipped|Xylem sells pumps, water treatment and water meters. It took in $2.20B, against $2.27B a year ago. Without deals and currency, sales were about flat.
+R|g|Orders Up 10%|New orders grew 10%. Signed orders not yet delivered grew 13% to $5.5B.
+R|r|Meter Sales Fell 5%|Sales of meters fell 5%, but meter orders jumped 30%. Most of those meters go in from the second half of 2027.
+R|g|Data Centers Boom|Orders from data centers grew more than 200% again. The unit that sells to buildings and data centers grew sales 9%.
+R|g|Profit Up|It earned $291M, against $227M a year ago. Without refunds of import taxes and other one-time items, profit per share rose 5% to $1.44.
+R|m|Big Projects Got Delayed|Some big treatment projects for cities were pushed out by four to eight months.
+C|Selling Two Units|Xylem will sell two units with about 9% of its sales but less than 5% of its profit. China will drop to about 1% of sales.
+C|Four Units Become Three|From 2027 it runs the company in three units instead of four.
+C|Cities Are Careful|The CEO said US water utility bosses are more careful about the economy. Repairs of old pipes cannot wait, so that part stays steady.
+C|Forecast Cut|It now expects 2026 sales of about $8.95B, down about 1%, and $5.40 to $5.45 per share.
+C|What Analysts Worried About|When will the delayed meter and treatment projects turn into sales, and how big can data centers get?
+S|One straight answer: asked how much it will keep giving up on purpose by dropping low-value products, the CEO said 2% this year, the peak, and much less in 2027.
+N|$1.39 to $1.44 per share in October to December 2026
+N|About $8.95B of sales in 2026
+N|A 2027 forecast in February 2027
+N|The sale of the two units, with the money arriving around the end of 2027
+G|Yearly profit per share goal, before and now|$5.55 to $5.70|$5.40 to $5.45|r
+G|Yearly sales growth without deals, before and now|2% to 3%|About flat|r
+G|Profit, against a year ago|$227M|$291M|g
