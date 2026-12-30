@@ -1,0 +1,34 @@
+@APO|2026-11-03|36|https://www.sec.gov/Archives/edgar/data/1858681/000185868126000063/agmearningsrelease3q2026.htm
+L|Why The Books Show A Loss|Slide 1. By the official rules it lost $1.1B, or $1.78 per share. By its own count it earned $1.3B, or $2.07 per share. The gap is mostly paper losses: when interest rates rise, the bonds of its retirement business are worth less today.
+L|The Steady Money|Slide 7. Fees for managing other people's money. After costs, $802M was left, 23% more than a year ago. Look at the fees for arranging loans and deals, too. They grew 37% to $290M, the fourth record in a row.
+L|Over A Trillion Dollars|Slide 8. It now manages $1.07 trillion, up from $733B two years ago. The chart on the right matters most: $643B of that money has no date when it must be paid back. That makes the fees steadier.
+L|Money Coming In|Slide 9. New money was $270B in 12 months. But $65B of it came at once, when a partner company bought another insurer. Without that, the last three quarters were much closer together. Last quarter brought $53B.
+L|What The Retirement Business Keeps|Slide 12. It earns money on savings and pays part of it to the savers. The small part it keeps slipped from 1.14% to 1.06% in three months. New savers cost more than old ones. Watch if that goes on.
+OK|37|on the slide as 36.8%
+@DLR|2026-10-29|26|https://www.sec.gov/Archives/edgar/data/1297996/000110465926120212/dlr-ex99d2.htm
+L|Room To Grow|Slide 4. A map of the places where it can still build. The land and shells are enough for 10 gigawatts, and about 1.5 are under construction now. Today it runs about 3. About 70% of the room is in very big blocks, the kind that AI companies want.
+L|New Leases|Slide 9. New leases signed in the first nine months of 2026 bring about $1.87B of rent a year, more than in all of 2025. The dark part of each bar is what belongs to Digital Realty itself. The rest goes to its partners.
+L|Signed But Not Paying Yet|Slide 10. Its own part of these leases is worth about $1.85B of rent a year. The right side shows when it starts: $371M still in 2026, $831M in 2027 and the rest later. Watch if buildings are ready on time.
+L|Old Customers Pay More|Slide 11. When a lease ended and the customer stayed, the new rent was 11.8% higher. For the biggest customers it rose 26.3%, for smaller ones 4.7%. That shows how short space is.
+L|When Loans Must Be Paid Back|Slide 14. Each bar is a year. The tallest is 2029 with $4B. It pays only 3.4% on average today, so new loans may cost more than the old ones.
+L|A Better Forecast, Again|Slide 15. Read the row for profit per share by its own count. In February 2026 it expected $7.90 to $8.00, now $8.30 to $8.35. It raised that number three times this year.
+@NUE|2026-10-26|25|https://www.sec.gov/Archives/edgar/data/73309/000119312526432117/d129328dex992.htm
+L|Steel From Abroad|Slide 6. The bars show how much steel America uses, and the line shows how much of it comes from abroad. That share fell to 14.3% at the end of 2025 after import taxes went up. Now it is back at 17.2%. If it keeps rising, prices can come under pressure.
+L|The New Mill|Slide 7. The big new mill in West Virginia is almost finished. It made its first steel in September 2026 and starts normal production in 2027. By the end of 2027 it should run at only half of its power, so it needs patience.
+L|A Strong Quarter In Four Charts|Slide 11. Profit per share more than doubled in a year, from $2.63 to $5.80. The chart at the bottom right is the best one. Spare cash went from $532M to $1.61B, because it earns more and builds less.
+L|Where The Profit Comes From|Slide 12. The dark part of each bar is the steel mills, and they earn most of the money: $1.79B before tax. The blue part is finished products like parts for roofs and buildings, up to $465M. The red part is costs of the head office.
+L|What It Does With The Cash|Slide 13. It gave $629M back to owners last quarter with dividends and by buying its own shares. Two quarters before it was only $254M. It promises to give back at least 40% of its profit every year.
+L|The Next Three Months|Slide 14. Higher prices for steel, but less of it, because winter is slow for builders. Profit should be about the same or a bit higher.
+@TEL|2026-10-28|27|https://www.sec.gov/Archives/edgar/data/1385157/000110465926119326/tel-ex99d2.htm
+L|New Orders Run Ahead|Slide 4. Orders come before sales, so this slide looks into the future. For every $1 it sold it got $1.14 of new orders. Orders from factories, energy and data centers rose 47% in a year. Orders from car makers and other vehicles slipped 1% in three months.
+L|Data Centers Lead|Slide 5. The table on the right lists five businesses. Cables and plugs for data centers are the biggest with $949M, up 34%. Medical is the slow one with 1%.
+L|Cars Still Matter|Slide 6. Cars alone brought in $1.93B, more than any other business. They grew 7%, and trucks and buses 18%. Sensors shrank 2%. Its part in each car grows, even when fewer cars are built.
+L|The Whole Year|Slide 8. Four charts, this year next to last year. Sales rose from $17.3B to $19.9B. Its own profit count went from $9.27 to $11.52 per share. All four are records.
+L|The Next Three Months|Slide 12. It expects sales of $5.35B and profit of $3.30 per share by its own count. Almost all of the growth should come from selling more, only a little from currencies and taxes.
+L|Where The Cash Went|Slide 13. It made $3.4B of spare cash in a year. It bought its own shares for $1.9B and paid $869M in dividends. Debt stayed about the same.
+@BE|2026-10-22|19|https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex992_q32026supplemental.htm
+L|The Quarter On One Page|Slide 4. Sales went from $519M to $1.24B in one year, up 138%. The line for operating profit is even stronger, about six times as much. It is the company's own count and leaves out shares it gives to workers.
+L|The New Forecast|Slide 5. It now expects sales of $4.4B to $4.6B in 2026, about 122% more than last year. Its own profit count should reach $3.10 to $3.40 per share.
+L|Five Years In One Picture|Slide 6. For years sales grew slowly, from $1B in 2021 to $2B in 2025. The gray bar for 2026 is more than twice as tall. It is a forecast, and about a third of it must still come in the last three months of the year.
+L|Costs Grow More Slowly|Slide 7. The falling line is the important one. In 2021 it spent 26¢ of every $1 of sales on running the company. This year it should be 12¢. That is why profit grows faster than sales.
+L|What Earns And What Doesn't|Slide 18. A table with four businesses. The machines earn almost all of the money: 38¢ of every $1 stays after making them. Putting them up at the customer costs more than it brings in. Service got better, from 14¢ to 21¢.
