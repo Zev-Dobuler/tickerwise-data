@@ -1,0 +1,17 @@
+@SPOT|2026-10-22|35|https://www.sec.gov/Archives/edgar/data/1639920/000114036126040435/ef20084028_ex99-1.htm
+L|Promised And Delivered|Slide 5. Five promises next to what really happened. Nothing came in below plan, and paying users beat it: 306 million instead of 305 million. This is the fastest way to see how the quarter went.
+L|Sales From Users And Ads|Slide 9. The top chart is money from paying users, the lower one is money from ads. A paying user brings in €4.95 a month, 7.5% more than a year ago without currencies, mostly because of higher prices. The ad bars hardly moved for a long time, so watch if they start to climb.
+L|What It Keeps|Slide 10. Three rows of bars, all going up. From paying users it keeps 34.5¢ of every €1, from ads only 18.7¢. Ads are the weak spot, but they are getting better.
+L|The Costs|Slide 11. Something to worry about: daily costs rose about 26%, faster than sales. Marketing, computers and AI cost more. Spotify says that this slows down now.
+L|Spare Cash|Slide 12. The upper bars show the spare cash of the last 12 months. They grew to €3.2B. The lower ones add up everything since 2016: €9.5B.
+L|The Forecast|Slide 20. For the last quarter it plans 316 million paying users, €5.2B of sales and €820 million of profit before interest and taxes. If you look at one slide, look at this one.
+OK|5|slide 5
+@PLD|2026-10-15|46|https://www.sec.gov/Archives/edgar/data/1045609/000119312526422375/pld-ex99_1.htm
+L|Signs Of What Comes Next|Slide 7. Top left you see how much space customers are asking about: 134 million square feet, far above the average of 86 million. Down on the right you see how well customers use the space they have. That is 84%, a little below normal, so some can still grow without renting more.
+L|The Forecast|Slide 8. All goals for 2026 in one table. The most important row is the money from renting: $6.25 to $6.29 per share. Same buildings should earn 5.5% to 6% more than last year.
+L|Rent And Empty Space|Slide 13. If you look at one slide, look at this one. The chart at the bottom right shows how much higher the new rents are: 49.4% a year ago, then 31.9% at the start of 2026, now 38%. The long slide seems to have stopped.
+L|Who Rents|Slide 19. Amazon is the largest customer, but it pays only 5.6% of the rent. The 10 largest together pay 15.3%. Losing one of them would hurt, but not much.
+L|Building Again|Slide 20. The first chart shows how much it started to build each year. 2024 was very low, and 2026 is already far above 2025 after nine months. New buildings bring rent only later, so watch if they fill up.
+L|Debt|Slide 33. The small table on the left says that debt is about a quarter of the company's value. It pays 3.3% interest on average. New loans can cost more than that.
+OK|19|slide 19
+OK|33|slide 33

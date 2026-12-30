@@ -1,0 +1,16 @@
+@V|2026-10-27|23|https://s1.q4cdn.com/050606653/files/content_files/4Q26-Earnings-Deck_vFINAL.pdf
+L|The Quarter On One Page|Slide 3. Sales rose 13% to $12.1B, and profit rose 18% to $6B. Look at payments across borders: they grew 14%, faster than all payments together with 9%.
+L|More Cards In The World|Slide 8. There are now 5.2 billion Visa cards, against 4.9 billion a year ago. Most of them, 3.6 billion, take the money straight from the bank account.
+L|Where The Money Comes From|Slide 10. The biggest part, $6.2B, is for handling payments. Now look at the line with a minus: Visa gave $5.1B back to banks and stores to keep them as customers. Watch if that grows faster than sales.
+L|Cash And What Happens To It|Slide 12. In the whole fiscal year $22.1B was left after all investments. Visa spent $20.5B on its own shares and $5.1B on dividends. So it gave back more than it made.
+L|The Forecast|Slide 14. For the new fiscal year Visa expects sales to grow by a low double-digit percentage, and costs just as fast. That is slower than the year before. If you look at one slide, look at this one.
+@LLY|2026-10-29|59|https://investor.lilly.com/static-files/4580c401-611c-406b-8964-88cb8d887bd4
+L|Older Americans Get Weight Drugs|Slide 6. A test program of Medicare pays for them since July 2026. Monthly prescriptions for Lilly's drugs went from 222,000 in July to 527,000 in September. Watch what happens when the test ends.
+L|Sales And Profit|Slide 7. Sales grew 39% to $24.4B. Costs grew even faster, by 68%, because Lilly paid $4.2B for new drugs from other companies. That is why profit without special costs rose only 6%.
+L|Lilly Against Novo|Slide 10. In the US, 63 of every 100 prescriptions for this kind of diabetes and weight drug go to Lilly, and about 37 to Novo. The whole market grew 32%.
+L|The Forecast|Slide 14. Lilly now expects sales of $91B to $92B in 2026, up from $85B to $87B. The profit forecast per share fell a little, to $35 to $36, only because of the drugs it bought.
+L|The Next Shot|Slide 15. In 80 weeks people with diabetes lost about 20% of their weight with the new drug retatrutide, and 9.4% with Ozempic. More people stopped the new drug because of side effects.
+L|Mounjaro Goes Abroad|Slide 26. The diabetes drug brought in $10.7B, $4.2B more than a year ago. More than half of it, $5.7B, now comes from outside the US.
+OK|222,000|the slide shows 222 thousand
+OK|100|63.0% written as 63 of every 100
+OK|527,000|the slide shows 527 thousand

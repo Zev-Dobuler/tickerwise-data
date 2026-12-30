@@ -39,7 +39,7 @@ elif kind == 'nq':
         p = line.rstrip('\n').split('|')
         if len(p) < 2 or not p[1]: continue
         T[p[0]] = [[f[0][:3] + ' 20' + f[0][3:], num(f[1]), int(float(f[2])) if f[2] else None] for f in (x.split(',') for x in p[1].split(';')) if len(f) >= 3]
-    json.dump({'read': read, 'src': 'Zacks consensus via Nasdaq.com', 'T': T}, open(dst, 'w'), separators=(',', ':'))
+    json.dump({'read': read, 'src': 'Wall Street consensus via Nasdaq.com', 'T': T}, open(dst, 'w'), separators=(',', ':'))
 elif kind == 'ye':
     T = {}
     for line in open(src):

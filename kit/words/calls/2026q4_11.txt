@@ -1,0 +1,206 @@
+@SKHY
+R|g|Sales More Than Quadrupled|SK hynix makes memory chips, the parts where computers keep their data. It sold about $74.1B, against $17.6B a year ago. In Korean money that is 328% more.
+R|g|It Kept 80¢ Of Every $1|That is what was left after running costs, a record for the company. Memory chips are scarce, so prices jumped.
+R|g|Its Newest AI Chip Is Out|HBM4 is very fast memory that sits next to AI chips. It went into full production, and it sells for more than the older kind.
+R|g|Prices Did Most Of The Work|Prices for its main memory chips rose by more than 25% in three months. It also shipped about 10% more of them.
+R|m|Profit Rose, But Less Than Sales|The final profit was about $28B, against $9.1B a year ago. The stronger Korean won and falling values of its investments cost it 32.6 trillion won.
+R|g|A Mountain Of Cash|It has 98.7 trillion won more cash than debt.
+C|Not Enough Chips Until 2030|The company says that new factories take years to build. It expects memory to stay scarce through 2030.
+C|Customers Sign For Five Years|14 big customers have signed long contracts, and they pay a deposit. These contracts cover more than half of what it can make in 2027 and 2028.
+C|100 Trillion Won For Shareholders|For 2026 it wants to give back about that much. At least 60 trillion goes to buying back and canceling shares, at least 30 trillion to dividends.
+C|Phones And Computers Suffer|Memory has become so expensive that fewer phones and computers will be sold. The company says that AI makes up for more than that.
+C|What Analysts Worried About|Will the AI spending last? And what happens if everybody builds too many factories, as in past booms?
+S|One straight answer: asked what happens if demand is weaker than hoped, the finance chief said that the buildings go up early, but the machines come in only when customers really need them.
+N|About 25% more main memory chips shipped this quarter than in the last one
+N|HBM4 becomes its biggest AI memory product this quarter
+N|Clearly more spending on factories and machines in 2027 than in 2026
+N|Significantly higher sales and profit in 2027
+N|A new round of buying shares for 20 trillion won
+G|Sales, against a year ago|$17.6B|$74.1B|g
+G|Final profit, against a year ago|$9.1B|$28.0B|g
+G|Final profit, against the quarter before|$62.5B|$28.0B|r
+E|What did not change: at least half of its spare cash goes to shareholders.
+OK|25|the call says high 20s in percent for the price rise, and mid 20s for shipments
+OK|74.1|our number, 74.06
+OK|17.6|our number, 17.64
+@NVS
+R|g|Sales Rose A Little|Novartis sold medicines for $14.5B, 4% more than a year ago.
+R|g|The New Medicines Grow Fast|Its most important newer medicines together sold 29% more. The breast cancer pill Kisqali grew 37%, and the cholesterol shot Leqvio 63%.
+R|r|Profit Fell 71%|It earned $1.2B. The main reason is a write-off of $1.9B: a muscle medicine that it bought failed its big test and will come later, if it comes.
+R|g|Without That, It Did Better|Leaving out such special costs, profit from the business rose 10% to $6B. By that measure it kept 41.6¢ of every $1.
+R|m|A Flat Year So Far|After nine months, sales are the same as last year. Cheap copies of older medicines took away what the new ones brought in.
+R|r|A Heart Medicine Failed|Pelacarsen was meant to protect people with a certain blood fat from heart attacks. The big study did not reach its goal.
+C|A Pill Against MS|The boss is very pleased with remibrutinib, a pill for multiple sclerosis. He thinks that it can sell for more than $4B a year in this disease.
+C|The Same Pill Against Hives|It is already sold as Rhapsido for people with itchy hives. Over 15,000 patients have taken it. For this use, too, he now hopes for more than $4B a year.
+C|The Failed Muscle Medicine Lives On|Novartis is still studying the data. It expects to need one more large study before patients can get it.
+C|More Cheap Copies Are Coming|Its heart medicine Entresto gets rivals outside the US, and the allergy medicine Xolair gets copies in the US. That costs profit in the next years.
+C|What Analysts Worried About|Can it grow again in 2027? And can the pill really beat the infusions that MS patients get today?
+D|Citigroup|Can you keep 40¢ of every $1 again before 2029, maybe already next year?|That 40¢ will be reached by 2029 at the latest, and that the next quarter will be lower. No yes or no about next year.|It already did it two quarters in a row. Investors want to know if that lasts.
+D|HSBC|Is $14B a sensible guess for sales and office costs in 2027?|That the company will give its forecast after the last quarter of the year.|Lower costs were a big reason for the better profit.
+S|One straight answer: asked if new US rules on radiation hurt its prostate cancer medicine Pluvicto, the boss said that he sees no effect.
+N|Profit without special costs stays level or grows by up to a low double-digit percentage in 2026
+N|Sales grow 5% to 6% a year from 2025 to 2030
+N|It keeps at least 40¢ of every $1, without special costs, by 2029 at the latest
+N|It asks the US to approve the MS pill before the end of 2026
+G|Sales, against a year ago|$13.9B|$14.5B|g
+G|Final profit, against a year ago|$3.9B|$1.2B|r
+G|Kept from every $1 without special costs, against a year ago|39.6¢|41.6¢|g
+OK|39.6|41.6 now, and the call says 2 points more than a year ago
+E|What did not change: the goal of 5% to 6% more sales a year until 2030.
+@AZN
+R|g|Sales Rose 7%|AstraZeneca sold medicines for $16.2B, against $15.2B a year ago.
+R|g|Cancer Medicines Pull The Cart|They grew 17%. The lung cancer pill Tagrisso passed $2B in one quarter for the first time.
+R|r|An Old Best Seller Shrinks|Farxiga, for diabetes and the heart, fell 23% to $1.6B. In the US there are cheap copies now, and China pays less for it.
+R|g|Profit Grew Faster Than Sales|It earned $3.1B, against $2.5B a year ago.
+R|g|Many Tests Went Well|12 big studies succeeded since the start of the year, and it got first approvals for four new medicines.
+R|m|Less Cash Than Last Year|The business brought in $10.9B in nine months, less than a year ago. The end of protection for Farxiga is one reason.
+C|$80B In 2030|The boss is increasingly sure that yearly sales will reach $80B by 2030. He also expects growth after that.
+C|A Three-Year Clean-Up|The company moves money and people to where it hopes to grow. That costs up to $2B once and should save $1.5B a year.
+C|A New Blood Pressure Pill|Baxfendy brought in only $9M in its first full quarter. 12,000 patients started it. For many older Americans, insurance may pay only from 2028.
+C|The Big Year Is 2027|It expects results from more than 20 important studies. A good or a bad result can change a lot.
+C|Two Failures|Two big studies failed this year. The boss says that the good results are worth more than what was lost.
+C|What Analysts Worried About|How much of each $1 will it keep next year, when it starts so many studies and new medicines at once?
+D|Guggenheim|Are you comfortable with what experts expect you to keep of each $1 in the next years?|That the company won't give a long-term forecast for that, even if people ask in many creative ways.|New medicines cost a lot before they earn money.
+D|Bank of America|When will you give a number for growth after 2030?|That it has not decided if it will ever give one, or when.|Many experts expect sales to shrink after 2031 or 2032.
+S|One straight answer: asked if the savings go back into research, the finance chief said yes.
+N|Sales grow by a middle to high single-digit percentage in 2026
+N|Profit per share, without special costs, grows by a low double-digit percentage in 2026
+N|Its new lung medicine tozorakimab reaches the US in the first months of 2027, if it is approved
+N|$80B in sales in 2030
+N|Savings of $1.5B a year, complete by the end of 2029
+G|Sales, against a year ago|$15.2B|$16.2B|g
+G|Final profit, against a year ago|$2.5B|$3.1B|g
+G|Sales of Farxiga, against a year ago|About $2.1B|$1.6B|r
+OK|2.1|$1.6B is 23% less than a year ago
+E|What did not change: the forecast for sales and profit in 2026.
+@SHEL
+R|g|Sales Jumped 36%|Shell took in $92.9B, against $68.2B a year ago. Oil and gas are expensive because of the trouble in the Middle East.
+R|g|Profit More Than Doubled|It earned $12.1B, against $5.3B a year ago.
+R|g|A Flood Of Cash|The business brought in $21B in three months.
+R|g|Refineries Ran At Full Speed|They turn oil into fuel. This part had record results, and its traders made good money from the wild prices.
+R|m|Gas From Qatar Is Stuck|A large plant there can hardly ship anything as long as the sea route through the Strait of Hormuz is blocked. A part of it has started again.
+R|g|Less Debt|Since the end of last year Shell cut its debt, after subtracting cash, by $6B. It did that even though it bought a company in Canada.
+C|More Money For Shareholders|It will buy back shares for $5B by early February. In the quarters before it was about $3B each time.
+C|A Big Bet On Canada|Shell bought the gas company ARC. It also decided to double a plant that cools gas so that ships can carry it.
+C|Oil May Stay Expensive|Half a year ago the boss thought that the high price was a short spike. Now he sees reasons for it to last, because the world's stocks are emptying fast.
+C|Chemicals Should Go|The boss says that Shell is not the right owner for this business. It is in deep talks about selling parts.
+C|Shipping Costs Explode|A tanker trip from the Middle East to China costs 10 times as much as a year ago. That eats into profit.
+C|What Analysts Worried About|Does Shell buy back the most shares just when they are expensive? And what comes when prices fall?
+D|Goldman Sachs|How many of your tankers have a fixed price, and how many pay today's high price?|That Shell has one of the largest rented fleets and gets ships when it needs them. No number.|Today's prices are extreme, so the mix decides how much profit it costs.
+D|Wolfe Research|What would you do with the money from selling businesses?|That he won't speculate. The money goes to the company first and is then divided.|It could mean more buybacks, more purchases or less debt.
+S|One straight answer: asked why it plans to spend $1B less this year, the finance chief said that most of it is just moved to later, and only a small part is saved.
+N|$5B of share buybacks by the results in early February
+N|Spending of $23B to $25B in 2026, purchases included
+N|40% to 50% of the cash from the business goes to shareholders over the years
+N|The plant in Qatar starts up again late in the first quarter of 2027, if ships can pass
+N|News about the long-term plan on February 4th, 2027
+G|Sales, against a year ago|$68.2B|$92.9B|g
+G|Final profit, against a year ago|$5.3B|$12.1B|g
+G|Share buybacks, quarters before and now|$3B|$5B|g
+E|What did not change: Shell calls its rule for sharing cash with owners sacrosanct.
+OK|92.9|our number, 92.85
+@HSBC
+R|g|Income Rose 4%|HSBC took in $18.6B, against $17.9B a year ago. Without special items it was 5% more.
+R|g|Final Profit Was Much Higher|It earned $7.1B, against $4.9B a year ago.
+R|g|More Money From Loans|What it earns on loans, after paying savers, was $11.7B. That is $0.6B more than a year ago.
+R|g|Few Bad Loans|It set aside $0.8B for loans that may not be paid back. That is less than it had planned for.
+R|g|Rich Clients Bring More|Customers in Asia gave it $38B of new money to look after. $14.5B of that came through a one-time program in India.
+R|m|Its Safety Cushion Is A Bit Thin|The cushion fell to 13.9% of its loans and other risks. Its own goal is 14% to 14.5%. A rule change in January should lift it.
+C|Savers Want More Interest|In Hong Kong, more people move money to accounts that pay more. That share rose to 38%, and it makes savings more expensive for the bank.
+C|Cleaning Up|HSBC is leaving everyday banking in Australia and other small businesses. That will cost $2.2B of income in all by 2028.
+C|One Bank With Hang Seng|It now owns all of Hang Seng Bank in Hong Kong. The two are building shared computer systems to save money.
+C|Another $1B Of Buybacks|The bank will buy back shares for up to $1B, and half of its profit goes to dividends.
+C|What Analysts Worried About|Almost everybody asked about Hong Kong: do savers cost too much now, and does growth from Chinese customers slow down?
+D|KBW|Experts expect costs to rise about 5% next year. Isn't that a lot?|That there is no forecast for next year yet. It comes with the results for the full year.|Costs grew only 1% this year. A jump would eat a part of the profit.
+D|RBC|Will bad loans go back to normal in 2027?|That she won't comment on 2027. She only said what the bank was used to in past years.|High interest rates make it harder for customers to pay.
+S|One straight answer: asked if new business will replace the income from what it sells, the finance chief said she is very confident that it will bring that and more.
+N|At least $46B from loans and savings in 2026
+N|Costs grow about 1% in 2026, or slightly more if bonuses go up
+N|A return of 17% or more a year on shareholders' money, without special items
+N|Income grows 5% a year by 2028
+G|Income, against a year ago|$17.9B|$18.6B|g
+G|Final profit, against a year ago|$4.9B|$7.1B|g
+G|Hong Kong savings in accounts that pay more, quarter before and now|36%|38%|m
+E|What did not change: all its goals for 2026 to 2028.
+OK|36|38% now, and the call says it went up 2 points this quarter
+@TM
+R|m|Sales Stood Still|Toyota took in $84.4B in three months, against $83.9B a year ago.
+R|g|The Business Earned More|Before interest and taxes it made $7.1B, against $5.7B a year ago. Higher car prices and lower US import taxes helped.
+R|r|But The Final Profit Fell|It was $4.8B, against $6.3B a year ago.
+R|m|Fewer Cars In Half A Year|Toyota and Lexus sold 5.06 million cars in six months, 4% fewer. China was weak, and the Middle East was hard to reach.
+R|g|Hybrids Are The Stars|Hybrids and electric cars were 55.6% of all cars sold. For hybrids there is still a long waiting list.
+R|r|Materials Cost Much More|Toyota expects to pay about 1 trillion yen more for them this fiscal year.
+C|A Better Forecast|Toyota now expects 3.9 trillion yen before interest and taxes for the year that ends in March. In summer it said 3.4 trillion.
+C|Robots Become A Business|A new part of the company starts on January 1st. It first builds robots for Toyota's own factories and wants to sell them to others later.
+C|Money From Cars Already Sold|150 million Toyotas are on the road. Parts, repairs and loans for them bring in over 2 trillion yen a year. It wants another 1 trillion by 2030.
+C|A Plan For China|From next year it will sell new electric cars that were developed in China for China.
+C|What Reporters Worried About|On this call it was mostly newspapers that asked. They wanted to know about North America, China and rules in Europe.
+D|Automotive News|You want to spend 38% more over five years. Where does the biggest part go?|That some things can be told now, and others have to wait for the right moment.|It is a huge sum, and it shows what Toyota really believes in.
+D|Bloomberg|Which part of the business should add the most profit on the way to your goal?|That Toyota has to work on everything at once. He didn't name one part.|The goal is a 20% return on shareholders' money, and that is high for a car maker.
+S|One straight answer: asked if Toyota wants to build weapons, a manager said clearly that it is not thinking about that.
+W|3.4 trillion yen before interest and taxes this fiscal year|Raised to 3.9 trillion yen|g|Better than promised
+N|3.9 trillion yen before interest and taxes in the year to March 2027
+N|3.57 trillion yen of final profit in the same year
+N|A dividend of 100 yen a share for the year, 5 yen more
+N|Up to 1.3 trillion yen of share buybacks this fiscal year
+N|11 to 14 trillion yen for shareholders over five years
+G|Profit before interest and taxes, against a year ago|$5.7B|$7.1B|g
+G|Final profit, against a year ago|$6.3B|$4.8B|r
+G|Forecast for the year before interest and taxes|3.4 trillion yen|3.9 trillion yen|g
+E|What did not change: the number of cars it expects to sell this fiscal year, all its companies together.
+OK|3.4|the call writes 3,400,000,000,000 yen
+OK|3.9|the call writes 3,900,000,000,000 yen
+OK|3.57|the call writes 3,570,000,000,000 yen
+OK|1.3|the call writes 1,300,000,000,000 yen
+OK|5.06|the call says 5,059,000 cars
+OK|4|the call says 96% of last year
+@RY
+R|g|Income Grew 5%|RBC is Canada's biggest bank. It took in about 13.0 billion US dollars, against 12.4 billion a year ago.
+R|g|A Bit More Profit|It earned 5.8 billion Canadian dollars. Profit per share, without special items, rose 7%.
+R|g|Rich Clients Did Well|The part that looks after people's savings earned 6% more. Markets went up, and clients brought new money.
+R|g|Companies Borrow More|Loans to big companies grew 21%. Loans to smaller Canadian businesses grew 4%.
+R|r|Costs Grew Faster Than Income|They rose about 7%. 100 million Canadian dollars went to people who had to leave.
+R|m|More Trouble With Home Loans|Loans in danger grew by 193 million Canadian dollars in the part for private customers, mostly home loans. Across the whole bank they fell.
+C|A Higher Goal|RBC wants to earn at least 18% a year on its shareholders' money. In the last quarter it was 16.9%.
+C|AI Should Pay Off|By the end of fiscal 2027 it wants 700 million to 1 billion Canadian dollars of benefit from AI.
+C|A Dividend Raise|Shareholders now get 7% more than a year ago. It also bought back shares for 2.5 billion Canadian dollars in three months.
+C|Canada Gets Better Slowly|The bank expects the economy to recover. High interest rates, trade fights with the US and a quiet housing market still slow it down.
+C|What Analysts Worried About|How much has it lent to the AI boom? And are families in Ontario falling behind with their home loans?
+D|National Bank|How much of the growth in loans to big companies came from AI?|That the growth was spread over many regions and industries. No number for AI.|AI loans grow fast, and they could all have trouble at the same time.
+S|One straight answer: asked how much it has lent to the world of AI, the risk chief said less than 1.5% of all loans.
+N|Profit grows by a high single-digit percentage in fiscal 2027
+N|Income from loans grows by a middle to high single-digit percentage in fiscal 2027
+N|Costs grow by a middle single-digit percentage in fiscal 2027
+N|Bad loans stay about as high as in 2026
+N|More details about AI loans with the next results
+G|Income in US dollars, against a year ago|$12.4B|$13.0B|g
+G|Goal for the return on shareholders' money|17%|18%|g
+G|The bank's safety cushion, quarter before and now|13.5%|13.3%|m
+E|What did not change: RBC wants to buy back about as many shares as in 2026.
+OK|13.5|13.3% now, and the call says 0.2 points less than last quarter
+OK|13.0|our number, 13.03
+OK|12.4|our number, 12.40
+@SAP
+R|g|Over 10 Billion Euros For The First Time|SAP makes the software that companies use for money, staff and stock. It took in 10.3 billion euros (about $11.8B), 12% more than a year ago.
+R|g|The Cloud Drives It|Customers rent more software over the internet. That brought in 6.7 billion euros, 25% more.
+R|g|A Full Order Book|Signed cloud contracts for the next 12 months are worth 24.1 billion euros, 26% more.
+R|g|Profit Grew Faster Than Sales|Profit from the business rose 18%, to more than 3 billion euros without special costs.
+R|m|Cloud Costs More To Run|It kept 74.3¢ of every $1 of cloud sales after running it, 0.7¢ less than a year ago.
+R|r|Less Work For Its Consultants|Sales from helping customers fell 5%. SAP does more of that for free, so that customers start to use its AI.
+C|AI Brings Customers To The Cloud|Nine out of 10 of its 50 largest deals had AI and data tools in them. The boss calls AI the main reason to switch.
+C|Work By Talking|Users can now simply tell the helper Joule what they need. SAP offers 300 AI agents, small programs that do tasks alone.
+C|Growth In 2027 Got Harder|SAP still wants to grow faster in 2027 than in 2026. The finance chief warned that several things now make that more difficult.
+C|The Last Quarter Decides|About half of all new contracts of the year are signed in the last three months. High interest rates and expensive oil make customers careful.
+C|What Analysts Worried About|Why so careful, when business is so good? And does AI eat up profit?
+D|Jefferies|Will it take months or longer until the AI agents are as good as you want?|That this work is never done, and that they are much better than a year ago. He gave no time.|Customers only pay for AI helpers that are fast and right.
+D|Deutsche Bank|If cheaper AI models save you money, do you keep it or give it to customers?|That SAP already switches models more often, and that profit in the cloud should develop well. He didn't say who gets the savings.|It decides if AI lifts SAP's profit or only its sales.
+S|One straight answer: asked why customers pay late, the finance chief admitted that too many bills are open and said SAP has to chase its money harder.
+N|Cloud sales in 2026 near the upper end of its forecast
+N|The order book for the cloud grows slightly slower at the end of 2026 than a year before
+N|About 10 billion euros of spare cash in 2026
+N|Faster growth of total sales in 2027
+N|Up to 3 billion euros saved with AI over the next two years
+G|Sales, against a year ago|$10.6B|$11.8B|g
+G|Final profit, against a year ago|$2.3B|$2.6B|g
+G|Expected cloud sales in 2026|Inside its forecast|Near the upper end|g
+E|What did not change: the 2026 goals for profit, spare cash and the order book.

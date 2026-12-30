@@ -1,0 +1,174 @@
+@TMO
+B|Every Laboratory Needs It|It sells the machines, chemicals and services that hospitals and drug makers use every day. Sales grew 9% last quarter, to $12.1B.
+B|Customers Have Already Signed|Contracts for $29.9B of future work are on its books. That is more than half a year of sales.
+B|It Turns Sales Into Cash|It had $7.6B left in 12 months after all bills and investments, and used $4.0B of it to buy back its own shares.
+R|You Pay A High Price|The stock closed at its highest price in a year on December 24th, 2026, at 38 times its yearly profit. That leaves little room for a bad quarter.
+R|Government Money For Research Is Tight|Sales to universities and government labs did not grow last quarter. If budgets are cut, those customers wait with new machines.
+R|It Buys Companies With Loans|It owes $41.4B and has $6.1B in cash and investments. Its latest purchases must work well to pay that back.
+K|china|Sales in China grew again last quarter. It has local rivals there, and politics can change that.
+K|tariffs|Import taxes cost it money, but in 2026 it got a part back. That refund helped profit last quarter and won't come every time.
+K|ai|This is more help than danger: AI makes its own work faster.
+K|rates_high|It owes $41.4B, so new loans cost more. It brings in enough cash to handle that.
+K|rates_low|Nothing to worry about here.
+K|rare|Some parts come from only one supplier, but no supplier is big enough to hurt the whole company.
+K|comp|It is one of the biggest in its field and sells almost everything a lab needs. That is hard to copy.
+K|policy|Cuts in US research money and rules on drug prices make universities and drug makers spend less.
+K|recession|Labs keep using chemicals in bad times. Only big machines are delayed.
+K|funding|It had $7.6B left in 12 months after all bills.
+K|concentration|It sells to very many labs, hospitals and drug makers around the world.
+K|valuation|It costs 38 times its yearly profit, and analysts see only about 5% more on average.
+@CRWD
+B|Its Best Quarter Ever|CrowdStrike protects computers from hackers. Yearly contracts are now worth $6.26B, 27% more than a year ago, and growth has sped up five quarters in a row.
+B|AI Makes Protection More Important|Companies now use AI helpers that can open files and send messages. Its product that watches them passed $100 million in yearly contracts in its first year.
+B|A Lot Of Cash Comes In|It had $1.8B left in 12 months after all bills and investments, and it has $5.4B in cash against $0.7B of loans.
+R|A Very Big Purchase|It wants to buy Zscaler for about $43.9B and pays with new shares. Zscaler's owners would get about 15.9% of the new company. Putting two big companies together is hard work.
+R|The Price Is Very High|The stock is up 23% in a month, but in 12 months it made only about $0.1B of final profit. Buyers pay for many good years in advance.
+R|One Mistake Can Cost Trust|Delta Air Lines sued it in October 2024 and that case is still in its reports. A company that sells safety can't afford big mistakes.
+K|china|About 65% of its sales come from the US. China is small.
+K|tariffs|It sells software, so import taxes touch only the computers it buys.
+K|ai|Hackers use AI too. That brings customers, but also attacks that nobody has seen before.
+K|rates_high|It has more cash than loans. Higher rates mostly make investors pay less for fast growing companies.
+K|rates_low|It would earn a little less on its $5.4B of cash.
+K|rare|Nothing to worry about here.
+K|comp|Microsoft and Palo Alto want the same customers. Buying Zscaler would add protection for networks.
+K|policy|Governments must still approve the purchase of Zscaler.
+K|recession|Companies save on protection last, but they take longer to sign.
+K|funding|It brings in more cash than it spends, and it pays for Zscaler with shares. That makes each old share a smaller piece.
+K|concentration|It has many customers in many countries. About 35% of sales come from outside the US.
+K|valuation|This is its biggest risk. The price is huge next to its profit, so a small disappointment can hurt a lot.
+@MS
+B|It Manages A Mountain Of Money|Customers have $10.5 trillion with Morgan Stanley, a record. In one quarter they brought $232B of new money.
+B|Steady Income, Not Only Trading|Looking after people's savings brought in a record $9.1B last quarter. It kept about 30¢ of every $1. That comes in good and bad months.
+B|Stock Trading Is On Fire|Helping big investors trade stocks brought in $5.8B last quarter, 41% more than a year ago. Profit in 12 months was $20.5B, up 26%.
+R|It Needs Good Markets|Its fees fall when stocks fall, and companies then delay deals. The stock is already 27% below its high of the last 12 months.
+R|The Trading Boom Can End|Stock trading was more than a quarter of sales last quarter. Such years don't repeat every time, and trading with bonds already fell.
+R|Higher Rates And AI Loans Worry Investors|The US central bank raised rates on December 9th, 2026 and expects two more raises in 2027. Investors also ask who pays back all the loans for AI data centers.
+K|china|It has offices in Hong Kong and helps with deals there. That is a small part.
+K|tariffs|Trade fights can delay deals, but it doesn't make goods itself.
+K|ai|AI companies need a lot of money, and that brings it deals. If the boom ends, those deals stop.
+K|rates_high|It earns a little more on loans and deposits, but stocks and deals can suffer.
+K|rates_low|It would earn less on customers' cash. More deals and higher stocks would balance a part.
+K|rare|Nothing to worry about here.
+K|comp|It fights with Goldman Sachs and JPMorgan for deals, and with cheap online brokers for savings.
+K|policy|The US regulator SEC punished it in December 2026 for mistakes in its trade reports. New rules on how much safety money banks need are still open.
+K|recession|This is its biggest risk. Falling markets cut its fees, its trading and its deals at the same time.
+K|funding|It has clearly more safety money than the rules ask for.
+K|concentration|Millions of savers and thousands of companies use it.
+K|valuation|The price is normal for a good bank, if markets stay kind.
+@AMGN
+B|Many Medicines Grow At Once|Its six most important products grew 27% together last quarter. They already bring in more than 70% of its product sales.
+B|A Heart Medicine Leads|Repatha lowers cholesterol. It sold $1.1B last quarter, 37% more than a year ago.
+B|A Weight Loss Shot Is Coming|MariTide could be taken once a month or even less often. Results from the late tests are expected in the first half of 2027.
+R|Cheap Copies Take Old Medicines|Its bone medicines Prolia and Xgeva sold 45% and 47% less last quarter, because cheaper copies are here. More medicines will lose protection later.
+R|The Government Cuts Prices|Medicare pays less for Enbrel since January 2026 and less for Otezla from January 2027. More medicines can follow.
+R|A Lot Hangs On One Test|The stock costs more than the average analyst thinks it is worth. If the weight loss shot disappoints, that hope disappears quickly.
+K|china|It sells some cancer medicines there with a partner. That is small.
+K|tariffs|The US put import taxes on some medicines in April 2026. It makes a lot in the US itself, but not everything.
+K|ai|AI helps it find new medicines faster. It is no danger today.
+K|rates_high|It owes $54.0B from buying other companies. It pays that back from its cash, but new loans cost more.
+K|rates_low|Nothing to worry about here.
+K|rare|Nothing to worry about here.
+K|comp|Cheap copies eat the old medicines, and Eli Lilly and Novo Nordisk are far ahead in weight loss.
+K|policy|Medicare now sets prices for some of its medicines, and the list gets longer each year.
+K|recession|People take their medicine in good and bad times.
+K|funding|It had $9.6B left in 12 months after all bills, and paid $5.4B of it as dividends.
+K|concentration|Three big wholesalers handle 77% of its sales. That is normal for US medicines, and behind them are very many patients.
+K|valuation|The stock is about 7% above the average target of analysts. Good news is already in the price.
+@AMAT
+B|No New Chips Without Its Machines|It builds machines that chip factories need. Sales grew 53% last quarter, to a record $10.4B.
+B|2027 Looks Even Better|It expects the world to spend over 30% more on such machines in 2027, and wants to grow faster than that.
+B|It Earns On Old Machines Too|Service and spare parts brought in a record $1.9B last quarter, 26% more than a year ago. Every machine it sells needs them for years.
+S|President Trump on the new China law, December 24th, 2026|https://journalarta.com/en/2026/12/25/trump-says-he-will-sign-china-chip-curbs-semiconductor-stocks-fall/
+R|China Can Be Closed|A new US law should cut sales of chip machines to China. President Trump said on December 24th, 2026 that he will sign it. China should be a little less than 25% of its sales in 2027.
+R|The Stock Has Fallen Very Hard|It is about 60% below its high of the last 12 months, although sales are at a record. Investors fear that the good years end.
+R|Chip Makers Buy In Waves|Three customers bring in 46% of sales. If they stop building factories, orders fall quickly.
+K|china|Almost a quarter of its sales is at risk if the new law is strict. In February 2026 it also had to pay the US $253 million for old deliveries to China.
+K|tariffs|Its machines have parts from many countries, so import taxes make them more expensive.
+K|ai|AI is the reason why factories are built so fast. If AI spending slows down, its orders do too.
+K|rates_high|It has more cash and short investments than loans.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs some rare materials from China, and China has limited their export before.
+K|comp|Lam Research, Tokyo Electron and Chinese makers want the same orders. Its wide choice of machines helps.
+K|policy|US export rules decide where it can sell. This is its biggest risk together with China.
+K|recession|Factories are delayed when people buy fewer phones and cars. Orders for AI chips soften that today.
+K|funding|It had $6.2B left in 12 months after all bills and investments.
+K|concentration|Three customers bring in about 20%, 15% and 11% of its sales.
+K|valuation|It costs about 15 times next year's expected profit. That is cheap only if the boom goes on.
+@WFC
+B|The Bank Is Growing Again|Loans and deposits both grew 11% in a year. It opened more than 660,000 new credit card accounts last quarter.
+B|It Costs Less To Run|It has 30% fewer employees than in 2020, and the number has fallen every quarter for six years. Profit per share grew 13% last quarter.
+B|A Low Price For Its Profit|It made $23.0B in 12 months and the stock costs about 11 times that. Many other companies cost twice as much.
+R|Fewer Buybacks|It spent $14.5B on its own shares in 12 months. In December 2026 it said it will do less, because its safety money is near the lowest level it wants. The stock fell 3% that day.
+R|More Money For Bad Loans|It put $1.0B aside last quarter for loans that may not be paid back, after $0.7B a year ago.
+R|Income Grows Slowly|Sales grew only 2% last quarter. More job cuts will also cost money at the end of 2026, before they save something.
+K|china|It is a US bank. This is very small.
+K|tariffs|It pays no import taxes, but some companies that borrow from it do.
+K|ai|AI can make a bank cheaper to run. It is no danger today.
+K|rates_high|It earns more on its loans, but customers want more for their savings, and some borrowers get into trouble.
+K|rates_low|It would earn less on its loans. That matters, because income from loans and deposits is more than half of its sales.
+K|rare|Nothing to worry about here.
+K|comp|JPMorgan and Bank of America are bigger and fight for the same customers.
+K|policy|New rules on how much safety money a bank needs can help or hurt its buybacks.
+K|recession|This is its biggest risk. When people lose jobs and companies close, loans are not paid back.
+K|funding|It has $1.5 trillion in deposits. Its safety money is above what the rules ask for, but near its own lowest goal.
+K|concentration|Millions of people and companies all over the US use it.
+K|valuation|About 11 times yearly profit is a low price, but it is low because investors expect slow growth.
+@LIN
+B|Factories Can't Run Without Its Gas|It makes oxygen, nitrogen and other gases for steel, chips, food and hospitals. Without them, its customers must stop working.
+B|New Plants Are Already Sold|It builds plants for $8B whose gas is promised to customers in contracts. That is growth you can almost see already.
+B|Prices Go Up, Profit Follows|It raised prices 3% last quarter and kept about 29¢ of every $1 before one-time costs. It also gave back $6.9B in 12 months in dividends and buybacks.
+R|Real Growth Is Small|Sales grew 9% last quarter, but customers took only 2% more. The rest came from prices, currencies and purchases.
+R|It Has To Repair Itself|Final profit fell 12% last quarter, because it paid for cutting costs. Its business with care for patients at home in the US is weak, and it is thinking about what to do with it.
+R|A High Price For A Calm Company|The stock costs 34 times its yearly profit. That is a lot for a company that grows this slowly.
+K|china|China is about 8% of sales. More factories there help, and a weak economy hurts.
+K|tariffs|It makes its gas near its customers, so little crosses a border. Its customers feel import taxes more.
+K|ai|Chip factories need its gases, so AI helps a little.
+K|rates_high|It owes $22.1B and builds many plants. Higher rates make that more expensive.
+K|rates_low|Nothing to worry about here.
+K|rare|It takes most of its gases out of the air. Only a few, like helium, are scarce.
+K|comp|Only a few companies in the world do this, and customers sign for many years.
+K|policy|Changes in support for clean energy can delay some of its big projects.
+K|recession|Factories use less gas when they make less. Long contracts and hospitals soften that.
+K|funding|It had $5.1B left in 12 months after all bills and new plants.
+K|concentration|It sells to very many customers in many countries.
+K|valuation|It costs 34 times its yearly profit, which leaves little room for a disappointment.
+@LRCX
+B|Memory Chips Need Its Machines|Its machines carve and coat the tiny layers inside chips. Sales grew 54% last quarter, to $8.2B.
+B|The Whole Field Is Growing|It expects the world to spend more than $200B on chip machines in 2027, after about $155B in 2026.
+B|Service Grows With Every Machine|Spare parts, upgrades and repairs should grow over 30% in 2026 and over 15% in 2027. That money also comes in when fewer new machines are sold.
+S|President Trump on the new China law, December 24th, 2026|https://journalarta.com/en/2026/12/25/trump-says-he-will-sign-china-chip-curbs-semiconductor-stocks-fall/
+R|More Than A Third Comes From China|China was 35% of sales last quarter. A new US law should cut such sales, and President Trump said on December 24th, 2026 that he will sign it.
+R|The Stock Lost More Than Half|It is about 59% below its high of the last 12 months, although business is at a record. Investors fear what comes after the boom.
+R|Its Customers Buy In Waves|A few giant chip makers decide everything. When they have enough machines, orders can fall for a year or more.
+K|china|This is its biggest risk. China was 35% of sales last quarter, and US rules can take away a big part.
+K|tariffs|Import taxes on steel and aluminum already made its machines more expensive to build.
+K|ai|AI needs a lot of memory, and memory makers buy its machines. If AI spending slows down, it feels that fast.
+K|rates_high|It has twice as much cash as loans.
+K|rates_low|Nothing to worry about here.
+K|rare|Some parts come from only one supplier, and some materials come from China.
+K|comp|Applied Materials and Tokyo Electron build similar machines. It is among the best in its own field.
+K|policy|US export rules decide where it can sell, and they are getting stricter.
+K|recession|People then buy fewer phones and PCs, and chip makers delay new factories.
+K|funding|It had $6.5B left in 12 months and has $7.4B in cash.
+K|concentration|It lives from a handful of giant chip makers. Losing one would hurt.
+K|valuation|The price has fallen a lot. It is cheap only if the good years go on.
+@SHOP
+B|The Engine Behind Online Shops|Stores on Shopify sold goods for $119B in one quarter. That is almost as much as in all of 2020. Its own sales grew 32%.
+B|A Record Black Friday|Stores on Shopify sold $18.1B on that long weekend, 24% more than a year ago.
+B|Ready For AI That Shops|Meta's new AI helper Muse pays with Shopify's payment button. Orders that come from AI are still few, but they grow very fast.
+S|Meta's AI helper pays with Shop Pay, December 7th, 2026|https://finance.yahoo.com/markets/stocks/articles/shopify-soars-9-meta-takes-154801267.html
+R|The Price Ran Ahead|The stock rose about 36% in one month, to $179.99 on December 24th, 2026. That is already the average target of analysts.
+R|It Keeps A Bit Less Of Every $1|Sales grew 32% last quarter, but what was left after direct costs grew only 28%. One reason is that the AI helper it gives its shops costs money to run.
+R|Small Shops Are Fragile|Many of its customers are small. When shoppers save money or import taxes go up, some of them close.
+K|china|Many shops sell goods that are made in China. If those get more expensive, they sell less.
+K|tariffs|Small shops that send goods across borders feel import taxes first. Fewer orders mean less money for Shopify.
+K|ai|AI helpers that shop could also send people to other places. Today they bring orders to its shops.
+K|rates_high|It has no debt, but shoppers spend less when loans are expensive.
+K|rates_low|It would earn a little less on its $4.8B of cash and investments.
+K|rare|It sells software. This doesn't matter.
+K|comp|Amazon, TikTok and other shop builders want the same stores. Its payment button helps it a lot.
+K|policy|Rules for payments and data differ in every country. That is work, but no big danger.
+K|recession|People then shop less, and small shops close first.
+K|funding|It had $2.7B left in 12 months after all bills and has no debt.
+K|concentration|Millions of stores in more than 175 countries use it.
+K|valuation|It costs over 11 times next year's expected sales. A small slowdown can hurt the stock a lot.

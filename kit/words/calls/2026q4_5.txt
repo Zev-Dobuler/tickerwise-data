@@ -1,0 +1,257 @@
+@MU
+R|g|Sales Grew Almost Five Times|Micron makes memory chips, the part of a computer that remembers things. It sold $63.6B in three months. A year ago it was $13.6B, and three months ago $54.2B.
+R|g|It Kept 87¢ Of Every $1|That is what was left after making the chips. A year ago it was 56¢. Memory is so scarce that prices went up far more than costs.
+R|g|Profit Of $47.2B|A year ago it was $5.2B. This includes $1.5B from investments in other companies.
+R|g|AI Computers Buy The Most|Data centers brought in $41.8B, about two thirds of all sales. Phones and PCs added $13.5B, cars and machines $8.3B.
+R|g|A Mountain Of Cash|Its business brought in $48.2B of cash, and it now has $119.2B in cash and investments. Customers also paid $13.7B in advance.
+C|Which Call This Is|Micron holds two calls on the same evening. We read the second one, where analysts ask the finance and operations bosses. The results come from its official report.
+C|Contracts That Last For Years|More than 80% of what it will make in this fiscal year is already promised to customers, and almost half of next year. Some contracts now run past 2030.
+C|Memory Should Stay Scarce|It expects the chips that computers work with to be harder to get in 2027 and 2028 than in 2026. For storage chips it is a little less sure: about as scarce as in 2026.
+C|Phones Are Weak|Phone sales fell by a high teens percentage in 2026. It expects them to grow again only in the second half of 2027.
+C|It Started Buying Its Own Shares|It spent $19B on them since December 9th. That is more than twice what it had bought in its whole history.
+C|What Analysts Worried About|Whether anyone can be sure about 2028 already, and why profit on every $1 stops rising although prices still go up. The answer: new factories, materials and bonuses cost more.
+D|JPMorgan|In June you said that all the extra cash would go back to shareholders over time. Why don't you say when and how fast anymore?|That it still expects to give back extra cash over time, but doesn't want to follow a formula.|There is a lot of cash. Without a formula, nobody knows how much of it comes back, or when.
+D|Goldman Sachs|How would a planned US law on chips and China change things for your rivals there?|That it doesn't comment on government policy.|Rivals with factories in China could make fewer or more chips because of it, and that moves prices.
+S|One straight answer: Wolfe asked how much of its sales the long contracts cover, because the number was missing. The finance chief gave it: a high 30s percentage, and more than before.
+W|About $25B for factories and machines in the first half of this fiscal year|Now about $24B|m|A Little Less
+W|Half of its sales under long contracts|A high 30s percentage so far|m|Still Open
+N|Sales of $66.5B to $69.5B this quarter
+N|About 87¢ kept of every $1 after making the chips, for the rest of this fiscal year
+N|A new factory in Idaho starts making chips in the middle of 2027
+N|Phone sales in the world grow again in the second half of 2027
+G|Sales, against last quarter|$54.2B|$63.6B|g
+G|Kept of every $1 after making the chips, against a year ago|56¢|86.7¢|g
+G|Cash from its business, against a year ago|$8.4B|$48.2B|g
+G|Money customers paid in advance, against last quarter|$12.9B|$26.6B|g
+E|What did not change: it can't make as much memory as its customers want.
+OK|41.8|20.9 plus 20.9 billion for the two data center parts, from the official report
+OK|66.5|68 minus 1.5 billion, official forecast
+OK|69.5|68 plus 1.5 billion, official forecast
+OK|1.5|gain on investments of 1,537 million, official report
+@V
+R|g|Sales Grew 13%|Visa took in $12.1B in three months. For the full fiscal year it was $46B, up 15%.
+R|g|People Paid 9% More With Visa|In the US it was 10% more. The soccer World Cup in July helped: in the host cities, visitors from abroad spent over 20% more with their cards.
+R|g|Payments Across Borders Grew 14%|That was more than two points faster than the quarter before. Travel grew 13% and online shopping in other countries 17%.
+R|g|The Extras Grew 31%|Protection against fraud, advice and marketing help for banks and stores brought in $4B. It is Visa's fastest growing part.
+R|g|Profit Of $6B|That is up from $5.1B a year ago. Profit per share grew 17%, a little more than expected, because it paid less tax.
+R|m|It Pays Banks More To Stay|Discounts and payments to banks and stores grew 21%, faster than sales. Visa signed several new contracts this summer.
+C|2027 Will Grow A Little More Slowly|It expects sales growth in the low double digits, after 15% this year. The World Cup is gone, and the second quarter will be the weakest.
+C|A Big Year For Contracts|About 25% of all payments on its network belong to contracts that must be signed again in 2027. In 2026 it was about 20%.
+C|AI Helpers That Pay For You|You can now let an AI helper shop and pay with your card. Visa has nearly 50 AI partners. The boss said several times that all of this is still very early.
+C|A Dividend Raise Of 16%|It also bought back $4B of its own shares this quarter and can still buy $24.4B more.
+C|What Analysts Worried About|Whether AI shopping helps or hurts Visa, how much the new contracts will cost, and why profit doesn't grow faster next year.
+D|Autonomous|How much of next year's growth comes from the new prices for safe digital card numbers?|That all price increases together should help about as much as in 2026. No number for this one.|Price increases are a big part of Visa's growth. It would help to know how much is new.
+D|Wells Fargo|Card spending in the US sped up. How much of that will last?|That jobs and wages are strong, but that it is too hard to tell how long it lasts and what is normal now.|If a part of it was only the World Cup and higher prices, growth will slow down again.
+S|One straight answer: Morgan Stanley asked if AI shopping will move sales in 2027. The boss said it stays very small next to the size of Visa.
+N|Sales growth in the low double digits in fiscal 2027
+N|Costs growing a little more slowly than sales in fiscal 2027
+N|Profit per share growing in the low double digits to low teens in fiscal 2027
+N|The purchase of BioCatch, which fights fraud, done by the end of March 2027
+G|Payments across borders, growth last quarter and now|About 12%|14%|g
+G|Contracts to be signed again, share of all payments, 2026 and 2027|20%|25%|m
+G|Sales, against a year ago|$10.7B|$12.1B|g
+E|What did not change: poorer customers did not spend less. All income groups grew about as fast as before.
+@JPM
+R|g|Profit Of $15.3B|That is 6% more than a year ago. The quarter before it was $21.2B, helped by unusually high income, so don't compare those two directly.
+R|g|Sales Grew 8%|JPMorgan took in $50.9B. It earned more from loans and deposits, from managing money and from trading.
+R|g|Stock Trading Jumped|Helping big investors trade stocks brought in 49% more than a year ago. Trading with bonds and similar things fell 4%.
+R|r|Costs Grew Faster Than Sales|They rose 12%, to $27.3B, for pay, new employees, marketing and technology.
+R|g|Fewer Bad Loans|It lost $2.2B on loans that people and companies didn't pay back, less than a year ago. It also put $0.5B aside for the future.
+R|m|A Loss On Bonds|It sold some bonds for $658 million less than it had paid. Without that, profit would have been about $0.5B higher.
+C|Almost No Buybacks|The bank bought back only about $1B of its shares. Dimon said it can now use the money better in its own business, and that shares are expensive.
+C|More Income From Loans In 2027|It expects about $107B next year, without its trading business. For this year it expects about $97B. Dimon added that this number is less certain than usual.
+C|Stricter With Loans|Dimon said some loan terms in the market have become too loose, and that the bank doesn't have to chase that.
+C|Careful With AI Helpers|It won't let just any outside AI program into the bank, because that is too risky. It is working on a safe way.
+C|Every Part Does Well At The Same Time|The finance chief said that this is not normal. Dimon added that nobody knows when it stops.
+C|What Analysts Worried About|Higher interest rates, AI programs that could move customers' money to other banks, and how much banks are lending for AI data centers.
+D|Wells Fargo|How much does AI already help JPMorgan? I can't see it in the results.|That it doesn't want to put a number on it anymore, and that you can't see it in the results yet.|AI costs money today. He was open about it, but we still don't know what comes back.
+D|KBW|Where are you lending less?|That he won't be very specific. He said it is getting a bit stricter with loans.|It would show where the bank sees trouble first.
+S|One straight answer: Truist asked what 2027 will cost. The finance chief said that the $114B most analysts expect is not far from the bank's own first estimate.
+W|About 3.2% of credit card loans not paid back in 2026|Still the plan|g|On Track
+N|About $28B of income from loans and deposits this quarter
+N|Costs of about $27.5B this quarter
+N|About $107B of income from loans and deposits in 2027, without trading
+N|Trading income falls from fall to winter, as it does in most years
+G|Profit, against a year ago|$14.4B|$15.3B|g
+G|Buying back its own shares, against a year ago|$8.3B|$1.1B|m
+G|Costs, against a year ago|$24.3B|$27.3B|r
+G|Safety cushion, for every $100 of risk, against last quarter|$14.20|$13.90|m
+E|What did not change: its goal of earning 17% a year on shareholders' money over good and bad years. Right now it earns 20%.
+OK|21.2|21.16 billion, our numbers
+OK|0.5|net reserve build of 539 million, rounded
+OK|24.3|27.3 minus the 3.0 billion increase, both on its slides
+OK|14.20|14.2% on its slides
+OK|13.90|13.9% on the call
+OK|97|97.2 billion on its slides
+OK|100|13.9% means 13.90 for every 100
+@AMD
+R|g|Sales Grew 45%|AMD makes chips for computers and AI. It sold $13.4B, more than it had promised.
+R|g|Chips For Data Centers Almost Doubled|They brought in $8.5B, up 97%. That is 64% of all sales, up from 47% a year ago.
+R|r|Game Consoles Fell 40%|Gaming brought in only $773 million. The consoles with its chips have been out for years, so fewer are made.
+R|m|PC Chips Slow Down|They still grew 7%, to $2.9B. But memory became expensive, so PCs cost more and people buy fewer.
+R|g|Profit Almost Doubled|Final profit was $2.4B, up from $1.2B. A paper cost of $1.1B held it down: big customers get AMD shares if they buy enough, and those became worth more.
+R|m|Little Cash Left|It put $3B more into its stock of chips and parts to be ready for next year. So only $554 million was left after all bills and investments.
+C|A Very Big Forecast For 2027|AMD expects sales to grow more than 80% next year. A year ago its plan for the coming years was less than half of that.
+C|Its New AI Computers Work|The first complete AI computers, called Helios, went to Anthropic, Meta, Microsoft, OpenAI and Oracle. This quarter AI chips should bring in more than normal server chips for the first time.
+C|Normal Server Chips Double Too|AI helpers need normal processors as well. AMD expects those sales to double in 2027.
+C|PCs And Games Get Worse First|It expects more than 20% less from them this quarter than in the last one.
+C|It Buys Two Companies|World Labs and Taalas, both in AI. The deals should close by the end of the year.
+C|What Analysts Worried About|Whether there are enough parts and electricity for this growth, if the big customers have the money, and if AMD keeps less of every $1.
+D|TD Cowen|Can you keep at least 55¢ of every $1 after making the chips through 2027?|That more goes to data centers, that it changes from quarter to quarter, and that profit in dollars will grow a lot. No yes or no.|The AI computers earn less on every $1 than the rest. The more AMD sells, the more this matters.
+D|Bank of America|How sure are you that your biggest customers have the money and the buildings for 2027?|That it plans together with them and knows which data centers the chips go to. She didn't speak about their money.|A few customers make up most of this growth. If one runs short of money, AMD feels it.
+S|One straight answer: TD Cowen asked how fast costs will grow in 2027. Less than half as fast as sales, said the finance chief.
+W|More than 70% growth in server chips in 2027|Raised to about 100%|g|Better
+W|More than 80% growth in server chips this quarter|They more than doubled|g|Beat It
+N|Sales of about $17B this quarter, give or take 3%
+N|Sales growth of more than 80% in 2027
+N|Data centers bring in more than 80% of sales in 2027
+N|About 55¢ kept of every $1 after making the chips this quarter
+G|Data center sales, against a year ago|$4.3B|$8.5B|g
+G|Gaming sales, against a year ago|$1.3B|$773 million|r
+G|Stock of chips and parts, against last quarter|$8.5B|$11.5B|m
+G|Loans, against last quarter|$3.2B|$7.1B|m
+E|What did not change: it still has more orders than it can fill.
+OK|1.3|Gaming a year ago, on its slides
+OK|4.3|Data center sales a year ago, on its slides
+OK|8.5|Data center sales 8.5 billion; inventories 8,468 million, on its slides
+OK|3.2|total debt 3,226 million last quarter, on its slides
+@XOM
+R|g|Profit Doubled|ExxonMobil made $15.4B, up from $7.5B a year ago. The conflict in the Middle East made oil, gas and diesel scarce and expensive.
+R|g|Sales Grew 33%|It took in $113.2B, up from $85.3B a year ago. Higher prices helped a lot.
+R|g|Refineries Ran At Full Speed|They turn oil into fuel, and they worked harder than ever before, leaving out the Middle East. It makes about 1.1 million barrels of diesel a day.
+R|g|Debt Goes Down|Its business brought in $25.7B of cash. After subtracting its cash, it owes over $9B less than three months ago.
+R|g|$9.4B For Shareholders|That is dividends and buybacks together. The dividend goes up 4%, the 44th yearly raise in a row.
+R|m|The Conflict Also Costs It Oil|It loses about 350,000 barrels a day, mostly gas from Qatar, where facilities were damaged.
+C|No Quick End To Scarce Fuel|The boss thinks it takes well through next year until fuel markets get close to normal, and maybe longer.
+C|Buybacks Of $20B In 2027|The same as now, if the market stays reasonable. He said the company doesn't pull back in bad years and uses its strong finances then.
+C|More Gas From Africa And Asia|It takes a bigger part of projects in Mozambique and Papua New Guinea and wants to run them itself.
+C|More New Oil From Guyana|A fifth project there should start by the end of December. One billion barrels have already come out in 11 years.
+C|Don't Believe Everything About Venezuela|The boss said the news is too excited. Laws and protection for investors must change first, and Exxon is not in a hurry.
+C|What Analysts Worried About|How long these high profits last, what happens to buybacks when oil is cheap again, and where growth comes from after 2030.
+D|Barclays|How much more oil can you get with new methods for wells that already gave their first oil?|That it is important, that the team is excited, and that it helps mostly after 2030. No size.|Exxon wants to get twice as much oil out of these fields. This is a big part of that plan.
+S|One straight answer: UBS asked when fuel prices calm down. The boss named what has to happen first, then gave his guess: not before well into next year.
+W|$20B a year in lower costs by 2030, compared with 2019|$16.9B so far|g|On Track
+N|About $20B of buybacks in 2027
+N|A final decision on the big gas project in Mozambique by the end of 2026
+N|The second part of its Texas gas export plant mostly built by December, the third in the middle of 2027
+N|Automatic drilling machines are about 25% of its fleet in Texas next year and half by 2028
+G|Profit, against a year ago|$7.5B|$15.4B|g
+G|Cash from its business, against a year ago|$14.8B|$25.7B|g
+G|Loans, against a year ago|$42B|$34.2B|g
+E|What did not change: it still buys back about $20B of its shares a year.
+OK|7.5|7.55 billion, our numbers
+OK|42|long-term 32.82 plus short-term 9.21 billion, our numbers
+OK|34.2|long-term 29.73 plus short-term 4.52 billion, our numbers
+OK|350,000|350 KBD in the call
+@JNJ
+R|g|Sales Grew 6%|Johnson & Johnson sold $25.4B, without counting currency moves. Medicines did very well, medical devices did not.
+R|r|Almost No Profit Left|Only $0.2B, after $5.2B a year ago. It set money aside to end lawsuits about its baby powder, and it paid for new medicines that are still being developed. Together that cost about $7B.
+R|g|New Medicines Grow Fast|Tremfya, for skin and gut diseases, grew 68%. Rybrevant, for lung cancer, grew 64%. All cancer medicines together grew about 17%.
+R|r|An Old Star Fades|Stelara sold 54% less, because cheaper copies are here.
+R|r|Medical Devices Disappoint|They grew only 2.5%, to $8.6B. Tools for operations fell 1%, because of price rules in China and trouble in the Middle East. The company said it was below its own standard.
+R|g|Plenty Of Cash|More than $6B was left after bills and investments.
+C|A Way Out Of The Powder Lawsuits|It offers $5.5B to end the claims about ovarian cancer. At least 95% of the people must say yes, and it says it is getting there.
+C|A New Pill Has A Strong Start|Icotyde treats a skin disease. More than 20,000 patients started in the first months. It expects this to become one of its biggest medicines.
+C|It Raised Its Forecast Again|It now expects about $100.7B in sales in 2026, without currency moves. That would be the first time above $100B.
+C|It Splits Off Its Bone Business|Artificial knees and hips become a separate company by the middle of 2027.
+C|A Robot For Operations|Ottava got its approval in the US. It should bring in real money only by the end of the decade.
+C|What Analysts Worried About|How big Icotyde can get, and why medical devices are so weak.
+D|Guggenheim|How much did you sell of the new pill Icotyde?|That it hasn't shared the number and is confident that it will do so next year.|It is the most important new product. Patients are counted, but we don't know what they bring in.
+D|Raymond James|How much did the Middle East and the price rules in China cost the device business?|What went wrong, and that much of it should come back later. No number.|Without it, you can't tell if the weakness is bad luck or something deeper.
+D|JPMorgan|Could Icotyde become much bigger than $10B a year?|That it will be one of the largest medicines in the company. No yes or no.|Much of the promise of faster growth depends on it.
+S|One straight answer: Goldman Sachs asked if the promise of double-digit growth needs new purchases. No, said the finance chief, it doesn't count on any.
+W|More than $100B of sales in 2026|Still the plan|g|On Track
+W|Keep 0.75¢ less of every $1 in 2026, because of two deals|Now only 0.6¢ less|g|Better
+N|Sales growth of 6.7% to 7.1% in 2026, without currency moves
+N|Profit of $11.05 to $11.15 a share in 2026, before one-time costs
+N|About $21B of cash left after bills and investments in 2026
+N|First sales numbers for Icotyde next year
+G|Final profit, against a year ago|$5.2B|$0.2B|r
+G|Sales of medical devices, growth in the US and abroad|4.8%|0.1%|m
+G|Sales, against a year ago|$24B|$25.4B|g
+E|What did not change: it still promises double-digit growth by the end of the decade.
+OK|0.75|75 basis points in the call
+OK|0.6|60 basis points in the call
+OK|5.2|5.15 billion, our numbers
+OK|64|63.5%, rounded in the call
+@MA
+R|g|Sales Grew 14%|Mastercard took in $9.8B. That is more than it had expected. A part of it came early and will be missing next quarter.
+R|g|People Paid 7% More With Mastercard|In the US it was 6% more, and 8% in the rest of the world. Paying with a tap is now normal: 81% of payments in stores.
+R|g|Payments Across Borders Grew 11%|That includes travel and online shopping. A new customs fee in Europe slowed down online orders between countries there.
+R|g|The Extras Grew 19%|Security, data and marketing help for banks and stores grow faster than the card business, which grew 11%.
+R|g|Profit Of $4.6B|A year ago it was $3.9B. It kept about 60¢ of every $1 after running costs.
+R|g|$3B Of Buybacks|It bought its own shares in the quarter, and $648 million more in October.
+C|AI Helpers That Shop|The boss calls them the next step of online shopping. He wants them to pay with safe digital card numbers all the way, not with throwaway card numbers.
+C|A New Bank In India|HDFC, the largest private bank there with over 100 million customers, will work with Mastercard.
+C|It Bought A Company For Digital Dollars|BVNK moves money with stablecoins, which are digital dollars. The purchase closed in August. It is still small.
+C|Shoppers Stay Strong|The start of October looked like the quarter before. More expensive gas also lifts card spending.
+C|What Analysts Worried About|Who wins when AI does the shopping, how long price increases can carry growth, and what 2027 brings.
+D|Rothschild|How many of your contracts with banks come up for renewal in 2027?|Why discounts for banks are a useful tool, and that they will be higher next quarter. Nothing about how many contracts.|Every renewal can cost more. Visa gave its number for 2027, Mastercard didn't.
+S|One straight answer: JPMorgan asked if something in the strong growth happens only once. Yes, said the new finance chief. Some projects and contracts moved from next quarter into this one.
+W|Sales growth in 2026 at the high end of the low double digits|Still the plan|g|On Track
+N|Sales growth at the high end of the low double digits next quarter, without currency moves
+N|Higher discounts for banks and stores next quarter
+N|A forecast for 2027 comes with the next results
+G|Online shopping across borders, growth last quarter and now|20%|15%|m
+G|Sales, against a year ago|$8.6B|$9.8B|g
+G|Profit, against a year ago|$3.9B|$4.6B|g
+G|Taps, share of payments in stores, against a year ago|76%|81%|g
+E|What did not change: card spending grows about as fast as in the quarter before.
+OK|60|5.86 of 9.81 billion, our numbers
+OK|76|81 minus 5 points, both from the call
+@ASML
+R|g|A Record Quarter|ASML builds the machines that print computer chips. It sold €11.7B, close to the top of its forecast.
+R|g|Its Best Machines Sell Best|The most modern ones, called EUV, brought in €4.1B. Older types added €4.3B.
+R|g|Upgrades Bring Extra Money|Service and upgrades for machines at customers brought in €3.3B, almost €0.4B more than it had promised.
+R|g|It Kept 57.5¢ Of Every €1|That is what was left after building the machines, more than it had expected.
+R|g|Profit Of €5B|About €0.5B of that is only on paper. Its share in the AI company Mistral became worth more.
+R|g|Customers Pay In Advance|€11.4B of cash was left after bills and investments, because customers must pay a part when they order.
+C|It Can't Build Enough|ASML says the machines it plans for 2027 and 2028 will not be enough for all customers. It now looks at growing even more than 30% in 2028.
+C|Prices Go Up|It agreed on higher prices for its most important machines. You see a little in 2027 and all of it from 2028. It doesn't want to do that every year.
+C|Orders Far Into The Future|Customers already order for 2028 and ask about 2029 and 2030.
+C|China Stays Important|About 20% of sales in 2026. The finance chief expects strong demand there in 2027 too.
+C|The Next Kind Of Machine|Samsung wants to use the newest and most expensive type for real production in 2028, and TSMC in 2030.
+C|What Analysts Worried About|If the orders are real or if customers order too much out of fear, how fast ASML can build, and China.
+D|TD Cowen|Could you build 140 or 150 of your best machines in 2028 if customers want them?|How it gets faster, and that its key supplier Zeiss is not holding it back. No yes or no.|How many machines it can build decides how much it can sell. Demand is not the problem.
+D|UBS|Will you ship ten or more of your newest machines a year from 2028?|That the number will grow every year. No number.|They are its most expensive machines. For now there are only a few.
+S|One straight answer: Berenberg asked if prices now go up every year. No, said the finance chief, that is not the plan.
+W|About €2.9B from service and upgrades this quarter|€3.3B|g|Beat It
+W|Look at building 30% more machines in 2028|Now looks at more than 30%|g|Better
+W|About 20% of 2026 sales from China|Still the plan|g|On Track
+N|Sales of €14.2B to €15.2B next quarter
+N|Sales of €44B to €45B in 2026
+N|About 65 of its best machines in 2026, and 30% more in 2027
+N|A faster model of its best machine from the beginning of 2027
+G|Best machines (EUV) in a year, 2025 and 2026|44|65|g
+G|Chips printed per hour, today's best model and the next one|230 wafers|260 wafers|g
+G|Kept of every €1 after building the machines, this quarter and forecast for the next|57.5¢|57¢|m
+E|What did not change: chips for AI are scarce, and its customers expect that at least through 2028.
+OK|2.9|3.3 minus almost 0.4 billion, both from the call
+@CSCO
+R|g|Sales Grew 24%|Cisco makes the equipment that connects computers. It sold $18.5B, a record, and its fastest growth in over 15 years.
+R|g|Network Equipment Grew 43%|Data centers for AI need a lot of it. Offices also replace old equipment.
+R|g|Profit Of $4.6B|That is up from $2.9B a year ago.
+R|m|It Keeps A Little Less|After making the products it kept 65.6¢ of every $1, 2.5¢ less than a year ago. Memory chips became expensive, and equipment earns less than software.
+R|m|Security And Service Are Slower|Security products grew 7%. Service grew only 1%.
+R|g|Orders Point Up|New orders grew 21%. Without the AI giants it was 14%.
+C|It Raised Its Forecast By $2.5B|It now expects $74.8B to $75.8B in this fiscal year. That is about 19% growth, after 12% last year.
+C|More From The AI Giants|It expects $9B from the companies with the biggest data centers, more than twice as much as last year.
+C|Office Networks Are Only Starting|Only 9% of the office switches it sold this quarter were from the new generation. So most customers still have to change.
+C|Careful With Young AI Companies|Business with smaller companies that rent out AI computers is not important for Cisco, and it watches if they can pay.
+C|Fewer People, More Sales|Every employee now has an AI helper. The number of employees fell a little while sales jump.
+C|What Analysts Worried About|If this is a short boom or lasts for years, what expensive parts do to profit, and new US rules against data centers.
+D|Evercore|Sales should speed up in the second half of the year. Why does profit per share hardly grow then?|That the comparison is harder and it sees less far, and that the full year is much better than the last one.|The forecast has a small weak spot there, and he didn't say why.
+D|Raymond James|How do sales to the AI giants split between the different kinds of equipment?|That he doesn't have the exact split and that Cisco doesn't share it. About half is optics and half is complete systems.|It would show where Cisco really wins against its rivals.
+S|One straight answer: Raymond James asked how much growth comes from higher prices. About 5 points for the full year, said the finance chief.
+W|$7.5B from the AI giants this fiscal year|Raised to $9B|g|Better
+W|Its own chips in all office products by fiscal 2029|Still the plan|g|On Track
+N|Sales of $18B to $18.2B this quarter
+N|Sales of $74.8B to $75.8B this fiscal year
+N|Profit of $5.47 to $5.53 a share this fiscal year, before some costs
+N|$9B from the AI giants this fiscal year
+G|AI giants, share of all sales, last fiscal year and this one|6%|12%|g
+G|Kept of every $1 after making the products, against a year ago|68.1¢|65.6¢|r
+G|Sales, against a year ago|$14.9B|$18.5B|g
+E|What did not change: it gave almost all the extra cash back to shareholders, $3.7B this quarter.
+OK|2.5|250 basis points in the call
+OK|68.1|65.6 plus 2.5 points, both from the call

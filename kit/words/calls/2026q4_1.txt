@@ -1,0 +1,54 @@
+@NKE
+R|r|Sales Fell 11%|Nike sold $11B, 11% less than a year earlier. It had warned that this would happen, and it still hurts.
+R|r|China Dropped By About A Third|Sales in Greater China fell 32%, not counting currency moves. That pulled the whole company down.
+R|r|Old Favorites Are Tired|Nike's street shoes fell 16% and Jordan 13%. Nike is taking old models out of stores on purpose.
+R|g|It Kept A Little More Of Each $1|It kept 40.8¢ of every $1 after making its products, 0.2¢ more than a year before, partly thanks to lower import taxes.
+R|m|It Cut Its Own Costs|Running costs fell 9%, in part because it spent less on ads. That helps profit now. A brand can't save on ads forever.
+R|m|What Was Left|$820M before interest and taxes, or 7.4¢ of every $1 it sold.
+C|The Bad Year Is Going As Planned|Nike repeated its forecast for this fiscal year: sales down by a high single digit percentage, and profit of 1.15 to 1.35 dollars a share.
+C|It Asks For Patience|The pressure on sales will last through this fiscal year and into the next one. The real goals are for 2031: 5 billion dollars more in sales and profit of 3 to 3.50 dollars a share.
+C|China Is Being Rebuilt|Leave China out, and Nike says its real sports products grew. A clean-up of its Chinese online stores is still coming.
+C|A Big Savings Plan|A program called Pace should save 2.5 billion dollars a year by 2031. Most of it comes in 2029 and 2030, and it costs 1.3 billion dollars first.
+C|Late Ships|Shipping delays at ports will cost it several hundred million dollars of sales, mostly in North America.
+C|What Analysts Worried About|Most questions were about the same thing: how long the clean-up of China and Jordan will take. Nike did not give an end date.
+D|Goldman Sachs|How did Jordan do in North America, and how much less will you send to stores?|That it won't go into that detail. It is pulling back on purpose, and North America is hit the most.|Jordan is one of its biggest names in America. Without numbers, you can't see how deep the hole is.
+D|Bernstein|What do you see in orders that makes you sure things will get better in the second half?|That the forecast was built with risks in mind. It said nothing about the orders themselves.|The full-year forecast needs smaller drops soon. Orders from stores would show if that is happening.
+D|Bank of America|Are the cuts in what stores receive enough, or is there more to do?|That results will be uneven for a while, and that North America is its biggest chance to grow.|Stores full of old shoes mean more discounts, and those hurt the brand.
+S|One straight answer: asked about late shipments and a tax cost in China, the finance chief gave numbers for both.
+W|Sales down by a high single digit this fiscal year|Still the plan. This quarter was down 11%|m|On Track
+W|China results in line with its plan|Down 32%, and Nike says it expected that|m|As Warned
+N|Sales down by a high single digit percentage this fiscal year
+N|Profit of $1.15 to $1.35 a share, before one-time costs
+N|About 6¢ of profit from every $1 it sells this fiscal year
+G|Sales against a year ago|Down 4%|Down 11%|r
+G|Kept of every $1 after making its products|42.8¢|40.8¢|r
+G|Its forecast for the year|Profit of $1.15 to $1.35|The same|m
+E|What did not change: Nike still calls this fiscal year and the next one years of investment, so don't expect quick growth.
+@ORCL
+R|g|Sales Jumped 38%|Oracle sold $22.1B, nearly $1B more than it had promised three months earlier.
+R|g|Renting Out Computers Is Booming|That part grew 146%, to $10B. It grew 121% the quarter before, so it is still speeding up.
+R|g|Profit Grew Too|Operating profit rose 57%, to $7.4B.
+R|r|A Lot More Went Out Than Came In|It spent $31B on data centers in three months. After that, $24.4B more had gone out than came in.
+R|m|The Order Book Shrank|Signed orders fell by $26B in three months, to $638B. Oracle removed some contracts because of new rules, some of them tied to China.
+R|m|It Sold New Shares|It raised about $10B with new shares and $10B with loans. More shares means each one owns a little less.
+C|New Data Centers Opened Early|Its giant site in Abilene, Texas is finished, ahead of schedule. That is the main reason sales beat the forecast.
+C|It Says The Money Is Taken Care Of|Oracle says it has all the money it needs for its plans through its 2030 fiscal year, not counting old loans it must renew.
+C|Customers Help To Pay|About half of the upfront bill is delayed or paid by others: 40 billion dollars prepaid by customers, 45 billion in hardware they bring themselves and 25 billion in credit from suppliers.
+C|Spare Cash Must Wait|It expects to spend about 5 billion dollars more than it makes in the next two quarters. Spare cash should return in the first half of 2028.
+C|Next Quarter|It expects sales to grow 36 to 40 percent. It will keep a little less of each dollar, because a new project in Texas is starting.
+C|What Analysts Worried About|The order book and OpenAI. Three analysts asked why orders fell or changed, and one asked how sure Oracle is about OpenAI.
+D|Wells Fargo|How sure are you that OpenAI will keep paying for what it ordered?|That the relationship is great, that OpenAI makes better and better models, and that other customers want the space too.|OpenAI is a very large part of the orders. Oracle gave no number for how large.
+D|Deutsche Bank|How big are the risks at the sites in New Mexico and Wisconsin?|That New Mexico has been trickier and that it follows several options. It did not put a number on a delay.|A site that opens late brings in no sales, but its loans still cost money.
+D|Guggenheim|You beat your goal by so much. Why didn't you raise the forecast for the year?|That $90B always had a plus behind it, and that everything is on track.|It may be careful, or it may expect a slower second half. You can't tell from the answer.
+S|One straight answer: Evercore asked if contracts had been canceled. Oracle said yes, because of new rules, and that it has already sold that space again.
+W|Sales in the quarter about $1B lower|$22.1B|g|Beat It
+W|$90B to $95B for data centers this fiscal year|Kept, though more of it was spent early|g|On Track
+W|Finish raising money for its plan|$20B raised, the last step it had announced|g|Kept It
+N|Sales up 36% to 40% next quarter
+N|More than $90B of sales this fiscal year
+N|About $5B more spent than earned in the next two quarters together
+N|Spare cash again in the first half of 2028
+G|Growth in renting out computers|121%|146%|g
+G|Signed orders|$664B|$638B|r
+E|What did not change: it still expects $225B or more of sales in its 2030 fiscal year.
+OK|664|638 plus the 26 billion decline, both from the call

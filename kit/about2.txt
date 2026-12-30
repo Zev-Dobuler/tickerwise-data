@@ -1,0 +1,401 @@
+KDP|Keurig Dr Pepper makes Dr Pepper, 7UP, Snapple and Keurig coffee machines and pods.|It bought the coffee company JDE Peet's and plans to split drinks and coffee into two companies.
+KEY|KeyCorp is a regional bank based in Cleveland.|It earns from loans to people and businesses and from advising companies.
+KEYS|Keysight makes instruments that engineers use to test phones, chips, cars and networks.|If something electronic is new, it was probably tested on its machines.
+KHC|Kraft Heinz makes ketchup, mac and cheese, Philadelphia cream cheese and Oscar Mayer meats.|Sales have been shrinking as shoppers choose cheaper or fresher food. Berkshire Hathaway has been its largest owner.
+KIM|Kimco owns open-air shopping centers, most with a supermarket.|It lives from rent, and food stores keep shoppers coming.
+KKR|KKR buys companies, buildings and roads with money from pension funds and other investors.|It earns yearly fees and a share of the profits, and it owns the insurer Global Atlantic.
+KLAC|KLA makes machines that find tiny mistakes while computer chips are being made.|Chip factories can't run without them, and the harder chips get, the more they need.
+KMB|Kimberly-Clark makes Huggies, Kleenex, Cottonelle and Kotex.|It agreed to buy Kenvue, the maker of Tylenol, in a very large deal.
+KMI|Kinder Morgan owns natural gas pipelines that carry about 40% of the gas used in the US.|Customers pay for the space on long contracts, whatever the gas price is.
+KMX|CarMax sells used cars at fixed prices and lends money to buyers.|High car prices and interest rates make people wait.
+KO|Coca-Cola owns Coke, Sprite, Fanta, Dasani, Minute Maid and Costa Coffee.|It makes the syrup and does the advertising, while local partners fill the bottles. It has raised its dividend for more than 60 years.
+KR|Kroger is one of the largest supermarket chains in the US, with names such as Ralphs and Fred Meyer.|It also has pharmacies and gas stations.
+KRMN|Karman makes parts for missiles, rockets and spacecraft.|It sells to the large defense companies and rocket makers that build the finished product.
+KTOS|Kratos makes low-cost jet drones, rocket engines and satellite equipment for the military.|Its Valkyrie drone is built to fly next to fighter jets.
+L|Loews is a holding company run by the Tisch family.|It owns most of the insurer CNA, gas pipelines and Loews hotels.
+LDOS|Leidos builds technology for the US military, health agencies and airports.|Nearly all of its money comes from government contracts.
+LEN|Lennar is one of the two largest home builders in the US.|It often lowers mortgage payments for buyers to keep selling, which cuts its profit.
+LEVI|Levi Strauss makes the jeans that carry its name.|It sells more and more through its own stores and website.
+LH|Labcorp runs blood tests and other lab tests for doctors and patients.|It also tests samples for companies that develop new medicines.
+LHX|L3Harris makes radios, sensors, satellites and rocket engines for the military.|The US government is its largest customer.
+LI|Li Auto makes large family cars in China that run on batteries with a small gas engine as backup.|It now sells fully electric cars too, in a market with fierce price wars.
+LII|Lennox makes air conditioners and heaters for homes and businesses.|Most sales come from replacing old units.
+LIN|Linde is the largest maker of industrial gases such as oxygen, nitrogen and hydrogen.|Hospitals, chip factories and steel mills need them every day, on long contracts.
+LITE|Lumentum makes lasers and optical parts that move data as light.|AI data centers have become its main source of growth.
+LLY|Eli Lilly makes Mounjaro for diabetes and Zepbound for weight loss.|These drugs made it the most valuable drug company in the world. It also treats cancer and Alzheimer's.
+LMT|Lockheed Martin makes the F-35 fighter jet, missiles and satellites.|It is the largest defense company in the world, and the US government is its main customer.
+LNG|Cheniere cools natural gas into a liquid and ships it around the world.|It is the largest US exporter, and most of its gas is sold on long contracts.
+LNT|Alliant Energy brings electricity and gas to homes in Iowa and Wisconsin.|Regulators set its prices, and new data centers in its area need a lot of power.
+LOW|Lowe's sells tools, appliances, paint and wood for homes.|It is the second-largest home improvement chain after Home Depot.
+LRCX|Lam Research makes machines that carve and coat the tiny layers on computer chips.|Memory chip makers such as Samsung, SK Hynix and Micron are big customers.
+LSCC|Lattice makes small, low-power chips that customers can program themselves.|They are used in servers, factories and cars.
+LULU|lululemon makes yoga pants and other sports clothes at high prices.|Growth in the US has slowed, while China is growing fast.
+LUMN|Lumen owns a huge network of fiber cables across the US.|It sells connections to businesses and AI companies, and it carries a lot of debt.
+LUNR|Intuitive Machines builds landers and services for the Moon, mostly for NASA.|It landed the first private spacecraft on the Moon in 2024.
+LUV|Southwest Airlines flies mostly inside the US with one type of plane.|It gave up free bags and open seating to earn more.
+LVS|Las Vegas Sands runs casino resorts in Macau and Singapore.|Despite its name, it no longer owns anything in Las Vegas.
+LW|Lamb Weston makes frozen french fries for restaurants and stores.|McDonald's is one of its largest customers.
+LYB|LyondellBasell makes plastics and chemicals used in packaging, cars and pipes.|Too much plastic in the world has pushed down prices and its profit.
+LYFT|Lyft is the second-largest ride-hailing app in the US, after Uber.|It takes a cut of each ride and also works in Canada and Europe.
+LYV|Live Nation organizes concerts and owns Ticketmaster.|The US government has sued it for having too much power over the market.
+MA|Mastercard runs the network that moves card payments between banks and shops.|It doesn't lend money. It earns a tiny fee each time a card is used.
+MAA|Mid-America Apartment owns about 100,000 apartments in the South.|Many new buildings in its cities have kept rents from rising much.
+MANH|Manhattan Associates makes software that runs warehouses and online orders for large stores.|Customers pay a subscription.
+MAR|Marriott is the largest hotel company in the world, with brands from Ritz-Carlton to Courtyard.|It owns few hotels. Owners pay it fees to use its names and booking system.
+MAS|Masco makes Delta faucets, Behr paint and other home products.|Home Depot is its largest customer.
+MCD|McDonald's is the largest burger chain in the world.|Other owners run about 95% of the restaurants and pay it rent and a share of sales.
+MCHP|Microchip makes small, simple chips that control everything from washing machines to cars.|It has a very large number of customers, and none of them is too important.
+MCK|McKesson delivers about a third of the medicines used in North America.|It keeps only a very small part of each dollar, but the amounts are huge.
+MCO|Moody's gives grades that show how likely companies and countries are to pay back their debts.|It also sells data and software about risk.
+MDB|MongoDB makes a database that software developers use to store information for their apps.|Most of its money comes from Atlas, which runs in the cloud.
+MDLN|Medline makes and delivers gloves, gowns and other medical supplies to hospitals.|It is one of the largest suppliers in the US and joined the stock market in December 2025.
+MDLZ|Mondelez makes Oreo, Cadbury, Ritz, Milka and other snacks.|Most of its sales are outside the US, and the price of cocoa matters a lot.
+MDT|Medtronic makes heart devices, surgical tools and spine implants.|It is one of the largest medical device companies and has raised its dividend for more than 45 years.
+MELI|MercadoLibre runs the largest online store in Latin America.|It also owns Mercado Pago, which offers payments, cards and loans.
+MET|MetLife sells life insurance and benefits, mostly through employers.|It works in more than 40 countries.
+META|Meta owns Facebook, Instagram and WhatsApp.|Almost all of its money comes from ads, and it is spending enormous amounts on AI.
+MFG|Mizuho is the third-largest bank in Japan.|It is growing in the US, where it bought the advisory firm Greenhill in 2023.
+MGM|MGM Resorts runs casinos and hotels, including Bellagio and MGM Grand in Las Vegas.|It also has casinos in Macau and owns half of the betting app BetMGM.
+MKC|McCormick is the largest spice company in the world.|It also owns French's mustard, Frank's RedHot and Cholula.
+MKL|Markel sells insurance for unusual risks.|It invests the money in stocks and also owns a group of private businesses, a bit like a small Berkshire Hathaway.
+MLM|Martin Marietta sells crushed stone, sand and gravel for roads and buildings.|Stone is heavy and costly to move, so the nearest quarry usually wins.
+MMM|3M makes Post-it notes, Scotch tape, and thousands of products for factories and safety.|It has paid billions to settle lawsuits over chemicals and army earplugs.
+MNDY|monday.com makes software that helps teams plan and track their work.|Companies pay for each user. It is based in Israel.
+MNSO|MINISO sells toys, gifts and small home goods in thousands of stores in China and abroad.|Many products carry well-known characters.
+MNST|Monster makes energy drinks.|Coca-Cola delivers them to stores around the world and owns part of the company.
+MNTS|Momentus is a very small company that moves and hosts satellites in space.|It has little money and often sells new shares to survive.
+MO|Altria sells Marlboro cigarettes in the US.|Fewer people smoke each year, so it raises prices, and it pays a high dividend.
+MOG-A|Moog makes the systems that move and steer planes, missiles and satellites.|It sells to Boeing, Airbus and the military.
+MOH|Molina runs health plans for people on Medicaid, Medicare and Obamacare.|Government payments decide how much it can earn.
+MORN|Morningstar rates funds and sells investment data.|It also owns PitchBook, which tracks private companies.
+MOS|Mosaic mines and sells phosphate and potash, two important fertilizers.|Its profit follows crop and fertilizer prices.
+MP|MP Materials runs the only large rare earth mine in the US.|It is building factories for the strong magnets used in cars and weapons. The US military is its largest owner.
+MPC|Marathon Petroleum is the largest US company that turns crude oil into gasoline and diesel.|It also owns most of the pipeline company MPLX.
+MPLX|MPLX owns pipelines and plants for oil and natural gas.|Its main customer and owner is Marathon Petroleum, and it pays out most of its cash.
+MPWR|Monolithic Power makes chips that control the flow of electricity inside electronics.|AI servers, cars and laptops use them.
+MRK|Merck makes Keytruda, one of the best-selling cancer medicines in the world.|Keytruda starts to lose its protection in 2028, so Merck is racing to replace it.
+MRNA|Moderna makes vaccines with a technology called mRNA.|Sales fell sharply after Covid, and it is now testing a cancer vaccine with Merck.
+MRSH|Marsh helps companies buy insurance and gives them advice on risk, health plans and business.|It is the largest insurance broker in the world and also owns Mercer and Oliver Wyman.
+MRVL|Marvell makes chips that move and store data in data centers.|It also helps cloud companies design their own AI chips.
+MS|Morgan Stanley manages money for wealthy people and advises companies on big deals.|Managing money brings in about half of its sales and is steadier than trading.
+MSCI|MSCI creates the stock lists, called indexes, that many ETFs copy.|It earns a small fee on the money that follows them.
+MSFT|Microsoft makes Windows, Office and the Azure cloud.|It also owns LinkedIn, GitHub and Xbox, and has a large share of OpenAI.
+MSI|Motorola Solutions makes radios, cameras and software for police and fire departments.|It has nothing to do with Motorola cell phones anymore.
+MSTR|Strategy owns more Bitcoin than any other company.|Its stock mostly follows the price of Bitcoin, and it keeps selling shares and debt to buy more.
+MTB|M&T is a regional bank in the Northeast.|It is known for lending carefully.
+MTCH|Match Group owns dating apps such as Tinder, Hinge and OkCupid.|It earns when users pay for extra features. Tinder is shrinking while Hinge grows.
+MTD|Mettler-Toledo makes very exact scales and instruments for labs, factories and stores.|Service and supplies bring in repeat income.
+MTSI|MACOM makes chips that handle fast signals for data centers, phone networks and defense.|It is based in Massachusetts.
+MTZ|MasTec builds power lines, pipelines, phone networks and clean energy projects.|It earns more when companies and utilities spend on building.
+MU|Micron makes memory chips for computers, phones and AI servers.|Its profit swings widely, because memory prices rise and fall quickly.
+MUFG|MUFG is the largest bank in Japan.|It owns about a fifth of the US bank Morgan Stanley and banks across Southeast Asia.
+MXL|MaxLinear designs chips for internet connections and data centers.|Other companies make the chips for it.
+NBIS|Nebius rents out AI computing power from its own data centers.|It came out of the Russian company Yandex and has very large contracts with Microsoft and Meta.
+NCLH|Norwegian Cruise Line runs three cruise brands: Norwegian, Oceania and Regent.|It carries more debt for its size than its rivals.
+NDAQ|Nasdaq runs the stock exchange that lists Apple, Microsoft and Nvidia.|It also sells data, indexes and software that fights financial crime.
+NDSN|Nordson makes machines that put exact amounts of glue, paint and other liquids in the right place.|They are used for packaging, medical products and electronics.
+NEE|NextEra owns Florida's largest power company.|It is also the largest builder of wind and solar power in the US.
+NEM|Newmont is the largest gold miner in the world.|Its profit follows the price of gold.
+NET|Cloudflare makes websites faster and protects them from attacks.|A large share of the internet passes through its network.
+NFLX|Netflix is the largest streaming service in the world, with more than 300 million paying homes.|It also sells a cheaper plan with ads and shows live events.
+NI|NiSource brings natural gas and electricity to homes in six states.|Regulators set its prices, and data centers in Indiana are adding demand.
+NIO|NIO makes electric cars in China and lets drivers swap an empty battery for a full one in minutes.|It has lost money for years in a very competitive market.
+NKE|Nike is the largest maker of sports shoes and clothes in the world.|It also owns Jordan and Converse, and has been trying to win back customers.
+NLY|Annaly borrows money to buy bundles of US home loans.|It pays most of what it earns as dividends, and changes in interest rates can hurt it quickly.
+NOC|Northrop Grumman makes the B-21 stealth bomber, missiles and space systems.|The US government is its main customer.
+NOW|ServiceNow makes software that handles everyday requests inside large companies, such as fixing a laptop.|Almost all customers renew their subscription.
+NRG|NRG sells electricity to homes and businesses, mostly in Texas.|It also owns power plants and Vivint smart home systems.
+NSC|Norfolk Southern runs trains in the eastern US.|Union Pacific has agreed to buy it to create the first railroad from coast to coast, if regulators allow it.
+NTAP|NetApp makes systems that store data for companies, in their own buildings and in the cloud.|It makes a lot of cash and grows slowly.
+NTES|NetEase makes video games in China, such as Fantasy Westward Journey and Marvel Rivals.|It also owns a music app and an online learning business.
+NTNX|Nutanix makes software that lets companies run their computers like a cloud.|It has been winning customers who are unhappy with VMware.
+NTRA|Natera makes blood tests that read tiny pieces of DNA.|They check babies before birth and show whether cancer has come back.
+NTRS|Northern Trust manages money for very wealthy families and holds investments for big funds.|It earns mostly fees.
+NTSK|Netskope protects companies' data when workers use the cloud and the web.|Customers pay a yearly subscription. It joined the stock market in 2025.
+NU|Nu runs Nubank, one of the largest online banks in the world, mostly in Brazil and Mexico.|It has no branches, so serving a customer costs it very little.
+NUE|Nucor is the largest steelmaker in the US.|It makes steel by melting old metal, which is cheaper and cleaner.
+NVO|Novo Nordisk is the Danish maker of Ozempic and Wegovy, for diabetes and weight loss.|It also makes a large part of the world's insulin.
+NVR|NVR builds homes under the name Ryan Homes.|It usually buys land only when a buyer is ready, which lowers its risk.
+NVS|Novartis is a Swiss drug maker with medicines for the heart, cancer and immune diseases.|It split off its business in cheap copies of drugs, Sandoz, in 2023.
+NVT|nVent makes boxes, cables and cooling systems that protect electrical equipment.|Liquid cooling for AI data centers is its fastest-growing part.
+NVTS|Navitas makes small power chips from new materials that waste less electricity.|It is small, loses money and hopes to win business from AI data centers.
+NWSA|News Corp owns The Wall Street Journal, the book company HarperCollins and Realtor.com.|The Murdoch family controls it.
+NXPI|NXP makes chips for cars, phones and smart cards.|More than half of its sales come from carmakers.
+NYT|The New York Times sells news, games such as Wordle, recipes and sports online.|More than 12 million people pay for a subscription.
+O|Realty Income owns more than 15,000 buildings rented to stores such as Dollar General and 7-Eleven.|It pays its dividend every month.
+OC|Owens Corning makes roof shingles, insulation and doors for homes.|New roofs after storms bring in a lot of its sales.
+ODFL|Old Dominion carries loads that share a truck with goods of other customers.|It is known for the best service and the highest profit in its field.
+OGE|OGE brings electricity to Oklahoma and western Arkansas.|Regulators set its prices.
+OHI|Omega owns nursing homes in the US and Britain and rents them to operators.|It pays a high dividend, and trouble at a large renter can hurt it.
+OKE|ONEOK owns pipelines and plants that move natural gas and fuel across the US.|It gets paid mostly by volume.
+OKLO|Oklo wants to build small nuclear reactors and sell their electricity to data centers and the military.|It has no working reactor and no real sales yet.
+OKTA|Okta makes software that lets workers sign in safely to all their apps.|Companies pay a subscription for each user.
+OMC|Omnicom is one of the largest advertising groups in the world.|It bought its rival Interpublic in 2025.
+ON|onsemi makes power chips and camera sensors, mostly for cars and factories.|Slow sales of electric cars have hurt it.
+ONDS|Ondas makes drones, and systems that stop enemy drones.|It is growing fast by buying small companies, and pays for it by selling new shares.
+ORCL|Oracle makes databases and business software that large companies depend on.|It is borrowing heavily to build data centers for AI customers such as OpenAI.
+ORLY|O'Reilly sells car parts to drivers and repair shops from more than 6,000 stores.|It uses its cash to buy back its own shares.
+OSCR|Oscar sells health insurance online, mostly to people who buy it themselves under Obamacare.|Changes in government support affect it a lot.
+OTIS|Otis makes elevators and escalators.|Most of its profit comes from servicing the millions it has already installed.
+OVV|Ovintiv pumps oil and natural gas in Texas and western Canada.|Its profit follows energy prices.
+OWL|Blue Owl lends money to private companies and invests in data centers.|It earns yearly fees on the money it manages.
+OXY|Occidental pumps oil, mostly in Texas and nearby states.|Berkshire Hathaway owns more than a quarter of it and bought its chemical business.
+P|Everpure, once called Pure Storage, makes fast systems that store data on memory chips instead of spinning disks.|Many customers pay a subscription, and Meta uses its technology.
+PAG|Penske Automotive sells new and used cars, many of them luxury brands, in the US and Britain.|It also owns part of a large truck rental company.
+PANW|Palo Alto Networks is one of the largest companies that protect businesses from hackers.|It bought the Israeli company CyberArk to add sign-in security.
+PAYX|Paychex runs payroll and benefits for small businesses.|It bought its rival Paycor in 2025.
+PCAR|PACCAR makes Kenworth, Peterbilt and DAF trucks.|Spare parts and truck loans keep money coming in when fewer trucks are sold.
+PCG|PG&E brings electricity and gas to northern California.|Wildfires started by its lines once pushed it into bankruptcy, and it is now burying many of them.
+PCOR|Procore makes software that builders use to manage construction projects.|Customers pay by the value of what they build.
+PDD|PDD owns Temu, and Pinduoduo, a very popular shopping app in China.|Both sell cheap goods straight from factories. New US import rules hurt Temu.
+PEG|PSEG brings electricity and gas to New Jersey.|It also owns nuclear power plants.
+PEP|PepsiCo makes Pepsi, Gatorade, Lay's, Doritos and Quaker.|Snacks bring in more than half of its profit in North America.
+PFE|Pfizer is one of the largest drugmakers in the world.|Covid sales have faded, several medicines will soon lose protection, and it is betting on cancer and weight-loss drugs.
+PFG|Principal manages retirement plans and sells insurance to small businesses.|It earns fees that move with the markets.
+PG|Procter & Gamble makes Tide, Pampers, Gillette, Crest and many other household brands.|It has raised its dividend for more than 65 years.
+PGR|Progressive is one of the two largest car insurers in the US.|It is known for setting prices more exactly than its rivals.
+PH|Parker-Hannifin makes parts that move and control machines and planes.|Selling replacement parts brings in about half of its sales.
+PHM|PulteGroup builds homes for first-time buyers, families and retired people.|Del Webb is its brand for buyers over 55.
+PINS|Pinterest is an app where people save ideas for homes, clothes and recipes.|It earns from ads, and most of the money comes from the US.
+PKG|Packaging Corporation of America makes cardboard boxes.|Online shopping and food companies need a steady supply.
+PL|Planet Labs runs a large group of satellites that photograph all of Earth's land every day.|Governments, farmers and armies pay for the pictures.
+PLD|Prologis is the largest owner of warehouses in the world.|Amazon is its biggest renter, and it now builds data centers too.
+PLTR|Palantir makes software that helps armies and companies make decisions from huge amounts of data.|The US government is its largest customer, and its stock is very expensive for what it earns.
+PLUG|Plug Power makes fuel cells that run forklifts on hydrogen, and it produces hydrogen.|It has never made a yearly profit and has sold many new shares to stay alive.
+PM|Philip Morris International sells Marlboro outside the US.|Its growth comes from smoke-free products such as IQOS and ZYN.
+PNC|PNC is one of the largest regional banks in the US.|It bought FirstBank to grow in Colorado and Arizona.
+PNFP|Pinnacle is a bank in the South that joined with Synovus.|It is known for hiring experienced bankers away from rivals.
+PNR|Pentair makes pumps and filters for swimming pools, homes and businesses.|Pool owners need new parts all the time.
+PNW|Pinnacle West brings electricity to Arizona.|The state's growth and new chip factories and data centers raise demand.
+PODD|Insulet makes Omnipod, a small insulin pump without tubes that sticks to the skin.|Users need a new one every three days, so sales repeat.
+PONY|Pony AI runs self-driving taxis in large Chinese cities.|It is still losing money while it adds cars.
+POOL|Pool Corporation sells pool chemicals, parts and equipment to pool builders and repair shops.|Most sales come from taking care of pools that already exist.
+PPG|PPG makes paint and coatings for cars, planes, buildings and machines.|It is one of the largest paint makers in the world.
+PPL|PPL brings electricity to homes in Pennsylvania, Kentucky and Rhode Island.|Regulators set its prices, and data centers are asking for much more power.
+PR|Permian Resources pumps oil and gas in West Texas and New Mexico.|It keeps costs low and grows by buying land nearby.
+PRU|Prudential sells life insurance and retirement products in the US and Japan.|It also manages more than a trillion dollars.
+PSA|Public Storage rents small storage units behind its well-known orange doors.|It owns most of its buildings and has little debt.
+PSX|Phillips 66 makes gasoline and diesel from crude oil.|It also owns pipelines and part of a large chemical company.
+PTC|PTC makes software that engineers use to design products and keep track of every part.|Customers pay a yearly subscription.
+PWR|Quanta builds and repairs power lines, substations and other energy projects.|Old grids and new data centers give it a long list of work.
+PYPL|PayPal lets people pay online and send money, and it owns Venmo.|Apple Pay and others have been taking some of its business.
+Q|Qnity makes special materials used to produce computer chips and circuit boards.|It was part of DuPont until late 2025.
+QBTS|D-Wave builds quantum computers that are good at finding the best answer among many choices.|Its sales are small, and it lives from the money investors put in.
+QCOM|Qualcomm makes the main chips inside many Android phones.|It also earns fees from nearly every phone maker for its wireless inventions, and it is growing in cars.
+QNT|Quantinuum builds quantum computers that use single charged atoms.|Honeywell created it and still owns a large part. It joined the stock market in 2026.
+QUBT|Quantum Computing Inc. works on quantum machines and chips that use light.|It has very small sales and has raised a lot of money by selling shares.
+QXO|QXO sells roofing and other building products.|Brad Jacobs, who built several large companies, wants to grow it quickly by buying others.
+R|Ryder rents trucks to companies and runs warehouses and deliveries for them.|Long contracts keep its income steady.
+RBLX|Roblox is an online world where people, mostly young, play games made by other users.|It earns when players buy its digital money, called Robux.
+RBRK|Rubrik keeps safe copies of companies' data so they can recover after a hacker attack.|Customers pay a yearly subscription.
+RCAT|Red Cat makes small drones for soldiers.|The US Army chose its Black Widow drone. It still loses money.
+RCL|Royal Caribbean runs some of the largest cruise ships in the world.|It also has its own beach clubs and islands, where guests spend more.
+RDDT|Reddit is a website with thousands of groups where people discuss almost everything.|It earns from ads, and from AI companies that pay to use its conversations.
+RDW|Redwire makes solar panels and other parts for spacecraft, and drones for armies.|It still loses money.
+REG|Regency owns shopping centers with supermarkets in wealthy neighborhoods.|It lives from rent.
+REGN|Regeneron makes Eylea for eye disease and shares the profit from Dupixent for allergies.|It is known for discovering its own medicines.
+RF|Regions is a bank with branches across the South and Midwest.|It earns from loans, deposits and fees.
+RGA|Reinsurance Group of America insures life insurance companies.|It takes over part of their risk for a fee.
+RGLD|Royal Gold gives miners money up front and gets a share of their gold in return.|It owns no mines, so rising costs hurt it less.
+RGTI|Rigetti builds quantum computers and makes its own quantum chips.|Its sales are tiny, and it lives from money raised by selling shares.
+RIO|Rio Tinto digs up iron ore, copper, aluminum and lithium.|It is based in London and Melbourne and reports its full results only twice a year.
+RIOT|Riot mines Bitcoin at huge sites in Texas.|It is turning some of its power supply into data centers for AI.
+RIVN|Rivian makes electric pickup trucks, SUVs and delivery vans for Amazon.|It still loses money, and its cheaper R2 model is key. Volkswagen pays for its technology.
+RJF|Raymond James gives financial advice through thousands of advisers.|It also owns a bank and helps companies raise money.
+RKLB|Rocket Lab launches small satellites with its Electron rocket and builds spacecraft.|It is working on a larger rocket called Neutron to compete with SpaceX.
+RKT|Rocket is the largest home loan company in the US.|It bought the home search site Redfin and the loan company Mr. Cooper.
+RL|Ralph Lauren sells clothes and home goods with the famous polo player.|It has been raising prices and selling more in Asia.
+RMBS|Rambus makes chips and designs that help memory work faster in servers.|It also earns fees from others who use its inventions.
+RMD|ResMed makes machines and masks for people who stop breathing in their sleep.|Users need new masks and parts regularly.
+ROIV|Roivant starts and buys small drug companies and brings their medicines through testing.|It made billions by selling one of them, and holds a lot of cash.
+ROK|Rockwell Automation makes the controls and software that run factories.|It earns more when companies build new plants in the US.
+ROL|Rollins kills bugs and termites, mostly under the name Orkin.|Customers pay for regular visits, and it buys many small rivals.
+ROP|Roper owns many software companies that serve narrow fields such as insurance and schools.|It uses its cash to buy more of them.
+ROST|Ross sells brand-name clothes and home goods at low prices.|It buys what other stores and brands couldn't sell.
+RPM|RPM makes paints and sealants such as Rust-Oleum and DAP.|It has raised its dividend for more than 50 years.
+RPRX|Royalty Pharma pays scientists and drug companies up front for a share of a medicine's future sales.|It makes no medicines itself.
+RRC|Range Resources pumps natural gas in Pennsylvania.|Its costs are low, and its profit follows the price of gas.
+RS|Reliance cuts and delivers metal to thousands of small manufacturers.|Most orders are small and needed fast.
+RSG|Republic Services collects trash and owns landfills.|New landfills are very hard to open, which protects its business.
+RTX|RTX makes Pratt & Whitney jet engines, Collins plane systems and Raytheon missiles.|The Patriot air defense system is one of its products.
+RVTY|Revvity makes tests and tools for labs, including tests for newborn babies.|It also sells software to scientists.
+RY|Royal Bank of Canada is the largest bank in Canada.|It also manages money for wealthy clients in the US and advises companies.
+RYAN|Ryan Specialty helps insurance agents cover risks that ordinary insurers refuse.|It earns a commission on each policy.
+S|SentinelOne makes software that uses AI to stop hackers on computers and in the cloud.|It competes with CrowdStrike and has only recently come close to making a profit.
+SAN|Santander is a Spanish bank and one of the largest in Europe.|It also has big banks in Brazil, Mexico, the UK and the US.
+SAP|SAP makes the software that large companies use for their books, staff, stock and orders.|It is based in Germany and is moving its customers to the cloud.
+SATL|Satellogic builds and runs small satellites that take detailed pictures of Earth.|It is a small company that loses money.
+SBAC|SBA owns cell towers in the US and Latin America and rents them to phone companies.|It has more debt than most companies its size.
+SBUX|Starbucks runs about 40,000 coffee shops around the world.|It is trying to win back customers with faster service and friendlier stores.
+SCCO|Southern Copper mines copper in Peru and Mexico at very low cost.|Grupo Mexico owns almost all of it.
+SCHW|Charles Schwab holds investments for tens of millions of accounts.|Trading is free. It earns mostly from interest on cash that customers leave there.
+SCI|Service Corporation International is the largest owner of funeral homes and cemeteries in North America.|Many people pay for their own funeral years ahead.
+SEIC|SEI runs the systems behind banks, advisers and investment funds.|It earns fees that rise with the markets.
+SERV|Serve makes small robots that deliver food on sidewalks.|It works with Uber Eats and DoorDash and still loses money.
+SHEL|Shell is one of the largest oil and gas companies in the world and the biggest trader of liquid natural gas.|It is based in London and also runs a huge network of gas stations.
+SHOP|Shopify gives anyone the tools to open an online store.|It earns a monthly fee and a cut of payments.
+SHW|Sherwin-Williams makes paint and sells it in its own stores.|Professional painters are its main customers.
+SIRI|SiriusXM sells satellite radio in cars and owns the music app Pandora.|Subscribers are slowly shrinking. Berkshire Hathaway owns a large part.
+SJM|Smucker makes jam, Folgers coffee, Jif peanut butter, Uncrustables and pet snacks.|It paid a lot for the maker of Twinkies, and that deal has gone badly.
+SKHY|SK hynix makes memory chips, including the fast kind that AI computers need.|It is based in South Korea and listed its shares in the US in July 2026.
+SKYD|Skydance owns the CBS network, the Paramount movie studio, MTV, Nickelodeon and Paramount+.|It was called Paramount before, and David Ellison runs it.
+SLB|SLB helps oil companies find oil, drill wells and get more out of them.|Most of its business is outside the US.
+SMCI|Supermicro builds servers for AI, often with Nvidia chips.|It grows fast but keeps only a small part of each dollar, and a few customers buy most of it.
+SMFG|SMFG is the second-largest bank in Japan.|It also owns the brokerage SMBC Nikko and works with the US bank Jefferies.
+SMMT|Summit is testing one main cancer medicine, ivonescimab, which it licensed from a Chinese company.|It has almost no sales yet, so everything depends on this drug.
+SMR|NuScale designs small nuclear reactors that can be built in a factory.|It is the first with a design approved by US regulators, but none is running yet.
+SMTC|Semtech makes chips for data centers and for connecting devices over long distances.|AI data centers are its main hope for growth.
+SN|SharkNinja makes Shark vacuum cleaners and Ninja kitchen machines.|It launches many new products each year.
+SNA|Snap-on sells high-quality tools to mechanics.|Its vans visit repair shops every week, and it lends customers the money to buy.
+SNAP|Snap owns Snapchat, an app that is popular with young people.|It earns from ads and paid members, and has rarely made a profit.
+SNDK|Sandisk makes flash memory for phones, computers and data centers.|It split from Western Digital in 2025, and its profit follows memory prices.
+SNOW|Snowflake lets companies store and study all their data in the cloud.|Customers pay for what they use.
+SNPS|Synopsys makes software that engineers use to design computer chips.|It bought Ansys in 2025, which tests designs on a computer before they are built.
+SNY|Sanofi is a French drug maker, best known for Dupixent against eczema and asthma.|It is also one of the largest vaccine makers. Two US shares stand for one share in Paris.
+SO|Southern Company brings electricity and gas to 9 million customers, mostly in Georgia and Alabama.|It finished the first new US nuclear reactors in decades.
+SOFI|SoFi is an online bank that offers loans, savings and investing in one app.|Personal loans bring in most of its profit.
+SOLV|Solventum makes bandages, wound care and other medical supplies.|It was part of 3M until 2024.
+SONY|Sony makes the PlayStation, owns a large music and movie business and sells camera sensors for phones.|It split off most of its bank and insurance business in October 2025.
+SOUN|SoundHound makes voice AI that takes orders in restaurants and talks to drivers in cars.|It is growing fast and still loses money.
+SPCX|SpaceX launches more rockets than anyone else in the world and lands them to use again.|It also runs Starlink, which brings internet from space, and owns xAI. Elon Musk runs it.
+SPG|Simon Property is the largest owner of shopping malls and outlet centers in the US.|It lives from rent paid by stores.
+SPGI|S&P Global grades debt, sells financial data and owns the S&P 500 index.|It earns when companies borrow and when money flows into index funds.
+SPOT|Spotify is the largest music streaming service in the world.|Paying members bring in most of the money, and it pays a large share to artists and record companies.
+SRE|Sempra brings electricity and gas to Southern California and owns most of a large Texas power line company.|Regulators set most of its prices.
+SSNC|SS&C makes software and does the bookkeeping for investment funds.|Clients stay for years, because switching is hard.
+STE|STERIS helps hospitals and medical device makers kill germs on tools.|Hospitals need its supplies every day.
+STLD|Steel Dynamics makes steel from old metal in the US.|It has also built a large new aluminum plant.
+STT|State Street holds and looks after investments for big funds.|It also created SPY, the first US ETF.
+STX|Seagate makes hard drives that store huge amounts of data.|Cloud companies buy most of them.
+STZ|Constellation sells Modelo and Corona beer in the US.|It sold most of its cheaper wines to focus on beer.
+SUNB|Sunbelt rents tools and machines, from ladders to cranes, to builders and companies.|It was known as Ashtead in Britain before it moved to the US market.
+SW|Smurfit Westrock is one of the largest makers of cardboard boxes in the world.|It was formed by a merger in 2024.
+SWK|Stanley Black & Decker makes DeWalt, Craftsman and Stanley tools.|Import tariffs have raised its costs.
+SWKS|Skyworks makes chips that help phones connect to networks.|Apple is by far its largest customer. It agreed to join with its rival Qorvo.
+SYF|Synchrony runs the store credit cards of Amazon, Lowe's, Sam's Club and many others.|It earns high interest and loses money when people don't pay.
+SYK|Stryker makes artificial knees and hips, surgical tools and hospital beds.|Its Mako robot helps surgeons place implants.
+SYM|Symbotic builds robot systems that run warehouses.|Walmart is its largest customer by far and owns part of it.
+SYY|Sysco delivers food to restaurants, schools and hospitals.|It is the largest company of its kind in the world.
+T|AT&T sells cell phone service and fiber internet.|It sold its TV and movie businesses to focus on this, and pays a steady dividend.
+TAL|TAL Education offers classes and learning devices to children in China.|It had to rebuild its business after China banned most paid school tutoring in 2021.
+TAP|Molson Coors makes Coors, Miller and Blue Moon beer.|People are drinking less beer, so sales have been falling.
+TCOM|Trip.com is China's largest travel booking company.|It is growing quickly in other countries too.
+TD|TD is one of the two largest banks in Canada and has many branches on the US East Coast.|In 2024 it paid a record fine in the US for weak checks against money laundering.
+TDG|TransDigm makes small, special parts for planes that often no one else makes.|This lets it charge high prices. It carries a lot of debt on purpose.
+TDY|Teledyne makes cameras, sensors and instruments for space, the sea, factories and defense.|It grows by buying other companies.
+TEL|TE Connectivity makes connectors and sensors for cars, planes and data centers.|There are often hundreds of its parts in one car.
+TEM|Tempus uses AI and a huge collection of medical data to help doctors choose cancer treatments.|It earns from tests and from drug companies that pay for data.
+TER|Teradyne makes machines that test chips before they are sold.|It also owns Universal Robots, which makes robot arms.
+TFC|Truist is a large bank in the South, formed when BB&T and SunTrust joined.|It earns mostly from loans.
+TGT|Target sells clothes, home goods and food in almost 2,000 stores.|Sales have been weak, and a new boss is trying to turn it around.
+TJX|TJX runs T.J. Maxx, Marshalls and HomeGoods.|It buys brand-name goods cheaply and sells them for less than department stores.
+TKO|TKO owns the UFC and WWE.|TV and streaming companies pay it billions for the right to show the fights.
+TLN|Talen owns power plants, including a large nuclear plant in Pennsylvania.|It sells much of that power to Amazon's data centers.
+TM|Toyota sells more cars than any other company and leads the world in hybrids.|It also owns Lexus and lends money to car buyers. One US share stands for 10 shares in Japan.
+TME|Tencent Music runs the most popular music apps in China.|More than 100 million people pay for them.
+TMO|Thermo Fisher sells almost everything a lab needs, from microscopes to chemicals.|It also makes medicines and runs trials for drug companies.
+TMUS|T-Mobile is one of the three large cell phone companies in the US.|It has been winning more customers than its rivals for years.
+TOST|Toast makes the screens and software that restaurants use to take orders and payments.|It earns a small cut of each payment.
+TPG|TPG invests money for pension funds and others, mostly by buying growing companies.|It earns yearly fees and a share of the profits.
+TPL|Texas Pacific Land owns a huge area of land in West Texas.|Oil companies pay it to drill there and to use its water. It has almost no costs.
+TPR|Tapestry owns Coach and Kate Spade handbags.|Coach has become popular with younger shoppers.
+TRGP|Targa collects natural gas from wells in Texas and turns it into fuels that can be sold.|It grows as more is pumped in the Permian Basin.
+TRMB|Trimble makes positioning tools and software for builders, farmers and truckers.|It helps machines work to within an inch.
+TROW|T. Rowe Price manages mutual funds, mostly for people saving for retirement.|Customers have been moving money to cheaper index funds.
+TRV|Travelers insures businesses, homes and cars.|It is one of the largest US insurers and is part of the Dow Jones index.
+TSCO|Tractor Supply sells animal feed, tools and garden goods to people in the countryside.|It has more than 2,300 stores.
+TSLA|Tesla makes electric cars and large batteries.|Its high stock price depends on hopes for self-driving taxis and human-like robots.
+TSM|TSMC makes chips that other companies design, including those of Nvidia, Apple and AMD.|It makes nearly all of the world's most advanced chips, mostly in Taiwan.
+TSN|Tyson is the largest US producer of chicken, beef and pork.|It also owns Jimmy Dean and Hillshire Farm. High cattle prices have hurt its beef business.
+TT|Trane makes air conditioning and heating systems for large buildings and homes.|Data centers and repair work have pushed its growth.
+TTD|The Trade Desk helps companies buy ads online, on TV and on podcasts.|Amazon has become a strong rival.
+TTE|TotalEnergies is a French company that sells oil, gas, fuel and electricity.|It invests more in solar and wind power than most oil companies.
+TTWO|Take-Two makes Grand Theft Auto, NBA 2K and mobile games such as Toon Blast.|Grand Theft Auto VI is one of the biggest game launches ever.
+TW|Tradeweb runs online markets where big investors trade bonds.|It earns a fee on each trade.
+TWLO|Twilio lets companies send texts, calls and emails to customers through their own apps.|When you get a code by text, Twilio may have sent it.
+TXN|Texas Instruments makes simple, long-lasting chips for factories and cars.|It has spent years building new US factories and pays a steady dividend.
+TXRH|Texas Roadhouse runs busy steak restaurants with free bread rolls.|High beef prices are its main worry.
+TXT|Textron makes Cessna planes and Bell helicopters.|It also makes military vehicles, drones and golf carts.
+TYL|Tyler makes software for cities, courts and schools.|Governments rarely change systems, so its income is steady.
+U|Unity makes a tool that many mobile games are built with.|It also earns from ads inside those games.
+UAL|United is one of the largest airlines in the world, with many flights abroad.|It earns more and more from expensive seats and its card program.
+UBER|Uber runs the largest ride-hailing app in the world, and Uber Eats.|It takes a cut of each ride and meal, and works with makers of self-driving cars.
+UBS|UBS manages more money for rich families than any other bank in the world.|It is Swiss and took over its rival Credit Suisse in 2023.
+UDR|UDR owns apartments in many large US cities.|It lives from monthly rent.
+UHAL|U-Haul rents moving trucks and storage units.|The founding family still controls it.
+UHS|Universal Health Services runs hospitals and mental health clinics.|It works in the US and Britain.
+UI|Ubiquiti makes Wi-Fi and network equipment that is easy to set up.|Its founder owns most of the company, and it spends very little on selling.
+UL|Unilever makes everyday products such as Dove soap, Axe deodorant and Persil detergent.|It split off its ice cream in 2025 and is selling most of its food. It reports full results twice a year.
+ULTA|Ulta sells makeup and skin care in about 1,400 stores and offers salon services.|Its rewards program has more than 40 million members.
+UNH|UnitedHealth is the largest health insurer in the US.|It also owns Optum, which runs clinics and manages medicines. Rising medical costs have hurt it.
+UNM|Unum sells insurance through employers that pays workers who get sick or hurt.|Higher interest rates help it.
+UNP|Union Pacific runs trains in the western two-thirds of the US.|It has agreed to buy Norfolk Southern, if regulators allow it.
+UPS|UPS delivers packages around the world.|It is choosing to carry fewer Amazon packages to earn more on each one.
+URBN|Urban Outfitters owns Anthropologie, Free People and the store with its name.|It also runs Nuuly, which rents out clothes by the month.
+URI|United Rentals is the largest company in the world that rents out building machines.|Factories, data centers and roads keep it busy.
+USAR|USA Rare Earth is building a US factory for strong magnets and owns rights to a mine in Texas.|It is just starting to sell. The US government has agreed to support it.
+USB|U.S. Bancorp is one of the largest US banks after the giants.|It also has a big card payment business.
+UTHR|United Therapeutics makes medicines for a deadly lung disease.|It is also working on growing organs in pigs for people who need a transplant.
+UUUU|Energy Fuels mines uranium in the US.|It also separates rare earth metals at its mill in Utah.
+V|Visa runs the largest card payment network in the world.|It doesn't lend money. It earns a tiny fee each time a card is used.
+VEEV|Veeva makes software for drug companies, for selling medicines and running trials.|Nearly every large drugmaker uses it.
+VFC|V.F. owns The North Face, Vans and Timberland.|Vans has been shrinking for years, and the company is paying down debt.
+VIAV|Viavi makes tools that test phone and data networks.|It also makes special coatings that help stop fake money.
+VICI|VICI owns the buildings of famous casinos such as Caesars Palace and the Venetian.|Casinos pay it rent on very long contracts.
+VICR|Vicor makes small parts that feed power to computer chips.|AI systems need a lot of power in a small space, and it also earns fees from its inventions.
+VIPS|Vipshop sells brand-name clothes at a discount online in China.|It makes steady money but grows slowly.
+VIRT|Virtu buys and sells stocks thousands of times a day and earns a tiny gap each time.|It does best when markets jump around.
+VLO|Valero turns crude oil into gasoline, diesel and jet fuel.|Its profit depends on the gap between the price of oil and the price of fuel.
+VLTO|Veralto makes tools that test and clean water, and machines that print dates on packages.|It was part of Danaher until 2023.
+VMC|Vulcan is the largest US producer of crushed stone.|Roads and new buildings can't be made without it.
+VMRK|Vivmark owns more than 180,000 apartments in large US cities.|It was formed in 2026 from two of the largest apartment owners and lives from rent.
+VNOM|Viper owns rights to land in West Texas and gets a share when others pump oil there.|Diamondback Energy controls it.
+VOYG|Voyager makes systems for defense and space, and leads a plan for a private space station called Starlab.|It still loses money.
+VRSK|Verisk sells data that insurers use to set prices and spot fraud.|Nearly every large US insurer is a customer.
+VRSN|VeriSign keeps the list of all web addresses that end in .com and .net.|It earns a small yearly fee for each one, with almost no competition.
+VRT|Vertiv makes the power and cooling equipment that data centers need.|AI has filled its order book.
+VRTX|Vertex makes nearly all the medicines for cystic fibrosis, a deadly lung disease.|It now also sells a new kind of pain pill that isn't addictive.
+VSAT|Viasat brings internet from satellites to planes, ships, homes and armies.|It owes a lot of money.
+VST|Vistra owns power plants, including nuclear ones, and sells electricity to homes in Texas and other states.|AI data centers have made its power more valuable.
+VTR|Ventas owns homes for older people, and medical buildings.|More people are turning 80, which fills its rooms.
+VTRS|Viatris makes older brand medicines such as Viagra and Lipitor, and cheaper copies of others.|It was formed from Mylan and a part of Pfizer.
+VYLR|Vylor sells seeds for corn, soybeans and other crops, including the Pioneer brand.|It was part of Corteva until 2026.
+VZ|Verizon sells cell phone service and home internet.|It bought Frontier to grow in fiber, and it pays a high dividend.
+W|Wayfair sells furniture and home goods online.|It holds little stock itself, and it has struggled to make a yearly profit.
+WAB|Wabtec makes locomotives, brakes and other equipment for trains.|Repairs and parts bring in more than half of its sales.
+WAT|Waters makes machines that show exactly what a medicine, food or water sample contains.|It joined with a large part of BD's lab business in 2026.
+WCN|Waste Connections collects trash, mostly in smaller towns where it has little competition.|It works in the US and Canada.
+WDAY|Workday makes software that companies use for hiring, pay and accounts.|Customers pay by the number of workers they have.
+WDC|Western Digital makes hard drives that store huge amounts of data.|Cloud companies buy most of them. It split off Sandisk in 2025.
+WEC|WEC brings electricity and gas to Wisconsin and nearby states.|Large data centers near Milwaukee are raising demand.
+WELL|Welltower is the largest owner of homes for older people.|It works in the US, Canada and Britain, and more people are reaching that age.
+WFC|Wells Fargo is one of the four largest US banks.|Regulators limited its size for years after a scandal over fake accounts, and that limit ended in 2025.
+WM|WM is the largest trash collector in North America and owns the most landfills.|It also turns landfill gas into fuel and handles medical waste.
+WMB|Williams owns the largest natural gas pipeline system in the US, Transco.|It also builds gas power plants for data centers.
+WMT|Walmart is the largest retailer in the world.|Most of what it sells in the US is food, and its online store and ads are growing fast.
+WRB|W. R. Berkley sells insurance for unusual business risks through about 60 small units.|The founding family still runs it.
+WSM|Williams-Sonoma owns Pottery Barn, West Elm and the kitchen stores with its name.|About two-thirds of its sales are online.
+WSO|Watsco is the largest seller of air conditioners and heaters to installers in the US.|Most sales come from replacing broken units.
+WST|West makes rubber stoppers and seals for medicine bottles and syringes.|Weight-loss shots have added a lot of demand.
+WTRG|Essential Utilities brings water and natural gas to homes, mostly in Pennsylvania.|It has agreed to merge with American Water.
+WTW|Willis Towers Watson helps companies with insurance, health plans and pensions.|It earns fees and commissions.
+WULF|TeraWulf runs data centers in New York that started with Bitcoin mining.|It now rents them out for AI, with support from Google.
+WWD|Woodward makes parts that control fuel and motion in jet engines and power turbines.|Repairs bring steady money.
+WY|Weyerhaeuser owns about 10 million acres of forest in the US.|It sells wood and lumber, so it depends on home building.
+WYNN|Wynn runs luxury casino hotels in Las Vegas, Boston and Macau.|It is building a new resort in the United Arab Emirates.
+XEL|Xcel brings electricity and gas to eight states, including Colorado and Minnesota.|Regulators set its prices, and wildfires are its main risk.
+XOM|ExxonMobil is the largest US oil company.|It pumps oil in Texas and Guyana, and also makes fuel and chemicals.
+XPEV|XPeng makes electric cars in China with a strong focus on self-driving.|Volkswagen uses its technology. It is only now getting close to making a profit.
+XYL|Xylem makes pumps, meters and systems that move and clean water.|Cities and water companies are its main customers.
+XYZ|Block owns Square, which lets small shops take cards, and Cash App.|Cash App also offers small loans and lets people buy Bitcoin.
+YMM|Full Truck Alliance runs an app in China that connects truck drivers with companies that need goods moved.|It earns fees from both sides.
+YUM|Yum! owns KFC, Taco Bell and Pizza Hut.|Other owners run almost all of the restaurants and pay it a share of sales.
+YUMC|Yum China runs KFC and Pizza Hut in China.|It has more than 17,000 restaurants and keeps opening more.
+Z|Zillow is the most visited website for homes in the US.|Real estate agents pay it for customers, and it also offers home loans and rentals.
+ZBH|Zimmer Biomet makes artificial knees and hips.|Older people who want to stay active are its main patients.
+ZBRA|Zebra makes barcode scanners, label printers and small computers for stores and warehouses.|It earns less when companies delay buying equipment.
+ZETA|Zeta helps companies find and keep customers with its own data and AI.|Customers pay by how much they use.
+ZM|Zoom is known for video calls.|Growth has nearly stopped, but it makes a lot of cash and owns a small part of Anthropic.
+ZS|Zscaler checks all of a company's internet traffic in the cloud to keep hackers out.|Customers pay a yearly subscription.
+ZTO|ZTO delivers more packages than any other company in China.|Local partners pick up and drop off, and it runs the large sorting centers.
+ZTS|Zoetis makes medicines and vaccines for pets and farm animals.|It is the largest company in the world in this field.

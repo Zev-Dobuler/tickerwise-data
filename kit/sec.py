@@ -95,7 +95,7 @@ for t, r in raw.get('T', {}).items():
               'shares_m': shl[1], 'sh_end': shl[0], 'sh_t': sh_t[-9:], 'sh_yoy': chg(shl[1], sh_ya), 'sh_qoq': chg(shl[1], sh_qa),
               'dil_m': dil, 'dil_t': dil_t[-9:], 'dil_yoy': chg(dil, dil_ya),
               'stale': (read - iso(rows[-1]['end'])).days > 150, 'eps_drop': drop, 'tags': {'rev': r.get('rt'), 'ni': r.get('nt')}, 'fill': r.get('fill', 0)}
-json.dump({'read': raw.get('read'), 'src': raw.get('src') + ' + ' + nq.get('src', 'Zacks consensus via Nasdaq.com') + (' + ' + ye['src'] if ye.get('src') else ''),
+json.dump({'read': raw.get('read'), 'src': raw.get('src') + ' + ' + nq.get('src', 'Wall Street consensus via Nasdaq.com') + (' + ' + ye['src'] if ye.get('src') else ''),
            'T': out, 'miss': raw.get('miss', [])}, open(OUT, 'w'), separators=(',', ':'))
 print('sec:', len(out), 'companies,', sum(1 for v in out.values() if v['e']), 'with Zacks EPS estimates,', sum(1 for v in out.values() if v['stale']), 'stale:',
       ' '.join(t for t, v in out.items() if v['stale']), '| not on SEC XBRL:', ' '.join(raw.get('miss', [])) or 'none')

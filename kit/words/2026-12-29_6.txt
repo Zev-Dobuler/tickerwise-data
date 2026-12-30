@@ -1,0 +1,183 @@
+@NET
+B|It Keeps Websites Fast And Safe|Cloudflare stands between a website and its visitors. It makes pages load faster and keeps hackers out, in more than 130 countries.
+B|A Giant AI Order|In December 2026 an AI company from the US signed for more than $8.6B over seven years. That is more than three times all of Cloudflare's sales in the last 12 months.
+B|It Grows Fast|Sales rose 39% last quarter to $782.5M. That was the fastest growth in almost four years.
+R|It Still Loses Money|It lost $34.1M last quarter, after $1.3M a year ago. It also keeps less of every $1 after running its network, 71¢ instead of 74¢.
+R|The Big Order Costs A Lot First|It has to spend about $2.3B on computers for that one customer. The money comes back over seven years.
+R|The Stock Costs A Lot|Investors pay more than 50 times its yearly sales. If anything goes wrong, the price can fall far.
+S|The big AI order, December 14th, 2026|https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm
+K|china|This is a small worry. Its network in China runs through a partner, JD Cloud.
+K|tariffs|It sells a service, not goods. But the computers it buys could get more expensive.
+K|ai|AI brings it a lot of new work, also the $8.6B order. If AI companies cut back, growth would slow down.
+K|rates_high|This hurts the stock more than the business. When money is expensive, investors pay less for profits that are far away.
+K|rates_low|Nothing to worry about here.
+K|rare|It buys its computers from only a few suppliers. It reports no big shortage.
+K|comp|Big cloud companies offer similar services. Cloudflare has to stay faster and easier to use.
+K|policy|Many countries have their own rules about personal data. That makes a worldwide network more work.
+K|recession|Companies may buy less in bad times, but they still need protection from hackers.
+K|funding|It had $5.1B in cash and safe investments at the end of September 2026. That is enough for the $2.3B it must spend.
+K|concentration|Until 2025 no customer brought in more than 10% of sales. The new AI order changes that, so one customer will matter a lot.
+K|valuation|This is the biggest risk. The stock costs more than 50 times its yearly sales, and the company still loses money.
+@IBKR
+B|A Broker For Active Investors|Interactive Brokers lets people all over the world trade stocks and much more. Computers do almost all of the work, so it is cheap to run.
+B|Many New Customers|It has 5.6 million accounts, 35% more than a year ago. Customers keep $965B there.
+B|It Keeps Most Of The Money|78¢ of every $1 is left as profit before taxes. Very few companies can do that.
+R|It Lives From Interest|Interest brought in $1.15B last quarter, more than half of its sales. If interest rates fall, this gets smaller.
+R|People Traded Fewer Stocks|Customers traded 24% fewer stocks last quarter than a year ago. If markets get boring, that hurts.
+R|Others Want The Same Customers|Since December 2026 its customers can trade US stocks on weekends too. Robinhood plans the same for 2027.
+S|Weekend trading starts, December 17th, 2026|https://www.interactivebrokers.com/en/general/about/mediaRelations/12-17-26.php
+S|Trading and accounts in November 2026|https://www.businesswire.com/news/home/20261201565212/en/Interactive-Brokers-Group-Reports-Brokerage-Metrics-and-Other-Financial-Information-for-November-2026-includes-Reg.-NMS-Execution-Statistics
+S|Robinhood's plan for weekend trading|https://www.wealthprofessional.ca/news/industry-news/robinhood-opens-weekend-trading-on-us-stocks-and-etfs/393667
+K|china|It has offices in Hong Kong and Shanghai, but they are only a small part of a worldwide business.
+K|tariffs|It sells no goods. Trouble about import taxes can even make people trade more.
+K|ai|Its own business doesn't depend on AI. But many customers buy AI stocks, so a crash there would be felt.
+K|rates_high|This mostly helps. It earns more on the cash and the loans of its customers.
+K|rates_low|This is a real risk. More than half of its sales come from interest.
+K|rare|This doesn't matter here.
+K|comp|It fights with Robinhood, Schwab and many others. Low prices and many markets help it to stand out.
+K|policy|Brokers live with strict rules in every country. New rules can cost money or stop a product.
+K|recession|When markets fall for a long time, accounts shrink and people trade and borrow less.
+K|funding|It has $23.3B of its own money and hardly any debt. This is one of its strengths.
+K|concentration|It has millions of small customers in many countries. No single one matters.
+K|valuation|The stock costs about 31 times last year's profit. That is a lot for a broker, so it has to keep growing.
+@STX
+B|It Stores The World's Data|Seagate makes hard drives, the boxes where big data centers keep their files. AI makes more and more data.
+B|Sales And Profit Jump|Sales rose 61% last quarter to $4.2B. Profit more than tripled to $1.8B.
+B|The Next Quarter Should Be Bigger|It expects sales of about $4.8B, $100M more or less. It also paid back $1.2B of debt.
+R|It Needs The Big Data Centers|If the big tech companies buy fewer drives, sales fall fast. This business has always had good and bad years.
+R|Toshiba Wants To Make Many More Drives|In October 2026 Toshiba said it wants to double what it can make. More drives could mean lower prices. Seagate's stock fell about 10% that morning.
+R|A Wild Stock|In late December 2026 the price was almost half of its highest price in the last 12 months.
+S|Toshiba's plan and the fall of the stock, October 2nd, 2026|https://247wallst.com/investing/2026/10/02/seagate-tumbles-10-western-digital-drops-7-as-toshiba-moves-to-double-hard-disk-output/
+K|china|China matters because most of the special metals in its drives come from there. Rules between the US and China can also stop sales.
+K|tariffs|The US puts import taxes on some technology products. It makes its drives outside the US, so this can cost money.
+K|ai|This is the biggest risk. Its growth comes from data centers, and many of them are built for AI.
+K|rates_high|It paid back a lot of debt and now owes $2.4B. Expensive money could still slow down new data centers.
+K|rates_low|Nothing to worry about here.
+K|rare|Hard drives need magnets made of special metals, and most of these come from China. If China stops sending them, drives get expensive.
+K|comp|Only three companies make almost all hard drives. When one of them makes many more, prices can fall for all.
+K|policy|New rules about trade can stop sales to some customers or make parts more expensive.
+K|recession|In bad times data centers and companies wait before they buy new drives.
+K|funding|It made $1.5B of spare cash in three months. Its debt is shrinking.
+K|concentration|One customer brought in about 14% of its sales in its last fiscal year. A few big ones decide a lot.
+K|valuation|The stock costs about 32 times last year's profit. That is fine only if the good years go on.
+@CB
+B|Insurance For Almost Everything|Chubb insures companies, homes, farms and people in many countries. That spreads its risk.
+B|It Is Careful|It pays out about 84¢ of every $1 it takes in for damage and costs. The rest is profit, even before it invests the money.
+B|It Earns On Its Investments Too|Its savings brought in a record $1.9B last quarter. Higher interest rates help.
+R|Prices For Insurance Are Falling|Its business with big companies in North America shrank 2.7%. In December 2026 its boss said it turned down more than $800M of business because the price was too low.
+R|Storms And Fires Cost Money|Big disasters cost it $705M last quarter, after $285M a year ago.
+R|It Hardly Grows Now|People and companies paid it only 1.9% more for insurance than a year ago.
+S|The boss about prices, December 2026|https://journalarta.com/en/2026/12/17/chubb-limited-cb-slips-as-softer-insurance-pricing-weighs-on-outlook/
+K|china|It owns a large part of an insurance company in China. That is only one piece of a worldwide business.
+K|tariffs|Import taxes make repairs of homes and cars more expensive. Chubb can raise its prices later.
+K|ai|Its business doesn't depend on the AI boom.
+K|rates_high|This mostly helps, because its savings earn more. Its older bonds lose some value.
+K|rates_low|Its savings would earn less. That hurts slowly, year by year.
+K|rare|This doesn't matter here.
+K|comp|This is its biggest risk now. Many insurers fight for the same customers and prices fall. Chubb says it lets bad deals go.
+K|policy|Governments check insurance prices and rules in every country. Taxes can change too.
+K|recession|Companies buy a bit less insurance in bad times, but most of it is needed always.
+K|funding|It has a lot of money and earned $11.2B in 12 months. It even bought back $4.4B of its own shares.
+K|concentration|It has customers in many countries and many kinds of insurance. No single one matters much.
+K|valuation|The stock costs about 13 times last year's profit. That is not expensive.
+@SPGI
+B|It Gives Grades To Debt|When companies and countries borrow money, S&P Global tells investors how safe that is. Almost nobody can borrow a lot without such a grade.
+B|It Owns The S&P 500|Many funds follow this famous list of stocks and pay for it. It also sells prices and data about energy and markets.
+B|A Lot Of Money For Shareholders|It bought back $2.6B of its shares last quarter and wants to reach more than $7B in 2026.
+R|AI Could Do Some Of Its Work|Some experts think AI tools can collect and explain data for less money.
+R|It Needs People Who Borrow|When companies borrow less, it gives fewer grades and earns less.
+R|A Big Change Is Coming|In October 2026 it said that it may split off Capital IQ, its data service for finance people. Nobody knows yet how that ends.
+K|china|It does some work there, but it doesn't need China much.
+K|tariffs|It sells no goods. Trouble in world trade can only slow down some customers.
+K|ai|AI can help it to sell more data. It can also help others to build cheaper tools.
+K|rates_high|When borrowing is expensive, companies borrow less and need fewer grades.
+K|rates_low|This would even help. Cheap money brings more new loans and bonds.
+K|rare|This doesn't matter here.
+K|comp|This is its biggest risk. AI tools could copy a part of its data business. For grades, only two other big names matter, Moody's and Fitch.
+K|policy|Governments watch companies that give grades closely. An old lawsuit in Australia is about grades from before 2008.
+K|recession|In bad times fewer companies borrow, but many customers pay every year for data.
+K|funding|It earns a lot of cash, $5.6B in 12 months. Its debt is no problem.
+K|concentration|No customer brings in more than 10% of its sales.
+K|valuation|The stock costs about 28 times last year's profit. That is a price for a very good business, so mistakes would hurt.
+@WDC
+B|Hard Drives For The Cloud|Western Digital makes the hard drives where big data centers store their files. More AI means more data to keep.
+B|Sales Rose 55%|It took in $4.4B last quarter. It kept 58¢ of every $1 after making the drives, up from 44¢ a year ago.
+B|Fast Growth Should Go On|For this quarter it expects sales to be 66% to 72% higher than a year ago. It also raised its dividend by 17%.
+R|A Few Giants Buy Almost Everything|88% of its sales come from the biggest cloud companies. If one of them stops ordering, it hurts a lot.
+R|Toshiba Wants To Make Many More Drives|In October 2026 Toshiba said it wants to double what it can make. More drives could mean lower prices.
+R|The Stock Has Fallen A Lot|In late December 2026 it stood 55% below its highest price in the last 12 months.
+S|Toshiba's plan and the fall of the stock, October 2nd, 2026|https://247wallst.com/investing/2026/10/02/seagate-tumbles-10-western-digital-drops-7-as-toshiba-moves-to-double-hard-disk-output/
+K|china|About a fifth of its sales went to China in its last fiscal year. It also has a factory there.
+K|tariffs|It makes most of its drives in Asia. It says that import taxes haven't hurt much so far.
+K|ai|This is a big risk. Data centers for AI are the reason for its growth. If they buy less, sales fall fast.
+K|rates_high|It has paid back most of its debt and owes only $789M. This is a small worry.
+K|rates_low|Nothing to worry about here.
+K|rare|Hard drives need special metals, and China limits how many of them leave the country.
+K|comp|Seagate and Toshiba make the same kind of drives. When one of them makes many more, prices can fall for all.
+K|policy|Rules about trade with China can stop sales or parts. It has to follow them closely.
+K|recession|In bad times data centers and companies wait before they buy new drives.
+K|funding|It made $1.4B of spare cash in three months, so it can pay for everything itself.
+K|concentration|This is a big risk. The biggest cloud companies bring in 88% of its sales. Two customers alone bring in 27%.
+K|valuation|The stock costs about 14 times last year's profit. That profit had a big one-time help, so the real price is higher.
+@ACN
+B|It Helps Big Companies Change|Accenture gives advice, builds computer systems and runs them for customers all over the world.
+B|Work For Years|Customers signed new contracts for $21.5B last quarter. 32 of them signed for $100M or more.
+B|A Lot Of Cash Goes Back|It gave $2.8B to shareholders in three months, with dividends and by buying its own shares.
+R|It Grows Slowly|Sales rose only 4% last quarter to $19.4B. For the whole fiscal year it expects 3% to 6% without currency changes.
+R|AI Could Do Some Of The Work|Customers pay for many hours of work. If AI does the same in less time, they may want to pay less.
+R|Trouble At The Top|In December 2026 it fired the boss of its business in the Americas because he broke company rules. A new one started right away.
+S|A new boss for the Americas, December 7th, 2026|https://www.aljazeera.com/economy/2026/12/7/accenture-fires-americas-ceo-over-undisclosed-employee-relationship
+K|china|China is only a small part of its business.
+K|tariffs|It sells work, not goods. But customers who suffer from import taxes may save on advice.
+K|ai|It sells a lot of AI projects, so a crash would cost it some work. Most of its business is something else.
+K|rates_high|It earns a lot of cash, so this hardly hurts. Some customers may wait with big projects.
+K|rates_low|Nothing to worry about here.
+K|rare|This doesn't matter here.
+K|comp|This is its biggest risk. AI tools and other advice companies want the same work, and customers ask for lower prices.
+K|policy|It works in many countries with different rules and taxes. Governments are also customers and can cut their spending.
+K|recession|In bad times companies cut advice and big projects early.
+K|funding|It has $7.4B in cash and made about $10.9B of spare cash in 12 months. Very safe.
+K|concentration|It has thousands of customers in many countries and kinds of business.
+K|valuation|The stock costs about 16 times last year's profit. That is not expensive, because growth is slow.
+@PGR
+B|Millions Of Drivers|Progressive is one of the biggest car insurance companies in the US. In all, it has about 40.5 million insurance contracts, 6% more than a year ago.
+B|It Earns On Every $1|Last quarter it paid out about 89¢ of every $1 for damage and costs. The rest was profit, even before it invested the money.
+B|A Big Gift For Shareholders|In December 2026 it promised an extra dividend of $10 per share. The normal one goes up from 10¢ to 25¢ every three months.
+R|It Gets Harder To Earn|In November 2026 profit fell 38%. It had to pay out more of what it took in.
+R|Rivals Fight With Lower Prices|After very good years, car insurers try to win customers with cheaper offers.
+R|Something New To Learn|It wants to buy Fetch, which insures about 600,000 pets, for about $1.2B. Regulators still have to agree.
+S|Results for November 2026|https://markets.financialcontent.com/ms.intelvalue/article/gnwcq-2026-12-16-progressive-reports-november-2026-results
+S|The dividend, December 7th, 2026|https://finviz.com/news/430796/progressive-announces-dividend-information-and-2027-annual-meeting-record-date
+S|The purchase of Fetch, December 18th, 2026|https://www.insurancejournal.com/news/national/2026/12/18/896490.htm
+K|china|It works only in the US, so this hardly matters.
+K|tariffs|Import taxes make car parts more expensive, so repairs cost more. It takes time to raise prices.
+K|ai|Its business doesn't depend on the AI boom.
+K|rates_high|Its savings earn more, but older bonds lose some value. All in all this is fine.
+K|rates_low|Its savings would earn less. Insurance itself goes on as before.
+K|rare|This doesn't matter much. Only repairs of cars could get a bit more expensive.
+K|comp|This is its biggest risk now. Other car insurers lower their prices to win customers, and that eats into profit.
+K|policy|Each US state watches the price of car insurance. If a state says no, Progressive can't raise prices in time.
+K|recession|People need car insurance in bad times too. Some choose a cheaper one.
+K|funding|It earns a lot and has only $8.4B of debt. It can even afford the big extra dividend.
+K|concentration|It has millions of customers. No single one matters.
+K|valuation|The stock costs about 12 times last year's profit. That is cheap if profit stays high, but it is shrinking now.
+@VRTX
+B|It Changed The Lives Of Many Patients|Vertex makes medicines for cystic fibrosis, a serious lung disease that people are born with.
+B|Steady Growth|Sales rose 12% last quarter to $3.4B. For all of 2026 it now expects $13.15B to $13.25B.
+B|More Than One Leg To Stand On|It now also sells medicines for pain, for blood diseases and for a rare growth disease. The last one came with the purchase of Crinetics in September 2026.
+R|One Disease Pays The Bills|Most of its money still comes from cystic fibrosis. New medicines have to grow first.
+R|A Kidney Medicine Has To Wait|The US regulator wants more time and will decide by February 28th, 2027. The stock fell about 5% that day.
+R|The Purchase Was Expensive|It borrowed $4.5B for it. Costs for research, buying and selling rose to $2.2B last quarter, from $1.5B a year ago.
+S|The kidney medicine has to wait, November 2026|https://www.fiercebiotech.com/biotech/fda-delays-vertex-kidney-disease-drug-decision-3-months-analysts-remain-bullish
+K|china|It hardly sells there. Some companies in China help to make its medicines.
+K|tariffs|New import taxes on medicines are possible. That would be a cost, but people need these medicines.
+K|ai|This hardly touches it.
+K|rates_high|1% more interest would cost it about $45M a year. That is little for a company of this size.
+K|rates_low|Nothing to worry about here.
+K|rare|This doesn't matter here.
+K|comp|Nobody else has strong medicines for cystic fibrosis yet. For pain and kidneys it has many rivals.
+K|policy|This is its biggest risk. The US regulator took more time for the kidney medicine, and the government wants lower prices for medicines.
+K|recession|People need their medicines in good and bad times.
+K|funding|It has $5B in cash and made $3.2B of spare cash in 12 months. The new debt is no danger.
+K|concentration|Most of its sales come from medicines for one disease. That is slowly changing.
+K|valuation|The stock costs about 34 times last year's profit. A lot of good news is already in the price.

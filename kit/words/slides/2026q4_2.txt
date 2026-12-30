@@ -1,0 +1,15 @@
+@TSM|2026-10-15|12|https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26presentatione.htm
+L|Results|Slide 3. All the big numbers next to what TSMC had promised. It promised $44.6B to $45.8B of sales and sold $46.7B. Look at the line for gross margin too: it kept 66.4¢ of every $1, a little less than three months before.
+L|Revenue By Technology|Slide 4. Which chips bring in the money. The smaller the number, the newer the chip. The red part is new: 2 nanometer chips already make up 8%, and in the quarter before they were just starting.
+L|Revenue By Platform|Slide 5. What the chips are used for. AI and big computers are 68% and grew 22% in three months. Watch how small everything else gets next to it.
+L|Cash Flows|Slide 7. In Taiwan dollars. Its business brought in 920 billion and it spent 443 billion on factories and machines. So more than half was left, although it builds more than ever.
+L|Guidance|Slide 8. The forecast: $52.3B to $54.3B of sales in the next quarter. If you look at one slide, look at this one.
+OK|920|919.77 billion on slide 7, rounded
+@WMT|2026-11-19|38|https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/earningspresentationfy27.htm
+L|Guidance|Slide 2. The forecast in three columns: February, August and now. It went up both times. Sales should now grow 4.9% to 5.2% this fiscal year.
+L|Gross Profit Rate|Slide 4. How much Walmart keeps of every $1 after paying for the products: 24.5¢, up from 24.2¢ a year ago. That looks tiny, but on sales this big it is a lot of money.
+L|Cash Flow|Slide 8. After spending on stores, technology and delivery, $6.8B was left in nine months. A year ago it was $8.8B. Watch if this gets better when the building slows down.
+L|Walmart US|Slide 11. The most important slide, because most of the money is made here. People came more often and bought more. Online sales explain more than all of the growth.
+L|US Stores Without The Drug Effect|Slide 14. New US price rules made some medicines much cheaper, and that pulls sales down. Without the health products, stores grew 3.6% and not 2.9%.
+L|Sam's Club|Slides 20 and 21. More visits and 30% more online sales, but operating profit fell 15.8%. The new double membership will hold it back for about a year.
+OK|24.5|gross profit rate on slide 4

@@ -1,0 +1,273 @@
+@INTC
+B|AI Needs Ordinary Chips Too|Every AI data center also needs regular main chips, and Intel is one of only two big makers. It had its strongest data center growth in 15 years last quarter and can't make enough to meet demand.
+B|The Repair Is Starting To Show|Sales rose 21% last quarter, and it kept 15¢ of every $1 it sold after running costs, up from 5¢ a year before. After several bad years, that is real progress.
+B|America Wants It To Succeed|The US government owns a piece of Intel, because it wants advanced chips made at home. That makes it easier to get money and customers, and hard to let it fail.
+R|People Buy Fewer PCs|PCs are still a big part of its business. Intel expects the PC market to shrink about 12% in 2026 and 10% more in 2027, partly because memory got so expensive.
+R|Its Rivals Took Years Of Lead|AMD keeps winning customers, and TSMC makes better chips for almost everyone else. Intel must prove that its own factories can catch up, and that costs billions before it pays.
+R|Profits Are Still Shaky|Over the last 12 months it lost $12B, mostly because of one-time costs. For the current quarter it expects a much smaller profit than in the last one. The stock is down about 60% from its high.
+S|New export rules, December 22nd, 2026|https://www.brecorder.com/news/40454826/chip-stocks-fall-on-us-bill-to-tighten-china-exports
+S|Data center update, December 8th, 2026|https://www.investing.com/news/stock-market-news/why-is-intel-stock-climbing-today-93CH-5076892
+K|china|About 24% of its 2025 sales were billed to China, one of its largest markets. New export rules or a Chinese answer to them would hurt.
+K|tariffs|It ships chips around the world for making and testing, so import taxes can hit more than once. Its US factories help.
+K|ai|AI data centers now drive its best growth. It sells the main chips, not the AI chips, so it's exposed but not at the center.
+K|rates_high|It owes $50.1B, so new loans at higher rates cost more. It holds $54B in cash and investments.
+K|rates_low|Lower rates would make its factories cheaper to finance.
+K|rare|A shortage of helium, a gas that chip factories need, is one of the things it warns about.
+K|comp|AMD takes its customers, Arm chips enter PCs and servers, and TSMC makes better chips. This is its biggest problem.
+K|policy|The US government is an owner. That brings support, but also politics into its decisions.
+K|recession|PC sales fall quickly when people and companies save money.
+K|funding|It has $54B in cash and investments but builds very expensive factories. It has needed partners to help pay.
+K|concentration|Its three largest customers were 43% of sales in 2025. They are PC makers with a lot of power over prices.
+K|valuation|The price assumes the repair works. If it stalls, there isn't much profit today to support it.
+@QCOM
+B|It Is Moving Beyond Phones|Sales of chips for cars grew 89% last quarter and passed $2B for the first time. It expects everything outside phones to grow more than 60% in its next fiscal year.
+B|A Late Start In AI Data Centers|It signed a deal with Amazon to make chips for AI data centers and aims for $5B of such sales in its next fiscal year. In November 2026 Google's parent said it owns a $548M piece of Qualcomm.
+B|Everyone Who Makes A Phone Pays It|Qualcomm owns key ideas behind mobile networks, and phone makers pay to use them. Apple and Huawei just renewed. That income has very high profit.
+R|Phones Are Shrinking|Total sales fell 8% last quarter. Phones are still its biggest business, and expensive memory makes new phones cost more. Fewer phones means fewer of its chips.
+R|Apple Is Leaving|Apple now builds its own modem chips and needs fewer from Qualcomm. That hole must be filled with cars and data centers, and those are still small.
+R|A Lot Depends On China|42% of last year's sales came from China. Chinese phone makers can switch to local chips, and politics can push them to do it.
+K|china|42% of last year's sales came from China. A trade fight, or Chinese phone makers using their own chips, would hurt a lot.
+K|tariffs|Its chips go into phones that cross many borders. Import taxes make phones more expensive, and people keep the old one.
+K|ai|AI is mostly a chance for Qualcomm. It is new there, so a slowdown would cost it hope more than sales.
+K|rates_high|It makes $8.7B of spare cash a year, more than half of what it owes.
+K|rates_low|Nothing to worry about here.
+K|rare|It designs chips and others make them. Expensive memory hurts its customers, the phone makers.
+K|comp|Apple makes its own modems now, MediaTek sells cheaper phone chips, and Nvidia is strong in cars.
+K|policy|Several countries have fought over what it charges for its patents. Chinese regulators have opened cases against it.
+K|recession|A new phone is easy to postpone.
+K|funding|It has far more income than it needs.
+K|concentration|Two customers brought in 22% and 20% of last year's sales. Losing one would hurt badly.
+K|valuation|The price is low. Investors want to see the new businesses grow first.
+@MU
+B|The World Is Short Of Memory|AI computers need huge amounts of memory, and only three companies make most of it. Micron's sales last quarter were more than four times those of a year before.
+B|Almost Every $1 Is Profit|It kept 83¢ of every $1 it sold last quarter after running costs. Almost no company in the world does that. It made $91B of spare cash in 12 months and owes only $4.7B.
+B|Customers Now Sign For Years|Customers have firmly ordered $172B, and some deals run past 2031. In December 2026 Apple agreed to buy about $8.5B more. That is new for a business where orders used to last weeks.
+S|Apple deal, December 16th, 2026|https://finance.yahoo.com/markets/stocks/article/micron-stock-surges-on-expanded-deal-with-apple-ahead-of-highly-anticipated-earnings-180652688.html
+R|Memory Always Goes In Circles|When prices are high, everybody builds factories. Then there is too much memory and prices crash. It has happened many times, and in the last bust, in 2023, Micron lost billions.
+R|Price Increases Are Already Slowing|Prices for the main type of memory rose about 60% in one quarter and less than 20% in the next. They are still rising, but the stock fell 6% after its last report because investors hoped for more.
+R|It All Hangs On AI Spending|A handful of giants buy the memory for their data centers. If they pause, Micron feels it at once, because its factories cost the same whether they are busy or not.
+K|china|China has restricted its chips before and helps local memory makers grow. Micron also has factories in Taiwan.
+K|tariffs|Its chips are made in Asia and America and cross borders several times. New import taxes add cost, though buyers have little choice today.
+K|ai|AI created this boom. If the giants build less, prices could fall fast.
+K|rates_high|It has $71B in cash and investments and owes only $4.7B.
+K|rates_low|It would earn less on its savings. That is small.
+K|rare|Some metals and minerals it needs come from only a few countries.
+K|comp|Samsung and SK Hynix are just as big. When one of them builds too much, prices fall for all.
+K|policy|The US helps pay for its factories and also decides what it may sell to China. A group of buyers is suing over high memory prices.
+K|recession|Memory prices can collapse in bad times. In the last bust it lost billions.
+K|funding|It has far more cash than debt and is buying back shares.
+K|concentration|A few cloud giants and Apple buy a large part of what it makes.
+K|valuation|The price looks very low next to today's profit. That is normal at the top of a memory cycle, so be careful with it.
+@IBM
+B|Software Is Now The Heart|IBM's software sales grew 8% last quarter. Banks and governments pay every year for programs that run their most important systems, and they rarely switch.
+B|A Real Chance In Quantum|IBM is one of the leaders in quantum computers. In December 2026 it said they could bring $30B of sales a year within ten years. That is far away, but few others are as close.
+B|It Pays You While You Wait|It made $14.7B of spare cash in 12 months and paid $6.3B of it in dividends. It has raised its dividend every year for more than 30 years.
+S|Quantum event, December 10th, 2026|https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade
+R|It Still Grows Slowly|Sales rose 5% last quarter, and it expects about the same for the year. The part that sends advisers to companies didn't grow at all.
+R|AI Could Eat Its Advice Business|Thousands of IBM people help companies write and change software. AI tools can do more and more of that work. IBM sells AI too, but may earn less per project.
+R|The Price Already Jumped|The stock rose about 21% in one month up to December 24th, 2026, mostly on quantum news. Quantum hardly earns anything yet, so that hope can fade quickly.
+K|china|China is a small part of its business today.
+K|tariffs|It mostly sells software and advice. Only its big computers are touched.
+K|ai|It wins if companies use more AI. But AI can also do some of the work its advisers are paid for.
+K|rates_high|It owes $63.8B, more than four times its yearly spare cash. New loans at higher rates cost more.
+K|rates_low|Lower rates would help a little.
+K|rare|It makes few machines, so this hardly matters.
+K|comp|Microsoft, Amazon, Accenture and young AI companies all want the same projects.
+K|policy|Governments are big customers. It can lose from budget cuts and gain from new safety rules.
+K|recession|Companies delay new projects. The software they already use keeps being paid.
+K|funding|It makes $14.7B of spare cash a year and pays all its bills from it.
+K|concentration|Thousands of large companies and governments pay it.
+K|valuation|The price is higher than usual for a company that grows about 5% a year.
+@CSCO
+B|AI Needs Cables And Switches|Thousands of AI chips must talk to each other, and Cisco makes the equipment that connects them. It expects $9B of such sales to the cloud giants this fiscal year, more than twice last year.
+B|Its Best Growth In 15 Years|Sales rose 24% last quarter, after years of standing still. Every region and every type of customer grew by more than 10%.
+B|Steady Money From Software And Security|Companies pay it every year for security and support. It made $13.7B of spare cash in 12 months and gave almost all of it back through buybacks and dividends.
+R|The Stock Ran Far Ahead|It rose about 70% in 2026. Investors now pay about 35 times its yearly profit, against about 19 usually. If growth cools, the price can fall even while the business does fine.
+R|Memory Costs Bite|Its boxes need memory chips, which are short and expensive. Cisco says this will continue through its fiscal year and hurt its profit.
+R|Strong Rivals In The Best Part|Arista and Nvidia lead in networks for AI. The cloud giants also like to build their own. The biggest growth is where Cisco is not the leader.
+K|china|China is a small part of sales. Many of its parts still come from Asia.
+K|tariffs|It sells equipment made mostly abroad. It can move some production and raise some prices.
+K|ai|AI equipment for cloud giants was about 6% of sales last year and is growing fast. A pause would take away its best growth.
+K|rates_high|It owes $29.8B, about two years of spare cash.
+K|rates_low|Nothing to worry about here.
+K|rare|Memory chips are in short supply, and it expects that to go on through its fiscal year.
+K|comp|Arista and Nvidia lead in AI networks. Many security companies fight for the rest.
+K|policy|Governments are big customers, so budgets matter. Its own legal risks are small.
+K|recession|Companies keep old network equipment longer in bad times.
+K|funding|It makes $13.7B of spare cash a year.
+K|concentration|It sells to companies of every size. A few cloud giants are becoming more important.
+K|valuation|The price is almost twice its usual level. That is its biggest risk now.
+@UBER
+B|More People, More Rides|Trips grew 16% last quarter to 4.1 billion, and people spent 20% more on Uber. It was the fifth quarter in a row of 20% growth or more.
+B|It Finally Makes Real Money|It made $10.4B of spare cash in 12 months. It doesn't own cars, so growing costs it little. It used $6.2B to buy back shares.
+B|Robot Cars Also Need Riders|Uber works with many makers of driverless cars. It expects about 700 on its app by the end of 2026 and over 2,000 in 2027. A company with cars but no customers can find them on Uber.
+R|Robot Taxis Could Skip Uber|Waymo and Tesla have their own apps. If people get used to them, Uber loses its place in the middle. One forecast gives these two 27% of US rides by 2030.
+R|Drivers Could Become Employees|Courts and governments in many countries argue that drivers should get salaries and benefits. That would make rides more expensive.
+R|A Big And Risky Purchase|It borrowed about $5B more in 2026, mostly for its deal with Delivery Hero, a food delivery company. Buying a big company abroad often costs more time and money than planned.
+K|china|It left China years ago.
+K|tariffs|It doesn't sell goods. Import taxes make cars and parts more expensive for its drivers.
+K|ai|AI spending doesn't matter to it. AI that drives cars matters a lot, see Competition.
+K|rates_high|It owes $15.7B. Higher rates also make car loans harder for drivers.
+K|rates_low|Nothing to worry about here.
+K|rare|It owns almost no cars or factories.
+K|comp|Waymo and Tesla run robot taxis with their own apps, and DoorDash leads in food delivery. This is its biggest risk.
+K|policy|The US government and 21 states are suing over its Uber One subscription, and rules for drivers keep changing.
+K|recession|People take fewer rides and order in less. But more people also want to drive.
+K|funding|It makes $10.4B of spare cash a year.
+K|concentration|Millions of riders pay a little each.
+K|valuation|The price is modest for its growth, because investors fear robot taxis.
+@JPM
+B|The Biggest And The Strongest|JPMorgan is the largest US bank and earns more on its owners' money than almost any big rival. It made $65.9B in the last 12 months.
+B|It Earns In Many Ways|Loans, credit cards, trading, advice on company deals and looking after $5.2 trillion for wealthy people. When one part is slow, another usually does well. Last quarter trading rose 15%.
+B|It Gives A Lot Back|It bought back $24.5B of shares and paid $17.5B in dividends in 12 months.
+R|A Recession Would Cost It|When people lose jobs, they stop paying cards and loans. JPMorgan is losing card loans at a pace of 2.91% a year. That is normal today, and it would climb in bad times.
+R|Who Comes After Jamie Dimon?|He has run the bank since 2005 and is seen as one of the best bankers in the world. When he leaves, investors may pay less for the stock.
+R|It Costs More Than Other Banks|Investors pay a much higher price for it than for Bank of America. It also expects about $116B to $117B of costs in 2027. There is less room for bad news.
+S|2027 costs, December 9th, 2026|https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html
+K|china|It does some business there, but it's small for a bank this size.
+K|tariffs|It pays none itself. Its customers might, and some could struggle with their loans.
+K|ai|It lends to companies that build data centers. That is a small part of all its loans.
+K|rates_high|Higher rates bring in more interest, but some borrowers can no longer pay.
+K|rates_low|It would earn less on every loan. Its other businesses soften that.
+K|rare|This doesn't touch a bank.
+K|comp|It is the one the others try to catch. Online banks and private lenders nibble at the edges.
+K|policy|As the largest bank it has the strictest rules. Cards fees, capital rules and lawsuits all come from Washington.
+K|recession|More people and companies would fail to pay. It is built to survive that, but profit would drop.
+K|funding|It holds hundreds of billions in cash and has some of the strongest safety cushions.
+K|concentration|Tens of millions of customers use it. None matters alone.
+K|valuation|It costs more than other banks because it has been the best one for years.
+@BAC
+B|It Has Cheap Money|Almost 39 million checking accounts pay little or no interest. The bank lends that money at much higher rates. That difference is its main income, and the CEO expects it to grow at least 8% in 2027.
+B|Wealthy Customers Pay More|Its Merrill and private bank business grew 13% last quarter. It looks after $5.1 trillion for its customers and earns fees that don't depend on loans.
+B|The Rules Got Easier|In December 2026 regulators decided that the largest banks may hold smaller safety cushions from 2028. That frees money for loans, dividends and buybacks. It already bought back $25.6B in 12 months.
+R|A Recession Hurts Everyone It Lends To|It has $106B of credit card loans and lends to companies of every size. When people lose jobs, some of that never comes back.
+R|Fines And Lawsuits|It paid a $1.2B penalty last quarter for weak controls against dirty money, and investors are suing it. That was the main reason its profit fell.
+R|Investors Are Losing Patience|Trading fell 5% and advice on deals fell 11% last quarter, while rivals grew. In December 2026 an analyst publicly questioned its careful strategy. The stock trails other big banks.
+K|china|It has little business there.
+K|tariffs|It pays none itself. Some of its business customers do and may struggle.
+K|ai|It lends to companies that build data centers. That is a small part of all its loans.
+K|rates_high|Higher rates help its income. But it holds many old bonds that lose value, and more borrowers fail.
+K|rates_low|It lives from the difference between what it pays and what it charges. Lower rates shrink that more than at other banks.
+K|rare|This doesn't touch a bank.
+K|comp|JPMorgan is stronger in most areas. Its huge number of accounts protects it.
+K|policy|A $1.2B penalty in 2026, investor lawsuits and political attacks. Banks live with their regulators every day.
+K|recession|Card and company loans would go bad. Its profit would fall, as with every big bank.
+K|funding|It holds $249.6B in cash and has solid safety cushions.
+K|concentration|Tens of millions of customers use it. None matters alone.
+K|valuation|It is cheaper than JPMorgan, because it earns less on each $1.
+@V
+B|A Small Fee On Almost Everything|Visa doesn't lend money. It takes a tiny fee each time someone pays with one of its cards. It processes billions of payments, so tiny fees become $45.9B a year.
+B|One Of The Best Businesses In The World|It keeps about 61¢ of every $1 it sells after all running costs. The network is already built, so each new payment costs almost nothing.
+B|It Is Speeding Up|Sales grew 15% last year, its best year in a long time. Payments across borders, which pay the highest fees, grew 14% last quarter.
+R|Governments Want Lower Fees|Shops hate card fees. The US Justice Department is suing Visa, Congress has a bill that would push banks to offer other networks, and British businesses filed new cases in October 2026.
+R|New Ways To Pay|India, Brazil and Europe have systems that move money straight from bank to bank, almost free. Digital dollars could do the same. If they catch on in shops, Visa earns less.
+R|Banks Ask For More|Visa pays banks to put its name on their cards, and those payments rose 21% last quarter. In its new year about a quarter of its volume is up for renewal.
+K|china|China has kept foreign card networks out for years. In October 2026 it let Visa start preparing, so this is a chance as much as a risk.
+K|tariffs|It pays none. If trade and travel slow down, it earns less on payments across borders.
+K|ai|It doesn't sell AI. Shopping by AI helpers could bring it new payments.
+K|rates_high|It makes $22B of spare cash a year, as much as all its debt.
+K|rates_low|Nothing to worry about here.
+K|rare|It uses no materials.
+K|comp|Free bank-to-bank payments and digital dollars try to go around it. So far people still tap their card.
+K|policy|The US Justice Department is suing it, and a bill in Congress aims at its fees. This is its biggest risk.
+K|recession|People spend and travel less, so there are fewer fees. But it lends no money, so nobody can fail to pay it back.
+K|funding|It needs no outside money.
+K|concentration|A few huge banks issue a large part of its cards, but it works with thousands.
+K|valuation|Good companies cost more. In December 2026 it stood at its highest price in a year.
+@MA
+B|A Small Fee On Almost Everything|Mastercard takes a tiny fee every time someone pays with one of its cards. It doesn't lend money, so it doesn't lose when people can't pay. It keeps about 59¢ of every $1 it sells.
+B|It Sells More Than Cards|Banks and shops also buy its tools against fraud and its data. That part grew 19% last quarter, faster than the cards, and doesn't depend on card fees.
+B|More Money For Owners|In December 2026 it raised its dividend 15% and approved $16B of new buybacks. Profit grew 18% last quarter.
+R|Governments Want Lower Fees|Shops are suing over card fees in the US, Britain and Europe. A bill in Congress would push banks to offer other networks. Any of these could cut what it earns.
+R|New Ways To Pay|Systems that move money straight from bank to bank are almost free and growing fast in India, Brazil and Europe. Mastercard bought a digital money company, BVNK, so as not to be left behind.
+R|The Price Leaves Little Room|Investors pay about 35 times its yearly profit. That is fine while it grows this fast, and painful if a law or a recession slows it.
+K|china|It already runs cards inside China with a local partner. That is still small.
+K|tariffs|It pays none. Less trade and travel would mean fewer payments across borders.
+K|ai|It doesn't sell AI. Shopping by AI helpers could bring it new payments.
+K|rates_high|It owes $23.9B and makes $16B of spare cash a year.
+K|rates_low|Nothing to worry about here.
+K|rare|It uses no materials.
+K|comp|Visa is bigger, and free bank-to-bank payments try to go around both of them.
+K|policy|Shops are suing over fees in several countries, and a bill in Congress aims at them. This is its biggest risk.
+K|recession|People spend and travel less, so there are fewer fees. But it lends no money.
+K|funding|It needs no outside money.
+K|concentration|A few huge banks issue many of its cards, but it works with thousands.
+K|valuation|About 35 times yearly profit in December 2026. It needs to keep growing fast.
+@GS
+B|The Go-To Bank For Big Deals|When companies merge or go public, Goldman is often the first call. Fees for that rose 21% last quarter, and it is on track to lead the US market for new shares in 2026.
+B|Trading Is Strong|Its trading and banking business brought in 32% more than a year before. Restless markets make clients trade more, and Goldman earns on each trade.
+B|More Steady Income|It also manages money for wealthy people and big funds and earns fees every year. In December 2026 it raised $6.2B for one fund alone.
+S|New fund, December 2nd, 2026|https://bloomberg.com/news/articles/2026-12-02/goldman-raises-6-2-billion-for-fund-holding-anthropic-revolut
+R|Good Times Don't Last Forever|Deals and trading can dry up in months. The list of deals it is working on got shorter last quarter. When that happens, profit falls quickly.
+R|Higher Rates Slow Deals|The US central bank raised rates on December 9th, 2026 and expects to do it again in 2027. Borrowing to buy a company then costs more, so there are fewer deals.
+R|Costs Are Rising Too|Its running costs rose about 20% last quarter. The stock is 29% below its high, because investors doubt that such a good year can repeat.
+K|china|It has a small business there. Fewer Chinese companies go public in New York.
+K|tariffs|It pays none. Trade fights make companies postpone deals, but they also bring more trading.
+K|ai|Part of its busy year comes from AI companies raising money. If that stops, so do those fees.
+K|rates_high|Higher rates make it more expensive to buy a company, so there are fewer deals to advise on.
+K|rates_low|Lower rates usually bring more deals. It would earn a little less on loans.
+K|rare|This doesn't touch a bank.
+K|comp|JPMorgan and Morgan Stanley want the same deals. Goldman still leads in many of them.
+K|policy|Rules decide how much safety cushion it must hold. They got easier in 2026, and that can change back.
+K|recession|Deals and trading slow down. It earns more from those than other big banks do.
+K|funding|It holds $176.8B in cash. It borrows a lot, as every bank of its kind does.
+K|concentration|It works for thousands of companies and funds.
+K|valuation|The price fell 29% from its high. It isn't expensive if the good times last.
+@COIN
+B|The Trusted Name In Crypto|Coinbase is the largest US crypto exchange, and big funds use it to store their coins. It won a bigger share of crypto trading four quarters in a row.
+B|It Earns More Than Trading Fees|It gets a share of the income from a digital dollar, USDC, and earns on storage and subscriptions. In December 2026 it also started trading tied to 57 US stocks and funds.
+B|It Can Survive A Crypto Winter|It holds $8.6B in cash and owes $5.9B. It has cut costs and still had spare cash in the last 12 months, though sales fell.
+R|It Goes Where Bitcoin Goes|When coin prices fall, people stop trading. Sales dropped 35% last quarter compared with a year before. Bitcoin fell again in December 2026.
+R|Hackers And New Fears|In December 2026 a break-in at one of its suppliers exposed customer data. The same month, fear that quantum computers could one day break bitcoin pushed coin prices down 24%.
+R|Fees Are Under Pressure|Robinhood, big banks and new exchanges offer cheaper crypto. Coinbase charges small customers a lot, and that is hard to keep up.
+K|china|Crypto trading is banned in China, and Coinbase isn't there.
+K|tariffs|It sells no goods.
+K|ai|It has little to do with AI spending.
+K|rates_high|Higher rates pull money away from risky things like crypto. It does earn more on its digital dollar.
+K|rates_low|It would earn less on the savings behind USDC. A drop of 1.5 points in rates would have cost it about $540M in 2025.
+K|rare|It uses no materials.
+K|comp|Robinhood, banks and other exchanges fight for the same customers with lower fees.
+K|policy|Washington has become friendlier to crypto. The next government could think differently.
+K|recession|People have less money to gamble with. Trading can dry up quickly.
+K|funding|It has more cash than debt.
+K|concentration|Bitcoin and a few other coins bring in most of the trading.
+K|valuation|It makes little steady profit now, so the price rests on the hope that crypto comes back.
+@HOOD
+B|Young Investors Start Here|More than half of its new customers never had a brokerage account before. They added $16B of new money last quarter, and 5.2 million pay for its Gold membership.
+B|Many Small Businesses In One App|14 different parts each bring in over $100M a year. Bets on real-world events grew more than six times in a year, to $173M last quarter, and options grew 31%.
+B|It Is First With New Things|In December 2026 it let AI helpers trade for customers, and it also runs the new Trump Accounts for children. Some ideas will fail, but one good one can bring in millions of people.
+R|Crypto Cuts Both Ways|Crypto income fell 55% last quarter, and trading in November was 48% lower than a year before. When coins fall, customers leave that part of the app.
+R|Rules On Betting And Trading|Several states tax or fight bets on events, now its fastest-growing business. One court decision could close part of it.
+R|It Needs Lively Markets|It earns when people trade. In a long, dull or falling market, new customers stop coming. The loans it gives to traders already fell about 15% in November 2026.
+S|New crypto trading, December 8th, 2026|https://financefeeds.com/robinhood-officially-launches-24-7-crypto-perpetual-futures-trading-for-us-customers/
+K|china|It has no business in China.
+K|tariffs|It sells no goods.
+K|ai|Many of its customers trade AI stocks. If those crash, they trade less.
+K|rates_high|Higher rates bring in more interest but can scare customers out of the market.
+K|rates_low|Interest was about 29% of its income last quarter. Lower rates would cut that.
+K|rare|It uses no materials.
+K|comp|Schwab, Fidelity, Coinbase and new betting apps all want the same customers.
+K|policy|States fight its bets on events, and rules for crypto and options can change. This is a big risk.
+K|recession|Its customers are young and trade with spare money. That is the first thing to go.
+K|funding|It has $5.8B of its own cash against $2.7B of debt.
+K|concentration|A small group of very active traders brings in a large part of the income.
+K|valuation|The price expects years of fast growth. Profit fell 14% last quarter.
+@WMT
+B|It Wins When Money Is Tight|People need food in good times and bad, and Walmart is known for low prices. In a weak economy even richer shoppers come in.
+B|The Website Makes It Richer|Online sales grew 17% last quarter, mostly delivered from its own stores. With them come ads, up 25%, and membership fees, up 17%. Those earn far more than selling milk.
+B|Profit Grows Faster Than Sales|Sales rose 5% last quarter and operating profit 16%. It raised its forecast for the year in November 2026.
+R|The Price Of A Fast Grower|Investors pay about 40 times next year's expected profit for a company whose sales grow about 5%. If ads and online growth slow, the stock can fall while the stores are fine.
+R|It Keeps Very Little Of Each $1|After running costs it keeps less than 5¢ of every $1 it sells. Higher wages, import taxes or thefts quickly eat into that.
+R|Amazon Never Sleeps|Amazon delivers more and more food, and Costco and Aldi fight on price. Walmart spends about $30B a year on stores, robots and delivery to keep up.
+K|china|China is one of the main countries its imports come from. It also has stores there that do well.
+K|tariffs|Almost a third of what it sells in the US is imported. It got $3B of old import taxes back in 2026, but new ones were proposed in November.
+K|ai|It uses AI but doesn't live from it.
+K|rates_high|It owes $45.2B, small for its size.
+K|rates_low|Nothing to worry about here.
+K|rare|It sells everyday goods from thousands of suppliers.
+K|comp|Amazon, Costco and Aldi all want the same shopper. Its size keeps it cheap.
+K|policy|Wages, rules for delivery drivers and a case in India cost some money, not the business.
+K|recession|Shoppers trade down to Walmart. It has done better than most in past recessions.
+K|funding|It makes $12.9B of spare cash a year.
+K|concentration|Hundreds of millions of people shop there.
+K|valuation|About 40 times next year's expected profit is a lot for a store. This is its biggest risk.

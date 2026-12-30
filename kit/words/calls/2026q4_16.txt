@@ -1,0 +1,209 @@
+@IBN
+R|g|Profit Grew 20%|ICICI is one of India's biggest private banks. It earned 148.43 billion rupees in three months, about $1.7B.
+R|g|Loans Grew 30%|Without the loans tied to a special savings program for Indians abroad, they grew 24.1%.
+R|g|About $18B Came From Abroad|India's central bank helped banks collect savings from Indians who live in other countries. All savings together grew 27.1%.
+R|m|It Earns Less On Each Loan|It keeps 4.18% between what loans bring in and what savings cost. In the quarter before it was 4.36%.
+R|g|Few Bad Loans|After the money it set aside, only 0.3% of its loans are in trouble. A year ago it was 0.39%.
+R|r|Credit Cards Shrink|People owe 9.7% less on their cards than a year ago.
+C|One More Weak Quarter|The bank expects to earn a little less per loan until December too. After that it should get better.
+C|Companies Borrow Again|Loans to big companies grew 30.6%. The money boss says some of them move from the bond market to the bank.
+C|Bad Loans Should Stay Low|It expects them to cost at most half a percent of its loans in a year.
+C|A Review Is Still Open|The central bank made it set aside 12.83 billion rupees for a part of its farm loans. News could come within two quarters.
+C|What Analysts Worried About|Does the money from abroad push down what the bank earns per loan? And when do credit cards grow again?
+D|Citi|How much did the savings from abroad lower what you earn on each loan?|That he doesn't want to give a number, because it can be calculated in many ways.|Without that number nobody can tell if the normal business got better or worse.
+S|One straight answer: are loans to companies riskier than loans to people? "Definitely not worse", said the money boss.
+N|Earn more on each loan again from the first quarter of 2027
+N|Put the extra cash to work within two quarters
+N|News about the farm loan review within two quarters
+G|What it keeps on loans, last quarter and now|4.36%|4.18%|r
+G|Loans in trouble after money set aside, last quarter and now|0.5%|0.3%|g
+G|Growth in all savings, with and without the program for Indians abroad|17%|27.1%|g
+E|What did not change: it still has 131 billion rupees set aside for bad surprises.
+@VRTX
+R|g|Sales Grew 12%|Vertex sells the leading pills against cystic fibrosis, a serious lung disease that runs in families. It took in $3.44B in three months.
+R|r|Profit Fell Sharply|It earned $654M, against $1.08B a year ago. It bought the drug company Crinetics, and that cost a lot at once.
+R|g|The Pain Pill Spreads|Doctors wrote more than 750,000 prescriptions for Journavx, a pain pill that is not an opioid. That is over 40% more than in the quarter before.
+R|m|But It Brings In Little Money|Journavx sales were only $58M, up 18%. Vertex still helps many patients to pay for it.
+R|m|It Borrowed $4.5B|The loans paid for a part of Crinetics. They cost about 4.8% interest a year.
+C|A New Medicine Joins|With Crinetics came Palsonify, a daily pill against a rare growth disease called acromegaly. About 500 specialists already prescribe it.
+C|A Big Date In November|The US drug agency had to decide by November 30th about povetacicept, a shot for a kidney disease. The boss felt good about it.
+C|One Trial Drug Is Not Enough|A new cystic fibrosis drug worked, but Vertex won't move on with it yet. It wants to see its two sister drugs first.
+C|The Money Boss Changes|Charlie Wagner becomes operating chief only. Jonathan Poole takes over the money on January 1st, 2027.
+C|What Analysts Worried About|Will the US agency ask for extra blood tests with the kidney shot? Is the factory ready? And when does the pain pill earn real money?
+D|Evercore|How often do patients on the kidney shot fall below the limit in their blood tests?|That over 500 people were tested every four weeks, and serious infections were as rare as with a dummy drug. She didn't say how many fell below.|If doctors must test often, the shot is less easy to use than rivals.
+S|One straight answer: does the kidney drug inaxaplin need to win on protein or on kidney function? On kidney function, said the boss. That is what they agreed on with the US agency.
+W|More than three times as many Journavx prescriptions in 2026 as in 2025|Well on the way after nine months|g|On track
+N|Sales of $13.15B to $13.25B in 2026
+N|First results from the kidney drug inaxaplin early in 2027
+N|Pain trial results for damaged nerves from diabetes by the middle of 2027
+N|The help program for Journavx ends in the middle of 2027, so more of each sale should stay with Vertex
+G|Sales forecast for 2026, before and now|$13.1B to $13.2B|$13.15B to $13.25B|g
+G|Sales, against a year ago|$3.08B|$3.44B|g
+G|Profit, against a year ago|$1.08B|$654M|r
+E|What did not change: Journavx and the gene therapy Casgevy should together bring in more than $500M in 2026.
+@ETN
+R|g|Sales Grew 28%|Eaton makes the equipment that brings electricity safely into buildings, factories and planes. It took in $8.95B in three months. 8 points of the growth came from companies it bought.
+R|g|Data Centers Race Ahead|Sales to data centers in America grew 54%. New orders from data centers more than doubled in 12 months.
+R|g|The Rest Of The World Woke Up|Electrical sales outside America grew 27% without purchases. At the start of the year it was 9%.
+R|g|More Left From Each Sale|The American electrical business kept 29.8¢ of every $1, more than 2¢ better than in the quarter before.
+R|m|Final Profit Up 7%|It earned $1.08B, against $1.01B a year ago. Buying companies cost money, so profit grew more slowly than sales.
+R|g|Planes Wait In Line|Orders for airplane parts are at a record $5.6B, 33% more than a year ago.
+C|The Third Better Forecast This Year|Without purchases, sales should now grow 13% to 15% in 2026. Before, Eaton said 11% to 13%.
+C|Boyd Grows Fast|Boyd makes liquid cooling for computers. It should sell for $1.9B in 2026 and $2.7B in 2027.
+C|Prices Go Up In January|Eaton raises its general prices on January 2nd, 2027. It also makes new deals with its largest customers.
+C|No More Giant Purchases For Now|It has spent $14B on companies. In the next 12 months only smaller ones should follow.
+C|What Analysts Worried About|Can it keep its profit when a very large transformer factory opens in 2027? And are there still problems with airplane parts?
+D|Evercore|How much did the start of so many new factories cost in 2026, and how much less will it be in 2027?|That most of the gain is already in the numbers, and that 2027 should get better. No amount.|Eaton started 18 new factories. If you know the cost, you know how much profit can come back.
+S|One straight answer: will there be another purchase as large as Boyd? The boss said not to expect one in the next 12 months.
+W|New factories should help in the second half of the year|Growth in the American electrical business sped up to 22%|g|Kept
+N|Profit per share of $13.70 to $13.80 in 2026, before special items
+N|Markets that grow at least 11% in 2027, and Eaton wants to grow faster than that
+N|$2.7B of sales from Boyd in 2027
+N|The full forecast for 2027 comes in February
+G|Growth forecast for 2026 without purchases, before and now|11% to 13%|13% to 15%|g
+G|Announced data center projects, last quarter and now|307 gigawatts|366 gigawatts|g
+G|Electrical growth outside America, last quarter and now|18%|27%|g
+E|What did not change: over all its businesses it wants to keep 24.1¢ to 24.5¢ of every $1 in 2026.
+@PLD
+R|g|Almost All Warehouses Are Full|Prologis rents warehouses to companies like online shops. 95.6% of its space was rented at the end of September.
+R|g|New Contracts Cost Much More|When an old contract ended, the new rent was 38% higher on average.
+R|g|60 Million Square Feet Signed|And the list of customers who are still talking about a contract filled up again.
+R|g|Same Buildings, More Money|Buildings it already had a year ago earned 5.7% more after costs.
+R|g|$1.60 Per Share From Renting|This is the yardstick for companies that rent out buildings: the money from rents after costs.
+R|m|It Sold New Shares For $2.4B|The money is for buying Segro, a big owner of warehouses in Europe. More shares mean a smaller slice for each owner.
+C|Segro's Owners Said Yes|They voted for the deal on September 28th. Now the authorities must agree. It should close in the first half of 2027.
+C|Data Centers On Its Land|It has a plan for sites with 5.8 gigawatts of power. For about 1 gigawatt, customers have signed letters that they are interested.
+C|New Warehouses Are Too Expensive To Build|Rents would have to be 27% higher to make a new building worth it. So few rivals build, and that helps owners.
+C|The Shake In Interest Rates|Rates moved a lot in the last weeks. Prologis sells a little less this year and adds a safety margin before it builds.
+C|What Analysts Worried About|Why are the data center contracts not signed yet? Do higher interest rates hurt? And how fast will rents rise?
+D|UBS|How quickly can empty space in the market shrink from here, and when do rents rise faster?|That the facts look good for 2027, but that it is too early for a forecast.|Faster rising rents are the main hope for the coming years.
+D|Wells Fargo|Do higher interest rates change what the Segro deal is worth to you?|That the rules don't let them speak about savings or profit from the deal. Most of the price is paid in shares.|It is a huge purchase, and owners don't know yet what it adds.
+S|One straight answer: do local stops on new data centers hurt? No, said the boss, not one project in the plan has been affected.
+W|Buy, build and sell for $15B this year|On track|g|On track
+N|$6.25 to $6.29 per share from renting in 2026
+N|Start new buildings worth $6B to $6.75B in 2026
+N|Close the Segro deal in the first half of 2027
+N|Start much of the 1 gigawatt of data centers in 2027
+G|Empty warehouses in the US market, last quarter and now|7.2%|7.1%|g
+G|Rented space at the end of the quarter, last quarter and now|95.5%|95.6%|g
+E|What did not change: companies take about 230 to 240 million square feet of new space a year in the US.
+OK|7.2|7.1% plus the 10 basis points it fell
+OK|95.5|95.6% minus the 10 basis points it rose
+@MO
+R|m|Sales Stood Still|Altria sells Marlboro cigarettes in the US. It took in $6.13B in three months, 1% more than a year ago.
+R|g|Profit Grew 6%|It earned $2.52B, against $2.38B a year ago.
+R|r|Fewer Cigarettes|It sold 2.9% fewer. Without changes in what shops keep in stock, it was about 4% fewer.
+R|g|Higher Prices Make Up For It|Prices rose 4.4%. That is how it earns more with fewer cigarettes.
+R|g|Nicotine Pouches Grow|It shipped 47.8 million cans of on!, small pouches that you put under the lip. That is 13.3% more.
+R|r|Old Chewing Tobacco Shrinks|Tobacco that you put in your mouth earned 3.7% less, because people switch to pouches.
+C|A Better Forecast|It now expects $5.66 to $5.74 per share this year, before special items. That is 4.5% to 6% more than in 2025.
+C|Smokers Feel The Prices|Food and gas are expensive. Cheap brands now have 34.1% of the market, 2 points more than a year ago.
+C|It Sued The Drug Agency|The FDA should answer within 180 days when a company asks to sell a new product. Altria says that it takes far too long.
+C|Fewer People Use Illegal Vapes|About 20 million adults vape, 1 million fewer than a year ago. Fewer smokers now switch to them, and that slows the fall of cigarettes.
+C|What Analysts Worried About|Would cigarettes earn more without a tax refund for exports? And why do shop numbers for pouches look weaker?
+D|Barclays|How large can the tax refund for exported cigarettes be next year: $700M, $800M, $1B?|That they won't give a range. It grows over time.|The refund brought $124M in one quarter. Without it, the analyst says, profit from cigarettes stood still.
+D|Goldman Sachs|When does the NJOY Ace vape come back to the shops?|That the patent problem is solved, but there is no date yet. It should make money this time.|The old vape business lost a lot of money.
+S|One straight answer: is there extra stock behind the 13% growth in pouches? Some, said the boss, but nothing big.
+W|The export tax refund is spread evenly over the second half of the year|The expectation has not changed|g|On track
+N|$5.66 to $5.74 per share in 2026, before special items
+N|Buy back up to $1B more of its own shares by the end of 2027
+N|Make cigarettes for Philip Morris International from 2027
+N|Bring its vape back, without a date
+G|Profit growth expected for 2026, at the start of the year and now|2.5% to 5%|4.5% to 6%|g
+G|Adults who vape, a year ago and now|21 million|20 million|g
+G|Profit, against a year ago|$2.38B|$2.52B|g
+E|What did not change: it raised its dividend again, for the 61st time in 57 years. It is now $1.11 per share every three months.
+OK|21|20 million plus the 1 million it fell
+@SNY
+R|g|Sales Grew 14%|Sanofi is a French drug company. It sold medicines and vaccines for €14.4B in three months. The 14% leaves out currencies.
+R|g|One Drug Leads By Far|Dupixent, against skin rashes, asthma and more, brought in €5.7B. More than 1.5 million people take it.
+R|g|New Medicines Add Up|Products that came out in the last years sold for about €2.2B, 19.2% more than a year ago.
+R|g|Rare Diseases Grew 12.6%|These medicines brought in €1.9B.
+R|r|Vaccines Fell 7%|Less flu vaccine was sold. It was still better than Sanofi had feared.
+R|g|Costs Stood Still|Profit per share grew 19.6%, before special items, because daily costs hardly moved.
+C|A Better Forecast|Sales should grow 13% to 15% in 2026, and profit per share 15% to 17%.
+C|A Closer Friendship With Regeneron|The two companies already share Dupixent. Now they work on four new shots that last longer and could follow it.
+C|The Lab Must Get Faster|The new research chief has been there for eight weeks. He wants more ideas, faster decisions and more partners in China.
+C|2027 Will Be Slower|Prices should slip a little again. Sold businesses will take away about €1.3B of sales.
+C|What Analysts Worried About|What comes after Dupixent loses its patents around 2031? How much will Sanofi spend on buying companies?
+D|Citi|How much of Dupixent's growth came from one-time price effects, in euros?|That he won't answer for Dupixent alone. For the whole company, 12 of the 14 points of growth will last.|Dupixent grew much faster than its prescriptions, so part of the jump may not come again.
+D|Berenberg|How much money do you have for buying companies?|That he can't give an amount. The good credit grade must stay, and the dividend too.|A big purchase is one way to replace Dupixent one day.
+S|One straight answer: could Dupixent reach €25B a year already in 2027? The company said no change: €25B by 2030.
+W|Vaccine sales could fall by a low to mid-teens percentage this quarter|They fell 7%|g|Better
+N|13% to 15% more sales in 2026
+N|15% to 17% more profit per share in 2026, before special items
+N|€25B of Dupixent sales a year by 2030
+N|Costs that grow more slowly than sales in 2027
+G|Growth of sales, with and without one-time effects|14%|12%|m
+G|Sales of vaccines, against a year ago: feared and real|Low to mid-teens drop|7% drop|g
+E|What did not change: it has raised its dividend for 31 years in a row.
+@BA
+R|m|Sales Grew 4%|Boeing took in $24.2B in three months. Defense and repairs grew, passenger planes brought in 3% less.
+R|r|Still A Loss|It lost $116M. A year ago it lost $5.34B, because the big 777X got much more expensive.
+R|g|161 Planes Delivered|Of these, 124 were the 737, its best seller, and 22 the 787.
+R|r|Planes Still Lose Money|Passenger planes lost 6.5¢ for every $1 of sales. Late suppliers and slower production cost extra.
+R|g|Defense Earns Money|Defense sales grew 15% to $7.9B. A part of its profit came from selling a laboratory, $252M.
+R|g|A Record Pile Of Orders|Customers have ordered for $745B. That includes over 6,300 passenger planes.
+C|Wings Slow Down The 737|Boeing wants to build 47 a month, but the wings don't come out steadily yet. The next step to 52 moves to the second half of 2027.
+C|Two New Planes Are Allowed To Fly|The US agency approved the small 737-7 and the large 737-10. The 777X should follow in 2027.
+C|A Plan For The Cash|About $2B of spare cash this year, $3B in 2027, $6B in 2028 and $10B in 2029.
+C|A New Fighter Jet For The Navy|Boeing won the F/A-XX. The order is not in the record pile yet.
+C|What Analysts Worried About|Why does the $10B come later than hoped? What happens if the 777X is late again?
+D|Wells Fargo|How many 737 and 787 planes do you plan to deliver next year?|That all deliveries should grow more than 10%. The numbers for each plane come in January.|The plan for $3B of cash depends on these two planes.
+D|TD Cowen|How much money is still tied up in unfinished planes, and how will that change by 2029?|The direction only: it flattens for the 737 and 787 next year and then falls. No amounts.|This is one of the biggest pots of cash in the plan.
+S|One straight answer: does the money come later than people expected? About one year later, said the boss, but the goal is the same.
+W|Deliver about 500 of the 737 this year|The company says it will be a little fewer|r|Will miss
+W|Deliver 90 to 100 of the 787 this year|Closer to 90|m|Lower end
+N|About $2B of spare cash in 2026 and about $3B in 2027
+N|$10B of spare cash in 2029
+N|Build 52 of the 737 a month in the second half of 2027
+N|Hand over the first 777X in 2027
+G|Sales, against a year ago|$23.3B|$24.2B|g
+G|Loss, against a year ago|$5.34B|$116M|g
+G|Spending on buildings and machines, 2027 and 2028|$5B|$4B|g
+E|What did not change: it still owes $45.9B, as much as three months ago.
+@SPOT
+R|g|Sales Grew 14%|Spotify took in about €5B in three months. The 14% leaves out currencies.
+R|g|306 Million People Pay|That is 9% more than a year ago and 1 million more than Spotify had planned.
+R|g|788 Million Listen|Free users are included. That is 11% more than a year ago.
+R|g|It Keeps More Of Each Euro|After paying for music and other content it kept 33¢ of every €1, about 1.4¢ more than a year ago.
+R|m|Ads Are Waking Up|Ad sales grew 9%, after 3% in each of the two quarters before. They are still only about 10% of all sales.
+R|g|€735 Million Of Spare Cash|In 12 months it added up to €3.2B. Spotify also bought back $1.1B of its own shares this year.
+C|Audiobooks For The World|Spotify had them in 22 countries. By the end of the year it should be more than 180.
+C|Talking To Your Music|You can now ask Spotify in your own words for a mix. Almost 40 million paying users listen to mixed playlists.
+C|AI Helpers Should Bring More Listeners|If you ask an AI helper for a song, it still plays on Spotify. The boss sees that as a chance, like speakers in the living room.
+C|The Costs Slow Down|Spending on staff and technology grew most in this quarter. From now on it should grow more slowly.
+C|What Analysts Worried About|Could AI helpers push Spotify into the background? How do the new contracts with the big music companies look?
+D|Jason Bazinet|What does the check of family plans change, where does it happen and how much money will it bring?|That it is routine and never really ends. He named no country and no amount.|Family plans are a big part of the paying users.
+D|Doug Anmuth|How much profit do audiobooks cost when they start in 180 countries?|That the company is on the way to its long-term goals. No number for audiobooks.|More content can mean less profit per euro at first.
+S|One straight answer: who sees the listener when an AI helper plays a song? Spotify does, said the boss, because all the music still runs through Spotify.
+W|305 million paying users at the end of September|306 million|g|Kept
+W|Costs grow most in this quarter, then more slowly|The next forecast shows slower growth|g|On track
+N|316 million paying users at the end of December
+N|818 million users in all at the end of December
+N|€5.2B of sales and €820 million of profit before interest and taxes in the last quarter
+N|Ads that grow by 10% or more again
+G|Paying users, now and planned for December|306 million|316 million|g
+G|Growth of ad sales, last quarter and now|3%|9%|g
+G|Kept of every €1 after content, now and planned for December|33¢|33.8¢|g
+E|What did not change: no debt, and a new deal with the music companies about every two years.
+OK|305|306 million, one million more than its forecast
+@PDD
+R|m|Sales Stood Still|PDD owns the shopping apps Pinduoduo in China and Temu abroad. It took in 108.3 billion yuan, about $16B, the same as a year ago.
+R|g|Ads Grew 12%|Shops pay to be seen in the app. That brought in 59.8 billion yuan.
+R|r|Fees Fell 12%|Money from sales and delivery services fell to 48.5 billion yuan.
+R|g|It Spent Less On Advertising|Marketing took 23% of sales, against 28% a year ago.
+R|m|Profit Hardly Moved|It earned 29.5 billion yuan, about $4.4B. A year ago it was 29.3 billion.
+R|m|A Little Less Cash Came In|The business brought in 43 billion yuan, against 45.7 billion a year ago.
+C|100 Billion Yuan For Its Sellers|PDD is in the middle of a big help program for shops, farmers and factories. The bosses call it an investment for the long run.
+C|Farmers First|It brought 300,000 farm shops together in a harvest sale. More than 1,000 regions took part.
+C|Stricter Rules For Shops|It started more than 30 new checks in three months, for example against false promises for heaters and makeup.
+C|Selling Abroad Gets Harder|Trade rules change in many countries. PDD wants to build better delivery and storage there, and that takes time.
+C|What Analysts Worried About|Where does growth come from when most people already shop online? And will lower costs last?
+D|Bank of America|Can we expect that costs stay this low?|That one quarter says little about the next ones. No forecast.|Lower advertising is the reason that profit held up while sales stood still.
+N|Keep paying for the 100 billion yuan help program, even if single quarters look worse
+N|More help for farmers and factories to make better products
+G|Income from ads, against a year ago|53.3 billion yuan|59.8 billion yuan|g
+G|Income from fees, against a year ago|54.9 billion yuan|48.5 billion yuan|r
+G|Advertising as a part of sales, against a year ago|28%|23%|g
+E|What did not change: PDD gives no forecast in numbers.

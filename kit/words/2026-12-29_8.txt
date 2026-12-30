@@ -1,0 +1,189 @@
+@SKHY
+B|AI Needs Its Memory|SK hynix makes the very fast memory that sits next to AI chips. Customers want more than twice as much of it as the company can supply today.
+B|It Earns A Lot On Each Chip|Last quarter it kept 80¢ of every $1 after running costs. Sales were more than four times as high as a year ago.
+B|Customers Sign For Years|14 big customers have long contracts, and they pay a deposit. That covers more than half of what it can make in 2027 and 2028.
+R|Memory Goes Up And Down|In 2023 it lost $7.0B because there were too many chips. Good years for memory have always ended when too many factories were built.
+R|Its Rivals Are Catching Up|One research company thinks that its part of the AI memory market will fall from 46% to 37% in 2027, because Samsung sells more.
+R|It Lives From The AI Boom|If big tech companies buy fewer AI computers, prices can fall fast. The stock is already about 39% below its high.
+S|Earnings call, October 28th, 2026|https://finance.yahoo.com/quote/SKHY/earnings/SKHY-Q3-2026-earnings_call-717350.html
+S|Chinese rival off the US list, December 29th, 2026|https://finance.yahoo.com/markets/stocks/articles/pressure-micron-sk-hynix-boon-022143348.html
+K|china|This is a real risk. In December 2026 the US took the Chinese memory maker CXMT off a blacklist. More cheap Chinese chips could push prices down.
+K|tariffs|Chips cross many borders before they reach a computer. New import taxes could make them more expensive, but there are few other places to buy them.
+K|ai|This is the biggest risk. Most of its growth comes from AI data centers. If they are built more slowly, sales and prices fall together.
+K|rates_high|It has far more cash than debt, so high rates hardly hurt.
+K|rates_low|Nothing to worry about here.
+K|rare|Its factories need special gases and metals from other countries. A shortage could slow them down for a while.
+K|comp|Samsung and Micron make the same kind of chips and are working hard on AI memory. Today SK hynix leads, but the lead can shrink.
+K|policy|The US decides which chips and machines may go to China. New rules in December 2026 already pushed the stock down.
+K|recession|People buy fewer phones and computers in bad times. Long contracts with big customers soften that a little.
+K|funding|It had $84B of cash and investments and only about $12B of debt at the end of September 2026.
+K|concentration|A few giant tech companies buy most of its AI memory. If one of them orders less, you see it in the numbers.
+K|valuation|The price looks low next to today's profit. But today's profit is unusually high, and nobody knows how long that lasts.
+@NVS
+B|New Medicines Grow Fast|Its breast cancer pill Kisqali grew 37% last quarter, its cholesterol shot Leqvio 63%. Together, its most important newer medicines grew 29%.
+B|It Keeps A Lot Of Every $1|Without special costs, it kept 41.6¢ of every $1 last quarter. In 12 months it had $14.0B of spare cash.
+B|Two Big Hopes In One Pill|The pill remibrutinib already helps people with hives and worked well against multiple sclerosis. The boss hopes for more than $8B of sales a year from the two.
+R|Cheap Copies Eat Into Sales|Older medicines lose their protection. That is why sales in the first nine months of 2026 did not grow at all.
+R|Tests Can Fail|In 2026 a heart medicine and a muscle medicine missed their goals. The muscle medicine alone cost $1.9B on paper. In December, ianalumab failed in a blood disease.
+R|More Debt Than Before|It owes about $46B, against about $30B a year ago. It bought other companies with a part of that money.
+S|Earnings call, October 27th, 2026|https://finance.yahoo.com/quote/NVS/earnings/NVS-Q3-2026-earnings_call-658675.html
+S|Failed study, December 21st, 2026|https://finance.yahoo.com/healthcare/articles/novartis-immune-drug-inherited-buyout-171500680.html
+K|china|China is one of many markets. It is growing, but the company doesn't depend on it.
+K|tariffs|Import taxes on medicines could cost money, because it is a Swiss company that sells a lot in the US.
+K|ai|AI is a help in the lab, not a danger for the business.
+K|rates_high|It owes about $46B, so new loans cost more. Its spare cash of $14.0B a year makes that easy to carry.
+K|rates_low|Nothing to worry about here.
+K|rare|It doesn't need rare metals in large amounts.
+K|comp|Cheap copies took away sales in 2026, and more will come for its heart medicine Entresto outside the US. New medicines must fill the gap.
+K|policy|The US wants lower prices for medicines. In December 2026 Italy's regulator also said that Novartis and others broke competition rules.
+K|recession|People need their medicines in bad times too.
+K|funding|It earns enough cash to pay for research, dividends and buybacks.
+K|concentration|It sells many medicines, but a handful of new ones brings almost all of the growth.
+K|valuation|The price is neither cheap nor expensive. It counts on the new medicines doing well.
+@AZN
+B|A Leader In Cancer Medicines|Its cancer medicines grew 17% last quarter. The lung cancer pill Tagrisso brought in more than $2B in three months for the first time.
+B|Many New Medicines|12 big studies succeeded in the first nine months of 2026. In 2027 it expects results from more than 20 more.
+B|It Rarely Disappoints|Its profit per share beat the forecast in each of the last eight quarters. The company aims for $80B of sales in 2030.
+R|An Old Best Seller Fades|Sales of Farxiga, for diabetes and the heart, fell 23% last quarter. There are cheap copies in the US now.
+R|Studies Can Fail|In December 2026 it gave up the cancer medicine volrustomig after weak results. In October the boss had still called it a chance for a best seller.
+R|Governments Want Lower Prices|The US and China both push for cheaper medicines. AstraZeneca sells a lot in both countries.
+S|Earnings call, October 30th, 2026|https://finance.yahoo.com/quote/AZN/earnings/AZN-Q3-2026-earnings_call-699720.html
+S|End of volrustomig, December 22nd, 2026|https://finance.yahoo.com/healthcare/articles/astrazeneca-axes-bispecific-cancer-drug-211600370.html
+K|china|China is a big market for it and a place for a lot of its research. The state there pays less and less for older medicines.
+K|tariffs|Import taxes on medicines could cost money. It is a British company with a lot of sales in the US.
+K|ai|AI is a help in the lab, not a danger for the business.
+K|rates_high|It owes about $31B. High rates make new loans more expensive, but it earns enough to pay them.
+K|rates_low|Nothing to worry about here.
+K|rare|It doesn't need rare metals in large amounts.
+K|comp|Almost every big medicine maker works on cancer. New rivals from China are fast and good.
+K|policy|The US wants lower prices for medicines. For its blood cancer medicine Calquence that starts in 2027.
+K|recession|People need their medicines in bad times too.
+K|funding|It had $6.1B of spare cash in the last 12 months. That covers the dividend, but not much more.
+K|concentration|Cancer medicines bring in the largest part of sales. But there are many of them, for many kinds of cancer.
+K|valuation|The price expects that many of the new medicines succeed. The company's own goal for 2030 is already well known.
+@SHEL
+B|It Earns Money In Every Weather|Shell finds oil and gas, cools gas for ships, runs refineries and trades it all. When prices jump, its traders often earn more.
+B|A Flood Of Cash|In the last 12 months it had $37.4B left over after all investments. It gives 40% to 50% of its cash from the business to shareholders.
+B|More Gas From Canada|It bought the gas company ARC and decided to double its gas plant in Canada. That gives it fuel to sell for many years.
+R|The Price Of Oil Decides|Today oil is expensive because of trouble in the Middle East. When things calm down, the price can fall, and profit with it.
+R|Qatar Is Stuck|A large plant in Qatar can hardly ship anything while the Strait of Hormuz is blocked. Shell hopes to start it again late in the first quarter of 2027.
+R|It Depends On Difficult Countries|It has plans in Nigeria and Venezuela. A new government or a new law can change everything there.
+S|Earnings call, October 29th, 2026|https://finance.yahoo.com/quote/SHEL/earnings/SHEL-Q3-2026-earnings_call-660014.html
+S|New gas license off Venezuela, December 28th, 2026|https://finance.yahoo.com/energy/articles/shell-expands-caribbean-gas-footprint-154700129.html
+K|china|China buys a lot of gas and oil, but many other countries do too.
+K|tariffs|Oil and gas are rarely hit by import taxes. Steel for new plants can get a bit more expensive.
+K|ai|AI data centers need electricity, and gas can make it. That is more of a chance than a danger.
+K|rates_high|It has debt, but it earned far more cash in 2026 than it needs for the interest.
+K|rates_low|Nothing to worry about here.
+K|rare|It doesn't need rare metals in large amounts.
+K|comp|A few giants do the same business. Shell's strong points are its gas ships and its traders.
+K|policy|This is a real risk. Climate rules in Europe and licenses in places like Venezuela depend on governments.
+K|recession|When factories and travelers use less fuel, prices drop fast. Then profit drops too.
+K|funding|It had $36.4B in cash at the end of September 2026.
+K|concentration|It sells to millions of drivers, airlines and countries all over the world.
+K|valuation|It costs only 8.7 times the profit that analysts expect. That is cheap, but profit is high only while oil is expensive.
+@HSBC
+B|The Bridge Between Asia And The World|HSBC helps companies pay and trade across borders. That business grew 12% last quarter. Few banks are at home in so many countries.
+B|Rich Clients In Asia|Customers in Asia gave it more than $95B of new money to look after in the first nine months of 2026.
+B|It Pays Its Owners Well|Half of the profit goes to dividends. In October 2026 it added up to $1B of share buybacks.
+R|Hong Kong Matters A Lot|Much of its profit comes from there. If houses, shares or trade in Hong Kong suffer, HSBC feels it more than other world banks.
+R|Savers Want More Interest|38% of its savings in Hong Kong now sit in accounts that cost the bank more. A few years ago it was up to 40%.
+R|The Stock Fell After Good Numbers|Profit per share missed the forecast in October 2026, and the price fell 5.7% that day. It is now about 28% under its high.
+S|Earnings call, October 27th, 2026|https://finance.yahoo.com/quote/HSBC/earnings/HSBC-Q3-2026-earnings_call-658670.html
+S|Hang Seng fund business, December 21st, 2026|https://finance.yahoo.com/markets/stocks/articles/market-chatter-hsbc-merge-hang-111004234.html
+K|china|This is the biggest risk. Hong Kong and China are its most important markets. New rules in China can stop customers from moving money.
+K|tariffs|The bank lives from trade between countries. Less trade means less work, but companies also need more advice in such times.
+K|ai|It lends very little to AI data centers. AI could help it to save costs.
+K|rates_high|Higher rates help the bank in general. The price for that is that savers ask for more too.
+K|rates_low|This matters. It holds a huge amount of savings and earns less with them when rates fall.
+K|rare|It doesn't need any metals.
+K|comp|Banks in Hong Kong and Britain fight for savers right now. HSBC has more savings than it lends out, so it can stay calm.
+K|policy|It must follow the rules of many countries at once, also when the US and China disagree.
+K|recession|More customers can't pay back their loans in bad times. Last quarter it set aside $0.8B, and that was less than planned.
+K|funding|Its customers' savings pay for its loans. The safety cushion was 13.9%, a little under its own goal of 14% to 14.5%.
+K|concentration|It works all over the world, but one city, Hong Kong, brings in a very large part.
+K|valuation|It costs 8.4 times the profit that analysts expect. That is modest, and it shows that investors worry about China.
+@TM
+B|The World Loves Its Hybrids|Hybrids use fuel and electricity, and customers have to wait for them. Toyota plans to build a record 5.3 million in 2027.
+B|Money From 150 Million Cars|That many Toyotas are on the road. Parts, repairs and loans for them bring in more than 2 trillion yen a year, even when new cars sell badly.
+B|A Better Forecast|In November 2026 it raised its profit goal for the fiscal year from 3.4 to 3.9 trillion yen. Its profit per share beat the forecast eight times in a row.
+R|US Import Taxes|They pushed its business in North America into a loss last fiscal year. Toyota is only just coming back there.
+R|Chinese Rivals|They sell good and cheap electric cars, and not only in China any more. Toyota's own sales in China are shrinking.
+R|Costs And The Yen|Materials cost about 1 trillion yen more this year. And a stronger yen makes every car sold abroad worth less.
+S|Earnings call, November 5th, 2026|https://finance.yahoo.com/quote/TM/earnings/TM-Q2-2027-earnings_call-723041.html
+S|Plan for 2027, December 27th, 2026|https://finance.yahoo.com/technology/articles/japans-toyota-targets-near-record-033622744.html
+K|china|Sales in China are weak, because buyers there choose Chinese electric cars. Toyota answers with new models made in China for China.
+K|tariffs|This is the biggest risk. US import taxes on cars and parts cost it a lot of money. It builds many cars in the US, and that helps.
+K|ai|AI is no danger for car sales. Toyota wants to use it in its robots and factories.
+K|rates_high|It lends its customers money for cars. That gets more expensive when rates rise, and some people then wait to buy.
+K|rates_low|Nothing to worry about here. Cheap loans help to sell cars.
+K|rare|Motors for hybrids need rare metals, and many of them come from China. A stop would hurt.
+K|comp|Chinese car makers are now strong in Asia, Europe and Latin America. Toyota's strong points are its name and its hybrids.
+K|policy|Every region has its own rules for clean cars. Europe also wants more cars to be made in Europe.
+K|recession|A new car is easy to put off. When people worry about their jobs, sales fall quickly.
+K|funding|It has $90B in cash and investments. Its large debt pays mostly for the car loans of its customers.
+K|concentration|It sells almost everywhere in the world, to millions of people.
+K|valuation|The price is modest next to the profit. Investors know that car makers have good and bad years.
+@RY
+B|Canada's Biggest Bank|Millions of people and companies in Canada use it for savings, loans and advice. That makes its income steady.
+B|Profit Keeps Growing|Its profit rose 14% over the last 12 months. For fiscal 2027 the bank expects growth in the high single digits.
+B|A Growing Dividend|It raised the dividend by 7% in December 2026 and bought back shares for 2.5 billion Canadian dollars in three months.
+R|Canadian Home Loans|More families have trouble with their home loans, most of all in Ontario. Houses sell slowly, so problems take longer to solve.
+R|Costs Rise Faster Than Income|In the last quarter costs grew about 7% and income 5%. The bank promises to turn that around in 2027.
+R|Expectations Are High|Its last report was good, but it missed the forecasts. One Canadian bank then lowered its rating for the stock.
+S|Earnings call, December 3rd, 2026|https://finance.yahoo.com/quote/RY/earnings/RY-Q4-2026-earnings_call-687469.html
+S|Lower rating, December 18th, 2026|https://finance.yahoo.com/markets/stocks/articles/national-bank-downgrades-royal-bank-122357858.html
+K|china|It does its business mostly in Canada and the US.
+K|tariffs|US import taxes hurt Canadian companies, and they are its customers. That makes them careful with new loans.
+K|ai|It has lent less than 1.5% of all its loans to the world of AI. It also hopes to save money with AI.
+K|rates_high|Many families must renew their home loans at higher rates. Some of them can't pay.
+K|rates_low|Lower rates would shrink what it earns on savings. But more people would buy homes.
+K|rare|It doesn't need any metals.
+K|comp|A few big banks share the Canadian market, and customers rarely switch. In the US it is a smaller player.
+K|policy|New Canadian rules have already lowered some of its fees. Big surprises are rare.
+K|recession|This is the biggest risk. When people lose their jobs, more loans go bad. Last quarter it set aside 0.9 billion Canadian dollars.
+K|funding|Its customers' savings pay for its loans. Its safety cushion was 13.3%.
+K|concentration|Most of its business is in one country. If Canada does badly, so does the bank.
+K|valuation|The stock is not cheap for a bank. It has to keep growing to earn that price.
+@SAP
+B|Companies Can't Easily Leave|Firms run their money, staff and stock on SAP's software. Switching takes years and is risky, so most of them stay.
+B|The Cloud Is Growing Fast|More customers rent the software over the internet. That part grew 25% last quarter and brings in money every month.
+B|A Full Order Book|Signed cloud contracts for the next 12 months are worth 24.1 billion euros, 26% more than a year ago.
+R|AI Could Change The Game|New AI tools may do part of what business software does today. SAP builds its own AI helpers, but it admits that they still have to get faster and better.
+R|2027 Will Be Harder|SAP wants to grow faster in 2027. The finance chief himself warned that careful customers and a weak consulting business make that difficult.
+R|The Stock Is Not Cheap|It costs about 26 times the profit expected for next year. In late December 2026 it was about 20% under its high.
+S|Earnings call, October 21st, 2026|https://finance.yahoo.com/quote/SAP/earnings/SAP-Q3-2026-earnings_call-655346.html
+S|Talks to buy Pigment, December 23rd, 2026|https://finance.yahoo.com/news/sap-enters-exclusive-talks-acquire-082829260.html
+K|china|China is only one of many markets for it.
+K|tariffs|Software doesn't pay import taxes. Its customers may become more careful, though.
+K|ai|This cuts both ways. AI brings customers to the cloud, but new AI tools could also replace a part of today's software.
+K|rates_high|It has little debt. High rates make some customers slower to sign and to pay.
+K|rates_low|Nothing to worry about here.
+K|rare|It doesn't need rare metals.
+K|comp|Large rivals sell similar software, and young AI companies attack from below. SAP's strong point is that its customers are so tied in.
+K|policy|Europe has strict rules for data and AI. SAP knows them well, but they cost time.
+K|recession|Companies put off big software projects in bad times. Contracts that are already signed keep bringing in money.
+K|funding|It had $10.7B of spare cash in the last 12 months.
+K|concentration|It has customers of every size in almost every industry and country.
+K|valuation|This is the biggest risk. The price expects years of good growth. If the cloud slows down, the stock can fall a lot.
+@MUFG
+B|Japan Has Interest Rates Again|For many years banks in Japan earned almost nothing on loans. Now rates are rising, and that lifts the income of Japan's biggest bank.
+B|A Strong Partner In New York|It owns about a fifth of Morgan Stanley. When that bank earns more, MUFG's profit grows too.
+B|It Has Kept Its Word|Its profit per share beat the forecast six times in a row. In May 2026 it set a goal of 2.7 trillion yen of profit for the fiscal year, more than ever before.
+R|The Rise In Rates Can End|If Japan's central bank stops, the growth in its income gets smaller. The bank said that one step up brings about 100 billion yen in the first year.
+R|Its Safety Cushion Got Thin|It fell to 9.2% in March 2026, under the bank's own goal of at least 9.5%, because it had lent more than planned.
+R|Loans To The AI World|It has lent money for large data centers and is now checking how much. The stock fell about 19% in three months.
+S|Earnings call, May 19th, 2026|https://finance.yahoo.com/quote/MUFG/earnings/MUFG-Q4-2026-earnings_call-536590.html
+S|Goals for its brokerage business, December 24th, 2026|https://finance.yahoo.com/markets/stocks/articles/market-chatter-mitsubishi-ufj-financial-155042301.html
+K|china|China is not one of its main markets.
+K|tariffs|US import taxes hurt Japan's car makers and other customers of the bank. That can make them borrow less.
+K|ai|It has lent money for data centers. If the AI boom ends, some of these loans could be in trouble.
+K|rates_high|Higher rates in Japan help it. They lower the value of the bonds it owns, but it has kept that small.
+K|rates_low|This matters. If rates in Japan stop rising, an important engine of its growth stops too.
+K|rare|It doesn't need any metals.
+K|comp|Two other very large banks compete with it in Japan. New online banks want the young customers.
+K|policy|Japan's central bank and government have a big say in how much it earns.
+K|recession|More companies and families can't pay back their loans in bad times. Its loans in other countries are the first to watch.
+K|funding|The savings of millions of Japanese pay for its loans.
+K|concentration|Japan is the most important market, but it also owns banks in Southeast Asia and a part of Morgan Stanley.
+K|valuation|The price is neither cheap nor expensive. It already expects that rates in Japan go up a little more.

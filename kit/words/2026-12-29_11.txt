@@ -1,0 +1,177 @@
+@CME
+B|It Earns When Others Are Nervous|CME runs the market where people trade contracts on interest rates, oil, gold, corn and stock indexes. When the world gets shaky, they trade more. In November 2026 it was 39.5 million contracts a day, 19% more than a year before.
+B|A Tiny Part Of Sales Goes To Factories|It needs computers, not factories. In 12 months it took in $7.0B, spent only $0.1B on equipment and had $4.3B of spare cash left.
+B|Almost All Of It Goes To Owners|It paid $4.1B in dividends in 12 months. That is nearly all of its spare cash.
+S|November 2026 volume|https://finviz.com/news/429243/cme-group-reports-record-november-trading-volume-of-395-million-contracts-up-19
+R|Calm Markets Are Bad News|If prices stop moving, people have less to protect themselves from. Then they trade less, and CME earns less.
+R|The Boss Changes|Lynne Fitzpatrick, who looks after the money today, should become the boss in March 2027. The new money boss is Jack Tobin.
+R|A New Business Has To Prove Itself|In December 2026 it started to settle trades in US government bonds. A new rule should bring customers, but others want this business too.
+K|china|It sells very little there. An exchange in Hong Kong is one of its rivals.
+K|tariffs|It ships nothing. Trouble about import taxes even makes people trade more.
+K|ai|AI is a tool for it, not a danger. Doubts about AI spending already brought more trading in stock contracts.
+K|rates_high|Changing rates mean more trading in its interest rate contracts. That helps it.
+K|rates_low|Very low rates that don't move would make its interest rate contracts boring. That happened in the past.
+K|rare|It sells contracts on metals, but it doesn't need any itself.
+K|comp|ICE, Cboe and others want the same traders. But traders go where the other traders are, and that is mostly here.
+K|policy|US regulators watch its fees and its safety rules. Its new bond business depends on a government rule.
+K|recession|Fear brings trading. A bad economy often helps it.
+K|funding|It made $4.3B of spare cash in 12 months.
+K|concentration|It has banks, funds, farmers and companies from all over the world as customers.
+K|valuation|The stock is close to its highest price in a year, so good news is already paid for.
+@MDT
+B|Something For Almost Every Part Of The Body|Medtronic makes pacemakers, heart valves, tools for surgery and devices for the spine and brain. Hospitals need them in good and bad years.
+B|Growth Is A Bit Faster Now|Last quarter sales reached $9.4B, up 6.5% without currency changes and without companies bought or sold. It sees growth of 7.25% to 7.75% for its business year.
+B|A Simpler Company|In October 2026 it separated from its diabetes business. In exchange it buys small companies with new ideas, like Contego, which treats blocked arteries in the neck.
+R|Others Move Faster|In surgery robots, Intuitive is far ahead. Medtronic's robot, called Hugo, is new in America. If it stays small, others take the best part of the market.
+R|China Pays Less|China buys medical devices in huge amounts and pushes prices down. In December 2026 Reuters reported that Medtronic may leave slower businesses there.
+R|A Lot Of Debt|It owes $27.4B, about four years of spare cash. That is fine as long as business is steady, but it leaves less room for big purchases.
+K|china|China pushes the prices of medical devices down. It may leave some slower businesses there.
+K|tariffs|It expects about $250M of import taxes in its business year 2027.
+K|ai|AI helps doctors find problems in pictures from inside the body. It is no threat.
+K|rates_high|It owes $27.4B. New loans to replace old ones cost more when rates are high.
+K|rates_low|Lower rates would make its debt a bit cheaper.
+K|rare|Some parts come from only one supplier. A missing part can stop a product for a while.
+K|comp|Intuitive leads in robots, and Abbott and Boston Scientific fight for the heart. This is its biggest worry.
+K|policy|Regulators approve every device, and public health plans decide what they pay for it.
+K|recession|People may wait with a planned operation. A pacemaker can't wait.
+K|funding|It made $7.0B of spare cash in 12 months.
+K|concentration|No customer brings more than 10% of sales.
+K|valuation|The price is modest, because it grows slower than its rivals.
+@SYK
+B|New Hips, Knees And A Robot|Stryker makes joints, hospital beds and tools for surgeons. Its robot, Mako, helps doctors place a new knee more precisely.
+B|It Grows Almost Every Year|Sales rose 7.7% last quarter to $6.5B. The part with beds, cameras and tools for surgery and the brain grew 9.2%.
+B|Healthy Spare Cash|It made $4.6B of spare cash in 12 months. That pays for the dividend and for new companies.
+R|It Promised Too Much|In October 2026 it lowered its growth forecast for the year to 6.5% to 7.0%. Before, it was 8.3% to 9.3%. The company itself said that the quarter fell short of its hopes.
+R|Patients Wait|Health insurance got more expensive, and insurers say no more often before an operation. US sales of new hips even fell 0.6%.
+R|Profit Went Down|Final profit fell 12.3% last quarter to $753M, because of costs for purchases, changes in the company and lower values in its books.
+K|china|China pushes down the prices of medical devices. For Stryker it is a small market.
+K|tariffs|It makes products in America, Europe, China and Mexico. It can pass on only a part of import taxes.
+K|ai|AI helps to plan an operation. It is no threat.
+K|rates_high|It owes $14.9B, a bit more than three years of spare cash.
+K|rates_low|Lower rates would help hospitals to buy beds and robots.
+K|rare|Some materials come from only one supplier. Missing electronic parts caused delays in the past.
+K|comp|Zimmer Biomet, Johnson & Johnson and others sell joints and robots too. One of its newest robot tools had a slow start.
+K|policy|Regulators approve its products, and health plans decide how much they pay for them.
+K|recession|A new knee can wait. When insurance is expensive or jobs are lost, people wait.
+K|funding|It made $4.6B of spare cash in 12 months.
+K|concentration|It sells to thousands of hospitals.
+K|valuation|The stock costs a lot for a company that just lowered its forecast. If growth stays slower, the price can still fall.
+@MFG
+B|Rates In Japan Are Back|For many years Japanese banks earned almost nothing on loans, because rates were near zero. In December 2026 the rate rose to 1.5%. Every step up brings Mizuho more.
+B|Profit Is Rising Fast|It made $9.2B in 12 months, 35% more than a year before. Last quarter was much better than experts expected.
+B|One Of Japan's Three Giants|Mizuho works with a large part of Japan's big companies. When they borrow, buy others or sell shares, it earns money too.
+S|The latest numbers|https://finance.yahoo.com/quote/MFG/financials/
+S|A fund for takeover loans, December 25th, 2026|https://finance.yahoo.com/economy/policy/articles/japans-mizuho-reportedly-plans-fund-030611255.html
+S|US share sales in Japan, December 23rd, 2026|https://finance.yahoo.com/markets/stocks/articles/mizuho-eyes-powl-structure-expand-165015090.html
+R|Rates Could Stop Rising|A big part of the good news comes from Japan's central bank. If it stops raising rates, profit grows slower.
+R|Loans For Takeovers|It lends money to investors who buy whole companies. These loans are riskier. It plans a fund that sells a part of them to savers.
+R|The Yen Matters|It earns mostly in yen. When the yen gets weaker, the same profit is worth fewer dollars for owners in America.
+K|china|Some of its customers sell to China. Its own business there is small.
+K|tariffs|Japanese car and machine makers sell a lot to America. If import taxes hurt them, they borrow less.
+K|ai|AI can take over a lot of paperwork in a bank. It costs money first.
+K|rates_high|Higher rates help it, as long as its customers can still pay.
+K|rates_low|If Japan's central bank stops or turns around, the best reason for its growth is gone.
+K|rare|A bank doesn't need raw materials.
+K|comp|Mitsubishi UFJ and Sumitomo Mitsui are bigger and want the same customers.
+K|policy|Regulators decide how much money it has to keep in reserve.
+K|recession|In a bad economy more loans are not paid back, above all loans for takeovers.
+K|funding|It holds $407.4B in cash and lives from savings of its customers.
+K|concentration|Most of its business depends on one country, Japan.
+K|valuation|The stock fell about 15% in three months, so it is not expensive.
+@BKNG
+B|One Of The Biggest Hotel Desks In The World|It owns Booking.com, Priceline, Agoda and Kayak. Last quarter people booked 345 million nights, 7% more than a year ago.
+B|Very Little Goes To Buildings|It owns no hotels. It spent only $0.3B on equipment in 12 months and had $9.2B of spare cash left.
+B|Fewer Shares, Bigger Slices|It bought back $12.0B of its own shares in 12 months. The number of shares fell more than 5%, so each one owns a bigger piece of the profit.
+R|AI Could Be The New Travel Agent|If you ask an AI helper to book your trip, you may never open Booking.com. That fear pushed the stock down 24% in February 2026.
+R|A Case With The US Government|The Federal Trade Commission is after the company. It took $900M off its sales for this last quarter, and the end could be more expensive.
+R|The Next Quarter Looks Slow|For the end of 2026 it expects only 1% to 3% more nights. A year of slower travel would hurt a stock that lives from growth.
+K|china|Foreign travel sites have a hard time in China. Most of its business is elsewhere.
+K|tariffs|It ships nothing. Trade fights can make people travel less to some countries.
+K|ai|AI helpers could book trips without it. It builds its own helper, but nobody knows who wins.
+K|rates_high|It has $15.8B in cash and owes $20.1B. Expensive loans leave people less for holidays.
+K|rates_low|Lower rates would leave people more money for trips.
+K|rare|It needs no raw materials.
+K|comp|Airbnb, Expedia, Google and AI helpers all want your booking.
+K|policy|The case in the US is open, and Europe has strict rules for big internet companies.
+K|recession|A holiday is the first thing that many people cut.
+K|funding|It made $9.2B of spare cash in 12 months.
+K|concentration|Millions of travelers and hotels use it. No single one matters.
+K|valuation|The stock had a bad 2026 and is cheaper than usual, because people worry about AI.
+@NEM
+B|The Largest Gold Miner|Newmont dug up about 1.3 million ounces of gold in three months, plus silver and copper. It has mines on several continents.
+B|Cheap To Dig Up|All in, an ounce cost it $1,454 last quarter. In November 2026 gold was still worth about $3,600, so a lot is left over.
+B|More Cash Than Debt|It has $8.8B in cash and owes $5.1B. It bought back $5.7B of its own shares in 12 months, so there are about 10% fewer of them than in early 2024.
+S|Gold and rates, December 10th, 2026|https://www.tikr.com/blog/newmont-sinks-6-as-gold-slides-below-3800-on-feds-rate-hike-signal
+R|Gold Has Fallen A Lot|In November 2026 gold cost about 35% less than at its record in January. The company can't change the price, and its profit falls with it.
+R|High Rates Hurt Gold|Gold pays no interest. When savings accounts pay more, fewer people want it. When the US raised rates in December 2026, the stock lost 6% in one day.
+R|2027 Will Cost More|It expects each ounce to cost more in 2027, and it wants to spend about $500M more on new mines. If gold stays weak, less is left.
+K|china|China buys a lot of gold, and about 6% of Newmont's sales in 2025 came from there.
+K|tariffs|Gold crosses borders easily. Fuel, steel and machines can get more expensive.
+K|ai|AI has little to do with gold in the ground.
+K|rates_high|This is its biggest risk. Gold pays nothing, so high rates make it less attractive.
+K|rates_low|Lower rates usually lift the price of gold. That would help.
+K|rare|It digs up metals itself. It needs fuel, water and spare parts, and those were short at times.
+K|comp|Every miner sells the same gold. What counts is who digs it up cheaply.
+K|policy|Governments decide who may dig, and how much tax is paid. A new rule in one country can cost a lot.
+K|recession|In bad times many people buy gold to feel safe.
+K|funding|It made $10.1B of spare cash in 12 months.
+K|concentration|Gold can be sold anywhere at any time.
+K|valuation|The price counts on expensive gold. If gold falls further, the stock follows.
+@SO
+B|Everybody Needs Power|Southern sells electricity and gas in Georgia, Alabama, Mississippi and other states. People pay for light in every economy, and no second company can offer it on the same street.
+B|Data Centers Need Power|Companies used 7.3% more electricity last quarter without the effect of the weather, mostly because of data centers in Georgia.
+B|Profit Is Growing|It made $2.0B last quarter, against $1.7B a year ago. In December 2026 its largest solar park started to work in Texas.
+S|Complaint about power lines, December 14th, 2026|https://utilitydive.com/news/southern-duke-southeast-regional-transmission-planning-ferc/877181
+R|It Spends More Than It Earns|New power plants and lines cost $13.2B in the 12 months up to March 2026. That was $3.5B more than its business brought in, so it has to borrow.
+R|A Mountain Of Debt|It owed $72.8B in March 2026. Later in 2026 it also sold papers that can turn into new shares. Then every share owns a smaller piece.
+R|Others Set Its Prices|States decide what it may charge. In December 2026 groups for clean energy also complained that it plans its power lines in a way that is too expensive.
+K|china|It sells only in America.
+K|tariffs|Steel, transformers and solar panels get more expensive with import taxes.
+K|ai|Data centers for AI bring new customers. If they don't come, it may have built too much.
+K|rates_high|It borrows a lot to build. High rates make that expensive, and savers find its dividend less attractive.
+K|rates_low|Lower rates would help. It would pay less for its debt.
+K|rare|Big transformers and other parts take long to arrive.
+K|comp|It is the only power company in most of its towns.
+K|policy|States and a federal agency decide its prices and its power lines. A complaint from December 2026 is still open.
+K|recession|People still need light and heat. Factories would use a bit less.
+K|funding|It spends more than it earns and needs new loans and sometimes new shares.
+K|concentration|Millions of homes and companies pay their bills here. A few data centers become very large customers.
+K|valuation|The price is normal for a power company. It moves mostly with interest rates.
+@ABNB
+B|Homes That It Doesn't Own|Airbnb takes a part of every stay, but the homes belong to the hosts. So it spends almost nothing on equipment and made $5.0B of spare cash in 12 months.
+B|Growth Is Back|Sales rose 19% last quarter to $4.9B, the fastest growth in over three years. It raised its forecast for 2026.
+B|New Things To Book|It now offers thousands of hotels, services and tours. In the last quarter alone it added more than 50 new things, and AI helps its teams to work faster.
+R|Cities Don't Always Like It|Many cities limit short stays, because homes for people who live there get rare and expensive. Every new rule takes homes off the site.
+R|A Tax Fight Over $1.3B|The US tax office wants $1.3B more from the company. Airbnb disagrees, and the case is open.
+R|The Price Needs More Growth|The stock rose about a third in 2026. If growth falls back, there is little that holds it up.
+K|china|It closed its business inside China years ago. Chinese guests abroad are a small part.
+K|tariffs|It ships nothing. Trade fights can make people travel less.
+K|ai|AI helpers could book homes directly. Airbnb builds its own helper, and that costs money first.
+K|rates_high|It has far more cash than debt. High rates leave guests less for trips.
+K|rates_low|It would earn less interest on its cash. That is small.
+K|rare|It needs no raw materials.
+K|comp|Booking and Expedia offer homes too, and hotels fight back. Airbnb now offers hotels itself.
+K|policy|City rules for short stays and the $1.3B tax case are its biggest open questions.
+K|recession|People cut trips when money is tight. Some look for cheaper places to stay, and that helps a little.
+K|funding|It has $12.6B in cash and short investments and owes $2.4B.
+K|concentration|Millions of hosts and guests use it. No single one matters.
+K|valuation|The stock had a strong 2026. The price already counts on more fast growth.
+@SNOW
+B|Where Companies Keep Their Data|Snowflake is a place on the internet where a company puts all its data and asks questions. AI is only as good as that data, so more companies come.
+B|It Is Speeding Up|Sales of its product rose 45% last quarter. A year ago it was 29%. It was the fourth quarter in a row with faster growth.
+B|Customers Stay And Pay More|A customer that paid $100 a year ago pays $129 now. 906 customers spend over $1M a year, and $9.57B of signed orders wait.
+R|It Still Loses Money|It lost $1.0B in 12 months, partly because it pays its people with new shares. Shares cost no cash, so it still had $1.2B of spare cash.
+R|A Very Expensive Stock|The price counts on many more years of fast growth. One weak quarter can cost a lot.
+R|Its Suppliers Are Also Its Rivals|It rents computers from Amazon, Microsoft and Google, and all three sell something similar. Databricks fights for the same customers too.
+K|china|It works there only through a local partner. That is small.
+K|tariffs|It sells software. Computers could get more expensive for the companies that it rents from.
+K|ai|AI brings it new work, because AI needs clean data. But a new AI tool could also make its product less important.
+K|rates_high|When money is expensive, companies cut spending, and investors pay less for profit that is far away.
+K|rates_low|It would earn a bit less on its cash. A fast grower usually likes low rates.
+K|rare|It needs no raw materials itself.
+K|comp|Databricks, Microsoft, Google and Amazon all want this business. It keeps a bit less of every $1 than a year ago.
+K|policy|Rules about private data and AI can cost work. So far that is small.
+K|recession|Customers pay for what they use. In a bad year they can use less right away.
+K|funding|It has $5.3B in cash and short investments and owes $6.3B, most of it at almost no interest.
+K|concentration|Its 906 largest customers share the work. None of them decides everything.
+K|valuation|This is its biggest risk. The price is many times what it earns, so even small bad news can hurt.

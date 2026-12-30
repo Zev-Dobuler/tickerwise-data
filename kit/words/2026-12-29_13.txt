@@ -1,0 +1,175 @@
+@ICE
+B|It Gets Paid When Others Trade|ICE owns the New York Stock Exchange and big markets for oil and gas contracts. Each trade brings a small fee, and wild days bring more trades.
+B|Its Best Third Quarter Ever|After what it pays out for trades, sales grew 15% to $2.8B in the third quarter of 2026. Profit per share grew 18%.
+B|More Than A Marketplace|It sells data that banks need every day, and software for home loans. In December 2026 it added MarketAxess, where big investors trade bonds.
+R|It Borrowed A Lot|The $5.9B for MarketAxess came mostly from new loans. Even before the deal closed, it had $23.3B of debt. Paying that back comes first now.
+R|Quiet Markets Hurt|In 2026 people traded a lot because prices jumped around. When things calm down, fees fall.
+R|A Big Purchase Must Work|ICE wants to save about $100M a year by joining the two companies. Such plans often take longer than hoped.
+S|MarketAxess deal closed, December 18th, 2026|https://www.sec.gov/Archives/edgar/data/0001571949/000119312526502195/d130585d8k.htm
+K|china|It does little business in China.
+K|tariffs|It sells no goods. Trouble about import taxes can even bring more trades.
+K|ai|AI needs good data, and ICE sells data. New programs could copy some of its services one day.
+K|rates_high|Few people take a new home loan when rates are high, and that slows its loan software. Its own debt costs more too.
+K|rates_low|Lower rates would help its home loan business.
+K|rare|It needs no metals or special materials.
+K|comp|Other big exchanges want the same trades. But traders like to go where everybody else already is.
+K|policy|Authorities in many countries watch exchanges closely. New rules can cost money.
+K|recession|Fewer companies go public and fewer homes are sold. More trading in a crisis makes up for a part of it.
+K|funding|It made $5.3B of spare cash in 12 months, so it can carry its debt.
+K|concentration|No customer brings in more than 10% of its sales.
+K|valuation|The stock was near its high for the year in December 2026. The price is fair only if growth goes on.
+@PWR
+B|It Builds What Everybody Needs|Quanta builds power lines, substations and other energy projects. Old grids and new data centers need its workers at the same time.
+B|A Record Pile Of Work|It has $63.7B of work waiting, 45% more than at the end of 2025. No single customer brings in 10% of its sales.
+B|It Keeps Raising Its Goals|Sales jumped 57% to $12.0B in the third quarter of 2026, and profit doubled. It now expects at least $41.3B for the whole year.
+R|The Stock Costs A Lot|In December 2026 investors paid about 54 times its yearly profit. Good news is already in the price.
+R|It Moves With The AI Mood|The stock fell 4.9% on December 7th and 6.5% on December 10th, 2026, when people worried about AI spending. On December 17th it jumped 7.7%.
+R|Good Workers Are Hard To Find|It needs many trained people for power lines. If they are missing, projects get late and more expensive.
+K|china|It works mostly in North America, so China matters little.
+K|tariffs|Import taxes make steel, wires and transformers more expensive. Customers may then start later.
+K|ai|Data centers need power lines, and that brings a lot of work. If tech companies build less, growth slows and the stock falls first.
+K|rates_high|Its customers borrow for big projects. High rates can push some of them back.
+K|rates_low|Nothing to worry about here.
+K|rare|It uses copper and steel, but its customers often buy the material.
+K|comp|There are many builders. Few have so many trained workers for such large projects.
+K|policy|Permits for new power lines can take years. Rules for wind and solar change with each government.
+K|recession|Customers can delay projects when money gets tight. The large pile of work helps for a while.
+K|funding|It made $3.2B of spare cash in 12 months and owes $7.0B.
+K|concentration|No customer brings in 10% or more of its sales.
+K|valuation|At about 54 times the yearly profit it is expensive. One weak quarter could hurt a lot.
+@DUK
+B|People Always Need Electricity|Duke brings power to about 8 million customers in the Carolinas, Florida and the Midwest. In most places nobody else may do that.
+B|Data Centers Want More Power|New factories and data centers need a lot of it. Duke wants to add 16 gigawatts of power by 2031.
+B|Steady Growth And A Dividend|It expects profit per share to grow 5% to 7% a year until 2030. In 12 months it paid $3.3B in dividends.
+R|A Mountain Of Debt|It owes $87.9B. It spends much more on power plants and lines than it earns, so it must borrow again and again.
+R|Your Slice May Get Smaller|Duke plans to sell about $10B of new shares from 2027 to 2030. Then the profit is shared by more owners.
+R|Others Decide About Its Prices|In November 2026 North Carolina allowed higher prices, but much less than Duke had asked for. The governor said that even this was too much.
+S|Bill help before prices rise, December 23rd, 2026|https://www.macroaxis.com/invest/story/DUK/43308031/Duke-Energy-Boosts-Bill-Help-Right-Before-Higher-Rates-Hit-Households
+K|china|It works only in the US.
+K|tariffs|Import taxes make transformers, batteries and steel more expensive. It can ask to put a part of that into its prices.
+K|ai|Data centers bring growth. If fewer are built than planned, it could end up with too many power plants. Large ones now have to pay up front.
+K|rates_high|This is its biggest worry. It borrows all the time, and higher interest costs a lot when you owe $87.9B.
+K|rates_low|Lower rates help it. Loans get cheaper, and people like its dividend more.
+K|rare|It needs copper, steel and fuel, but nothing very rare.
+K|comp|In most of its area customers can't choose another company.
+K|policy|Officials decide what it may charge. Rules about coal ash and clean air cost money too.
+K|recession|Homes keep the lights on in bad times. Factories may use a little less.
+K|funding|It spent $3.3B more than it earned in 12 months. It must keep selling bonds and shares.
+K|concentration|Millions of homes and companies pay their bills. No single customer decides.
+K|valuation|The price is normal for a power company. It depends a lot on interest rates.
+@SNDK
+B|AI Needs Lots Of Memory|Sandisk makes flash memory, which keeps your data when the power is off. Data centers buy huge amounts. Sales jumped to $11.0B in one quarter, almost five times as much as a year ago.
+B|A Profit Like Never Before|It earned $8.1B in three months. It has $5.1B in cash and almost no debt.
+B|Customers Signed Long Deals|They have promised to buy for $88.9B in the coming years. Three months earlier it was $59.8B.
+R|Memory Prices Are Falling|A common kind of flash memory cost about half as much in December 2026 as in October. When prices drop, profit can disappear quickly.
+R|The Stock Crashed|It lost about 61% in three months and closed at $87.46 on December 24th, 2026. In November every share was split into eight, and that is already counted here.
+R|Rivals Can Make More|Samsung, SK Hynix, Micron and a Chinese company sell almost the same thing. If all of them build more, there is too much of it.
+K|china|This one matters. A Chinese rival is growing, a Chinese partner runs a factory it needs, and the US limits what may be sold there.
+K|tariffs|Most of its products are free of US import taxes today. The US is checking if that should change.
+K|ai|Its best customers build data centers for AI. If they slow down, sales and prices fall together.
+K|rates_high|It has almost no debt.
+K|rates_low|Nothing to worry about here.
+K|rare|Some special parts and machines come from only one supplier.
+K|comp|This is its biggest risk. Memory is almost the same everywhere, so the lowest price wins. Prices already fell by half.
+K|policy|Rules for selling chips to China can change overnight.
+K|recession|People buy fewer phones and computers in bad times, and those need memory.
+K|funding|It made $17.4B of spare cash in 12 months.
+K|concentration|Its ten largest customers bring in 44% of sales.
+K|valuation|The stock looks cheap next to today's profit. But nobody knows how much of that profit will be left.
+@MPC
+B|The Largest Fuel Maker In The US|Marathon turns oil into gasoline and diesel. It earned $7.4B in the third quarter of 2026, against $1.4B a year ago.
+B|Its Pipelines Pay Every Year|It owns most of the pipeline company MPLX. That should send it $3.1B a year, in good and in bad fuel years.
+B|Lots Of Money For Its Owners|It bought back $7.3B of its shares and paid $1.2B in dividends in 12 months. In December 2026 it also got $4.1B for refineries it sold.
+R|The Best Days May Be Over|Experts expect about 21% less profit per share in 2027. The stock fell about 31% from the middle of October to the middle of December 2026.
+R|It Can't Choose Its Prices|It lives from the difference between oil and fuel prices. That difference was unusually big in 2026.
+R|Fuel Has An Uncertain Future|Electric cars and strict rules for clean air make refineries less wanted over time. Accidents and repairs cost a lot too.
+K|china|China has many refineries. If it sells more fuel abroad, prices fall everywhere.
+K|tariffs|It buys some of its oil abroad. Import taxes on it would make its raw material more expensive.
+K|ai|This hardly matters for its fuel.
+K|rates_high|It owes $33.0B, and most of that belongs to its pipeline company. It has plenty of cash to pay the interest.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs no rare metals.
+K|comp|Everybody sells the same fuel. Large refineries in good places help it in weak years.
+K|policy|Rules for clean fuel and clean water cost money. They can change with each government.
+K|recession|This is its biggest risk. People drive and fly less, and the profit on each barrel shrinks fast.
+K|funding|It made $20.8B of spare cash in 12 months.
+K|concentration|No customer pays 10% or more of its sales.
+K|valuation|About 7 times the yearly profit looks cheap. But 2026 was an unusually good year, so that number can fool you.
+@HWM
+B|Few Can Make These Parts|Howmet makes metal parts for the hottest place in a jet engine. Very few companies in the world can do that.
+B|Growth On Many Sides|Sales grew 29% to $2.7B in the third quarter of 2026. Planes, repairs of older engines and gas turbines for power plants all need its parts.
+B|It Keeps More And More|It kept 28.7¢ of every $1 of sales before interest and taxes, against 25.9¢ a year ago. For 2027 it expects sales of about $11.5B.
+R|A Very High Price|Investors pay about 49 times its yearly profit. There is little room for a mistake.
+R|It Depends On Plane Makers|If Boeing or Airbus build fewer planes, they need fewer engines and fewer parts. Howmet can't change that.
+R|The Stock Jumps Around|It moved more than 5% on 13 days in one year. In December 2026 it was 19% below its high.
+K|china|It works in China too, but most of its business is in America and Europe.
+K|tariffs|Import taxes make its metals more expensive. It expects to pass that on to its customers.
+K|ai|Data centers need gas turbines for power, and those need its parts. That is a bonus on top.
+K|rates_high|It owes $4.4B, and it earns enough to pay for that easily.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs titanium, nickel, cobalt and special metal mixes. For some of them there are only a few suppliers.
+K|comp|Its parts need years of tests before they may fly, so customers rarely switch.
+K|policy|Defense budgets and rules for planes matter. Right now they help more than they hurt.
+K|recession|People fly less in bad times, and airlines order later. Long waiting lists for planes soften that.
+K|funding|It made $1.9B of spare cash in 12 months.
+K|concentration|A few makers of planes and engines buy a large part of its products.
+K|valuation|This is its weak spot. At 49 times the yearly profit, even good news may not be enough.
+@PSX
+B|Fuel Brought In A Fortune|Phillips 66 turns oil into gasoline and diesel. It earned $5.6B in the third quarter of 2026, after $3.8B in the quarter before.
+B|It Has More Than Refineries|It also owns pipelines and half of a large chemical company. Two giant chemical plants, in Texas and Qatar, should run fully in 2027.
+B|It Pays Its Owners And Its Debt|It gave back $2.8B in one quarter and raised the dividend twice in 2026. At the same time its debt fell by $2.0B to $18.5B.
+R|A Little Less Can Hurt A Lot|It keeps only about 8¢ of each $1 of sales. When fuel gets cheaper and oil doesn't, profit shrinks quickly.
+R|The Stock Already Cooled Down|It fell about 22% from the middle of October to the middle of December 2026, because investors think the best days are over.
+R|Large Projects Can Get Expensive|It wants to build a long pipeline to the west by 2029. Such projects often cost more and take longer.
+K|china|China makes a lot of fuel and plastic. If it sells more abroad, prices fall.
+K|tariffs|Some of its oil comes from Canada and other countries. Import taxes would make it more expensive.
+K|ai|This hardly matters for its fuel.
+K|rates_high|It owes $18.5B and wants to get to $17B by the end of 2027. Higher rates cost it something, but not much.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs no rare metals.
+K|comp|Everybody sells the same fuel. Pipelines and chemicals make it a little different.
+K|policy|Rules for clean fuel cost money, and some cities and states sue it over climate change.
+K|recession|This is its biggest risk. Less driving and less plastic hit both of its main businesses at once.
+K|funding|It has $5.8B in cash and earns much more than it needs.
+K|concentration|It sells fuel to very many customers.
+K|valuation|About 8 times the yearly profit looks cheap. The stock almost doubled in 2026, and the next year may be weaker.
+@UPS
+B|Fewer Packages, More Money For Each|UPS gives up a lot of cheap Amazon packages on purpose. In the US it now gets 6.1% more for each package than a year ago.
+B|A Better Forecast|It raised its goals for 2026 to about $92.6B of sales. It also saves nearly $3B this year with fewer buildings and more machines.
+B|A Big Dividend|It paid $5.4B to its owners in 12 months. In December 2026 it ordered 20 new cargo planes, so it plans to grow again.
+R|The Dividend Is Tight|It made $6.4B of spare cash and paid out $5.4B of it. If a bad year comes, there is little room.
+R|Workers Will Cost More|Its contract with the drivers' union ends in 2028. JPMorgan expects higher wages before that and told investors in December 2026 to be careful.
+R|Rivals Want The Same Customers|FedEx and Amazon deliver too, and Amazon needs UPS less and less.
+S|JPMorgan turns careful, December 10th, 2026|https://stocktwits.com/news-articles/markets/equity/jp-morgan-downgrades-ups-stock-analyst-expects-higher-labor-costs-in-second-half-of-2027/cN5NdzGR9xq
+S|20 new cargo planes, December 17th, 2026|https://finviz.com/news/434832/ups-adds-reach-and-capacity-with-20-boeing-777-aircraft-to-accelerate-customer-growth
+K|china|Packages from China to the US earn well. Trade trouble already made them fewer.
+K|tariffs|When import taxes rise, people order less from abroad. UPS earns a lot from those packages.
+K|ai|AI helps to plan routes and sort packages. It is no danger for the business.
+K|rates_high|It owes $26.1B. Higher rates cost something, but it can pay.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs trucks, planes and fuel, but no rare metals.
+K|comp|FedEx, Amazon and the post office fight for the same packages. Low prices are how they win them.
+K|policy|Rules for planes, workers and trade can cost money.
+K|recession|This is its biggest risk. When people buy less, fewer packages are sent. US volume is already falling, partly on purpose.
+K|funding|It has $6.8B in cash, and its spare cash covers the dividend, but not by much.
+K|concentration|Amazon is its largest customer, and UPS carries less for it on purpose. The gap must be filled with others.
+K|valuation|The price is normal. It needs proof that profit really grows with fewer packages.
+@MMM
+B|Things Everybody Uses|3M makes tape, sticky notes, masks and thousands of parts for factories. It sells to so many customers that no single one decides.
+B|It Works Better Than Before|It kept 23.7¢ of every $1 of sales before interest and taxes in the third quarter of 2026, against 22.2¢ a year ago. It also raised its profit goal for the year.
+B|One Big Lawsuit Is Nearly Behind It|In November 2026 it agreed to pay $7.35B over 9 years. That settles most claims of people who say that firefighting foam with "forever chemicals" made them sick.
+R|The Past Is Still Expensive|3M takes a loss of $5.8B for that deal in the last quarter of 2026. Lawsuits about earplugs, asbestos and drinking water go on.
+R|Growth Is Slow|Sales grew only 1% in the third quarter of 2026. Most of the progress comes from saving money, and that has an end.
+R|It Follows The Factories|When factories make less, they buy less tape, glue and safety gear. 3M feels that early.
+K|china|It has factories and customers in China. A weak economy there slows it down.
+K|tariffs|It ships goods between many countries, and import taxes already cost it money. Higher prices and savings make up for a part of it.
+K|ai|This hardly matters for tape and masks.
+K|rates_high|It owes $15.0B and has $4.8B in cash. It can carry that.
+K|rates_low|Nothing to worry about here.
+K|rare|Some of its materials come from only one or a few suppliers.
+K|comp|Many products have cheaper copies. Its name and its patents help.
+K|policy|This is its biggest risk. Courts and new rules about "forever chemicals" already cost it many billions, and new trials are planned for 2027.
+K|recession|Factories, car makers and builders buy less in bad times, and so does everybody at home.
+K|funding|It made $2.7B of spare cash in 12 months, even with large payments for lawsuits.
+K|concentration|It sells thousands of products to very many customers.
+K|valuation|The price is normal. In December 2026 the stock was only about 5% below its high.

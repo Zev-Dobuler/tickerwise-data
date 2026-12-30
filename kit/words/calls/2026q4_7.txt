@@ -1,0 +1,239 @@
+@BAC
+R|m|A Big Penalty Hid A Good Quarter|Bank of America earned $6.9B, less than a year ago. It paid $1.2B to settle a case about its controls against money laundering. Without that penalty it was $8.1B.
+R|g|It Earns More On Loans|The money left between what borrowers pay and what savers get grew 8% to $16.6B. That is the heart of the bank.
+R|g|Rich Clients Bring More|Sales from managing their money rose 13% to $7.1B. These clients now have more than $5 trillion with the bank, a first.
+R|r|Trading And Deals Were Weak|Trading brought in $5.1B, 5% less than a year ago. Bonds fell 17% because interest rates jumped. Stock trading had its best summer ever.
+R|g|People Pay Back Their Cards|The bank lost 3.22% of its card loans in this quarter, at a yearly pace. That is better than three months ago.
+R|m|Costs Rose Faster Than Sales|Even without the penalty, costs went up almost 7%, while sales grew 3%.
+C|Next Year Looks Even Better|It expects its income from interest to grow 8% or more in 2027. That includes three small rate increases by June.
+C|Fewer People, More Machines|The bank has almost 3,500 fewer employees than a year ago, because computers do more of the simple work.
+C|Not Afraid Of AI Helpers|Could an AI helper move your idle money to a bank that pays more? The chief executive isn't worried. People keep that money ready to pay bills.
+C|No New Limits From The Settlement|The bank says it can grow as before. The extra people and technology for better controls are already in its costs.
+C|What Analysts Worried About|The stock fell more than 7% that morning. Is the money laundering problem really over? And will costs grow more slowly than sales again?
+D|Wells Fargo|How much longer will you stay chief executive, and would you look for a successor outside the bank?|That the board decides, and that the bank has a lot of talent. No time, and nothing about someone from outside.|He is in his 17th year in the job.
+D|JPMorgan|Is there a date by which we will know that the money laundering problem is behind you?|That the settlement is agreed and the costs are already included. It gave no date.|The analyst remembers that it said the same about the costs in January 2025.
+D|UBS|Will you keep buying back about $6B of your own shares every quarter?|That it doesn't give forecasts for this and has to wait for the final rules from the regulators.|New rules decide how much spare money it may give to shareholders.
+S|One straight answer: asked if the settlement limits the business, the finance chief said no, there is no cap on how big the bank may get.
+N|Income from interest up about 8% in 2026, and 8% or more in 2027
+N|Sales growing faster than costs again in the last quarter of 2026
+N|About 20 more branches by the end of 2026
+G|Growth forecast for income from interest, first plan and now for 2027|5% to 7%|8% or more|g
+G|What it earns on its money after paying savers, against a year ago|2.01%|2.16%|g
+G|Profit, against a year ago|$8.3B|$6.9B|r
+E|What did not change: over the next years it wants sales to grow 2 to 3 points faster than costs.
+OK|2.01|2.16% is 15 basis points more than a year ago
+OK|2|200 basis points, said in the call
+OK|3|300 basis points, said in the call
+@UNH
+R|m|Sales Stood Still|UnitedHealth sells health insurance and runs clinics and pharmacies. It took in $113B, about the same as a year ago.
+R|g|Profit Jumped|Before one-time items it earned $4.69 a share, up from $2.92 a year ago.
+R|g|Less Of Your Premium Went To Doctors|Of every $1 people paid for insurance, 88.4¢ went to medical care, down from 89.9¢. That gap decides if an insurer makes money.
+R|g|Insurance For Older People Is Back|Its private Medicare plans should keep close to 4¢ of every $1 this year. It had expected 2¢ to 4¢.
+R|r|Medicaid Still Loses Money|The plans for people with low incomes should lose a little less than 1¢ on every $1 this year. States pay too little for the rising costs.
+R|r|Insurance For Companies Is Under Pressure|Medical costs there are growing more than 11%. Expensive drugs and disputes over doctor bills push them up.
+C|2027 May Beat The Forecasts|The finance chief said Wall Street's forecasts for 2027 may be too low. He thinks 13% more profit per share is a better start.
+C|Fewer Forms Before Treatment|By the end of 2026 it wants 30% fewer cases where a doctor needs its approval first. For children it wants two thirds fewer.
+C|A Fight About Doctor Bills|A law protects patients from surprise bills. UnitedHealth says some groups abuse it and get 10 or 11 times what Medicare would pay.
+C|AI Reads Patient Files|More than 40% of its own doctors and nurses get short AI summaries. That cuts their reading time by 33%.
+C|What Analysts Worried About|Are medical costs speeding up again? The company says no. And when will the plans for companies earn as much as before?
+D|Barclays|How big are the extra investments that push the clinics' profit down in the last quarter of 2026?|It listed what it buys, such as AI tools and better scheduling. No number.|Without it you can't tell how much of the drop will pass.
+D|TD Cowen|How much do you spend to get better quality grades for your Medicare plans?|That spending will speed up into 2027. No amount.|Better grades bring extra money from the government.
+D|Mizuho|Will you have more Medicare members next year?|That it won't give a forecast yet, but sees a nice opportunity in some plans.|It gave up some plans and places on purpose. It isn't clear if it grows again.
+S|One straight answer: asked if medical costs are speeding up, the head of insurance said no. He even sees them slowing in the government plans.
+W|Medical costs in plans for companies to grow about 11% this year|They grow more than that|r|Missed
+N|At least $20.50 a share for 2026, before one-time items
+N|13% to 16% more profit per share each year in the long run
+N|Normal profits in Medicaid by the end of 2028, that is the hope
+N|75% of members in Medicare plans with at least 4 stars, on the way into 2028
+G|Profit per share before one-time items, against a year ago|$2.92|$4.69|g
+G|Paid for medical care of every $1 of premiums, against a year ago|89.9¢|88.4¢|g
+G|Profit from the business before interest and taxes, against a year ago|$4.3B|$6.6B|g
+E|What did not change: debt should come down to about 40% of its money by the end of 2026. It is at 41.7% now.
+@INTC
+R|g|Sales Rose 21%|Intel makes the main chips for computers. It took in $16.5B, more than it had promised.
+R|g|Chips For Data Centers Are Booming|They brought in $7.3B, almost 80% more than a year ago. AI needs a lot of ordinary chips too, not only Nvidia's.
+R|r|PCs Are In Trouble|Chips for PCs brought in $8.1B, 9% less than three months ago. Memory is so expensive that people and companies buy fewer computers.
+R|m|The Factories Still Lose Money|The factory business lost $1.9B. That is $236M less than the quarter before.
+R|g|It Keeps More Of Each $1|44.1¢ of every $1 was left after making the chips, before one-time costs. Cheaper production of the newest chips helped.
+R|m|A Lot Of Fresh Cash|It sold new shares for $23B in August and now has about $54B. But every owner has a smaller piece of the company.
+C|It Can't Make Enough|Customers want more data center chips than Intel can build. A special base plate for the chips is short in the whole industry.
+C|An Accident In Israel|A factory there stood still for about two weeks. It costs about $300M of sales in the last quarter of 2026, and probably about as much in the next one.
+C|A Bad Winter For PCs|PC makers are using up the chips they have in storage. Intel expects sales of PC chips to fall more than 20% this quarter.
+C|Outside Customers Are Close|Intel wants to build chips for others. It hopes a couple of customers for its packaging business will be named in the next two quarters.
+C|What Analysts Worried About|Why is the forecast so much lower than expected? And how can Intel win back customers from AMD if it can't deliver?
+D|UBS|How much will you spend on factories next year? Many think of about $30B.|That it hasn't fixed the number yet, only that it goes up a lot.|It is the main reason why more cash will go out than come in.
+D|Bank of America|Will outside customers use today's newest process, or only the next one? When does real money come?|That there is interest in both and that customers will announce it when they are ready. No date for sales.|The factories need outside customers to stop losing money.
+S|One straight answer: asked if spare cash will come in next year, the finance chief said no. 2027 is a year of investment.
+W|Profit of $0.38 a share before one-time costs|$0.52|g|Beaten
+W|Outside customers get the design tools for the next chip process in October|They got them|g|Kept
+N|Sales of $15B to $16B this quarter
+N|About $0.25 a share this quarter, before one-time costs
+N|About $20B for factories and machines in 2026, and much more in 2027
+N|The next big data center chip, Diamond Rapids, in 2027
+G|Sales of data center chips, against last quarter|$6.2B|$7.3B|g
+G|Left from every $1 after making the chips, last quarter and the forecast for this one|44.1¢|38¢|r
+G|Its forecast for all PCs sold in the world, 2026 and 2027|12% fewer|Another 10% fewer|r
+E|What did not change: its next chip process should start making real chips in 2028.
+OK|21|16.51B against 13.65B
+OK|6.2|$7.3B is 17% more than last quarter
+@ANET
+R|g|Sales Rose 58.5%|Arista makes the equipment that connects computers in big data centers. It took in $3.66B, its fastest growth since it joined the stock market.
+R|g|Almost Half Is Profit|It kept 49.1¢ of every $1 after running costs, before one-time costs.
+R|m|It Spent Much More On Research|$408.5M in three months, up from $278.1M the quarter before. It builds new products that are cooled with liquid.
+R|m|Shelves Are Filling Up|It has $3.2B of parts and products in storage, up from $2.5B. It buys early so that it can deliver.
+R|m|Less Money From Abroad|Only 18.6% of sales came from outside the US, down from 23% the quarter before.
+R|g|$14.4B And No Debt|Its pile of cash and investments grew by more than $1B in three months.
+C|A First Look At 2027|It expects about $18.5B of sales, 38% to 40% more than this year. A year ahead, that is a bold number.
+C|AI Should Double|Sales of networks for AI should reach about $7B in 2027. More than 100 customers use them already.
+C|Offices Want It Too|Networks for offices and hospitals should grow 60% to about $2B. Fear of hackers helps, because Arista has had few security holes.
+C|Connecting Chips Inside One Rack|This is a new market for Arista. Tests start in 2027, and real sales should come in 2028.
+C|What Analysts Worried About|Can it get all the parts for such a big year? And why does the money that customers paid in advance not grow any more?
+D|Deutsche Bank|How many customers have already signed up for your new rack system?|It spoke only about how much it earns on each sale, 62% to 64%. Nothing about customers.|The big sales of this product are planned for 2028. Orders would show if that is real.
+D|BNP Paribas|Do you have to use up a lot of the money customers paid in advance to reach your 2027 forecast?|That it doesn't give forecasts for this number, and that demand is very strong.|If the growth comes from old orders, it can't be repeated.
+D|New Street|How big can your new AI helper for security become, and how will you charge for it?|That it is still an early test and that there is no forecast. It is working on prices.|It could be a new business, or just an extra.
+S|One straight answer: asked if every part for 2027 is ordered, the operations chief said no, not every order is placed yet. He is very confident anyway.
+W|Sales of about $3.3B this quarter|$3.66B|g|Beaten
+W|$10B of sales in 2026, its first goal|About $13.3B expected now|g|Much better
+N|Sales of $3.9B to $4B this quarter
+N|About $18.5B of sales in 2027
+N|About $7B from AI networks in 2027
+N|Between 62¢ and 64¢ left from every $1 in 2027 after making the products
+G|Profit per share before one-time costs, against a year ago|$0.77|$1.20|g
+G|Parts it has promised to buy, against last quarter|$9.7B|$11.4B|m
+G|Paid by customers in advance, against last quarter|$6.9B|$6.8B|m
+E|What did not change: it still sees only about two quarters ahead with certainty.
+@PM
+R|g|Sales Grew 7%|Philip Morris sells Marlboro outside the US and products without smoke. It took in $11.4B. The 7% is without currencies.
+R|g|Heated Tobacco Keeps Growing|People used 7.1% more sticks for IQOS, which heats tobacco and doesn't burn it. Without Japan and Poland it was about 10%.
+R|g|Cigarettes Held Up|It sold as many as a year ago, although prices rose almost 9%. Marlboro has its biggest share ever.
+R|m|ZYN Is Growing Slowly|Sales of its nicotine pouches in the US grew 4.2% to 3.2 billion pieces. A year ago there was a big promotion. Without it, growth was 13%.
+R|g|Almost 45¢ Of Every $1 Is Left|That is what stays after running costs, before one-time items. It has never been higher in dollars: more than $5B.
+R|m|Profit Per Share Before One-Time Items Up 5.4%|It was $2.36. A higher tax bill than a year ago took away about 4 points.
+C|More Pouches For The Same Money|A can of ZYN now holds 20 pouches, not 15. That means about 25% less income per pouch.
+C|No Profit In The US This Quarter|The new cans, a new factory and advertising cost a lot. US profit should be around zero, or slightly below.
+C|ZYN Wins Customers Back|New flavors and stronger pouches helped. Its share of the market rose by about 1.4 points from June to September.
+C|Taxes Go Up In Japan And Germany|Japan raised taxes on heated tobacco twice this year. In Germany tobacco taxes will rise faster from January.
+C|What Analysts Worried About|Will the US business earn less next year? How much do higher energy prices and the wars cost?
+D|Barclays|Will profit in the US go down next year?|That it won't give a forecast before February. It named growing volumes, high costs and lower income per pouch.|It spends a lot there right now. Profit will show if that pays off.
+D|Stifel|How much do higher costs take from profit in the last quarter of 2026?|That it won't split the number by quarter, only that this quarter feels it the most.|For the whole year it is about half a point of growth, and the last quarter carries a lot of it.
+S|One straight answer: asked how US spending looks next year, the finance chief said this summer's level is a good guide.
+W|More than $2B of savings in three years|Done ahead of time|g|Early
+N|$8.29 to $8.44 a share for 2026 before one-time items, more likely in the middle or lower half
+N|Sales growth of 5% to 7% in 2026 without currencies, more likely in the middle or upper half
+N|About $13.5B of cash from its business in 2026
+N|A sixth year in a row with more products sold
+G|Pouches in most cans of ZYN|15|20|m
+G|Its share of cigarettes outside the US, against a year ago|25.5%|25.9%|g
+G|Growth in IQOS sticks used, last quarter and this one|5.1%|7.1%|g
+E|What did not change: the dividend went up for the 19th year in a row, now to $6.40 a year.
+OK|25.5|25.9% is 0.4 points more than a year ago
+@RTX
+R|g|Sales Up 11%|RTX makes missiles, jet engines and parts for airplanes. It took in $25B, and all three parts of the company grew.
+R|g|A Gigantic Pile Of Orders|$340B of signed work is waiting, 36% more than a year ago. $37B of the new orders are for just two missiles, Tomahawk and AMRAAM.
+R|g|Repairs Bring Good Money|Parts and repairs for airlines grew 16%, although people flew slightly less.
+R|m|Import Taxes Came Back|Profit per share rose 33% to $2.26 before one-time costs. $0.25 of that was returned import taxes, and that won't repeat.
+R|g|Missiles Leave The Factory Faster|It made over 90% more of its most important missiles this year than last year.
+R|m|New Engines Brought In Less|Sales of new engines to plane makers fell 5%. Repairs made up for it.
+C|Almost Ten Years Of Missile Work|Contracts with the US military worth about $70B are signed. Production should grow to 2 to 4 times today's level.
+C|The Better Engine Is Flying|The first plane with the improved GTF engine started work at United Airlines. The engine should stay on the wing twice as long before it needs a repair.
+C|Suppliers Are The Bottleneck|The chief executive calls them the most important thing for making more missiles. Rocket motors, metal parts and electronics are hard to get.
+C|Airlines Still Come|Fuel is expensive and some airlines plan fewer flights. RTX has not seen fewer repairs so far.
+C|What Analysts Worried About|What happens to the missile contracts if Washington cuts the budget? RTX says it is protected if that happens.
+D|TD Cowen|Do the new US missile contracts earn as much as orders from abroad?|That more volume could lift profits over time. It didn't compare the two.|These contracts are huge, so even a small difference in profit matters.
+D|JPMorgan|What would a new law cost you that lets the military repair more equipment itself?|That it doesn't want to guess while the law is still being written.|Repairs are one of its best businesses.
+S|One straight answer: asked if it would buy a maker of rocket motors, the chief executive said there are no plans right now. It prefers partners.
+W|$7.10 to $7.25 a share for 2026, before one-time costs|Now $7.65 to $7.75|g|Raised
+W|$8.5B to $8.75B of spare cash in 2026|Now $9B to $9.2B|g|Raised
+N|Sales of $97B to $97.5B in 2026
+N|$9B to $9.2B of spare cash in 2026, and more in 2027
+N|Fewer planes waiting on the ground for engine repairs by the end of 2026
+G|Sales forecast for 2026, low end, last quarter and now|$95B|$97B|g
+G|Profit per share before one-time costs, against a year ago|$1.70|$2.26|g
+G|Growth forecast without deals, for 2026|8% to 9%|10% to 11%|g
+E|What did not change: its plan to fix the faulty engine parts is on track.
+OK|37|$23B for Tomahawk plus over $14B for AMRAAM
+OK|1.70|$2.26 is $0.56 more than a year ago
+@TXN
+R|g|Sales Rose 28%|Texas Instruments makes simple chips for machines, cars and data centers. It took in $6.1B.
+R|g|Factories Are Buying Again|Chips for machines and industry grew more than 40%. Sales there are back at the high of 2022, after four years.
+R|g|Data Centers Almost Doubled|They bought about 95% more than a year ago. They are now about 13% of sales.
+R|m|Cars Are Waking Up|Car makers bought about 15% more. Chips for phones and gadgets stood still.
+R|g|Profit Up 78%|It earned $2.4B, or $2.62 a share. It kept 47¢ of every $1 after running costs.
+R|g|Cash Is Flowing Again|$8.4B of spare cash in 12 months, up from $2.4B a year ago. $1.6B of it came from the US government for building factories.
+C|The Factories Are Ready|Texas Instruments built new factories while business was slow. Now it can deliver when others can't.
+C|Prices Go Up A Little|After a flat first half, prices rose slightly. Talks with customers about 2027 are going on right now.
+C|Waiting Times Get Longer|Customers wait a bit longer for some chips. The company says it is still quicker than most.
+C|Not Like The Covid Years|Car makers have few chips in storage, and some run short. The chief executive says it is not as bad as back then.
+C|What Analysts Worried About|How long will this good time last? And can it get enough machines for its factories?
+D|Bernstein|How much will you spend on factories and machines in 2027?|That it won't say anything about the numbers before February. It depends on how fast sales grow.|It is the biggest thing that decides how much cash is left for shareholders.
+D|Mizuho|Can sales to data centers double again next year?|That it sees no slowdown and that demand is growing. No number.|It is its fastest business.
+D|JPMorgan|Did you get more new orders than you delivered this quarter?|That demand grew in all markets and regions. It never said yes or no.|More orders than deliveries would mean that growth continues.
+S|One straight answer: asked if it is winning customers from others, the chief executive said it can't measure that yet.
+N|Sales of $5.8B to $6.3B this quarter
+N|$2.45 to $2.79 a share this quarter
+N|$2B to $3B for factories and machines in 2026, maybe near the top
+N|News about prices for 2027 in the January call
+G|Profit, against a year ago|$1.36B|$2.42B|g
+G|Spare cash in 12 months, against a year ago|$2.4B|$8.4B|g
+G|Dividend per share every three months|$1.42|$1.52|g
+E|What did not change: it wants to give all its spare cash back to shareholders over time.
+OK|15|mid-teens, said in the call
+OK|1.42|$1.52 is 7% more
+OK|1.36|1.364B, our SEC number
+OK|2.42|2.425B, our SEC number
+@TMO
+R|g|Sales Rose 9%|Thermo Fisher sells tools, chemicals and services to labs. It took in $12.14B. Without deals and currencies, growth was 6%.
+R|g|Drug Makers Are Spending Again|Sales to pharma and biotech grew faster than the whole company. Making and testing drugs for them did best.
+R|m|Universities Are Not|Sales to universities and government labs didn't grow. Hospitals and test labs bought only a little more.
+R|g|China Is Growing|Sales there rose by more than 10%.
+R|m|Import Taxes Came Back|Profit per share before one-time costs rose 15% to $6.68. $0.15 of that came from returned import taxes.
+R|r|Chemicals For Research Are Slow|Without deals, that part of the company grew only 1%. Young biotech companies still save there.
+C|The Good Times Are Returning|It grew 2% last year and expects 4% this year. The chief executive hopes for normal growth again around the end of 2027.
+C|AI Helps To Test Drugs|A new AI assistant takes over paperwork in drug studies. The company says it wins orders because of such tools.
+C|Chip Makers Need Microscopes|Its electron microscopes sell very well, because chip factories need them.
+C|Buying And Selling Companies|It got $1B for a business that finds germs. Clario, a company for drug studies that it bought recently, is running well.
+C|What Analysts Worried About|Growth was 6%, but the forecast for this quarter is only 4%. Is that too careful? The company says some work was finished early.
+D|TD Cowen|How much growth could AI bring you, one point or two?|That it likes the question and will answer it at its next day for investors.|It talks a lot about AI, but there is no number yet.
+D|William Blair|How much do you gain from drug makers that build factories in the US?|It talked about new products and strong growth in tools for making drugs. Nothing about the factories.|Many investors hope for exactly this.
+S|One straight answer: asked when growth is back to normal, the chief executive said he isn't smart enough to name the quarter. Late 2027 or early 2028.
+W|Growth of about 4% this quarter without deals|6%|g|Beaten
+N|Sales of $47.7B to $48.2B in 2026
+N|$25.13 to $25.43 a share in 2026, before one-time costs
+N|$7B to $7.5B of spare cash in 2026
+N|About 4% growth this quarter without deals
+G|Left from every $1 after running costs, before one-time costs, against a year ago|23.3¢|24.5¢|g
+G|Growth without deals, first half of 2026 and this quarter|3%|6%|g
+G|Growth in the second half, last forecast and now|4%|5%|g
+E|What did not change: it still aims for 7% growth a year in the long run.
+OK|10|low double digits in China, said in the call
+OK|23.3|24.5% is 120 basis points more than a year ago
+@CAT
+R|g|Sales Rose 17%|Caterpillar makes yellow machines, engines and turbines. It took in $20.7B, and all three parts of the company grew.
+R|g|Data Centers Need Its Engines|Sales of engines and turbines that make electricity grew 75% to the final customers. AI is a big reason.
+R|g|Orders Almost Doubled|$78B of signed work is waiting, 96% more than a year ago. A bit more than half of it should be delivered in the next 12 months.
+R|g|More Profit On Each Machine|It kept 20.6¢ of every $1 after running costs, before one-time costs. A year ago it was 17.5¢. Higher prices helped.
+R|m|Mining Machines Came Late|Sales to miners were below plan, because shipping and setting up the machines took too long. It expects to catch up this quarter.
+R|r|Import Taxes Cost About $600M|That is in one quarter, as much as a year ago. Freight got more expensive too.
+C|Orders Reach Years Ahead|For some big engines customers now order for 2029, and for turbines into 2030. Before, it could only see about 12 months ahead.
+C|No Slack Anywhere|The chief executive says production is running hand to mouth. Some factories get new jobs so that it can build more engines.
+C|$1B For Small Machines|It is making a factory in North Carolina bigger, to sell more small machines to small builders.
+C|A Slower Last Quarter|Dealers will sell about $1.6B of machines from their yards. That means fewer new orders from the factory this quarter.
+C|What Analysts Worried About|Why does it hardly grow from one quarter to the next when so many orders are waiting? The answer: the factories are the limit.
+D|Wells Fargo|How many of the orders for 2029 and 2030 come from the giant tech companies?|That it wouldn't put a number on it. It works with all kinds of customers.|If those few companies stop building, a big part of the orders is at risk.
+D|Truist|How much more can you build in 2027, in dollars?|It spoke only about profit goals. The question about more production stayed open.|The factories are the limit, so this decides how fast it can grow.
+D|Baird|Will new orders be higher than sales again this quarter?|That orders come in big lumps and that you can't look at one number.|New orders were 1.7 times sales earlier this year and 1.3 times now.
+S|One straight answer: asked if 2028 is sold out, the chief executive said not completely.
+N|Sales growth of roughly 15% to 19% in 2026
+N|Import taxes of about $2.2B in 2026, without the money it got back
+N|Almost three times as much production of its biggest engines by 2030, compared with 2024
+N|Three times as many trucks without a driver by 2030, compared with 2024
+G|Signed work, against a year ago|$40B|$78B|g
+G|Profit per share, against a year ago|$4.88|$7.13|g
+G|Profit from power and energy, of every $1 of sales, against a year ago|21.9¢|24.4¢|g
+E|What did not change: profit on each $1 should be near the low end of its goal this year.
+OK|40|$78B is about $38B more than a year ago
+OK|17.5|20.6% is 310 basis points more than a year ago
+OK|21.9|24.4% is 250 basis points more than a year ago
+OK|15|mid to high teens, said in the call
+OK|19|mid to high teens, said in the call
+OK|4.88|our SEC number

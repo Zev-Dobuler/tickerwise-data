@@ -1,0 +1,223 @@
+@ISRG
+R|g|Sales Rose 22%|Intuitive makes da Vinci, the robot that surgeons steer during an operation. It sold $3.05B, against $2.5B a year ago. 84¢ of every $1 comes back again and again, from tools, repairs and rent.
+R|g|More Than 10,000 Operations A Day|Da Vinci operations grew 14%. Ion, the robot that looks for lung cancer, grew 31%.
+R|g|546 New Robots|That is 28% more than a year ago. 315 of them were da Vinci 5, the newest one.
+R|m|America Is Slowing Down|Operations grew 10% in the US and 20% in the rest of the world. A year ago the US still grew 16%.
+R|r|A Settlement Ate Profit|Final profit fell to $523 million from $704 million. It set aside $450 million to settle a lawsuit by US hospitals about repaired tools. A court still has to agree.
+R|m|A Lot Less Cash|It spent $2.9B on its own shares. Its cash and investments fell to $6.8B from $8.6B.
+C|Cheaper Tools, On Purpose|It lowers prices for simple, common operations like hernias, so that more hospitals can afford the robot. Together with a price cut in China, it will earn 3% to 5% less on tools per operation.
+C|Robots For Small Surgery Centers|A little under 10% of these US operations happen in centers where you go home the same day. It placed 18 robots there this quarter.
+C|More Countries|In 2027 it wants to enter more countries where it doesn't sell yet. A new factory in Malaysia should open in 2028.
+C|AI Must Earn Trust First|The boss said that AI that moves the robot could help patients. But it is early, and doctors and regulators have to trust it.
+C|What Analysts Worried About|Why is the US growing so slowly? How much will the lower prices cost? And will it still keep as much of every $1 next year?
+D|Raymond James|How much will the lower prices cost you in 2027?|That the US starts later in the first quarter, Europe follows in the second half, and the full effect comes at the end of the year. No amount for 2027.|Tools bring in $1.8B a quarter, so even a small cut is real money.
+D|Barclays|Can you keep even more of every $1 next year?|That 35% to 40% is the normal range, and that he is not ready to talk about spending. The forecast comes in January.|It keeps about 41% now, so the normal range would be a step down.
+S|One straight answer: Stifel asked if it needs a robot made of separate parts, like some rivals have. The boss said no. It tested that kind and believes that its own design is better.
+W|US growth would be weaker this quarter, because last year was so strong|10%|g|As it said
+N|14% to 15% more da Vinci operations in 2026
+N|Keep 68.7¢ to 69.3¢ of every $1 after making its products in 2026
+N|Lower tool prices, starting in the first half of 2027
+N|A new estimate in January of how many operations it could do one day
+G|Sales, against a year ago|$2.5B|$3.05B|g
+G|Final profit, against a year ago|$704 million|$523 million|r
+G|Growth of US operations, a year ago and now|16%|10%|m
+G|Cash and investments, quarter before and now|$8.6B|$6.8B|m
+E|What did not change: it still expects its running costs to grow 11% to 13% in 2026.
+@FTNT
+R|g|Sales Rose 20%|Fortinet makes firewalls, the boxes and software that keep hackers out. It took in $2.08B, against $1.73B a year ago.
+R|g|Boxes Sold Very Well|Sales of its machines grew 37% to $765 million. Companies buy bigger and more expensive models.
+R|g|Customers Signed For Much More|New bills to customers grew 29% to $2.34B. Deals of more than $1 million grew 51%.
+R|m|Service Is Slower|Service and subscriptions grew 13% to $1.31B. New big customers switch them on step by step, so the money comes later.
+R|g|A Very Profitable Quarter|Final profit was $0.64B. Per share it rose 39%.
+R|g|Spare Cash Up 52%|$865 million in three months.
+C|Third Better Forecast This Year|It now expects $8.125B to $8.215B of sales in 2026. That is $570 million more than it said in February.
+C|AI Helps Hackers Too|AI finds weak spots faster than people do. The company says that this makes firewalls more important, not less.
+C|Parts Are Slower And Cost More|In the first half of the year it still had cheaper parts in stock. That advantage is going away, and some parts take longer to arrive.
+C|Higher Prices Helped|Price increases added about 10% to sales. The boss will raise or lower prices together with costs.
+C|What Analysts Worried About|Why does service grow so slowly when so many boxes are sold? And what happens to box sales in 2027 after such a strong year?
+D|Barclays|How fast can sales of your machines grow in 2027?|That it is three months too early, and that they will grow faster than the market.|This year was very strong. That makes it hard to grow again.
+D|Truist|How much more do customers pay when they move to your new bundles?|That it depends on how you count. Some buy more, and it will take longer.|These bundles should bring in steady money every year.
+S|One straight answer: Stifel asked if growth slowed because parts are missing or because they cost more. The boss said a little of both.
+W|Service sales would grow faster in the second half of the year|13%, and the start of big contracts takes longer|m|Not yet
+N|Sales of $2.155B to $2.245B in the fourth quarter
+N|New bills of $9.568B to $9.718B in 2026
+N|Faster growth in service sales in 2027 than in 2026
+N|Grow faster than the whole market in 2027
+G|Sales, against a year ago|$1.73B|$2.08B|g
+G|Sales growth, now and the forecast for the next quarter|20%|15%|m
+G|Growth in new bills, now and the forecast for the next quarter|29%|20%|m
+E|What did not change: it still expects to keep about 80¢ of every $1 this year after making its products.
+@BUD
+R|g|Sales Rose 4.9%|AB InBev makes Corona, Budweiser and Michelob Ultra. Without currency changes sales grew 4.9%. In dollars they reached $16.5B, against $15.1B a year ago.
+R|m|Not More Beer, But Better Paid|It sold only 0.4% more drinks, and beer was about flat. It earned 4.2% more per liter, because of higher prices and more expensive brands.
+R|g|Corona Is Hot|Outside of Mexico, Corona sales rose 20%.
+R|g|Beer Without Alcohol Grew 35%|About 60% of it is drunk by new people or at moments when people did not drink beer before.
+R|r|China Fell 16.8%|Bad weather, fewer guests in bars and full warehouses. It also did worse than the rest of the market there.
+R|g|Profit Per Share Rose 22%|It was $1.21. Currencies helped. Without them it was 13.9%.
+C|A Bigger Dividend In Between|It pays €0.40 a share now, against €0.15 a year ago. The company has less debt pressure and more freedom.
+C|China: Clean Shelves By New Year|Sellers there had too much beer in stock. The boss wants normal stocks by the end of the year, so that 2027 starts fresh.
+C|The World Cup Cost Money|It spent more on ads, above all in the US. Trucks got more expensive too, because of diesel.
+C|Latin America Is Strong|Mexico and Colombia grew nicely. People there have a bit more money, because prices rise more slowly.
+C|What Analysts Worried About|When does China stop falling? Will ingredients and transport cost more in 2027? And can it still raise prices?
+D|Goldman Sachs|How much US profit went into the World Cup, and how much into higher costs?|That the World Cup was a big part and transport another one. No numbers.|The World Cup is over, but high transport costs could stay.
+S|One straight answer: Deutsche Bank asked if it will raise prices less than inflation, like a rival plans to. The boss said that nothing changes: on average, its prices rise with inflation.
+W|Buy back $6B of its own shares in 24 months|$2.6B so far|g|Under way
+N|It is confident that it will reach its forecast for 2026
+N|Normal beer stocks in China by the end of the year
+N|Profit growth of 5% to 9% a year in the medium term, before interest and taxes
+G|Sales, against a year ago|$15.1B|$16.5B|g
+G|Dividend in between, last year and now|€0.15|€0.40|g
+G|The whole beer market in China, start of the year and now|About flat|8% to 9% down|r
+E|What did not change: both halves of the year should bring about the same profit growth.
+OK|0.15|15 euro cents in the call
+@MRVL
+R|g|Sales Rose 52%|Marvell makes chips that move data around in AI data centers. It sold $3.155B, against $2.08B a year ago. That is a record.
+R|g|Data Centers Are Almost Everything|They brought in $2.65B, or 84¢ of every $1. That part grew 75% in a year.
+R|r|The Rest Shrank|Chips for phone networks and other customers fell 9% to $505 million.
+R|g|A Good Profit|Final profit was $0.69B, or $0.75 a share. A year ago it was $1.9B, but that was lifted by a one-time gain.
+R|m|It Pays For Parts In Advance|It pays suppliers about $1B ahead this year, so that it gets enough chips. Its own stock of parts grew 21% to $1.64B.
+C|Next Year Looks Much Bigger|For the business year that starts in February 2027 it now expects over $22B of sales. In October it said $20B, and before that $18B.
+C|It Wants To Buy Lumentum|Lumentum makes lasers that send data as light. Marvell believes that wires will be replaced by light inside AI computers, and wants both under one roof.
+C|A New Big Customer|It helps a very large tech company build its own AI chip. Production should start in the second half of next business year.
+C|One Bet Is Over|Customers no longer want one of the connection standards that it worked on, called UALink. The team moved to Ethernet, the standard that won.
+C|What Analysts Worried About|Will the big tech companies still spend this much in 2028? And is buying Lumentum worth the risk when Marvell grows so fast alone?
+D|JPMorgan|How many customers have chosen your newest switch chip?|That the feedback is excellent and that there are many chances. No number.|This chip should bring growth in 2028, and orders would prove it.
+S|One straight answer: RBC asked if it can promise more because more parts are available. The boss said no, parts are as tight as before.
+W|$20B of sales next business year (said in October)|Over $22B|g|Raised
+W|Finish the Lumentum deal in the first half of 2028|It now hopes for the end of 2027|g|Maybe earlier
+N|About $3.9B of sales in the next quarter, give or take 5%
+N|Over $22B of sales next business year
+N|Keep 59¢ to 60¢ of every $1 next business year after making its chips, without special items
+N|Finish the Lumentum deal by the end of 2027, if regulators agree
+G|Sales, against a year ago|$2.08B|$3.155B|g
+G|Sales forecast for next business year, October and now|$20B|Over $22B|g
+G|What it expects to keep of every $1 next business year, three months ago and now|58¢|59¢ to 60¢|g
+E|What did not change: the chips it designs for single customers should still grow more than 20% this year.
+OK|84|2.65 divided by 3.155
+@HDB
+R|g|Final Profit Of $2.2B|HDFC Bank is one of the biggest banks in India. Without gains from trading, profit grew about 12.7% in a year.
+R|g|More Savings Came In|Deposits rose 18.8%. About 4 points of that came from a special program for money from abroad.
+R|g|Small Companies Borrow More|Loans to small and mid-sized companies grew 23.5%. Loans to people grew 11.2%.
+R|m|It Earns Less On Each Loan|It keeps 3.32% between what it earns on loans and what it pays for savings. That is lower than before.
+R|g|Few Bad Loans|Only 1.11% of its loans are in trouble. A year ago it was a little more.
+R|g|1.7 Million New Customers|That is 25% more than in the quarter before.
+C|A New Boss|Anup Bagchi takes over from Sashi Jagdishan. He first wants to listen to customers, owners and regulators, and then show his plan.
+C|The Worst Should Be Over|India's central bank raised its rate in October. About 70% of the bank's loans follow that rate, so it should earn more from now on.
+C|Another Leader Goes|During the call it became known that the deputy boss, Kaizad Bharucha, will retire early, at the end of December.
+C|A Weak Rainy Season|Farmers planted only a little less than last year. The bank sees no trouble in farm loans so far.
+C|What Analysts Worried About|When does it earn more on each loan again? And why does it need so many expensive deposits?
+D|Autonomous|Which one, two or three mistakes were made in the last years?|That people in India save differently now, and that the new boss will explain his plan soon. Nobody named a mistake.|The old team is leaving, so this was a rare chance for an honest look back.
+D|Nomura|What would the new insurance rules cost the bank?|That the effect would be pretty high, but the rules are only a draft. No number.|Banks in India earn money each time they sell an insurance policy.
+S|One straight answer: Fort Capital asked if this quarter was the lowest point for what it earns on loans. The money boss said yes.
+N|Earn a little more on each loan, step by step, from here
+N|The new boss should talk about his plan about a month after the call
+N|Keep its cash cushion between 110% and 120% of what the rules ask for. It is at 113% now
+G|Growth in loans to people, March and September|7.4%|11.2%|g
+G|Growth in loans to small and mid-sized companies, the last quarters and now|17% to 18%|23.5%|g
+G|Loans in trouble, against a year ago|1.24%|1.11%|g
+E|What did not change: in a year it makes about 1.8% of profit on everything it owns, as it has for a long time.
+OK|1.24|1.11 plus 13 basis points, from the call
+@LMT
+R|g|Sales Rose 11%|Lockheed Martin makes the F-35 fighter jet and Patriot missiles. It sold $20.7B, against $18.6B a year ago.
+R|g|Missiles Are The Engine|That part grew 24%. Governments want to fill their stocks quickly.
+R|g|A Record Pile Of Orders|$292B. That is $113B more than a year ago, and over three years of work.
+R|g|Profit Per Share Rose 15%|It was $7.97, against $6.95 a year ago.
+R|g|$3B Of Spare Cash|Customers paid faster for jets and missiles.
+R|m|Trouble With Two Planes|It lowered the profit that it expects from the F-16 and from the C-130 transport plane.
+C|Seven Years Of Patriots|A contract worth up to $58.6B lets it build many more of the missiles that shoot down other missiles.
+C|A Plan For 850 American F-35s|The agreement covers 10 years. Together with allies it would build 156 jets a year.
+C|Building Before The Order|It invests more than $8B in missile factories through 2030. It also builds five robot fighter jets, called Vectis, with its own money.
+C|Not Everything Is Signed|For the big missile agreements, the final profit and the schedule are still being discussed with the government.
+C|What Analysts Worried About|Will the new long contracts really earn as much as the old ones? And does growth go on after 2027?
+D|Jefferies|Will the F-35 deal let the plane business keep more than 10¢ of every $1?|That building F-35s already earns more than the average and that the deal helps everyone. No number, and no yes or no.|Planes are its biggest business, and this deal could set the profit for 10 years.
+S|One straight answer: Wolfe asked about 2027. The money boss said that all four parts should grow and that total sales should rise by a high single-digit rate.
+W|The next order of F-35s could come in 2026|It now counts on 2027|m|Later
+W|Growth would speed up|All four parts grew, and sales rose 11%|g|Kept
+N|Sales of $80B to $82B in 2026
+N|$7.8B to $8B of spare cash in 2026
+N|High single-digit sales growth in 2027
+N|Finish buying Ultra Maritime in the fourth quarter
+G|Sales, against a year ago|$18.6B|$20.7B|g
+G|Signed orders, against a year ago|$179B|$292B|g
+G|Profit per share, against a year ago|$6.95|$7.97|g
+E|What did not change: it must still put more than $1B into its pension fund for 2027.
+OK|179|292 minus 113, both from the call
+@BX
+R|g|It Looks After $1.4 Trillion|Blackstone invests other people's money in companies, buildings, loans and power. The total grew 10% in a year, to a record.
+R|g|$63B Of New Money|Over 12 months it was more than $270B, the most in four years.
+R|g|Fees Rose 8%|It earned $2.7B in fees. These come in whether markets rise or fall.
+R|m|Fewer Sales|Profit from selling companies and buildings fell 20% against the quarter before. The company had warned about that.
+R|r|Many Wanted Their Money Back|In its big loan fund for private savers, people asked for 10% of the money. The limit is 5% a quarter. About half of the requests were paid.
+R|r|Some Buildings Lost Value|Its riskier real estate funds fell 3.2%, because interest rates went up.
+C|AI Needs Money|Data centers, chips and power plants cost more than most companies can pay alone. Blackstone wants to be the one that pays, and it has 15 to 20 year contracts with very large tenants.
+C|A Much Better End Of The Year|It has already signed sales that should close in the fourth quarter. They alone should bring more than all sales in the third.
+C|2027 Should Be Outstanding|That is how the boss put it. Fees that come in every year should grow by a double-digit rate again.
+C|The Stock Fell, Earnings Didn't|In two years earnings grew nearly 50%, while the shares lost a lot. He believes that such gaps don't last.
+C|What Analysts Worried About|Many questions were about AI: what happens if data centers are worth less than people think? Others asked about loans and real estate.
+D|Morgan Stanley|What can go wrong with AI investments that your contracts don't protect you from?|How strong the tenants are and how long the contracts run. He said that they know the risks, but not which ones the contracts leave open.|About 7% of the money it looks after is in AI, most of it in data centers.
+D|TD Cowen|Double-digit growth in fees for 2027: can you give us a range?|A list of what will grow. No range.|Double-digit can mean 10% or much more.
+S|One straight answer: BMO asked about fees in the fourth quarter. The money boss said that they will grow a little, and then faster in 2027.
+W|Fewer sales in the third quarter|20% less than in the quarter before|m|As it said
+N|Clearly more profit from sales in the fourth quarter
+N|Double-digit growth in yearly fees in 2027
+N|At least $22B for its new fund that buys shares in other funds. It has over $16B
+N|Real estate fees that stay about the same into 2027
+G|Money it looks after, against a year ago|About $1.3 trillion|About $1.4 trillion|g
+G|Fees, against a year ago|$2.5B|$2.7B|g
+G|Total revenue, against a year ago|$3.09B|$3.06B|m
+E|What did not change: it wants to keep using mostly other people's money and very little debt of its own.
+OK|1.3|1.4 trillion divided by 1.10
+OK|2.5|2.7 divided by 1.08
+@UL
+R|g|Sales Grew 5.2%|Unilever makes Dove, Vaseline, Omo and Hellmann's. It sold €13.3B in three months. The 5.2% leaves out currencies and companies it bought or sold.
+R|g|People Really Bought More|2.9% came from more products and 2.3% from higher prices.
+R|g|India Rose 15%|It is its largest market among developing countries. Together these countries grew 9.5%.
+R|g|Cleaning Products Lead|Home care, like Omo, grew 9.1%. Dove grew by a double-digit rate.
+R|r|America And Europe Shrank|North America fell 0.7% and Europe 1.7%.
+R|r|Mayonnaise And Vitamins Are Weak|Food was flat, because cheaper brands and avocado oil mayonnaise took US customers from Hellmann's. Vitamins and wellness drinks fell by a high single-digit rate.
+C|A Better Forecast|It now expects to sell at least 3% more products in 2026.
+C|Prices Go Up More|Oil and transport got expensive. After 0.6% in the first half, prices rose 2.3% now. The next quarter will be higher again.
+C|Goodbye To Food|The food business will be combined with McCormick, the spice maker. The work is on track, and regulators are still looking at it.
+C|Less At Warehouse Clubs|Its drink powder Liquid I.V. was sold too much and too cheaply there. It moves to other shops, and that hurts sales for now.
+C|What Analysts Worried About|Will people still buy when prices rise further? Can it keep its profit when costs grow? And when does America get better?
+D|Goldman Sachs|What happens to your profit on every €1 of sales over the next 12 months?|A forecast for costs in 2027, and that earnings should grow in hard currency over the years. Nothing on profit per €1 in 2027.|Costs rise again in 2027, and it doesn't pass on everything at once.
+S|One straight answer: will the US grow again in the fourth quarter? The boss said yes, and said it twice.
+W|Costs rise by about €850 million in 2026|About €900 million|m|A bit more
+W|Sell over 2% more products a year|2.9% this quarter|g|Kept
+N|At least 3% more products sold in 2026
+N|About 5% sales growth in the second half of 2026
+N|Keep slightly more than the 20% of sales that it kept in 2025, before special items
+N|A US business that grows again in the fourth quarter
+N|Costs that rise by €700 million to €1B in 2027
+G|Price increases, first half and now|0.6%|2.3%|m
+G|Effect of currencies on sales, first half and now|5.1% less|None|g
+G|Extra costs expected in 2026, before and now|€850 million|€900 million|r
+E|What did not change: sales should grow 4% to 6% in 2026.
+@NET
+R|g|Sales Rose 39%|Cloudflare makes websites fast and keeps attackers away. It took in $782 million, against $562 million a year ago. It hasn't grown this fast in nearly four years.
+R|g|158,000 New Paying Customers|The record before that was a little over 80,000, one quarter earlier.
+R|g|Big Customers Too|More than 5,000 customers now pay over $100,000 a year. That is 25% more than a year ago.
+R|g|Old Customers Spend More|A group of customers that paid $100 a year ago pays $122 now.
+R|r|It Keeps Less Of Every $1|72.4¢ is left after running its network, against 75.3¢ a year ago. The part for app builders grows fastest and earns less.
+R|m|Still A Small Loss|With all costs counted, also shares for its staff, it did not make a final profit yet.
+C|Robots Will Fill The Internet|The boss believes that AI helpers will outnumber people online 1,000 to 1 within five years. Now he thinks that it will go even faster.
+C|Scary Times For Security|AI finds holes in software faster than ever. He says that the worst is not over, and that this brings in customers.
+C|First Money From A New Idea|AI companies pay so that they can read websites in a smarter way. OpenAI is one of them. In 10 years this could be its largest business, he said.
+C|A New Sales Boss|Christian Smith takes over from Mark Anderson, who retires at the end of the year.
+C|What Analysts Worried About|How much of this growth is only AI? When does the new idea bring in real money? And what if fewer data centers get built?
+D|Morgan Stanley|How much of the growth in your platform for app builders comes from AI?|That the number of app builders went from 7 million to 10 million in a quarter. No share for AI.|If AI slows down, investors want to know how much growth would go with it.
+D|JPMorgan|How many new deals with large customers include that platform?|That the share is growing, but that they don't disclose it.|It would show if large companies really build on Cloudflare.
+S|One straight answer: Barclays asked if customers can keep spending more each year. The money boss said yes, they aim higher than today.
+W|A final profit with all costs counted, in 2028 at the latest|It now expects it in the fourth quarter of 2026|g|Much earlier
+N|Sales of $845 million to $846 million in the fourth quarter
+N|$2.963B to $2.964B in all of 2026
+N|A first final profit in the fourth quarter, with all costs counted
+N|14% to 15% of sales for its network in 2026
+G|Sales, against a year ago|$562 million|$782 million|g
+G|New paying customers, quarter before and now|80,000|158,000|g
+G|Kept from every $1, against a year ago|75.3¢|72.4¢|r
+G|Growth in what old customers spend, a year ago and now|19%|22%|g
+OK|75.3|72.4 plus 290 basis points
+OK|19|119% net retention a year ago
+OK|22|122% net retention now
+E|What did not change: it still wants to keep 70¢ to 77¢ of every $1 over the long term.

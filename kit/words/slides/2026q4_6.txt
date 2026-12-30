@@ -1,0 +1,20 @@
+@WFC|2026-10-13|23|https://www.sec.gov/Archives/edgar/data/72971/000007297126000318/ex993-wellsfargo3q26pres.htm
+L|The Bank Is Growing Again|Slide 2. Loans and savings both grew 11%. In 2023 loans grew 2% and savings shrank 5%. This one slide shows how much changed after the bank was allowed to grow again.
+L|Which Part Grows|Slide 3. All four parts of the bank grew. Managing money for rich people is the fastest with 12%, and the part for big companies and trading the slowest with 3%.
+L|Income From Interest|Slide 6. It rose to $12.5B, 5% more than a year ago. But look at the line: the bank earns 2.43% on its money, down from 2.61%. More loans hide that. The line stopped falling this quarter, so watch if it turns up.
+L|Do People Pay Back Their Loans?|Slide 10. The bank gave up on $983M of loans, or 0.38%. A year ago it was 0.40%. Credit cards got better, but loans for cars and for offices and other buildings got a bit worse than in the quarter before.
+L|The Cushion Gets Thinner|Slide 11. This is the bank's own money for bad times. It fell from 11.0% to 10.0% in a year, and the rules ask for 8.5%. It wants to stay between 10% and 10.5%, so it has less room for buying its own shares.
+L|Everyday Customers|Slide 12. The biggest part of the bank took in $10.7B. Loans for cars brought in 33% more, and home loans 15% less. New credit cards fell a little, to 661,000 in three months.
+@GS|2026-10-13|14|https://www.sec.gov/Archives/edgar/data/886982/000088698226000529/a3q26gsearningsresultspr.htm
+L|Three Parts, Very Different|Slide 2. Deals and trading brought in $13.5B, managing money $5.1B and the small rest $170M. Almost three quarters of sales come from deals and trading, and that part goes up and down the most.
+L|Where The Growth Comes From|Slide 4. Lending to big investors who trade stocks brought in $3.4B, almost twice as much as a year ago. Trading in bonds and raw materials for customers fell 7%. Look at how much depends on stock markets now.
+L|The Calmer Business|Slide 5. Fees for managing money rose 22% to $3.6B. This income comes every quarter, also when markets are quiet. The extra fees of $587M depend on good investments and won't always be so high.
+L|How Much Money It Looks After|Slide 6. $4.1T, a new record. Clients brought in $97B for the long run. Falling bond prices took away a part of that, so the total grew less.
+L|Money Lost On The Apple Card|Slide 8. The smallest part lost $95M before taxes. The bank wants to pass on the loans of the Apple credit card, and they are now worth less on its books. Watch when this chapter ends.
+L|The Cushion Gets Thinner|Slide 11. The bank's own money for bad times fell from 14.3% at the end of 2025 to 12.4%. It lent more and bought back $3B of its shares in three months. If the number keeps falling, it will have to slow down.
+OK|0.40|slide 10
+OK|2.61|slide 6
+OK|8.5|slide 11
+OK|661,000|661 thousand new accounts, slide 12
+OK|661000|661 thousand new accounts, slide 12
+OK|22|slide 5

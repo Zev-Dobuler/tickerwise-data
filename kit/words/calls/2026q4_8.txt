@@ -1,0 +1,236 @@
+@CRWD
+R|g|Sales Rose 28%|CrowdStrike protects computers from hackers. It took in $1.58B in three months. Growth got faster for the sixth quarter in a row.
+R|g|A Record For New Subscriptions|New subscriptions are worth $419M a year, 58% more than a year ago. All subscriptions together now bring in $6.26B a year.
+R|g|Customers Buy A Flexible Package|More than 4,000 customers now pay one amount and pick the tools they want. When customers switch to this package, they spend over 40% more on average.
+R|g|A Lot Of Spare Cash|$474M was left after all bills, or 30¢ of every $1 of sales. It has $5.37B in the bank.
+R|m|Real Profit Is Still Small|After every cost, also shares given to employees, it earned $25M. A year ago it lost money. Its own number, without those shares, is $355M.
+C|It Wants To Buy Zscaler|This is a $43.9B deal, paid with new CrowdStrike shares. Zscaler protects the connections between people, apps and the internet.
+C|Why Now|The chief executive says attacks with AI got much faster and bigger. He wants to protect the computer and the network with one system.
+C|A Young Product Took Off|A tool that watches AI helpers passed $100M a year in subscriptions, less than a year after it started.
+C|A Higher Forecast, Again|New subscriptions should now grow about 45% this fiscal year. At the start of the year it promised much less.
+C|What Analysts Worried About|Zscaler grows slower. Will it slow CrowdStrike down, and can such a big purchase work without trouble?
+D|Guggenheim|How fast can the two companies grow together, in percent?|That their growth rates are not very far apart, and that growth should get a lift in the first fiscal year after the deal closes. No percent.|The question was if the big purchase makes it a slower company.
+S|One straight answer: asked where $500M of savings should come from, the finance chief named data centers, suppliers and daily operations.
+W|New subscriptions this quarter, its own forecast|$419M, more than $70M above the top of it|g|Beaten
+N|Sales of $1.638B to $1.644B this quarter
+N|New subscriptions worth $452M to $456M a year this quarter
+N|Sales of $6.078B to $6.084B this fiscal year
+N|New subscriptions grow at least 20% next fiscal year, without Zscaler
+N|The Zscaler deal closes between August 2027 and January 2028, if regulators and shareholders agree
+G|New subscriptions this fiscal year, forecast before and now|$1.354B|$1.461B|g
+G|Sales, against a year ago|$1.23B|$1.58B|g
+G|Part of the company that belongs to today's shareholders, after the deal|100%|84.1%|m
+E|What did not change: it still wants new subscriptions to grow at least 20% next fiscal year.
+OK|1.354|$1.461B minus the $107M increase
+OK|100|today's shareholders own all of it before the deal
+@IBM
+R|g|Sales Rose 5%|IBM took in $17.1B. Without changes in currencies it was 6%, more than the company had planned in July.
+R|g|Software Woke Up|Software brought in $7.6B and grew 9%, 4 points faster than the quarter before. Red Hat, its software for running apps anywhere, grew 11%.
+R|g|The Big Computers Still Sell|Mainframes are the huge computers that banks and airlines use. Software that runs on them grew 10%, after a weak spring.
+R|g|Machines For Storing Data|The part with storage and smaller servers grew 32%. AI needs a lot of room for data.
+R|m|Advice Grows Slowly|Its consulting business grew only 2%, and it kept a bit less of each $1 there.
+R|m|A Lot Of Debt|It owes $63.8B. Of that, $12.7B belongs to the part that lends money to customers.
+C|Late Deals Came In|In spring, customers put off big software deals. About two thirds of them are signed now. That is a bit more than $250M.
+C|More Spare Cash Than Planned|Spare cash should grow by more than $1B this year. That is a higher forecast than three months ago.
+C|A New Tool Against Hackers|Lightwell fixes weak spots in free, public software. Possible orders are already close to $700M.
+C|Quantum Computers Get Real Customers|It signed 16 companies this year, among them AT&T and General Motors. The US also gave $1B for a factory that makes parts.
+C|What Analysts Worried About|Was this quarter only good because late deals came in? The answer: about a quarter of the extra growth came from them, the rest was new.
+D|Evercore|Do the strong new orders mean that software can grow faster in 2027?|That it didn't want to comment on growth in 2027 yet. It only said that such orders usually turn into good sales later.|Software is the part that should make IBM grow faster.
+S|One straight answer: asked how many of the late deals are signed, the finance chief said two thirds.
+W|Growth in the quarter, its plan from July|6%, above the plan|g|Beaten
+W|Big software deals that slipped in spring|About two thirds are signed|m|Partly done
+N|Sales growth of 4% to 5% in 2026, without currencies
+N|Software growth of about 7% to 8% in 2026, with 7% as the careful number
+N|Spare cash grows by more than $1B in 2026
+N|More about 2027 in January
+G|Software growth, last quarter and now|5%|9%|g
+G|Profit per share, against a year ago|$1.84|$2.30|g
+G|Kept of every $1 after making the products, against a year ago|57.3¢|56.8¢|m
+E|What did not change: sales should still grow 4% to 5% this year.
+OK|5|9% is four points more than the quarter before; sales growth 4.7% rounded
+OK|1.84|our SEC number
+OK|2.30|our SEC number
+@NFLX
+R|g|Sales Rose 12%|Netflix took in $12.87B. More members, higher prices and ads all helped.
+R|g|Profit Jumped|It earned $3.7B, 44% more than a year ago. It kept 35¢ of every $1 after running costs.
+R|g|Fewer People Quit|In the US and in the world, fewer members canceled than a year ago. That was better than its own forecast, even after higher prices.
+R|g|India Is The Star|Members there watched 24% more hours, and sales grew almost 20%.
+R|m|People Don't Watch Much More|Viewing hours grew only a little. The finance chief said they are not satisfied.
+R|r|Ads Are Behind Plan|Some new ad tools came late. Ads still grow more than 80% this year, but Netflix wanted more.
+C|A New Boss For Shows And Movies|Peter Rice takes over from Bela Bajaria. The US needs better execution, says the chief executive. Shows there were good, but not huge.
+C|Fewer Jobs|It let people go, the biggest cut since 2022. The reason it gave: some teams were built too fast and got too big.
+C|Whole TV Channels Inside Netflix|In France you can now watch the channels of TF1 in the app. It wants to find more partners like that.
+C|Ads In 15 More Countries|Next year the cheaper plan with ads starts in 15 new countries. It is the first big step since ads began.
+C|What Analysts Worried About|Can it keep growing by 10% or more when people hardly watch longer? It says yes, because prices, members and ads all help.
+D|Guggenheim|How much money do the job cuts save each year?|That it won't put a number on it. It will talk about 2027 in January.|The cuts cost money now, so investors want to know what they bring back.
+D|MoffettNathanson|How much less does a member with ads bring in than one without?|That there is still a gap and that it is getting smaller. No number.|The cheap plan with ads is a big part of its growth plan.
+S|One straight answer: asked how ads are doing, the co-chief executive said they are a bit behind the target.
+W|A very big goal for ads in 2026|More than 80% growth, but a bit less than planned|m|A bit behind
+N|It reaches its forecast for the full year 2026
+N|Growth of 10% or more, higher profit on each $1 and more spare cash in the years ahead
+N|The forecast for 2027 comes in January
+N|Plans with ads in 15 new countries next year
+G|Sales, against a year ago|$11.51B|$12.87B|g
+G|Kept of every $1 after running costs, against a year ago|28.2¢|34.6¢|g
+G|Spent on buying its own shares, against a year ago|$1.9B|$4.8B|g
+E|What did not change: about 95% of what it spends goes into its main business, movies and series.
+OK|35|34.6 cents, rounded
+OK|10|double-digit, said in the call
+@MS
+R|g|Sales Rose 12%|Morgan Stanley helps companies get money, trades for big investors and takes care of rich people's savings. It took in $20.3B.
+R|g|Stock Trading Had A Great Quarter|This part brought in $5.8B, 41% more than a year ago. Asia helped a lot.
+R|g|People Bring Their Money|Rich clients and employees of its customers brought in $232B of new money, a record. In all it looks after $10.5T.
+R|g|The Wealth Business Set Records|It took in $9.1B and earned $2.8B before taxes. That is 30¢ of every $1.
+R|m|Less Money From New Stocks|Helping companies sell shares brought in $525M, less than a year ago. Only a few large deals took place.
+R|m|Some Loans Went Bad|It gave up on $105M of loans, mostly to companies and for office and other buildings.
+C|Half Full Or Half Empty|The chief executive sees two stories. AI brings huge investments, but wars, high interest rates and expensive stocks can hurt.
+C|AI Is The Top Priority|He said the bank already bet big on AI customers and now bets even bigger.
+C|The Bank Itself Grows|Clients left almost $30B more on their accounts in three months. It wants to use that money to lend more.
+C|New Stocks Bring New Clients|When a company goes public, its employees suddenly have money. Many of them now become clients of the bank.
+C|What Analysts Worried About|Giant tech companies spend about $1T a year on AI. What happens to the bank if that slows? He expects it to stay near that level.
+D|BMO Capital Markets|How much of the $232B came from companies that went public earlier?|How such money arrives over several quarters. No number for this quarter.|It shows how much of the record could come again.
+D|Autonomous|What do you spend on AI, and is it a plan for several years?|How much time AI saves the staff. Nothing about the amount or the years.|Costs stayed the same although sales fell from the quarter before.
+D|Wells Fargo|Do you put more into AI, and how full is your list of waiting deals?|That it puts in more. It didn't come back to the list, which it had called strong earlier.|The waiting deals show how good the next quarters can be.
+S|One straight answer: asked if income from lending will grow next year, the finance chief said yes.
+N|Income from interest rises a little this quarter, if rates and clients play along
+N|Income from interest grows in 2027, mostly because of more loans
+N|The wealth business keeps more of every $1 over time
+G|Sales, against a year ago|$18.2B|$20.3B|g
+G|Profit per share, against a year ago|$2.80|$3.03|g
+G|Profit per share, last quarter and now|$3.46|$3.03|m
+E|What did not change: it earned more than 20% on its shareholders' money, for the fifth quarter in a row.
+OK|3.46|our SEC number
+@AMGN
+R|g|Sales Rose 8%|Amgen makes medicines. It took in $10.4B, and 17 of its products now sell for more than $1B a year each.
+R|g|Its Six Growth Medicines|They grew 27% together and already make up more than 70% of product sales.
+R|g|The Cholesterol Shot|Repatha protects the heart. It sold for $1.1B, 37% more than a year ago.
+R|g|A Rare Disease Medicine Took Off|Uplizna almost tripled to $451M, because doctors can now use it for more illnesses.
+R|m|One Medicine Fell|Tepezza, for a disease of the eyes, sold for $526M, 6% less. A year ago the shelves were being filled.
+R|g|Lots Of Cash|$3.7B of spare cash was left in three months.
+C|A Shot For Losing Weight, Once A Month|MariTide is in its last big tests. It could need only four to six shots a year. Today's popular ones are taken every week.
+C|Good News In Lung Cancer|Its medicine Imdelltra showed strong results when patients get it earlier. The time in the clinic for watching side effects also gets shorter.
+C|A New Hope For Dry Eyes And Mouth|A new medicine worked in a big test for Sjögren's, a disease where the body attacks itself. A second test ends this year.
+C|A Higher Forecast|It raised its forecast for sales and profit in 2026.
+C|What Analysts Worried About|Almost everybody asked about medicines that are not for sale yet. Do they work, and how big can they get?
+D|Morgan Stanley|Can you already see how well patients tolerate MariTide?|That the tests follow strict rules and that it will share more when they end. No yes or no.|Side effects decide who wins the fight for this market.
+D|Evercore|Can Imdelltra bring in more than $5B a year?|That it doesn't give forecasts for single medicines.|It could become one of its biggest products.
+D|William Blair|When can you sell your copies of two big cancer medicines?|That it is a tough market and that it won't share much now.|It calls these markets large opportunities.
+S|One straight answer: asked if it would make fewer copies of other medicines to have room for MariTide, the chief executive said there is enough room for both.
+N|Sales of $38.9B to $39.7B in 2026
+N|$22.90 to $23.70 a share in 2026, before one-time costs
+N|About $2.6B for factories in 2026
+N|It keeps as much of every $1 in 2027 as it plans for 2026
+N|A second big test in Sjögren's ends this year
+G|Sales, against a year ago|$9.56B|$10.37B|g
+G|Profit per share, against a year ago|$5.93|$7.08|g
+G|Kept of every $1 after running costs, against a year ago|26.4¢|35.8¢|g
+E|What did not change: it plans to spend about $2.6B on factories this year.
+OK|5.93|our SEC number
+OK|7.08|our SEC number
+@AMAT
+R|g|Sales Rose 53%|Applied Materials builds the machines that make computer chips. It took in $10.4B, the most ever.
+R|g|The Big Machines Lead|Machines for chip factories brought in $8B, 64% more than a year ago. Korea and Taiwan set records.
+R|g|Repairs And Parts Earn Well Too|This part keeps 30.5¢ of every $1. Customers want more good chips from the machines that they already own.
+R|g|It Keeps More|It kept 50.6¢ of every $1 after making the machines. That number has grown for 14 quarters in a row, always compared with a year ago.
+R|g|A Lot Of Cash|$2.6B of spare cash was left, a record. It spent $2B on buying its own shares.
+R|m|Not Enough Parts|A few parts are hard to get. Without that, this quarter's forecast would be a bit higher.
+C|Even Better In 2027|It expects that the world will spend more than 30% more on such machines next year, and that it will grow faster than that.
+C|Building For Twice As Much|By 2028 it wants to be able to make twice as many machines as now.
+C|Factories As Far As 2030|More than 10 new factory projects were added to its list. Many of them open in 2029 or 2030.
+C|China Is A Smaller Part|Sales there should grow, but slower than the rest. China will probably be less than 25% of its business.
+C|What Analysts Worried About|What if fewer data centers get built? The answer: nobody asks to get machines later, everybody wants them sooner.
+D|JPMorgan|Will the machines that look for mistakes grow faster than the rest next year?|That they will grow very strongly, and the rest too. No yes or no.|This part grew faster than the rest this year.
+D|Goldman Sachs|How does China change what you keep of every $1?|How fast China grows and how big it is. Nothing about profit.|China is still a big customer.
+D|TD Cowen|How much will the machines sell for in spring?|That there is nothing specific yet, only that it will make more every quarter.|Growth is very fast now, and investors want to know how long it lasts.
+S|One straight answer: asked if any customer wants machines later than planned, the chief executive said no.
+W|More than 20% growth for its machines in 2026, as an analyst remembered it|More than 40%|g|Beaten
+N|Sales of about $11.1B this quarter, $500M more or less
+N|About $4.35 a share this quarter, before one-time costs
+N|More machines every quarter in 2027
+N|Growth faster than the market in 2027
+G|Sales, against a year ago|$6.80B|$10.41B|g
+G|Profit per share, against a year ago|$2.35|$3.40|g
+G|Machines for chip factories, this quarter and the forecast for the next one|$8B|$8.7B|g
+E|What did not change: it still wants to give 80% to 100% of its spare cash back to shareholders over time.
+OK|2.35|our SEC number
+OK|3.40|our SEC number
+@WFC
+R|g|Sales Rose 2%|Wells Fargo is one of the biggest banks in the US. It took in $21.9B. It earned less from young companies it owns a part of, and it sold its business with railcars.
+R|g|Profit Per Share Rose 13%|It earned $6B, or $1.87 a share. It has also bought back many of its own shares.
+R|g|Loans And Savings Both Grew 11%|The bank was not allowed to grow for years. That limit is gone, and you can see it.
+R|g|People Pay Their Loans Back|It gave up on 0.38% of its loans, less than a year ago.
+R|m|Trading Was Weaker|Trading brought in about as much as a year ago. The bank had expected more, but interest rates jumped at the end of September and customers waited.
+R|g|Fewer Employees|It has 8% fewer people than a year ago, and 30% fewer than in 2020.
+C|More From Interest|Income from interest should be about $13B this quarter. Loans grow, and higher rates help a little.
+C|Credit Cards Will Pay Later|New cards cost money at first. The biggest groups of new customers should bring more profit next year and the year after.
+C|Careful With AI Loans|It has hard limits for loans to data centers. It wants to know who rents them and who pays if something goes wrong.
+C|No Fear Of Robots That Move Your Savings|The chief executive thinks it is overdone that AI will soon move everybody's money to the best rate.
+C|What Analysts Worried About|Interest rates are high. So far customers do fine, but buildings that need new loans can get into trouble.
+D|UBS|Is 4% to 5% more income from interest a good guess for 2027?|That a strong end of the year helps, and that the forecast comes in January.|Most of the bank's income comes from interest.
+D|Jefferies|How big will the trading business be on your books this quarter?|That there will be more activity. It said it wouldn't give a forecast for the size.|More on the books can bring more income, but it also needs more money as a cushion.
+S|One straight answer: asked if the end of 2026 is a good guess for costs in 2027, the finance chief said no, because more savings are coming.
+W|Trading sales a bit higher than a year ago|About the same as a year ago|r|Missed
+W|About $50B from interest in 2026|Still the plan|g|On track
+N|About $50B from interest in 2026
+N|About $13B from interest this quarter
+N|Costs of about $55.7B in 2026
+N|A profit of 17% to 18% on its shareholders' money
+G|Profit per share, against a year ago|$1.66|$1.87|g
+G|Profit on shareholders' money, first nine months, against a year ago|14.7%|16.2%|g
+G|Sales from trading, first nine months and this quarter, against a year ago|14% more|About the same|r
+E|What did not change: costs should still be about $55.7B this year.
+OK|0.38|38 basis points
+OK|1.66|our SEC number
+@GS
+R|g|Sales Rose 23%|Goldman Sachs helps companies buy each other, trades for big investors and manages money. It took in $18.7B, the second best quarter ever.
+R|g|Stock Trading Exploded|It brought in $6.4B, 72% more than a year ago. A lot of that comes from Asia, and from lending to big investors.
+R|g|Number One For Big Deals|It gave advice on deals worth $1.5T this year. Its lead over the next bank is the largest ever.
+R|g|More Money To Manage|It looks after $4.1T now. Clients added $97B for the long run in three months.
+R|m|Trading In Bonds Stood Still|This part was about the same as a year ago. Bonds and home loans were weaker, currencies and raw materials did better.
+R|m|Some Loans Went Bad|It put $368M aside for loans that may not be paid back.
+C|The List Of Deals Is Still Full|Many deals were finished, but new ones filled the list again.
+C|A Big Gift|It gave about $450M to charity. That cost about $1 of profit per share, and there will be another gift this quarter.
+C|It Buys More Money Managers|It agreed to buy NEOS, which runs funds with about $35B, and LCN, which invests in buildings.
+C|The Boss Stays|After stories in the news, David Solomon said that no change at the top is under way.
+C|What Analysts Worried About|Is there enough money in the world to build all the data centers for AI? Rates went up, and a few companies did not go public.
+D|BMO Capital Markets|How much of the lending growth comes from bigger loans, and how much from higher prices?|That it grew about 3% from the quarter before and that the market explains most of it. It didn't split the two.|Growth from higher prices can go away faster.
+D|KBW|How much of the high profit is just because times are good?|That it won't speculate. Good times help, but the base is higher than five years ago.|It shows what is left when markets are weaker.
+S|One straight answer: asked if money will be the limit for AI, the chief executive said "I don't know, and nobody knows."
+W|$75B to $100B of new money for private investments in 2026|$122B so far, about $150B expected|g|Beaten
+W|Money from rich clients grows 5% a year|12% a year so far|g|Beaten
+N|About $150B of new money for private investments in 2026
+N|A tax rate of about 20% in 2026
+N|Another large gift to charity this quarter
+N|High extra fees from good investments also this quarter
+G|Sales, against a year ago|$15.2B|$18.7B|g
+G|Profit per share, against a year ago|$12.25|$17.01|g
+G|Profit per share, last quarter and now|$20.98|$17.01|m
+E|What did not change: clients come first, and what is left goes back to shareholders.
+OK|12.25|our SEC number
+OK|20.98|our SEC number
+@LIN
+R|g|Sales Rose 9%|Linde sells gases like oxygen, nitrogen and hydrogen to factories and hospitals. It took in $9.4B, a record.
+R|g|Chip Makers Buy The Most Extra|Sales to makers of electronics grew 15%. Projects worth about $2B are being built for them in the US, Korea and China.
+R|g|Higher Prices|Prices went up 3%, and people hardly bought less.
+R|r|$425M For Changes|This one-time cost pays for job cuts and for repairing weak parts. Because of it, real profit fell to $1.7B.
+R|r|Care At Home Is A Problem|Lincare brings oxygen to patients at home. It makes this year's profit growth about 2 points smaller.
+R|m|Europe Stands Still|Without the machines it sold there, Europe did not grow.
+C|Lincare May Be Sold|It gets its own place in the numbers now. The company looks at all options, but can't promise that there will be a buyer.
+C|Work For Years|Signed projects worth about $8B will bring in new sales. Two big hydrogen units for one customer should start in the first half of next year.
+C|A Careful Forecast|It plans as if the economy won't get better. The finance chief wants to do better than that.
+C|Space And Helium|Rockets need its gases. Helium got more expensive because of the war in the Middle East, but its own costs went up too.
+C|What Analysts Worried About|Is growth getting slower? Profit per share grew 9% now, and only 5% to 7% is planned for this quarter.
+D|Wells Fargo|How much in sales does the late start of the big hydrogen project cost you?|Why it costs something: gas from its own pipes goes to this customer. No number.|It tells how much sales can jump when the project runs.
+D|Jefferies|How much spare cash does Lincare bring in?|That it is positive, and how you can work it out. No number.|It helps to guess what a buyer would pay.
+D|Citi|When will profit at Lincare get better?|That the business has to run better and that health care is weak now. No date.|Lincare is the biggest weak spot this year.
+S|One straight answer: asked about Europe, the chief executive said he sees no reason to believe that it will grow soon.
+W|About $8B of signed projects at the end of the year|Close to $8B now|g|On track
+N|$4.40 to $4.50 a share this quarter, before one-time costs
+N|$17.82 to $17.92 a share in 2026, before one-time costs
+N|Full savings from the job cuts in the second half of 2027
+N|The forecast for 2027 comes in February
+G|Sales, against a year ago|$8.62B|$9.40B|g
+G|Profit per share after all costs, against a year ago|$4.09|$3.66|r
+G|Growth of profit per share, now and planned for this quarter|9%|5% to 7%|m
+E|What did not change: the list of signed projects stays near $8B.
+OK|4.09|our SEC number

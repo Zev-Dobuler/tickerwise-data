@@ -1,0 +1,171 @@
+@REGN
+B|One Medicine Pays For Many|Dupixent treats bad skin, asthma and other illnesses. Its sales rose 35% to $6.5B in one quarter. The partner Sanofi sells it, and Regeneron gets a share of the profit.
+B|It Invents A Lot Itself|About 50 possible new medicines are being tested. In December 2026 a new one for a rare blood illness reached its goals in the last test stage.
+B|Lots Of Cash|It has $9.3B in cash and short investments and owes only $2.0B. In 12 months it earned $4.8B and bought back $3.0B of its shares.
+R|It Leans On Dupixent|A large part of the profit comes from this one medicine. If a rival makes something better, or the government pushes the price down, that hurts.
+R|New Medicines Can Fail|Tests take years and many ideas never become a product. In the December test one patient died from an infection linked to the treatment.
+R|Fights Over Its Eye Medicine|Eylea is used for eye illnesses. Copies and rivals attack the old version. The newer, longer lasting one grew 62% to $699M last quarter, but it has to win that race.
+K|china|China invents many new medicines fast and cheaply. That is a rival for later. It sells little there.
+K|tariffs|The US put import taxes of 10% or 12.5% on goods from 60 countries in July 2026. It also makes medicine in Ireland, so this can cost something.
+K|ai|It uses AI in its research. Its sales don't depend on it.
+K|rates_high|It has much more cash than debt, so high rates even bring in more interest.
+K|rates_low|It would earn a bit less on its cash. That is small.
+K|rare|It needs no metals. A few special ingredients come from only one supplier.
+K|comp|Eylea fights copies and rivals, and its new cancer medicines enter a crowded field.
+K|policy|The US government wants lower prices for medicines. That could touch its most expensive ones, also those that it shares with Sanofi.
+K|recession|Sick people need their medicine in bad years too.
+K|funding|It has $9.3B in cash and short investments and makes spare cash every year.
+K|concentration|Dupixent brings a big part of the profit, and two wholesalers buy 77% of what it sells itself.
+K|valuation|The stock is close to its highest price of the year. Good news is already in the price, so a failed test would hurt.
+@HCA
+B|People Always Need Hospitals|HCA runs hospitals all over the US. Hospitals that it already had a year ago took in 2.7% more patients last quarter.
+B|Size Makes It Cheaper|It buys supplies for many hospitals at once and trains its own nurses. That helped it earn $6.8B in 12 months, although costs went up.
+B|It Shrinks The Number Of Shares|It bought back $9.2B of its shares in 12 months. So the profit for each share grew last quarter although the profit itself fell.
+R|More Patients Can't Pay|Help with the price of private health insurance ran out in 2026. Its hospitals took in 27.4% more people without insurance last quarter, and many of them can't pay the bill.
+R|Less Money From The Government|It expects $550M to $650M less in 2027 from extra payments for poor patients. Washington decides, not HCA.
+R|It Owes A Lot|Its debt is $50.5B, more than seven years of profit. It also spends more on its own shares than it has in spare cash.
+K|china|Its hospitals are in the US and the United Kingdom. China hardly matters.
+K|tariffs|Gloves, machines and medicines get a little more expensive. So far it has managed that well.
+K|ai|AI helps with planning and paperwork. Patients still need a bed and a doctor.
+K|rates_high|It owes $50.5B and pays about 4.8% a year. When old loans end, new ones can cost more.
+K|rates_low|Nothing to worry about here. New loans would get cheaper.
+K|rare|It needs no raw materials.
+K|comp|Other hospitals and small surgery centers want the same patients and nurses. In its cities HCA is usually strong.
+K|policy|This is its biggest risk. Washington decides how much it gets for older and poor patients, and how many people have insurance.
+K|recession|People who lose their job often lose their insurance too. Emergencies don't wait for better times.
+K|funding|It made $6.0B of spare cash in 12 months and can borrow easily.
+K|concentration|Many of its hospitals are in Texas and Florida. A storm or a new rule there would be felt.
+K|valuation|The price is fair for a steady business. It counts on help for insurance coming back.
+@EQIX
+B|Where The Internet Meets|Equinix rents space in its buildings to thousands of companies. Banks, clouds and phone networks stand next to each other there and connect directly. Moving out is hard.
+B|Record Orders|Customers signed new contracts worth $533M a year last quarter, 35% more than a year ago. It raised its forecast for the third time in a row.
+B|No Customer Is Too Big|The largest one pays only about 2% of the monthly rent. If one leaves, the building stays full.
+R|It Builds With Borrowed Money|It owes $22.8B and spent $5.8B on buildings in 12 months. That is more than the business brought in, so it needs new loans or new shares.
+R|A Very High Price|The stock costs about 65 times its yearly profit. If growth slows down only a little, it can fall a lot.
+R|Companies Hesitate With AI|In its own study 76% of companies had stopped, delayed or shrunk an AI project. Its plans count on those projects.
+K|china|It has buildings in Hong Kong and some Chinese customers. New US rules could stop part of that. It is small.
+K|tariffs|Steel, cables and cooling machines cost more, and it builds a lot.
+K|ai|AI brings new customers. If companies spend less on it, a part of the hoped-for growth disappears.
+K|rates_high|This matters a lot. It owes $22.8B and keeps borrowing to build, so each new loan costs more.
+K|rates_low|Lower rates would help it. Its loans get cheaper.
+K|rare|It needs copper, steel and power machines like every builder. Electricity is the harder part.
+K|comp|Many others build data centers. Few have so many companies connected in one place.
+K|policy|Some cities limit new data centers because of power and noise. That slows building, but it also protects the ones that stand.
+K|recession|Contracts run for years, so sales hardly fall. New contracts would come more slowly.
+K|funding|After its building costs it was short of $1.7B in 12 months. It needs banks and investors, and so far they like to help.
+K|concentration|Thousands of customers in many countries share the bill.
+K|valuation|About 65 times the yearly profit is a lot. The price counts on many good years.
+@MAR
+B|Others Own The Hotels|Marriott lends its names, like Sheraton and Ritz-Carlton, and its booking system. The hotel owners pay for the buildings. That is why it needs little money of its own.
+B|People Travel|Its hotels took in 6.5% more for each room last quarter. It raised its forecast for 2026 to a plus of 4.5% to 5%.
+B|A Long List Of New Hotels|More than 634,000 rooms are planned, a record. Of these, 44% are already being built. Each one will pay fees for many years.
+R|A Weak Economy Empties Rooms|Companies cut travel first, and families follow. Its fees fall right away when hotels earn less.
+R|New Hotels Come Late|It expects only the low end of its goal of 4.5% to 5% more rooms in 2026. Building in the Middle East takes longer than planned.
+R|The Price Is High|The stock costs about 39 times its yearly profit, and for 2027 Marriott itself expects slower growth of 3.5% to 4.5% for each room.
+K|china|About 205,000 of its rooms are in China, and it opens many more there. If Chinese people travel less, it feels that.
+K|tariffs|It ships nothing. Building a hotel gets a little more expensive for the owners.
+K|ai|An AI helper could book your hotel one day. Its own member program helps against that.
+K|rates_high|It owes $16.8B. High rates also make it harder for hotel owners to build.
+K|rates_low|Nothing to worry about here. Building new hotels would get cheaper.
+K|rare|It needs no raw materials.
+K|comp|Hilton, Hyatt and Airbnb want the same guests. Its huge number of members helps.
+K|policy|Visa rules, city taxes and wars decide where people travel.
+K|recession|This is its biggest risk. Fewer trips mean lower fees at once.
+K|funding|It made $3.7B of spare cash in 12 months, and gives most of it to its owners.
+K|concentration|Thousands of hotels in many countries pay it.
+K|valuation|About 39 times the yearly profit is a lot for a hotel company. It leaves little room for a bad year.
+@COF
+B|Cards Earn A Lot|Capital One lends money through credit cards. After paying for its own money, it kept 8.41% a year on what it lends. Most banks can only dream of that.
+B|Now It Owns A Card Network|With Discover it bought a system like Visa. When its customers pay on it, nobody else takes a fee. The two together already save about $1.8B a year.
+B|Profit Is Coming Back|It earned $3.5B last quarter, against $3.0B three months earlier. In nine months it bought back about $7.9B of its shares.
+R|People Who Can't Pay|It had to give up on 4.64% of its US card loans in November 2026, after 4.02% in October. If more people lose their jobs, that number jumps.
+R|Two Big Jobs At Once|Putting Discover and the finance company Brex into one bank costs money and time. Last quarter that was $385M. Mistakes would annoy customers.
+R|Investors Are Afraid Of Banks|In December 2026 bank stocks fell 12 days in a row because of fear of higher rates. Its stock reached its lowest price in a year.
+K|china|Its customers are in the US. China hardly matters.
+K|tariffs|When things cost more, families have less left to pay back their cards. That is a small effect.
+K|ai|It uses AI to find fraud and to decide who gets a card. That helps more than it hurts.
+K|rates_high|It earns more on cards, but it also pays more for savings, and more people fall behind.
+K|rates_low|It would earn a little less on its loans. Fewer people would fall behind.
+K|rare|It needs no raw materials.
+K|comp|JPMorgan, American Express and new apps fight for the same customers with gifts and points.
+K|policy|Politicians talk about a limit for card interest. That would hit its main business hard.
+K|recession|This is its biggest risk. When people lose their jobs, they stop paying their cards first.
+K|funding|It has $49.3B in cash, and most of its money comes from normal savers.
+K|concentration|Millions of card customers share the risk. The kind of loan is what they have in common.
+K|valuation|The stock is far below its high of the year. Much of the fear is already in the price.
+@GD
+B|Only Few Can Build This|General Dynamics makes submarines and tanks for the US. It is the only maker of the Abrams tank. The Navy can't simply go to someone else.
+B|Work For Many Years|It has orders for $220B, almost four years of sales. Last quarter alone brought $98.8B of new ones, most of it for submarines.
+B|Private Jets Too|It also makes the Gulfstream jets for companies and rich people. Customers ordered $5B of jets and service last quarter, more than it delivered.
+R|Washington Pays|The US government is by far its largest customer. The current money plan is only good until March 19th, 2027. A fight about it can delay new work.
+R|Submarines Are Hard To Build|They take years, and workers and parts are scarce. When the price was fixed long ago, higher costs eat the profit. Submarines leave it only about 7¢ of every $1.
+R|Contracts Can Be Lost|In December 2026 it lost its complaint about a $10.5B contract that went to Lockheed Martin. Big contracts are often all or nothing.
+K|china|It doesn't sell weapons to China. Fear of China is a reason why the US orders submarines.
+K|tariffs|Parts for its jets got more expensive. Weapons made in the US feel that less.
+K|ai|It helps the government to use AI. That is a small part of its work.
+K|rates_high|It owes $7.0B and has $4.4B in cash, so this is no big problem.
+K|rates_low|Nothing to worry about here.
+K|rare|Submarines and jets need special metals and parts. A missing part can stop the work.
+K|comp|For submarines and tanks there is almost nobody else. For jets it fights with Bombardier and Dassault.
+K|policy|US leaders decide how much is spent on defense. That moves almost everything here.
+K|recession|Fewer people buy private jets in bad years. The Navy keeps ordering.
+K|funding|It made $1.7B of cash from its business last quarter and lowered its debt by $500M.
+K|concentration|The US government is its main customer. If it orders less, nobody can replace it.
+K|valuation|The price is fair. Investors already know about the huge pile of orders.
+@CVS
+B|It Is Everywhere In US Health|CVS has drugstores, health insurance from Aetna, and a business that decides which medicines insurance pays for. It took in $420.6B in 12 months.
+B|The Insurance Part Is Healing|Aetna lost money on some customers and raised its prices. CVS earned $2.2B last quarter and raised its forecast for 2026 again.
+B|A Lot Of Cash For A Low Price|It made $15.6B of spare cash in 12 months, and the stock costs only about 9 times its yearly profit.
+R|New Rules For Medicine Prices|In December 2026 Congress passed limits for companies that sit between drug makers and patients. CVS owns one of the largest.
+R|A Big Split Ahead|It wants to become two companies in the first half of 2028. That costs money and attention, and investors didn't like the news.
+R|It Owes A Lot|Its debt is $60.7B. Years ago it paid a lot for Aetna and others. In 2025 it had to admit that a part was worth $5.7B less.
+K|china|It sells in the US. Some goods on its shelves come from China.
+K|tariffs|Many things in its stores and some ingredients of medicines come from abroad and can get more expensive.
+K|ai|AI can answer calls and do paperwork for it. That saves money.
+K|rates_high|It owes $60.7B. New loans at high rates eat a part of the profit.
+K|rates_low|Nothing to worry about here. Its debt would get cheaper.
+K|rare|It needs no raw materials itself.
+K|comp|Walgreens, Amazon and Walmart want its drugstore customers, and UnitedHealth is strong in insurance.
+K|policy|This is by far its biggest risk. Washington decides what it gets for older people and how it may earn money on medicines.
+K|recession|People need medicine in bad years too. They buy less makeup and candy.
+K|funding|It made $15.6B of spare cash in 12 months.
+K|concentration|It sells only in the US, and government health plans pay for a big part of its insurance.
+K|valuation|The stock is cheap. Investors already expect trouble.
+@MRSH
+B|It Doesn't Carry The Risk|Marsh finds insurance for companies and gets paid for it. When a storm destroys something, the insurance company pays, not Marsh.
+B|Advice For Everything|It also helps companies with pensions, health plans and hard decisions. Sales rose 8% last quarter, or 5% without companies it bought and currency swings.
+B|Steady Cash For Its Owners|It made $4.2B of spare cash in 12 months, bought back $3.0B of its shares and paid $1.8B in dividends.
+R|Insurance Gets Cheaper|When insurance prices fall, its pay often falls with them. Chubb, a large insurer, said in October 2026 that the market for companies gets more competitive.
+R|It Owes $20.5B|Much of that comes from buying other companies. The purchases must bring in what it hoped for.
+R|Not Much Room In The Price|The stock is close to its highest price of the year and to what experts think it is worth. 16 of 26 of them say: just keep it.
+K|china|It has offices there. That is a small part.
+K|tariffs|It sells advice, not goods. Trouble in trade even brings questions from customers.
+K|ai|AI could do simple advice one day. For now it uses AI to work faster.
+K|rates_high|It owes $20.5B, but most of that has a fixed rate.
+K|rates_low|It holds money for customers for a short time and earns interest on it. With lower rates that gets smaller.
+K|rare|It needs no raw materials.
+K|comp|Aon, Gallagher and Willis want the same customers, and they also try to hire its people.
+K|policy|Rules for insurance change slowly. That is a small worry.
+K|recession|Companies must stay insured in bad years, but they buy less advice.
+K|funding|It made $4.2B of spare cash in 12 months.
+K|concentration|Companies of every kind in many countries pay it.
+K|valuation|The price is close to its high. It counts on steady growth going on.
+@VLO
+B|It Turns Oil Into Fuel|Valero doesn't look for oil. It buys it and makes gasoline, diesel and jet fuel. What counts is the difference between the two prices, and in 2026 that was huge.
+B|A Fantastic Year|It earned $6.8B last quarter, against $1.1B a year ago. Its factories ran at almost full speed.
+B|The Money Goes To Its Owners|It bought back $7.3B of its shares and paid $1.4B in dividends in 12 months. In October 2026 it approved $10B more for buying shares.
+R|These Good Times May Not Last|The difference between the price of oil and fuel fell about 30% in November 2026. Experts expect about 23% less profit for each share in 2027.
+R|It Can't Choose Any Price|Not for oil and not for gasoline. A year with good management can still be a bad year.
+R|Fewer Cars Need Gasoline Over Time|Electric cars and strict rules, most of all in California, make refineries less wanted there. Repairs and accidents are expensive too.
+K|china|China has many refineries. If it sells more fuel abroad, prices fall everywhere.
+K|tariffs|Import taxes on oil and cooking oil can hurt. Its fuel made from fats already felt that in 2025 and 2026.
+K|ai|This doesn't matter for its fuel. Electricity could get more expensive because of data centers.
+K|rates_high|It owes $11.0B and has $9.8B in cash, so this hardly matters.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs no rare metals.
+K|comp|Everybody sells the same fuel. Its low costs help in weak years.
+K|policy|Rules for clean fuel and for refineries in California cost money. The rules can change with each government.
+K|recession|This is a big one. People and companies drive and fly less, and then the profit on each barrel can disappear.
+K|funding|It made $16.0B of spare cash in 12 months.
+K|concentration|No customer pays 10% or more of its sales.
+K|valuation|The stock looks cheap at about 8 times the yearly profit. But this was an unusually good year, so that number can fool you.

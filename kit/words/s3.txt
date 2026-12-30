@@ -1,0 +1,270 @@
+@COST
+B|People Pay To Shop There|Customers pay a yearly fee just to walk in, and most renew. That fee is a large part of the profit, so Costco can sell almost everything at close to cost. That keeps rivals away.
+B|Sales Grow Everywhere|Sales rose 12.7% last quarter, and older stores alone sold 11% more. Online orders grew about 20%. In November 2026 sales were still up almost 12%.
+B|Plenty Of Places Left To Open|It has 951 stores in the world, only 7 of them in China. It opens about 25 to 30 a year and can go on for a long time.
+S|November sales, December 2nd, 2026|https://www.stocktitan.net/news/COST/costco-wholesale-corporation-reports-november-sales-ofa31x2sov97.html
+R|You Pay A Lot For Every $1 Of Profit|About 46 times next year's expected profit. One bank stopped recommending the stock in December 2026 only because of its price. A great company can still be a bad buy if it costs too much.
+R|The Last Quarter Was Helped By One-Time Gains|About $0.73 of its $5.66 profit per share came from tax benefits and import taxes it got back. Costco says it will use part of that money to lower prices, so the next quarter looks weaker.
+R|It Keeps Very Little Of Each $1|About 4¢ of every $1 it sells is left after running costs. If wages or prices of goods jump and it doesn't raise prices, profit suffers.
+K|china|It has only 7 stores there. Some of its goods are made in China.
+K|tariffs|It imports many goods. It got some import taxes back in 2026, and customers are now suing for a share of that.
+K|ai|This doesn't matter much for a store.
+K|rates_high|It owes only $6.2B and holds $23B in cash.
+K|rates_low|It would earn a little less on its cash.
+K|rare|It sells everyday goods and can swap suppliers.
+K|comp|Sam's Club, Walmart and Amazon want the same shoppers. Members rarely leave.
+K|policy|Wages, food rules and lawsuits over import taxes cost some money, not the business.
+K|recession|People look for low prices in bad times, and that helps Costco.
+K|funding|It has far more cash than debt.
+K|concentration|Tens of millions of members shop there.
+K|valuation|About 46 times next year's expected profit in December 2026. This is its biggest risk by far.
+@HD
+B|Old Houses Need Work|Most American homes are over 40 years old. Roofs leak and kitchens wear out, whatever the economy does. Home Depot is the biggest store for all of that.
+B|Professionals Spend More|Builders and repair people come every week and buy a lot. Home Depot bought two companies that supply them, and it said it won customers from others last quarter.
+B|A Steady Dividend|It paid $9.3B in dividends in 12 months and made $15.1B of spare cash. That leaves room to pay down its debts.
+R|Nobody Is Moving|With expensive mortgages, people stay in the house they have. A move is when many buy a new kitchen or floor. Fewer customers came in last quarter; sales grew only because each spent more.
+R|It Carries A Lot Of Debt|It owes $46.9B and has only $2B in cash, mostly after buying the two suppliers. It has stopped buying back shares until the debt is lower.
+R|A Change At The Top|Its CEO left because of his health in November 2026, and the finance chief takes over. A new boss in a weak housing market can change plans.
+K|china|Some tools and lamps come from China. It buys more and more from other countries.
+K|tariffs|Many of its products are imported. It got about $740M of old import taxes back in 2026, but new ones can come.
+K|ai|This doesn't matter much for a store.
+K|rates_high|This hits it twice: people don't move when mortgages are expensive, and they borrow less for a new kitchen.
+K|rates_low|Lower mortgage rates would be the best news it could get.
+K|rare|Lumber and metal prices move its costs, but it can pass most of that on.
+K|comp|Lowe's is the main rival, and Amazon sells more tools each year.
+K|policy|Building rules and import taxes matter a little. No big case threatens it.
+K|recession|People fix the leak but postpone the new kitchen.
+K|funding|It makes $15.1B of spare cash a year and is using it to pay down debt.
+K|concentration|It sells to millions of homes and builders.
+K|valuation|The price is fair, if people start moving house again.
+@MCD
+B|It Is Really A Landlord|Most restaurants belong to local owners. They pay McDonald's rent and a share of sales, in good times and bad. That is why it keeps about 47¢ of every $1 it takes in.
+B|50 Years Of Bigger Dividends|It has raised its dividend every year for 50 years, the last time by 4% in the autumn of 2026. Very few companies can say that.
+B|The App Brings People Back|Members of its loyalty program spent $41B in 12 months. It knows what they like and can send them an offer at the right moment.
+R|Americans Come Less Often|Sales in older US restaurants fell 0.2% last quarter, while Burger King's grew 8.4%. After years of higher prices, many people no longer see it as cheap.
+R|It Owes A Lot|It has $39.8B of loans and only $1.2B in cash. It can carry that because its income is steady, but new loans cost more now.
+R|People May Eat Differently|New weight-loss drugs make people less hungry, and many want healthier food. This moves slowly, but it moves against burgers and fries.
+K|china|It owns part of the company that runs its restaurants in China. The local partner carries most of the risk.
+K|tariffs|It buys most food in the country where it sells it.
+K|ai|This doesn't matter much for burgers.
+K|rates_high|It owes $39.8B. Old loans are cheap, but each new one costs more.
+K|rates_low|Lower rates would help it a little.
+K|rare|It needs beef, potatoes and chicken. Beef is expensive now.
+K|comp|Burger King, Wendy's and supermarkets fight for the same hungry people. In the US, Burger King is winning right now.
+K|policy|Minimum wages and health rules raise costs, mostly for the local owners.
+K|recession|People switch to it from better restaurants, but the poorest customers stay home.
+K|funding|It makes $7.5B of spare cash a year and pays most of it out.
+K|concentration|Tens of millions of people eat there every day.
+K|valuation|The price is higher than its slow growth would suggest.
+@SBUX
+B|The Turnaround Works|Sales in older US coffeehouses rose 7.7% last quarter, and more people walked in. After two weak years, better service and cozier stores brought customers back.
+B|Profit Has Room To Recover|It kept 14¢ of every $1 last quarter before one-time costs, up from 9.5¢ a year before. In better years it kept more than 15¢.
+B|A Partner Now Carries China|It sold 60% of its Chinese stores to a local investor. It now earns fees there without paying for the stores, and used the money to lower its debt.
+R|The Price Already Celebrates|Investors pay about 32 times next year's expected profit. The recovery is in the price, so a slower quarter would hurt.
+R|Coffee Is Easy To Get Elsewhere|Dutch Bros and many small chains grow fast in the US. A $7 drink is one of the first things people skip when money is tight.
+R|It Pays Out More Than It Earns|Its dividends were about 112% of its profit last year. That works for a short time only. If profit doesn't keep growing, the dividend can't either.
+K|china|It sold 60% of its Chinese business, so it now has less to lose there, and less to win.
+K|tariffs|The US hardly grows coffee, so beans are imported. It got most of its old import taxes back in 2026.
+K|ai|This doesn't matter much for coffee.
+K|rates_high|It owes $13.3B and is paying it down.
+K|rates_low|Nothing to worry about here.
+K|rare|It depends on coffee beans, and bad weather in Brazil or Vietnam makes them expensive.
+K|comp|Dutch Bros, Dunkin' and small coffee shops all grow. Luckin does the same in China.
+K|policy|Wages and its long fight with a workers' union raise costs.
+K|recession|Expensive coffee is easy to skip.
+K|funding|Its dividend is bigger than its profit. It must grow to keep paying it.
+K|concentration|Millions of customers come in every week.
+K|valuation|About 32 times next year's expected profit. It needs the recovery to continue.
+@NKE
+B|Everybody Knows The Swoosh|Nike is still the biggest sports brand in the world. Great brands have come back from worse. It sells in almost every country and works with the best athletes.
+B|It Is Cleaning Up|It sells fewer old models and gives fewer discounts, on purpose. That hurts sales now, but it's how a brand becomes special again. It kept a little more of each $1 last quarter.
+B|You Get Paid To Wait|After the stock fell by almost half in 2026, the dividend is close to 5% a year. It still holds more cash than debt.
+R|Sales Are Falling Fast|They dropped 11% last quarter and will keep falling this fiscal year, Nike says. That is a lot for a company this big.
+R|China Is Turning Away|Sales there fell 29% last quarter. Chinese shoppers buy more local brands like Anta. China used to be its most profitable region.
+R|New Brands Are Cooler|On, Hoka and New Balance took runners while Nike was busy with old sneakers. Taste is hard to win back, and nobody can say when it will happen.
+K|china|Sales in China fell 29% last quarter, and people there buy more local brands. This is one of its two biggest problems.
+K|tariffs|Almost all its shoes come from Vietnam, Indonesia and China. Import taxes land straight on its costs. It got about $1B back in 2026.
+K|ai|This doesn't matter for shoes.
+K|rates_high|It owes $7.9B and holds $8.4B in cash.
+K|rates_low|Nothing to worry about here.
+K|rare|Shoes need rubber, foam and cotton. None is hard to get.
+K|comp|On, Hoka, Adidas and New Balance took customers, and stores now have more brands to choose from.
+K|policy|It depends on trade deals with the countries that make its shoes.
+K|recession|People wear their old sneakers a little longer.
+K|funding|It has enough cash, but its dividend now takes more than its spare cash.
+K|concentration|Its three largest US customers, big store chains, buy about 29% of its US sales.
+K|valuation|Profit is so low today that the price still looks high. It rests on a comeback.
+@DIS
+B|Parks People Dream About|Parks, hotels and cruise ships bring in most of the profit, and 4% more guests came last quarter. No one else owns Mickey, Marvel, Star Wars and Frozen.
+B|Streaming Finally Earns Money|Disney+ and Hulu lost billions for years and now bring in a profit. Total sales grew 8% last year, and it expects its profit per share to grow more than 10% in the next.
+B|The Movies Are Back|Avengers: Doomsday reportedly made over $1B in its first six days in December 2026. A hit sells tickets first, then toys, park visits and subscriptions for years.
+S|Box office, December 23rd, 2026|https://247wallst.com/investing/2026/12/24/disney-stock-hits-its-highest-since-2022-as-3-firms-raise-their-targets/
+R|Old TV Is Fading|Its TV channels still earn good money, but every year fewer homes pay for cable. Streaming must grow faster than TV shrinks.
+R|Fun Is The First Thing To Go|A family trip to Disney costs thousands. When people worry about their jobs, they wait. Fewer guests already came to the parks in Hong Kong and Shanghai.
+R|It Owes A Lot And Spends A Lot|It has $44.5B of debt, builds new parks and ships, and plans about $9B of buybacks. If a few movies fail, that gets tight.
+K|china|Fewer guests come to its parks in Hong Kong and Shanghai, and it expects that to continue.
+K|tariffs|Import taxes only touch its toys and what it builds.
+K|ai|It doesn't live from AI. Cheap videos made by AI could steal attention from its shows.
+K|rates_high|It owes $44.5B, almost all at fixed rates.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs no special materials.
+K|comp|Netflix, YouTube and TikTok fight for the same evening, Universal for the same vacation.
+K|policy|The US media regulator is looking into the company, and politicians like to argue with it.
+K|recession|Vacations and ads are the first things people and companies cut.
+K|funding|It makes $10.6B of spare cash a year. New ships and parks use a lot of money.
+K|concentration|Hundreds of millions of people pay for something from Disney.
+K|valuation|The stock was at its highest price in more than four years in December 2026.
+@KO
+B|People Drink It Everywhere|Coca-Cola sells in more than 200 countries. People bought 5% more of its drinks last quarter, which is a lot for a company its age.
+B|Others Do The Heavy Work|It mostly makes the syrup and the ads, and partners fill the bottles and drive the trucks. That is why it keeps about 30¢ of every $1 it sells.
+B|A Dividend You Can Count On|It has raised its dividend for more than 60 years in a row and paid out $11.2B in 12 months. Few companies are so steady in bad times.
+R|It Is Unusually Expensive|In November 2026 its price compared with its profit was said to be the highest in 25 years. A slow and steady company can still lose you money if you pay too much.
+R|Sugar Is Out Of Fashion|Many people drink less sugar, weight-loss drugs reduce cravings, and some countries tax sweet drinks. It sells zero-sugar drinks and water, but soda is still the heart.
+R|It Can't Raise Prices Much More|Prices added only 1% to sales last quarter. After big increases in the last years, growth must now come from selling more.
+K|china|China is one of its bigger markets, and people there bought more in 2026.
+K|tariffs|It makes most drinks where it sells them. Cans can get more expensive.
+K|ai|This doesn't matter for soda.
+K|rates_high|It owes $41.5B. One more point on rates would cost about $120M a year, very little for Coca-Cola.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs sugar, water and cans. None is hard to get.
+K|comp|Pepsi is the eternal rival, and small brands take a little.
+K|policy|Sugar taxes in some countries, and a big tax case in the US that could cost billions.
+K|recession|A Coke is a small treat people keep buying.
+K|funding|It makes $14.3B of spare cash a year.
+K|concentration|Billions of people drink it.
+K|valuation|This is its biggest risk: a very high price for slow, steady growth.
+@PEP
+B|Snacks And Drinks Together|Pepsi, Lay's, Doritos, Gatorade and Quaker. Stores need all of them, and that gives PepsiCo strong shelves. Outside America, sales grow well, above all in India.
+B|A Push To Shake Things Up|The investor Elliott wants PepsiCo to sell its bottling plants, as Coca-Cola did. In December 2026 reports said the board is looking at that, and at a new CEO. The company could become simpler and earn more on each $1.
+B|A Generous Dividend|It has raised its dividend for more than 50 years in a row and paid $7.9B in 12 months. That is about 4% of its price each year.
+R|Americans Buy Fewer Chips|After years of price increases, shoppers switch to cheaper store brands. PepsiCo had to cut prices, and its US business hardly grows.
+R|Weight-Loss Drugs|People who take them eat fewer snacks. Snacks are where PepsiCo earns most of its money, so this hits it harder than Coca-Cola.
+R|Not Much Room For Error|It owes $51.9B, and its dividend takes three quarters of its spare cash. A costly shake-up would make that tighter.
+K|china|China is one of its bigger foreign markets, and it sold less there lately.
+K|tariffs|It makes most food where it sells it. Old import taxes that came back lifted its profit in 2026.
+K|ai|This doesn't matter for chips you can eat.
+K|rates_high|It owes $51.9B. Old loans are cheap, new ones cost more.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs potatoes, corn, oil and cans. Prices go up and down.
+K|comp|Cheaper store brands take snack buyers, and Coca-Cola wins in drinks.
+K|policy|Rules on sugar, food colors and what food stamps may buy all touch its products.
+K|recession|People still buy snacks, but switch to cheaper brands.
+K|funding|It makes $10.5B of spare cash a year and pays most of it out.
+K|concentration|Walmart alone buys about 14% of what it sells.
+K|valuation|The price is modest, because growth is slow.
+@PG
+B|You Have Something Of Theirs At Home|Tide, Pampers, Gillette, Head & Shoulders, Oral-B. People buy these every month in good times and bad. In laundry it has over 35% of the market where it sells.
+B|It Is Growing A Little Faster|Sales rose 4% last quarter, and China is growing again. It says 29 of its 50 biggest markets are holding or gaining customers.
+B|A Dividend For A Lifetime|It has raised its dividend for about 70 years in a row. It plans to give owners about $15B this fiscal year.
+R|Costs Are Rising Faster Than Prices|It expects about $1.4B of extra costs this fiscal year for materials, energy and transport. It could raise prices by only 0.4% last quarter, because shoppers resist.
+R|Profit Is Standing Still|It expects profit per share to grow only 0% to 3% this year. Investors pay about 24 times that profit, a lot for so little growth.
+R|Store Brands Look Good Enough|When money is tight, people try the cheaper detergent. Many don't come back.
+K|china|China is its largest market abroad. It shrank for a while and is growing again.
+K|tariffs|It makes most products close to its customers. Some materials get taxed.
+K|ai|This doesn't matter for soap.
+K|rates_high|It owes $38.9B and expects about $300M more interest this year.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs oil-based materials and paper pulp. When oil goes up, its costs do too.
+K|comp|Store brands and small online brands take a little every year.
+K|policy|Rules on chemicals and packaging cost some money.
+K|recession|People still wash their clothes. Some buy a cheaper brand.
+K|funding|It makes $15.3B of spare cash a year.
+K|concentration|Walmart is its largest customer, but billions of people use its products.
+K|valuation|About 24 times next year's profit in December 2026, for growth of 0% to 3%.
+@LLY
+B|The Weight-Loss Winner|Its shots, Mounjaro and Zepbound, are among the best-selling drugs in the world. Total sales rose 39% last quarter, to $24.4B, and it raised its forecast for the year again.
+B|The Next One Looks Even Better|A new drug, retatrutide, took off 25.7% of body weight in a study of 80 weeks, against 20.3% for Zepbound. Lilly plans to ask for approval by early 2027.
+B|Not Only One Trick|It also won approvals in cancer, diabetes and skin illnesses in 2026. It uses its big profits to buy young companies with new ideas.
+R|Prices Are Coming Down|Its prices fell about 15% last quarter. The government got lower prices for older Americans, and rivals push too. So far it sells so much more that this doesn't show.
+R|Everyone Wants A Piece|Novo Nordisk, Amgen, Pfizer and many small companies work on weight-loss drugs, some as a pill or a monthly shot. One better drug could change the picture.
+R|So Much Rests On One Drug Family|Weight-loss and diabetes shots bring in well over half of sales. A new side effect or a failed study would hit the whole company.
+K|china|Sales in China grew about 70% last quarter to $947M, after a price cut to get on the national list. It is still small.
+K|tariffs|The US put high taxes on imported medicines. Lilly is building many factories in America to avoid them.
+K|ai|This doesn't matter much for medicine.
+K|rates_high|It owes $49.5B but makes more than that before taxes in under two years.
+K|rates_low|Nothing to worry about here.
+K|rare|It makes most of what it needs, and it is building more factories.
+K|comp|Novo Nordisk and many others want the same patients. Lilly leads today.
+K|policy|The US government now has a say in the prices of its best-selling drugs. This is its biggest risk.
+K|recession|People need their medicine in good times and bad.
+K|funding|It made $19.7B of spare cash in 12 months while building many factories.
+K|concentration|One family of drugs brings in more than half of sales, and three big distributors buy most of them.
+K|valuation|The price expects years of strong growth and that the next drug works.
+@JNJ
+B|Medicine And Operating Rooms|It sells drugs for cancer and immune diseases and also tools for surgeons. When one part has a bad year, the other helps. Sales grew 6% last quarter.
+B|It Aims Higher|In December 2026 it promised sales growth of 7% to 9% a year until 2032. It has a full list of new drugs, above all against blood cancer, and just launched its own surgery robot.
+B|One Of The Safest Dividends|It has raised its dividend for more than 60 years in a row. It makes $20.6B of spare cash a year and pays out $12.7B.
+S|Growth plan, December 8th, 2026|https://www.jnj.com/media-center/press-releases/enterprise-business-review-2026
+R|The Baby Powder Case|Tens of thousands of people say its talc powder gave them cancer. Last quarter it put aside so much for a deal that almost no profit was left. The deal still has to hold.
+R|Its Old Star Is Fading|Stelara, once its best-selling drug, now has cheap copies. That took about 7 points off the growth of its medicine business last quarter. New drugs fill the hole, so far.
+R|New Ideas Are Expensive|It bought several companies in 2026, and that lowers its expected profit for 2027 by about $1.43 a share. A big study with a stroke drug also failed in December.
+K|china|Chinese hospitals buy surgical tools in huge orders at much lower prices. That hurts its surgery business there.
+K|tariffs|It ships medicine and tools across borders. It promised to spend $55B on factories in America.
+K|ai|This doesn't matter much for medicine.
+K|rates_high|It owes $44.7B, about two years of spare cash.
+K|rates_low|Nothing to worry about here.
+K|rare|It has many suppliers.
+K|comp|Cheap copies of Stelara took billions of sales. It must keep inventing.
+K|policy|The baby powder cases and government price talks both cost it real money.
+K|recession|People need their medicine and operations in good times and bad.
+K|funding|It is one of the financially strongest companies in the world.
+K|concentration|Three big US distributors buy almost half of what it sells, as with every drug maker.
+K|valuation|The price is fair for a steady company.
+@UNH
+B|It Is Healing|After a terrible 2025, the biggest US health insurer raised its forecast for 2026 and expects a clearly higher profit in 2027. It charged more and dropped plans that lost money.
+B|It Does Everything In Health|It insures people, runs clinics, handles prescriptions and sells software to hospitals. No rival covers so much. That gives it data and power over prices.
+B|A Big Court Win|On December 14th, 2026 a judge threw out a government case over about $2.1B of old Medicare payments. That had been hanging over it since 2017.
+S|2027 plans, December 15th, 2026|https://stockanalysis.com/news/unitedhealth-2027-outlook-profit-beats-revenue-trails/
+R|The Government Pays The Bills|About 44% of its income comes from Medicare. In November 2026 the agency proposed more checks and stricter grades. One change of rules can cost billions.
+R|Care Costs More Than Planned|It pays out about 88¢ of every $1 it collects for care. If people go to the doctor a little more than expected, most of the profit is gone. That is what happened in 2025.
+R|Few People Love It|Anger about refused claims is high, and politicians of both parties talk about breaking up companies like this one.
+K|china|It has no business there.
+K|tariffs|Import taxes on medicine and tools could raise the cost of care a little.
+K|ai|It uses AI to work cheaper. It doesn't live from AI spending.
+K|rates_high|It owes $74.3B, so new loans cost more. It also earns more on the money it holds.
+K|rates_low|It would earn less on the money it holds before paying claims.
+K|rare|This doesn't matter for an insurer.
+K|comp|Humana, CVS and others want the same members. It is the largest.
+K|policy|The government pays for almost half its business and writes the rules. This is its biggest risk by far.
+K|recession|People who lose their job lose their insurance too. Medicare members stay.
+K|funding|It makes $22.8B of spare cash a year.
+K|concentration|Medicare alone is about 44% of its income.
+K|valuation|The price is still far below its old high. It needs a few quiet years.
+@PFE
+B|A Lot Of Cash For A Low Price|It costs about 9 times next year's expected profit, and its dividend is over 6% a year. Few big companies are so cheap.
+B|New Drugs Are Growing|Its newly launched and bought drugs grew 32% last quarter, above all in cancer. Without the Covid products, total sales grew 7%.
+B|A Second Try In Weight Loss|After its own pill failed, it bought a company with a monthly shot. If that works, it enters the hottest market in medicine. Results are due over the next years.
+R|Old Best-Sellers Lose Protection|Drugs that bring in billions will soon have cheap copies. For 2027 it expects sales of $58B to $61B, down from $62B to $64B in 2026.
+R|The Dividend Is Tight|It paid $9.8B in dividends out of $11.8B of spare cash. With $62.7B of debt, there is little left if something goes wrong.
+R|Covid Is Over|Its vaccine and pill once brought in over $50B a year. They keep shrinking, and US advice on vaccines has become less friendly.
+K|china|China is about 5% of sales. It also buys new drug ideas from Chinese companies.
+K|tariffs|It made a deal with the US government: no import tax on its medicines until January 2029.
+K|ai|This doesn't matter much for medicine.
+K|rates_high|It owes $62.7B, mostly from buying Seagen. New loans would cost more.
+K|rates_low|Nothing to worry about here.
+K|rare|It has many suppliers.
+K|comp|Cheap copies of its old drugs are coming, and Lilly is far ahead in weight loss.
+K|policy|The government now sets prices for some of its best-selling drugs, and vaccine rules are changing.
+K|recession|People need their medicine in good times and bad.
+K|funding|Its dividend takes most of its spare cash, and it owes a lot.
+K|concentration|A few drugs bring in a large part of sales, and three distributors buy most of them.
+K|valuation|The price is low because investors expect sales to shrink.
+@MRK
+B|The World's Biggest Cancer Drug|Keytruda brought in $8.6B last quarter alone, 6% more than a year before. Doctors use it against many kinds of cancer.
+B|New Drugs Are Coming|Winrevair, for a rare lung disease, almost doubled in a year. A cholesterol pill was recommended in Europe in December 2026, and a cancer vaccine made with Moderna got a fast review in the US.
+B|Animals Help Too|Medicine for pets and farm animals brings in $1.7B a quarter, and governments don't set those prices.
+R|Keytruda's Protection Ends Around 2028|Keytruda is almost half of all sales. Then others may sell copies, and prices fall fast. Few companies have ever had to replace something so big.
+R|Other Drugs Are Fading Already|Copies of three older drugs will cost it more than $2B of sales in 2027. Its vaccine Gardasil also sells much less in China than before.
+R|It Is Paying A Lot For New Ideas|It bought two companies in 2026, and those costs ate most of the year's profit. Nobody knows yet if they will fill the hole.
+K|china|Its vaccine Gardasil lost most of its sales in China. That part is small now.
+K|tariffs|It agreed with the US government on a three-year break from import taxes on medicine, and builds more in America.
+K|ai|This doesn't matter much for medicine.
+K|rates_high|It owes $53.8B after its purchases. New loans cost more.
+K|rates_low|Nothing to worry about here.
+K|rare|It has many suppliers.
+K|comp|Copies of Keytruda are expected around 2028, and already sell in a few small countries. This is its biggest risk.
+K|policy|The US government will have a say in Keytruda's price from 2028.
+K|recession|People need their medicine in good times and bad.
+K|funding|It makes $14.7B of spare cash a year.
+K|concentration|One drug, Keytruda, is almost half of all sales.
+K|valuation|The price is low because everybody knows about 2028.

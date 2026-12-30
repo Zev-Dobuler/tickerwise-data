@@ -1,0 +1,214 @@
+@MCD
+R|m|Sales Were Almost Flat|McDonald's took in $7.16B, against $7.08B a year ago. It sells some of its own restaurants to local owners, and that makes its sales look smaller.
+R|m|Small Growth In The Same Restaurants|Restaurants that were already open a year ago sold 1.5% more. The company says that people are careful with money, most of all in Europe.
+R|r|The US Slipped A Little|US restaurants sold 0.2% less. July and August were weak, September was better than a year ago.
+R|g|New Drinks Sell Well|When somebody orders one of the new special drinks, the bill is about 50% higher than normal. Nearly 18,000 restaurants now sell them.
+R|g|Profit Grew 9%|It earned $2.49B, against $2.28B a year ago.
+R|m|Slightly Fewer Openings|It now expects to open 2,500 restaurants this year instead of 2,600.
+C|Cheap Food Is The Missing Piece|McDonald's tests new low-price menus in about 1,900 US restaurants for eight weeks. The boss calls this the last piece it still has to figure out.
+C|Trouble In France And Ukraine|Protests in France and the war in Ukraine hold back sales. The boss expects that to go on at least until the end of the year.
+C|Chicken Gets A New Recipe|Early in 2027 about 100 US restaurants will sell chicken that is breaded by hand. Ireland will get it in the whole country.
+C|Food Gets More Expensive|Food and paper cost more, and McDonald's expects that to go on in 2027. The boss says that raising prices needs a lot of care.
+C|What Analysts Worried About|Will Americans come back more often? And do the local owners agree with the prices and the costly plans?
+D|TD Cowen|How much money will McDonald's give US owners for the new plans?|That it is still being worked out and differs from country to country. No number for the US yet.|The owners pay for a big part of the changes. How fast they say yes depends on this help.
+D|Bernstein|Will the big markets abroad grow next year?|That the focus is on winning customers from others. He didn't say if sales will grow.|These markets are a large part of the business, and Europe is weak.
+S|One straight answer: an analyst thought that US sales would grow faster in the next quarter. The finance chief corrected him at once and said that he had not promised that.
+N|A new low-price menu in the whole US early in 2027
+N|About 2,100 more restaurants this year, after closings
+N|About $3.7B spent on buildings and equipment in 2026
+N|Special drinks in more than 7,000 more restaurants in Europe by the middle of 2027
+G|New restaurants planned for 2026, before and now|2,600|2,500|m
+G|Sales, against a year ago|$7.08B|$7.16B|m
+G|Profit, against a year ago|$2.28B|$2.49B|g
+E|What did not change: local owners should run 98% of all restaurants by the end of 2028.
+@ARM
+R|g|Sales Rose 27%|Arm designs the plans for chips and gets paid when others use them. It took in $1.44B in three months.
+R|g|New Contracts Jumped 50%|Companies paid $773M for the right to use its designs. $209M of that came from SoftBank.
+R|m|The Fee For Each Chip Grew Slowly|Arm gets a small fee for every chip sold. That brought in $670M, 8% more than a year ago.
+R|g|Data Centers Doubled|Fees from chips in data centers were twice as high as a year ago. Fees from cars and robots grew 50%.
+R|r|Phones Stand Still|Memory chips are expensive, so people buy fewer phones. Fees from phones and similar devices were about flat.
+R|r|Profit Fell|It earned $130M, against $238M a year ago.
+C|Its First Own Chip Comes Soon|Until now Arm only sold designs. Its first own computer chip for AI should ship to customers in the first months of 2027.
+C|Up To $2B From That Chip|Arm is more sure than three months ago that the chip can bring in up to $2B over two fiscal years.
+C|It Wins In The Cloud|The boss thinks more than 60% of the new server chips at the biggest cloud companies will use Arm designs by the end of 2026.
+C|The New Chip Earns Less Per Dollar|It should keep only 30¢ to 40¢ of every $1 after making this chip. Today, with designs, Arm keeps almost all of it.
+C|What Analysts Worried About|Can a newcomer get enough parts to build its chip? And what happens if phone sales stay weak?
+D|Raymond James|Do three customers bring in about 60% of the data center fees?|That Amazon, Google, Microsoft and Nvidia bring in most of them. He gave no number.|If a few giants pay most of the fees, losing one would hurt.
+D|JPMorgan|When does the second chip come?|That he won't share the exact schedule. In this market a new one comes every 18 to 24 months.|The second chip decides if this becomes a real business.
+S|One straight answer: asked if the new chip brings in money this year, the finance chief said that shipments start in the first months of 2027, not before.
+W|Up to $2B from its own chip in fiscal 2027 and 2028|More sure than 90 days ago, with orders signed|g|On track
+N|Sales of about $1.54B this quarter, $50M more or less
+N|Money from new contracts grows a little over 50% this quarter, against a year ago
+N|Fees for each chip grow only by a low single number in percent this quarter
+N|First own chips go to customers in the first months of 2027
+G|Sales, against a year ago|$1.14B|$1.44B|g
+G|Arm's part of new server chips at the biggest cloud companies, 2024 and 2025|15%|More than 50%|g
+G|Profit, against a year ago|$238M|$130M|r
+@APH
+R|g|Sales Rose 65%|Amphenol makes plugs, cables and sensors. It took in $10.2B, its first quarter above $10B. Without companies it bought, growth was 37%.
+R|g|Orders Doubled|Customers ordered for $12.17B, 99% more than a year ago. That is more than it sold, so the pile of open orders grew.
+R|g|Data Centers Are Almost Half|They brought in 48% of sales and grew 117%. AI computers need a lot of fast cables.
+R|g|Profit Rose 63%|It earned $2.03B. It kept 29.5¢ of every $1 after running costs.
+R|g|Defense And Cars Grew Too|Sales for defense rose 42% and for cars 13%.
+R|m|One Weak Spot|Sales to phone and internet network companies shrank by 13% from the quarter before.
+C|A Purchase That Beats The Plan|CommScope makes network cables and joined at the start of the year. It should sell for about $1B more this year than Amphenol first thought.
+C|More Shopping|It is spending about $1.6B on four companies, as much as the spare cash of the whole quarter.
+C|More For Shareholders|The dividend goes up 20% to $0.15 a share. It may also buy back shares for $4B over three years.
+C|One Foot On The Brake|The boss says that he always keeps the company ready for a bad moment, also when everything goes well.
+C|What Analysts Worried About|Does Amphenol now depend too much on AI? And what if some of the new data center builders run out of money?
+D|Bernstein|What happens to your sales when Nvidia changes how its big AI computers are built?|That he never talks about single customers or their designs. He did say that all customers need more connections.|A new design could need fewer of Amphenol's cables.
+D|Wolfe|How big is the business with power cables for AI?|A very meaningful part, but smaller than fast cables and light cables. No number.|It would show if there is a new source of growth.
+S|One straight answer: asked if some orders were pulled forward from the next quarter, the chief executive said that he sees no such thing.
+N|Sales of $10.3B to $10.5B this quarter
+N|Sales of $36.9B to $37.1B for the whole year, about 60% more
+N|More than 35% growth in defense this year
+N|A new plan to buy back shares starts on January 1st, 2027
+G|Sales, against a year ago|$6.19B|$10.23B|g
+G|Sales of CommScope this year, first idea and now|$4.1B|$5.1B|g
+G|Kept from every $1 after running costs, against a year ago|27.5¢|29.5¢|g
+E|What did not change: in the long run it wants to spend 3% to 4% of its sales on buildings and machines.
+OK|5.1|$4.1B at the start of the year plus $1B
+@WELL
+R|g|Sales Rose 38%|Welltower owns homes for older people. A part of the growth comes from homes that it bought.
+R|g|Homes Are Fuller|In homes it already owned a year ago, 3.2 more of every 100 rooms were taken. In the US more than 90% of the rooms are full.
+R|g|Rents Went Up|Each room brought in 5.3% more money. The costs for each room grew by less than 1%.
+R|g|Homes Earn Much More|Its homes for older people earned 21% more than a year ago. That is the 16th quarter in a row above 20%.
+R|g|More Per Share|Its own measure of profit per share, the one that property companies use, grew by almost 25%.
+R|m|Many New Shares|It raised $4.4B in three months, and $3.1B of that came mostly from new shares. New shares make each old one a smaller part of the company.
+C|Higher Rents Take Over|Homes are filling up. So from now on, growth has to come more from higher rents. The boss says he has never seen a better time for that in 11 years.
+C|A Shopping Year|It bought or agreed to buy for more than $21B this year. Most of these were small deals, 196 of them.
+C|It Buys Half-Empty Homes|The newest ones are 66% full. The plan is to fill them and earn more.
+C|An Old Problem Is Over|Genesis, a company that ran nursing homes and went bankrupt, paid back the last $130M that it owed.
+C|What Analysts Worried About|Is Welltower getting too big to keep growing this fast? And will builders put up too many new luxury homes?
+D|JPMorgan|How long can the costs for each room grow by less than 1%?|That he won't tie himself to a number. New software helps to find savings.|A large part of the growth comes from costs that hardly rise.
+S|One straight answer: asked how big the homes for active older people are, the chief executive said about 10% of its homes for older people.
+N|Its own measure of profit per share reaches $6.47 to $6.53 this year
+N|Its homes for older people earn 20.25% to 21.75% more this year
+N|Another year with more full rooms in 2027, if the strong trend holds
+G|Its own profit forecast per share for 2026, before and now|$6.40|$6.50|g
+G|Profit, against a year ago|$281M|$397M|g
+E|What did not change: it does not want to go to new countries. It stays in the US, the UK and Canada.
+OK|6.40|$6.50 now, raised by $0.10
+OK|3.2|320 basis points
+@PEP
+R|g|Sales Rose More Than 5%|PepsiCo took in $25.3B in 12 weeks. Without currency effects and purchases, growth was 3.1%, the fastest since the end of 2023.
+R|g|The World Outside The US Shines|Sales abroad grew 8%. These countries now bring in 45% of the profit.
+R|g|People Buy More Snacks Again|After price cuts, Americans buy a little more of its snacks. Last year they bought less.
+R|r|Pepsi Itself Is Weak|Drinks in North America slowed down. The boss says that they are not competing well in soft drinks.
+R|g|Profit Rose 17%|It earned $3.05B, against $2.60B a year ago.
+R|r|A Lower Forecast|PepsiCo cut its profit forecast for the last three months. Ingredients cost more than it thought.
+C|Costs Catch Up|PepsiCo fixes prices for its ingredients 6 to 12 months ahead. Those old, cheaper deals are now running out.
+C|Saving To Spend|Every cost that doesn't help growth has to go. The money goes into ads and new products.
+C|All Options Are On The Table|The boss is open to giving more of the US drinks business to partners who fill and deliver the bottles.
+C|Smaller Packs|Packs with 100 or 120 calories already bring in more than $3B a year. He sees them as the future.
+C|What Analysts Worried About|Why does the US business not get going? And will 2027 be hard because everything costs more?
+D|Barclays|How much of the lower profit comes from higher costs, and how much from extra spending?|That he won't go into detail. Costs rise, ads stay high and a one-time help from import taxes ends.|Higher costs are bad luck. Extra spending is a choice that can pay off later.
+D|Bank of America|How much did your cost forecast go up?|That prices for ingredients keep climbing. No number, more in February.|It would show how hard the first half of 2027 could get.
+D|JPMorgan|When will we see results from the changes in the US drinks business?|That it will be a mix of solutions. No date and no savings in dollars.|Without a date, nobody can check if the plan works.
+S|One straight answer: the chief executive said plainly that they do not feel good about the drinks business in the US.
+N|Growth gets a bit faster this quarter and again next year
+N|Savings and price changes should help from early 2027
+N|A forecast for 2027 in February
+G|How many snacks people buy in North America, last year and now|Falling|Rising|g
+G|Sales, against a year ago|$23.9B|$25.3B|g
+G|Profit, against a year ago|$2.60B|$3.05B|g
+E|What did not change: PepsiCo still wants to grow 4% a year in the long run.
+@ABT
+R|g|Sales Rose 14%|Abbott took in $13B. A large part came from Exact Sciences, a maker of cancer tests that it bought. Counted the same way as a year ago, growth was 7%.
+R|r|Profit Fell 44%|It earned $920M, against $1.64B a year ago. Without special costs, profit per share grew 9% by its own count.
+R|g|Heart Devices Do Well|Devices for the heart rhythm grew by 10% or more. All medical devices together grew 8%.
+R|m|Its Sugar Sensor Slows Down|Sensors that measure blood sugar all day grew 8%. Abbott expects less than that in the next few quarters.
+R|g|Baby Food Is Back|Food for children grew 9%. In the US Abbott is number one again.
+R|m|A Cyberattack|An attack in July slowed down its cancer test business. Sales there grew 14%, and the boss had hoped for more.
+C|Abbott Splits In Two|Ensure, Similac and its other food brands become their own company by the end of 2027. It has about $8.5B in sales. Shareholders get shares in both.
+C|A Lower Forecast|Abbott now expects about 6% growth for the year. Two things slow it down: heart devices and sugar sensors.
+C|Doctors Wait For The New Device|Abbott has a new device that lowers the risk of a stroke. In the US it isn't approved yet, and doctors now order less of the old one.
+C|A Blood Test For Cancer|In September it launched a blood test for bowel cancer. It now sells both kinds, one for blood and one for stool.
+C|What Analysts Worried About|Why did Abbott lower its forecast? And who pays for the lawsuits over food for premature babies?
+D|Wells Fargo|Does Abbott keep the lawsuits about food for premature babies after the split?|That details come later. Both companies will have enough money to deal with them.|Whoever keeps the lawsuits could face big payments.
+D|Evercore|Will profit per share still grow by 10% or more in 2027?|That profit will grow, but the number comes in January.|Analysts had counted on that number.
+D|Evercore|What does the new blood test cost?|That he won't tell because of the competition.|The price decides how many people use it and what Abbott earns.
+S|One straight answer: asked if the split changes its plans to buy other companies, the chief executive said "a big no".
+N|Profit per share of $1.62 to $1.67 this quarter, by its own count
+N|Sales grow a bit more than 8% this quarter, counted the same way as a year ago
+N|The food company stands on its own by the end of 2027
+N|A forecast for 2027 in January
+G|Growth of its heart rhythm treatments this quarter, forecast before and now|25%|20%|r
+G|Sales, against a year ago|$11.4B|$13.0B|g
+G|Profit, against a year ago|$1.64B|$0.92B|r
+E|What did not change: both companies together will pay the same dividend as Abbott alone.
+@C
+R|g|Sales Rose 8%|Citi took in $23.8B. It was the best third quarter in ten years.
+R|g|Profit Rose 17% By Its Own Count|It earned $5.2B. A year ago a special cost of $726M for its bank in Mexico was in the numbers.
+R|g|Moving Money For Big Companies|This business grew 15%. Companies use Citi to pay bills and keep cash all over the world.
+R|g|Rich Clients Bring More|They brought $38B of new money to invest, more than twice as much as a year ago.
+R|m|Credit Cards Stand Still|Sales from US cards were flat because Citi pays more to its partners. Fewer people fall behind with their payments.
+R|m|Less Money From Loans|Lending to big companies brought in 16% less, because it earns less on each loan.
+C|A Better Forecast|For every $100 of its own money, Citi expects to earn more than $11 this year. That is above its first plan.
+C|Goodbye To Mexico|It has sold 49% of its bank there. In early 2027 this brings a loss of about $9B on paper. Citi says its safety cushion will not shrink.
+C|A Quieter End Of The Year|Trading usually drops by about 20% in the last three months. This time it could be a bit more, after a very strong year.
+C|Computers Do More Work|Citi wants to save money with AI. It spent about $200M on leaving pay for workers in these three months.
+C|What Analysts Worried About|Can Citi keep buying back so many shares? And what happens if interest rates go up more?
+D|UBS|Can you keep buying back shares at this speed?|That buying back is important, but growth is too. No clear yes.|Citi bought back $13.3B this year. Many investors count on it.
+D|Bank of America|Why should your best business earn less on its money in the future?|That the goal is meant for good and bad years. She then talked about its strengths.|It would show if the goal is just careful or if something gets worse.
+S|One straight answer: asked how much of the extra $500M in spending fell into this quarter, the finance chief said about half.
+W|Buy back more shares than the $13B of last year|$13.3B after nine months|g|Kept
+N|It earns more than $11 for every $100 of its own money this year
+N|Running costs stay below 60¢ of every $1 this year
+N|Income from interest, without trading, grows by 6.5% or a little more this year
+N|$11 to $13 for every $100 of its own money in 2027 and 2028
+G|Earned for every $100 of its own money, against a year ago|$9.70|$11.50|g
+G|Shares bought back, all of 2025 and nine months of 2026|$13B|$13.3B|g
+E|What did not change: Citi wants to reach $14 to $15 for every $100 of its own money later on.
+OK|9.70|11.5% now, up 180 basis points
+OK|6.5|mid to high 6% range
+OK|11.50|11.5%
+@KLAC
+R|g|Sales Rose 29%|KLA makes machines that find mistakes on computer chips. It took in $4.14B in three months.
+R|g|Profit Rose 38%|It earned $1.55B. For the first time ever it kept more than 46¢ of every $1 after running costs, by its own count.
+R|g|Repairs And Service Grow|Looking after its machines brought in $850M, 14% more than a year ago.
+R|g|More Orders Than It Can Deliver|The pile of open orders keeps growing. The finance chief says he could have delivered more all year long.
+R|m|Memory Chips Cost KLA Money|Its machines need memory chips, and those got expensive. It kept 62.7¢ of every $1 after making its products, less than its goal.
+R|g|Lots Of Cash|$1.34B was left after all bills. It used $936M to buy back shares.
+C|The Next Quarter Should Be Much Bigger|KLA expects about $4.7B. That would be 14% more than this quarter.
+C|2027 Looks Strong|It thinks chip makers will spend more than $200B on factory machines, after about $155B in 2026.
+C|Customers Wait About A Year|Glass and lens parts take long to make. For some machines the wait is even longer.
+C|China Becomes Less Important|This year China brings in 27% to 29% of sales. For 2027 KLA expects a little above 20%.
+C|What Analysts Worried About|When does KLA keep more of every $1 again? And will it grow faster than the whole market?
+D|UBS|Will KLA grow faster than the whole market next year?|That it feels good about it, but not in every quarter. No clear yes for 2027.|If KLA grows slower, others win a bigger part of the market.
+D|TD Cowen|How much could chip makers spend on machines at the top?|That he won't give a new number for 2030. The old one now looks very careful.|It would show how long the boom can last.
+S|One straight answer: asked if it could have sold more with more parts, the finance chief said absolutely, over the whole year.
+W|Faster growth in the second half of 2026|About 25% more than in the first half, with this quarter's forecast|g|On track
+W|About $1.1B from machines for packing chips in 2026|Still the right number|g|On track
+N|Sales of about $4.7B this quarter, $200M more or less
+N|Sales grow from quarter to quarter in 2027
+N|It keeps about 62.5¢ of every $1 after making its products this quarter
+N|A sharper forecast for 2027 in late January
+G|Sales, against a year ago|$3.21B|$4.14B|g
+G|China's part of sales, this year and next year|About 28%|A little above 20%|m
+G|Money spent on land, buildings and machines, against a year ago|$96M|$195M|m
+E|What did not change: its goals for 2030 stay the same for now.
+OK|155|mid $150 billion range
+@TMUS
+R|g|Sales Rose 7%|T-Mobile took in $23.6B. Money from phone and internet plans grew 6%.
+R|g|Profit Rose 27%|It earned $3.46B, against $2.71B a year ago.
+R|g|More Families Join|274,000 more customer accounts with a monthly bill than three months before. T-Mobile says it won more than anybody else.
+R|g|Each Account Pays More|A bit more than 4% more than a year ago. Many customers choose the more expensive plans.
+R|m|More People Left|After a price increase, more customers canceled than a year ago. T-Mobile says it expected that.
+R|g|Lots Of Cash|By its own count, 26¢ of every $1 from plans was left as spare cash.
+C|A Better Forecast|It now expects $18.7B to $18.8B of spare cash this year, $150M more than before.
+C|Internet Through The Air|Its home internet without a cable grows fast. It wants 15 million customers by 2030 and says it is ahead of plan.
+C|No Room For SpaceX|The boss does not want SpaceX to sell phone plans over T-Mobile's network. He sees satellites only as an extra for places without a signal.
+C|Computers Answer The Phone|T-Mobile wants 75% fewer calls to its service team. It says it is on track.
+C|What Analysts Worried About|Will more customers leave? And will SpaceX become a rival?
+D|MoffettNathanson|How many phone customers left in this quarter, in percent?|That they don't give this number any more. It came in as expected.|It used to be one of the best signs of how happy customers are.
+D|MoffettNathanson|How is home internet doing? We don't see customer numbers.|That growth is very strong and that they won more than others. The number stays secret.|Without the number, nobody outside can check it.
+S|One straight answer: asked if the price increase will still cost customers this quarter, the finance chief said yes, a little.
+N|About 1 million more accounts this year
+N|Money from plans of about $76.8B this year, 8% more
+N|Each account pays about 3.5% more this year
+N|3 to 4 million customers with fiber, the fastest cable internet, by 2030
+G|Growth in what each account pays in 2026, forecast before and now|Up to 3%|About 3.5%|g
+G|Profit, against a year ago|$2.71B|$3.46B|g
+G|Shares bought back, all of 2025 and this year until late October|$9.9B|$10.3B|g
+E|What did not change: it spends about $10B on its network this year.

@@ -1,0 +1,224 @@
+@BHP
+R|g|More Money From The Same Mines|BHP is the world's biggest mining company. In the year to June 2026 it took in $58.8B, against $51.3B the year before.
+R|g|Profit From The Business Rose 27%|Before interest, taxes and wear and tear it made $33B. That is almost 60¢ of every $1 of sales.
+R|g|Copper Is Now Number One|Copper brought in $18B of that profit, more than half. It is the first time that copper earned more than everything else together.
+R|g|Copper Got Expensive|The price rose 35%, and that did a lot of the work. Iron ore, its other big metal, rose only 3%.
+R|g|Its Mines Ran More Cheaply|Digging out one ton cost over 6% less, even though diesel got more expensive.
+R|r|An Expensive Potash Mine|Jansen in Canada will dig for potash, a fertilizer. It costs more than planned, and BHP wrote $2.3B off its value.
+C|A New Boss Wants More Speed|Brandon Craig now runs BHP. He wants safer mines, lower costs and projects that finish on time.
+C|The Biggest Dividend In Four Years|Shareholders get $8.7B for the year. Selling future silver from its Antamina mine helped to pay for it.
+C|Copper Should Grow By Half|By the mid-2030s BHP wants to produce around 2.5 million tons a year, about 50% more. Projects in Argentina and Chile should help.
+C|It Will Spend A Lot|About $11B a year goes into mines and machines. Even so, it expects around $50B of spare cash over five years at the prices of August 2026.
+C|What Analysts Worried About|This recording has no questions from analysts. The company named the sore spot itself: with Jansen it learned that it must run giant projects better.
+N|The first potash from Jansen in the middle of 2027
+N|Growth of 3% to 4% a year from 2027 to 2035, and around 5% a year in copper
+N|A decision about the first part of the Vicuna copper mine, maybe by the end of 2026
+N|Around $50B of spare cash over the next five years, at the prices of August 2026
+G|Sales, against the year before|$51.3B|$58.8B|g
+G|Final profit, against the year before|$9.0B|$9.8B|g
+G|How its own score for well-run mines rose since 2020|36|52|g
+E|What did not change: BHP keeps its coal mines in Australia. The new boss says selling them is not the plan.
+OK|58.8|our fiscal year number, 58.76
+OK|51.3|our fiscal year number, 51.26
+OK|9.0|our fiscal year number, 9.02
+OK|9.8|our fiscal year number, 9.83
+@NVO
+R|g|Sales Rose 4%|Novo makes the diabetes drug Ozempic and the weight drug Wegovy. It sold 79.2 billion Danish kroner, about $12.2B.
+R|g|More People Take Its Drugs|1.3 million more patients in three months. About 48 million people now use its diabetes and weight drugs.
+R|g|Weight Drugs Grew 22%|5.6 million people take them, almost twice as many as a year ago.
+R|g|The Wegovy Pill Is A Hit|Doctors in the US have written more than 8 million prescriptions since it came out. Volume grew around 20% in three months.
+R|m|One Profit Up, One Down|Profit from the business rose 27%, but only because a year ago it paid about 9 billion kroner to rebuild the company. The final profit fell.
+R|r|Lower Prices|In the US it gets 10% to 15% less for Ozempic each year. In Canada the patent has ended, and prices fell there too.
+C|A Better Forecast Again|For all of 2026 it now expects sales between 2% down and 2% up. The middle is zero, so even a good year means no growth.
+C|The Pill Goes Around The World|It is on sale in seven countries outside the US. In Germany people bought about 100,000 packs in six weeks.
+C|Older Americans Can Get It Now|A government test program called Bridge pays for weight drugs for older people. Without it, the US market was about flat from May to October.
+C|The Money Boss Leaves|Karsten Munk Knudsen goes after 27 years. Luigi La Corte from the skin care company Galderma takes over.
+C|What Analysts Worried About|Can sales grow in 2027? And what happens when the test program for older Americans ends?
+D|BNP Paribas|Can a plus for sales be part of the forecast for 2027?|That some things help and others hurt, and that the forecast comes with the yearly results. Not yes, not no.|Investors want to know if the time of shrinking sales is over.
+D|Goldman Sachs|Which patients will the first ads for the new weight drug CagriSema be aimed at?|That he would rather not describe the plan. He did point to good results for women around menopause.|Lilly is strong in this market, so the start of this drug matters a lot.
+S|One straight answer: asked if the weight drugs would have grown in the US without the program for older people, the US boss said that the whole market would look about flat.
+W|The Wegovy pill in 20 countries by the end of 2027|In more than 20 by the middle of 2027|g|Faster
+N|Sales in 2026 between 2% down and 2% up, without currency effects
+N|Profit from the business in the same range
+N|60 to 70 billion kroner of spare cash in 2026
+N|The Wegovy pill in more than 20 countries outside the US by the middle of 2027
+G|Sales, against a year ago|$11.7B|$12.2B|g
+G|Final profit, against a year ago|$3.1B|$2.6B|r
+G|Growth, second quarter and now|7%|4%|m
+E|What did not change: Ozempic prices in the US keep falling by 10% to 15% a year.
+@TD
+R|g|Profit Rose 8%|TD is one of Canada's two biggest banks, and it is large in the US too. It earned 4.2 billion Canadian dollars without special items.
+R|g|Income Grew 5%|Costs rose only 2%. Income has now grown faster than costs six times in a row.
+R|g|A Strong Year|Profit per share grew almost 20% in the fiscal year. The bank had aimed for 6% to 8%.
+R|g|Investment Banking Got Bigger|Work for big companies and markets now brings 14% of the bank's profit. Before, it was about 9%.
+R|m|A Little More Trouble With Loans|Money for loans that may go bad rose by 138 million Canadian dollars in three months. Most of it came from Canada.
+R|r|The Old Scandal Still Costs Money|After money laundering in its US branches it must rebuild its controls. That cost $561 million this year.
+C|Higher Goals|It wants to earn 17% a year on its shareholders' money, not 16%. In the last fiscal year it was 14.6%.
+C|Twice The Savings|TD now wants to cut 4 billion Canadian dollars of yearly costs by fiscal 2029. Before, the goal was 2 to 2.5 billion.
+C|More Than 10 Billion For Its Own Shares|That is the plan for buybacks in fiscal 2027. The dividend goes up by 4 cents to 1.16 Canadian dollars a quarter.
+C|New Branches In The US|It plans more than 30 in 2027. It still needs a yes from the authorities.
+C|What Analysts Worried About|How much has it lent to the AI boom? What do higher interest rates do to families? And when are the US problems over?
+D|Bank of America|Have you found more problems in the US, and how long will the repair take?|That two big steps are left, and that 2027 is about proving that the new systems work. No word on new problems and no end date.|The US limits how big TD can grow there until this is done.
+D|Desjardins|Will the investment bank grow in 2027, or just hold its level?|That it is in better shape than a year ago. Not yes, not no.|This part had a very strong year, and that is hard to repeat.
+D|RBC Capital Markets|Could costs fall below half of income one day?|That even the low 50s would be a terrific result. Not yes, not no.|It shows how far the savings can go.
+S|One straight answer: asked how much it has lent to the world of AI, the risk chief said 1% of all loans.
+W|Earn 13% on shareholders' money in fiscal 2026|14.6%|g|Beat it
+W|Profit per share up 6% to 8%|Up almost 20%|g|Beat it
+W|About $3B of profit in the US|$2.95B|g|Kept it
+N|Profit per share up 8% to 10% in fiscal 2027
+N|At least 15% earned on shareholders' money in fiscal 2027
+N|2.5 billion Canadian dollars of savings by the end of fiscal 2027, two years early
+N|The last repair work in the US done in 2027
+G|Income in US dollars, against a year ago|$11.5B|$12.0B|g
+G|Goal for savings by fiscal 2029, in Canadian dollars|2 to 2.5 billion|4 billion|g
+G|The bank's safety cushion, quarter before and now|14.3%|14%|m
+E|What did not change: TD expects to lose 0.40% to 0.50% of its loans a year. That is its normal range.
+OK|14.3|14% now, and the call says 30 basis points less than the quarter before
+OK|0.40|the call says 40 basis points
+OK|0.50|the call says 50 basis points
+OK|10|the call says over $10 billion
+@NEE
+R|g|Profit Per Share Rose 9.7%|NextEra owns the largest power company in Florida and builds wind, solar and battery parks all over the US. The number leaves out special items.
+R|g|Its Order Book Is Full|It added 3.7 gigawatts of new green power and battery projects in three months. It now has nearly 36.7 gigawatts waiting to be built.
+R|g|Batteries Are The Star|2.4 of those 3.7 gigawatts are batteries. They store power for the hours when people need it most.
+R|g|More Wind Than Last Year|The wind blew at a normal strength. A year ago it brought only 90% of the usual power.
+R|g|Florida Used More Power|Sales to homes and businesses there rose 2.8%, because more people moved in and because of the weather.
+R|m|A Hurricane Hit Its Area|Isaias knocked out power in Northwest Florida. By Tuesday more than 97% of the customers had it back.
+C|It Wants To Buy Dominion|Dominion is a big power company in Virginia. Shareholders of both said yes. Now the states and Washington must agree.
+C|It Offers Virginia A Lot|Almost $2B of credits on people's power bills, and 1,000 new jobs. It wants to win over the politicians there.
+C|Power For Giant Data Centers|It will build and run three big sites in Texas and Pennsylvania for a fee. It puts none of its own money in.
+C|An Old Nuclear Plant Comes Back|Duane Arnold in Iowa should make power again by early 2029. The government lends up to $1.9B for it.
+C|What Analysts Worried About|Will Virginia say no? And where is the big data center customer in Florida?
+D|Barclays|How big will the first data center deal in Florida be?|That they won't comment until it is signed.|NextEra promised a deal by the end of 2026.
+D|Jefferies|How much did the three big sites for data centers bring in this quarter?|That the payments are fairly small in 2026 and 2027 and grow later. No number.|Investors can't tell how much of the growth came from this new business.
+S|One straight answer: asked if it needs more money from new shares than planned, the finance chief said the range is still $12B to $17B through 2032.
+N|Profit per share near $4.02 in 2026, the top of its range
+N|Profit per share up at least 8% a year through 2032
+N|A first large data center customer in Florida by the end of 2026
+N|The purchase of Dominion done in the second half of 2027
+N|A dividend that grows 6% a year from the end of 2026 to 2028
+G|Data centers it hopes to serve in Florida by 2032|6 gigawatts|8 gigawatts|g
+G|Years of bill credits it offers in Virginia|Two|Four|m
+G|Wind compared with a normal year, a year ago and now|90%|101%|g
+E|What did not change: the forecast for 2026, $3.92 to $4.02 of profit per share.
+@BLK
+R|g|A Record Quarter|BlackRock manages money for others and owns the iShares funds. It took in $7.8B, 19% more than a year ago.
+R|g|It Looks After $15.5 Trillion|That is over $2 trillion more than a year ago. Higher stock prices did part of that.
+R|g|Clients Brought $205B|$135B of it went into ETFs, the funds you can buy like a stock.
+R|g|More Left Over|It kept almost 48¢ of every $1 after all running costs, about 3¢ more than a year ago. Special costs are left out.
+R|g|A Bonus For Good Results|When its funds do well, it earns extra. That was $630 million, 22% more.
+R|r|Some Big Clients Left Cheap Funds|Large investors took $27B out of simple index funds. BlackRock earns very little on those.
+C|Money Is Getting Scarce|Larry Fink has worked for 50 years and says he sees a real shortage of money for the first time. Governments and AI companies both want to borrow.
+C|It Finances The AI Boom|It helped Meta to pay for a $14B data center in Texas. It also closed a deal worth about $40B for a data center company.
+C|Computers As An Investment|Fink wants to turn loans for AI computers into something people can trade, as he once did with home loans.
+C|More Shares Bought Back|It spent $550 million on its own shares, and plans at least the same in the next quarter.
+C|What Analysts Worried About|Can profit keep growing this fast? And how much of its own risk does BlackRock take in the AI boom?
+D|UBS|Can you keep as much of every dollar next quarter, and how much more in 2027?|That there is still room to go up. No number for either.|Part of this quarter's jump came from bonuses, and those can shrink again.
+S|One straight answer: asked how much new money its tax-saving accounts brought in, the finance chief gave the exact number, $5B.
+W|Fees from new client money up at least 5% a year|Up 11%|g|Beat it
+N|At least $550 million of share buybacks in the last quarter of 2026
+N|More than 30% of sales from private investments and technology by 2030
+N|Its technology contracts grow by a low to middle teens percentage a year
+G|Sales, against a year ago|$6.5B|$7.8B|g
+G|Final profit, against a year ago|$1.3B|$1.7B|g
+G|New money for its tax-saving Aperio accounts, quarter before and now|$7B|$5B|m
+E|What did not change: its average fee is about the same as in the quarter before.
+@QCOM
+R|r|Sales Fell 8%|Qualcomm makes chips for phones, cars and gadgets. It took in $10.3B, against $11.3B a year ago.
+R|r|Phones Were Weak|Phone chips brought in $5.1B. Memory chips got so expensive that phone makers build fewer phones.
+R|g|Cars Were Great|Sales of chips for cars rose 89% to more than $2B, the most ever.
+R|m|Gadgets Grew A Little|Chips for factories, home networks and other devices brought in $1.9B, 4% more.
+R|r|Less Profit From The Business|It made $1.4B after all costs, against $2.9B a year ago.
+R|g|Cash For The Owners|It gave back $2B: half for its own shares, half as dividends.
+C|Apple Is Leaving|Apple now builds its own chip for phone calls and data. Those sales keep falling, but Apple did sign a new contract to use Qualcomm's patents.
+C|Now It Sells To Data Centers|It starts to ship special AI chips to two giant internet companies. One of them is Amazon.
+C|Prices Go Up|Making chips costs more, so Qualcomm raises its prices. The full effect should show in the middle of 2027.
+C|A Win In Court|A jury found that Arm, which designs the basis of many chips, broke its contract with Qualcomm.
+C|What Analysts Worried About|Will people buy enough phones in 2027? And how fast can the new data center business grow?
+D|UBS|Last time you said sales would rise in the March quarter. Do you still think so?|That the way people look at the business is reasonable. Not yes, not no.|It would show that growth returns after the loss of Apple.
+D|Bank of America|How big is the business with fast connections in data centers?|That they don't share it, only that it is part of the $5B goal.|It is the second largest part of the new plan.
+D|Wolfe Research|How much will the new phone network of Starlink bring you?|That it is one of the largest networks being built. No number.|The news sounds big, but the money starts only in fiscal 2028.
+S|One straight answer: asked if it still expects to be in about 75% of Samsung's top phones, the boss said yes, absolutely.
+W|Car chips at a pace of $7B a year|A pace of about $8B|g|Beat it
+N|Sales of $10.4B to $11.2B in the next quarter
+N|More than $650 million from data centers in the next quarter
+N|$5B from data centers in fiscal 2027 and $15B in fiscal 2029
+N|Less than half of its sales from phones in fiscal 2027
+G|Sales, against a year ago|$11.3B|$10.3B|r
+G|Kept from every $1 in the chip business before taxes, now and next quarter|24¢|20¢ to 22¢|r
+G|Yearly pace of car chip sales, expected and real|$7B|$8B|g
+E|What did not change: the patent business still brings in about as much as before, even with the new contracts.
+@ADI
+R|g|Sales Jumped 42%|Analog Devices makes chips that measure heat, sound, power and movement. It took in $4.4B, against $3.1B a year ago.
+R|g|Profit Doubled|The final profit was $1.7B. A year ago it was $0.8B.
+R|g|Factories Buy Again|Chips for industry are half of its sales. They grew 55%, with help from defense and machines that test other chips.
+R|g|AI Helps Here Too|Sales to data centers more than doubled in a year. They are now 13% of everything it sells.
+R|g|Cars Grew 21%|Fewer cars are sold, but each new car has more of its chips inside.
+R|g|It Keeps A Lot|After making its products it kept about 74.5¢ of every $1, without special costs. That is almost 5¢ more than a year ago.
+C|A Record Year|Sales in fiscal 2026 rose 38% to $15.2B. All four of its businesses grew by more than 10%.
+C|It Builds More Factory Space|It plans to spend $1.6B to $1.9B in fiscal 2027. In the last fiscal year it was only $0.7B.
+C|All Spare Cash Goes Back|It made $5.5B of spare cash and gave $5.4B of it to shareholders.
+C|The Good Times Are Only Half Over|The finance chief thinks they are in the middle of the upswing. Customers are not filling their shelves yet, he says.
+C|What Analysts Worried About|Why does the next quarter look flat? And is there enough room in the factories?
+D|Goldman Sachs|How much could you sell once the new factory space is ready?|Where the money goes, and that the first new space opens at the start of fiscal 2028. No number.|It is a big bill, and this would show what it buys.
+D|J.P. Morgan|Can the share you keep of every dollar rise by another cent?|That he can't give a number, but the direction is right.|A large part of the profit growth came from this.
+S|One straight answer: asked if AI chips earn it less than others, the finance chief said they earn more than the company's average, but a bit less than industry chips.
+W|$700M of extra sales in 2026 from buying Maxim|Close to $900M|g|Beat it
+N|Sales of about $4.4B in the next quarter, give or take $150M
+N|Profit of about $3.82 a share in the next quarter, without special items
+N|More than $1B of extra sales in 2027 from buying Maxim
+N|Costs that grow only about half as fast as sales in fiscal 2027
+G|Sales, against a year ago|$3.1B|$4.4B|g
+G|Final profit, against a year ago|$0.8B|$1.7B|g
+G|Kept from every $1 after making its products, now and next quarter|74.5¢|74¢|m
+G|Spending on factories, fiscal 2026 and 2027|$0.7B|$1.6B to $1.9B|m
+E|What did not change: over the years it wants to give all its spare cash to shareholders.
+OK|0.7|the call says $0.7 billion
+@UNP
+R|g|A Record Quarter|Union Pacific runs freight trains in the western US. It took in $7.2B, 15% more than a year ago.
+R|g|More Freight|It moved 6% more. Without the extra charge for fuel, freight sales also grew 6%.
+R|g|Containers Lead The Way|Inside the US it moved 13% more of them. Some companies switch from trucks to trains because diesel is so expensive.
+R|g|Profit Rose Too|The final profit was $2.1B, against $1.8B a year ago.
+R|r|Diesel Got Very Expensive|A gallon cost $4.21. A year ago it was $2.56. The fuel bill grew 69%.
+R|g|More Work, Fewer People|It moved 6% more with 1% fewer workers.
+C|It Wants To Buy Norfolk Southern|Then one railroad would run from coast to coast. The boss is 99.999% sure that the government will say yes.
+C|It Saves Up For The Deal|It buys back no shares for now. The deal should close in the second half of 2027.
+C|It Spends More On Tracks And Trains|$3.5B in 2026. That includes some work that was planned for 2027.
+C|The Finance Chief Retires|Jennifer Hamann leaves. Almost every analyst thanked her for the years of answers.
+C|What Analysts Worried About|Nearly all of them asked about the merger. A member of the board that must approve it has doubts, and one union is against it.
+D|RBC Capital Markets|How much of the growth comes from the economy, from new customers and from trucks?|That it is all three, and that good service comes first. No split.|When diesel gets cheaper, the customers from the trucks may leave again.
+S|One straight answer: asked about more deals with the critics of the merger, the boss said he won't accept a bad one. He would rather walk away.
+W|Profit per share up by a high single-digit percentage in 2026|Up 9% after nine months|g|On its way
+N|Profit per share up by a high single-digit percentage in 2026
+N|More than 10% growth in containers from ships in the last quarter of 2026
+N|Diesel at around $4.85 a gallon in the last quarter of 2026
+N|The merger with Norfolk Southern done in the second half of 2027
+G|Sales, against a year ago|$6.2B|$7.2B|g
+G|Price of a gallon of diesel, against a year ago|$2.56|$4.21|r
+G|Diesel, this quarter and expected next quarter|$4.21|$4.85|r
+E|What did not change: it raised its dividend, as it has every year for 20 years.
+@DE
+R|m|Sales Fell A Little|Deere makes the green tractors, and also machines for building roads and houses. It took in $12.1B, 2% less than a year ago.
+R|m|Profit Stood Still|The final profit was $1.1B, about the same as a year ago.
+R|r|Big Tractors Sell Badly|Sales of large farm machines fell 15% to $4B. Farmers earn little and wait.
+R|g|Building Machines Helped|Sales of machines for construction grew 12% to $3.8B. Many are used to build data centers and roads.
+R|g|Small Tractors Grew Too|Sales of small tractors and lawn mowers rose 10% to $2.7B.
+R|m|The Year In One Number|In fiscal 2026 it earned $4.86B, a bit less than the year before.
+C|The Worst Is Over|The boss says 2026 was the bottom for farm machines. North America gets better first.
+C|Orders Are Coming In|Early orders in North America are up by more than 10%. Farmers have to replace old machines.
+C|Few Machines At The Dealers|Used harvesters at dealers are down about 30% from their high. That makes room for new ones.
+C|A Strike Is Possible|The contract with the workers ends in fall 2027. Last time they went on strike, so Deere builds up stock early.
+C|What Analysts Worried About|Why doesn't profit grow faster if sales come back? And what do tariffs and steel cost?
+D|Evercore ISI|How much would profit rise if the good orders continue and Brazil recovers?|That growth there brings good profit, and that the forecast already covers it. No number.|These two are the biggest chances for a better year.
+D|Oppenheimer|How much more do you expect to pay for steel and transport?|That steel is getting more expensive and that it is part of the forecast. No number.|Higher costs can eat up the profit from more sales.
+W|Its forecasts for each of the three businesses, given last quarter|All of them met or beaten|g|Kept it
+N|A profit of $4.5B to $5.25B in fiscal 2027
+N|Sales of large farm machines up 5% to 15% in fiscal 2027
+N|Sales of building machines flat or up to 10% higher in fiscal 2027
+N|About $300 million more in tariff costs in fiscal 2027
+G|Sales of large farm machines, against a year ago|$4.7B|$4.0B|r
+G|Sales of building machines, against a year ago|$3.4B|$3.8B|g
+G|Large farm machines sold in North America, 2026 and expected for 2027|Falling|Up 5% to 15%|g
+E|What did not change: Deere still believes in its big goals for 2030.
+OK|4.7|slide 5: $4,740 million
+OK|3.4|slide 10: $3,382 million

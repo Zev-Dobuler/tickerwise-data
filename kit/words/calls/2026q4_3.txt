@@ -1,0 +1,35 @@
+@PAYX
+R|m|Sales Grew 4%|Paychex runs payroll and staff paperwork for other companies, and it took in $1.6B. Without one-time extras a year earlier, it says growth was about 6%.
+R|g|The Full-Service Package Grew 11%|Here a company hands over payroll, health plans and staff rules in one go. Together with insurance, that brought in $375M.
+R|m|The Biggest Business Grew Only 3%|Payroll and staff services for companies that keep more in their own hands brought in $1.2B. Without last year's one-time extra it was about 4.5%.
+R|r|It Kept Less Of Each $1|35.3¢ of every $1 was left after running costs, down from 36.7¢ a year ago. Costs rose 7%, mostly for its customers' insurance and for more selling.
+R|m|Profit Per Share Rose 3%|It earned $1.13 a share. Leave out one-time costs, and it was $1.30.
+R|r|Less Cash Came In|Its business brought in $795M in six months, down from $1.16B a year earlier. It paid $848M in dividends in the same time, more than came in.
+C|The Total Is The Same, The Pieces Moved|It raised its forecast for the full-service package and cut the one for its biggest business. More customers move from the second to the first than it had planned for.
+C|This Quarter Looks Slower|It expects sales to grow about 4%, because these three months have one payroll day less. That day comes back in the spring.
+C|1.4 Million Empty Jobs|That is how many workers its customers told it they are missing. New companies that hire people are also fewer, for the second year in a row. Both hold Paychex back.
+C|AI Now Runs Some Payrolls|Its AI has finished 150,000 payrolls this fiscal year without a person touching them. It also fixed more than 750,000 payroll mistakes before they caused trouble.
+C|A Change In Florida Is Likely|Florida is the only state where Paychex itself carries the risk of high health bills. It will probably stop that, and says its profit would stay the same. The decision should come on the next call.
+C|What Analysts Worried About|Is the biggest business now simply a slower one? And why does the forecast count on a stronger spring?
+D|Wells Fargo|How much of the stronger spring comes from the extra day, from higher prices and from new AI products?|It named the same reasons again and said it won't give forecasts for single quarters. No split.|An extra day is certain. Higher prices and new products still have to work.
+D|RBC|How much do the AI products help to sell bigger packages?|That it is testing several ways to charge for AI and expects customers to stay longer and pay more. No number.|Paychex talks a lot about AI. Without a number, you can't see what it earns from it.
+D|William Blair|Are the yearly price jumps in health insurance slowing down, or getting worse?|That nobody escapes them and that its own are slightly below the market. It didn't say which way they are going.|Expensive health plans push companies toward its full-service package, its fastest growing business.
+S|One straight answer: asked why so much less cash came in, the finance chief gave two reasons. Last year had one-time tax savings, and this quarter ended on a Monday, a big day for paying taxes.
+W|Full-service package and insurance to grow 7% to 8% this fiscal year|Raised to 8.5% to 9.5%|g|Better
+W|The biggest business to grow 5% to 6% this fiscal year|Cut to 4% to 4.5%|r|Cut
+W|Profit per share to grow 7% to 9%, before one-time costs|The low end went up. Now 8% to 9%|g|On Track
+N|Sales growth of 5% to 6% this fiscal year
+N|Sales growth of about 4% this quarter
+N|Profit per share growth of 8% to 9% this fiscal year, before one-time costs
+N|Growth of 8.5% to 9.5% in the full-service package and insurance this fiscal year
+N|A final decision about Florida on the next call
+G|Left from every $1 after running costs, against a year ago|36.7¢|35.3¢|r
+G|Cash from its business in six months, against a year ago|$1.16B|$795M|r
+G|Forecast for interest earned on customers' money this fiscal year|$200M to $210M|$210M to $220M|g
+G|Buying back its own shares in six months, against a year ago|$287M|Nothing|m
+E|What did not change: it still expects total sales to grow 5% to 6% this fiscal year, and to keep about 44¢ of every $1 before one-time costs.
+OK|36.7|operating margin a year ago, press release of December 22nd, 2026
+OK|1.16|cash from operations, six months to November 30th, 2025: $1,163.3M in the quarterly report
+OK|287|repurchases of common shares, six months to November 30th, 2025: $286.6M in the quarterly report
+OK|44|adjusted operating margin forecast, press release of December 22nd, 2026
+OK|200|previous forecast $200M to $210M, press release of December 22nd, 2026

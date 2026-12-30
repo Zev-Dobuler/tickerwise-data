@@ -1,0 +1,226 @@
+@LRCX
+R|g|Sales Rose 54%|Lam makes the machines that chip factories need. It took in $8.22B in three months, 22% more than in the quarter before.
+R|g|Profit Broke Records|It earned $2.75B. For the first time ever it kept more than 40¢ of every $1 after running costs, by its own count.
+R|g|Memory Chips Are Hot|Machines for memory chips brought in 120% more than a year ago. AI computers need a lot of memory.
+R|g|Service Is A Big Business Too|Spare parts, repairs and upgrades brought in almost $2.5B, 40% more than a year ago.
+R|m|A Lot Came From China|China brought in 35% of sales, up from 26% the quarter before. Lam says this part will be much smaller this quarter.
+R|g|More Cash|It has $7.5B in the bank, up from $5.6B three months earlier.
+C|The Whole Market Keeps Growing|Lam thinks that chip makers will spend more than $200B on factory machines in 2027. For 2026 it expects a bit more than $150B.
+C|Customers Plan Far Ahead|The chief executive says customers already share their plans up to 2028.
+C|Some Parts Are Hard To Get|Sales this quarter could be a bit higher if all parts came on time. The boss says it is nothing like the shortages in the COVID years.
+C|A New Tool Sells Better Than Planned|Aether helps to draw the tiniest lines on a chip. Lam now expects about $2.5B from it by the end of the decade.
+C|What Analysts Worried About|How much do the missing parts cost, and how long will the boom last? Many also asked about China.
+D|UBS|Do the missing parts cost you $300M to $400M in sales this quarter?|That he won't put a number on it. Sales would have been a bit higher, and the machines will ship a quarter later.|It would show how much bigger the demand is than what Lam can deliver.
+D|Bernstein|How much would chip makers spend in 2027 if nothing was missing?|That it would be more than $200B, but he won't give a number.|It would show how much growth is left for the years after.
+D|Bank of America|How big is the special plan to buy back your own shares, and when does it end?|That he won't share the start or the end. The plan goes on this quarter.|Buying back shares can hold up the price of a stock.
+S|One straight answer: asked if something special pushes up the forecast for this quarter, the finance chief said no, it is simply demand.
+W|Growth of more than 70% in packaging, where several chips are put together|Still the right number for 2026|g|On track
+N|Sales of about $8.6B this quarter, $400M more or less
+N|It keeps about 40.5¢ of every $1 after running costs this quarter
+N|Service and parts grow more than 15% in 2027
+N|A sharper forecast for 2027 in January
+G|Sales, against a year ago|$5.3B|$8.2B|g
+G|Sales of the new Aether tool by the end of the decade, forecast before and now|$1.5B|$2.5B|g
+G|Part of sales from China, last quarter and now|26%|35%|m
+E|What did not change: it wants to give 85% of its spare cash back to shareholders in the long run.
+OK|1.5|$2.5B is about $1B more than before
+@DIS
+R|g|Sales Rose 16%|Disney took in $25.9B. The quarter had one extra week, and that helped. For the whole year, without that week, sales grew 7%.
+R|g|Profit Doubled|It earned $2.6B, against $1.3B a year ago.
+R|g|Parks In The US Are Full|3% more people came, and each of them spent 4% more. Over the whole year the parks and ships had more guests than ever.
+R|m|Asia Is Weak|People in Shanghai and Hong Kong are careful with money. Disney expects that to go on in the new fiscal year.
+R|g|Sports Ads Jumped|Ads on ESPN grew 20%. About 5% of that came from the extra week.
+R|g|Hits In The Cinema|"Toy Story 5" took in more than $1B around the world.
+C|It Wants To Save $3B A Year|That should be reached by fiscal 2029. Most of the money goes into new shows, technology and ads for streaming.
+C|More Money For Shows, Films And Sports|Disney wants to spend $26B on them this fiscal year, 9% more. A big part is for shows made in other countries.
+C|One App For Disney+ And Hulu|From December, both come together in one app. Disney also thinks about a free version with ads.
+C|More College Football|ESPN keeps the playoffs for itself. From 2027 there will be 23 games instead of 11.
+C|What Analysts Worried About|Can Disney fill so many new ships and rides? And why will it stop showing the profit of its streaming business?
+D|Guggenheim|How much more does ESPN pay for the bigger football playoffs?|That Disney does not share the price. It said that it looks at every deal with discipline.|Rights for live sports are very expensive and can eat up profit.
+D|Wolfe|How much of the extra money goes into sports and films, and how much into shows for streaming?|That it goes into all of these areas. No split.|It would show how much Disney bets on streaming.
+S|One straight answer: asked about Asia, the chief executive said that the weakness there will continue.
+W|Three years of profit growth, promised in 2024|Ahead of the plan after two years|g|On track
+W|Profit of its businesses this quarter, its own forecast|Better than the forecast|g|Beaten
+N|Profit per share grows by 10% or more this fiscal year, without the extra week
+N|Profit of the parks and ships grows by a high single number in percent
+N|Savings of about $3B a year by fiscal 2029
+N|New areas at Walt Disney World open in 2027
+N|A big meeting for investors in May 2027
+G|Sales, against a year ago|$22.5B|$25.9B|g
+G|Football playoff games on ESPN, now and from 2027|11|23|g
+G|Profit of the streaming business in its reports, until now and from this quarter|Shown|No longer shown|r
+E|What did not change: Disney still expects double-digit growth of profit per share.
+OK|10|double-digit, said in the call
+@SHOP
+R|g|Sales Rose 32%|Shopify gives shops everything they need to sell online and in stores. It took in $3.74B.
+R|g|Its Shops Sold $119B|That is 30% more than a year ago. It is almost as much as in all of 2020, when everybody shopped online.
+R|g|Companies Selling To Companies|These sales grew 74%. Sales in real stores grew 30%.
+R|g|More Is Left Over|Running costs fell from 37% of sales to 32%. It had $816M of spare cash.
+R|m|It Keeps A Bit Less Of Each $1|After paying for the service itself, 47.6¢ of every $1 is left. A year ago it was 48.9¢. The cost of AI is one reason.
+R|m|Monthly Plans Grow Slower|What shops pay for their plan grew 20%. The part that depends on their sales, like card payments, grew 35%.
+C|AI Helpers That Shop For You|Some AI helpers now buy things for people. Shopify works with all the big ones. The number of sales is still small.
+C|An AI Helper For Shop Owners|It is called Sidekick. Shops use it much more, but each talk now costs Shopify 28% less than last quarter.
+C|It Bought A Famous Address|Shopify paid about $100M for shop.com. It wants people to come there to look for products.
+C|The Next Trillion Comes Faster|Its shops needed 18 years to sell goods for the first $1 trillion. The second one should be reached by the end of 2026.
+C|What Analysts Worried About|Who earns the money when an AI helper does the shopping? And why do the monthly plans grow slower than the sales of the shops?
+D|Wells Fargo|How will the income from monthly plans grow this quarter and next year?|That it doesn't steer one part of the business alone, and that both parts belong together. No number for the plans.|The plans grow slower than the rest, and they earn the most per $1.
+D|Baird|Will you charge more when the AI helper does more work for the shops?|Nothing on this point. The president said that he had missed the second part of the question, and the call moved on.|The helper costs money, so investors want to know what it brings in.
+S|One straight answer: asked if a stop of some ads hurt sales, the finance chief said no.
+W|Sales growth this quarter, its forecast from last quarter|32%, as planned|g|Kept
+N|Sales grow by a bit more than 30% this quarter
+N|What is left after paying for the service grows by a high number between 20% and 30%
+N|Running costs of 29% to 30% of sales
+N|The part of sales that is left as spare cash is about the same as a year ago
+G|Sales, against a year ago|$2.84B|$3.74B|g
+G|Running costs, part of sales, against a year ago|37%|32%|g
+G|Kept of every $1 after paying for the service, against a year ago|48.9¢|47.6¢|m
+E|What did not change: growth of the goods that its shops sell has been this strong for six quarters in a row.
+OK|20|high 20s, said in the call
+@DELL
+R|g|Sales Doubled|Dell took in $54.9B, against $27B a year ago. AI computers for data centers are the reason.
+R|g|Profit Grew Even Faster|It earned $5.7B, more than three times as much as a year ago. Running costs were only 7% of sales, the lowest ever.
+R|g|$60.2B Of New AI Orders|It delivered AI computers for $22B, a record. Orders for $132.3B are still waiting.
+R|g|Normal Servers Flew Off The Shelves|These are the big computers in a company's own data center. Sales rose 235%, mostly because each one is bigger and costs more.
+R|m|Fewer Servers, Higher Prices|The number of servers it sold went down. Small and cheap ones have almost disappeared.
+R|m|PCs Are Slow|Sales of PCs grew 3%. Many companies wait with new ones because prices went up.
+C|There Is Not Enough For Everybody|Customers want more than Dell can get. The gap should be even bigger in 2027 than in 2026.
+C|Every Big Order Gets Checked|Dell looks at the money, the building and the power supply of a customer before it builds. It says no customer has moved an order.
+C|No Cheaper Memory In Sight|Memory chips got much more expensive. Dell sees no sign that prices for servers will fall.
+C|More Money For Shareholders|It gave back $4.9B in three months. It may now buy $25B more of its own shares.
+C|What Analysts Worried About|Will the high profit on normal servers last? And what happens if new data centers are built too late?
+D|Bank of America|If a data center is late, who pays for the computers that wait?|That Dell checks every order and that no customer has moved one. It didn't say who carries that risk.|Orders of $132.3B are waiting, so late buildings could get expensive for someone.
+S|One straight answer: asked about the number of servers, the operating chief said right away that it went down.
+N|Sales of about $56.25B this quarter
+N|AI computers for about $23.5B this quarter
+N|Sales of about $202B this fiscal year, almost 80% more than last year
+N|Profit per share of about $29.68 this fiscal year, by its own count
+G|Sales, against a year ago|$27B|$54.9B|g
+G|Kept of every $1 after running costs, against a year ago|7.8¢|13.5¢|g
+G|Orders for AI computers in the last four quarters, and what was delivered|$180B|$66B|m
+E|What did not change: at least 80% of the spare cash should go back to shareholders.
+@GEV
+R|g|Orders Almost Doubled|GE Vernova builds machines that make and move electricity. New orders came to $29.3B, 96% more than a year ago.
+R|g|Sales Rose 27%|It took in $12.6B. Without companies it bought and other changes, growth was 18%.
+R|g|Gas Turbines Are The Star|The part for power plants kept 21.4¢ of every $1 before some costs. That is 8.3¢ more than a year ago, because prices went up.
+R|g|A Lot Of Cash Came In|It had $5.4B of spare cash. Most of it is money that customers pay in advance for future machines.
+R|m|Wind Still Hurts|The wind part made a small profit of $72M this quarter. For the whole year it should lose $400M to $500M.
+R|m|Fewer Orders For The Power Grid|Orders there fell 9%. A year ago there was one giant order from Saudi Arabia.
+C|It Buys Trench For $9B|Trench makes important parts for power lines and transformers. Half is paid with cash and half with new debt. It should close in late 2027.
+C|Sold Out For Years|Customers have signed up for a lot of gas turbines. Today's better prices will show up in sales for years.
+C|More Of Its Own Shares|It doubled its plan to buy back shares from $10B to $20B.
+C|New People At The Top|A new finance chief and a new head of the wind business take over in January 2027.
+C|What Analysts Worried About|Can profit keep rising this fast? And do customers still have the money for all these orders?
+S|One straight answer: asked if customers have trouble paying or want to get out of their contracts, the chief executive said no.
+N|Sales of $46.5B to $47.5B in 2026
+N|Spare cash of $16B to $17B in 2026
+N|At least 130 billion watts of gas turbines signed by the end of 2026
+N|A date for its next big investor day comes in January, with goals for 2030
+G|Orders that are waiting, last quarter and now|$176B|$197B|g
+G|Gas turbines signed, at the start of 2026 and planned for the end|83 billion watts|130 billion watts|g
+G|Sales growth in 2026 for the power plant part, forecast before and now|18% to 20%|19% to 21%|g
+E|What did not change: the part for the power grid should still bring in $14.5B to $15B this year.
+OK|8.3|830 basis points
+@VZ
+R|g|Many New Phone Customers|Verizon won 406,000 phone customers who pay every month. That is its best third quarter in five years.
+R|m|Sales Hardly Grew|It took in $34.3B, only 1.5% more. People bought fewer new phones, so sales of devices fell 9%.
+R|g|Profit Rose 5%|It earned $5.2B. It kept more of every $1 and spent less on winning and keeping customers.
+R|g|Winning A Customer Got Cheaper|It cost 41% less than a year ago to win one, and 30% less to keep one.
+R|g|Fast Internet Grows|314,000 homes and companies joined its internet service. Almost half of them chose fiber.
+R|g|A Lot Of Spare Cash|$7.8B was left in three months, the most since 2020.
+C|A New Kind Of Customer: AI|Amazon and Google rent its glass fiber lines. Signed deals are worth about $4B. The money starts to come in 2027.
+C|Fast Internet Through The Air|Verizon found a way to send very fast internet by radio in cities. It wants to reach 10 to 15 million more homes like that.
+C|No Fear Of Starlink|The chief executive thinks SpaceX could build its own phone network. He says that would take at least four to six years and cost hundreds of billions.
+C|Prices Could Go Up|He said Verizon now offers more, so it can start to think about higher prices.
+C|What Analysts Worried About|Can it keep winning customers without giving away phones? And will satellites take customers away?
+D|Goldman Sachs|How long do the deals with AI companies run, and how much of each $1 is left?|That no two deals are the same and that they earn very well. No length and no number.|The deals are new, so nobody outside knows how good they are.
+S|One straight answer: asked if it would open its network to a satellite company, the chief executive said he sees no benefit at all.
+W|Fiber lines past more than 32 million homes by the end of 2026|Still on plan|g|On track
+W|A plan to cut costs by $9B|Fully on track, it says|g|On track
+N|1.1 to 1.2 million new monthly phone customers in 2026
+N|Profit per share grows 7% to 7.5% in 2026, by its own count
+N|Spare cash grows by almost 12% in 2026
+N|Income from phone and internet plans grows about 4% this quarter
+G|Growth of spare cash in 2026, forecast before and now|9% to 10%|almost 12%|g
+G|Growth of profit per share in 2026, forecast before and now|6% to 7%|7% to 7.5%|g
+G|Growth of income from phone and internet plans, last quarter and now|2.8%|2.9%|m
+E|What did not change: it still wants to spend up to $4.5B on its own shares this year.
+@BABA
+R|g|Sales Rose 10%|Alibaba runs the biggest shopping sites in China and a big cloud business. Its sales grew 10% in Chinese money, to about $40.3B.
+R|g|The Cloud Is The Star|Renting out computers brought in 53% more. From customers outside the company it was even 64% more. AI is the reason.
+R|m|Profit Tripled, But Look Closer|It earned $9.6B. A large part came from investments that are worth more now, not only from daily business.
+R|m|The Old Shops Stand Still|What sellers pay on its shopping sites fell 5%. Without a new program that gives money back to them, it would be up 1%.
+R|g|Fast Delivery Loses Less|Bringing food and goods within the hour cost far less than a year ago. Its share of the market stayed the same.
+R|r|More Money Goes Out Than In|It spent $7.5B on computers and data centers in three months. About $5B more went out than came in.
+C|New US Rules Slow It Down|The US made it harder to buy the best AI chips. Next year the cloud should now grow 30% to 45%.
+C|Its Own Chips Are The Answer|Alibaba makes its own AI chips. A new one, three times as strong as the last, should be made in large numbers from early 2027.
+C|The Big Goal Stays|By 2030 it wants $100B of cloud sales a year from outside customers.
+C|Shoppers In China Are Careful|People think twice before they spend. Everyday goods sell better than things that are nice to have.
+C|What Analysts Worried About|Almost everybody asked about the US rules. Can its own chips really replace the ones from abroad?
+D|Goldman Sachs|How much money will the AI apps lose in the next one or two years?|Why apps and AI models belong together, and that it is careful with ads and discounts. No number.|This part lost about $1.6B in three months.
+D|Bank of America|How fast will income and profit of the main shopping sites grow this quarter?|That sales move in line with online shopping in China. No number.|The shopping sites pay for the bets on AI.
+D|Macquarie|When will the chip company be listed on the stock market?|That the papers were handed in, but the rules don't allow it to say more.|A listing could show what the chips are worth.
+S|One straight answer: asked if the cloud can still grow more than 50% next year, the boss said that 30% to 45% is more likely.
+W|Earn $100B in the cloud by 2030|The goal stays, and the chief executive repeated it|g|On track
+W|Data centers for 20 billion watts in the long run|The goal will probably be cut|r|Smaller
+N|Cloud sales grow 30% to 45% next year, and 50% or more in 2028
+N|More money comes in than goes out from the second half of 2028
+N|Losses in fast delivery are cut in half next year
+N|Fast delivery from shops makes a profit by fiscal 2029
+G|Cloud growth next year, hoped for before and expected now|over 50%|30% to 45%|r
+G|Growth of cloud sales to outside customers, this quarter and expected for next year|64%|30% to 45%|m
+G|More cash than debt, last quarter and now|$30.7B|$32.9B|g
+E|What did not change: the goal of $100B a year in cloud sales by 2030.
+OK|1.6|CNY 10.5B loss at the rate of the call (CNY 50.5B = $7.5B)
+OK|7.5|CapEx in the call
+OK|5|CNY 34.5B outflow at the rate of the call, $5.1B
+@AXP
+R|g|Sales Rose 9%|American Express took in a record $20.1B. Its cards are popular with people who travel and eat out a lot.
+R|m|Profit Rose 28%, With Some Help|It earned $3.7B. A part came from selling its share in a business travel company. Without that, profit per share rose 13%.
+R|g|People Spend More|Spending on its cards grew 8%. For flights it was 13%, and for restaurants 9%.
+R|g|Yearly Card Fees Are Growing Fast|They rose 17%. The new Platinum card, which costs more, helped a lot.
+R|g|People Pay Back Their Debts|Only 1.2% to 1.3% of payments are late. It has been like that for 15 quarters.
+R|r|A Fine From A US Bank Regulator|The regulator found mistakes. The chief executive said they should not have happened and that the company must fix them.
+C|About 5% Of Jobs Will Go|The boss wants fewer levels and faster decisions. This cost $336M in the quarter.
+C|AI Should Help Card Members|You can already book restaurants through ChatGPT with its service Resy. More of this should come.
+C|Airbnb Joins In|More than 1 million homes and rooms will be added to its travel program.
+C|The Fine Doesn't Change The Plan|It says the costs of fixing the mistakes should not touch its forecasts for 2026 and 2027.
+C|What Analysts Worried About|AI could help people to squeeze the most out of every card. Would that make the rewards too expensive?
+D|UBS|How much could it cost when AI helps people to get the most rewards?|That it is too early to say. He said that people who use their benefits more also spend more.|Rewards and benefits are its biggest cost. They eat up 44.3% of sales.
+D|Evercore|How fast will card fees grow in 2027?|That there is no forecast yet. It comes at the beginning of the year.|Card fees are the part of its sales that grows fastest.
+S|One straight answer: asked about its savings accounts, the chief executive confirmed that only about 10% of its US customers have one.
+W|Growth of card fees slows first and then speeds up in the second half of 2026|It went up from 15% to 17%|g|Kept
+N|Sales growth of 10% in 2026
+N|Profit per share of $18.30 to $18.60 in 2026
+N|Costs for rewards and benefits grow much slower from this quarter
+N|The forecast for 2027 comes in January
+G|Growth of card fees, last quarter and now|15%|17%|g
+G|Places that take its cards, against a year ago|160 million|190 million|g
+G|Growth of spending outside the US, last quarter and now|13%|11%|m
+E|What did not change: sales should still grow 10% this year.
+@GILD
+R|g|Sales Rose 7%|Gilead took in $8.3B. Sales of medicines alone grew 13%. A year ago there was extra income of about $400M from an old deal.
+R|g|HIV Medicines Lead|They brought in $6.2B, 18% more. That is the fastest growth since 2018. The daily pill Biktarvy alone made $4.1B.
+R|g|A Shot Twice A Year Takes Off|Yeztugo protects people from HIV. It brought in $305M, 31% more than in the quarter before.
+R|g|A Cancer Medicine Grows Fast|Trodelvy is used against breast cancer. Its sales rose 42%.
+R|m|Some Sales Came Early|Stores and hospitals filled their shelves more than usual. Gilead says that the next quarter can be a little softer for that reason.
+R|m|Profit Was Lower|It earned $2.4B, against $3.1B a year ago.
+C|The US Government Cut A Price|From 2028, the government program for older people pays $2,600 for a month of Biktarvy. That is about 38% below the list price.
+C|This Costs About $1.5B In 2028|Biktarvy will shrink in that year. But all HIV medicines together should still grow.
+C|A Weekly Pill Could Come Soon|It would protect against HIV. The US regulator should decide in early February 2027.
+C|Shopping For New Medicines|It bought several companies this year. The price tag is so big that it expects a loss for the full year.
+C|What Analysts Worried About|Can new medicines make up for the lower price of Biktarvy? And two tests of new medicines were stopped, at least for now.
+D|Jefferies|How is the $1.5B split between the different government programs?|That it won't give all the details yet. Most of it comes from the program for older people.|It would show how fast the lower price spreads to other buyers.
+D|Cantor|How many patients will the new results for its blood disease medicine include?|That everybody has to wait for the meeting later this year.|The number of patients shows how much the results are worth.
+S|One straight answer: asked about the stopped test of a monthly HIV pill, the medical chief said that the body turned the medicine into something with an unexpected effect.
+W|Yeztugo brings in about $1B in 2026|Still on plan|g|On track
+N|Sales of medicines of $31B to $31.3B in 2026
+N|HIV sales grow about 12% in 2026
+N|Sales and profit per share still grow in 2028, in spite of the lower price
+N|A decision on the weekly pill in early February 2027
+G|HIV sales, against a year ago|$5.3B|$6.2B|g
+G|Yeztugo sales, last quarter and now|$233M|$305M|g
+G|Profit, against a year ago|$3.1B|$2.4B|m
+E|What did not change: Yeztugo should still bring in about $1B this year.
+OK|5.3|$6.2B is 18% more
+OK|233|$305M is 31% more
+OK|38|call

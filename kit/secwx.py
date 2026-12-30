@@ -9,7 +9,7 @@ They are rewritten in place (wishx.json stays joined; split it with kit/wxparts.
 What changes, per stock that has rows already (new stocks get theirs when their build batch writes the wishx t/ta rows and runs this script):
 - quarterly A rows (fincharts for holdings, wishx k:'fc' for the wish list): last 9 SEC quarters {p, k:'A', rev, ni, op, fcf, gm, npm, yoy};
   holdings keep Fiscal.ai's forward P/E and P/S per quarter-end (fpe/fps, matched by label), the only source with that history.
-- E rows: EPS from Zacks consensus via Nasdaq.com, ni = EPS x latest SEC diluted shares; revenue = the existing Fiscal.ai estimate for that
+- E rows: EPS from Wall Street consensus via Nasdaq.com, ni = EPS x latest SEC diluted shares; revenue = the existing Fiscal.ai estimate for that
   quarter where present, else Yahoo's estimate (current and next quarter only); holdings keep Fiscal.ai's operating profit / FCF estimates.
 - fs rows (wish list): op / net / fcf / gross margin of the last 4 SEC quarters. zx rows (wishx) and erscore k:'zx' (holdings): employees from Yahoo.
 - goodwill dataset: balances, trends, growth, deal cash (4 quarters), write-downs (8 quarters) and the score from SEC; flag and note are kept when
@@ -23,7 +23,7 @@ S = json.load(open(o.sec)); ST = S['T']; READ = S.get('read')
 ONLY = set(o.only.split(',')) if o.only else None
 FOREIGN = {'NIO', 'XPEV', 'BZUN', 'CCJ', 'SHOP', 'ESLT', 'ANT', 'DPRO'} | {m.split(':')[0] for m in S.get('miss', []) if m.endswith(':nogaap')}
 SRC = 'SEC EDGAR filings (10-Q / 10-K XBRL)'
-EST = 'Zacks consensus EPS via Nasdaq.com (net income = EPS x latest SEC diluted shares); revenue: Fiscal.ai estimate where present, else Yahoo (current and next quarter)'
+EST = 'Wall Street consensus EPS via Nasdaq.com (net income = EPS x latest SEC diluted shares); revenue: Fiscal.ai estimate where present, else Yahoo (current and next quarter)'
 MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 L = lambda f: json.load(open(Dd + f)) if os.path.exists(Dd + f) else None
 def mi(p):  # "Sep 26" -> month index

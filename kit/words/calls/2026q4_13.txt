@@ -1,0 +1,247 @@
+@DHR
+R|g|Sales Rose 8%|Danaher makes machines and supplies for labs, hospitals and drug makers. It sold $6.6B, against $6.1B a year ago. A part of the growth comes from companies it bought.
+R|g|The Core Is Speeding Up|Without tests for flu and Covid, its own business grew 5.5%. That is one point more than in the quarter before.
+R|r|Fewer People Were Sick|Sales of tests for flu, Covid and similar illnesses fell to about $350 million. With them counted, growth was only 3%.
+R|g|Drug Makers Order More|Orders for the supplies that drug makers need to produce medicine grew by around 15%.
+R|g|Final Profit Rose 36%|It made $1.24B, against $908 million a year ago.
+R|g|Plenty Of Cash|$1.6B of spare cash came in. In nine months it was $4B.
+C|A New Boss|Julie Sawyer Montgomery has run Danaher for a few weeks. She wants to grow faster and take customers from rivals, and she wants to be judged by that.
+C|A Better Profit Forecast|For 2026 it now expects $8.57 to $8.62 a share without special items. Before, it was $8.45 to $8.60.
+C|A Lab That Runs On AI|AI plans the experiment, robots do it, and the result feeds the next one. It is the first lab of this kind at Danaher.
+C|It Keeps Buying|Masimo, which makes sensors for patients, grew by a high single-digit rate. StatLab, with supplies for cancer labs, just joined.
+C|What Analysts Worried About|Why is the first number for 2027 no better than today's growth, when so many things are improving?
+D|JPMorgan|How much will Masimo add next year?|That it is off to a great start and that joining the companies goes well. No number for next year.|It is a big purchase, so investors want to know what it brings.
+D|Evercore ISI|Could the supplies for drug makers grow by around 10% in 2027?|That growth should improve in 2027. For a number, he pointed to the yearly plan.|This is one of its most important businesses.
+S|One straight answer: new drug factories in the US bring only a little so far. The boss said that the big orders should start in 2028.
+N|Growth of 4% to 5% in the fourth quarter, without tests for flu and Covid
+N|A profit of $8.57 to $8.62 a share in 2026, without special items
+N|About $1.5B of sales from flu and Covid tests in 2026, and about the same in 2027
+N|4% to 5% growth as the starting point for 2027
+G|Sales, against a year ago|$6.1B|$6.6B|g
+G|Growth without flu and Covid tests, quarter before and now|4.5%|5.5%|g
+G|Final profit, against a year ago|$0.91B|$1.24B|g
+E|What did not change: the forecast for drug maker supplies stays at mid single-digit growth for 2026.
+OK|4.5|5.5% is 100 basis points more than the quarter before
+OK|15|the call says mid-teens
+@APP
+R|g|Sales Rose 55%|AppLovin shows ads inside mobile games and finds the people who are likely to buy. It took in $2.18B, about $100 million more than its best forecast.
+R|g|A Huge Profit|It kept 66¢ of every $1 as final profit. That was $1.44B, or 72% more than a year ago.
+R|g|Game Ads Grew Nearly 50%|This is its main business. A new AI model picks better ads, and it is only partly switched on.
+R|g|Online Shops Spend More|Ads from shops and other consumer brands more than doubled in a year. This part is still young.
+R|g|Cash Pours In|$1.4B of spare cash. It spent the same amount to buy back its own shares.
+R|m|Growth Should Slow A Bit|For the last quarter of the year it expects 43% to 44%. That is still a lot.
+C|The New Model Has Only Started|The boss calls the change as big as the one that made the company large. He won't promise when it is finished.
+C|30% A Year For A Long Time|That is what the company believes it can grow. This year it will be more than 50%.
+C|Bigger Christmas, Weaker Start Of The Year|The more shops advertise, the more the business will swing with the holidays.
+C|TV Ads Are A Test|First ads run on internet TV. The boss said not to count on money from it soon.
+C|What Analysts Worried About|How long can this growth go on? Will more shops make ads too expensive for game makers? And does it have enough data?
+D|Jefferies|When will the new AI model be fully switched on?|That they can't commit to a date.|A part of the growth in 2027 depends on it.
+D|JPMorgan|How much of the forecast comes from games?|That the company doesn't split games and shops.|From outside it is hard to see which part is growing.
+S|One straight answer: after the weak quarter before this one, many blamed rivals. The boss said that it was the company's own mistake.
+W|The business is growing faster again after the weak quarter|Sales beat the best forecast by about $100 million|g|Kept
+N|Sales of $2.365B to $2.395B in the fourth quarter
+N|$1.995B to $2.025B of profit before interest, taxes and wear and tear
+N|More than 50% growth for all of 2026
+N|Around 30% growth a year over the long term
+G|Sales, against a year ago|$1.41B|$2.18B|g
+G|Final profit, against a year ago|$0.84B|$1.44B|g
+G|Growth, now and the forecast for the next quarter|55%|43% to 44%|m
+E|What did not change: there is still no date for the full start of the new model.
+@T
+R|g|Sales Rose 5%|AT&T sells mobile phone plans and fast internet. It took in $32.3B, against $30.7B a year ago.
+R|g|Over A Million New Connections|Phones, fiber and internet by radio together. It was the best quarter in more than four years.
+R|g|Home Internet Grew 23%|416,000 homes took fiber, and 280,000 took internet by radio. Fiber is a glass cable that is much faster than the old phone line.
+R|r|Final Profit Shrank To $0.9B|It wrote $2.6B off the value of its business in Mexico, which it is selling. Leaving staff cost about $800 million more.
+R|m|New Customers Pay Less|The average fiber customer pays 4% less than a year ago. AT&T attracts people with low starter prices.
+R|r|More Debt|It paid $23B for radio waves from EchoStar. Debt is now a bit over 3 times its yearly profit before interest, taxes and wear and tear.
+C|60 Million Homes With Fiber|That is the goal for the end of the decade, and building gets about $1B a year cheaper than planned.
+C|Goodbye To Copper|The old phone lines should be gone almost everywhere outside of California by the end of 2029. More than 100 local hubs have no customers on old lines any more.
+C|$10B For Its Own Shares|That is the plan for 2026. Over $7B is already done.
+C|A New Money Boss|Pascal Desroches retires. Jennifer Biry takes over after the new year.
+C|What Analysts Worried About|Will fiber customers pay less next year too? Can satellites from SpaceX take customers? And why is there no more spare cash when building gets cheaper?
+S|One straight answer: asked where growth will come from, the money boss said that most of it should come from new customers and not from higher prices.
+N|About $6B of spare cash in the fourth quarter, and at least $18B in 2026
+N|A profit of about $2.40 a share in 2026 without special items. Before, it was $2.25 to $2.35
+N|At least $19B of spare cash in 2027
+N|Debt back to about 2.5 times yearly profit in 2029
+G|Sales, against a year ago|$30.7B|$32.3B|g
+G|Debt against yearly profit, quarter before and now|2.68 times|3.13 times|r
+G|Profit a share without special items, against a year ago|$0.54|$0.65|g
+E|What did not change: the goal of at least $18B of spare cash in 2026.
+@SCHW
+R|g|A Record Quarter|Schwab is where millions of Americans keep their stocks. It took in $7.2B, or 17% more than a year ago.
+R|g|Profit Rose 23%|It earned $2.9B, against $2.4B a year ago. Costs grew much more slowly than sales.
+R|g|$190B Of New Money|That is what customers brought in during three months, 38% more than a year ago. They opened 1.2 million accounts.
+R|g|People Trade A Lot|10.7 million trades a day. That part brought $1.2B, up 16%.
+R|g|Customers Borrow More|Bank loans grew 35% to $72B. Loans to buy more stocks reached $188B.
+R|m|Less Idle Cash Than Hoped|Customers put cash into stocks in September. Schwab earns well on idle cash, so sales for the year should land near the low end of its forecast.
+C|AI Brings Work, Not Trouble|The boss says that people who use AI trade more and even keep more cash. A new helper named Charley will answer questions for all customers in the coming months.
+C|Higher Interest Rates Help|It expects to earn more on customers' cash in the fourth quarter, and more again in 2027.
+C|Bets On Events|In the next 12 to 18 months customers should be able to bet on company results and money events. No sports.
+C|It Slowed A Hot Product|A way to save taxes by owning some stocks and betting against others grew too fast. Schwab set limits.
+C|What Analysts Worried About|Why does idle cash shrink when so much new money comes in? And what happens to it if rates rise further?
+D|TD Cowen|How fast will Schwab buy back its own shares from now on?|That customers come first and that it has flexibility. No number.|Buybacks were $2.7B a year ago and $0.5B now.
+S|One straight answer: AI programs may not log in as a customer. Schwab blocks them, and AI tools that are allowed to connect can't move money.
+N|Sales growth for 2026 near the low end of its forecast, and costs near the low end too
+N|More earned on customers' cash in the fourth quarter and in 2027
+N|Its own tax-saving product with bets for and against stocks
+G|Sales, against a year ago|$6.1B|$7.2B|g
+G|Profit, against a year ago|$2.4B|$2.9B|g
+G|Buybacks, against a year ago|$2.7B|$0.5B|m
+E|What did not change: growing with its customers comes first, and buybacks come after that.
+@SAN
+R|g|Sales Rose 7% In Nine Months|Santander is a Spanish bank with 189 million customers in Europe and the Americas. Its costs did not grow at all.
+R|g|A Record Nine Months|It earned 11.2 billion euros without special items, 14% more when currencies are left out.
+R|g|Two New Banks|TSB in the UK and Webster in the US now belong to it. Webster counted for only 40 days.
+R|m|Buying Costs Money First|It booked 666 million euros to join the two banks to its own. The final profit of the quarter was $3.9B, against $4.1B a year ago.
+R|r|Brazil Is Hard|Interest rates there are 14%. In Brazil 4.1% of the loans are more than 90 days late.
+R|g|Cheaper To Run|It needs 42.6 cents to earn one euro. That is its best number in 17 years.
+C|One Bank Instead Of Many|Santander puts all countries on the same computer systems. In its everyday banking, costs fell 2% while sales grew 6%.
+C|Better Than Promised|The goal was more than 14.1 billion euros for 2026. With the new banks it now expects more than 15 billion.
+C|The US Gets Bigger|Profit there grew 24% without Webster. By 2028 it wants to earn 18% a year on the money it has put in.
+C|Careful In Brazil|It lends less to people with low incomes and more to companies. The country is only 9% of its loans.
+C|What Analysts Worried About|Five of them asked about Brazil. Others wanted to know if customers will ask for more interest on their savings.
+D|Jefferies|What profit is reasonable for 2027?|That the bank is on the right track to its 2028 goal, and that analysts can make their own numbers.|From more than 15 billion to over 20 billion euros in 2028 is a big step, and nobody knows how much comes when.
+D|Morgan Stanley|When will lending in Brazil grow again: this year, 2027 or 2028?|That it is too early to say. They look at the market day by day.|Without more loans, profit there can hardly recover.
+S|One straight answer: loans for data centers are less than 1% of everything the bank owns.
+N|More than 15 billion euros of profit in 2026, without special items and with the two new banks
+N|A safety cushion (its own money for bad times) of 12.8% or more by the end of 2026
+N|18% a year on its money in the US by 2028
+N|The legal step that joins TSB to its UK bank in the first quarter of 2027
+G|Safety cushion, now and the goal for the end of the year|12.7%|12.8%|g
+G|Late loans in Brazil, March 2025 and now|3.3%|4.1%|r
+E|What did not change: it still wants to buy the rest of its bank in Brazil, on the same terms.
+OK|666|250 million plus 416 million
+OK|4.1|our own number, 4,095 million, and the 4.1% in the call
+@COP
+R|g|Profit More Than Doubled|ConocoPhillips pumps oil and gas. It earned $4B, against $1.7B a year ago. Higher oil prices did a lot of the work.
+R|g|2.3 Million Barrels A Day|That is what it produced. It should be a little more in the fourth quarter.
+R|g|$4B Of Spare Cash|$7.2B came in, and $3.1B went into wells and projects.
+R|g|$3.4B For Shareholders|$2.4B went into its own shares and $1B into dividends. The dividend goes up by 11%.
+R|m|Qatar Is Still Below Normal|Because of the conflict in the Middle East it makes less gas there than before. It is better than in the quarter before.
+R|g|Little Debt|It has $10.4B in cash. Selling parts of the company brought in $5B, and that program is done.
+C|Twice The Spare Cash By 2029|It wants $7B more a year than in 2025, if oil costs $70. New is the message that it should keep growing after that.
+C|Willow Is On Track|The huge oil field in Alaska is more than half built. The first oil should flow in early 2029.
+C|Less Spending In 2027|It wants to spend a little less and still produce a few percent more. Most of the growth comes from the US without Alaska.
+C|Cheaper Oil Would Still Be Fine|Today it needs an oil price in the mid $40s to cover its spending. After 2029 it should be in the low $30s.
+C|What Analysts Worried About|Is Willow still on time and on budget? What does the conflict in the Middle East do to Qatar? And will prices for fuel and chemicals rise more?
+D|Morgan Stanley|How will the split between dividends and buybacks change?|That a bigger company means more for both, and that about 45% should go to shareholders. Nothing about the split.|A dividend is steady. Buybacks can stop when oil gets cheap.
+D|Pickering|How much of the new gas business will we see in 2027, and how much does it earn?|That most of the new gas starts later in this decade. He did not want to give details about the profit.|This is one of the parts that should bring the extra $7B.
+S|One straight answer: it will only put money into Venezuela again if it sees a real way to get back the $12B that it is owed.
+N|2.32 to 2.36 million barrels a day in the fourth quarter
+N|45% of the cash it earns goes to shareholders, in 2026 and in 2027
+N|A bit less spending and a few percent more oil and gas in 2027
+N|The first oil from Willow in early 2029
+G|Profit, against a year ago|$1.7B|$4.0B|g
+G|Buybacks, against a year ago|$1.3B|$2.4B|g
+G|Oil price it needs, today and after 2029|mid $40s|low $30s|g
+E|What did not change: Willow should still start in early 2029.
+OK|2.32|2,320,000 barrels
+OK|2.36|2,360,000 barrels
+@TJX
+R|g|Sales Rose 6%|TJX owns TJ Maxx, Marshalls and HomeGoods. They sell brand names for less. It took in $16B, against $15.1B a year ago.
+R|g|Existing Stores Sold 4% More|That was above its own plan.
+R|m|The Biggest Chain Is Slow|TJ Maxx and Marshalls in the US sold only 2% more. A year ago it was 6%.
+R|g|The Rest Is Strong|HomeGoods sold 5% more, Canada 6%, and Europe with Australia 8%.
+R|r|Trucks And Fuel Cost More|At TJ Maxx and Marshalls that pushed profit from 14.9¢ to 13.8¢ of every $1. It also paid extra to get goods faster.
+R|g|Money For Shareholders|$1.5B went into its own shares and dividends, and it paid back $1B of debt.
+C|A Slightly Better Year|It now expects 4% more sales in existing stores and up to $64B in all.
+C|Christmas Will Earn Less Per $1|In the fourth quarter it plans to keep 11.8¢ to 11.9¢ of every $1 before taxes. A year ago it was 12.2¢.
+C|More New Stores|From next year on it wants to add 4% more stores a year. It sees room for 7,500 in all.
+C|The Mistakes Are Mostly Fixed|In summer TJ Maxx and Marshalls had the wrong goods in a few areas. The boss says that is largely behind them.
+C|What Analysts Worried About|Is it really only the cost of trucks and fuel? HomeGoods has the same costs, and it earned more than a year ago.
+D|Goldman Sachs|How much of the lower profit in the fourth quarter comes from trucks and fuel, and how much stays next year?|That it is the largest reason. No number, and nothing about next year.|If fuel is not the only reason, the problem may stay longer.
+D|Wells Fargo|Has TJ Maxx sold more than last year so far this quarter?|Many reasons why he is confident, but not a yes or a no.|The plan needs a strong Christmas.
+D|Telsey|How much more does it spend on ads?|More than last year, a decent amount. He said that they don't give the number.|Ads cost profit too.
+S|One straight answer: asked if it will need fast and expensive deliveries again, the money boss said no, not in the fourth quarter.
+W|TJ Maxx and Marshalls would do better in the second half of the year|Up 2%, as the company had expected|g|Kept
+N|2% to 3% more sales in existing stores in the fourth quarter
+N|A profit of $1.42 to $1.45 a share in the fourth quarter without special items. A year ago it was $1.43
+N|$63.8B to $64B of sales in the full year
+N|4% more stores a year, starting next year
+G|Sales, against a year ago|$15.1B|$16.0B|g
+G|Growth at TJ Maxx and Marshalls, a year ago and now|6%|2%|r
+G|Profit per $1 at HomeGoods, a year ago and now|13.5¢|14.1¢|g
+E|What did not change: customers with low and high incomes both keep shopping there, about as they did a year ago.
+OK|14.9|13.8% plus 110 basis points
+OK|13.5|14.1% minus 60 basis points
+@SONY
+R|g|Profit From The Business Rose 45%|Sony makes PlayStations, films, music and camera chips. Sales grew 10% in yen. Both numbers were records for a summer quarter.
+R|g|Spider-Man Broke Records|The new film brought in more than $2.5B in cinemas. The film business earned about 7 times as much as a year ago.
+R|g|PlayStation Is Busy|127 million accounts were active in September, 7% more. People also played 4% longer.
+R|g|Wolverine Sold Well|The new game sold more than 2.4 million copies in its first month.
+R|m|Fewer Phone Chips|Sales of its camera chips fell 6%, because fewer phones were sold. Even so, this part earned a record.
+R|r|An Earthquake And A Car Project|A quake in July hit its chip factory. That costs about 16 billion yen. Making the car project with Honda smaller cost about 30 billion yen.
+C|A Better Forecast|For the year to March 2027 it now expects 9% more profit from the business than it did before: 1.87 trillion yen.
+C|GTA VI Should Help|The big game comes out in November 2026. Sony thinks that people will play more, and not only this year.
+C|The Next PlayStation Is On Schedule|Sony spends a lot on it in the second half of the year. There is no date yet.
+C|A God Of War Game Comes Later|It moves to the spring of 2027, so that it gets good enough.
+C|What Analysts Worried About|Memory chips get more expensive, and the new console costs money. A hacker attack on PlayStation accounts worried them too.
+D|Sankei|What did the hacker attack do to PlayStation accounts?|That Sony is still looking into it and took steps to help customers. Nothing about how many were hit.|People have their games and payment details there.
+D|BofA|Will a new console and expensive memory chips push gaming profit down next year?|That memory is a challenge and that the new console needs money. Details come later.|Gaming is its biggest business.
+D|JPMorgan|Does Sony still plan to sell 9 million PlayStations?|More than planned at the start. She held back the number.|The more consoles are out there, the more games it sells.
+S|One straight answer: asked if the next PlayStation is on time, the money boss said that it is on schedule.
+N|13 trillion yen of sales in the year to March 2027
+N|1.87 trillion yen of profit from the business
+N|Earning about as much on each PlayStation 5 as last year, in spite of expensive memory
+N|The company with TCL for TVs starts fully in April 2027
+G|Sales, against a year ago|$21.1B|$21.5B|g
+G|Profit from the business, against a year ago|$2.9B|$3.9B|g
+G|Active PlayStation accounts|119 million|127 million|g
+E|What did not change: fewer new PlayStation 5 consoles are sold each year. That is normal for its age.
+OK|1.87|1,870 billion yen
+OK|119|127 million is 7% more than a year ago: 118.7
+@PFE
+R|m|Sales Stood Still|Pfizer took in $16.6B, about the same as a year ago. Less from Covid vaccines and pills ate up the growth.
+R|g|Without Covid It Grew 7%|New and bought medicines grew 32% to $3.8B. The cancer drug Padcev and the migraine drug Nurtec helped most.
+R|m|Final Profit Fell 8%|It made $3.2B, against $3.5B a year ago. This includes a payment of $650 million to Innovent, a Chinese partner.
+R|g|It Keeps More|It kept 77¢ of every $1 after making its medicines, without special items.
+R|m|More Money For Research|Spending on new medicines rose 18%. Most of it goes to cancer and weight loss.
+R|r|The Dividend Takes Almost Everything|In nine months $8.8B came in from the business. $7.3B went out again as dividends.
+C|A Better Forecast|It now expects sales of $62B to $64B in 2026, and $2.95 to $3.05 of profit a share without special items.
+C|A Weight Loss Shot Once A Month|Its drug is called berobenatide. Others need a shot every week. The first approval could come in 2028.
+C|Another $2.5B To Save|It has almost finished cutting $7.2B. The next round runs from 2027 to 2029.
+C|A New Money Boss|Cecile Guegan has taken over. Her order is clear: invest, keep the dividend, stay strong. Buybacks come later.
+C|What Analysts Worried About|Big medicines lose their patents in the next years, and cheap copies follow. Can the new ones fill the gap?
+D|BMO|Where does an extra dollar bring the most: own research or buying companies?|Her list of priorities. She did not say which one brings more.|Pfizer spent close to $80B on deals in the last years.
+D|Leerink|Which way are US prices going?|What pushes them, but not where they go. She did not want to talk about 2027.|Medicare prices and deals with the government push them down.
+S|One straight answer: the boss doesn't expect the price deals with the US government to change.
+N|Sales of $62B to $64B in 2026
+N|A profit of $2.95 to $3.05 a share in 2026 without special items
+N|High single-digit growth a year from 2028 to 2033
+N|Results from a study of its weight loss mix of two drugs in the second half of 2027
+G|Sales, against a year ago|$16.7B|$16.6B|m
+G|Final profit, against a year ago|$3.5B|$3.2B|r
+G|Middle of the 2026 profit forecast a share, before and now|$2.90|$3.00|g
+E|What did not change: about $4B from Covid products in 2026.
+OK|8|3,242 against 3,541 million: minus 8.4%
+OK|3.00|middle of 2.95 and 3.05
+OK|2.90|the middle went up by 10 cents
+@BMY
+R|g|Sales Rose 7%|Bristol Myers sells medicines for cancer, blood clots and more. It took in $13.1B, against $12.2B a year ago.
+R|g|Its Growing Medicines Are Up 12%|This group brings in $7.7B, more than half of all sales. Eight medicines in it now sell for more than $1B a year each.
+R|g|Eliquis Is Still The Star|The pill against blood clots grew 26% to $4.7B. Prices and more patients both helped.
+R|r|Its Big Cancer Drug Shrank|Opdivo fell 6%. Many patients move to its new version, Qvantig, a shot that takes three minutes.
+R|m|Profit Stood Still|It made $2.16B, against $2.2B a year ago. Payments for new drug ideas from others cost 58 cents a share.
+R|g|A Lot Of Cash|$4.2B came in from the business. It holds about $13B.
+C|More Sales, Less Profit|It now expects $49.75B to $50.25B in sales for 2026. The profit forecast went down to $6.35 to $6.55 a share because of those payments.
+C|Good News From The Labs|A new drug for a deadly lung disease worked in one of two doses. A new kind of cancer drug that brings radiation to the tumor worked too.
+C|New Factories|About $2.3B goes into a site in Houston with almost 500 jobs.
+C|Eliquis Gets Weaker|Its patent in Europe ends, and that will show in the fourth quarter already.
+C|What Analysts Worried About|Is the lung drug good enough when the higher dose missed its goal? And can new medicines come fast enough for the time after Eliquis?
+D|Jefferies|Did patients with the new lung drug live longer?|That the company has not published that yet. It will show it at a meeting in 2027.|Doctors look at that first when they pick a drug.
+D|Bernstein|Will the first news about the blood thinner milvexian have real numbers?|That more details would be important, but that they must find a balance.|A simple success would not show if it can replace Eliquis.
+D|BMO|Why does it spend less on deals than its rivals?|That it is active and buys when a deal makes sense. No reason for the difference.|It needs new medicines before the old ones lose their patents.
+S|One straight answer: asked how far the switch to the quick cancer shot is, they said 17%. The goal is 30% to 40%.
+N|$49.75B to $50.25B of sales in 2026
+N|A profit of $6.35 to $6.55 a share in 2026 without special items
+N|20% to 25% more sales of Eliquis in 2026
+N|The big study of milvexian for an irregular heartbeat in the first quarter of 2027
+G|Sales, against a year ago|$12.2B|$13.1B|g
+G|The group of growing medicines, against a year ago|$6.9B|$7.7B|g
+G|Profit forecast for 2026, before and now|$6.75 to $7.00|$6.35 to $6.55|r
+E|What did not change: Eliquis should still grow 20% to 25% in 2026.
+OK|49.75|slide 15 of their slides
+OK|50.25|slide 15 of their slides
+OK|6.75|slide 15 of their slides
+OK|7.00|slide 15 of their slides

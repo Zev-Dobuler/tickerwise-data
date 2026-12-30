@@ -1,0 +1,18 @@
+@BLK|2026-10-14|14|https://www.sec.gov/Archives/edgar/data/2012383/000119312526420979/blk-ex99_2.htm
+L|Where The Money Comes From|Slide 1. The black, orange and gray blocks show whose money it is, and which part pays the bills. ETFs are 41% of the money but bring 46% of the fees. Now look at the small purple block: private investments and hedge funds are only 3% of the money, but 15% of the fees.
+L|New Money From Clients|Slide 2. Clients added $205B in three months, the same as a year ago. ETFs brought $135B of it. Watch the gray bars under the line: big investors took $27B out of cheap index funds.
+L|Profit|Slide 3. Follow the orange line on the left. BlackRock kept 47.8¢ of every $1 it took in, against 44.6¢ a year ago. Special costs are left out. If you look at one slide, look at this one.
+L|What Owners Get|Slide 4. It bought back $550 million of its own shares, more than in any quarter on the chart. The dividend is $5.73 a share, up from $5.21 a year ago.
+L|Why Sales Grew|Slide 6. Sales rose by more than $1.2B in a year. $940 million of that is normal fees for looking after money. Bonuses for good results doubled from the quarter before, and those can shrink again.
+L|Private Investments|Slide 9. They grew from $717B to $800B in a year. Loans outside of banks are the biggest part with $249B. Not all of it pays fees yet: only $573B does.
+OK|1.2|slide 6: $1,243 million
+@DE|2026-11-25|20|https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d2.htm
+L|The Year On One Page|Slide 3. Sales of machines rose 6% to $41.3B, but profit fell 3% to $4.86B. So Deere sold more and earned less.
+L|Big Farm Machines|Slide 5. These are the large tractors and harvesters. Sales fell 15% to $4B, and profit from it fell from $604 million to $406 million. The long light gray bar shows why: it simply sold fewer machines.
+L|What Farmers Will Buy In 2027|Slide 7. In the US and Canada, Deere expects 5% to 15% more large machines to be sold. Europe stays flat or falls up to 5%. Watch this page next time: it shows if the recovery is real.
+L|Building Machines|Slide 10. Sales grew 12% to $3.8B. Profit did not follow. It was $339 million, a little less than the $348 million a year ago, partly because making the machines cost more.
+L|The Forecast|Slide 14. Deere expects a profit of $4.5B to $5.25B in fiscal 2027. A one-time pension cost of $0.25B to $0.40B is already in there. If you look at one slide, look at this one.
+L|Machines At The Dealers|Slide 16. Dealers have few new harvesters left: 4% of a year's sales, against 8% a year ago. Large tractors are different. There it is 31%, more than last year's 23%.
+OK|41.3|slide 3: $41,292 million
+OK|4.86|slide 3: $4,860 million
+OK|3.8|slide 10: $3,793 million

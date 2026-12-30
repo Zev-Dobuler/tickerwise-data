@@ -1,0 +1,175 @@
+@DHR
+B|Tools For Doctors And Drug Makers|Danaher makes medical tests and the tools that labs and drug factories need. They use these tools every day, so money keeps coming in.
+B|Growth Is Coming Back|Sales rose 8.5% last quarter to $6.6B. Profit per share rose 34.5%. It also raised its profit forecast for 2026.
+B|A Lot Of Spare Cash|It made about $5.7B from its daily business after paying for buildings and machines, in 12 months. That helps to pay for big purchases.
+R|Growth Without Purchases Is Slow|Without the companies it bought and currencies, sales grew only 3%. For the last quarter of 2026 it also expects about 3%.
+R|More Debt Than Before|It borrowed a lot in spring 2026 to buy Masimo, a maker of devices for hospitals. Debt went from $18.4B at the end of 2025 to $26.5B.
+R|The Price Is High|The stock costs about 39 times last year's profit. Good news is already in the price.
+K|china|China matters here. Sales there are growing again, but the government pushes down what hospitals pay for tests.
+K|tariffs|Import taxes make some products more expensive. It got some of that money back this year and passed a part on to customers.
+K|ai|This hardly touches it. Labs need tests and tools with or without AI.
+K|rates_high|It owes $26.5B, so expensive loans hurt a little. Small biotech customers also find it harder to get money.
+K|rates_low|Nothing to worry about here. Cheap money helps its customers.
+K|rare|This doesn't matter much. Some parts come from only one supplier, but it reports no big shortage.
+K|comp|Other big companies also sell lab tools and tests. Changing tools takes customers a lot of work, and that helps Danaher.
+K|policy|Governments decide what tests may cost. Masimo also brought along an old request for papers from the US Justice Department.
+K|recession|People need medical tests in bad times too. Labs may buy fewer expensive machines.
+K|funding|It earns enough to pay its bills. But after buying Masimo there is less room for the next big purchase.
+K|concentration|It has many customers, and about 59% of its sales in 2025 came from outside the US.
+K|valuation|The stock costs about 39 times last year's profit and is close to its highest price in a year.
+@APP
+B|It Finds The Right People For An Ad|AppLovin shows ads in phone games and apps. Its AI guesses who will buy, and companies pay to reach these people.
+B|It Grows Very Fast|Sales rose 55% last quarter to $2.2B, and profit rose 72% to $1.4B.
+B|Almost A Money Machine|It keeps 66¢ of every $1 as profit. In three months it spent $1.4B on its own shares.
+R|Some People Say The Ads Are Bad|In December 2026 a firm that earns money when the stock falls said that part of the growth came from fake shops. That is a claim, not a fact, but it can shake the stock.
+R|It Depends On One Thing|Almost all of its sales come from one ad system. If it stops working so well, there is little else to help.
+R|The Price Moves Fast|The stock rose about 33% in one month. It costs about 34 times last year's profit.
+K|china|It doesn't need China much. Its phone ads run all over the world.
+K|tariffs|It ships no goods. Import taxes only hurt if shops spend less on ads.
+K|ai|Its AI is the reason why it grows. If investors stop loving AI stocks, this one will fall too.
+K|rates_high|It earns a lot and owes only $3.5B. Expensive money mostly hurts the price of fast growing stocks.
+K|rates_low|Nothing to worry about here.
+K|rare|This doesn't matter here. It makes no devices.
+K|comp|It fights with some of the biggest ad companies in the world for the same ad money.
+K|policy|Rules about personal data can make its ads less precise. Regulators in many countries look at that closely.
+K|recession|Companies often cut ads first when times are bad.
+K|funding|It made $1.4B of spare cash in three months, so it can pay for everything itself.
+K|concentration|No customer brings in 10% or more of its sales. But almost everything comes from one ad system.
+K|valuation|About 34 times last year's profit is a lot. It has to keep growing fast.
+@SCHW
+B|People Trust It With Their Savings|Schwab is a place to invest and save. Clients had $12.98T there in November 2026.
+B|New Money Keeps Coming|Clients brought in $190.4B in three months, a record and 38% more than a year ago. They also opened 1.2 million new accounts.
+B|Record Profit|Sales rose 17% to $7.2B and profit per share rose 29%.
+R|It Needs Good Markets|When stocks fall, clients trade less and their accounts shrink. In November 2026 trading was already calmer than in October.
+R|It Lives From Interest|Schwab earns a lot on the cash that clients leave in their accounts. If interest rates fall, that income falls too.
+R|Clients Can Move Their Cash|It is easy to move money to a place that pays more. Then Schwab has to find money that costs more.
+S|New client money in November 2026|https://www.gurufocus.com/news/9254966/schwab-posts-record-746b-november-net-new-assets-schw-stock-analysis
+K|china|It works almost only in the US, so this hardly matters.
+K|tariffs|It sells no goods. This hardly matters.
+K|ai|Its business doesn't depend on the AI boom. AI can help it to serve clients faster.
+K|rates_high|It earns more on cash, but clients may move money to places that pay more. Its bonds also lose value.
+K|rates_low|This is a real risk. It would earn less on the cash of its clients.
+K|rare|This doesn't matter here.
+K|comp|Trading stocks is free almost everywhere now. It fights with other brokers and apps for every client.
+K|policy|Rules for banks and brokers decide how much of its own money it must keep. Rules about client cash could also change.
+K|recession|When markets fall, accounts shrink, people trade less and fees go down.
+K|funding|It earns well and has a thick cushion. In 12 months it bought back $6.6B of its own shares.
+K|concentration|It has millions of small clients. No single one matters.
+K|valuation|The stock costs about 16 times last year's profit. That is not extreme for a company that grows like this.
+@COP
+B|Oil And Gas From Many Places|ConocoPhillips takes oil and gas out of the ground in the US and in countries like Canada, Australia and Qatar. It makes 2.3 million barrels a day.
+B|High Prices Fill The Cash Box|It earned $4B last quarter, more than twice as much as a year ago. Special items helped a little.
+B|It Shares A Lot|It wants to give back 45% of the cash from its business in 2026. In November it raised its dividend by 11%. Part of the money from selling its fields in Norway should go into buying its own shares in 2027.
+R|It Can't Decide The Oil Price|When oil gets cheaper, profit falls right away. On December 11th, 2026 the stock fell 5% in one day, because oil did.
+R|Big Projects Take Years|Willow in Alaska and gas projects in Qatar cost a lot now and bring in money later. Delays would hurt.
+R|Old Lawsuits|There are lawsuits that want oil companies to pay for climate damage. ConocoPhillips says these cases have no basis and fights them.
+K|china|It pumps some oil in China, but this is a small part.
+K|tariffs|Import taxes make steel and pipes more expensive. That is a small part of the costs.
+K|ai|Data centers need power, and a part of it comes from gas. That helps a little.
+K|rates_high|It owes $23.3B, but it earns enough to pay that easily.
+K|rates_low|Nothing to worry about here.
+K|rare|This doesn't matter here.
+K|comp|Everybody sells the same oil. It wins only if it can pump more cheaply than others.
+K|policy|Governments decide where it may drill and how much tax it pays. There are also lawsuits about climate damage.
+K|recession|This is the biggest risk. When the economy is weak, people need less oil and the price falls fast.
+K|funding|It made $7.2B from its business in three months, and it pays its projects itself.
+K|concentration|It sells to a huge world market. No single buyer decides.
+K|valuation|The stock costs about 14 times last year's profit. That is not high, but oil prices were good this year.
+@TJX
+B|Brands For Less|TJX owns T.J. Maxx, Marshalls and HomeGoods. It buys what other shops and brands have left and sells it for less.
+B|Shoppers Keep Coming|Sales rose 6% to $16B last quarter. In shops that were already open they grew 4%, more than it had planned.
+B|It Gives Money Back|It paid $1.5B to shareholders in three months, with dividends and by buying its own shares.
+R|The Biggest Part Slowed Down|T.J. Maxx and Marshalls in the US grew 2%, after 6% a year ago.
+R|Costs Go Up|Fuel and transport got more expensive. Without a refund of import taxes it kept a bit less of every $1 than a year ago.
+R|The Stock Fell This Year|It lost about 9% in 2026. It still costs about 25 times last year's profit.
+K|china|Many of the clothes and things for the home are made in China. It can also buy from others when that gets hard.
+K|tariffs|Import taxes make goods more expensive. In nine months it got $463M of them back, but that helps only once.
+K|ai|This hardly touches it. People like to hunt for bargains in a real shop.
+K|rates_high|It owes only $1.9B. This is a small thing here.
+K|rates_low|Nothing to worry about here.
+K|rare|This doesn't matter here.
+K|comp|It fights with other bargain shops, big stores and cheap shops on the internet. Its good deals with brands help.
+K|policy|Rules about wages and imports change its costs a little. It can handle that.
+K|recession|People buy less in bad times, but many come here because it is cheaper. So it is less bad than for other shops.
+K|funding|It made about $6B of spare cash in 12 months and has $4.6B in the bank.
+K|concentration|It has millions of shoppers and buys from many sellers.
+K|valuation|About 25 times last year's profit is a full price for a shop. It has to keep growing.
+@ISRG
+B|Robots That Help Surgeons|Intuitive makes da Vinci, a robot that helps doctors operate through tiny cuts. More than 12,000 of them are in use.
+B|Every Operation Brings Money|Each operation needs new tools. The number of operations grew 15% last quarter, and sales grew 22% to $3.05B.
+B|Hospitals Want The New One|It placed 315 of its newest robot, da Vinci 5, in three months. A year ago it was 240.
+R|New Rivals Are Here|Medtronic's robot got permission for more kinds of operations in November 2026. Johnson & Johnson also put its first one into a US hospital.
+R|An Expensive Case|It paid $450M to end a case about unfair competition. That pushed profit down to $523M last quarter.
+R|The Price Is Very High|The stock costs about 53 times last year's profit. The settlement makes that number look a bit worse than it is.
+S|A big customer orders da Vinci 5, December 2026|https://finance.yahoo.com/healthcare/articles/intuitive-surgical-isrg-gets-80-080836311.html
+K|china|It works with a local partner in China. New limits on trade between the two countries could hurt.
+K|tariffs|Import taxes make parts and robots more expensive. It got a part of that money back this year.
+K|ai|This hardly touches it. AI may even make its robots better.
+K|rates_high|It owes almost nothing. Some hospitals may wait longer before they buy a robot.
+K|rates_low|Nothing to worry about here.
+K|rare|Its robots use small magnets, and China controls many of these materials. So far it hasn't reported a real stop.
+K|comp|For years it was almost alone. Now two giants, Medtronic and Johnson & Johnson, sell robots too.
+K|policy|The US government decides what hospitals get for an operation. Lower payments in 2027 could make some of them more careful.
+K|recession|Most operations can't wait. Hospitals may buy fewer new robots.
+K|funding|It made $3.6B of spare cash in 12 months and has almost no debt.
+K|concentration|Many hospitals in many countries use its robots.
+K|valuation|This is the biggest risk. At about 53 times last year's profit there is little room for bad news.
+@FTNT
+B|It Guards Networks|Fortinet sells boxes and software that keep hackers out of the networks of companies.
+B|Growth Got Faster|Sales rose 20% to $2.1B last quarter. New bills sent to customers rose 29%, and that is a sign for the months ahead.
+B|It Earns Really Well|It kept 34¢ of every $1 after running costs. It has $3.8B in cash and little debt.
+R|The Price Ran Away|The stock rose about 155% in 2026. It costs about 66 times last year's profit, and that is a lot.
+R|Many Customers Just Buy New Boxes|Sales of boxes rose 37%. When most of the old ones are replaced, growth can slow down.
+R|Most Boxes Are Built In Taiwan|About 83% of its boxes were made there last quarter. Memory chips are hard to get, too.
+K|china|The weak spot is Taiwan. Most of its boxes are built there, and trouble with China would hurt.
+K|tariffs|Import taxes could make its boxes more expensive. It expects no big effect right now.
+K|ai|Attacks with AI make customers careful, and that helps. But AI data centers also use up the memory chips it needs.
+K|rates_high|It has much more cash than debt.
+K|rates_low|Nothing to worry about here.
+K|rare|This matters little. The bigger problem is that memory chips are hard to get.
+K|comp|Palo Alto, Cisco and others fight for the same customers. It is often the cheaper choice.
+K|policy|New rules about safe networks mostly help it.
+K|recession|Companies may buy new boxes later. But few of them save on protection.
+K|funding|It made $865M of spare cash in three months and can pay for everything itself.
+K|concentration|Thousands of companies use it. A few big resellers handle most of the sales.
+K|valuation|This is the biggest risk. It costs about 66 times last year's profit after a huge jump.
+@MRVL
+B|Chips That Connect Data Centers|Marvell makes chips that move data very fast. It also helps big tech companies to build their own AI chips.
+B|AI Pushes Its Sales|Sales rose 52% to $3.2B last quarter. Sales to data centers rose 75%.
+B|It Expects Even More|For this quarter it plans sales of about $3.9B. It raised its forecast for the next fiscal year again.
+R|A Giant Purchase|It wants to buy Lumentum, a maker of lasers, and pays with new shares. Lumentum's owners would get about a third of the company, and China must agree.
+R|It Needs A Few Big Customers|One customer brought in 22% of its sales last quarter, twice as much as a year ago.
+R|The Stock Jumps Up And Down|In late December 2026 it stood about 51% below its highest price. On December 22nd it fell almost 8% in one day.
+S|News about China and the Lumentum deal, December 2026|https://finance.yahoo.com/markets/stocks/articles/lumentum-sinks-8-marvell-congress-194103906.html
+S|The Lumentum deal, December 2026|https://financefeeds.com/marvell-stock-mrvl-earnings-q3-record-revenue-lumentum/
+K|china|This is a big risk. China has to say yes to the Lumentum deal, and the US wants stricter rules for chips. Many of its chips are also sent to factories there.
+K|tariffs|About 86% of its sales are shipped to Asia. New import taxes on chips could make things harder.
+K|ai|This is the heart of the story. If the big tech companies build fewer AI data centers, sales would fall fast.
+K|rates_high|It owes $5B, and that is fine. But expensive money hurts the price of fast growing stocks.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs special materials for chips and lasers. So far it reports no real stop.
+K|comp|Broadcom is much bigger and builds the same kind of chips. Customers can also move their orders.
+K|policy|The US decides which chips may go to China. A big purchase also needs permission in many countries.
+K|recession|In bad times customers order fewer chips. The big AI orders could be cut too.
+K|funding|It made $776M from its business in three months. But it promised to buy chips for billions of dollars in the next years.
+K|concentration|One customer brings in 22% of its sales, and one company in Taiwan makes all of its best chips.
+K|valuation|It costs about 100 times last year's profit. Investors pay for growth that still has to come.
+@BX
+B|It Invests Other People's Money|Blackstone looks after almost $1.4T. It buys buildings, companies and data centers, and gives loans. It gets a fee for that.
+B|New Money Comes In|Investors gave it $63B in three months.
+B|It Bet On Data Centers|It puts a lot of money into data centers and power for AI. In December 2026 one of its funds finished buying data centers for $5B.
+R|Some Investors Want Out|In December 2026 there were reports that many people asked for their money back from funds that give loans. That can slow down growth.
+R|A Smaller Dividend|It paid $1.12 a share in November 2026, after $1.29 before. The dividend goes up and down with its profit.
+R|Expensive Money Makes Deals Hard|Interest rates in the US jumped in summer 2026. Then it is harder to buy and sell buildings and companies.
+K|china|China is only a small part of what it does.
+K|tariffs|Import taxes can hurt some of the companies it owns. Its own business sells no goods.
+K|ai|It put a lot of money into data centers. That is good while AI grows, and bad if too many get built.
+K|rates_high|Deals get harder and buildings lose value. On the other side, its loans bring in more interest.
+K|rates_low|That would help. Deals get easier when money is cheap.
+K|rare|This doesn't matter here.
+K|comp|Other big investment firms want the same deals and the same investors. Its size and name help.
+K|policy|Rules for funds and taxes on their profits can change. News in December 2026 also said that the US Justice Department is looking at board seats in this industry.
+K|recession|In bad times it sells fewer companies, and its extra income shrinks. The normal fees keep coming.
+K|funding|It works mostly with the money of its investors, and much of that is locked in for years.
+K|concentration|It has many funds and many investors all over the world.
+K|valuation|It costs about 26 times last year's profit. The stock fell about 22% in 2026, but it is still not cheap.

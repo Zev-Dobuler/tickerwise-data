@@ -1,0 +1,279 @@
+@GOOGL
+R|g|Sales Grew 25%|Google's parent company took in $127.6B in three months. It was the 13th quarter in a row with growth of 10% or more.
+R|g|The Cloud Business Doubled|Companies rent computers and AI from Google Cloud. That brought in $30.7B, up 103%, and it kept 36.2¢ of every $1 after running costs, up from 23.7¢ a year ago.
+R|g|Search Is Still The Biggest Part|Ads in Search and similar places brought in $63.3B, up 12%. YouTube ads added $11.2B, up 9%.
+R|m|Profit Fell, But Not Because Of Google|Final profit was $26.5B, down from $35B a year ago. The main reason is that its SpaceX shares lost value. Before that, profit from its own business rose 30%, to $40.6B.
+R|r|More Cash Went Out Than Came In|It spent $51.4B, mostly on computers and buildings for AI. That left it $9.1B short in the quarter. A $5.2B fine from Europe and a growing stock of AI computers it hasn't delivered yet added to it.
+R|m|No Buybacks|It bought back no shares, after $11.5B a year ago. It still has $265.1B in cash and investments it can sell.
+C|It Now Sells Its Own AI Chips|Google used to keep its chips for itself. Now it sells complete AI computers to others. A little of that was in this quarter's sales, and most should come during 2027.
+C|Even More Spending In 2027|It still plans to spend $195B to $205B on computers and buildings in 2026, and "significantly" more in 2027. The number comes on the next call.
+C|Cloud Will Keep A Little Less|It doesn't have enough computers for all customers, so it started renting some from other companies. That costs more and will lower what the cloud business keeps in the next months.
+C|The Gemini App Has 1 Billion Users|Google calls it the fastest-growing product in its history. It also launched its new Gemini 4 AI models.
+C|A Full Order Book|Cloud customers have signed for $561B of future work. It expects a bit more than 55% of that to turn into sales within two years.
+C|What Analysts Worried About|Search is growing more slowly than the quarter before, and nobody outside knows how much Google earns on the AI computers it sells. Five of the questions touched one of these two.
+D|Barclays|When you sell one of your AI computers, how much counts as sales, and how much do you keep?|That it doesn't share numbers for single products. Then it explained how the orders, the stock and the payments follow each other.|This is a new and big business. Without the numbers, you can't see if it earns as much as renting out computers.
+D|Bernstein|How fast did the cloud business grow without the AI computers it sold?|That growth without them was again very strong. No number.|103% is a huge number. It would help to know how much of it comes from selling machines once.
+S|One straight answer: JPMorgan asked why Search slowed down. Google gave the reasons in order: currency moves were the biggest, then weaker ads from Asian online shops after a new European import rule, then a comparison with the soccer World Cup.
+W|$195B to $205B for computers and buildings in 2026|Still the plan|g|On Track
+N|$195B to $205B for computers and buildings in 2026, and significantly more in 2027
+N|A bit more than 55% of the $561B in cloud orders turned into sales within two years
+N|Most sales of its own AI computers come during 2027
+G|Kept of every $1 in the cloud business after running costs, against a year ago|23.7¢|36.2¢|g
+G|Spent on computers and buildings, against a year ago|$24B|$51.4B|m
+G|Buying back its own shares, against a year ago|$11.5B|Nothing|m
+G|Long-term loans, against a year ago|$21.6B|$125.1B|r
+E|What did not change: it still says its spending will earn clearly more than the money costs.
+OK|5|questions from JPMorgan, Morgan Stanley, Barclays, Bank of America and Bernstein
+@AMZN
+R|g|Sales Grew 12%|Amazon sold $201.9B. Prime Day was moved to an earlier quarter this year. Without that move, growth would have been about 4 points higher.
+R|g|The Cloud Grew 39%|AWS, which rents out computers and AI, brought in $46B. It has now sped up for six quarters in a row and grows faster than at any time in nearly five years.
+R|g|The Cloud Earns Most Of The Money|AWS made $17.8B of the $28.1B in operating profit. It kept 38.7¢ of every $1 after running costs.
+R|g|Its Best Profit Share Ever|The whole company kept 13.9¢ of every $1 after running costs. The stores kept much less: 7.7¢ in North America and 3.7¢ in the rest of the world.
+R|m|Ads Grew 12%|They brought in $19.6B. That is slower than before, mostly because of the earlier Prime Day.
+R|r|A Lot More Went Out Than Came In|It spent $77.3B on computers, buildings and equipment in three months. Its business brought in $42.4B of cash.
+C|A Very Big Promise For AWS|Amazon believes AWS can grow more than 40% in 2027 and again in 2028, and reach a trillion dollars of sales a year in 5 to 10 years. Today it runs at $184B a year.
+C|Spending Goes Up Again|About $220B in 2026, most of it for AWS, and "meaningfully more" in 2027.
+C|Orders Are Piling Up|AWS customers have signed for $578B of future work, more than twice as much as a year ago.
+C|Fresh Food Brings People Back|Groceries and everyday items grew about three times faster than the rest of the store and are now about half of all items sold.
+C|Satellite Internet Starts Soon|Its service, Amazon Leo, should start this year. Until then it is a cost and holds profit down.
+C|What Analysts Worried About|How much money it takes to grow this fast, and whether AWS can keep earning so well when more of it is AI.
+D|JPMorgan|How much will you have to spend to grow AWS by 40% a year?|That it's meaningful, that this is a once in a lifetime opportunity, and that Amazon can pay for it. No number.|Spending is already higher than the cash that comes in. How long that lasts decides how much Amazon has to borrow.
+D|Evercore|Will AWS keep earning this much on every $1 over the next two years?|That it gives no forecast for that. It named reasons for both directions, and said AI earns less than the older cloud business.|AWS makes most of Amazon's profit. A small change here moves everything.
+D|Evercore|How many Prime homes can already get fresh food with their order?|How much more those customers buy. Not how many homes there are.|It would show if this is a big business already or a promising test.
+S|One straight answer: Bank of America asked if expensive fuel is in the forecast. The finance chief said yes, and that it will cost a little more next quarter than it did in this one.
+W|About $220B for computers and buildings in 2026|Still the plan|g|On Track
+N|Sales of $240B to $247B next quarter
+N|Operating profit of $28.5B to $33.5B next quarter
+N|Ads growing in the high teens again next quarter
+N|AWS growing more than 40% in 2027 and in 2028
+N|About $220B for computers and buildings in 2026, and meaningfully more in 2027
+G|AWS sales, against last quarter|$42.2B|$46B|g
+G|Kept of every $1 after running costs, against a year ago|9.7¢|13.9¢|g
+G|Spent on computers, buildings and equipment, against a year ago|$35.1B|$77.3B|r
+G|Long-term loans, against a year ago|$50.7B|$173.1B|r
+E|What did not change: the plan to spend about $220B in 2026.
+OK|42.2|46 minus the 3.8 billion that was added in the quarter, both from the call
+@SPCX
+R|g|Sales Grew 161%|SpaceX took in $14.6B, up from $5.6B a year ago. The quarter before it was $7.8B, so it almost doubled in three months.
+R|g|Renting Out AI Computers Took Over|Its AI business, with the Grok chatbot and huge data centers, brought in $7.6B. That is $5B more than three months earlier, and more than half of all sales.
+R|g|Starlink Keeps Growing|Internet from space and government contracts brought in $5.2B, up 69%. It added 1.6 million home customers and now has 13.6 million.
+R|m|Rockets Are The Small Part|The launch business brought in $1.8B, only 6% more than a year ago. It flew 35 times.
+R|g|From Loss To Profit|It made $4.4B, after losing $1.1B a year ago.
+R|r|It Spends Twice What It Brings In|$19.6B went into computers, rockets and satellites. Its business brought in $9.6B of cash.
+C|Starship Reached Orbit|Its giant rocket got there for the first time and dropped off working Starlink satellites. One flight, about half full, did the work of 10 of its older rockets.
+C|A Huge Forecast For Early 2027|It expects $33B to $37B of sales in the first three months of 2027. That would be more than twice this quarter.
+C|And Even More Spending|$35B to $40B this quarter alone, because more data centers are opening. It wants about 10 gigawatts more of computers in 2027. Today it has 1.7.
+C|Musk's Number For The End Of 2027|He said yearly sales could then run at 500 billion to 1 trillion dollars. That is a hope, not an official forecast.
+C|A Merger With Tesla Is Not Certain|Independent directors of both companies are talking. Musk likes the idea but said there is no agreement, and that people who call it certain go too far.
+C|What Analysts Worried About|Where the money, the electricity and the chips for all of this should come from.
+D|J.P. Morgan|How much money do you need to build that many data centers?|Where the money can come from: its own business, loans, suppliers and customers. Not how much.|Spending is already twice the cash that comes in, and it is about to double again.
+D|Morgan Stanley|Did you order the special machines for your own chip factory, and when do they arrive?|He thanked their maker, ASML, and others for delivering faster, and gave his target dates for the factory. No clear yes and no delivery date.|Its chip factory can't start without them.
+S|One straight answer: Goldman Sachs asked who gets the computers. About half are for SpaceX itself and half are rented out, Musk said, and it can move to 60 and 40.
+W|Sales running at $100B a year by December 2026|Still the plan|m|Still Open
+N|$33B to $37B of sales in the first three months of 2027
+N|Sales running at $100B a year, counted from the month of December 2026
+N|2.5 to 3 gigawatts of AI computers by the end of 2026
+N|$35B to $40B of spending on computers, rockets and buildings this quarter
+N|Starship flying every week at some point in the first half of 2027
+G|Sales, against last quarter|$7.8B|$14.6B|g
+G|Starlink home customers, against last quarter|12 million|13.6 million|g
+G|Average Starlink bill a month, against last quarter|About $66|$69|g
+G|Spent on computers, rockets and buildings, against a year ago|$6.9B|$19.6B|r
+E|What did not change: SpaceX still flies almost 90% of everything the world sends to orbit, measured by weight.
+OK|12|13.6 million minus the 1.6 million added in the quarter, both from the call
+OK|66|69 dollars after an increase of 5%, both from the call
+@AVGO
+R|g|Sales Almost Doubled|Broadcom sold $35.4B, up 97%, and more than the $34.8B it had promised.
+R|g|AI Chips Did It|They brought in $22.3B, up 245%. Broadcom designs special AI chips together with a few big AI companies, and it makes the parts that connect them.
+R|g|Software Grew Too|It brought in $8.9B, up 28%. VMware, which helps companies run their own computers, is part of it.
+R|m|All Other Chips Stood Still|Chips for phones, internet boxes and offices brought in $4.3B, 3% more than the quarter before.
+R|g|It Keeps A Lot|Final profit was $15.7B, up from $8.5B a year ago. $13.3B was left as spare cash after all bills.
+R|m|It Now Backs Its Customers' Bills|It promised to step in if two AI customers can't pay for their chips. That was $1.5B at the end of the quarter. In a year it expects about $50B.
+C|A Bigger Forecast For AI|It now expects $125B from AI chips in its 2027 fiscal year. Before, it said $115B. In 2026 it was $58B.
+C|Next Quarter Doubles Again|It expects $38.7B of sales, twice as much as a year earlier. $26B of that should come from AI chips.
+C|It Keeps Less Of Each $1|After making its products it should keep about 71¢ next quarter, down from 73¢. AI chips cost more to make than its other products. Its running costs stay low, so profit still grows.
+C|It Pays Suppliers Early|To get enough chips and memory for 2027 and 2028, Broadcom will pay part of the bill in advance.
+C|More For Owners|The dividend goes up 11%, to 72¢ a quarter, and it may buy back up to $20B of shares by the end of 2027.
+C|What Analysts Worried About|Two things came back again and again: if the forecast for 2028 is still the same, and how much Broadcom keeps when AI gets even bigger.
+D|TD Cowen|Is your forecast of $230B for 2028 still the same, or is it higher now?|"I'm not answering that question." The boss said he had said enough about it.|It is the number many investors count on. Bank of America had asked the same and also got no number.
+D|Melius Research|Will you keep even less of each $1 after next quarter?|That it won't stay the same, that new chips are worth more, and that the forecast is only for one quarter.|AI chips are now most of the sales. How much is left on them decides the profit.
+D|Bank of America|What happens to your plans if the big AI labs earn less than they hope?|That it is careful, and that companies pick the best AI and not the cheapest. It didn't say how much of a slowdown it has planned for.|A few AI companies buy most of these chips, and Broadcom now stands behind the bills of two of them.
+S|One straight answer: Morgan Stanley asked why it feels so sure about 2028. Broadcom follows about 40 data center projects and counts on only about 60% of them being ready.
+W|$34.8B of sales|$35.4B|g|Beat It
+W|$8.7B of software sales|$8.9B|g|Beat It
+W|Keep about 73¢ of every $1 after making its products|73¢|g|Kept It
+W|$115B from AI chips in fiscal 2027|Raised to $125B|g|Better
+N|$38.7B of sales next quarter, $26B of it from AI chips
+N|$125B from AI chips in fiscal 2027
+N|Keep about 71¢ of every $1 next quarter after making its products
+N|About $14B in dividends in fiscal 2027
+G|AI chips, against a year ago|$6.5B|$22.3B|g
+G|Kept of every $1 after making its products, this quarter and next|73¢|71¢|r
+G|Customers' bills it stands behind, now and in a year|$1.5B|About $50B|r
+G|Dividend per share each quarter|65¢|72¢|g
+E|What did not change: it still expects to keep about 66¢ of every $1 after running costs, by its own way of counting.
+OK|6.5|22.3 billion after growth of 245%, both from the call
+@META
+R|g|Sales Grew 26%|Facebook, Instagram and WhatsApp brought in almost all of the $64.6B. 3.64 billion people use at least one of the apps every day.
+R|g|More Ads, And Pricier Ones|It showed 10% more ads and got 14% more money for each one.
+R|r|A $9.9B Legal Bill|It settled with a large group of US states in August. That one bill took operating profit down 37%, to $13B. Without it, profit would have grown 11%.
+R|r|Costs Rose 68%|They reached $51.6B. The legal bill was the biggest reason, then data centers and AI.
+R|m|Fewer People Work There|A bit more than 66,000, 12% fewer than three months earlier, after the job cuts in May.
+R|r|All The Cash Goes Into AI|It spent $33.9B on computers and buildings. Its business brought in $32.8B, so nothing was left. It bought back no shares.
+C|Everything Is About Muse Now|Muse is an AI helper that shops, books and plans for you. More than 10 million people in the US and Canada set it up in six weeks.
+C|Muse Is Expensive To Run|That's why it hasn't started everywhere. Meta wants to make it more than 10 times cheaper to run within a year.
+C|A New Kind Of Share|Every owner gets one extra share without a vote for each share they have. It works like a 2 for 1 split. Meta can later use these shares to raise money, and Mark Zuckerberg keeps control.
+C|Glasses And Headsets Lose Less|This part still loses $18B to $19B in 2026. Next year it should be around $15B.
+C|Next Year Costs More Again|Meta wants to keep investing "aggressively" and expects strong sales growth through 2027. The numbers come on the next call.
+C|What Analysts Worried About|What Muse costs, how it will make money, and how much Meta will spend next year.
+D|Barclays|What does Muse cost you for each user today?|That it has no numbers to share, that it's expensive, and how it wants to make it cheaper.|Meta wants billions of people to use it. If each one costs too much, that becomes a problem.
+D|J.P. Morgan|How much more will you spend in 2027?|That it's too early, and that numbers come on the next call.|This is the biggest question about Meta. In 2026 it already spends up to $145B on computers and buildings.
+S|One straight answer: Evercore asked if Muse will have to make money sooner than Instagram or WhatsApp did. Zuckerberg said yes, somewhat sooner, because it costs so much.
+W|$130B to $145B for computers and buildings in 2026|Now $135B to $145B|m|On Track
+W|More operating profit in 2026 than in 2025|Still the plan, but only without the $9.9B legal bill|r|Changed
+N|Sales of $73B to $76B next quarter
+N|Total costs of $175B to $179B in 2026
+N|$135B to $145B for computers and buildings in 2026
+N|A loss of around $15B on glasses and headsets in 2027
+N|Muse more than 10 times cheaper to run within a year
+G|Kept of every $1 after running costs, against a year ago|40.1¢|20.1¢|r
+G|Spent on computers and buildings, against a year ago|$18.8B|$33.9B|r
+G|Loans and bonds, against a year ago|$28.8B|$83.7B|r
+G|Yearly loss on glasses and headsets, 2026 and 2027|$18B to $19B|About $15B|g
+E|What did not change: ads still bring in $63.1B of the $64.6B.
+OK|6|a month and a half, from the call
+OK|12|66,000 employees, down 12%, from the call
+@TSM
+R|g|Sales Grew 41%|TSMC makes the chips for almost everyone, from Apple to Nvidia. It took in $46.7B, more than the top of its own forecast.
+R|g|AI Is Two Thirds Of It|Chips for AI and big computers brought in 68% of sales and grew 22% in three months. Phones were 21%.
+R|g|It Earns A Lot|It kept 66.4¢ of every $1 after making the chips. Final profit was $23.9B, up from $15.1B a year ago.
+R|m|A Little Less Than Before|Three months earlier it kept 67.7¢. Its newest chips, called 2 nanometer, are still expensive to make. They already brought in 8% of chip sales.
+R|g|A Big Cushion|It has $126B in cash and investments.
+R|m|It Builds Faster Than Ever|It spent $13.8B in three months. Nearly 20 factories are being built around the world.
+C|A Very Strong Year|It now expects sales in 2026 to grow around 44% in dollars. For the next quarter it expects $52.3B to $54.3B.
+C|There Aren't Enough Chips|The boss said demand is still far above what TSMC can make, and that he sees no sign of a slowdown.
+C|Factories Abroad Cost More|Plants in the US, Japan and Germany cost it about 2¢ of every $1 today. In the next few years that grows to 3¢ or 4¢.
+C|It Is Looking At Texas|It sent teams there to study a second US location next to Arizona. It is also talking with a customer about that customer's planned giant factory, Terafab. TSMC would only join if it runs the plant itself.
+C|Cheap Gadgets Are Weak|Products for normal shoppers suffer because parts have become expensive. TSMC says it is being careful with its plans for 2027.
+C|What Analysts Worried About|If TSMC is building too much, how much it will cost, and if its rivals get the newest machines first.
+D|JPMorgan|How much more will you be able to make in the next two years?|"I cannot answer this question right now." Customers keep raising their orders, the boss said.|More factories mean more sales, and also more risk if demand slows down.
+D|UBS|How much will you spend in 2027?|That it's too early for a number, only that 2026 to 2028 will be much higher than the three years before.|In 2026 it is already $60B to $64B.
+D|Stifel|Are you raising prices, and also for orders customers have already placed?|That prices depend on the product, the place and the technology. Neither yes nor no.|Higher prices could pay for the expensive factories abroad.
+S|One straight answer: Macquarie asked if normal processors that help AI are part of TSMC's AI growth numbers. The boss said no, because he can't tell which ones are used for AI.
+W|Sales of $44.6B to $45.8B|$46.7B|g|Beat It
+W|$60B to $64B for factories and machines in 2026|Still the plan|g|On Track
+N|Sales of $52.3B to $54.3B next quarter
+N|Keep 65¢ to 67¢ of every $1 next quarter after making the chips
+N|Sales growth of around 44% in 2026, in dollars
+N|More than twice as many 2 nanometer chips in 2027
+N|Its next generation of chips, A14, in large numbers in 2028
+G|Sales, against last quarter|$40.2B|$46.7B|g
+G|Kept of every $1 after making the chips, against last quarter|67.7¢|66.4¢|m
+G|What factories abroad cost it from every $1, now and in the next years|About 2¢|3¢ to 4¢|r
+G|Final profit, against a year ago|$15.1B|$23.9B|g
+E|What did not change: the plan to spend $60B to $64B in 2026.
+OK|44.6|old forecast, slide 3 of October 15th, 2026
+OK|45.8|old forecast, slide 3 of October 15th, 2026
+OK|41|46.73 against 33.06 billion dollars a year ago, our numbers
+@LLY
+R|g|Sales Grew 39%|Lilly took in $24.4B, almost $7B more than a year ago.
+R|g|Two Drugs Bring In Two Thirds|Mounjaro for diabetes and Zepbound for losing weight sold more than $16B together. That is $6B more than a year ago.
+R|g|The Rest Doubled|Its newer drugs for cancer, the immune system and the brain brought in twice as much as last year.
+R|m|Lower Prices, More Patients|In the US prices fell 7%, but it sold so much more that sales there still grew 34%.
+R|m|Buying Other Companies Cost A Lot|Final profit rose to $6.5B from $5.6B. It would have been much more, but drugs it bought from others cost $4.57 a share.
+R|m|A Little Extra Help|About $900M of the sales were one-time things, such as payments from partners and corrected discounts.
+C|The Forecast Jumped|It now expects sales of $91B to $92B in 2026. Since the start of the year it has raised that number by about $10B.
+C|Medicare Opened The Door|Since July 1st, 2026, a test program lets older Americans get weight drugs. More than half a million people have used it for a Lilly drug, and seven in ten new patients start with Lilly.
+C|The Pill Is Growing|Foundayo is its weight pill. About four in ten people who start a weight pill pick it, and new patients doubled in three months. It should be in all major markets in 2027.
+C|The Next Shot Looks Strong|In a test against Ozempic's active ingredient, people with diabetes lost 20% to 21% of their weight with Lilly's new drug, retatrutide. With the other one it was 9.4%.
+C|What Will Push Against It In 2027|Prices keep falling, and about $2B of one-time sales from 2026 won't come back. Lilly expects more patients to make up for it.
+C|What Analysts Worried About|If this growth can go on, how fast prices fall, and what comes after the weight drugs.
+D|RBC|Will US prices fall as much in 2027 as they did in 2026?|That prices for company health plans stay about the same, and that more patients come from Medicare and Medicaid, where Lilly gets less. No number.|Lilly sells more every quarter, but for a lower price. The price decides how much of the growth is left as profit.
+D|Jefferies|How big could the market of people abroad who pay by themselves become?|That many are willing to pay and that it sees a tremendous opportunity. No size.|These buyers were one of the two big surprises of the year.
+D|Evercore|Could your big breast cancer study end early because of good results?|That it hasn't talked about early checks, and that results come in 2027.|A rival's study was stopped early. For Lilly, this is the biggest chance for that drug.
+S|One straight answer: TD Cowen asked why Lilly's forecasts are always too low. The boss named two things he couldn't know in January: how fast the Medicare program would start, and how many people abroad would pay by themselves.
+W|Sales of $85B to $87B in 2026|Raised to $91B to $92B|g|Better
+W|Profit of $35.50 to $36.50 a share, before one-time costs|Now $35 to $36, because of $4.57 for bought drugs|m|Changed
+N|Sales of $91B to $92B in 2026
+N|Profit of $35 to $36 a share in 2026, before one-time costs
+N|The weight pill Foundayo in all major markets in 2027
+N|Results of the big breast cancer study in 2027
+G|Sales, against a year ago|$17.6B|$24.4B|g
+G|Kept of every $1 after making its products, against a year ago|83.6¢|84.4¢|g
+G|Cost of bought drugs per share, against a year ago|$0.71|$4.57|r
+G|Long-term loans, against a year ago|$40.9B|$47B|m
+E|What did not change: Mounjaro and Zepbound still carry the company.
+OK|85|old forecast $85B to $87B, press release of October 29th, 2026
+OK|87|old forecast $85B to $87B, press release of October 29th, 2026
+OK|35.50|old forecast, press release of October 29th, 2026
+OK|36.50|old forecast, press release of October 29th, 2026
+OK|83.6|84.4 minus 0.8, both from the call
+@WMT
+R|g|Sales Grew 5%|Walmart sold $186.8B. Without currency moves it was 4.4%, more than it had promised.
+R|g|People Order More Online|Online sales grew 23% at Walmart in the US and 30% at Sam's Club. Around a quarter of all its business is online now.
+R|g|The Small Businesses Earn The Money|Ads in the US grew 37% and membership fees 17%. They bring in little next to groceries, but much more of each $1 is left.
+R|m|US Stores Grew 2.9%|Lower prices for some medicines took off more than a point. Without the drug effects, it was 3.6%.
+R|m|Running Profit Up, Final Profit Down|Operating profit rose 16%, to $7.8B, or 5.5% without one-time things and currency moves. Final profit fell to $4.9B from $6.1B, because investments it owns lost value.
+R|r|Fuel Is Expensive|Diesel and transport cost it more than $2B extra this year.
+C|A Better Forecast|It now expects sales to grow 4.9% to 5.2% this fiscal year, and profit per share of $2.84 to $2.89.
+C|Two Memberships For One Price|Since October 20th, 2026, $120 a year buys Walmart+ and Sam's Club Plus together. New members already spend over 80% more online with Walmart than before.
+C|Speed Is The Weapon|It can reach 60% of American homes in 30 minutes or less, and 96% within three hours.
+C|Fewer Price Cuts Than In Summer|About 7,700 products in US stores have a lowered price. In summer it was just over 11,000. That is still more than usual.
+C|A Robot May Do The Shopping|Walmart lets AI helpers from other companies shop in its store. It says it is still learning what that means for its ads.
+C|What Analysts Worried About|If this growth can continue next year, and what costs and AI shopping will do to its profit.
+D|UBS|Can you keep growing sales 4% and profit up to 8% next year?|That profit will grow faster than sales next year too. The numbers come on the next call.|Refunds for import taxes helped this year. They won't come back next year.
+D|Mizuho|Do you want to take restaurant delivery away from today's leaders, or just use your drivers better?|That it is early, that restaurants and customers like it, and that it helps its delivery business. It named no goal.|It already works with over 2,700 restaurants. A serious attack would cost a lot of money.
+D|Truist|How will you protect your ad business when AI helpers do the shopping?|That it is still learning a ton, and that people still want to discover new products.|Ads bring in a lot of Walmart's new profit. An AI helper may not look at ads the way people do.
+S|One straight answer: Barclays asked why costs go up. The finance chief gave numbers: over $2B for fuel and transport, and a part from more online orders.
+W|Sales growth of 3% to 3.75% in the quarter, without currency moves|4.4%|g|Beat It
+W|Sales growth of 4% to 5% this fiscal year|Raised to 4.9% to 5.2%|g|Better
+W|Operating profit growth of 7% to 8.5% this fiscal year|Raised to 8% to 8.6%|g|Better
+N|Sales growth of 4.9% to 5.2% this fiscal year, without currency moves
+N|Operating profit growth of 8% to 8.6% this fiscal year, without currency moves
+N|Profit of $2.84 to $2.89 a share this fiscal year
+N|Sales growth of 4.5% to 5.5% this quarter
+G|Forecast for profit per share this fiscal year|$2.80 to $2.87|$2.84 to $2.89|g
+G|Products with a lowered price in US stores, summer and now|Over 11,000|About 7,700|m
+G|Operating profit, against a year ago|$6.7B|$7.8B|g
+G|Final profit, against a year ago|$6.1B|$4.9B|r
+E|What did not change: online sales in the US have grown 20% or more for 11 quarters in a row.
+@ABBV
+R|g|Sales Grew 10%|AbbVie took in $17.4B, $200M more than it had expected.
+R|g|Two Drugs Carry It|Skyrizi, for skin and gut diseases, sold $5.8B, up 23%. Rinvoq, a pill for similar diseases, sold $2.7B, up 24%.
+R|r|The Old Star Fades|Humira was once the best-selling drug in the world. Cheaper copies took it down another 31%, to $683M.
+R|g|Brain Drugs Grew Almost 20%|They brought in $3.4B, with drugs for depression and migraine, and Botox as a medicine.
+R|r|Beauty Is Weak|Botox for wrinkles, fillers and similar products brought in $1.2B, 2% less. Fillers fell 12%.
+R|g|Much More Profit|Final profit was $4.2B. A year ago it was only $0.2B.
+C|It Raised Its Forecast Again|It now expects sales of about $67.8B in 2026, $800M more than at the start of the year.
+C|A Higher Dividend|It goes up 5.2%, to $1.82 a quarter, from February 2027.
+C|A New Pill For Parkinson's|It is called Juvmo and just started. Medicare will cover it broadly only from 2028, so it will grow slowly at first.
+C|A Win In Court For Botox|The US government wants to set a lower price for Botox. A court ruled for AbbVie one day before the call. The government can still fight that.
+C|No More Giant Deals|It just finished buying Apogee, which works on skin and lung drugs. After that it wants smaller deals, not one like its purchase of Allergan.
+C|What Analysts Worried About|How long Skyrizi and Rinvoq can keep growing like this, and what the government will do to prices.
+D|TD Cowen|How much cheaper will the government make Botox? You must know the number already.|That the law shouldn't apply to Botox at all, and that it won't expect a price while the case is open. It didn't share the number.|Botox as a medicine alone sells more than $4B a year. If AbbVie loses the case, that number matters.
+D|RBC|Will the test with rebates for hospitals help your sales?|That it is too early to put a number on it, and that the program is being abused.|Hospitals get big discounts through this program, and it keeps growing.
+S|One straight answer: Morgan Stanley asked how big the next purchase could be. AbbVie said small additions, not a large deal that changes the company.
+W|Profit of about $3.75 a share, before one-time costs|$3.82|g|Beat It
+W|Sales of about $67.6B in 2026|Raised to about $67.8B|g|Better
+W|More than $1B from its Parkinson's drug Vyalev in 2026|Still on track, with $286M this quarter|g|On Track
+N|Sales of about $67.8B in 2026, and about $18.4B next quarter
+N|Profit of $13.95 to $13.99 a share in 2026, before one-time costs
+N|Sales of $21.8B from Skyrizi and $10.3B from Rinvoq in 2026
+N|A new application for its fast-acting wrinkle shot by the end of 2026
+G|Forecast for sales in 2026|$67.6B|$67.8B|g
+G|Dividend per share each quarter|$1.73|$1.82|g
+G|Loans and bonds, against a year ago|$65B|$80.9B|r
+G|Humira sales, against a year ago|About $980M|$683M|r
+E|What did not change: it still expects $5B from its beauty products in 2026.
+OK|3.75|3.82 minus the 7 cents above the middle of its forecast, both from the call
+OK|67.6|67.8 minus the increase of 200 million, both from the call
+OK|1.73|1.82 before the increase of 5.2%, both from the call
+OK|65|long-term debt 62.97 plus short-term 1.98 billion, our numbers
+OK|80.9|long-term debt 72.23 plus short-term 8.67 billion, our numbers
+OK|980|683 million after a fall of 30.6%, both from the call
+OK|31|30.6%, rounded
+OK|23|22.9%, rounded
+OK|24|24.3%, rounded
+OK|12|11.8%, rounded
+OK|2|1.8%, rounded
+OK|20|19.5%, rounded

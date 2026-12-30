@@ -1,0 +1,232 @@
+@PLTR
+R|g|Sales Almost Doubled|Palantir sells software that helps companies and armies use their own data. It took in $2.31B, up 96% from a year ago. That is its fastest growth since it joined the stock market.
+R|g|American Companies Lead|Sales to businesses in the US grew 148% to $984M. For the first time they passed sales to the US government.
+R|g|The US Government Keeps Buying|Sales to it grew 96% to $953M. Its Maven software for the armed forces now has more than 100,000 users.
+R|m|Abroad It Is Slower|Business customers outside the US brought in $184M. That is 21% more than a year ago, but only 1% more than three months earlier.
+R|g|Half Of Every $1 Is Profit|It kept 47¢ of every $1 after running costs, up from 33¢ a year ago. Profit was $1.13B.
+R|m|New Orders Grew More Slowly|It signed $2.9B of new contracts, 6% more than a year ago. The pile of signed work grew 2% in three months. Sales grew much faster than that.
+C|Own Your AI|The new pitch is that companies should train free AI models on their own data and keep control. Palantir says this is cheaper, and that it often beats the big models for one specific job.
+C|Small Tests Become Big Deals|One company paid $1.6M for a test early in 2026 and now pays about $21M a year. An apparel maker went from $2.5M to $11.5M.
+C|More Demand Than It Can Handle|The chief executive says Palantir doesn't need to win over doubters, because more customers come than it can serve.
+C|The AI Labs Help It|He sees Anthropic, the maker of Claude, as a partner and not a rival: it makes the market bigger. About the future he was less sure and said he doesn't know when the two will compete.
+C|What Analysts Worried About|Only three analysts asked questions. The hardest one: many companies buy AI straight from the labs. Why would they need Palantir in between?
+N|Sales of about $2.65B in the last three months of 2026
+N|Sales of about $8.53B in 2026, or 91% growth
+N|More than $3.559B from American companies in 2026, growth of at least 143%
+N|Between $4.8B and $5B of spare cash in 2026
+G|Growth forecast for 2026 sales, against last quarter|82%|91%|g
+G|Sales to American companies, against a year ago|$397M|$984M|g
+G|Profit, against two years ago|$144M|$1.13B|g
+E|What did not change: it still expects to make a profit in every quarter of 2026.
+OK|82|91% is nine points more than last quarter's forecast, said in the call
+@COST
+R|g|Sales Rose 12.7%|Costco sold $74.4B of goods in 12 weeks. Part of that is expensive gas. Without gas prices and currencies, sales in stores that were already open grew 7.7%.
+R|g|More Visits, Fuller Carts|People came 4.5% more often. They also spent 3% more per visit, without counting gas prices.
+R|g|Members Stay|84.6 million people and businesses pay for a card, 4% more than a year ago. In the US and Canada, 92.4% renew. The fees alone brought in $1.4B.
+R|g|Online Grew Almost 20%|Black Friday was its biggest online day ever. You can now also get same-day delivery through DoorDash and Uber Eats.
+R|m|Profit Looks Better Than It Was|It earned $2.5B, or $5.66 a share, up from $4.50. Tax benefits and returned import taxes helped a lot. Without those extras, profit per share rose 13.6%.
+R|m|A Little Less On Each Sale|Of every $100 of goods it kept $11.23 before its own costs, down from $11.32. Expensive gas lifts sales but brings little profit. Without that effect it was a bit more than a year ago.
+C|Import Taxes Come Back To Shoppers|The US has returned $489M of import taxes to Costco so far. Most of it goes into lower prices, for example on ground beef, coffee and toilet paper.
+C|This Quarter Gets The Bill|It will spend more on lower prices than it gets back. So this effect turns negative now, for one last quarter.
+C|A $13.3B Gift To Shareholders|It paid a special dividend in December. The money no longer earns interest, and that will cost $420M to $470M before tax this fiscal year.
+C|Faster Checkouts|New technology lets each register serve over 10% more people an hour. Shorter lines also free up parking spots.
+C|What Analysts Worried About|Is membership growing too slowly for so many new stores? Will food get more expensive? And was the special dividend the best use of $13.3B?
+D|JPMorgan|How much of the returned import taxes will go into lower prices this quarter?|That it won't go into details. The majority goes back to members, and the refunds added 41¢ a share to profit in the last two quarters.|This is what pushes profit down this quarter, and you can't tell by how much.
+D|UBS|Is there a limit to how much more each member can spend, and is Canada already showing it?|That it sees plenty of room and good engagement. It said nothing about Canada.|If Canada is slowing because members already buy most things there, other countries could follow.
+S|One straight answer: asked why it pays a special dividend and doesn't build more, the chief executive said the plans for stores, staff and technology were checked and paid for first.
+N|33 openings this fiscal year, 5 of them moves to a new building
+N|1,000 stores by the end of fiscal year 2028
+N|About $7.5B for buildings, technology and warehouses this fiscal year
+N|18¢ to 20¢ less profit per share this quarter, because of the special dividend
+G|Paying members, against a year ago|81.3 million|84.6 million|g
+G|US and Canada members who renew, against last quarter|92.3%|92.4%|g
+G|Spent on running the stores, of every $100 of sales, against a year ago|$9.60|$9.21|g
+G|Effect of the returned import taxes on profit per share, last quarter and this one|26¢ more|Negative|r
+E|What did not change: it still plans 33 openings this fiscal year.
+OK|41|$0.41, said in the call
+OK|81.3|84.6 million is 4% more than a year ago
+OK|92.3|92.4% is 10 basis points more than last quarter
+OK|10|double-digit percentage, said in the call
+OK|18|$0.18, said in the call
+OK|20|almost 20%: 19.6% in the call; and $0.20
+OK|26|$0.26, said in the call
+@CVX
+R|g|Profit Almost Tripled|Chevron finds oil and gas and turns them into fuel. It earned $9.9B, against $3.5B a year ago. Expensive oil helped a lot.
+R|m|But Less Than Three Months Ago|Without one-time costs, profit was $1.6B lower than the quarter before. It got less for its oil and shipped less of it.
+R|g|Refineries Did Better|Gasoline and diesel brought more profit, and the refineries handled a record amount of crude oil.
+R|g|Debt Is Going Down|It paid back more than $3B of debt and added more than $4B to its cash in three months.
+R|g|Close To 4 Million Barrels A Day|That is what it pumped, even though several plants were closed for planned repairs. Natural gas set a record.
+C|A Big Plan For Venezuela|It wants to double its production there to about 600,000 barrels a day by 2031, for less than $20 a barrel. The oil itself should pay for the work, not new money from Chevron.
+C|Fields And Plants Get Bigger|Small repairs and better equipment let old plants handle more. One project in Kazakhstan now has 20% more room, and one in the Gulf 33% more.
+C|A Power Plant For Microsoft|It wants to build a gas-fired power plant in West Texas and has a 20-year contract with Microsoft. The final decision, the permits and the loans are still missing.
+C|More Searching For New Oil|It will spend 50% more on looking for oil than in 2025. AI helps to find the spots.
+C|No Shopping At High Prices|The chief executive says history has few great deals that were made when oil cost $100. He sees no gap that it must fill.
+C|What Analysts Worried About|Will Kazakhstan extend the contract for one of its most important fields, and what will it ask for? Can Venezuela be trusted this time?
+D|Morgan Stanley|How are the talks with Kazakhstan going, and when will they end?|That it won't comment on press reports, that the list of open points is shorter and that it sees no red flags. No date.|This is one of its most important fields. The contract has to be renewed.
+D|Goldman Sachs|Is the Bakken, the field in North Dakota that came with Hess, a core business or not?|It praised lower pipeline costs and more flexibility. It never said yes or no.|Companies often sell what is not core.
+D|Wolfe Research|What would it take to grow again in the Permian, its big field in Texas and New Mexico?|That it doesn't want to speculate. For now it wants more cash from the same amount of oil.|The Permian gives about a quarter of its barrels.
+S|One straight answer: asked what oil from Venezuela costs, the finance chief said less than $20 a barrel with everything included, and no major new pipes or plants are needed.
+N|About 600,000 barrels a day in Venezuela by 2031
+N|Spending for 2026 at the low end of its forecast
+N|First electricity from the Texas power plant in 2028, full power in 2031
+N|A paper loss of $3B to $4B in the last quarter of 2026, from changing its contract with Hess Midstream
+G|Profit, against a year ago|$3.5B|$9.9B|g
+G|Production in Venezuela, today and the plan for 2031|About 300,000 barrels|About 600,000 barrels|g
+G|Oil price inside one quarter, lowest and highest|$68|$132|m
+E|What did not change: it wants to raise the dividend steadily and keep buying back shares in good and bad years.
+OK|4|nearly 4 MMbpd, said in the call
+@PANW
+R|g|Sales Rose 39%|Palo Alto Networks protects companies against hackers. It took in $3.44B. Part of the growth comes from companies it bought.
+R|g|Subscriptions Up 66%|Its newer security products now bring in $9.73B a year. That number also includes companies it bought.
+R|g|The Old Core Is Growing Too|Protection for networks and AI grew 20% to $2.3B. Hackers now use AI, and that sends customers its way.
+R|g|A Record For The Bundle|About 170 more customers moved to one big package instead of many small tools.
+R|r|It Keeps Less Of Each $1|By the official rules, only 2.8¢ of every $1 was left after running costs, down from 12.5¢ a year ago. Buying other companies is expensive.
+R|g|Lots Of Cash|$1.9B of spare cash came in, or 56¢ of every $1 of sales.
+C|AI Finds Holes Faster Than People Can Fix Them|New AI models find weak spots every day. Companies can't repair them all in time, and quick repairs caused outages. Palo Alto sells protection that buys them time.
+C|Buying Applied Compute For $4.5B|This young company trains AI for businesses. Palo Alto pays only with its own shares, so every shareholder will own a slightly smaller piece.
+C|Bigger Than Security?|The chief executive said this new business could one day be bigger than everything it does today. It is a bet, and he said so: "if it works".
+C|AI Agents Aren't Paying Yet|Traffic from AI helpers jumped to 9 times what it was. Customers don't pay extra for it yet. He expects that in 6 to 9 months.
+C|What Analysts Worried About|Is the rush for security here to stay, or a short panic? And why does a security company buy an AI company that is so different?
+D|TD Cowen|How much of the jump in firewall orders comes from AI, and how much from replacing old boxes?|It named three reasons: buying before prices rise, new AI data centers and fewer suppliers. No split.|Buying early only moves sales forward. Demand for AI could last.
+S|One straight answer: asked if it already earns money from AI agents in its network business, the chief executive said no. The traffic still fits in what customers have paid for.
+W|Idira, the login security business it bought, to be as profitable as the rest in 18 to 24 months|It expects to need about half that time|g|Better
+N|Sales of $3.53B to $3.55B this quarter
+N|Sales of $14.52B to $14.57B this fiscal year, up 26% to 27%
+N|About 38¢ of spare cash from every $1 of sales this fiscal year
+N|Over $1B a year from Applied Compute's business by fiscal year 2029
+N|Less than $3B for data center equipment through fiscal year 2030
+G|Left from every $1 after making the products, before one-time costs, against a year ago|76.9¢|75.2¢|r
+G|Subscriptions to newer products, against a year ago|$5.9B|$9.73B|g
+G|Profit per share, against a year ago|47¢|57¢|g
+E|What did not change: it can still buy back up to $1B of its own shares until December 2027.
+OK|76.9|75.2% is 170 basis points less than a year ago
+OK|5.9|$9.73B is 66% more than a year ago
+OK|47|$0.57 is 21% more than a year ago
+OK|57|$0.57, said in the call
+@KO
+R|g|People Drank 5% More|Coca-Cola sold 5% more drinks around the world, helped by the soccer World Cup and good weather.
+R|g|Sales Up 7%|That is without currencies and businesses it sold. In total it took in $13.4B.
+R|m|Prices Helped Only A Little|It raised prices, but more people bought cheaper packs or live in cheaper countries. Together, price and mix added 1%.
+R|m|No Growth In The Number Of Drinks In North America|People there drank as much as a year ago. July 4th fell into the quarter before, and Topo Chico was missing. It got better each month.
+R|g|Profit Per Share Up 11%|It earned 91¢ a share before one-time items. 2 of the 11 points came from currencies.
+R|g|Plenty Of Cash|$11.4B of spare cash came in during nine months, more than last year.
+C|India Is Racing Ahead|Each of its 10 biggest brands there grew by more than 10%. Japan drank less because of bad weather and careful shoppers.
+C|Cheap And Fancy At The Same Time|It sells small, cheap packs to people who must save, and pricier drinks like smartwater to the others.
+C|Restaurants Are Weak|People eat at home more often to save money. The finance chief expects that to continue into 2027.
+C|Waiting For A Tax Judgment|It has a big fight with the US tax office. It expects a decision in the coming months and is saving cash so that it can live with the worst case.
+C|A Smaller Company On Paper|It is selling its big bottling business in Africa. In 2027 that takes away about 8% of sales but only 2% of profit per share.
+C|What Analysts Worried About|This summer was very strong. How can it beat that next year? And who carries the higher costs, the bottlers or the shoppers?
+D|JPMorgan|Bottlers want to use up what they have in storage. How much will that hurt sales this quarter?|That it is hard to predict and that this is the best information it has. No number.|It is one reason why the last quarter of the year can look weak.
+D|Deutsche Bank|How are the bottlers doing with higher costs, and will that change prices or budgets?|That they plan together, buy together and find it manageable. It said nothing about how much the bottlers earn.|The bottlers carry most of the higher costs. If they suffer, prices rise or advertising shrinks.
+S|One straight answer: asked if its outlook for 2027 already includes the big currency moves of the last two days, the finance chief said the short answer is no.
+N|Sales growth of at least 5% in 2026, without currencies and sold businesses
+N|Profit per share growth of at least 11% in 2026
+N|At least $13B of spare cash in 2026
+N|A forecast for 2027 in February
+G|Left from every $1 after making the drinks, against a year ago|61.5¢|63.2¢|g
+G|Selling days in the last quarter of 2026, against a year ago|Normal|6 fewer|m
+G|Currencies and profit per share, 2026 and 2027|3% help|A slight drag|r
+E|What did not change: over the years it wants to grow 2% to 3% from more drinks and 2% to 3% from better prices.
+OK|91|$0.91, said in the call
+OK|10|double digits, said in the call
+@PG
+R|g|Sales Grew 4%|Procter & Gamble makes Pampers, Tide, Gillette and Crest. All 10 of its product groups grew, and most of the growth came from selling more, not from higher prices.
+R|g|The US Is Back At 3%|More than 70% of its biggest US store chains now sell the same share of P&G products or a bigger one. A year ago it was less than 10%.
+R|g|China Grew 8%|Pampers rose almost 50% there, partly because a rival had trouble. The face cream brand SK-II rose 12%.
+R|r|It Keeps Less Of Each $1|49.8¢ was left after making the products, down from 51.4¢. Oil, shipping and more advertising cost more.
+R|m|Profit Barely Moved|It earned $2 a share before one-time costs, 1% more than a year ago.
+R|g|$3.9B For Shareholders|$2.6B in dividends and $1.3B for buying back shares, in three months.
+C|Expensive Oil Hurts More Now|Plastic, energy and trucks will cost it about $1.4B more after tax this fiscal year. Three months ago it expected $400M less.
+C|Don't Expect 4% Every Time|The finance chief said the strength is real but won't be a straight line. He expects about 3% for the first half of the fiscal year.
+C|Prices Will Go Up, With Something New|It plans to raise prices together with better products. He called the balance very fragile.
+C|This Quarter Is The Hard One|The goods sold now were made with expensive oil. There is little time to react, while the months after that leave more room.
+C|What Analysts Worried About|Oil and prices, again and again. And why is the forecast so careful when everything seems to be going well?
+D|Bank of America|Can it still reach at least the middle of its profit forecast?|That it is confident to land in the range. Where in the range, it needs more time to know.|The low end means no profit growth at all this fiscal year.
+D|JPMorgan|Will it talk with stores about higher prices, and is that already in the forecast?|That it can't and won't announce prices.|Higher prices are one of the main ways to pay for expensive oil.
+S|One straight answer: asked when the higher costs arrive, the finance chief said this quarter, because it was produced with oil at $100. There is little time to react.
+N|Sales growth of 1% to 3% this fiscal year, without currencies and sold businesses
+N|Profit per share of $6.89 to $7.11, before one-time costs, or zero to 3% more
+N|More than 80% of big US store chains with a steady or growing share by the end of December
+N|About $15B for shareholders this fiscal year
+G|Extra costs this fiscal year for each share, against last quarter's forecast|56¢|79¢|r
+G|Product groups and countries that hold or win customers, of the 50 biggest, against early 2026|25|29|g
+G|Growth of the whole US market for its products, against last quarter|2%|3%|g
+E|What did not change: its forecasts for sales, profit and cash are the same as in July.
+OK|56|$0.56, said in the call
+OK|79|$0.79, said in the call
+@GE
+R|g|Orders Jumped 49%|GE Aerospace makes and repairs jet engines. Airlines and armies ordered far more than a year ago, and over $170B of work is waiting.
+R|g|Sales Up 18%|That is its own count, without some extras. Repairs and parts for passenger jets grew 17%.
+R|g|Profit Up 30%|It made $3B from its business before one-time costs and kept 22.5¢ of every $1, about 2¢ more than a year ago.
+R|g|More New Engines|Deliveries for passenger jets rose 8%. Engines for big long-distance planes rose more than 50%.
+R|m|The Army Side Is Slower|Engines and parts for defense grew 7%, with 18% more orders.
+R|m|Cash Was $2B|That is good, but profit grew faster. For nine months, spare cash is up 13% to $6.7B.
+C|Old Engines Fly Longer|New planes are missing, so airlines keep old ones. Only 1.5% to 2% of its most common older engine will retire this year. In January it expected more.
+C|Expensive Fuel Hasn't Hurt Yet|Airlines trim schedules a little, but fewer planes are parked. For 2027 it counts on flights that already happened: those engines need repairs anyway.
+C|A Part For The Biggest Engine|It has delivered engines for Boeing's new 777X with an improved seal since August. The US aviation agency still has to approve it. GE hoped for the end of 2026.
+C|Parts Are Still Late|It gets more material every quarter, but demand grows even faster. Late deliveries of spare parts went up slightly.
+C|Three Years Of Growth In One|It will pass its cash goal for 2028 already in 2026 and come close to its profit goal.
+C|What Analysts Worried About|Oil costs over $100 a barrel. What if airlines run out of money? And what happens when the old engines do retire?
+S|One straight answer: asked about 2027, the finance chief said losses on the new 777X engine will grow by about $300M and that it will still keep as much of each $1 as in 2026.
+N|Profit per share of $8 to $8.10 in 2026, before one-time costs
+N|Spare cash of $9.1B to $9.4B in 2026
+N|Growth of a bit more than 10% in 2027 for repairs and parts for passenger jets
+N|Approval of the improved seal for the 777X engine by the end of 2026
+G|Sales growth forecast for 2026, against last quarter|High teens|19% to 20%|g
+G|Middle of the profit per share forecast for 2026, against last quarter|$7.75|$8.05|g
+G|Older engines that retire this year, forecast in January and now|2% to 3%|1.5% to 2%|g
+E|What did not change: it still expects $1.6B to $1.7B of profit from defense in 2026.
+OK|7.75|middle of $8 to $8.10 is $8.05, and that is $0.30 more than before
+OK|8.05|middle of $8 to $8.10
+OK|10|low double digits, said in the call
+OK|100|Brent at $111, said in the call
+@MRK
+R|m|Sales Grew 5%|Merck makes medicines and vaccines for people and animals. It took in $18.1B. About $550M came early, because customers bought ahead.
+R|g|Keytruda Still Leads|This cancer medicine brought in $8.6B, up 6%. That is almost half of all sales. The new quick injection made $830M of it.
+R|g|The Lung Medicine Almost Doubled|Winrevair, for high blood pressure in the lungs, brought in $694M, up 94%.
+R|g|Gardasil Recovered|The vaccine against HPV grew 14% to $2B. A big order from the US health agency helped.
+R|r|Costs Grew Faster Than Sales|Research, selling and one deal cost $7.4B, 12% more. Profit fell from $5.8B to $5.1B.
+R|m|Animal Medicine Up 3%|Products for pets grew 6%, those for farm animals 2%.
+C|2027 Is A Year Of Spending|Sales should grow a little, and costs faster than that. Cheaper copies of older medicines take away more than $2B.
+C|A Hill, Not A Cliff|Keytruda will lose its patent. The finance chief expects only a small and short dip in sales, because new medicines take over.
+C|A Cancer Vaccine That Works|With Keytruda, the vaccine it develops with Moderna kept skin cancer from coming back better than Keytruda alone. Now it must be approved.
+C|A Court Stopped The Injection In Six Countries|Because of a patent fight it can't sell the Keytruda injection in Italy, France, the Netherlands, Belgium, Denmark and Ireland for now. It calls the effect small.
+C|A Higher Goal For The 2030s|It has talked about a chance for $70B of sales by the middle of the 2030s and now expects to raise that number.
+C|What Analysts Worried About|What comes after Keytruda? And how much profit is left in 2027 if it spends this much?
+D|TD Cowen|How much did Lipfendra, its new cholesterol pill, sell, and how many packs were given away free?|That it had more than 11,000 prescriptions, and that coupons lower sales for now. No sales and no share of free packs.|It is one of the medicines that should replace Keytruda. Prescriptions alone don't bring in money.
+S|One straight answer: asked how much was only early buying, the finance chief split it up. $200M is Keytruda, $50M is Winrevair and $300M is vaccines, and it will be missing later.
+N|Sales of $66.8B to $67.3B in 2026
+N|Profit per share of $2.77 to $2.82 in 2026, including the cost of big deals
+N|Modest sales growth in 2027
+N|30% to 40% of US Keytruda patients on the quick injection by the end of 2027
+G|Profit, against a year ago|$5.8B|$5.1B|r
+G|Winrevair sales, against a year ago|$358M|$694M|g
+G|Tax rate, this quarter and the forecast for all of 2026|10.9%|32% to 33%|r
+E|What did not change: it still plans to buy back about $3B of its shares in 2026.
+OK|358|$694M is 94% more than a year ago
+@HD
+R|g|Sales Rose 4.9%|Home Depot took in $43.4B. Part of that comes from companies it bought.
+R|g|Best Growth In Four Years|Stores that were already open sold 2.2% more. September was strong, October weaker.
+R|m|Higher Bills, Slightly Fewer Customers|Each purchase was 3% bigger, and the number of purchases fell 0.5%. About half of the increase was higher prices.
+R|g|Online Up 13%|Next-day delivery for important products now reaches almost 85% of Americans, up from almost 60%.
+R|r|It Keeps Less Of Each $1|32.8¢ was left after buying the goods, about half a cent less than a year ago. Fuel, metals and plastics cost more, and the companies it bought earn less.
+R|m|Profit Per Share Up 3%|It earned $3.86 a share, without a cost that exists only on paper.
+C|A New Boss|Richard McPhail, until now the finance chief, took over as chief executive on November 23rd, 2026. Ted Decker stays as chair.
+C|People Fix, They Don't Rebuild|Customers do small repairs. Few homes are being sold, and that has been so for four years. The growth comes from winning customers from rivals.
+C|Roofs Are The Weak Spot|SRS, the supplier for roofers that it bought, had a second year with few storms. So it grows more slowly than planned, and prices there are under pressure.
+C|High Mortgage Rates Hurt|The new boss said plainly that rising rates put pressure on customers and on the company. The first weeks of November still went as planned.
+C|What Analysts Worried About|It sells more but keeps less. Is that temporary, or will it go on in 2027?
+D|JPMorgan|Is the share of each $1 that it keeps this year the right starting point for 2027?|It explained why the number is lower this year. It didn't answer for 2027.|A small change here moves profit a lot, because sales are so big.
+D|Barclays|How much has it saved so far by combining SRS with the rest, and where can we see it?|That roofing is under heavy pressure and that SRS should earn more in the long run. No number.|Savings are one reason to put two companies together. Without a number, you can't check them.
+S|One straight answer: asked if profit can grow when stores grow only a little, the new boss said they need about 3% growth before costs rise more slowly than sales. This year it expects 1.4%.
+N|Sales growth of about 4.5% this fiscal year
+N|Growth of about 1.4% this fiscal year in stores that were already open
+N|Profit per share about 2% higher this fiscal year, without costs that exist only on paper
+N|About 15 new stores and 40 to 50 new SRS branches this fiscal year
+W|SRS to grow by around 5% this fiscal year|Cut to a small increase|r|Cut
+G|Left from every $1 after running costs, against a year ago|12.9¢|12.6¢|r
+G|Americans within reach of next-day delivery for important products, against three months ago|Almost 60%|Almost 85%|g
+G|Goods waiting in stores and warehouses, against a year ago|$26.2B|$27.6B|m
+E|What did not change: customers still avoid big rebuilds and spend on repairs and maintenance.
+OK|26.2|$27.6B is about $1.4B more than a year ago
+OK|5|mid single digits, said by the analyst and confirmed in the call

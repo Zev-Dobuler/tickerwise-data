@@ -1,0 +1,229 @@
+@BTI
+R|g|Sales Grew 2.9%|British American Tobacco sells cigarettes like Lucky Strike and Newport, and newer things to get nicotine without smoke. These are the first six months of 2026, without currency swings.
+R|g|Pouches Are The Star|Velo, a small nicotine pouch that people put under the lip, grew 66%. In the US its newest version, Velo Plus, grew more than 200%.
+R|m|Smoke-Free Is Still The Small Part|Products without smoke bring in 19.8% of its sales. The rest is mostly cigarettes.
+R|r|Fewer Cigarettes|It sold 4.7% fewer of them. Higher prices more than made up for it, so cigarette sales still grew 2.1%.
+R|r|Heated Tobacco Shrank|Sales of its glo device fell almost 12%. Rivals sell cheaper ones, above all in Japan.
+R|g|It Keeps A Lot|Before interest and taxes, it kept about 43.7p of every £1.
+C|A Better Second Half|It expects profit to grow faster from July to December. The US should slow down a bit, and other countries should do better.
+C|The US Got A Lift That Won't Repeat|US cigarette sales grew 5%. About 2 points came from shops filling up their shelves, and that goes away in the second half.
+C|Flavored Vapes Come Back|New Vuse flavors for adults go to about 25,000 US shops first, and the same number again later in the year. Shops must check IDs.
+C|More Savings|It now wants to save £700 million a year by 2028. The plan costs £950 million once.
+C|What Analysts Worried About|Can US cigarettes keep growing? Why does the world smoke less than expected? And why only the low end of the goals for sales?
+D|Deutsche Numis|How much will the new pouch Velo Max cost, compared with Velo?|That they are not giving any hint about the price.|Rivals sell new pouches too. A low price wins customers but leaves less profit.
+D|Barclays|How much did a US tax refund on cigarettes help sales?|That it was not very meaningful, and that he won't give guidance for the second half.|Without a number nobody can tell how much of the US growth is lasting.
+S|One straight answer: is profit per share really growing only about 4% to 4.5% after currency swings? Yes, said the money boss.
+N|Profit per share grows around the middle of 5% to 8% in 2026, without currency swings
+N|Sales of smoke-free products grow around 15% in 2026
+N|Buy back £1.3 billion of its own shares in 2026
+N|Save £500 million a year by 2027 and £700 million by 2028
+G|Savings goal for 2028|£600 million|£700 million|g
+G|Cigarettes sold in the whole world this year, forecast|2.5% fewer|3% fewer|r
+G|What it keeps before interest and taxes, against a year ago|43.4%|43.7%|g
+E|What did not change: sales and profit from the business should grow at the low end of its goals this year.
+OK|600|700 minus the 100 it added
+OK|43.4|43.7 minus 0.3 points
+OK|15|mid-teens, said in the call
+@RIO
+R|g|Profit Rose 28%|Rio Tinto digs iron ore, copper, aluminum and lithium out of the ground. Before interest, taxes and wear, it earned $14.8B in the first six months of 2026.
+R|g|Copper Was The Winner|Copper profit grew 84%. Prices were high, and its huge mine in Mongolia dug out more.
+R|g|Spare Cash Jumped 75%|That is the money left after it paid for its mines and machines.
+R|g|A Bigger Dividend|Owners get $3.4B for the half year, 43% more than a year ago.
+R|m|Prices Did Most Of The Work|Higher prices added $3.6B to profit. Its own savings and extra digging added $1.2B.
+R|r|Trouble In Utah And Canada|A furnace at its Utah copper plant broke in late June, so some sales move into 2027. A worker also died there this year. The iron mine in Canada dug less than planned.
+C|Many Small Savings|More than 80 projects make the work cheaper. They already brought $870 million, and the boss wants $1.8B a year by the end of 2026.
+C|Copper Is The Future|It wants to dig 1 million tons of copper a year by 2030. Electric cars and data centers need a lot of it.
+C|A New Iron Mine Is Coming|Simandou, a giant mine in Guinea, is more than three quarters built.
+C|Selling What It Doesn't Need|It wants to bring in about $5B this year by selling parts of the business.
+C|What Analysts Worried About|Are the savings lasting or a one-time thing? What about the tax fight in Mongolia? And what do more unions in Australia mean?
+D|Barrenjoey|How much can you still save after 2026?|A long answer about a better way of working. No number.|He promised "significantly" more. Without a number nobody can check it later.
+D|UBS|More workers in Australia join unions. How big is that risk, and how do you handle it?|That it wants to work well together with its people. It didn't say how big the risk is.|The iron mines there are a large part of the business. Strikes would hurt.
+S|One straight answer: will the extra iron ore mines bring better ore? Not much different from today, said the boss. The better ore comes later, from Rhodes Ridge.
+W|Save $650 million|$870 million by the end of June|g|Beat it
+N|Savings worth $1.8B a year by the end of 2026
+N|About $5B from selling things in 2026
+N|1 million tons of copper a year by 2030
+N|Spend up to $11B a year on mines and machines in 2026 and 2027, then $10B
+G|Savings, the promise and what came|$650 million|$870 million|g
+G|Dividend for the half year, against a year ago|$2.4B|$3.4B|g
+E|What did not change: it pays out half of its profit in the middle of the year.
+OK|2.4|3.4 divided by 1.43
+@MCK
+R|g|Sales Grew 8%|McKesson brings medicines from the drug makers to pharmacies, hospitals and doctors. It took in $111.0B in three months.
+R|m|It Keeps Very Little|After paying for the medicines, only 3.6¢ of every $1 is left. It lives from huge amounts, so tiny changes matter.
+R|g|Profit Grew 10%|It earned $1.2B. Each share earned 18% more by its own count, also because there are 6% fewer shares.
+R|g|Weight Loss Drugs Bring A Lot|The new medicines for weight loss and diabetes brought $16B of sales, 26% more than a year ago.
+R|g|Cancer Care Grows Fast|The part that serves cancer doctors and other specialists grew 24%, to $15B.
+R|r|Medical Supplies Are Weak|Profit from gloves, tests and other supplies for doctors fell 10%, though sales grew 5%.
+C|It Raised Its Forecast Again|It now expects to earn $45.60 to $46.40 per share this fiscal year. That is 17% to 19% more than last year.
+C|CVS Stays|The big pharmacy chain signed again. The new deal runs through June 2032.
+C|A $2.25B Purchase|It bought Precision Medicine Group, which helps drug makers test new cancer drugs.
+C|Care At Home|It wants to pay about $1.4B for 49% of Option Care Health, a company that gives infusions at home. The deal still needs approvals.
+C|What Analysts Worried About|Can the drug delivery part keep growing this fast? And what happens if Washington changes the rules for hospital discounts?
+D|Barclays|Many cheaper copies of biotech drugs come out soon. What does that do to your profit?|Long answers about the two deals. Nothing about the copies.|New copies can help or hurt what McKesson earns on each package.
+D|UBS|Your long-term goal looks far too low. What would have to go wrong to grow that slowly?|That the goals are for the long term and say little about single years.|Nobody named one thing that could slow it down.
+S|One straight answer: would new rules for hospital discounts hurt? The money boss doesn't expect any big effect on its business.
+N|Earn $45.60 to $46.40 per share in the fiscal year that ends in March 2027
+N|Buy back about $5B of its own shares this fiscal year
+N|Precision Medicine Group adds $1.60 to $1.80 per share by the end of its third year
+G|Profit per share this fiscal year, forecast|$44.20 to $45.00|$45.60 to $46.40|g
+G|Sales, against a year ago|$103.2B|$111.0B|g
+G|Profit from medical supplies, against a year ago|$250 million|$225 million|r
+E|What did not change: the long-term goal is still 13% to 16% more profit per share each year.
+OK|103.2|103.15 rounded
+OK|111.0|110.96 rounded
+OK|250|225 divided by 0.90
+@BBVA
+R|g|Profit Rose 17%|BBVA is a big Spanish bank, and Mexico brings in the most. It earned about $3.5B in three months, against $3.0B a year ago.
+R|g|A Record Nine Months|Since January it earned €9.66 billion. That is more than ever before in nine months.
+R|g|It Lends A Lot More|Loans grew 12% in Mexico and 7.3% in Spain.
+R|g|Customers Rarely Fail To Pay|About 2.6% of its loans are in trouble. That did not change in the quarter.
+R|r|Turkey Is Harder|Rates there stayed high for long, so more people can't pay back. Bad loans cost more than the bank had planned.
+R|m|Its Safety Cushion Shrank|The money a bank must hold back fell from 12.41% to 12.21% in three months. It used some to lend more, and markets moved against it.
+C|Better Goals|It now expects to earn more than 21% a year on its owners' money, on average.
+C|Mexico Has Hit Bottom|Falling rates had squeezed what it earns per loan there. The boss thinks that is over now.
+C|Italy Works|Its online bank in Italy reached 1 million customers in five years. Germany passed 100,000 after about a year.
+C|Owners Get Cash|It paid a record interim dividend of €0.37 per share and is buying back €2 billion of shares.
+C|What Analysts Worried About|Savings in Spain cost the bank more. Is it paying for that growth? And is it lending too much to data centers?
+D|CaixaBank|Will growth in Spain's lending income be at the low or the high end of your goal?|"Our guidance is our guidance." And that they are positive.|Spain missed what some had hoped for this quarter, so the difference matters.
+D|JB Capital|How much should we expect from trading in Spain now?|That he can't say, because it jumps around too much.|Trading was the weak spot in Spain this quarter.
+S|One straight answer: is a lack of savings holding back new loans? No, said the boss. It has many other ways to get money.
+N|Earn more than 21% on its owners' money
+N|Loans in Mexico grow more than the 10% it had planned for 2026
+N|About €1 billion of profit in Turkey in 2026, maybe a bit less
+N|€36 billion for owners from 2025 to 2028
+G|Safety cushion, June and September|12.41%|12.21%|r
+G|Profit, against a year ago|$3.0B|$3.5B|g
+G|Cost of bad loans in Turkey, plan and now|2.2%|2.55%|r
+E|What did not change: it wants to keep a safety cushion of 11.5% to 12%.
+OK|2.2|220 basis points
+OK|2.55|255 basis points
+OK|3.0|2.96 rounded
+@ADP
+R|g|Sales Grew 6%|ADP pays the salaries of more than 42 million workers for 1.1 million companies. It took in $5.5B in three months.
+R|g|Profit Grew 11%|It earned $1.1B. That is about 20¢ of every $1.
+R|g|It Earns On Money That Waits|Companies send the salaries a little early. ADP earns interest until payday, and that grew 15%.
+R|g|Clients Hire A Bit|Its clients have 2% more people on the payroll than a year ago. That was better than ADP expected.
+R|m|Some New Sales Came Slowly|After a strong spring, new contracts from companies in many countries started softer.
+C|It Raised Its Forecast|Sales should now grow about 6% this fiscal year, and profit per share 10% to 12%.
+C|AI Helps The Service Team|A new AI helper called The Zone reached 60% of the service workers. Small clients already call for help less often.
+C|A Bank Joins In|PNC puts ADP's payroll inside its own online banking. More banks could follow.
+C|The Job Market Is Calm|Companies hire slowly, but they also fire few people. The money boss sees no big change.
+C|What Analysts Worried About|Will clients pay extra for AI? And why does ADP not promise more profit after such a good start?
+D|BMO|How much money from the new AI tools is in this year's forecast?|Many ways to charge for them. No number.|AI costs money first. Nobody can see yet if it brings any in.
+D|Jefferies|Are new contracts on the way to 4% or to 7% growth?|That 4% to 7% is right for the full year, and that they don't talk about single quarters.|A slow start means more must come in the second half.
+S|One straight answer: is the job market freezing, with no hiring and no firing? "No, I wouldn't agree with that", said the money boss.
+N|Sales grow about 6% in the fiscal year that ends in June 2027
+N|Profit per share grows 10% to 12%
+N|All sellers in North America work with the AI helper by the end of the fiscal year
+N|$1.59B to $1.61B of interest on client money
+G|Growth in workers on client payrolls, forecast|0% to 1%|About 1%|g
+G|Interest on client money, forecast|$1.54B to $1.56B|$1.59B to $1.61B|g
+G|Service workers with the AI helper, June and September|48%|60%|g
+E|What did not change: it expects to lose a few more clients than last year, 0.1 to 0.3 points.
+OK|1.54|1.59 minus the 50 million it added
+OK|1.56|1.61 minus the 50 million it added
+OK|20|1.125 divided by 5.491
+OK|0.1|10 basis points
+OK|0.3|30 basis points
+OK|5.5|5.49 rounded
+@UBER
+R|g|Sales Grew 10%|Uber took in $14.8B in three months. What people spent on its apps grew more than 20%, for the fifth quarter in a row.
+R|g|The Business Earns More|Before interest and taxes it earned $1.45B, 30% more than a year ago.
+R|m|Final Profit Was Small|Only $512 million was left at the end, against $6.6B a year ago. This number jumps around a lot, so look at the line above.
+R|g|Food Is Faster Than Rides|Orders on Uber Eats grew 23%. Groceries and other shops now sell at a pace of $15B a year and grow 40%.
+R|r|Not Enough Drivers|Rides grew less than Uber had hoped. In countries like Brazil and India fuel got expensive, and fewer people wanted to drive.
+R|g|A Record Pile Of Cash|It made $10.4B of spare cash in 12 months.
+C|Drivers Get More Money|Uber moves discounts from riders to drivers. The boss says some rides can get more expensive. In October more people drove again.
+C|Cars Without Drivers|It expects about 700 fully driverless cars on its app by the end of 2026 and more than 2,000 a year later.
+C|Fewer Purchases Next Year|After several deals it wants to put them to work first. Money goes to growth, driverless cars and buying back shares.
+C|AI Helpers Hardly Order Yet|In Halloween week, people made around 320 million trips and orders. AI helpers placed about 500 food orders and four rides.
+C|What Analysts Worried About|Why are drivers missing in more countries? And who pays for all the driverless cars?
+D|Goldman Sachs|How much of its own money will Uber put into driverless cars?|That they aren't ready to say a lot. For now it is limited, and later others should pay.|Uber has talked about up to $10B for this. Cars nobody wants to finance would stay with Uber.
+D|Wells Fargo|Do rides suffer in the Texas cities where many driverless cars already run?|A good word about California. Nothing about Texas.|Those cities show first if driverless rivals take rides away.
+S|One straight answer: does a merger of DoorDash and Instacart hurt? "I do not think it is going to affect us too much", said the boss.
+N|What people spend on its apps grows 18% to 22% in the last quarter of 2026
+N|About 700 fully driverless cars by the end of 2026
+N|More than 2,000 driverless cars by the end of 2027
+N|Profit per share grows about 37% in the last quarter, by its own count
+G|Sales, against a year ago|$13.5B|$14.8B|g
+G|Earned before interest and taxes, against a year ago|$1.11B|$1.45B|g
+G|Fully driverless cars, end of 2026 and end of 2027|700|More than 2,000|g
+E|What did not change: the forecast for growth has stayed at 18% to 22% for the last couple of quarters.
+OK|14.8|14.77 rounded
+@CRM
+R|g|Sales Grew 13%|Salesforce makes programs that help companies sell and look after customers. It took in $11.6B in three months, more than it had promised.
+R|m|Profit Stood Still|It earned $2.0B, a little less than the $2.1B of a year ago.
+R|g|More Signed Orders|Customers have signed for $33.6B that comes in within the next 12 months. That is 15% more than a year ago, without currency swings.
+R|g|AI Sells|New orders for its AI products grew 180% in a year. The use of its AI work credits grew almost 150% in three months.
+R|m|It Shrank Its Own Shares|It finished a $25B buyback that took away about 14% of the shares. But it borrowed for it, and now pays interest.
+R|r|Some Corners Are Weak|New orders fell in the UK, Japan and Canada. The tools for online shops are still soft too.
+C|A Slightly Higher Forecast|It now expects $46.25B to $46.4B of sales this fiscal year. Next year should pass $50B.
+C|Slack Is On Fire|The office chat app led the quarter. New Slack customers grew 41%. Companies use it as the place where AI helpers and people work together.
+C|Use It Without Opening It|People can now reach Salesforce from ChatGPT, Claude and other AI apps. Personal helpers cost nothing extra. Big company helpers pay for the work they do.
+C|Customers Move Up|In one quarter, the share of users on the most expensive plan rose from 4.4% to 5.7%.
+C|What Analysts Worried About|Why should signed orders grow only 10% next quarter, after 15% now? And does the real growth without purchases go on?
+D|Deutsche Bank|Without counting purchases, will growth speed up again next year?|That they give no forecast for next year yet, but feel very confident.|A part of the growth comes from companies it bought. The rest is what counts.
+S|One straight answer: do customers buy the top plan because of the new AI apps? Very little so far, said the sales chief. They want to get more work done.
+W|Signed orders grow 14%|15%|g|Beat it
+N|Sales of $46.25B to $46.4B in the fiscal year that ends in January 2027
+N|Signed orders for the next 12 months grow about 10% next quarter
+N|$63B of sales in fiscal 2030
+G|Sales, against a year ago|$10.3B|$11.6B|g
+G|Growth in signed orders, now and forecast for next quarter|15%|About 10%|r
+G|Users on the top plan, last quarter and now|4.4%|5.7%|g
+E|What did not change: it still expects spare cash to grow only about 4% to 5% this fiscal year.
+OK|14|15 minus the one point it beat its forecast by
+@LOW
+R|g|Sales Grew 9.3%|Lowe's sells everything for the home and garden. It took in $22.8B in three months. Most of the growth came from companies it bought last year.
+R|g|Its Own Stores Grew Too|Stores and website that were there a year ago sold 1.8% more. People came less often but paid 3.5% more each time.
+R|g|The Website Runs Well|Online sales grew 17.4%. It was the third quarter in a row above 15%.
+R|m|A Refund Helped|It got about $250 million of old import taxes back. That added $0.34 to the $3.10 it earned per share.
+R|r|It Keeps Less|After paying for its products, it kept 32.9¢ of every $1. A year ago it was 34.2¢. Fuel and trucks cost more.
+R|g|Fridges And Washers Sell|Kitchen and laundry machines had their best quarter since 2021.
+C|More Sales, Less Left Over|It raised its sales forecast for the year by about $500 million, to $92.5B. But it expects to keep a little less of it.
+C|The Refund Goes Back|The other two thirds go into better offers and service in the last quarter. So that quarter will look weaker.
+C|Fix, Not Rebuild|Customers replace what breaks, like water heaters, windows and doors. Builders report smaller projects.
+C|Debt First|After two large purchases it wants to bring down its debt in 2027.
+C|What Analysts Worried About|Fuel is expensive. Can Lowe's keep more of each sale again in 2027?
+D|JPMorgan|Will growth get faster or slower in 2027?|That it is too early, and that they talk about it in December.|High rates could slow customers down next year. That was the worry behind the question.
+D|Morgan Stanley|How much must sales grow in 2027 before you keep more of each $1?|"I don't think I am going to take your bait on that one."|This decides how fast profit can grow again.
+D|Goldman Sachs|How is the new online marketplace for other sellers doing?|That they will share more in December. No number.|Other sellers can bring more choice without more goods in the store. Nobody knows yet if it works.
+S|One straight answer: did good weather help? The money boss called it a "non-story". Only October got a small push.
+W|Sales in its own stores about flat|Up 1.8%|g|Beat it
+N|Sales of about $92.5B in 2026
+N|About $12.25 of profit per share in 2026, by its own count
+N|Its own stores sell slightly more in the last quarter than a year ago
+N|Lower debt, back to its goal in 2027
+G|Sales forecast for 2026|$92B|$92.5B|g
+G|Kept from every $1 after paying for products, against a year ago|34.2¢|32.9¢|r
+G|Own stores in the last quarter, forecast|1% down|About flat|g
+E|What did not change: it expects to spend up to $2.5B on stores and technology this year.
+OK|92|92.5 minus 0.5
+OK|34.2|7.116 divided by 20.813
+@SBUX
+R|g|People Came Back|Coffee shops that were open a year ago sold 7.2% more worldwide. In the US it was 7.7%.
+R|m|Total Sales Fell 4%|It took in $9.1B. Starbucks sold most of its China business to a partner, so those sales don't count any more.
+R|g|Profit Jumped|It earned $677 million, against $133 million a year ago.
+R|g|It Keeps More|Before interest and taxes it kept about 14¢ of every $1. That is 4.5¢ more than a year ago by its own count.
+R|g|More Regulars|36 million people used its rewards program in the last 90 days, more than ever.
+R|r|Fewer Own Shops In America|It closed 247 more of its own shops than it opened in North America.
+C|From Repair To Growth|The boss says the rescue plan is now a growth plan. Better service and new drinks and food did the work.
+C|A Year Ahead|It expects to keep 13.5¢ to 14¢ of every $1 this fiscal year. It had planned the low end of that for a year later.
+C|Nicer Shops|It gave more than 1,700 shops a warmer look with better chairs. More than 2,000 follow this year.
+C|The World Opens More Shops|About 1,200 new shops are planned, and 1,100 of them outside North America. China brings about half of those.
+C|What Analysts Worried About|Can sales keep growing after such a strong year? And how fast can it open shops in the US again?
+D|Citi|How much more do the shops sell after they got the nicer look?|That guests love it and that it brings more visits. No number.|It is paying for 2,000 more of them this year.
+D|Citi|Will you hand the shops in Japan to a partner, as in China?|That they always check what is best, and will tell when something changes. Not yes, not no.|Japan and the UK are now most of its own shops abroad.
+D|Evercore|When will the new drive-through technology pay off?|That it is too early to be specific.|About half of the customers use the drive-through.
+S|One straight answer: is it ahead with sales, costs or profit? With all of them, said the boss.
+W|Keep at least 13.5¢ of every $1 by fiscal 2028|Expected already in fiscal 2027|g|Ahead of plan
+N|Shops in North America sell about 4% more in the fiscal year that ends in fall 2027
+N|$3.15 to $3.25 of profit per share
+N|About 1,200 new shops worldwide
+N|Pay about $1B to buy back shares
+G|Kept before interest and taxes, against a year ago|9.5¢|14¢|g
+G|Own shops in North America that sell more than a year before|Less than 50%|More than 80%|g
+G|Total sales next fiscal year, against this one|$37.9B|About 1% less|m
+E|What did not change: it still sees room for about 5,000 more shops in North America.
+OK|9.5|14 minus 4.5 points

@@ -1,0 +1,177 @@
+@ETN
+B|It Brings Power To Data Centers|Eaton makes the equipment that carries and controls electricity. Its sales to data centers in America rose 54% last quarter.
+B|Orders Keep Piling Up|Its open orders for electrical equipment were 46% higher than a year ago. For planes and space they were 33% higher.
+B|A Record Quarter|Sales rose 28% to a record $8.9B. 19 points of that came from its own business and 8 from companies it bought.
+R|It Moves With The AI Trade|If big tech companies build fewer data centers, orders would slow down. The stock already jumps and falls together with chip stocks.
+R|Its Debt Doubled|Its long-term debt grew from $8.8B to $17.8B in nine months. It is also buying more companies.
+R|The Stock Is Not Cheap|It costs more than 33 times last year's profit. In late December 2026 it was still about 24% lower than three months before.
+K|china|It owns 49% of a company in China that makes equipment for power lines. Trouble with China would hurt, but it is not the heart of the business.
+K|tariffs|Import taxes make metals and parts more expensive. Eaton makes and sells in many countries, and that helps.
+K|ai|This is the biggest risk. A large part of its growth comes from data centers for AI. If that stops, orders slow down.
+K|rates_high|It has $18.5B of debt. Customers may also wait with new buildings when money is expensive.
+K|rates_low|Nothing to worry about here. Cheap money helps people to build.
+K|rare|It needs a lot of metal, and some parts come from only one supplier. When something is missing, prices go up.
+K|comp|Other large companies sell similar equipment. But demand is so strong that there is work for all of them.
+K|policy|Rules about trade and power grids can change its costs. It works in many countries, so no single rule decides.
+K|recession|Fewer buildings and machines would mean fewer orders. The big pile of open orders gives it time.
+K|funding|It had $3.8B of spare cash in the last 12 months. That is enough to live well with its debt.
+K|concentration|In 2025 six large customers brought in 22% of the sales of its American and worldwide electrical business. That is a lot, but not one single customer.
+K|valuation|The stock costs more than 33 times last year's profit. A small disappointment could push the price down a lot.
+@PLD
+B|The Landlord Of Online Shopping|Prologis owns or shares about 5,900 warehouses in 20 countries. Around 6,500 companies rent from it.
+B|Land For Data Centers|It also builds data centers. It has secured 5.8 gigawatts of power for them, or is close to getting it. That is a huge amount.
+B|A Growing Dividend|It pays $4.28 a share per year. By its own measure it earns about $6.25 to $6.29 a share in 2026, so the dividend is well covered.
+R|A Very Big Purchase|It wants to buy SEGRO, a warehouse owner in Britain, for about $18.8B. A deal of this size can bring surprises.
+R|Many New Shares|It sold about $2.1B of new shares in August 2026 and will give more to the owners of SEGRO. Each old share then owns a smaller part.
+R|Empty Warehouses|In the US about 7 of every 100 warehouses on the market stood empty last quarter. That makes it harder to raise rents.
+K|china|Only a small worry. All of Asia together brings in 2% of its income from rent.
+K|tariffs|Import taxes can slow down trade, and then companies need less space. In 2025 its business got through this quite well.
+K|ai|Its data centers profit from AI. If the boom ends, it still has the warehouses, and they are by far the bigger part.
+K|rates_high|This is its biggest risk. It borrows a lot, and when safe savings pay more, fewer people want to own property stocks.
+K|rates_low|Nothing to worry about here. Cheap money would help it.
+K|rare|This hardly matters for a landlord. Only building new warehouses gets more expensive when steel is missing.
+K|comp|Others own warehouses too, but nobody in the world has as many. Good places near big cities are hard to copy.
+K|policy|It needs permits to build and power for its data centers. The purchase of SEGRO also has to be approved.
+K|recession|When people buy less, companies need less space. Many rental contracts run for years, so this comes slowly.
+K|funding|It has $36.8B of debt, but pays only 3.2% interest on average. The loans run for 8 years on average.
+K|concentration|Its ten largest renters bring in about 16% of the rent. That is well spread.
+K|valuation|The price is about normal for a company this strong. It is about 13% below its highest price in the last 12 months.
+@MO
+B|It Raises Prices And Earns Well|Altria sells Marlboro in the US. People smoke less each year, but each pack costs more. It kept $2.5B of its sales as profit last quarter.
+B|A High Dividend|It pays $1.11 a share every three months. It has raised the dividend 61 times in 57 years.
+B|A Way Out Of America|Together with Japan Tobacco it wants to buy Imperial Brands. Altria would get the part outside the US.
+R|Fewer People Smoke|It shipped 2.9% fewer cigarettes in the US last quarter. This has gone on for many years.
+R|A Huge Purchase|The offer for Imperial is worth about $38.4B for both buyers together. Nobody knows yet how much Altria has to borrow.
+R|New Products Are Behind|Its e-cigarette NJOY ACE may not be sold in the US because of a fight over patents. Its nicotine pouch on! has to fight hard against others.
+S|Its offer for Imperial Brands, December 24th, 2026|https://www.businesswire.com/news/home/20261224919119/en/Altria-Update-Regarding-Best-and-Final-Proposal-for-Imperial-Brands-plc
+S|The first offer was rejected|https://247wallst.com/investing/2026/12/16/imperial-brands-rejects-a-takeover-bid-from-altria-and-japan-tobacco/
+K|china|Nothing to worry about here. It sells almost everything in the US.
+K|tariffs|Altria expects no big effect on its costs in 2026. Most of its business stays inside the US.
+K|ai|AI doesn't change its business.
+K|rates_high|It has $24.1B of debt. If it borrows more for Imperial while money is expensive, that will cost a lot of interest.
+K|rates_low|Nothing to worry about here. Then its high dividend looks even better.
+K|rare|This doesn't matter here.
+K|comp|Cheap cigarettes, illegal e-cigarettes and strong rivals in nicotine pouches all take customers away.
+K|policy|This is a big risk. The government can raise taxes on cigarettes, forbid flavors or stop new products.
+K|recession|People keep smoking in bad times, but some change to cheaper brands.
+K|funding|The planned purchase of Imperial could mean a lot of new debt. How it will be paid was not known in late December 2026.
+K|concentration|Two customers brought in 23% and 19% of its sales in 2025. They are big companies that supply shops, so this is normal here.
+K|valuation|The stock is not expensive for its profit. But a business that shrinks a little each year deserves a lower price.
+@SPOT
+B|Many People Pay Every Month|306 million people pay for Spotify, and 788 million use it. Last quarter it won customers in every part of the world.
+B|It Keeps More Of Each Euro|After paying artists and other costs of the music, 33 cents of every euro are left. A year ago it was less than 32.
+B|Lots Of Cash And No Debt|It has about $11.2B in cash and safe investments. It also buys back its own shares.
+R|A Few Music Companies Hold The Keys|Most songs belong to a few big companies. Spotify has to make new deals with them about every two years, and the next round is close.
+R|The Stock Costs A Lot|Investors pay about 38 times the profit they expect for next year. Growth must not slow down.
+R|Ads Are Still Small|Ads bring in only about 10% of sales. They grew 9% last quarter, after 3% in each of the two quarters before.
+S|Newest earnings call, October 22nd, 2026|https://finance.yahoo.com/quote/SPOT/earnings/SPOT-Q3-2026-earnings_call-713119.html
+K|china|Nothing to worry about here. China plays no role in its business.
+K|tariffs|It sells music over the internet, so import taxes don't touch it.
+K|ai|AI helps people to find music. But AI helpers from other companies could come between Spotify and its listeners.
+K|rates_high|It has no debt to worry about. Only the price of the stock could suffer, because its big profits lie in the future.
+K|rates_low|Nothing to worry about here.
+K|rare|This doesn't matter here.
+K|comp|Apple, Amazon and YouTube sell music too, and they have a lot of money. Spotify is still the biggest.
+K|policy|Rules about app stores, data and payments for artists can change what it earns.
+K|recession|Some people would go back to the free version. But a music plan is cheap, so most keep it.
+K|funding|It has about $11.2B in cash and safe investments and no debt. This is one of its strengths.
+K|concentration|Most of the music comes from a few big companies. If one of them asks for more money, Spotify can hardly say no.
+K|valuation|This is the biggest risk. The stock costs about 38 times next year's expected profit, so there is no room for mistakes.
+@PDD
+B|Cheap Goods From The Factory|PDD owns Pinduoduo in China and Temu in the rest of the world. Both bring goods from factories right to buyers.
+B|A Mountain Of Cash|It has about $68B in cash and safe investments and almost no debt.
+B|The Stock Looks Cheap|In November 2026 it cost only about 9 times last year's profit.
+R|Sales Stand Still|In Chinese money, sales were flat last quarter. Its income from fees fell 12%.
+R|Trouble In Europe|The EU said in November 2026 that Temu may have broken its rules. The fine could be up to 6% of a year's sales.
+R|It Says Little|It gives few details about Temu and about its plans. It also loses its top finance manager at the end of 2026.
+S|Newest earnings call, November 19th, 2026|https://finance.yahoo.com/quote/PDD/earnings/PDD-Q3-2026-earnings_call-738375.html
+K|china|A big part of the business is in China. Rules there can change quickly, and people there watch their money.
+K|tariffs|This is a very big risk. The US has taxed small packages since August 2025, and the EU added 3 euros for each item in July 2026.
+K|ai|This is a small worry. AI helps to show the right goods to buyers.
+K|rates_high|It has almost no debt and earns interest on its cash.
+K|rates_low|It would earn a bit less interest on its cash. That is all.
+K|rare|This doesn't matter here.
+K|comp|Alibaba, JD and Douyin fight for the same buyers in China. Abroad there are Amazon and Shein.
+K|policy|This is one of the biggest risks. The EU, the US and China all look closely at how it sells.
+K|recession|When money is short, people look for low prices. That can even help it.
+K|funding|It has about $68B in cash and safe investments. It needs money from nobody.
+K|concentration|It has millions of buyers and sellers. But it lives from only two apps.
+K|valuation|The stock is cheap for its profit. That shows how careful investors are about the years ahead.
+@MCK
+B|It Delivers The Medicine|McKesson brings medicine to pharmacies, hospitals and doctors. Sales reached $111B in just three months.
+B|Profit Grows Faster Than Sales|Sales rose 8% last quarter, and profit per share rose 17%.
+B|A Higher Forecast|In November 2026 it raised its profit forecast for the fiscal year to $45.60 to $46.40 a share, by its own count.
+R|It Keeps Very Little|Of every $100 it takes in, less than $2 is left after running costs. A small change in prices can be felt.
+R|A Few Customers Matter A Lot|Its largest customer brings in 24% of sales, and the ten largest 73%.
+R|The Price Is High|In late December 2026 the stock was close to its highest price of the last 12 months. It costs about 28 times last year's profit.
+K|china|This is a small worry. Its business is in North America. Some medicines are made with material from Asia.
+K|tariffs|Import taxes on medicine could raise prices. Usually it can pass such costs on.
+K|ai|AI doesn't threaten its business. It helps to run the warehouses.
+K|rates_high|It has $9.2B of debt, but it also brings in a lot of cash.
+K|rates_low|Nothing to worry about here.
+K|rare|This doesn't matter here.
+K|comp|Two other big companies, Cencora and Cardinal Health, do the same work. Customers can compare prices.
+K|policy|The government pays for much of the medicine in the US. New rules for prices can change what McKesson earns.
+K|recession|People need their medicine in bad times too. This is one of its strengths.
+K|funding|It had $7.1B of spare cash in the last 12 months. It used $6.8B to buy back its own shares.
+K|concentration|One customer brings in 24% of its sales, and the next two bring in 11% and 10%. Losing one would hurt.
+K|valuation|About 28 times last year's profit is a lot for a company that delivers medicine. Good news is already in the price.
+@ADP
+B|It Pays The Workers|ADP does the pay slips, taxes and benefits for other companies. Most customers stay for many years.
+B|Steady Growth|Sales rose 6% last quarter to $5.5B, and profit rose 11%. It raised its forecast for the fiscal year.
+B|Interest On Other People's Money|ADP holds the pay for a short time before it goes out, $36.9B on average. That brought in $329M of interest last quarter.
+R|Fewer Jobs, Less Work|If companies let people go, ADP has fewer workers to pay and earns less.
+R|Lower Interest Rates|If rates fall, it earns less on the money it holds.
+R|Many Rivals|Paychex, Workday and many young companies want the same customers.
+S|Hiring in more than 90 countries, December 21st, 2026|https://www.morningstar.com/news/pr-newswire/20261221ny24614/adp-expands-global-hiring-capabilities-in-adp-workforce-now-through-strategic-partnership-with-remote
+K|china|This is a small worry. It offers some services in China, but most of the business is in the US.
+K|tariffs|It sells a service, so import taxes don't touch it directly.
+K|ai|AI could make simple office work cheaper. ADP uses it too, and it knows the rules for pay and taxes very well.
+K|rates_high|This helps. ADP earns more on the money it holds for its customers.
+K|rates_low|This is a real risk. It expects about $1.6B of interest this fiscal year, and lower rates would shrink that over time.
+K|rare|This doesn't matter here.
+K|comp|There are many rivals, from old ones like Paychex to young ones. ADP has to keep its programs modern.
+K|policy|New rules about pay and taxes make work for ADP. But complicated rules are also a reason to use it.
+K|recession|This is its biggest risk. When companies cut jobs, there are fewer pay slips.
+K|funding|It had $5.2B of spare cash in the last 12 months. That was enough for the dividend and almost all of the shares it bought back.
+K|concentration|It has more than a million customers. No single one matters.
+K|valuation|The stock costs about 28 times last year's profit. In late December 2026 the price was a bit above what analysts expect on average.
+@LOW
+B|Everything For The Home|Lowe's has 1,762 stores with tools, paint, wood and appliances. Sales rose 9% last quarter to $22.8B.
+B|More Work From Builders|It bought two companies that serve builders. A large part of the growth came from them.
+B|Online Sales Jump|They rose 17% last quarter. In early 2027 Lowe's will also sell appliances on Walmart's website.
+R|People Come Less Often|The number of purchases in its older stores fell 1.7%. Sales grew only because each customer spent more.
+R|A Refund Helped|Profit per share was $3.10 by its own count. $0.34 of that was import tax that it got back, and that won't come every time.
+R|A Lot Of Debt|It has $37.5B of debt after its purchases. It has almost stopped buying back shares.
+S|Selling on Walmart's website|https://www.retaildive.com/news/lowes-walmart-marketplace-appliances-strategy/876972
+K|china|China and Mexico are the most important countries for the goods it imports. A new trade fight would make them more expensive.
+K|tariffs|Import taxes raise its costs. Last quarter it was lucky and got about $250M back.
+K|ai|This is a small worry. AI helps customers to plan their projects.
+K|rates_high|This is a big risk. When home loans are expensive, fewer people move, and movers buy the most for their home.
+K|rates_low|Nothing to worry about here. Cheap home loans would help it a lot.
+K|rare|This hardly matters here. It buys from many suppliers.
+K|comp|Home Depot is bigger, and Amazon and Walmart sell tools too. Lowe's has to keep prices low.
+K|policy|Only a few rules matter for a store like this, mostly about trade.
+K|recession|This is its biggest risk. A new kitchen can wait when money is short.
+K|funding|It has $37.5B of debt. Its business left $8B of spare cash in the last 12 months, enough for interest and the dividend.
+K|concentration|Millions of people buy here. No single customer matters.
+K|valuation|The price is about normal for a store chain that grows slowly.
+@SCCO
+B|It Digs Copper Very Cheaply|Southern Copper has mines in Mexico and Peru. After selling the other metals it finds, a pound of copper costs it less than 10¢ to dig out.
+B|A Record Quarter|Sales rose 39% to $4.7B, and profit rose 63% to $1.8B. High metal prices did most of the work.
+B|A New Mine Is Coming|Tia Maria in Peru is about half built. From 2028 it should bring about 120,000 tonnes of copper a year.
+R|It Lives From The Copper Price|Copper brings in 74% of its sales. It dug out 1.1% less last quarter, so the growth came from prices alone.
+R|The Price Can Fall Fast|From mid November to mid December 2026 the stock lost 19%, because copper got cheaper.
+R|One Big Owner|Grupo Mexico owns most of the company and decides almost everything. Small shareholders have little to say.
+K|china|This is the biggest risk. China buys more copper than any other country. When its factories slow down, the price falls.
+K|tariffs|The US put a tax of 50% on many copper products in August 2025. Raw copper from the mines is not the main target.
+K|ai|Data centers need copper too. But they are only one of many buyers.
+K|rates_high|It has as much cash and safe investments as debt, about $8B each. High rates hardly hurt.
+K|rates_low|Nothing to worry about here.
+K|rare|It sells metals, so shortages push its prices up. That helps.
+K|comp|Few mines in the world are as cheap to run. When prices fall, others get into trouble first.
+K|policy|Peru and Mexico can change taxes and rules for mines. People who live nearby sometimes protest and block roads.
+K|recession|This is a big risk. Copper goes into houses, cars and machines, and people buy fewer of those in bad times.
+K|funding|It has about $8B in cash and safe investments and brings in plenty of new cash. It can pay for its new mines itself.
+K|concentration|It has only one product that really counts, copper, and mines in just two countries.
+K|valuation|The stock costs almost 7 times its yearly sales. That only makes sense while copper stays expensive.

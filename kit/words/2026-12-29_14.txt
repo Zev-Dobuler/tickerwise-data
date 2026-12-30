@@ -1,0 +1,171 @@
+@CMCSA
+B|Much More Than Internet|Comcast brings internet, TV and phones into American homes. It also owns the Universal movies and theme parks, the TV network NBC, the streaming service Peacock and Sky in Europe.
+B|It Splits In Two|In the middle of 2027, NBCUniversal and Sky should become their own company. The internet business stays behind. In December 2026 the money boss said the plan is on track.
+B|Movies And Peacock Had A Good Run|Peacock made money for the second quarter in a row. Universal passed $5B at the box office in 2026, helped by The Odyssey.
+R|Internet Customers Leave|It lost 144,000 of them in the third quarter of 2026. Phone companies offer fiber lines and internet over the air, often for less.
+R|Getting Better Costs Money First|It expects more than $1B of costs for the rebuilding in the last quarter of 2026. In the third quarter its daily business earned only 0.8% more, when both years are counted the same way.
+R|A Lot Of Debt|It owes $87.4B. When the company splits, that debt must be shared between the two parts.
+K|china|It owns 30% of the Universal park in Beijing. That is a small part of the whole.
+K|tariffs|It sells services, so import taxes matter little. The boxes it puts into homes could cost a bit more.
+K|ai|AI can help with service. It also makes it easier to copy films, but this is not a big danger today.
+K|rates_high|With $87.4B of debt, new loans at high rates would hurt over time.
+K|rates_low|Lower rates would only help.
+K|rare|It needs no metals. It buys boxes and phones from a few suppliers.
+K|comp|This is the big one. Fiber lines and internet over the air take its customers, and it had to answer with better offers.
+K|policy|The split needs approvals, and TV and internet have many rules. Nothing big stands in the way right now.
+K|recession|People keep their internet when money is tight. Parks and advertising feel it first.
+K|funding|It made about $13B of spare cash in 12 months. That is plenty for its debt and its $4.8B dividend.
+K|concentration|Millions of homes pay a monthly bill. No single customer matters.
+K|valuation|In December 2026 it cost about 8 times the profit expected for next year. That is very cheap, because people worry about its internet customers.
+@CEG
+B|The Big Name In Nuclear Power|Constellation runs nuclear plants in several US states. They make power day and night without burning anything.
+B|Tech Companies Want Its Power|In October 2026 Google signed for 20 years. That pays for $4.3B of work on 11 nuclear units, so that they make more power.
+B|It Bought A Gas Giant Too|With Calpine it now also owns many gas plants. In the third quarter of 2026 it earned $5.06 per share by its own count, against $3.04 a year ago.
+R|Washington And The Grid Decide|Rules for data centers next to power plants, and auctions for power, decide how much it earns. New rules can change that quickly.
+R|Debt Grew A Lot|It owed $23.4B at the end of September 2026. A year earlier it was about $9B, before it bought Calpine.
+R|The Stock Follows AI|On December 17th, 2026 it jumped 6.4% without any news of its own, just because chip stocks rose. It falls the same way.
+K|china|It works in the US. China is not a market for it.
+K|tariffs|It sells power at home. Import taxes can only make some parts more expensive.
+K|ai|Data centers are the reason why people pay so much for the stock. If they need less power than hoped, it falls.
+K|rates_high|It owes $23.4B, and new projects need more loans. High rates make both more expensive.
+K|rates_low|Lower rates would help. A weak economy that uses less power would not.
+K|rare|It needs uranium fuel, but no rare metals.
+K|comp|Others build gas, sun and wind plants. New nuclear plants take many years, so its old ones are hard to copy.
+K|policy|This is its biggest risk. Power auctions, rules for data centers and nuclear laws decide what it may earn.
+K|recession|Factories use less power in bad times. Long contracts soften that.
+K|funding|The US government promised a loan of up to $5B at a low rate, with conditions. It still spends almost everything it earns on its plants.
+K|concentration|More and more of its future depends on a few very large tech customers.
+K|valuation|In December 2026 the stock was 25.9% below its high. The price still counts on many more contracts.
+@WM
+B|Somebody Must Take The Trash|WM picks up garbage from homes and companies and owns the places where it ends up. New dumps are very hard to get allowed, so its own are worth a lot.
+B|It Can Raise Prices|In the third quarter of 2026 its main prices went up 5.8%. Sales grew 6.3% to $6.8B.
+B|It Pays Its Owners|It plans to raise the dividend 9.3% in March 2027. It may also buy back up to $3B of its own shares.
+R|You Pay A High Price For Trash|In December 2026 the stock cost about 30 times the profit expected for next year. That is a lot for a calm business.
+R|Hospital Waste Is Still Work|It bought Stericycle, which takes care of medical waste. That part gets better, but old legal trouble came with it.
+R|Fuel, Paper And Workers|Trucks need diesel and drivers. And when old paper and cardboard get cheap, recycling earns less.
+K|china|It works in North America.
+K|tariffs|New trucks can cost more, and old paper is harder to sell abroad. Both are small.
+K|ai|Nobody can take out the trash with a chatbot.
+K|rates_high|It owes $23.4B, and about $4.4B of that comes due within 12 months. New loans may cost more.
+K|rates_low|Lower rates would make its debt cheaper.
+K|rare|It needs no special materials.
+K|comp|There are other trash companies. But they need a dump, and WM owns many.
+K|policy|Rules for dumps and medical waste are strict. They also keep new rivals out.
+K|recession|People throw things away in every economy. Less building means a bit less waste.
+K|funding|It made $3.7B of spare cash in 12 months and pays $1.5B in dividends.
+K|concentration|The largest customer brings in less than 5% of its sales.
+K|valuation|At about 30 times next year's profit it is expensive. Growth must stay steady.
+@BNY
+B|The Bank Behind The Banks|BNY keeps stocks and bonds safe for big investors and handles their payments. It looks after $63.4 trillion.
+B|Fees, Not Risky Loans|Most of its money comes from fees for its services. It set aside only $1 million for bad loans in the third quarter of 2026.
+B|It Earns More Each Year|Sales grew 12% and profit per share 24% in the third quarter of 2026. In December the boss said there is still room to keep more of each dollar.
+R|Markets Set The Pace|When stock prices fall, its fees shrink too. It is paid partly by the value of what it looks after.
+R|Interest Income Slips|What it earns on the money clients leave there fell 2% from the quarter before.
+R|Good News Is Known|In December 2026 the stock was 14% below its high, and some analysts lowered their price goals. Growth must go on to change that.
+K|china|It serves investors all over the world. China is a small part.
+K|tariffs|Trade fights shake markets. Its own work goes on.
+K|ai|It uses AI to do paperwork faster. Clever rivals could offer the same for less one day.
+K|rates_high|High rates bring more interest on client money. But bonds it owns lose some value.
+K|rates_low|It earned $1.4B from interest in the third quarter of 2026. Lower rates would shrink that.
+K|rare|It needs no materials.
+K|comp|A few other giant banks do the same work and fight over fees. Clients rarely switch, because moving is hard.
+K|policy|As one of the most important banks it has strict rules. A lighter hand would help it.
+K|recession|Falling stock prices mean lower fees. It has few loans that could go bad.
+K|funding|Clients leave a lot of money with it, and its safety cushion was 10.9% in the fall of 2026. That is solid.
+K|concentration|It has clients all over the world. No single one stands out.
+K|valuation|The price is fair for a bank that grows. It assumes that good markets last.
+@MRNA
+B|More Than The Covid Shot|Moderna writes tiny instructions that teach the body to fight a disease. It became famous with its covid vaccine and now has five approved products.
+B|A Shot Against Cancer|Together with Merck it makes a shot for each single patient, first against skin cancer. In December 2026 the US drug agency promised a faster review.
+B|Sales Grow Again|Sales grew 29% to $1.3B in the third quarter of 2026. It now expects 15% to 25% growth for the whole year.
+R|It Loses A Lot Of Money|It lost $2.8B in 12 months. The good third quarter came because most shots are sold in the fall.
+R|The Stock Ran Far Ahead|It rose about 750% in 2026. On December 28th it fell 6.4% in one day. Such swings can happen any time.
+R|One Agency Decides|The US drug agency must still say yes to the cancer shot. The government's view of vaccines can also change how many are sold.
+K|china|It sells little there.
+K|tariffs|Import taxes on medicines or materials could raise its costs. The effect should be small.
+K|ai|It uses AI to design medicines. That helps more than it hurts.
+K|rates_high|It still loses money. If it needs more, high rates make that expensive.
+K|rates_low|Lower rates help companies whose profits lie far in the future.
+K|rare|It needs special materials from single suppliers, but no rare metals.
+K|comp|Pfizer and others sell covid and flu shots too. Many companies also work on new cancer medicines.
+K|policy|This is one of its biggest risks. The US agency decides about the cancer shot, and the government about vaccine advice.
+K|recession|People get medicine in good and bad times. Governments may order less when money is tight.
+K|funding|It expects to have more than $8B at the end of 2026, also because it borrowed $3B at 0% interest. That gives it time.
+K|concentration|Most sales still come from covid shots, and about half from the US.
+K|valuation|In December 2026 it cost about 40 times its yearly sales. The price already counts on a big success with cancer.
+@AMT
+B|It Rents Out Space On Towers|American Tower owns towers in many countries. Phone companies pay rent to hang their antennas there, usually for many years.
+B|Data Centers Grow Faster|Its CoreSite data centers grew about 17% in the third quarter of 2026. Companies meet there to connect their computers.
+B|Steady Money For Owners|It pays $1.79 per share every three months. It raised its forecast for 2026 three times.
+R|Few Customers Pay Most|T-Mobile, AT&T, Verizon and Telefónica brought in 59% of sales in 2025. If one of them needs less space, it hurts.
+R|Dish Is Gone|The phone company Dish ended up in bankruptcy court. American Tower should get $525 million in cash, but a court had to agree first.
+R|A Lot Of Debt|It owes $37.6B, and $4.35B comes due in 2027. New loans cost 5.3% to 5.75%, more than the old ones.
+K|china|It has no important business in China.
+K|tariffs|Steel for towers could cost a bit more. Most towers already stand.
+K|ai|AI brings more work for its data centers. For the towers it changes little so far.
+K|rates_high|This is its biggest risk. Old cheap loans end, and new ones cost more. That eats into what is left for owners.
+K|rates_low|Lower rates would help a lot.
+K|rare|It needs steel and power, nothing rare.
+K|comp|Other tower companies exist, and satellites can reach phones now. But moving antennas is expensive, so customers stay.
+K|policy|It works in many countries, and each has its own rules and taxes.
+K|recession|People keep their phones, and the rent contracts are long.
+K|funding|It makes $4.0B of spare cash in 12 months and pays $3.3B in dividends. Little is left to bring down the debt.
+K|concentration|Four phone companies brought in 59% of sales. Losing Dish showed how that feels.
+K|valuation|The price is fair as long as rents keep growing slowly and rates don't jump.
+@MSI
+B|The Radio In A Police Officer's Hand|Motorola Solutions makes radios, cameras and emergency call software for police, firefighters and armies. It has not made mobile phones for a long time.
+B|Work For Years Ahead|It has $16.6B of orders waiting, more than ever. Sales grew 12% to $3.4B in the third quarter of 2026.
+B|Now It Also Stops Drones|It bought D-Fend, which takes control of dangerous drones. In December 2026 it won a US military contract worth up to $200 million.
+R|The Government Pays|Cities, states and armies are its main customers. When they save, orders come later.
+R|Purchases Cost Profit|Profit per share fell 8% to $3.06 in the third quarter of 2026, though sales grew. Counting only the daily business, it rose 16%.
+R|The Stock Is Not Cheap|In December 2026 it cost about 44 times its yearly profit. The price was also above the average goal of the analysts.
+K|china|It sells little there. It has fought the Chinese radio maker Hytera in court for years over stolen secrets.
+K|tariffs|It buys parts from many countries, so import taxes raise costs. In 2026 it got some of them back.
+K|ai|AI helps its cameras and call centers find things faster. That is a chance more than a danger.
+K|rates_high|It owes $10.1B after its purchases. It earns enough to carry that.
+K|rates_low|Nothing to worry about here.
+K|rare|Radios need chips and some rare metals. New limits from other countries could slow it down.
+K|comp|Others sell cameras and software too. But when a city has its radio network, it rarely changes.
+K|policy|Budgets of governments decide about its orders. So far they spend more on safety.
+K|recession|Police and firefighters are needed in every economy. Orders can come later when tax money is short.
+K|funding|It made $2.5B of spare cash in 12 months.
+K|concentration|The US government is its largest customer with about 8% of sales.
+K|valuation|At about 44 times yearly profit it is expensive. In May 2026 it fell 11.4% in one day.
+@WMB
+B|The Highway For Natural Gas|Williams owns pipes that move natural gas across the US. Its Transco line feeds the East Coast. Customers pay for space in the pipe.
+B|Power For Data Centers|It now builds gas power plants for tech companies. In December 2026 it signed a 20 year contract for a huge one in Texas.
+B|More Gas, More Pipes|In September 2026 it bought Momentum Midstream for $5.5B. That brings more than 4,000 miles of pipe near gas fields in the South.
+R|It Spends More Than It Earns|It plans $7.3B to $7.9B for growth in 2026. In 12 months nothing was left after that, so it borrows.
+R|It Counts On AI|About $17B goes into power projects. If data centers need less, these plants earn less than hoped.
+R|Permits Take Time|New pipes need approval from many offices, and neighbors often go to court. A project can be late by years.
+K|china|It works in the US.
+K|tariffs|Steel pipes and big turbines can cost more. Its contracts cover a part of that.
+K|ai|Data centers are its great hope, and about $17B hangs on them. If the AI boom cools down, growth gets slower.
+K|rates_high|It owed $30.3B in the summer of 2026 and sold $2.75B of new bonds in September. High rates make every new project more expensive.
+K|rates_low|Lower rates would help it build for less.
+K|rare|It needs steel and turbines, nothing rare.
+K|comp|A pipe that is already in the ground is hard to copy. For new projects others also make offers.
+K|policy|A government office sets many of its prices and decides about new pipes.
+K|recession|Customers pay for space in the pipe even when they use less gas.
+K|funding|It pays $2.5B in dividends a year and builds a lot at the same time. So it needs new loans all the time.
+K|concentration|Its ten largest pipeline customers brought in about 44% of that business in 2025.
+K|valuation|The price already counts on the new power plants. They must start on time.
+@GLW
+B|Glass For Almost Everything|Corning makes the glass on phones and in TVs. It also makes the thin glass threads that carry data between computers.
+B|Data Centers Need Its Threads|Sales of these threads and cables grew 44% in the third quarter of 2026. AI computers must be connected with a lot of them.
+B|Big Customers Sign For Years|In the third quarter of 2026 it signed four long contracts, each worth billions. Verizon and AT&T are among them.
+R|The Stock Has Lost A Lot|On December 24th, 2026 it was 60.6% below its high of the year. It moves with the mood about AI.
+R|Phones And TVs Are Slow|Memory chips got expensive, so fewer phones, laptops and TVs are sold. That means less glass.
+R|Solar Starts Slower Than Planned|It makes parts for solar panels in the US. Sales grew 37%, but the factory is behind its plan.
+K|china|It makes and sells a lot of screen glass in Asia, also in China. Trouble between the countries could hurt.
+K|tariffs|Import taxes help its US solar parts, but can make materials and sales abroad harder.
+K|ai|This moves the stock most. In December 2026 it fell 6.9% in one day after Nvidia warned about money problems at some AI customers.
+K|rates_high|It owes $8.2B. That is fine, but customers may build less when rates are high.
+K|rates_low|Lower rates would help people buy phones and TVs.
+K|rare|Some special materials come from very few suppliers. For many others it has a second source.
+K|comp|Makers in Asia sell glass and cables too, often for less. Corning wins with better glass.
+K|policy|New US rules on solar parts help it. Rules on sales to China could hurt.
+K|recession|Phones, TVs and cars are bought later when money is tight. That hits a large part of its glass.
+K|funding|It made $2.5B of spare cash in 12 months and pays $1.0B in dividends.
+K|concentration|In each of its businesses a few large customers buy most of the goods.
+K|valuation|In December 2026 it cost about 46 times its yearly profit, even after the fall. Growth must go on.

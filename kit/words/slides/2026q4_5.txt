@@ -1,0 +1,15 @@
+@BAC|2026-10-14|30|https://www.sec.gov/Archives/edgar/data/70858/000007085826000481/bac09302026ex992.htm
+L|The Penalty In One Table|Slide 2. It shows profit with and without the $1.2B settlement: $6.9B and $8.1B. Look at the second number to see how the bank itself is doing, because this penalty should not come back every quarter.
+L|Income From Interest|Slide 9. The most important slide for a bank. Five bars go up from $15.4B to $16.6B in a year. Below them you see what it earns on its money: 2.16%, up from 2.01%. It wants to reach 2.3%.
+L|Costs|Slide 10. Without the penalty it spent $18.5B, about 7% more than a year ago. The line shows how much of each $1 of sales goes to costs: 62¢, up from 60¢. That line should go down again.
+L|Do People Pay Back Their Loans?|Slide 11. The bank gave up on 0.44% of its loans, less than the 0.47% a year ago. For credit cards it is 3.22%. As long as these bars stay flat, customers are doing fine.
+L|Managing Money For The Rich|Slide 14. Sales rose 13% to $7.1B and profit reached $1.5B. Clients brought in $20B of new money to manage in three months. Part of the growth comes from higher stock prices, so it can slow when markets fall.
+L|The Weak Spot|Slide 16. Profit from trading fell to $1.2B, about half of what it was three months ago. Trading in bonds dropped 17%, while trading in stocks grew 10%. This part goes up and down more than anything else in the bank.
+OK|2.01|yield a year ago, slide 9
+@COST|2026-12-10|10|https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9928-k121026.htm
+L|Sales Without The Price Of Gas|Slide 2. In stores that were already open, sales grew 11%. Without gas prices and currencies it was 7.7%. Always look at the second number, because expensive gas makes the first one look too good.
+L|Which Country Grows|Slide 3. Without gas prices and currencies, the US grew 8.3%, other countries 7.3% and Canada 4.8%. Canada is the slowest, so watch it next time.
+L|The Members|Slide 4. 84.6 million paid memberships, 4% more than a year ago. In the US and Canada 92.4% renew, in the whole world 90%. If these two numbers fall, something is wrong.
+L|What Is Real In The Profit|Slide 5. Profit per share was $5.66, up 25.8%. The list on this slide shows $0.73 of extras, such as tax benefits and returned import taxes. Without extras in both years, growth was 13.6%.
+L|Pennies On Every Sale|Slide 6. It kept 11.23% of sales before its own costs, and running the stores cost 9.21%. The small gap shows how little Costco earns on goods. The slide shows both numbers with and without gas.
+L|More Stores|Slide 8. 939 stores at the start of its fiscal year, 9 more in the first quarter, and 19 more planned until the end of the fiscal year. That makes 967. New stores are a big part of its growth.

@@ -1,0 +1,197 @@
+@IBKR
+R|g|Sales Rose 15%|People all over the world buy and sell stocks through Interactive Brokers. It took in $1.91B in three months, against $1.66B a year ago.
+R|g|It Keeps 78¢ Of Every $1|That is what is left before taxes, a record amount in dollars. It was the eighth quarter in a row above 70¢.
+R|g|Interest Is The Biggest Part|Clients borrow money to buy stocks and leave cash in their accounts. That brought in over $1.1B, 19% more than a year ago.
+R|g|Over 30% More Accounts|New clients came from every region. They made 4.3 million trades a day, 18% more than a year ago.
+R|m|Each Client Traded Less|Clients traded 24% fewer shares, mostly because cheap stocks were less popular. An analyst said that trading per account fell to its lowest level in a long time.
+R|m|Costs Went Up|It spent more on advertising, and a US government fee came back that was zero a year ago. Clients pay most of that fee, so it hardly touches the profit.
+C|A Much Bigger Dividend|It goes from $0.35 to $0.60 a year. The founder says they want to pay between 0.5% and 1% of the company's value, and that they had fallen behind.
+C|Robots May Trade For You|Clients can now let their own AI helper buy and sell in a separate part of their account. About 3,000 clients were invited first, more will follow soon.
+C|A Chance With Small Advisors|A large rival will stop serving money advisors with less than $100 million in the middle of 2027. Interactive Brokers wants to be their new home.
+C|People Trade At Night|Trades during the US night went from 3.5 million to over 10 million in a year. For clients in Asia that is daytime.
+C|What Analysts Worried About|Why do clients trade less? And will more advertising bring good clients? The founder said the first results are mixed: better clients, but fewer of them.
+D|KBW|In which other countries besides Japan could you offer much more?|That there are some, but that he won't name them because rivals are listening.|New countries are where its next clients come from.
+S|One straight answer: asked if the dividend could be cut when the stock falls, the founder said that he can't imagine a situation where they would do that.
+N|A dividend of $0.60 a year
+N|AI trading for more clients within weeks
+N|More partners for its new tax-saving accounts by the end of the year and early in 2027
+N|Every quarter-point move in US interest rates changes its yearly income by about $83 million
+G|Sales, against a year ago|$1.66B|$1.91B|g
+G|Dividend for each share in a year|$0.35|$0.60|g
+G|Trades during the US night, against a year ago|3.5 million|Over 10 million|g
+E|What did not change: it still has no long-term debt.
+OK|0.5|the call says half of 1%
+@STX
+R|g|Sales Rose 61%|Seagate makes hard drives, the boxes where the internet keeps its data. It took in $4.23B, against $2.63B a year ago.
+R|g|Profit More Than Tripled|It earned $1.76B in three months, against $0.55B a year ago.
+R|g|It Keeps A Lot More Of Each $1|After paying to make its drives it kept 67.8¢ of every $1. Three months earlier it was 62.7¢. Higher prices are the main reason.
+R|g|Data Centers Buy Almost Everything|90% of all the storage space that it shipped went to them. They brought in $3.4B, 63% more than a year ago.
+R|g|Much Less Debt|It owes $2.35B now, against $5.0B a year ago. Spare cash was almost $1.5B, a record.
+R|m|It Shipped About The Same As In Spring|Storage space shipped to data centers hardly grew from one quarter to the next. The boss says that is only timing, and that the next quarter jumps again.
+C|Almost Sold Out Through 2028|Most of what it can make for big data centers is already promised to customers. Some deals even run until the end of 2030.
+C|New Drives Hold More|Its newest drive holds up to 44 terabytes. A terabyte is a thousand gigabytes, more than most phones hold. The next one should hold 50 and more.
+C|Parts Got More Expensive|What Seagate makes itself gets cheaper, but parts from other companies cost more than a year ago. It passes that on to customers, sometimes with a delay.
+C|No Plan To Build More Factories|It wants to grow by putting more data on each disk, not by making many more drives. It spends only 4% to 6% of its sales on machines and buildings.
+C|What Analysts Worried About|Can prices keep rising this fast? And why didn't it ship more this time? The boss said that nothing went wrong.
+D|Wells Fargo|How much did the more expensive parts hurt your profit?|That it is included in the forecast, and that it eats up a part of the savings. No number.|If parts get even more expensive, investors want to know how much is at stake.
+S|One straight answer: asked if something went wrong in production, the boss said no, there is nothing.
+N|Sales of $4.8B this quarter, $100 million more or less
+N|It should keep between 50¢ and 55¢ of every $1 after running costs this quarter
+N|Much more buying back of its own shares, starting in January 2027
+N|Half of the storage space for data centers comes from its new technology by the end of 2026
+N|The next generation goes to customers for testing near the end of 2027
+G|Sales, against a year ago|$2.63B|$4.23B|g
+G|Kept from every $1 after making the drives, quarter before and now|62.7¢|67.8¢|g
+G|Debt, against a year ago|$5.0B|$2.35B|g
+E|What did not change: it still aims for about 25% more storage space a year.
+OK|62.7|67.8 minus 510 basis points
+@CB
+R|g|A Steady Quarter|Chubb insures companies, homes and lives in many countries. It took in $16.2B and earned $2.84B, against $2.8B a year ago.
+R|g|Insurance Itself Makes Good Money|Of every $1 that customers paid for insurance, about 84¢ went to damage and costs. The rest stayed.
+R|m|Slow Growth|Customers paid 1.9% more for its insurance than a year ago. Outside North America it was 6.7% more.
+R|r|Large US Companies Bring Less|Its business with companies in North America shrank by 2.7%. Chubb says that prices got too low, so it let some customers go.
+R|g|Rich Homeowners Pay Off|It earned a lot by insuring expensive homes. Customers paid over 5% more, and only 60¢ of every $1 went to damage and costs.
+R|g|Fewer Disasters This Year|Bad weather, earthquakes and other disasters cost it $1.7B in nine months, against $2.6B a year ago.
+C|Too Much Easy Money In Insurance|The boss says that new investors sell insurance too cheaply because they don't understand the danger. He calls them extremely naive.
+C|High Interest Rates Help|Chubb invests over $175B. New money earns about 6.2% a year, the old money 5.2%. That lifts its income step by step.
+C|Prices Fall For Big Buildings|Insuring the property of the largest companies got 11% cheaper. Now other kinds of insurance for companies feel it too.
+C|AI Mistakes Need Insurance|Who pays when an AI does damage? He expects clearer rules, things that are not covered, and special insurance just for that.
+C|What Analysts Worried About|When does the business with US companies grow again? And will Chubb earn less when prices fall?
+D|Wolfe Research|How far are you with dropping badly paid business in the US?|That he already gave as much as he is going to give.|The boss promised much better growth there, but nobody knows when.
+D|Evercore ISI|Will the US company business earn more or less from here?|That he feels very good about it but doesn't give forecasts for it.|This is one of its largest businesses, and prices are under pressure.
+S|One straight answer: asked if the great results with expensive homes can last, the boss said: I do.
+N|Business with companies in North America should grow much better in the coming quarters
+N|A gain of $460 million from selling its part of the insurance broker USI
+N|What the company owns, after debts, should grow by 10% or more a year over the next years
+G|Interest on new investments, June and now|5.5%|6.2%|g
+G|Disaster costs in the first nine months, against a year ago|$2.6B|$1.7B|g
+G|Profit, against a year ago|$2.8B|$2.84B|g
+E|What did not change: it would rather lose a customer than sell insurance too cheaply.
+OK|10|the call says double-digit growth
+@SPGI
+R|g|Sales Rose 7%|S&P Global gives grades to debt and runs the S&P 500 list of stocks. Sales grew 7% against a year ago.
+R|g|It Keeps More Than Half|After running costs it kept 53.5¢ of every $1, a bit more than a year ago. The profit for each share rose 9%.
+R|g|The S&P 500 Business Is The Star|Sales of its stock lists grew 20%. Funds that follow them now hold $6.5 trillion, and they pay a small fee for that.
+R|m|Grades For Debt Slowed Down|This business grew only 2%, after a very strong first half of the year. Large, safe companies borrowed much more, risky ones less.
+R|g|Energy Data Came Back|Prices and news about oil and gas grew 6%. Customers near the Iran war are calmer again.
+R|g|Its Owners Get A Lot|It spent $2.6B in three months on buying back its own shares.
+C|It May Sell A Well-Known Product|Capital IQ is a data program that bankers use. S&P is thinking about selling it or splitting it off. Several companies are interested, but nothing is decided.
+C|AI Companies Borrow A Lot|The biggest internet companies sold about $240B of debt this year so far, and each time S&P is paid for a grade.
+C|Customers Pay For Data That AI Can Read|This is still small. It added about half a percent to growth in two of its businesses.
+C|A Deal Until 2051|The exchange Cboe may use the S&P 500 for its trading products for 25 more years. From 2027 that brings in more money.
+C|What Analysts Worried About|What is left when Capital IQ is gone? And will companies borrow less in 2027, after such a strong year?
+D|Morgan Stanley|How big is the part that you may sell?|Which products belong to it, but no size. More may come in February.|Investors want to know how much of the company could disappear.
+D|Barclays|How much does that part earn?|That it is too early to say.|Without it nobody can guess a fair price.
+D|Huber Research|How much money does AI save you in a year?|That AI is mixed with other savings. In all, they plan to save a couple of percent each year.|Many companies praise AI. A number would show if it really pays.
+S|One straight answer: asked how much new debt it plans, the finance chief said about $2B.
+N|Sales growth of 7.5% to 8.5% in 2026
+N|Profit of $17.70 to $17.95 for each share in 2026, in its own way of counting
+N|More than $7B for buying back shares by the end of the year
+N|News about Capital IQ by the February call
+N|Energy data should grow 6% to 8% in 2027
+G|Plan for buying back shares in 2026, February and now|$3.5B|More than $7B|g
+G|Kept from every $1 after running costs, a year ago and now|52.9¢|53.5¢|g
+G|Its forecast for AI giants borrowing in 2026|$250B to $300B|The same|m
+E|What did not change: energy customers still feel the war in Iran, and S&P still thinks that this passes.
+OK|52.9|53.5 minus 60 basis points
+@WDC
+R|g|Sales Rose 55%|Western Digital makes hard drives for data centers, computers and homes. It took in $4.38B, against $2.82B a year ago.
+R|g|Prices Went Up 28%|That is how much more customers paid for the same amount of storage than a year ago. Three months earlier it was 18%.
+R|g|It Keeps 58¢ Of Every $1|That is after paying to make the drives. A year ago it was 44¢.
+R|g|Profit From The Business More Than Doubled|After running costs $2.05B was left, against $0.79B a year ago.
+R|g|Cloud Companies Pay Most Of It|88% of sales came from the big companies that run the internet, $3.9B in three months.
+R|g|Cash For Its Owners|It had $1.4B of spare cash and gave $1.1B to its owners, nearly all by buying back shares. The dividend goes up 17%.
+C|Customers Plan Until 2031|Its seven largest customers tell it what they will need until 2030 or 2031. Each quarter they ask for more.
+C|A New Kind Of Drive Is Close|It writes data with a tiny bit of heat, so more fits on a disk. Two giant customers should finish testing it early in 2027.
+C|There Are Not Enough Drives|Customers want more than it can make, and the boss doesn't see that change soon. It won't build many more drives, it puts more data on each one.
+C|Chips Inside The Drives Cost More|Making a drive gets cheaper every year, but this time by less than usual, because memory chips are expensive.
+C|What Analysts Worried About|Could a small rival build too much? How long can prices rise? And what if new AI companies run out of money?
+D|Melius Research|How large are the new AI cloud companies for you?|That a slowdown there would not be a big problem, because other customers would take over. No size.|These young companies borrow a lot. Investors want to know what happens if one fails.
+D|Bernstein|For how long are your prices already fixed?|That some contracts include prices, and that fewer do the further you look ahead. No date.|Today's profit depends on high prices.
+S|One straight answer: the finance chief sees room for higher prices for three to four more quarters, and expects that to slow down after that.
+N|Sales of $5.1B this quarter, $100 million more or less
+N|60¢ to 61¢ kept from every $1 after making the drives this quarter
+N|Drives with up to 40 terabytes should be half of what data centers get from January to March 2027
+N|Its first drives with the new heat technology ship in large numbers in the first half of 2027
+N|For two years it spends a bit more than 4% to 6% of sales on machines and buildings
+G|Sales, against a year ago|$2.82B|$4.38B|g
+G|Kept from every $1 after making the drives, against a year ago|43.9¢|58.1¢|g
+G|Dividend for each share in a quarter|$0.15|$0.175|g
+E|What did not change: it still wants to ship over 25% more storage space a year in the long run. Now it is 22%.
+OK|44|58.1 minus 1,420 basis points
+OK|43.9|58.1 minus 1,420 basis points
+@ACN
+R|g|Sales Rose 4%|Accenture helps large companies with computers, AI and change. It took in $19.44B, against $18.74B a year ago. Without currency swings it was 5%.
+R|g|New Contracts For $21.5B|That is more than it sold in the quarter. 32 customers signed for $100 million or more.
+R|g|Profit Was Higher|It earned $2.44B, against $2.21B a year ago. A year ago it also paid for letting people go.
+R|m|Asia Is Slow|Sales there grew 2%, against 5% in the Americas and 6% in Europe, the Middle East and Africa.
+R|r|Spare Cash Was Thin|Only $783 million was left after all spending, about half as much as a year ago.
+R|m|It Went Shopping|It spent $4.6B on other companies in three months. Its cash fell from $12.8B to $7.4B since the end of August.
+C|Hackers Bring In Work|Attacks with AI scare companies, and they call Accenture. Security is a business of about $12B a year, and it grows fast.
+C|Customers Still Hold Back|The boss says the market hasn't got better. Companies pay for a few huge projects and postpone small ones.
+C|AI Also Takes Work Away|People who check websites for harmful content are needed less. That is a business of a little over $1B, and she says the rest is different.
+C|A Deal With Volkswagen|Accenture bought 70% of IAV, a company of car engineers. Together they want to work for other industries too.
+C|What Analysts Worried About|Does AI help Accenture more than it hurts? If AI does the work faster, customers want to pay less.
+D|Citi|Growth went from 7% to 5%. What was missing this time?|What went well in the quarter. She didn't say why it was slower.|A slowdown can be harmless or a first sign. Investors wanted the reason.
+D|Wolfe Research|How many contracts have already been made cheaper because of AI?|That this is the wrong way to look at it, and that the forecast already includes it. No number.|Lower prices because of AI are the biggest fear about this stock.
+D|Wells Fargo|How much of the growth in advice comes from AI?|That AI, data and security all sped up. No share for AI.|It would show if AI is already a real business for Accenture.
+S|One straight answer: asked if new contracts still bring in less profit, the finance chief said that they were about stable this time.
+N|Sales of $17.85B to $18.5B this quarter
+N|Growth of 3% to 6% in this fiscal year, without currency swings
+N|$11B to $11.8B of spare cash in this fiscal year
+N|At least $9.5B for its owners through dividends and share buybacks
+N|About $8B for buying other companies this fiscal year
+G|Forecast for profit per share this fiscal year. Only the stronger dollar changed it|$14.39 to $14.81|$14.11 to $14.53|m
+G|Sales, against a year ago|$18.74B|$19.44B|g
+G|Growth without currency swings, quarter before and now|7%|5%|m
+E|What did not change: it still expects to keep about 16¢ of every $1 after running costs this year.
+OK|16|the forecast is 15.9% to 16.1%
+@UBS
+R|g|Sales Rose 11%|UBS is a Swiss bank that looks after the money of rich people. It took in $13.39B, against $12.03B a year ago.
+R|g|Profit Rose 8%|It earned $2.69B, against $2.48B a year ago. Each of its businesses made more than last year.
+R|g|Rich Clients Brought $55B|That is new money in three months. $17B of it came from the Americas.
+R|g|Trading Set A Record|Buying and selling for clients brought in $2.5B, its best third quarter ever.
+R|r|Advice On Big Deals Fell|Fees from companies that buy each other dropped 44%, after a record a year ago.
+R|m|The Old Bank Still Costs Money|Putting Credit Suisse into UBS cost $452 million this quarter. Buying back expensive old debt cost $346 million more.
+C|The Big Move Is Almost Done|UBS took over Credit Suisse in 2023. By the end of the year everything should be under one roof. It now has 30% fewer employees than both banks had in 2022.
+C|A Fight With Swiss Politicians|Parliament wants UBS to hold much more money in reserve for its business abroad. The boss calls the latest plan very concerning.
+C|It Doesn't Rule Anything Out|Could UBS leave Switzerland? The boss said that it is too early to decide, and that shareholders, clients and employees come first.
+C|America Gets Better|Its US business keeps 16¢ of every $1 before taxes. It also got a full US bank license and starts new services in 2027.
+C|What Analysts Worried About|Almost everybody asked about the new Swiss rules: what they would cost and what UBS does then.
+D|Bank of America|What would a softer plan mean for you, with 75% instead of 90% of the reserve?|That it isn't right to discuss every number that comes up.|The rule decides how much money UBS can give to its owners.
+D|Mediobanca|What would it cost to move the bank out of Switzerland, maybe $3B to $5B in tax?|That they don't comment on that at all.|The idea is in the news, and shareholders would pay the bill.
+D|Kepler Cheuvreux|Why did a rival grow about twice as fast in stock trading?|That he won't compare, and that he is very pleased with their own result.|It would show if UBS is losing ground there.
+D|Morgan Stanley|How big is Hong Kong for you?|That new Chinese tax rules should hardly matter for UBS. He gave no size for Hong Kong.|Many rich Chinese keep their money there.
+S|One straight answer: a court decision about Credit Suisse bonds that lost all their value won't come before 2027.
+N|Savings of about $13.7B by the end of 2026, more than the $13.5B that it had planned
+N|$1.2B more for buying back shares by the end of the year
+N|New goals and the plan for dividends and buybacks in 2027, in February
+N|First new US bank services from the beginning of 2027
+G|Savings that it expects from the merger|$13.5B|$13.7B|g
+G|Sales, against a year ago|$12.03B|$13.39B|g
+G|Profit, against a year ago|$2.48B|$2.69B|g
+E|What did not change: it still wants to spend less than 70¢ of every $1 on costs by the end of the year. Now it is 68.7¢.
+@PGR
+R|m|Sales Rose 3%|Progressive insures cars, homes and small companies. It took in $23.19B, against $22.51B a year ago.
+R|m|Profit Slipped A Little|It earned $2.54B, against $2.62B a year ago.
+R|g|40.5 Million Policies|That is 6% more than a year ago. In three months it added 263,000.
+R|r|September Was Weak|The number of its car policies fell from August to September. The company says that the second half of the year is usually slower.
+R|g|Small Companies Buy More|Customers there paid 9% more for insurance than a year ago.
+R|g|Homes Came Back|It was picky for a while, now it wants more homeowners again. New home policies grew 22%.
+C|Everybody Wants Your Car Insurance|Rivals cut prices, buy more ads and pay agents more. Progressive also spends more, but says it won't pay too much for a customer.
+C|People Compare Prices All The Time|One study says that 47% of policies were compared with others within a year. The boss likes that: when people shop around, Progressive usually wins.
+C|AI Could Do The Shopping|One day an AI helper may find your insurance for you. Today almost nobody does that, but Progressive is testing it.
+C|A Home And A Car Together|People who insure both are about 40% of the market. The boss calls them one of its biggest chances for the next years.
+C|What Analysts Worried About|Do customers leave faster than before? And do ads get so expensive that growth stops paying off?
+D|Wells Fargo|How did sales go in October?|That she can't say anything that they have not published.|September was weak, and everybody wants to know if it goes on.
+D|Wolfe Research|How much of the $1.3B that you had saved for accidents and didn't need came from Florida?|That some of it did, but most came from the whole country. No number.|This money lifts the profit now, and it may not come again.
+D|JP Morgan|What is your profit goal for home insurance?|That they don't share goals for single products.|Homes earn a lot today. If it grows fast there, that can shrink.
+D|Evercore ISI|What exactly do you build for AI shopping?|That she would rather not share details yet, but that the tests look good.|If AI changes how people buy insurance, being late would hurt.
+S|One straight answer: asked if the weaker results with small companies are the new normal, the boss said no.
+N|As much advertising as it can use, but only while each new customer still pays off
+N|It wants costs and accidents together to take at most 96¢ of every $1
+N|Its board decides about an extra dividend before the end of the year
+N|A new kind of insurance for small companies in California
+G|Sales, against a year ago|$22.51B|$23.19B|g
+G|Profit, against a year ago|$2.62B|$2.54B|r
+E|What did not change: it wants to grow as fast as it can, but not at any price.

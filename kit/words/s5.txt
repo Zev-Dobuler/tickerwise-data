@@ -1,0 +1,20 @@
+@PAYX
+B|It Pays 1 In 11 Workers|About 840,000 companies use Paychex, and it pays 1 of every 11 people who work for private companies in the US. Payroll has to run every month, in good and bad years.
+B|Customers Hand Over More And More|Its full-service package takes care of payroll, health plans and staff rules together. With insurance, that business grew 11% last quarter, and Paychex raised its forecast for it.
+B|It Turns Sales Into Cash|It kept 35¢ of every $1 after running costs last quarter. In 12 months it had $1.9B of spare cash and paid $1.7B of that in dividends.
+R|The Biggest Business Is Slowing|Its main payroll and staff services grew only 3% last quarter. In December 2026 it cut the forecast for this fiscal year from 5% to 6% down to 4% to 4.5%.
+R|It Needs Small Companies To Hire|It earns more when its customers have more workers. New companies that hire people have become fewer for two years, and its customers say they can't fill 1.4 million jobs.
+R|The Dividend Takes Almost Everything|In the last six months it paid $848M in dividends, but its business brought in only $795M. It also owes $4.6B, mostly from buying its rival Paycor in 2025.
+S|Earnings call, December 22nd, 2026|https://finance.yahoo.com/quote/PAYX/earnings/PAYX-Q2-2027-earnings_call-758922.html
+K|china|Its customers are in the US and parts of Europe, so China hardly matters.
+K|tariffs|It sells services, not goods. Import taxes can still hurt the small companies that pay it.
+K|ai|It uses AI to run payrolls and to find mistakes. If AI leads its customers to need fewer workers, there are fewer people to pay.
+K|rates_high|Its $4.6B of debt has fixed rates, and it earns more on customers' money. High rates can still slow down small companies.
+K|rates_low|It holds customers' money for a short time and earns interest on it, $50M last quarter. Lower rates would shrink that.
+K|rare|It doesn't make any goods, so this doesn't matter.
+K|comp|ADP, newer software companies and many local firms want the same customers. About 17 to 18 of every 100 payroll customers leave in a year.
+K|policy|New rules make work for it, and that is partly good, because companies want help. Rules about sharing the role of employer can change.
+K|recession|When small companies close or let people go, there are fewer workers to pay. This is its biggest risk.
+K|funding|It had $1.9B of spare cash in 12 months, and its first big loan is due in 2029.
+K|concentration|It has about 840,000 customers, so no single one matters much.
+K|valuation|The price is neither cheap nor extreme. It needs its slow but steady growth to go on.

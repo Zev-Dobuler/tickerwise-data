@@ -1,0 +1,177 @@
+@ABT
+B|Many Businesses Under One Roof|Abbott makes sensors for people with diabetes, heart devices, medical tests and baby formula. If one part has a bad year, the others help.
+B|Growing Again|Sales rose 14.5% last quarter. Without the companies it bought and currencies, it was 7%.
+B|A Step Into Cancer Tests|In March 2026 it bought Exact Sciences. In September it also launched a blood test that looks for bowel cancer.
+R|The Big Purchase Costs Money|After buying Exact Sciences it lowered its profit forecast for 2026. Its debt went from $12.9B at the end of 2025 to $31.2B now.
+R|Not Every Part Is Healthy|Baby formula and diabetes products disappointed early in 2026. The stock also fell after the results in October.
+R|The Price Is Not Low|The stock costs about 40 times last year's profit. That leaves little room for bad news.
+K|china|Hospitals in China pay less for medical tests, and sales there fell. It is one market of many.
+K|tariffs|Import taxes make some products a little more expensive to build. It can handle that.
+K|ai|This hardly touches it. People need heart devices and tests either way.
+K|rates_high|It owes more since the big purchase, but it earns enough to pay.
+K|rates_low|Nothing to worry about here.
+K|rare|This doesn't matter much here. It reports no real shortage of materials.
+K|comp|Strong rivals also sell sugar sensors, heart devices and baby formula. This is its biggest challenge.
+K|policy|Governments decide what tests and devices may cost. In September 2026 it paid about $385M to end a case with the US Justice Department.
+K|recession|People need medical care in bad times too.
+K|funding|It made $6.8B of spare cash in 12 months, and $4.3B of it went to dividends. Its debt grew, so there is less room than before.
+K|concentration|It sells many products in many countries.
+K|valuation|The stock costs about 40 times last year's profit, partly because buying Exact Sciences pushed profit down.
+@C
+B|A Bank That Is Getting Better|Citigroup earned $5.2B last quarter, up from $3.8B a year ago. It was its best summer for sales in ten years.
+B|All Five Parts Are Growing|Moving money for big companies grew 15%. Trading, advice for companies, rich clients and credit cards did well too.
+B|The Stock Is Cheap|It costs about 11 times last year's profit. The bank also gives a lot back: $4.1B in three months through dividends and buying its own shares.
+R|Regulators Are Still Watching|In December 2026 a newspaper reported that two old orders from 2020 stay in place. Citi must fix its controls and data first, and that costs money.
+R|Fewer Big Deals This Winter|The finance chief expects about 10% less income from advising companies in the last quarter of 2026. The stock fell in early December.
+R|A Weak Economy Would Hurt|Many customers owe money on their credit cards. Last quarter $2.2B of loans were not paid back.
+S|Old orders from 2020 stay in place, December 2026|https://stockanalysis.com/news/citigroup-consent-orders-stay-in-place/
+K|china|It works in many countries, also in Asia. Trouble there means less trade and fewer deals.
+K|tariffs|It moves money for companies that trade across borders. Less trade means less work.
+K|ai|It uses AI to save costs. It doesn't depend on the AI boom.
+K|rates_high|It earns more on loans, but more customers can't pay and its bonds lose value.
+K|rates_low|It would earn less on its loans. More deals and trading could soften that.
+K|rare|This doesn't matter here.
+K|comp|It fights with other giant banks for companies, cards and rich clients.
+K|policy|Regulators still hold it to orders from 2020. Some senators also want to limit credit card interest to 10%.
+K|recession|More people would stop paying their cards, and companies would make fewer deals.
+K|funding|It keeps a thick cushion of its own money for bad times.
+K|concentration|It has millions of customers in many countries.
+K|valuation|The price is low, because investors want to see that the repair work lasts.
+@KLAC
+B|It Finds Tiny Mistakes In Chips|KLA makes machines that check chips while they are being made. The smaller and more expensive the chips get, the more a factory needs them.
+B|Sales Grew 29%|It took in $4.1B last quarter and earned $1.5B. Orders worth $12.6B were waiting in June, up from $7.9B a year earlier.
+B|It Shares Its Cash|It returned $3.8B to shareholders in 12 months. That is almost all of its spare cash.
+R|China Rules|About 30% of its sales came from China in its last fiscal year. In December 2026 the stock fell 6.5% in one day, partly because of fear of new US limits.
+R|It Needs AI Spending To Go On|Chip makers build factories because of AI. If they stop, orders for machines stop first. The stock is about 55% below its high.
+R|A Few Giant Customers|Two customers brought 34% of its sales last quarter. If one of them waits, KLA feels it at once.
+S|Why the stock fell in December 2026|https://www.tikr.com/blog/kla-sinks-6-as-senate-passes-china-chip-export-bill-schumer-calls-it-a-giant-stop-sign
+K|china|About 30% of sales came from there in its last fiscal year. New US limits could take away a part of that.
+K|tariffs|Its machines have parts from many countries. It got back most of the import taxes it paid before.
+K|ai|AI is the main reason why chip makers buy more machines. Doubts about it hit the stock hard in December 2026.
+K|rates_high|It owes $5.7B and earns that in about a year.
+K|rates_low|Nothing to worry about here.
+K|rare|China controls most rare metals, and some parts come from only one supplier. So far it has what it needs.
+K|comp|It is the leader in checking chips, and its machines are hard to replace.
+K|policy|The US decides which machines may go to China. This can change quickly.
+K|recession|Chip makers delay new factories in bad times. Its repair and service work goes on.
+K|funding|It made $4B of spare cash in 12 months.
+K|concentration|Two customers brought 34% of last quarter's sales.
+K|valuation|The price fell a lot, but it still counts on more growth from AI.
+@TMUS
+B|It Keeps Winning Customers|T-Mobile added 274,000 accounts last quarter and now has 35 million that pay every month.
+B|Each Customer Pays More|An account brings in about $156 a month, 4% more than a year ago. Profit rose 27% to $3.5B.
+B|Fewer Shares, Bigger Pieces|It bought back $12B of its own shares in 12 months. There are about 4% fewer shares than a year ago.
+R|Phones From Space|Starlink, the satellite company of SpaceX, wants to sell phone service too. That fear pushed the stock to its lowest price in almost three years in October 2026.
+R|A Lot Of Debt|It owes $86B, and more if you count the rent for its cell towers. It has only $5.6B in cash.
+R|A Fight Over Prices|AT&T, Verizon and the cable companies want the same customers. Discounts cost money.
+S|SpaceX buys radio waves and the stock falls, October 2026|https://finviz.com/news/400753/t-mobile-shares-fall-69-as-spacex-spectrum-acquisition-raises-competition-concerns
+K|china|It works in the US. Only phones and equipment come from abroad.
+K|tariffs|Phones could get more expensive, and then people keep the old one longer.
+K|ai|AI helps with customer service. It doesn't depend on it.
+K|rates_high|It owes $86B. When old loans end, new ones can cost more.
+K|rates_low|Lower rates would help it.
+K|rare|This doesn't matter here.
+K|comp|Starlink from space, and AT&T, Verizon and cable on the ground. This is its biggest worry.
+K|policy|The government decides who may use which radio waves, and it must approve big deals.
+K|recession|People keep their phone plan. Some switch to a cheaper one.
+K|funding|It made $18.7B of spare cash in 12 months, enough for dividends and for buying its own shares.
+K|concentration|Millions of homes and companies pay it every month.
+K|valuation|The stock is about 23% below its high, although sales and last quarter's profit grew.
+@NEE
+B|Everybody Needs Power|NextEra owns the biggest power company in Florida. It also builds wind farms, solar parks and batteries for customers all over the US.
+B|Work For Years|Projects with 36.7 gigawatts are signed and still have to be built. It added 3.7 gigawatts last quarter alone.
+B|Steady Growth|Profit per share before one-time items rose almost 10% last quarter. It wants to grow at least 8% a year until 2032.
+R|A Huge Deal That Isn't Done|It wants to join with Dominion, another big power company. States and Washington must still agree. In December 2026 it made a deal with South Carolina to get closer.
+R|Very High Debt|It owes about $114B and has only $5.6B in cash. Power plants and lines cost money long before they earn it.
+R|Washington Can Change The Rules|Wind and solar live from permits and tax rules. A new decision can make a project worth less.
+S|Agreement in South Carolina, December 2026|https://scdailygazette.com/2026/12/09/dominions-sc-power-customers-would-no-longer-pay-for-failed-nuclear-reactors-under-merger-deal/
+K|china|It works in the US. Some solar and battery parts come from Asia.
+K|tariffs|Import taxes make solar panels, batteries and steel more expensive.
+K|ai|Data centers need a lot of power and bring orders. If that slows, some projects may wait.
+K|rates_high|It owes about $114B and always needs new loans. Higher rates cost it real money.
+K|rates_low|Lower rates would help it a lot.
+K|rare|Wind turbines and batteries need special metals, and only a few countries supply them.
+K|comp|In Florida it is the only power company for its customers. Elsewhere others build wind and solar too.
+K|policy|Permits, tax rules, power prices and the Dominion deal are all decided by governments.
+K|recession|People use power in bad times too.
+K|funding|It builds more than it can pay from its own cash. It needs banks and investors again and again.
+K|concentration|Most of its Florida income comes from millions of homes.
+K|valuation|The price is about 20 times the profit expected for the next year. That is fair for steady growth.
+@BLK
+B|The Biggest Money Manager|BlackRock looks after $15.5 trillion for other people, much of it in simple funds called iShares. Customers brought in $869B of new money in 12 months.
+B|Growing Fast For Its Size|Sales rose 19% to $7.8B last quarter. New money, higher markets and its computer system Aladdin all helped.
+B|New Businesses|It moved into private loans, power lines and data centers. Customers pay higher fees for those than for simple funds.
+R|It Falls When Markets Fall|Its fee is a small part of the money it looks after. If stocks drop, its income drops the same day.
+R|Private Loans Are Hard To Check|A review in December 2026 pointed to problems at one of its private loan funds in Asia. These loans have no daily price.
+R|It Helps To Pay For AI|A part of its growth comes from money for AI data centers. If that boom cools, so does this business.
+K|china|It has customers and offices in Asia, but most of its money comes from elsewhere.
+K|tariffs|They only matter when they push the markets down.
+K|ai|It raises money for AI data centers. If investors lose faith in AI, that slows, and markets fall too.
+K|rates_high|Bonds lose value, and so do the fees on them. Customers also keep more money in cash.
+K|rates_low|Bonds and stocks usually rise then, and that helps.
+K|rare|This doesn't matter here.
+K|comp|Vanguard and others sell funds that are just as cheap. Its size helps.
+K|policy|Politicians argue about how it votes with its customers' shares and how big it may get.
+K|recession|Stocks would fall, and its fees with them. This is its biggest risk.
+K|funding|It has $12.9B in cash and earns plenty.
+K|concentration|Its customers are everywhere, from pension funds to small savers.
+K|valuation|The price is fair as long as the markets hold up.
+@ADI
+B|Chips That Feel The Real World|Analog Devices makes chips that measure heat, sound, movement and power. They sit in factories, cars, medical devices and data centers.
+B|A Record Year|Sales rose 38% to $15.2B in its last fiscal year, and profit more than doubled. More than two thirds of the growth had nothing to do with AI.
+B|It Gives Its Cash Back|It paid $5.4B to shareholders in a year through dividends and buying its own shares. That is almost all of its spare cash.
+R|Good News Wasn't Enough|On November 24th, 2026 it reported a record, and the stock still fell 17.4%. The next quarter should only be about as big as the last one.
+R|Good Times Don't Last Forever|Chip buyers order too much in good years and too little in bad ones. A turn would hit it hard.
+R|China|The US keeps adding limits on what it may sell there. Talk about new rules pushed chip stocks down again in December 2026.
+S|Why the stock fell, November 24th, 2026|https://www.fool.com/investing/2026/11/24/why-analog-devices-stock-fell-nearly-20-today/
+K|china|It sells to Chinese factories and car makers, but US limits keep growing. More than half of its chips are made by others, such as TSMC in Taiwan.
+K|tariffs|Import taxes hit its customers in cars and industry, and other countries answer with taxes of their own.
+K|ai|Data centers bring fast growth. But more than two thirds of last year's growth came from elsewhere.
+K|rates_high|It owes $11.1B, about two years of spare cash.
+K|rates_low|Nothing to worry about here.
+K|rare|Some special materials come from only one supplier.
+K|comp|Texas Instruments and others make similar chips. Customers rarely switch once a chip is built in.
+K|policy|Washington decides which chips may go to China.
+K|recession|Factories and car makers buy fewer chips in bad times. That hits it directly.
+K|funding|It made $5.5B of spare cash in 12 months.
+K|concentration|It has very many customers. Two big resellers handle 42% of its sales.
+K|valuation|Even after the fall, the price counts on more growth. November showed how fast it can drop.
+@UNP
+B|You Can't Build A Second One|Union Pacific owns railroad tracks across the western US. Nobody will build new tracks next to them.
+B|More Freight, More Profit|It moved 6% more last quarter. Sales rose 15% to $7.2B and profit 16% to $2.1B, both records.
+B|One Railroad From Coast To Coast|It wants to buy Norfolk Southern in the east. Then a container could cross the US without changing the railroad.
+R|The Deal Can Fail|More than 250 groups and companies wrote to the regulator about it. In December 2026 it decided to study what the deal does to nature and towns first. The end is expected in the second half of 2027.
+R|High Expectations|The stock gained about 26% in 2026 by mid-December. Analysts see only about 5% more from here.
+R|Trains Follow The Economy|If factories and stores order less, there is less to move. Part of the higher sales last quarter came from expensive fuel.
+S|Regulator studies the effects of the deal, December 2026|https://www.railwayage.com/regulatory/stb-to-prepare-eis-as-part-of-up-ns-merger-proceeding/
+K|china|Many containers on its trains come from Asia. Less trade means fewer of them.
+K|tariffs|Import taxes mean fewer containers and cars on its trains. It also carries a lot to and from Mexico.
+K|ai|This hardly touches it.
+K|rates_high|It owes $30.3B at about 4.3% interest. Old loans end slowly, so it feels higher rates slowly.
+K|rates_low|Nothing to worry about here.
+K|rare|This doesn't matter here.
+K|comp|Trucks and one other big railroad in the west want the same freight.
+K|policy|The regulator decides if it may buy Norfolk Southern. Some companies, unions and senators are against it. This is its biggest risk.
+K|recession|Less building and less shopping mean fewer full trains.
+K|funding|It stopped buying its own shares to save money for the big deal. It has $2.2B in cash.
+K|concentration|It carries grain, chemicals, cars and containers for many customers.
+K|valuation|After a strong 2026 a lot of good news is already in the price.
+@DE
+B|The Green Tractor|Deere makes farm machines, building machines and lawn mowers. Farmers also use its computers to plan every row in the field.
+B|Money Even In Bad Years|These are weak years for farmers. Deere still earned $4.9B in its last fiscal year, and sales grew 4%.
+B|The Bottom May Be Near|It sees first signs that demand for big farm machines is coming back in North America. It expects sales of those to grow 5% to 15% in 2027.
+R|Profit May Fall Again|For its new fiscal year it expects $4.5B to $5.25B. That was well below what analysts hoped for.
+R|Farmers Have Less To Spend|When grain is cheap and loans are expensive, farmers repair the old tractor. Deere can't change that.
+R|An Expensive Stock|It costs about 35 times last year's profit. That already counts on better years.
+K|china|It sells little there. But China buys a lot of grain, and that decides how much US farmers earn.
+K|tariffs|Steel and parts get more expensive. Other countries can also buy less American grain.
+K|ai|It builds AI into its machines. It doesn't depend on the AI boom.
+K|rates_high|Farmers buy machines with loans. High rates make them wait, above all in Brazil.
+K|rates_low|Lower rates would help farmers buy.
+K|rare|It needs steel and electronics, but few special metals.
+K|comp|A few big rivals make tractors too. Its dealers and software keep farmers loyal.
+K|policy|Farm aid and trade rules matter. A case about who may repair its machines was settled in July 2026, and a court must still agree.
+K|recession|Farmers and builders put off big purchases first. This is its biggest risk.
+K|funding|It lends money to its customers and needs loans for that. It has $7.2B in cash.
+K|concentration|Many farmers and builders buy from it.
+K|valuation|About 35 times profit is a lot for a company whose profit just fell.

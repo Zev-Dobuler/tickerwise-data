@@ -1,0 +1,16 @@
+@JPM|2026-10-13|13|https://www.sec.gov/Archives/edgar/data/19617/000162828026065616/a3q26_earningsxpresentat.htm
+L|Financial Results|Slide 2. The whole bank in one table. Sales grew by $3.8B in a year and costs by $3.0B. So most of the extra money was spent again, and profit grew by only $0.9B.
+L|Fortress Balance Sheet|Slide 3. How much safety the bank has. For every $100 of risk it holds $13.90 of its own money, down from $14.80 a year ago. Watch this number: it gets smaller, partly because the bank lends more.
+L|Consumer And Community Banking|Slide 4. Normal customers: accounts, cards and home loans. Profit was $5.7B, up 13%. Look at credit cards: only 2.91% of the loans were lost, after 3.15% a year ago.
+L|Commercial And Investment Bank|Slide 5. The biggest part, with companies and big investors. Profit was $8.2B, up 20%. Stock trading brought in $5.0B, up 49%, while bonds fell a little. Trading can turn fast.
+L|Outlook|Slide 8. If you look at one slide, look at this one. Income from loans and deposits, without trading, should go from about $97.2B this year to about $107B in 2027.
+OK|100|13.9% means 13.90 for every 100
+OK|13.90|13.9% on slide 3
+OK|14.80|14.8% on slide 3
+@AMD|2026-11-03|25|https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amdq32026earningsslidesf.htm
+L|Segment Results|Slide 12. The three parts of AMD in one table. Data centers made $2.9B of operating profit, PCs and games $573 million, and chips for cars and machines $453 million. A year ago data centers made only $1.1B.
+L|Cash, Stock And Loans|Slide 13. The slide to worry about a little. Unsold chips and parts went up 35% in three months, to $11.5B, and loans more than doubled, to $7.1B. AMD says it needs this for next year's orders.
+L|Data Center|Slide 14. Sales went from $4.3B to $8.5B in a year. It kept 34¢ of every $1 after running costs, up from 25¢. Below that are the first customers of its new AI computers.
+L|Client And Gaming|Slide 15. The weak spot. PC chips grew a little, but games fell from $1.3B to $0.8B. It kept 15¢ of every $1, down from 21¢.
+L|Financial Outlook|Slide 17. The forecast: about $17B of sales this quarter, give or take 3%. That is a big step up from $13.4B. It expects to keep about 55¢ of every $1 after making the chips, a little less than the 56¢ now.
+L|From Official To Adjusted Profit|Slide 23. Why AMD shows two profits: $2.4B by the official rules and $3.5B its own way. The new line is $1.1B for shares promised to big customers. It will come back every quarter.

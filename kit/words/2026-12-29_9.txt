@@ -1,0 +1,197 @@
+@BHP
+B|Copper For A World Full Of Cables|BHP is the world's largest copper producer. Data centers, power lines and electric cars all need copper. It now earns more with copper than with everything else together.
+B|Mines That Cost Little|Its iron ore mines in Australia are the cheapest of the big ones. It keeps almost 60¢ of every $1 before interest, taxes and wear and tear, so it earns money even when prices are low.
+B|A Lot Of Cash For Owners|It pays $8.7B in dividends for the last fiscal year, the most in four years.
+R|It Can't Choose Its Prices|When copper or iron ore gets cheaper, profit falls. The stock is already about 23% under its high because copper fell.
+R|The Dam In Brazil|A dam broke in 2015. A court in London says BHP is liable. How much it must pay is still open.
+R|Giant Projects Get More Expensive|Its potash mine in Canada costs more than planned, and it wrote off $2.3B there. Now it has approved $4.3B for a copper mine in Argentina.
+S|Results talk, August 18th, 2026|https://finance.yahoo.com/quote/BHP/earnings/BHP-H2-2026-earnings_call-736014.html
+S|London court case, December 21st, 2026|https://finance.yahoo.com/markets/stocks/articles/does-bhp-group-asx-bhp-070728948.html
+S|Copper mine in Argentina, December 15th, 2026|https://finance.yahoo.com/markets/stocks/articles/vicu-copper-approval-altering-investment-031311479.html
+K|china|This is the biggest risk. China buys most of its iron ore. If China builds fewer houses, it needs less steel.
+K|tariffs|It sells most of its metals in Asia, so US import taxes hit it only a little.
+K|ai|Data centers need copper. That helps it, but a slowdown in AI would hurt only a small part.
+K|rates_high|It owes $22.7B and has $18.4B in cash. High rates don't worry it.
+K|rates_low|Nothing to worry about here.
+K|rare|It digs up raw materials itself.
+K|comp|Everybody sells the same metals. Low costs decide, and it is among the cheapest.
+K|policy|Governments can raise fees on mines. In Australia it holds back money for its coal mines until that gets better.
+K|recession|Factories and builders buy less metal in bad times, and prices fall fast. This is a big risk.
+K|funding|It pays for its new mines with its own cash.
+K|concentration|Copper and iron ore bring in most of the profit, and China is the largest customer.
+K|valuation|The price is fair as long as metal prices hold. If they fall, today's profit is too high a yardstick.
+@TTE
+B|Rich When Energy Is Expensive|This French company sells oil, gas and power. In the last quarter sales rose 37% and profit rose to $8.3B.
+B|Cheap Compared With Its Profit|The stock costs only about 7 times the profit expected for 2026. Few large companies are that cheap.
+B|New Gas For Asia|In December 2026 it decided with its partners to build a large gas project in Papua New Guinea. That can bring in money for many years.
+R|High Prices Don't Last Forever|Its profit depends on oil and gas. Analysts already expect a little less profit in 2027 than in 2026.
+R|It Works In Difficult Places|Some of its largest projects are in countries with unstable politics. A war or a new government can stop everything.
+R|A Lot Of Debt|It owes about $63B. That is fine today, with $34B in cash, but it hurts more if energy gets cheap.
+S|Papua gas project, December 21st, 2026|https://finance.yahoo.com/energy/articles/papua-lng-project-sanctioned-paving-123008728.html
+S|Share buybacks, December 29th, 2026|https://finance.yahoo.com/markets/stocks/articles/totalenergies-se-disclosure-transactions-own-070000649.html
+K|china|China buys a lot of oil and gas. If it slows down, prices fall for everyone, but it is not a main market here.
+K|tariffs|Import taxes make steel pipes and machines a little more expensive.
+K|ai|Data centers need power, and it sells power. That is a small chance, not a risk.
+K|rates_high|It owes about $63B, so high rates cost it something. It earns enough to carry that.
+K|rates_low|Nothing to worry about here.
+K|rare|It has few problems here. Its wind and solar parks need some metals.
+K|comp|Everyone sells the same oil and gas. In solar and wind power many others compete with it.
+K|policy|It works in many difficult countries, and French politicians like to talk about taxing its profit.
+K|recession|People drive and produce less, and energy gets cheaper. This is one of its biggest risks.
+K|funding|It made $22.5B of spare cash in 12 months.
+K|concentration|It works all over the world and sells oil, gas and power.
+K|valuation|The price is low. Investors already expect that energy won't stay this expensive.
+@NVO
+B|Two Of The Best Known Drugs|Ozempic and Wegovy treat diabetes and heavy weight. About 48 million people use its drugs, and in three months 1.3 million more joined.
+B|A New Shot In January 2027|The US approved its newest weight loss shot, Glemway, in December 2026. It goes on sale in January 2027 and starts at $149 for people who pay by themselves.
+B|The Price Is Low|The stock costs about 12 times the profit expected for 2027. A lot of bad news is already in that price.
+R|Lilly Is Ahead|In a direct comparison people lost 20% of their weight with Glemway, and 24% with Lilly's Zepbound. Doctors notice that.
+R|Every Shot Brings Less Money|In the US the price it gets for Ozempic falls by 10% to 15% a year. It must sell more and more just to stand still.
+R|Almost Everything Hangs On One Ingredient|Ozempic and Wegovy use the same one. In some countries, such as Canada, its patent has already ended.
+S|Earnings call, November 4th, 2026|https://finance.yahoo.com/quote/NVO/earnings/NVO-Q3-2026-earnings_call-537153.html
+S|Glemway against Zepbound, December 21st, 2026|https://finance.yahoo.com/markets/stocks/articles/novo-nordisk-stock-11-times-215327884.html
+S|Glemway starts in January, December 27th, 2026|https://finance.yahoo.com/healthcare/articles/novo-nordisks-next-big-catalyst-155002154.html
+K|china|Its sales there are shrinking, and the patent on its main ingredient ends there in 2027. Then cheap copies can come.
+K|tariffs|It ships drugs and ingredients from Denmark to the US. Import taxes on medicine would cost it money.
+K|ai|This has almost nothing to do with AI.
+K|rates_high|It owes $20.4B and earned $17.6B in 12 months. That is easy to carry.
+K|rates_low|Nothing to worry about here.
+K|rare|It doesn't need any rare metals.
+K|comp|This is the biggest risk. Lilly's drugs lead to more weight loss and win many new patients.
+K|policy|The US government pushes drug prices down. A test program that pays for older people's weight drugs could also end.
+K|recession|Sick people need their drugs in bad times too. Those who pay for weight drugs themselves may stop.
+K|funding|It lives from its own money and needs no help.
+K|concentration|This is a very big risk. One ingredient, semaglutide, brings in most of its sales.
+K|valuation|The stock is cheap. It doesn't need a miracle, only that sales stop shrinking.
+@TD
+B|A Giant On Both Sides Of The Border|It is one of Canada's largest banks and also has many branches in the US. In fiscal 2026 profit per share grew almost 20% without special items.
+B|It Cuts Its Costs|TD wants to save 4 billion Canadian dollars a year by fiscal 2029. That is about twice what it promised before.
+B|Fewer Shares|It bought back 10 billion Canadian dollars of its own shares in fiscal 2026 and plans even more for 2027. Each share left owns more of the bank.
+R|Punished In The US|After money laundering in its branches, its US bank may not grow past a fixed size. The repair work goes on through 2027.
+R|Loans To The AI World|They are 1% of all loans. But in December 2026 a regulator refused to ease the rules for a deal that should make the risk smaller.
+R|Families In Canada|Interest rates there are going up again. If people lose their jobs or their home loans get more expensive, more loans go bad.
+S|Earnings call, December 3rd, 2026|https://finance.yahoo.com/quote/TD/earnings/TD-Q4-2026-earnings_call-687468.html
+S|Data center loans, December 22nd, 2026|https://finance.yahoo.com/economy/policy/articles/market-chatter-toronto-dominion-bank-115737864.html
+S|Higher goals, December 4th, 2026|https://finance.yahoo.com/markets/stocks/articles/why-toronto-dominion-bank-tsx-171410877.html
+K|china|It does its business in Canada and the US.
+K|tariffs|US import taxes hurt Canadian companies, and they are its customers. That makes them careful with new loans.
+K|ai|It has lent 1% of all its loans to the world of AI. It also saves money with AI.
+K|rates_high|Many families must renew their home loans at higher rates. The bank tested this and calls it manageable.
+K|rates_low|Lower rates would shrink what it earns on savings.
+K|rare|It doesn't need any metals.
+K|comp|A few big banks share the Canadian market, and customers rarely switch. In the US it is harder.
+K|policy|This is a big risk. The US limits how large its American bank may grow after money laundering failures.
+K|recession|More loans go bad when people lose their jobs. Last quarter it set aside more for that than the quarter before.
+K|funding|Its customers' savings pay for its loans. Its safety cushion is 14%, more than its goal of 13%.
+K|concentration|Nearly all of its business is in two countries, Canada and the US.
+K|valuation|The stock costs about 14 times the profit expected for fiscal 2027. That is a normal price for a good bank.
+@SAN
+B|A Bank For 189 Million People|It works in Spain, the UK, the US, Brazil, Mexico and more. When one country does badly, others can help.
+B|A Record Year|It earned 11.2 billion euros in nine months, without special items. For all of 2026 it expects more than 15 billion, above its goal.
+B|It Got Bigger|In 2026 it took over TSB in the UK and Webster in the US. Now about 80% of the group is in rich countries.
+R|Brazil Is Difficult|Interest rates there are high, and more people can't pay back their loans. The bank already lends more carefully.
+R|New Shares Are Coming|It wants to buy the rest of its Brazilian bank and pay with new shares. Then each old share owns a smaller part.
+R|The Stock Fell Even With Good News|It lost about 20% in three months. Two takeovers at the same time are a lot of work, and investors want to see that it goes well.
+S|Earnings call, October 28th, 2026|https://finance.yahoo.com/quote/SAN/earnings/SAN-Q3-2026-earnings_call-659722.html
+S|Profit above its goal, December 17th, 2026|https://finance.yahoo.com/news/santander-expects-underlying-profit-exceed-085923345.html
+S|New shares for Brazil, December 16th, 2026|https://finance.yahoo.com/markets/stocks/articles/banco-santander-bme-san-could-061301045.html
+K|china|It does almost no business there.
+K|tariffs|It doesn't pay import taxes. But trade fights hurt companies in Mexico, and some of them are customers.
+K|ai|It uses AI to work more cheaply. Its business doesn't depend on the AI boom.
+K|rates_high|High rates help it in Europe, but in Brazil they make it hard for people to pay back loans.
+K|rates_low|This matters. Lower rates in Europe cut what it earns on loans.
+K|rare|It doesn't need any metals.
+K|comp|Every country has strong local banks, and online banks attract young customers. It has its own online bank to fight back.
+K|policy|Each of its countries has its own rules and politicians. Special taxes on banks are always a topic.
+K|recession|This is the biggest risk. It sets aside over 3 billion euros a quarter for bad loans, and that number grows when people lose their jobs.
+K|funding|Its customers' savings pay for its loans. Its safety cushion was 12.7%.
+K|concentration|It is spread over Europe and North and South America. That is one of its strong points.
+K|valuation|The stock costs about 9 times the expected profit. That is cheap, so little hope is in the price.
+@SONY
+B|Many Hits At The Same Time|It makes PlayStation games, music, movies and the camera chips in phones. The new Spider-Man film brought in more than $2.5B in cinemas.
+B|Profit Is Growing Fast|Profit from the business rose 45% in the last quarter. In November 2026 it raised its forecast for the whole fiscal year.
+B|127 Million Players|So many accounts were active on PlayStation in September 2026. They keep buying games and monthly plans, even when fewer new consoles are sold.
+R|Memory Chips Are Expensive|AI data centers buy up memory chips, and every console needs them. Sony pays more or must charge more.
+R|A New Console Costs Money First|Sony already spends on its next one. A new console often brings more costs than profit at first.
+R|Hits Can't Be Planned|This year had a record film and big games. Next year has to compete with that.
+S|Earnings call, November 5th, 2026|https://finance.yahoo.com/quote/SONY/earnings/SONY-Q2-2027-earnings_call-665636.html
+S|Raised forecast, December 29th, 2026|https://finance.yahoo.com/markets/stocks/articles/sony-raises-fy2026-outlook-driving-120400529.html
+S|Offer for Tamron withdrawn, December 22nd, 2026|https://finance.yahoo.com/markets/stocks/articles/tamron-shares-plunge-17-sony-024421371.html
+K|china|People in China buy its games and cameras, and some of its products are built there. It could live with less of that.
+K|tariffs|US import taxes make consoles more expensive. It got some of that money back in 2026.
+K|ai|AI makes memory chips expensive. It also helps to make games faster.
+K|rates_high|It has more cash than debt, so high rates hurt it little.
+K|rates_low|Nothing to worry about here.
+K|rare|Consoles and cameras need many chips and some rare metals. When they are scarce, costs go up.
+K|comp|Microsoft and Nintendo want the same players. In camera chips its largest customer will soon buy from others too.
+K|policy|Governments look at its game store and its fees, but that is not a big danger today.
+K|recession|People may buy fewer consoles and cameras. Games and music are cheap fun, so they hold up better.
+K|funding|It made $10.3B of spare cash in 12 months.
+K|concentration|Games are its largest business. Music, films and camera chips balance that.
+K|valuation|The stock costs about 17 times the expected profit. That is fair for a company that grows, but not cheap.
+@BUD
+B|Beer In Almost Every Country|It owns Budweiser, Corona, Stella Artois and Michelob Ultra. In the last quarter it sold record amounts in 15 countries.
+B|The Expensive Brands Grow|Corona's sales grew 20% outside Mexico. Michelob Ultra, a light beer, now also grows in Canada, Mexico and South America.
+B|It Keeps Its Word|Profit per share beat the forecast twelve times in a row. It also raised its interim dividend from 15 to 40 euro cents.
+R|People Drink Less Beer|It sold only 0.4% more in the last quarter, and soft drinks were the reason. Most of the growth comes from higher prices.
+R|China Is A Problem|There it sold almost 17% less in the last quarter. The whole market shrank, and it did worse than others.
+R|A Mountain Of Debt|It still owes about $73B from buying other brewers. Interest eats up a part of the profit every year.
+S|Earnings call, October 29th, 2026|https://finance.yahoo.com/quote/BUD/earnings/BUD-Q3-2026-earnings_call-659993.html
+S|Pays back debt early, December 4th, 2026|https://finance.yahoo.com/markets/stocks/articles/anheuser-busch-inbev-redeem-2-100440769.html
+S|More Michelob Ultra, December 2nd, 2026|https://finance.yahoo.com/markets/stocks/articles/ab-inbev-invest-again-michelob-133244256.html
+K|china|This matters. China is one of its largest markets, and it sold almost 17% less there in the last quarter.
+K|tariffs|It brews most of its beer in the country where people drink it. Import taxes on cans and Mexican beer cost a little.
+K|ai|This has almost nothing to do with AI.
+K|rates_high|It owes about $73B. 98% of that has a fixed interest rate, so higher rates arrive slowly.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs grain, hops and cans, no rare metals.
+K|comp|Heineken, Carlsberg and many small brewers want the same drinkers. Some people switch to cocktails in cans.
+K|policy|Governments can raise taxes on alcohol or limit ads. That happens often, but slowly.
+K|recession|People still drink beer in bad times. They may choose a cheaper one.
+K|funding|It earns enough cash each year to pay back the debt that comes due.
+K|concentration|About 70% of its profit comes from countries that are still developing. Their currencies can swing a lot.
+K|valuation|The stock costs about 16 times the profit expected for 2027. That is not much for such strong brands.
+@HDB
+B|A Leading Bank In A Growing Country|HDFC Bank is India's largest private bank. More and more Indians save, buy cars and build houses, and they need a bank for that.
+B|Savings Pour In|Deposits grew 18.8% in a year. A special program for Indians who live abroad helped.
+B|Few Bad Loans|Only 1.11% of its loans are in trouble. That is less than a year ago.
+R|It Earns Less On Each Loan|The gap between what it gets for loans and pays for savings fell to 3.32%. The bank says this should be the bottom.
+R|A New Boss|Anup Bagchi takes over from Sashi Jagdishan. He first wants to listen and has not shown his plan yet.
+R|Only India|Almost all of its business is in one country. For US investors the Indian rupee matters too: when it falls, their shares are worth less.
+S|Earnings call, October 17th, 2026|https://finance.yahoo.com/quote/HDB/earnings/HDB-Q2-2027-earnings_call-707721.html
+S|Pressure on margins, December 7th, 2026|https://finance.yahoo.com/markets/stocks/articles/hdfc-bank-limited-hdb-faces-151756723.html
+S|Big funds buy, December 6th, 2026|https://finance.yahoo.com/markets/stocks/articles/9-big-funds-bought-hdfc-133550205.html
+K|china|It does its business in India.
+K|tariffs|US import taxes hurt some Indian exporters. They are only a small part of its customers.
+K|ai|AI can help it to work faster. Its business doesn't depend on it.
+K|rates_high|About 70% of its loans follow the interest rate, so higher rates bring more income. But some customers find it harder to pay.
+K|rates_low|When rates fall, its loans earn less at once, while savings stay expensive for a while.
+K|rare|It doesn't need any metals.
+K|comp|This matters. Other private banks, state banks and payment apps fight for the same savings.
+K|policy|India's central bank sets strict rules and has a say in who runs a bank.
+K|recession|India usually grows even when others don't. Small companies and farmers would get into trouble first.
+K|funding|Its customers' savings pay for its loans, and they are growing.
+K|concentration|Nearly everything depends on one country.
+K|valuation|It costs about 18 times the profit of the last 12 months. That is more than most banks, so growth must come back.
+@UL
+B|Things People Buy Every Week|Dove, Vaseline, Sunsilk and many more. Shoppers buy them in good and bad times.
+B|India And Latin America Are Strong|In the third quarter of 2026 sales in India grew 15%. Developing countries bring in about 60% of all sales, and they grew 9.5%.
+B|A Simpler Company|It is handing most of its food brands to McCormick. Then it can focus on beauty, personal care and cleaning, where it grows faster.
+R|Weak In Rich Countries|Sales in Europe fell 1.7% and in North America 0.7% in the third quarter. Shoppers there look for offers.
+R|The Food Deal Can Go Wrong|It should close in the middle of 2027. Until then the food brands hardly grow, and the split takes time and money.
+R|Costs Go Up|It expects 700 million to 1 billion euros of extra costs for materials in 2027. If it raises prices too much, people buy cheaper brands.
+S|Sales update, October 28th, 2026|https://finance.yahoo.com/quote/UL/earnings/UL-Q3-2026-earnings_call-659708.html
+S|Food sale to McCormick, December 17th, 2026|https://finance.yahoo.com/markets/stocks/articles/unilever-44-8-billion-gamble-193226789.html
+S|New buy rating, December 16th, 2026|https://finance.yahoo.com/markets/stocks/articles/wells-fargo-initiates-unilever-overweight-110646168.html
+K|china|China is a growing market for it, but India is far more important.
+K|tariffs|It makes most products near its customers. Import taxes raise the price of some ingredients.
+K|ai|This has almost nothing to do with AI.
+K|rates_high|It has debt like most big companies of this kind, and steady income to pay for it.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs oils, fats and plastic, no rare metals.
+K|comp|This is its biggest risk. P&G, L'Oreal and cheap store brands fight for the same shelves.
+K|policy|Rules for packaging and ingredients cost some money, no more.
+K|recession|People still wash and brush their teeth. Some change to cheaper brands.
+K|funding|It earns steady cash and has several billion dollars in the bank.
+K|concentration|It sells many brands almost everywhere. After the food sale it will have fewer.
+K|valuation|The stock costs about 19 times the profit expected for 2027. For slow growth that is a fair price, not a low one.

@@ -1,0 +1,193 @@
+@SMFG
+B|Japan Pays Interest Again|SMFG is one of Japan's three giant banks. Japan's central bank raised its rate three times in 2026, so the bank earns more on its loans.
+B|It Raised Its Goal|It now expects a profit of 1.9 trillion yen for the year to March 2027. That would be 20% more than the year before.
+B|More For Shareholders|It raised its dividend and is buying back up to 220 billion yen of its own shares until the end of February 2027.
+R|Loans For Data Centers|SMFG lent money for AI data centers. It is now looking for protection in case some of those loans go bad.
+R|Shopping Abroad|It is taking full control of its bank in Indonesia and may buy more of Yes Bank in India. Big purchases can go wrong.
+R|If Rates Stop Rising|Much of its growth comes from higher rates in Japan. When they stop, this help ends.
+S|Half-year results, November 13th, 2026|https://www.sec.gov/Archives/edgar/data/1022837/000119312526459157/d120588d6k.htm
+S|Share buyback, November 13th, 2026|https://www.sec.gov/Archives/edgar/data/1022837/000119312526459176/d410667d6k.htm
+S|About Yes Bank, December 28th, 2026|https://www.sec.gov/Archives/edgar/data/1022837/000119312526509120/d20248d6k.htm
+S|Data center loans, December 11th, 2026|https://finance.yahoo.com/markets/stocks/articles/market-chatter-sumitomo-mitsui-financial-091956109.html
+K|china|It does business all over Asia, but Japan matters far more than China.
+K|tariffs|US import taxes hurt Japanese carmakers and machine builders. Many of them are its customers.
+K|ai|It lent money for AI data centers. If the AI boom cools, some of those loans could get into trouble.
+K|rates_high|Higher rates are good for this bank. It earns more on its loans.
+K|rates_low|If Japan stops raising rates, a big part of its growth is gone.
+K|rare|It doesn't need any metals.
+K|comp|Two other giant banks in Japan, MUFG and Mizuho, want the same customers.
+K|policy|Japan's central bank has a lot of influence on its profit. Buying banks abroad needs a yes from the authorities there.
+K|recession|In bad times more companies can't pay back their loans. That hurts every bank.
+K|funding|Its customers' savings are far larger than its loans, so it has plenty of money to lend.
+K|concentration|Most of its business is still in Japan. Asia and the US are growing.
+K|valuation|The stock costs about 13 times the profit of the last 12 months. That is fair for a large bank, and the price fell about 17% in three months.
+@UBS
+B|The Bank Of The Wealthy|UBS looks after the money of wealthy people. In the third quarter of 2026 they brought in $55B of new money.
+B|Joining Credit Suisse Is Nearly Done|It bought its old rival in 2023. 90% of the old computer programs are switched off, and $13.2B of yearly costs are gone.
+B|Profit Is Growing|It earned $2.7B in the quarter. It has bought back $4.8B of its own shares this year and plans $1.2B more.
+R|Switzerland Wants A Thicker Cushion|After Credit Suisse, politicians want UBS to hold much more of its own money for bad times. That money can't go to shareholders.
+R|It Lives From The Mood On Markets|When stocks fall, rich customers do less, and its fees shrink.
+R|The Savings End|Most of the cost cuts come from joining the two banks. That program ends with 2026, and then growth must come from new business.
+S|Earnings call, October 28th, 2026|https://finance.yahoo.com/quote/UBS/earnings/UBS-Q3-2026-earnings_call-659727.html
+S|Pays back debt early, December 28th, 2026|https://finance.yahoo.com/markets/stocks/articles/ubs-redeem-senior-callable-notes-091834728.html
+K|china|Many of its rich customers live in Asia. When China is weak, they trade less.
+K|tariffs|It sells services, no goods. Trade fights only touch it through nervous markets.
+K|ai|AI helps its people to work faster. Its business doesn't depend on it.
+K|rates_high|It earns more on customers' cash when rates are higher. That helps most in the US.
+K|rates_low|Swiss rates are near zero, so it earns little on savings there.
+K|rare|It doesn't need any metals.
+K|comp|Morgan Stanley and JPMorgan want the same rich customers, above all in the US.
+K|policy|This is its biggest risk. The Swiss parliament is deciding how much more of its own money it must hold.
+K|recession|In a long slump markets fall, and customers hold back. Its Swiss loans would suffer too.
+K|funding|It has far more safe money than the rules ask for today.
+K|concentration|It works all over the world, but rich families are the heart of its business.
+K|valuation|The stock costs about 10 times the profit expected for 2027. That is not much, and the fight over Swiss rules is one reason.
+@IBN
+B|A Strong Bank In A Growing Country|ICICI is one of India's biggest private banks. Its profit rose 20% in rupees in the quarter to September 2026.
+B|Loans And Savings Boom|Loans grew 30% and deposits 27% in a year. Indians who live abroad brought in about $18B in a special program.
+B|Very Few Bad Loans|Only 0.3% of its loans are in trouble after the money it already set aside. A year ago it was 0.39%.
+R|It Earns A Little Less Per Loan|The gap between what it gets for loans and pays for savings fell to 4.18% from 4.30% a year ago. The bank expects it to rise again after the quarter to December.
+R|The Central Bank Is Looking|India's central bank made it set aside extra money for a part of its farm loans. The review is not finished.
+R|The Stock Ran Up|It rose 36% in three months. For US investors the rupee matters too: when it falls, their shares are worth less.
+S|Earnings call, October 17th, 2026|https://finance.yahoo.com/quote/IBN/earnings/IBN-Q2-2027-earnings_call-710220.html
+S|Fund for Indians abroad, December 24th, 2026|https://finance.yahoo.com/markets/stocks/articles/icici-life-launches-india-leaders-120800824.html
+S|Better rating for its insurer, December 9th, 2026|https://finance.yahoo.com/healthcare/articles/am-best-upgrades-credit-ratings-153000942.html
+K|china|It does its business in India.
+K|tariffs|US import taxes hurt some Indian exporters. They are a small part of its customers.
+K|ai|AI has almost nothing to do with how it earns money.
+K|rates_high|About 57% of its loans in India follow market rates, so higher rates bring more income. But some customers find it harder to pay.
+K|rates_low|When rates fall, its loans earn less at once. Savings stay expensive for a while.
+K|rare|It doesn't need any metals.
+K|comp|HDFC Bank, state banks and payment apps all fight for the same savers.
+K|policy|India's central bank sets strict rules. It is still checking a part of ICICI's farm loans.
+K|recession|India usually grows even when others don't. Small companies would get into trouble first.
+K|funding|Its customers' savings pay for its loans, and they grew 27% in a year.
+K|concentration|Only about 8% of its loans are outside of India. Everything depends on one country.
+K|valuation|It costs about 21 times expected profit, far more than most banks. Growth has to stay strong.
+@SNY
+B|Dupixent Sells And Sells|The drug against skin rashes, asthma and more brought in 5.7 billion euros in one quarter. More than 1.5 million people take it.
+B|A Better Forecast|Sanofi now expects 13% to 15% more sales for 2026. Profit per share should grow even faster, by 15% to 17%.
+B|New Drugs Are Coming Along|New medicines and vaccines grew 19% to about 2.2 billion euros. Drugs for rare diseases grew almost 13%.
+R|One Drug Carries The Company|Dupixent makes about 40% of its sales. One day its patents end, and cheap copies follow.
+R|Vaccines Are Shrinking|Vaccine sales fell 7% in the third quarter. Politics in the US could lower demand further.
+R|The Lab Needs Repairs|Its new head of research said that Sanofi is behind its rivals in new drugs. Fixing that takes years.
+S|Earnings call, October 30th, 2026|https://finance.yahoo.com/quote/SNY/earnings/SNY-Q3-2026-earnings_call-660156.html
+S|US approval for Cablivi, December 22nd, 2026|https://finance.yahoo.com/healthcare/articles/sanofi-secures-us-fda-approval-135324062.html
+S|Japan approves Dupixent for children, December 18th, 2026|https://finance.yahoo.com/healthcare/articles/sanofi-regeneron-apos-dupixent-approved-083701939.html
+K|china|It sells there and buys new drug ideas from Chinese labs. A fight between countries could make that harder.
+K|tariffs|It makes many drugs in Europe and sells most in the US. Import taxes on drugs would hurt.
+K|ai|AI helps its labs to find drugs. Sales don't depend on it.
+K|rates_high|It owes about $20B and earns enough to pay for that easily.
+K|rates_low|Nothing to worry about here.
+K|rare|It doesn't need any rare metals.
+K|comp|Lilly's Ebglyss and others go after Dupixent, and they advertise more and more.
+K|policy|This matters. The US wants lower drug prices, and some people in the government doubt vaccines.
+K|recession|People need their medicine in good and bad times.
+K|funding|About $14B of spare cash came in over 12 months. It has raised its dividend for 31 years in a row.
+K|concentration|This is its biggest risk. About 40% of its sales come from one drug.
+K|valuation|The stock costs about 11 times the profit expected for 2026. That is low, because people worry about the time after Dupixent.
+@BTI
+B|It Pays Its Shareholders Well|The dividend is more than 5% of the share price. For 2027 it also plans to buy back 1.5 billion pounds of its own shares.
+B|New Products Grow Fast|Pouches with nicotine grew 66% in the first half of 2026. Products without smoke now bring in almost 20% of sales.
+B|The US Is Back|Sales there rose 8.5% in the first half of 2026. Its pouch Velo Plus more than tripled.
+R|Fewer People Smoke|It sold almost 5% fewer cigarettes in the first half of 2026. Higher prices made up for it so far.
+R|Slow Growth|In December 2026 it said that 2027 will be about as slow as 2026. The stock fell 3% that day.
+R|Taxes And Bans|Brazil raised its tobacco tax a lot in 2026. Many countries do that, and some forbid new products.
+S|Half-year call, July 30th, 2026|https://finance.yahoo.com/quote/BTI/earnings/BTI-H1-2026-earnings_call-555634.html
+S|Buyback for 2027, December 8th, 2026|https://finance.yahoo.com/markets/stocks/articles/british-american-tobacco-plans-1-141241962.html
+S|Slow growth forecast, December 8th, 2026|https://finance.yahoo.com/markets/stocks/articles/bat-sees-2027-growth-line-081225487.html
+K|china|It sells very little there. China has its own state company for tobacco.
+K|tariffs|It makes most cigarettes near its customers, so import taxes cost it little.
+K|ai|This has nothing to do with AI.
+K|rates_high|It has a lot of debt and expects about 1.65 billion pounds of interest costs in 2026. It wants to owe less.
+K|rates_low|Nothing to worry about here. New loans would get cheaper.
+K|rare|It needs tobacco and paper, no rare metals. Its vapes have small batteries.
+K|comp|Philip Morris leads in pouches with Zyn, and illegal vapes take customers away.
+K|policy|This is its biggest risk. Governments raise tobacco taxes and ban products again and again.
+K|recession|People smoke in bad times too. Some switch to cheaper brands.
+K|funding|It expects more than 50 billion pounds of spare cash by 2030.
+K|concentration|Cigarettes still bring in most of the money, and the US is by far its most important country.
+K|valuation|The stock costs about 11 times the profit expected for 2027. That is low, because fewer people smoke every year.
+@RIO
+B|More Than Iron|Rio Tinto digs for iron ore, copper, aluminum and lithium. Without iron ore, the other three made almost 60% of its profit in the first half of 2026.
+B|Copper Is Growing|It wants to produce 1 million tons a year by 2030. Its mine in Mongolia is setting records.
+B|More Money For Shareholders|The half-year dividend rose 43% to $3.4B. Spare cash was up 75%.
+R|China Decides|China buys most of its iron ore. When builders there stop, the price falls.
+R|Metal Prices Swing|Lower copper prices pushed the stock to about 31% under its high. The company can't do anything about that.
+R|Expensive Projects|It spends up to $11B a year on mines. New mines take years, and there are fights over taxes with Mongolia.
+S|Half-year call, July 29th, 2026|https://finance.yahoo.com/quote/RIO/earnings/RIO-H1-2026-earnings_call-549995.html
+S|Bigger stake in McEwen Copper, December 21st, 2026|https://finance.yahoo.com/markets/stocks/articles/mcewen-copper-rio-tinto-increases-141200028.html
+K|china|This is its biggest risk. China buys most of its iron ore, and iron ore is its largest product.
+K|tariffs|The US taxes imported aluminum, and Rio makes a lot of it in Canada. So far it has sent its metal elsewhere, and the damage was small.
+K|ai|Data centers need copper and aluminum. That helps a little.
+K|rates_high|It owes about $21B, which is not much for its size.
+K|rates_low|Nothing to worry about here. Lower rates often help metal prices.
+K|rare|It digs for metals itself. Shortages can even help it.
+K|comp|Its mines are among the cheapest in the world. BHP and Vale are the main rivals in iron ore.
+K|policy|Mines need permits and good relations with governments. In Mongolia it argues about taxes.
+K|recession|When factories and builders slow down, metal prices drop fast, and so does its profit.
+K|funding|It earns a lot of cash and has a strong credit rating.
+K|concentration|Iron ore is still its largest single product, and one customer country buys most of it.
+K|valuation|The stock costs about 10 times the profit expected for 2027. That is normal for a mining company.
+@BBVA
+B|One Of Europe's Most Profitable Big Banks|It earned about 21% on its shareholders' money in the first nine months of 2026. Others in Europe earn far less.
+B|Mexico And Spain|BBVA is the largest bank in Mexico and one of the largest in Spain. Loans in Mexico grew 12% in a year.
+B|Money For Shareholders|Profit rose 19% in the third quarter. It is now doing the second half of a 2 billion euro buyback.
+R|Too Much Mexico|4.5 of its 9.7 billion euros of profit came from there in nine months. A crisis in Mexico would hit it hard.
+R|Turkey And Argentina|Interest rates in Turkey are 36%. More people there and in Argentina can't pay back their loans.
+R|The Stock Lost Its Shine|It fell about 19% in three months. The safety cushion also got a little smaller, from 12.41% to 12.21%.
+S|Earnings call, October 29th, 2026|https://finance.yahoo.com/quote/BBVA/earnings/BBVA-Q3-2026-earnings_call-660051.html
+S|New office in Turkey, December 3rd, 2026|https://finance.yahoo.com/markets/stocks/articles/market-chatter-spanish-lender-banco-093708518.html
+S|Former money boss moves to NatWest, November 30th, 2026|https://finance.yahoo.com/markets/stocks/articles/natwest-names-former-bbva-cfo-131930364.html
+K|china|It does almost no business there.
+K|tariffs|This matters. Mexico sells most of its exports to the US. New import taxes would hurt BBVA's customers there.
+K|ai|AI can make the bank cheaper to run. Its business doesn't depend on it.
+K|rates_high|Higher rates in Spain bring more income. In Turkey and South America they make loans go bad.
+K|rates_low|When rates fall in Mexico and Spain, its loans earn less.
+K|rare|It doesn't need any metals.
+K|comp|Santander, local banks and new phone banks fight for savers in Spain and Mexico.
+K|policy|Governments in Spain and Mexico can raise bank taxes or set new rules.
+K|recession|People in Mexico, Turkey and South America get into trouble faster when times are bad.
+K|funding|Customers' savings pay for most of its loans, and they are growing.
+K|concentration|This is its biggest risk. Mexico brings in about half of its profit.
+K|valuation|The stock costs about 10 times the profit expected for 2026. That is not much for a bank that earns so well.
+@PH
+B|It Makes Things Move|Parker makes pumps, hoses, filters and parts for planes. Sales rose 18% to a record $6B in the last quarter.
+B|Orders Pile Up|Signed orders reached a record $13.7B. Orders over the last 12 months grew 13%.
+B|A Higher Forecast|It now expects its own business to grow about 9% in the year to June 2027. Before, it was 7%.
+R|A Lot Of Shopping At Once|It bought companies for almost $12B in under four months. All of them have to fit in.
+R|Much More Debt|It owes $14.6B. That is money it can't use for dividends or buybacks.
+R|It Needs Busy Factories|The new forecast is well above its own long-term goal of 4% to 6%. If factories slow down, it will be hard to reach.
+K|china|It sells and buys there like most big machine companies. A trade fight would hurt, but no more than others.
+K|tariffs|It pays import taxes on some parts, and lately it got some of that money back. New ones could cost it again.
+K|ai|Data centers were only about 1.5% of its sales last year. That part is growing fast.
+K|rates_high|It borrowed for its purchases and expects $690 million of interest costs this fiscal year. Higher rates would make new loans expensive.
+K|rates_low|Nothing to worry about here. Cheaper loans would help.
+K|rare|It has only a few suppliers for some parts, like rare earths and special metals for planes.
+K|comp|It makes thousands of parts that are hard to replace. Customers rarely switch.
+K|policy|It earns money from planes for the military too, so budgets matter a little. Otherwise there is not much to fear.
+K|recession|This is its biggest risk. In a slump factories order fewer parts, and right now it has a lot of debt.
+K|funding|It expects $3.5B to $4B of spare cash this fiscal year. That helps to pay down the debt.
+K|concentration|It sells to many industries all over the world. Planes and defense are the largest one.
+K|valuation|The stock costs about 26 times the profit expected for this fiscal year. That is a lot, so the good news has to go on.
+@BMY
+B|A Group Of Medicines That Grows|This group sold $7.7B in the third quarter of 2026, 12% more than a year ago. Eight medicines in it sell for more than $1B a year each.
+B|Eliquis Brings In The Cash|The pill against blood clots grew 26% to $4.7B. In 12 months $9.3B of spare cash came in.
+B|A Rising Dividend|In December 2026 it raised the dividend for the 18th year in a row, to 63.5 cents a quarter.
+R|Milvexian Failed A Big Test|The new blood thinner did not prevent strokes well enough in a large study. The stock fell 8.4% on December 14th, 2026. Another big result comes in early 2027.
+R|The End Of Eliquis|Cheap copies come to Europe first. The company expects $1.5B to $2B less from Eliquis in 2027.
+R|A Lot Of Debt|It owes about $43B and holds about $13B. Buying new medicines costs money on top.
+S|Study result, December 14th, 2026|https://www.trefis.com/stock/bmy/articles/635111/why-did-bristol-myers-squibb-stock-fall/2026-12-15
+S|Higher dividend, December 8th, 2026|https://finance.yahoo.com/markets/stocks/articles/bristol-myers-squibb-announces-dividend-211600924.html
+K|china|It buys rights to new drugs from Chinese labs. Sales there are small.
+K|tariffs|A deal with the US government protects it from some import taxes until January 2029.
+K|ai|AI helps its labs. Sales don't depend on it.
+K|rates_high|Its debt is large, but it earns enough to pay the interest.
+K|rates_low|Nothing to worry about here.
+K|rare|It doesn't need any rare metals. Some drugs depend on a single supplier, though.
+K|comp|This is its biggest risk. Copies cut sales of its cancer pill Revlimid by 47% in a year, and of Pomalyst by 81%.
+K|policy|The US government now sets the price of Eliquis for older patients. More of its medicines can follow from 2028.
+K|recession|People need their medicine in good and bad times.
+K|funding|It earns plenty of cash. That pays the dividend and leaves money for the debt.
+K|concentration|Eliquis brings in more than a third of all sales. In the US, three wholesalers handle about 90% of them.
+K|valuation|The stock costs about 8.5 times the profit expected for 2027. That is cheap, because people fear the time after Eliquis.

@@ -1,0 +1,75 @@
+@MSFT
+R|g|Sales Grew 19%|Microsoft sold $92.3B in three months. Each year it grows from a bigger base, and it is still speeding up.
+R|g|Azure Jumped 48%|Azure rents out computers and AI to other companies. It grew faster than Microsoft had expected.
+R|g|It Kept About Half|Out of every $1 it sold, about 50¢ was left as operating profit. That is rare for a company this size.
+R|r|Windows On New PCs Fell 27%|Last year many people had to replace old PCs. That rush is over, and PC sales are weak.
+R|m|Office Sales Were A Bit Soft|Microsoft admitted that its own sales work was weaker for some Office plans. Paid business users still grew 5%.
+R|m|Spending Is Huge|$45.2B went into computers and buildings, rented ones included. It would have been more, but some deliveries came late.
+C|Azure Should Speed Up Again|It expects growth of 49 to 50 percent this quarter, not counting currency moves.
+C|The Bill Goes Up Too|It expects to spend more than 50 billion dollars this quarter, and more in the first half of 2027.
+C|It Still Expects Spare Cash|Even after all that spending, it expects more cash to come in than go out this fiscal year. It may still borrow if the terms are good.
+C|Its Own AI Models|Microsoft is building its own AI, which costs less to run. It uses it next to the models from OpenAI.
+C|Paying By Use|More customers now pay for AI by how much they use. That works well for programmers. For Office users it will take longer, the bosses said.
+C|What Analysts Worried About|Can Azure keep growing this fast while the company keeps half of every dollar? And will Microsoft need outside money for it?
+D|Bank of America|How many people pay for Copilot now?|That it did not share a new number this quarter. It talked about momentum instead.|Copilot is its main AI product for offices. Without the number, you can't see how fast it grows.
+D|Bernstein|How much of the AI growth comes from normal companies, and how much from AI companies?|It gave examples like Unilever and Rolls-Royce, and said it wants many customers rather than a few giant ones. No split.|A few giant AI customers can leave or slow down. Thousands of normal companies are safer.
+D|Morgan Stanley|What will matter more for profit: cheaper computers, or selling more on top of them?|"All of the above", with no order between them.|The answer would show where the payback for all this spending comes from.
+S|One straight answer: asked how it would raise money, the finance chief said it has not used the loan markets for this yet, and rents a part instead.
+N|Azure growth of 49% to 50% this quarter, not counting currency moves
+N|More than $50B of spending on computers and buildings this quarter
+N|More cash coming in than going out this fiscal year
+N|Agents and Infra sales of $80.1B to $80.7B this quarter
+G|Sales growth against a year ago|18%|19%|g
+G|Operating profit from every $1 of sales|45¢|50¢|g
+G|Where late computer deliveries land|This quarter|The first half of 2027|m
+E|What did not change: Microsoft still expects its business Office sales to speed up during the year.
+@AAPL
+R|g|Sales Grew 12%|Apple sold $114.5B, a record for these three months, even with too few parts.
+R|g|iPhone Was Up 17%|iPhones brought in $57.6B, about half of everything Apple sells.
+R|g|Mac Was Up 24%|Macs brought in $10.8B. Customers wanted more than Apple could make.
+R|g|China Came Back|Sales in Greater China grew 21%, after two years of declines.
+R|r|Memory Chips Got Expensive|Memory took about 1¢ out of every $1 of sales compared with the quarter before. Apple raised prices to cover part of it.
+R|m|Services Grew 10%|Good, but Apple expects a little less next quarter: 8% to 9%.
+C|Growth Will Slow A Little|Apple expects sales to grow 7 to 10 percent in the holiday quarter, on top of a very strong one last year.
+C|It Will Keep Less Of Each Dollar|It expects to keep 45 to 46 percent after making its products. Most of the drop comes from memory prices.
+C|Not Enough Parts|iPad and Mac will be short in the holiday quarter, because memory is hard to get. The new iPhone Duo is short too.
+C|A New Siri|Siri AI is out. Running it costs money, and that cost will show up in Services.
+C|A New Boss|This was the first call of John Ternus as chief executive. Several analysts congratulated him.
+C|What Analysts Worried About|Memory prices came up again and again, and so did the question if Services can keep growing.
+D|Goldman Sachs|Why was there no normal iPhone 18 in September?|That it is excited about the phones it has now, and that it doesn't talk about future plans.|If parts are the reason, that says something about next year too.
+D|TD Cowen|Are you signing long deals so that you can always get enough memory?|That it works to get more supply, and that its orders to makers went up by $33B. It did not say yes or no.|Other rich companies are locking in memory for years. Apple may have to pay more or wait.
+D|JPMorgan|How much did missing parts cost you in sales?|Which products were short and why. No amount.|It would show how strong demand really is.
+D|UBS|How much of the growth comes from higher prices, and how much from selling more?|That it doesn't share that detail, and that it is too early to know how buyers react.|Growth that comes only from higher prices can fade.
+S|One straight answer: asked about profit on each sale, the finance chief said that memory explains most of the drop.
+N|Sales up 7% to 10% in the holiday quarter
+N|Services up 8% to 9%
+N|45¢ to 46¢ kept from every $1 of sales after making the products
+N|Running costs of $20.4B to $20.8B
+G|Sales growth against a year ago|16%|12%|r
+G|Kept of every $1 after making the products|50.1¢|47.9¢|r
+G|Expected growth of Services|10%|8% to 9%|r
+E|What did not change: Apple still plans to give the cash it doesn't need back to shareholders.
+@TSLA
+R|m|Sales Stood Still|Tesla sold $28B, almost exactly what it sold a year ago.
+R|r|Little Was Left|Operating profit was $718M, less than half of a year ago. Tesla spends a lot on AI, chips and robots.
+R|g|Cars Earned More|Tesla kept 18.1% of car sales after making the cars, up from 16.3% the quarter before.
+R|g|More Drivers Pay For Self Driving|More than 1.7 million customers pay for it now. Half of them pay every month.
+R|g|Batteries For Power Companies|It installed 13.7 gigawatt hours, its second best quarter. Next year's big batteries are almost sold out.
+R|g|Cash Still Came In|Over $1.5B more came in than went out. Tesla holds more than $45B in cash and investments.
+C|Robotaxi Is Tiny, For Now|Elon Musk said that it won't matter this quarter. He expects people to notice it in the second quarter of 2027 and thinks it will be big later that year.
+C|Cybercab Is On The Road|Its own robotaxi car started in Austin. Dallas should be next.
+C|The Robot Takes Time|Optimus is in early production. Tesla thinks customers will get the first ones near the end of 2027. The hand is the hardest part.
+C|A Giant Chip Factory|Tesla wants to make its own chips together with SpaceX. That will cost tens of billions of dollars by early 2028.
+C|Less Spending This Year|It now plans to spend about 20 billion dollars this year, less than it thought. It can also borrow up to 30 billion dollars.
+C|What Analysts Worried About|When will robotaxi and paid self driving show up in the profit? Tesla mostly gave dates, not amounts.
+D|Wolfe|How many robotaxi miles do you need before you make money on them?|That it should be a large part of sales and profit in 2027. No number of miles.|Much of the hope in Tesla's stock price rests on robotaxi. This is the number that would let you check it.
+D|New Street|How many people stop paying for self driving after a few months?|That it will share this later, because free trials make the number messy now.|Monthly money is only worth a lot if people stay.
+S|One straight answer: asked if monthly payments for self driving are near $1B a year, the finance chief said the analyst's numbers are right.
+N|About $20B of spending this year
+N|Cybercab in more cities before the end of 2026
+N|First Optimus robots for customers near the end of 2027
+N|The first customer cars in the robotaxi fleet around the second quarter of 2027
+G|Kept of car sales after making the cars|16.3%|18.1%|g
+G|Kept of service sales|14.1%|15.9%|g
+G|Sales growth against a year ago|26%|0%|r
+E|What did not change: Tesla still aims for 5 million cars a year by about 2030.

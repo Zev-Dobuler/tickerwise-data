@@ -1,0 +1,177 @@
+@SPCX
+B|Nobody Else Reaches Space Like This|SpaceX flies almost 90% of everything the world sends to orbit, measured by weight. In December 2026 its giant new rocket Starship flew again, and a tower caught both parts.
+B|Starlink Brings Money Every Month|13.6 million homes pay for its internet from space, about $69 a month on average. Together with planes, ships and governments that was $5.2B last quarter, up 69%.
+B|It Rents Out AI Computers|This is its newest business and already the biggest. It brought in most of the $7.6B its AI part made last quarter, and customers have signed for a lot more.
+R|It Spends Twice What It Earns|$19.6B went out for computers, rockets and buildings last quarter, and $9.6B of cash came in. It planned to spend up to $40B in the quarter after that.
+R|One Customer Is Huge|A single customer paid 34.5% of all sales last quarter. If it leaves or buys less, a third of the business is in danger.
+R|The Price Expects Miracles|In late November 2026 it cost about 51 times its yearly sales, and the stock went up after that. Even great news may not be enough. Talks about a merger with Tesla reportedly ended in December.
+S|Starship catch, December 21st, 2026|https://spacepolicyonline.com/events/starship-flight-16-catch-dec-21-2026-starbase-tx-time-tba/
+K|china|It earns little in China, but its AI chips and many parts come from Asia. China also builds its own rockets and satellites.
+K|tariffs|It builds rockets and satellites in the US, so import taxes hurt only a little. It even got some money back last quarter.
+K|ai|More than half of its sales now come from AI. If companies need fewer computers, its fastest business slows down.
+K|rates_high|It owes $38.8B and wants to borrow more for data centers. Expensive loans make that harder.
+K|rates_low|Nothing to worry about here. Cheaper loans would help it build.
+K|rare|Satellites, rockets and AI computers need special metals and many chips.
+K|comp|Amazon is starting its own internet from space, and others build rockets too. SpaceX is years ahead.
+K|policy|Every launch needs a permit from the US government, which is also a big customer. That helps and binds it.
+K|recession|People keep their internet, and governments keep flying. Companies could rent fewer AI computers.
+K|funding|It has $89.9B in cash and investments. At this speed of spending it will still need new loans.
+K|concentration|One customer brought 34.5% of sales last quarter and another one 16.6%.
+K|valuation|This is its biggest risk. The price already counts on many years of huge growth.
+@BRK-B
+B|One Share, Many Businesses|Berkshire owns the insurer Geico, a big railroad, power companies, factories and shops, and also large parts of companies like Apple. If one has a bad year, the others carry it.
+B|A Mountain Of Cash|It holds about $357B, mostly safe loans to the US government. When others panic, it can buy.
+B|It Buys Its Own Shares Again|$14.4B in the first nine months of 2026, most of it last quarter. It does that only when it finds the price fair.
+R|The First Years Without Warren Buffett|He died on December 1st, 2026, at 96. Greg Abel runs the company. Many people owned the stock because they trusted Buffett.
+R|Its Own Businesses Earned Less|Their profit was $12.7B last quarter, about 6% less than a year ago. Higher costs for materials hurt some of its factories.
+R|Too Big To Grow Fast|A good deal must be giant to make a difference here, and those are rare. Too much waiting cash also slows it down.
+S|Warren Buffett has died, December 1st, 2026|https://www.berkshirehathaway.com/news/dec0126.pdf
+K|china|Almost everything it owns works in the US. A few factories are in China.
+K|tariffs|Some of its factories and shops pay more for foreign parts. In 2026 it got part of that money back.
+K|ai|AI doesn't threaten railroads, insurance or power plants much.
+K|rates_high|High rates help it. Its cash earns more interest.
+K|rates_low|Lower rates mean less interest on its $357B of cash.
+K|rare|This doesn't matter for its businesses.
+K|comp|Its insurers and shops have strong rivals, but nobody can build a second railroad like its own.
+K|policy|Its power company in the West faces many claims after wildfires, and governments set the prices for electricity.
+K|recession|Fewer goods travel by train and people buy less furniture and fewer homes. That is its weak spot, but it has cash to use such times.
+K|funding|Few companies in the world have more cash.
+K|concentration|It owns dozens of businesses. A few shares, like Apple, are a big part of its investments.
+K|valuation|The price is calm for a company this strong. It is close to its highest point of the year.
+@ASML
+B|Nobody Else Makes This Machine|To make the most modern chips you need a special light that only ASML's machines can produce. TSMC, Samsung and Intel all buy them.
+B|Customers Order Years Ahead|Orders already come in for 2028, and some ask about 2030. ASML says it can't build enough for everyone in 2027 and 2028.
+B|Old Machines Keep Paying|Repairs and upgrades brought in 3.3 billion euros last quarter, more than a quarter of all sales.
+R|A New US Law On China|In December 2026 the US House voted 331 to 0 for tighter rules on selling chip machines to China. It now also covers older machines of ASML. The US president said he will sign it.
+R|China Is A Fifth Of Its Sales|If those sales stop, ASML must sell the machines to somebody else. Today others would take them. In a weak year they may not.
+R|It Lives From A Few Giants|Only a handful of companies can pay for its best machines. If they stop building factories, orders stop too.
+S|Results call, October 14th, 2026|https://finance.yahoo.com/quote/ASML/earnings/ASML-Q3-2026-earnings_call-651248.html
+S|US law on chip machines, December 24th, 2026|https://www.latintimes.com/house-passes-match-act-chip-export-package-603303
+K|china|China brings about 20% of its sales, and a new US law could cut a part of that. This is its biggest risk.
+K|tariffs|There is no second maker, so customers pay the tax if there is one.
+K|ai|Chips for AI are the reason why everyone wants its machines now. If that wave slows, so do the orders.
+K|rates_high|It has far more cash than debt.
+K|rates_low|Nothing to worry about here.
+K|rare|Its machines need special parts from a few suppliers. That has worked well so far.
+K|comp|In its best machines it has no rival at all. In older ones there are Nikon and Canon.
+K|policy|The US and the Netherlands decide which machines may go to China. The rules get tighter again and again.
+K|recession|Chip makers build in waves. Long waiting lists soften the next dip.
+K|funding|Customers pay a part in advance. It has $14.4B in cash and investments.
+K|concentration|A few chip makers buy most of its machines.
+K|valuation|The price is high but not extreme for a company without a rival.
+@ABBV
+B|Two Drugs Replaced The Old Star|Skyrizi and Rinvoq, for skin, gut and joint diseases, should sell about $32B together in 2026. They grew more than 20% last quarter.
+B|Brain Drugs Are A Second Leg|Drugs for depression, migraine and Parkinson's brought in $3.4B last quarter, almost 20% more than a year ago.
+B|A Dividend That Keeps Rising|It goes up 5.2% to $1.82 a quarter in February 2027. The company made $18.9B of spare cash in 12 months, and the dividend cost $12.1B.
+R|The Government Wants Lower Prices|A set price for its depression drug Vraylar starts in 2027. The government also picked Botox for 2028. A court sided with AbbVie, but that can still change.
+R|It Owes A Lot|It has $80.9B of debt and $10.8B in cash. It borrowed again in 2026 to buy the drug company Apogee.
+R|Old Drugs Shrink Fast|Humira, once its biggest drug, lost 31% last quarter because of cheaper copies. One day that also happens to today's stars.
+K|china|It sells little in China. It buys the rights to some new drugs from Chinese labs.
+K|tariffs|It made a deal with the US government in January 2026: lower prices for some patients, and no import taxes for three years.
+K|ai|AI helps it to look for new drugs. It isn't a danger.
+K|rates_high|It owes $80.9B. New loans cost about 5% now.
+K|rates_low|Nothing to worry about here. Lower rates would make its loans cheaper.
+K|rare|This doesn't matter for drugs.
+K|comp|Cheaper copies already took most of Humira. Rivals work hard on drugs like Skyrizi and Rinvoq.
+K|policy|The US sets a lower price for Vraylar from 2027 and wants the same for Botox from 2028. This is its biggest risk.
+K|recession|Sick people need their drugs in any economy. Only its beauty products, like fillers, feel it.
+K|funding|Its spare cash easily covers the dividend. Paying back the debt takes years.
+K|concentration|Skyrizi and Rinvoq bring almost half of all sales.
+K|valuation|The price is fair for a company that grows about 10% a year.
+@PANW
+B|More Attacks, More Customers|Palo Alto protects companies from hackers. Sales rose 39% last quarter, partly because it bought other companies. Its largest part, protecting networks, grew 20%.
+B|Customers Move Everything To It|Instead of ten small tools, companies take one big package. About 170 did that last quarter, a record, and these customers usually buy more each year.
+B|A Lot Of Cash Is Left|Customers pay in advance. It had $4.3B of spare cash in 12 months, more than a third of its sales.
+R|The Price Is Very High|It cost over 100 times its expected yearly profit in December 2026. The stock rose about 42% in one month. In that month the well-known investor Michael Burry said he bets against it.
+R|Little Real Profit Is Left|Sales jumped, but profit after all running costs fell to $96M from $309M a year ago. Shares for employees and the costs of its purchases eat a lot.
+R|It Buys One Company After Another|The newest is an AI company for $4.5B, paid with new shares. More shares mean each one owns a little less, and big purchases can go wrong.
+S|Michael Burry bets against it, December 8th, 2026|https://theinference.org/article/burry-is-short-palo-alto-networks-at-30-times-sales-its-ceo-says-the-encryption-surge-ends-by-march-2027
+K|china|It earns little there. Trouble around Taiwan would make parts for its devices scarce and expensive.
+K|tariffs|Only about 10% of its sales are devices, and it builds them mostly in the US.
+K|ai|Hackers use AI too, and that brings it customers. Big AI companies could also build their own protection one day.
+K|rates_high|It has little debt. High rates mostly press on expensive stocks like this one.
+K|rates_low|It would earn less interest on its cash. That is small.
+K|rare|This doesn't matter for software.
+K|comp|Microsoft, CrowdStrike, Zscaler and others want the same customers. The big package helps, but this fight never stops.
+K|policy|New rules for safer data help it. US agencies are customers, and their budgets can shrink.
+K|recession|Companies save on protection last. New contracts can still take longer to sign.
+K|funding|It makes a lot of spare cash and needs no new loans.
+K|concentration|It has thousands of customers. Two big resellers handle about a quarter of its sales.
+K|valuation|This is its biggest risk. At this price even a small disappointment can hurt a lot.
+@ANET
+B|It Connects The AI Computers|Thousands of AI chips must talk to each other without waiting. Arista makes the fast switches and the software for that. Sales grew 58% last quarter, faster than ever since it joined the stock market.
+B|Even More AI In 2027|It expects its sales for AI networks to double to about $7B in 2027, and total sales to grow 38% to 40%.
+B|No Debt And Lots Of Cash|It has $14.4B in cash and investments and owes nothing. It keeps 45¢ of every $1 after running costs, which very few companies do.
+R|Two Customers Are Almost Half|One bought 26% and the other 16% of everything in 2025. They are Microsoft and Meta. If one of them slows down, it hurts at once.
+R|It Has To Buy Parts Early|It has promised to buy $11.4B of parts, most of them within a year. If customers wait, it sits on them.
+R|The Price Is At Its Highest Ever|The stock closed at a record on December 28th, 2026. It costs about 61 times last year's profit. A lot must go right.
+K|china|It earns little there, but some of its parts come from China and Taiwan.
+K|tariffs|Its switches are made mostly in Malaysia, Vietnam and Mexico. Import taxes make them more expensive.
+K|ai|AI is the reason for its fast growth. If the big internet companies build less, it feels it first. Its huge order plans show how much it trusts them.
+K|rates_high|It has no debt. High rates only press on the price of fast growing stocks.
+K|rates_low|It would earn less interest on its cash. That is small.
+K|rare|It needs many special chips, and they are scarce right now. It buys them long in advance.
+K|comp|Nvidia sells its own networks together with its AI chips, and Cisco is fighting back. Arista's software is hard to replace.
+K|policy|Trade fights can hit the countries where its switches are made.
+K|recession|Companies delay new networks when money is tight. The AI builders are less sensitive, so far.
+K|funding|It has $14.4B and no loans.
+K|concentration|Two customers brought 42% of sales in 2025. This is its biggest risk.
+K|valuation|The price counts on several more years of fast growth.
+@PM
+B|It Is Leaving The Cigarette Behind|Heated tobacco, nicotine pouches and vapes bring in more than 40% of its sales. In more than 30 countries they are already more than half.
+B|It Can Raise Prices|Smokers stay even when a pack gets more expensive. That let its cigarette business grow almost 8% last quarter, although people smoke a bit less.
+B|A Big And Steady Dividend|It pays $1.60 a quarter. Its business left $13.6B of spare cash in 12 months, and the dividend took $9.2B of it.
+R|Governments Can Forbid Things|The UK wants to ban ads for nicotine pouches. The European Union works on tighter tobacco rules, and Poland has already banned flavors.
+R|Wars Cost It Sales|In October 2026 it warned that the fighting in the Middle East and Ukraine makes business there more expensive. It also still owns a part of a Russian distributor.
+R|Its US Star Has Slowed|Zyn, its nicotine pouch, grew only 4% in the US last quarter. Rivals fight for the same customers, and it spends much more on selling.
+K|china|It sells almost nothing in mainland China.
+K|tariffs|It makes most products near where it sells them. It expects no big effect.
+K|ai|This doesn't matter for tobacco.
+K|rates_high|It owes $45B. Its steady cash pays for that, but new loans cost more.
+K|rates_low|Nothing to worry about here.
+K|rare|This doesn't matter for tobacco.
+K|comp|British American Tobacco, Altria and many small brands sell pouches and vapes too. Prices are under attack in the US.
+K|policy|Taxes, bans on flavors and bans on ads decide what it may sell. This is its biggest risk.
+K|recession|People rarely stop smoking to save money. Some switch to cheaper brands.
+K|funding|It made $13.6B of spare cash in 12 months.
+K|concentration|It sells in more than 100 countries.
+K|valuation|The price is a bit higher than for other tobacco companies, because its new products grow.
+@RTX
+B|Orders For Years|Customers have signed for $340B of work, more than three times its yearly sales. $176B comes from airlines and plane makers, $164B from armies.
+B|Everyone Wants Its Missiles|It makes the Patriot, Tomahawk and AMRAAM missiles. Last quarter it won $59B of defense orders, and in December 2026 Germany and NATO ordered more.
+B|Old Planes Bring New Money|Airlines fly longer with the planes they have. Repairs and parts for its Pratt & Whitney engines and Collins systems grew 16% last quarter.
+R|Politics Decides A Lot|The big US defense budget for 2027 has not passed. Until March, spending stays mostly where it was in 2026.
+R|The Engine Problem Isn't Over|A flaw in the metal of some of its jet engines cost billions, because planes had to stay on the ground. It still paid airlines about $165M for it last quarter.
+R|It Must Build Faster|Orders help only when the missiles leave the factory. It needs special metals and hundreds of small suppliers, and one missing part can stop the line.
+S|Patriot order from NATO, December 15th, 2026|https://www.rtx.com/rss-feeds/news
+K|china|China has put sanctions on parts of the company because it sells weapons to Taiwan. It can also hold back metals.
+K|tariffs|Its parts cross many borders. In 2026 it got a part of the import taxes back.
+K|ai|This is a small topic for engines and missiles.
+K|rates_high|It owes $37.2B and pays it back slowly. Its cash covers that well.
+K|rates_low|Nothing to worry about here.
+K|rare|Engines and missiles need titanium, cobalt and rare metals from abroad. China controls many of them.
+K|comp|GE and Rolls-Royce make engines, Lockheed makes missiles. All of them have full order books.
+K|policy|The US government is its biggest customer. A budget fight can delay new orders for months.
+K|recession|Airlines would fly less and repair less. Armies keep buying, so only half of the business feels it.
+K|funding|It had $9.5B of spare cash in 12 months.
+K|concentration|The US government, Airbus and Boeing are very important for it.
+K|valuation|The price already counts on many years of full order books.
+@TXN
+B|Simple Chips That Everyone Needs|Texas Instruments makes small chips that measure, switch and control power. They sit in cars, machines, fridges and data centers, often for ten years or more.
+B|The Good Times Are Back|Sales grew 28% last quarter after weak years. Chips for factories grew more than 40%, and those for data centers almost doubled.
+B|The Expensive Building Is Mostly Done|It spent years building factories in Texas and Utah. Now spending falls, and spare cash rose to $8.4B in 12 months from $2.4B a year before, with some help from the US government.
+R|This Business Comes In Waves|Factories and car makers order too much, then too little. In late December 2026 doubts about the next step hit the stock again.
+R|China Is Important And Difficult|Customers with their home in China bring about 20% of sales. China also pays for its own makers of simple chips, and they sell cheaply.
+R|New Factories Cost Money Every Day|The new plants are mostly built, but their cost shows up in the books for many years. If the machines don't run full, profit drops.
+K|china|About 20% of its sales come from Chinese customers, and China builds up its own makers of the same chips.
+K|tariffs|Half of its chips were shipped into China in 2025. A trade fight can make them more expensive there.
+K|ai|Data centers buy more and more of its chips. It would feel it if they build less, but cars and factories are much bigger.
+K|rates_high|It owes $13.6B, and most of it has a fixed and low rate.
+K|rates_low|Nothing to worry about here.
+K|rare|Chip making needs special gases and metals, and some come from China.
+K|comp|Analog Devices, Infineon and cheap Chinese makers sell similar chips. Its own large factories keep its costs low.
+K|policy|It gets US money for its factories, and US rules decide what it may sell to China.
+K|recession|When fewer cars and machines are built, its chips stay on the shelf. This is its biggest risk.
+K|funding|It has $8.1B in cash and investments and makes plenty of spare cash again.
+K|concentration|It sells to a huge number of customers.
+K|valuation|The price counts on the good times lasting. It costs about 38 times last year's profit.

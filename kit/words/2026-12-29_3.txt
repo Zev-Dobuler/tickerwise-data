@@ -1,0 +1,176 @@
+@DELL
+B|AI Made It A Different Company|Dell builds the big computers that run AI. Sales doubled last quarter to $54.9B, and sales of AI computers were almost four times as big as a year ago.
+B|A Huge List Of Orders|Customers have ordered AI computers for $132.3B that it still has to deliver. More than 7,500 companies build their AI with Dell.
+B|The Price Is Modest|The stock costs about 10 times the profit expected for the next year. In 12 months Dell also bought back $11.7B of its own shares.
+R|Nvidia Can Change The Rules|On December 11th, 2026 Nvidia said it will keep ownership of AI systems for smaller cloud companies. Dell could lose that business, and the stock fell almost 9% that day.
+R|Expensive Memory Chips|Every computer needs them, and prices are high. Dell expects to earn $8.40 a share this quarter, down from $9.45, before one-time costs.
+R|It All Hangs On AI Spending|If the big buyers slow down, so does Dell. The stock is still about 38% below its high.
+S|Nvidia's new plan, December 11th, 2026|https://unusualwhales.com/news/dell-stock-falls-nvidia-ai-server-supply-report-2026-12-11
+K|china|It has a factory in China. Stricter US rules about where AI computers may go could also slow sales.
+K|tariffs|Its computers and parts come from many countries. Import taxes make them more expensive, and it can't always pass that on.
+K|ai|AI computers are now its main engine. If companies spend less on AI, Dell feels it at once.
+K|rates_high|It owes $37.7B and also lends money to customers. Higher rates cost it something, but it earns plenty.
+K|rates_low|Nothing to worry about here.
+K|rare|It buys finished parts, not raw materials. Memory chips are the bigger problem.
+K|comp|Other makers build similar AI computers, and Nvidia now wants to keep some of that business for itself.
+K|policy|The US decides which AI computers may be sold abroad. About 35% of its sales come from outside the US.
+K|recession|Companies keep old laptops longer when money is tight. AI orders soften that for now.
+K|funding|It made $11.5B of spare cash in 12 months and has $13.6B in the bank.
+K|concentration|Nvidia supplies the most important chips, and a few very large customers place the big AI orders.
+K|valuation|The price is modest for this growth. Investors doubt that AI orders stay this high.
+@GEV
+B|The World Needs Electricity|GE Vernova makes gas turbines, wind turbines and equipment for power lines. New orders almost doubled last quarter to $29.3B.
+B|Work For Years|Orders worth $197B are waiting. It expects more than $200B by the end of 2026, and it earns more on the newer ones.
+B|Lots Of Cash, Little Debt|Customers pay early to get a place in line. It made $17.1B of spare cash in 12 months, owes only $2.8B and just doubled its dividend.
+R|Too Many Turbines One Day?|On December 4th, 2026 one bank warned that there may soon be too many gas turbines. The stock fell almost 7% that day.
+R|It Moves With The AI Mood|Data centers are a big reason for the orders. When investors doubt AI, this stock falls too, even if nothing changes at the company.
+R|Wind Is A Weak Spot|Its wind business shrank last quarter because it delivered less in North America. The other parts have to carry it.
+S|Dividend doubled, December 16th, 2026|https://api.finexus.net/api/news/earnings/138648/html
+K|china|It sold its share in a Chinese partner. Some special metals can still come mainly from one country.
+K|tariffs|It expects less than $100M of extra costs in 2026. That is small for its size.
+K|ai|Data centers need power, and that brings orders. If AI spending slows, so does the rush.
+K|rates_high|Power plants are built with loans, so expensive money can delay projects. The company itself owes little.
+K|rates_low|Lower rates would help its customers build.
+K|rare|It needs special metals and rare earths, and for some parts there are only a few suppliers.
+K|comp|Few companies can build big gas turbines, but the others are adding factories too.
+K|policy|Governments decide about gas, wind and power lines. New rules can help one part and hurt another.
+K|recession|Power plants are planned many years ahead, and its orders last for years.
+K|funding|It has $16.8B in cash and owes $2.8B.
+K|concentration|It sells to power companies all over the world, and a growing part to data centers.
+K|valuation|The price counts on years of strong orders. After bad news it falls fast, as in December 2026.
+@VZ
+B|Customers Are Coming Back|Verizon won 406,000 phone customers with a monthly bill last quarter. That was its best summer in five years.
+B|People Pay For Their Phone First|The bill comes every month, in good and bad times. It turned that into $22.4B of spare cash in 12 months.
+B|The Dividend Is Covered|It paid its owners $11.7B in 12 months, about half of its spare cash. It has raised its forecast three quarters in a row.
+R|A Mountain Of Debt|It owes $166.2B. In December 2026 it agreed to two more deals for about $8B, so paying debt back will take longer.
+R|Three Giants Fight For You|AT&T, T-Mobile and the cable companies want the same customers. Satellite internet is a new rival.
+R|It Hardly Grows|Total sales rose only 1% last quarter. People keep their phones longer and buy fewer new ones.
+K|china|It works almost only in the US.
+K|tariffs|Phones could cost more, but it can sell fewer of them and still earn from the monthly bill.
+K|ai|AI helps it save costs, and data centers rent its fiber lines. It doesn't depend on it.
+K|rates_high|It owes $166.2B. Each time an old loan ends, the new one can cost more.
+K|rates_low|Lower rates would help it.
+K|rare|This doesn't matter here.
+K|comp|Three big phone companies and cable fight with discounts. Winning a customer is expensive.
+K|policy|The government decides who may use which radio waves, and it must approve big deals.
+K|recession|People keep their phone plan. Some switch to a cheaper one.
+K|funding|Its cash pays for everything, but with so much debt it has less room than others.
+K|concentration|Millions of homes and companies pay it every month.
+K|valuation|The stock costs about 10 times yearly profit. That is cheap, because it grows slowly and owes a lot.
+@BABA
+B|China's AI Cloud|Alibaba rents out computers and AI, much like Amazon does. That business grew 53% last quarter to $9.1B, and it now earns more on each sale.
+B|Its Shops Lose Less Money|Delivery within the hour was very expensive. Those losses are shrinking, and profit from its business grew more than five times.
+B|It Is Sitting On A Pile Of Cash|It has $72.8B in cash and investments, much more than the $39.9B it owes.
+R|AI Eats More Than It Brings In|It spent $5.1B more than came in last quarter, mostly for AI computers. In August 2026 it sold new shares for more than $10B, so every owner has a smaller piece.
+R|Two Governments In The Way|The US wants to keep its best AI chips out of China. China itself has its own rules for big internet companies. The stock is down about 44% in a year.
+R|The Old Shop Isn't Growing|Income from shops on its websites fell 5%. Counted the old way, it grew only 1%. Chinese shoppers are careful, and rivals are strong.
+S|Alibaba's new AI division, December 2026|https://finviz.com/news/431584/alibaba-establishes-enterprise-ai-division-to-consolidate-software-businesses-report-says
+K|china|Almost everything it earns comes from China. If shoppers there save, it feels it first.
+K|tariffs|Some of its websites sell abroad, and import taxes hurt those. Most of its business stays inside China.
+K|ai|It puts a lot of money into AI. If customers don't pay enough for it, that money is gone.
+K|rates_high|It has more cash than debt.
+K|rates_low|Nothing to worry about here.
+K|rare|It doesn't dig up or need raw materials. Chips are its problem.
+K|comp|PDD, JD and others fight for the same shoppers, with low prices and quick delivery.
+K|policy|The US limits AI chips for China, and Beijing can change the rules for internet companies quickly.
+K|recession|When people in China earn less, they buy less in its shops.
+K|funding|It spends more than comes in, but it has $72.8B in cash and investments.
+K|concentration|It earns from millions of shops, shoppers and cloud customers.
+K|valuation|The price is low compared with US rivals, because investors worry about China's rules and the cost of AI.
+@AXP
+B|Its Customers Have Money|American Express cards are popular with people who spend a lot. They spent $454B with them last quarter, 8% more than a year ago.
+B|It Earns Three Ways|Shops pay for each purchase, members pay a yearly fee, and some pay interest. Sales reached a record $20.1B, up 9%.
+B|More For Every Owner|It bought back $6.7B of its shares in 12 months and has raised its dividend from 60¢ in 2023 to 95¢.
+R|Costs Grow Faster Than Sales|In nine months sales grew 10% and costs 11%. Winning rich customers takes more and more gifts and advertising.
+R|Governments Watch Card Companies|Politicians keep talking about limits on card fees and interest. An order from October 2026 also makes it improve its checks against money laundering.
+R|If The Rich Save, It Hurts|Its customers travel and eat out a lot. In a recession they spend less, and some can't pay their bills.
+S|Offers inside ChatGPT, December 11th, 2026|https://finviz.com/news/432756/american-express-launches-amex-offers-plugin-in-chatgpt
+K|china|China is a small part of its business.
+K|tariffs|It sells no goods. Import taxes only matter if people buy less.
+K|ai|People may one day let AI shop for them. It already has an offers tool inside ChatGPT.
+K|rates_high|It pays more for the money it lends, but it also earns more from members who pay interest.
+K|rates_low|It would earn a bit less interest, and its own loans would get cheaper.
+K|rare|This doesn't matter here.
+K|comp|Big banks offer expensive cards with airport lounges and gifts too.
+K|policy|New limits on fees or interest would hit every card company. The idea comes back again and again.
+K|recession|Less travel, fewer dinners and more unpaid bills. Its customers are richer than most, which softens it.
+K|funding|It has $43.2B in cash and makes billions every quarter.
+K|concentration|Millions of people and companies use its cards.
+K|valuation|The price is fair, not cheap. It is about 21% below its high.
+@GILD
+B|The Leader In HIV Medicine|Gilead's pill Biktarvy brought in $4.1B last quarter, 10% more than a year ago. People take it every day for the rest of their lives.
+B|A Shot That Prevents HIV|Sales of its medicines that prevent HIV almost doubled in a year. It has raised its forecast by $1.6B since the start of 2026.
+B|New Hope Against Blood Cancer|On December 22nd, 2026 the US approved Zenddmya. In the study, 95% of 113 patients responded to it.
+R|Almost All Eggs In One Basket|About half of its sales come from one pill, Biktarvy. If something better comes along, that hurts.
+R|A Loss On Paper|Over the last 12 months it shows a loss of $3.9B, even though $13.8B of spare cash came in. New medicines cost a lot before they earn anything.
+R|A Strong Rival In Blood Cancer|Johnson & Johnson and Legend already sell Carvykti for the same illness. The US approval is also early, so Gilead must still prove that Zenddmya works over time.
+K|china|China is a small part of its business.
+K|tariffs|The US put a 100% import tax on many brand medicines in July 2026. There are exceptions.
+K|ai|This doesn't matter much for medicines.
+K|rates_high|It owes $26.2B, about two years of spare cash.
+K|rates_low|Nothing to worry about here.
+K|rare|This doesn't matter here.
+K|comp|In HIV it leads. In cancer it must win patients from strong rivals.
+K|policy|The US government pushes for lower prices, and the approval of Zenddmya still needs more proof.
+K|recession|People need their medicine in good and bad times.
+K|funding|It made $13.8B of spare cash in 12 months.
+K|concentration|About half of its sales come from Biktarvy, and three wholesalers buy most of it in the US.
+K|valuation|The stock costs about 20 times the profit expected for the next year. That is normal for a steady company.
+@ARM
+B|Almost Every Phone Uses Its Plans|Arm draws the plans for computer chips, and others pay to use them. Last quarter more than 10 billion chips with its design were shipped.
+B|Now It Is In The AI Centers Too|Income from chips in data centers doubled in a year. Amazon, Google, Microsoft and Nvidia all build chips on its plans.
+B|Its First Own Chip|Arm now also sells a finished chip for AI. It expects up to $2B from it in this fiscal year and the next one together.
+R|The Price Is Extremely High|In December 2026 the stock cost about 75 times the profit expected for the next year. One small disappointment is enough for a big fall. It is 58% below its high.
+R|Phones Are Weak|The money it gets when chips are sold grew only 8%, less than experts expected. Expensive memory chips slow down phone sales.
+R|Who Is Really Buying?|A critic claimed in December 2026 that about $800M of its yearly sales come from deals with SoftBank, which owns most of Arm. That is a claim, not a proven fact.
+S|Vote on the pay of its chief executive, December 23rd, 2026|https://www.sec.gov/Archives/edgar/data/1973239/000197323926000161/arm-20261223.htm
+K|china|Many Chinese chip makers use its plans, through a partner that it doesn't control.
+K|tariffs|It sells plans, not goods. Its new chip will feel import taxes a little.
+K|ai|AI is the reason for its high price. When investors doubt AI, this stock falls hard.
+K|rates_high|It has almost no debt, but expensive stocks like this one fall when rates rise.
+K|rates_low|Nothing to worry about here.
+K|rare|It draws plans. Only its new chip needs a factory, and that belongs to others.
+K|comp|Intel and AMD chips work differently, and RISC-V is a free alternative. Changing takes customers years.
+K|policy|The US limits which advanced chips and plans may go to China.
+K|recession|Fewer phones and cars mean fewer chips, and it earns on each one.
+K|funding|It has $3.7B in cash and short investments and almost no debt.
+K|concentration|A few very large companies pay most of the money, and its owner SoftBank is one of them.
+K|valuation|This is one of the most expensive stocks we follow. Everything has to go right.
+@APH
+B|The Plugs Behind AI|Amphenol makes plugs and cables. AI computers need huge numbers of them, and that lifted sales by 65% last quarter to $10.2B.
+B|New Orders Beat Sales|Customers ordered $12.2B in three months, more than it could deliver. That points to more growth.
+B|It Keeps A Lot Of Each $1|Almost 30¢ of every $1 is left after running costs. It uses the cash to buy smaller companies: one last quarter, and three more are agreed.
+R|If AI Spending Slows|In December 2026 investors feared that the cloud giants would build less. The stock fell more than 3% in one day, because its best growth comes from there.
+R|Growth By Shopping|Without the companies it bought, sales grew 37% and not 65%. Each new company must be paid for and has to fit in. It owes $17.9B.
+R|Bosses Are Selling|Managers sold about $129M of shares in three months, the chief executive too. That can have personal reasons, but it is not a vote of confidence.
+K|china|China brings about 16% of its sales, and it has many factories there.
+K|tariffs|It makes and sells parts all over the world, so import taxes hit some of them. Many factories stand close to the customers.
+K|ai|AI data centers are its fastest business. If the cloud giants stop building, it feels it first.
+K|rates_high|It owes $17.9B after buying many companies. It earns enough to carry that.
+K|rates_low|Nothing to worry about here.
+K|rare|It needs copper, gold and other metals. When they get expensive, its costs rise.
+K|comp|TE Connectivity and others make plugs too. Customers don't like to change a part that works.
+K|policy|Trade fights between the US and China touch it on both sides.
+K|recession|Cars, factories and phones would order less. It sells to many industries, which helps.
+K|funding|It made $5.1B of spare cash in 12 months and has $5.3B in cash and short investments.
+K|concentration|No customer paid 10% or more of its sales in 2025. A few cloud giants matter more every year.
+K|valuation|The stock costs about 34 times yearly profit. That only makes sense if it keeps growing fast.
+@WELL
+B|More Old People, Few New Homes|Welltower owns homes for older people. They are filling up: 3 more of every 100 rooms were taken than a year ago, and rents per room rose 5.3%.
+B|The Same Homes Earn Much More|Income from its senior homes, without new ones, rose 21% in a year. Once a home is almost full, each new tenant is mostly profit.
+B|It Buys And Buys|It has bought or agreed to buy $21B of buildings in 2026 and raised its forecast again.
+R|The Price Is Very High|The stock stands at a record and costs about 115 times yearly profit. For companies that own buildings, profit looks too small on paper, but it is expensive all the same.
+R|New Shares All The Time|It pays for its shopping with new shares. There are about 11% more than a year ago, and in December 2026 it prepared to sell up to $7.5B more.
+R|Care Needs People|Nurses and helpers are hard to find. If wages rise faster than rents, the homes earn less.
+K|china|It owns homes in the US, Canada and the UK.
+K|tariffs|New buildings and repairs can get more expensive. That is small.
+K|ai|It uses AI to choose buildings. The business doesn't depend on it.
+K|rates_high|It buys buildings all the time and needs money for that. Expensive loans make each deal worse.
+K|rates_low|Lower rates would help it.
+K|rare|This doesn't matter here.
+K|comp|Others buy senior homes too. Few new ones are being built, and that helps the owners.
+K|policy|Rules and payments for care homes come from governments. Most of its tenants pay for themselves.
+K|recession|People move in when they need help, not when the economy is good. Some would wait longer.
+K|funding|Its spare cash is about as big as the dividend. New buildings need new shares or loans.
+K|concentration|It owns more than 2,500 buildings, run by many different companies.
+K|valuation|The price is at a record. It counts on many years of full homes.

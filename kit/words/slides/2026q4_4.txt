@@ -1,0 +1,14 @@
+@ASML|2026-10-14|19|https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/a2026_10x14xpresentation.htm
+L|The Quarter In Numbers|Slide 8. Sales of €11.7B, and it kept 57.5¢ of every €1 after building the machines. Service and upgrades for old machines brought €3.3B. That money comes in even when nobody buys a new one.
+L|Who Buys The Machines|Slide 9. Four pies that show what was sold and where. China took 23% of the new machines, up from 14% three months earlier. Watch that piece, because US rules decide how big it may be.
+L|Memory Chips Are Catching Up|Slide 10. One bar per year. Makers of memory chips bought for €10.3B in nine months, already more than the €8.4B in all of 2025. AI needs a lot of memory.
+L|The Forecast|Slide 13. It expects €14.2B to €15.2B in the last quarter of 2026. That would be a big jump from €11.7B, so check in January if it got there.
+L|Five Quarters Side By Side|Slide 15. The table with all results. The share of each €1 left after running costs went from 32.8¢ to 44.4¢ in a year. Look here first if you like plain numbers.
+L|Cash Goes Up And Down|Slide 16. €11.4B of spare cash came in, after only €1.3B the quarter before. Customers pay in big pieces, so never judge ASML's cash by one quarter.
+@PG|2026-10-22|27|https://www.sec.gov/Archives/edgar/data/80424/000008042426000252/slides.htm
+L|Sales Growth|Slide 6. Five bars, one for each quarter: 1.6%, zero, 3.5%, 0.5% and now 4%. The best of the five, but you can see how it jumps around.
+L|Who Is Winning Customers|Slide 9. It counts the 50 most important pairs of product and country. In 29 of them P&G held or gained its share. More than half is good, but it was 38 at the best point on this chart.
+L|Beauty|Slide 11. Sales of shampoo, creams and deodorant grew 5.4%, but profit fell 1%. It spent more on advertising and paid more for materials.
+L|Diapers, Pads And Paper|Slide 15. Sales grew 3%, but prices were cut by 1.2% and profit fell 4%. Diapers win customers, while toilet paper and paper towels still lose them.
+L|The Profit Forecast|Slide 18. The most important slide. Expensive oil, trucks and materials cost it $1.4B after tax this fiscal year. That is why profit per share may grow only 3%, or not at all.
+L|What Is Not In The Forecast|Slide 20. A list of things that would make it worse, such as even more expensive materials or a weak currency. Oil was already rising on the day of the call.

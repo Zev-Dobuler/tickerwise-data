@@ -1,0 +1,154 @@
+@XOM
+B|Oil Costs It Little To Get|Its fields in Guyana and Texas make money even when oil is cheap. It made $43B of spare cash in 12 months and still spent $27.6B on new projects.
+B|It Pays Its Owners Well|It has raised its dividend 44 years in a row, paid $17.3B in 12 months and plans to buy back $20B of shares in 2027.
+B|Almost No Debt For Its Size|It owes $34.2B, less than one year of spare cash. That lets it keep building when weaker companies must stop.
+R|It Can't Choose The Price Of Oil|When oil falls, profit falls. In five days in December 2026 the stock lost 9% because oil slid. No good management can prevent that.
+R|There May Be Too Much Oil In 2027|The International Energy Agency expects the world to pump 2.5 million barrels a day more than it needs. That usually pushes prices down.
+R|A War Lifted The Price|Trouble in the Middle East made oil expensive in 2026. If calm returns, part of today's profit disappears. If it gets worse, its own projects there are in danger.
+K|china|China buys a lot of the world's oil. If it slows down, prices fall everywhere.
+K|tariffs|Import taxes make its steel and machines more expensive. That is small.
+K|ai|Data centers need power, and it wants to sell them gas-fired electricity. That is still a small idea.
+K|rates_high|It has little debt.
+K|rates_low|Nothing to worry about here.
+K|rare|It digs up raw materials itself.
+K|comp|Everyone sells the same oil. Low costs are what counts, and it is among the best.
+K|policy|Climate lawsuits and rules can slow projects for years.
+K|recession|People drive, fly and build less, so oil gets cheaper. This is its biggest risk.
+K|funding|It made $43B of spare cash in 12 months.
+K|concentration|The whole world buys its oil and fuel.
+K|valuation|The price is modest, because investors know oil goes up and down.
+@CVX
+B|More Oil From Good Places|It pumps 27% more in the US than two years ago and got a share of the huge field in Guyana when it bought Hess. Its refineries ran at record speed last quarter.
+B|Cash Flows Back To You|It paid $13.9B in dividends and bought back $11.1B of shares in 12 months, all from its spare cash of $34.1B.
+B|New Doors Are Opening|In December 2026 it signed a first agreement for a giant field in Iraq, and it got more land in Venezuela. Nothing is final, but few others are invited.
+R|Every $1 On The Oil Price Counts|If a barrel changes by $1, its yearly cash changes by about $600M. Oil fell on December 11th, 2026, and the stock lost 5.5% that day.
+R|It Works In Difficult Countries|Kazakhstan, Venezuela, Iraq and Israel bring oil and gas, and also politics and danger. Fighting in the Middle East already cut its production in 2026.
+R|There May Be Too Much Oil In 2027|Experts expect more oil than the world needs next year. Today's profit comes partly from high prices, and those may not last.
+S|Oil falls, December 11th, 2026|https://stockstory.org/us/stocks/nyse/cvx/news/why-up-down/why-chevron-stock-is-falling-today
+K|china|China buys a lot of the world's oil. If it slows down, prices fall everywhere.
+K|tariffs|Import taxes make steel pipes and machines more expensive. That is small.
+K|ai|Data centers need power, and it plans gas-fired plants for them. That is still small.
+K|rates_high|It owes $33.5B, less than one year of spare cash.
+K|rates_low|Nothing to worry about here.
+K|rare|It digs up raw materials itself.
+K|comp|Everyone sells the same oil. Low costs are what counts.
+K|policy|US rules on Venezuela, climate lawsuits and fighting in the Middle East all touch its fields.
+K|recession|People drive, fly and build less, so oil gets cheaper. This is its biggest risk.
+K|funding|It made $34.1B of spare cash in 12 months.
+K|concentration|The whole world buys its oil and fuel.
+K|valuation|The price is modest, because investors know oil goes up and down.
+@BA
+B|Airlines Wait Years For Its Planes|It has orders for over 6,300 airplanes worth $612B. Only Airbus makes planes like these, and it is sold out too. Customers have nowhere else to go.
+B|It Is Healing Step By Step|Two delayed models of the 737 were finally approved in 2026, and the first went to Southwest in December. The US Navy also chose Boeing to build its next fighter jet.
+B|The Bleeding Has Stopped|A year ago it lost over $5B in one quarter. Last quarter the loss was $0.1B, and it brought in more cash than it spent. It also paid back about $8B of debt this year.
+S|UPS, 777X and other orders|https://boeing.mediaroom.com/2026-12-13-Boeing-and-Sun-PhuQuoc-Airways-Announce-Order-for-up-to-20-777X-Jets
+R|The Biggest Plane Is Still Not Ready|The 777X is years late. In December 2026 a fix for a problem in its engine failed the test. Every delay costs money and annoys airlines.
+R|It Builds Too Slowly|It wanted to deliver about 500 of the 737 in 2026 and had 432 by the end of November. It gets most of the money only at delivery. Missing parts slow the factory.
+R|One More Accident Would Hurt|Two crashes in 2018 and 2019 and a door that flew off in 2024 cost it trust and many billions. It still owes $45.9B from those years.
+K|china|China needs thousands of planes but has bought few from Boeing for years. A trade fight can close that door again.
+K|tariffs|Parts come from all over the world, and other countries can answer US import taxes by buying from Airbus.
+K|ai|This doesn't matter for airplanes.
+K|rates_high|It owes $45.9B. It pays back a part each year, but new loans cost more.
+K|rates_low|Lower rates would help it and the airlines that buy.
+K|rare|A shortage at one key supplier disrupted its factories last quarter.
+K|comp|Airbus delivers more planes. The two share the world, and a Chinese maker is only starting.
+K|policy|The US aviation agency decides how many planes it may build, and every new model needs its approval.
+K|recession|Airlines delay deliveries when fewer people fly. The long waiting list softens that.
+K|funding|It has $20.7B in cash and investments and has almost stopped burning money.
+K|concentration|A few airlines and the US government buy most of what it makes.
+K|valuation|The price expects a full recovery that hasn't happened yet.
+@CAT
+B|Data Centers Need Generators|AI centers want their own electricity, and Caterpillar makes the big engines for it. That, mines and roads gave it a record list of orders.
+B|It Earns More On Each Machine|Sales rose 17% last quarter, and it kept 20¢ of every $1 after running costs, up from 17¢. It could raise prices and people still bought.
+B|Machines Need Care For Decades|Parts and repairs bring in money long after the sale, also in weak years. It bought back $8.1B of its shares in 12 months.
+R|A Big Data Center Was Paused|In December 2026 a customer stopped a project that had ordered a large number of its generators. The stock fell almost 8% that day. More pauses would hurt its best growth.
+R|Building Goes In Waves|When money is expensive, fewer houses, roads and mines get built. The US central bank raised rates in December 2026. In past recessions its sales fell by a third or more.
+R|Import Taxes Cost It Billions|It expects about $2.2B of them in 2026. It makes much in America but needs steel and parts from everywhere.
+K|china|China used to be a big market for diggers. It is weak and small today.
+K|tariffs|It expects about $2.2B of import taxes in 2026. It passes part of that on to buyers.
+K|ai|Generators for data centers are its fastest-growing business. In December 2026 one big project was paused.
+K|rates_high|Builders and farmers buy its machines on credit. Expensive loans mean fewer orders.
+K|rates_low|Lower rates would help it sell. Its own bank would earn a little less.
+K|rare|It needs a lot of steel. When steel is expensive, so are its machines.
+K|comp|Komatsu and Chinese makers sell cheaper machines. Its dealers and repair service are hard to copy.
+K|policy|Road plans and import taxes come from governments.
+K|recession|Customers simply use the old machine longer. Its sales have fallen a lot in past recessions.
+K|funding|It makes $11.3B of spare cash a year. Most of its $45.2B of debt belongs to its bank, which lends to customers.
+K|concentration|It sells to thousands of builders, mines and farmers.
+K|valuation|The stock fell about 45% from its high, so the price is lower than it was. It still counts on many data centers.
+@GE
+B|Engines Pay For 30 Years|GE Aerospace sells the engine once and repairs it for decades. That is about 70% of its sales. About 50,000 of its passenger jet engines are in the world today.
+B|The Order Book Is Full|Customers have signed for over $170B of repairs and service. New orders rose 49% last quarter, with deals for more than 1,800 engines at one air show.
+B|Profit Rises Faster Than Sales|Sales grew 16% last quarter and its operating profit 30%. It raised its forecast for the year again.
+R|A Problem With Its Newest Big Engine|The engine for Boeing's new 777X wears out too fast in one place. In December 2026 the first fix failed the test. A new one costs time and money.
+R|Flying Less Means Earning Less|Repairs depend on how much planes fly. A war, a virus or a recession that keeps people home would hit it within months.
+R|The Price Is Demanding|Investors pay about 38 times next year's expected profit. Cash from the business fell 14% last quarter while profit rose. At this price, small worries count.
+K|china|Chinese airlines buy its engines, and China controls some metals it needs. A trade fight would touch both.
+K|tariffs|Parts cross borders many times. Import taxes already made some long contracts less profitable.
+K|ai|This doesn't matter much for jet engines.
+K|rates_high|It owes $19.3B, about two and a half years of spare cash.
+K|rates_low|Nothing to worry about here.
+K|rare|Jet engines need special metals and rare earths, and few places can cast the parts.
+K|comp|Pratt & Whitney and Rolls-Royce are the only real rivals. Once an engine is on a plane, it stays.
+K|policy|It works for the US military and needs approval for every engine.
+K|recession|Fewer flights mean fewer repairs. Its signed contracts soften that for a while.
+K|funding|It makes $8B of spare cash a year.
+K|concentration|Boeing and Airbus put its engines on their planes, so their delays are its delays.
+K|valuation|About 38 times next year's expected profit. Everything must go right.
+@LMT
+B|The World Is Buying Weapons|It has orders worth $292B, almost four years of sales. The largest new one, $52.5B, is for missiles that shoot down other missiles.
+B|The F-35 Pays For Decades|It is the main fighter jet of the US and many allies. Each plane needs parts and care for 30 or 40 years, and that is steady money.
+B|It Shares With Its Owners|It makes $8.4B of spare cash a year and has raised its dividend 24 years in a row. All four parts of the company grew last quarter.
+R|One Customer Decides|About 70% of sales come from the US government. In December 2026 the budget was only extended at last year's level until March. Politics can delay new orders.
+R|A Fixed Price Can Turn Into A Loss|On some projects it promises a price before it knows the cost. In 2025 that cost it well over $1B, and investors are suing it for that.
+R|Drones Change War|Cheap drones and young companies like Anduril do jobs that used to need expensive jets. Boeing, not Lockheed, will build the next fighter jets of the Air Force and the Navy.
+K|china|It doesn't sell to China, which has punished it for arming Taiwan. China does control metals it needs.
+K|tariffs|Import taxes cost it about $485M in 2025. It got $225M back in 2026.
+K|ai|It uses AI in its weapons. It doesn't live from AI spending.
+K|rates_high|It owes $20.5B, about two and a half years of spare cash.
+K|rates_low|Nothing to worry about here.
+K|rare|Its jets and missiles need rare earths, and China controls most of them.
+K|comp|Young drone makers like Anduril win projects, and Boeing won the newest fighter jets.
+K|policy|Budgets, elections and arms rules decide its sales. This is one of its two biggest risks.
+K|recession|Defense budgets hardly depend on the economy.
+K|funding|It makes $8.4B of spare cash a year.
+K|concentration|The US government buys about 70% of what it makes, and one plane, the F-35, is the largest product.
+K|valuation|The price is fair for its long list of orders.
+@T
+B|Everyone Needs Internet And A Phone|More than 1 million new customers for fast internet and phones joined last quarter, for the second time in a row. Few people cancel a phone line, even in bad times.
+B|Fiber Is The Best Road To The Home|Sales from fiber internet grew 18.7% last quarter. It wants to reach more than 60 million places by 2030. People who take fiber and a phone together rarely leave.
+B|Lots Of Money Comes Back|It plans to give owners over $45B from 2026 to 2028 through dividends and buybacks. The stock costs only about 9 times next year's expected profit.
+R|A Mountain Of Debt|It owes $159.6B, up from $136.1B at the start of the year, because it bought networks and radio waves. It expects its debt to be back at a normal level only in 2029.
+R|Rockets Instead Of Towers|SpaceX wants to connect phones straight from space. That won't replace the towers soon, but it could stop prices from rising.
+R|Each New Customer Pays Less|It expects the average fiber customer to pay about 4.3% less than a year before. Winning people with low prices works only for a while.
+K|china|It has no business there.
+K|tariffs|Phones and equipment are imported. If phones cost more, people keep the old one, and that hardly hurts AT&T.
+K|ai|This is a small extra: data centers need fast lines.
+K|rates_high|It owes $159.6B and must renew about $7B to $9B a year. Higher rates raise that bill step by step.
+K|rates_low|Lower rates would help it a lot.
+K|rare|It needs fiber cables, and those are in demand from data centers too.
+K|comp|T-Mobile and Verizon fight for every customer, and SpaceX wants to join from space. This is its biggest risk.
+K|policy|Washington hands out radio waves and allows mergers. It also paid for two leaks of customer data in December 2026.
+K|recession|People pay their phone bill first. Some choose a cheaper plan.
+K|funding|It makes $17.8B of spare cash a year, enough for its dividend but slow against its debt.
+K|concentration|No customer is 10% of sales.
+K|valuation|The price is low because of the debt.
+@F
+B|Trucks And Vans Make The Money|Its F-150 and its vans for companies are leaders in America. The business with companies, Ford Pro, should earn about $7B in 2026, also from software and repairs.
+B|A New Use For Its Batteries|Ford now builds large batteries that store power for data centers and the grid. In December 2026 one bank said contracts and talks already cover over 80% of what it can make in 2028.
+B|Cash In Hand|It has $34B in cash and investments and expects $6B to $7B of spare cash in its main business in 2026. It pays a dividend of 15 cents a quarter.
+R|Electric Cars Lose A Fortune|That part should lose about $4B in 2026. It canceled several models and starts again with a cheaper one. Large one-time costs for that made the last 12 months a $7.8B loss.
+R|Recalls Never End|In December 2026 it called back over 700,000 SUVs because of a gas danger, and it doesn't have a fix yet. Repairs of its own mistakes cost it billions every year.
+R|It Sells Fewer Cars|It delivered 9% fewer last quarter. It closes car production in Cologne in 2028, and Chinese brands push into Europe and Mexico.
+K|china|It builds cars there with a partner and ships some abroad. Chinese brands are the bigger danger, in every other country.
+K|tariffs|It builds more cars in America than anyone, but parts and aluminum come from abroad. It expects to get about $2.2B of old import taxes back.
+K|ai|Its new battery business sells to data centers. That is still small.
+K|rates_high|Most people buy a car with a loan, and Ford's own bank lends the money. Expensive loans mean fewer sales.
+K|rates_low|Cheaper loans would help it sell cars.
+K|rare|Batteries and motors need special metals, and a fire at an aluminum supplier hurt it for a year.
+K|comp|Toyota, GM and Chinese brands all fight for the same buyers. In electric cars it's far behind.
+K|policy|Rules on exhaust, import taxes and electric cars change with every government.
+K|recession|A new car is easy to postpone. Car makers can lose money quickly.
+K|funding|It has $34B in cash and investments. Its own bank borrows a lot, as every car bank does.
+K|concentration|It sells to millions of drivers and companies.
+K|valuation|The price is low, as for most car makers.

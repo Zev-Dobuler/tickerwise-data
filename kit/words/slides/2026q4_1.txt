@@ -1,0 +1,14 @@
+@TSLA|2026-10-21|33|https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm
+L|Operational Summary|Slide 5. How many cars left the factory and how many reached buyers. It delivered 486,532, or 2% fewer than a year ago. The cars sitting unsold would last only 11 days.
+L|Financial Summary|Slide 4. Sales stood still, but daily costs did not: they went from $3.4B a year ago to $4.8B. That is why so little profit was left.
+L|Manufacturing And Hardware|Slide 6. Every factory, what it makes and how far along it is. This is where you see that the Optimus robot is only in an early ramp and that the Roadster has no factory yet.
+L|Services|Slide 8. Robotaxi miles without a driver reached nearly two million in total. The line goes up fast, but it starts from almost nothing.
+L|Key Metrics|Slides 23 and 24. The same few numbers over several years, in bars. Look at these if you want the long story and not only one quarter.
+OK|486,532|total deliveries on slide 5
+@MSFT|2026-10-28|21|https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/SlidesFY27q1.pptx
+L|Spending And Cash|Slide 6. How much goes into computers and buildings, quarter by quarter: $34.9B a year ago, $45.2B now. After paying its bills in cash, it still had $18.6B left.
+L|Agents And Infra|Slide 7. The part with Azure and Office. Sales grew 25%, but the cost of delivering them grew 35%. AI brings in a lot, and it is expensive to run.
+L|Signed Orders|Slide 8. Customers have signed for $677B of future work, 73% more than a year ago. It is about the same as three months earlier, so watch if it starts to grow again.
+L|Azure Growth|Slide 9. If you look at one slide, look at this one. Azure grew 40%, 39%, 40%, 42% and now 48%.
+L|Office Users|Slide 9 too. The number of paid business users grows more slowly: 5%, down from 7% a year ago. Most of the growth comes from people paying more.
+OK|5|slide 9

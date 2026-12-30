@@ -1,0 +1,275 @@
+@AAPL
+B|People Keep Buying iPhones|Sales grew 15% in the last fiscal year, to $478.8B, and the September quarter set a record for the iPhone. More Apple devices are in use than ever before. Someone with an iPhone, a watch and years of photos in iCloud rarely switches.
+B|Services Earn More Than Gadgets|The App Store, iCloud, music and ads made $93.9B of profit before running costs last year, up 14%. That money keeps coming in after the phone is sold, and it costs little to deliver.
+B|It Shrinks The Number Of Shares|Apple spent $86.4B on its own shares and $15.7B on dividends in 12 months, and still made more spare cash than that. Fewer shares means each one owns a bigger slice of the profit.
+R|Memory Chips Are Getting Expensive|Prices for the memory inside every iPhone and Mac have jumped because AI data centers want the same chips. Analysts cut their profit forecasts in December 2026 mostly for this reason. Apple must accept lower profit or raise prices.
+R|The App Store Is Under Attack|The US Justice Department is suing Apple over its hold on smartphones, and European rules force it to open its store. These cases move slowly, but they aim at one of its most profitable businesses.
+R|Its Factories Are Far Away|Most iPhones are put together in China, India and Vietnam. A trade fight can raise costs overnight. In 2026 Apple even got some import taxes back after a Supreme Court ruling, and that lifted its profit for one quarter.
+K|china|Most iPhones are put together in China, and Chinese shoppers are among its biggest customers. A trade fight could hurt both the making and the selling.
+K|tariffs|Its devices are imported, so import taxes land directly on its costs. Some were struck down by the Supreme Court in February 2026 and paid back, but new ones can come.
+K|ai|Apple spends far less on AI than its rivals, so a slowdown would hurt little. The other side: people may want a phone with a smarter assistant than Siri.
+K|rates_high|It has more than enough cash to pay its debts. Higher rates mostly make shoppers think twice about a new phone on monthly payments.
+K|rates_low|It would earn a little less on its savings. That is small next to $132B of yearly profit.
+K|rare|Some parts come from only one or two suppliers, and memory chips are in short supply. A missing part can delay a whole product.
+K|comp|Samsung and Chinese brands sell good phones for less, and Huawei is strong again in China. Few iPhone owners leave, but new buyers have a choice.
+K|policy|The US Justice Department is suing it, and Europe can fine it up to 10% of its yearly sales. Both want it to loosen its grip on the App Store.
+K|recession|People can keep an old phone another year when money is tight. App and iCloud payments are steadier.
+K|funding|It makes over $130B of spare cash a year. It doesn't need anyone's money.
+K|concentration|It sells to more than a billion people. But one product, the iPhone, still brings in about half of its sales.
+K|valuation|In late December 2026 investors paid about 38 times its yearly profit. That is a high price, so a weak quarter can hurt more than usual.
+@MSFT
+B|The Cloud Is Speeding Up|Microsoft Cloud brought in $63.9B last quarter, 30% more than a year before. Companies rent its computers, store their files there and now run their AI on it. Microsoft says customers want more than it can supply.
+B|Customers Have Already Signed|Business customers have signed contracts worth $677B for the coming years, up 73% in a year. Orders on paper aren't sales yet, but they make the next few years easier to see.
+B|Work Runs On Its Software|Word, Excel, Outlook and Teams are part of daily life in most offices, and companies pay every month. That steady money left it $177.6B before taxes in the last 12 months.
+R|The Building Bill Is Huge|It spent $135.9B on data centers and equipment in 12 months, about 39¢ of every $1 it sold. If customers use less AI than expected, it's left with very expensive buildings.
+R|A Lot Rides On OpenAI|Microsoft owns a big piece of OpenAI and has rented it a lot of computer power. In December 2026 a report said OpenAI's sales were about 20% below its own target. If OpenAI slows, Microsoft feels it twice.
+R|Outages And New Rules|Its cloud had several outages in December 2026, and Europe put it under its strict rules for digital giants. Amazon also launched office apps to compete with Word and Excel. None of this breaks the business, but it costs money and trust.
+S|OpenAI sales report, December 3rd, 2026|https://www.investing.com/news/stock-market-news/why-is-microsoft-stock-sliding-today-93CH-5067623
+K|china|China is a small part of its sales. The bigger worry is Taiwan, where the chips for its data centers are made.
+K|tariffs|Software isn't taxed at the border. Import taxes only make its data center equipment and devices more expensive.
+K|ai|It spent $135.9B in 12 months, mostly to run AI. If demand cools, the bills stay and the growth slows.
+K|rates_high|It has little debt for its size and plenty of cash. Higher rates mainly make investors pay less for fast-growing companies.
+K|rates_low|It would earn a bit less on its cash. You would hardly notice.
+K|rare|It buys finished chips and servers. Some are in short supply, which can slow how fast it opens data centers.
+K|comp|Amazon and Google fight for the same cloud customers, and AI helpers could change how people use office software.
+K|policy|Europe named its cloud a "gatekeeper" in December 2026, which brings stricter rules. Governments also look at its ties with OpenAI.
+K|recession|Companies cut new projects first, but few turn off email or files. Its sales usually bend instead of break.
+K|funding|It made $60B of spare cash in 12 months even after its record building bill.
+K|concentration|Millions of companies pay it. OpenAI is the one customer big enough to matter by itself.
+K|valuation|The price is not extreme for its growth, but it expects the AI spending to pay off.
+@GOOGL
+B|Google Cloud Doubled|Cloud sales rose 103% in a year, to $30.7B last quarter. Companies rent its computers and its own AI chips, and they have signed for $560.8B more. A business that used to lose money is now a second engine.
+B|Search Still Grows|Search and ads around it grew 12% last quarter, and Google says people search more than at any time in five years. AI answers have not emptied Google the way many feared.
+B|It Owns The Whole AI Chain|It makes the AI model (Gemini), the chips it runs on and the apps a billion people use. That can make its AI cheaper to run than a rival's, who must buy each part from someone else.
+R|People Can Ask A Chatbot Instead|ChatGPT and others answer questions that used to start with a Google search. In a December 2026 survey, advertisers planned to give Google 78% of their search money in 2027, down from 84%. Ads still pay for most of Alphabet.
+R|It Now Spends More Than It Makes|It put $51.4B into data centers and equipment in one quarter, more than the business brought in. It borrowed about $80B in 2026. That works only if customers really use what it builds.
+R|Judges And Regulators Keep Coming|A US court limited the deals Google can make to be the default search and made it share some data with rivals. In December 2026 it also agreed to pay $1B over children's privacy.
+S|FTC settlement, December 16th, 2026|https://kalshi.com/perps/kxGOOGLperp
+K|china|Google Search is blocked in China, so there is little to lose there. Its chips, though, are made in Taiwan.
+K|tariffs|Ads and cloud services cross no border in a box. Import taxes only touch its phones and its server costs.
+K|ai|It put $159.8B into equipment in 12 months, mostly for AI. If demand slows, it still has to pay for all of it.
+K|rates_high|It borrowed about $80B in 2026, so higher rates cost it more than before. It still holds more in cash and investments than it owes.
+K|rates_low|Lower rates would trim what it earns on its savings. That is small.
+K|rare|It designs its own AI chips but others make them. Parts for data centers are in short supply across the industry.
+K|comp|ChatGPT, Claude and others answer questions people used to google. Search ads are still its main income, so this is the risk to watch.
+K|policy|US and European courts have found it broke competition rules. The fixes so far limit its deals but don't break it up.
+K|recession|Companies cut ads quickly when sales fall. Cloud contracts are steadier and now a much bigger part.
+K|funding|It spent more than it made last quarter and borrowed the rest. Banks lend to it gladly, but this can't go on forever.
+K|concentration|Millions of advertisers pay it. In the cloud, a few big AI companies are a growing part of the signed orders.
+K|valuation|The price is below what many big tech companies cost. Part of last year's profit came from investments going up in value, not from the business.
+@AMZN
+B|The Cloud Is Growing Fast Again|Amazon Web Services grew 39% last quarter, its fastest pace in nearly five years, to $46B. It is under a quarter of sales but brings in well over half of the operating profit.
+B|The Store Finally Earns Good Money|Profit from the North American store business rose to $8.7B last quarter from $4.8B a year before. Ads and faster, cheaper delivery helped. Shoppers see the store, but the ads and the cloud make the money.
+B|It Has Its Own AI Customer And Its Own Chips|Amazon owns about 14.7% of Anthropic, which promised to spend at least $110B on Amazon's cloud. It also makes its own AI chips, so it depends less on Nvidia.
+R|The Money Is Going Out The Door|It expects to spend about $220B on equipment in 2026. In the last 12 months that was $46.9B more than the business made. If AI customers slow down, it paid for more than it needs.
+R|It Is Borrowing To Build|Amazon borrowed well over $100B in 2026, and in December it sold bonds that can turn into shares. Debt must be paid back even if the plan disappoints, and new shares would make your slice a little smaller.
+R|Taxes And Rules On Deliveries|New import taxes were proposed in November 2026, and many sellers bring goods from China. In December, New York City passed a delivery law that Amazon says could add about $5 to an order.
+K|china|Many of the sellers on Amazon ship from China. A trade fight would mean fewer products and higher prices.
+K|tariffs|A lot of what it sells is imported. When import taxes go up, sellers raise prices and people buy less.
+K|ai|It plans about $220B of spending in 2026, mostly for AI. Slower demand would leave it with too many computers.
+K|rates_high|It borrowed heavily in 2026, so higher rates cost more. They also leave shoppers with less to spend.
+K|rates_low|Lower rates would make its new debts cheaper. This is not a real risk for Amazon.
+K|rare|It relies on a few suppliers for AI chips. Its own chips soften that.
+K|comp|Walmart, Temu and Shein fight for shoppers, Microsoft and Google for cloud customers. Amazon leads in both.
+K|policy|The US government is suing it for hurting competition in online shopping, and cities want to control its delivery drivers.
+K|recession|People buy less when money is tight, though many buy basics there. Companies may also slow their cloud plans.
+K|funding|It spends more than it makes right now and fills the gap with loans. Lenders trust it, but the debts add up.
+K|concentration|Hundreds of millions of people shop there. In the cloud, Anthropic is becoming a very big customer.
+K|valuation|The price is fair for its growth, if the spending pays off.
+@META
+B|Almost Half The World Opens Its Apps|3.64 billion people use Facebook, Instagram, WhatsApp or Messenger on an average day. No other company reaches so many people. Advertisers go where the people are.
+B|Its Ads Keep Getting Better|Sales grew 26% last quarter. It showed 10% more ads and charged 14% more for each. Its AI picks who sees which ad, and better picks are worth more to advertisers.
+B|The Main Business Is A Money Machine|Without a one-time legal payment, it would have kept about 35¢ of every $1 it sold last quarter, even while spending heavily on AI. That is a strong base to try new things from.
+R|The AI Bill Is Enormous|It plans to spend $135B to $145B on equipment in 2026. Last quarter more cash went out than came in, and it doesn't rent out computers the way Amazon does. It must earn all of it back through better ads and new products.
+R|It Paid A Fortune Over Teen Safety|In August 2026 it agreed to pay up to $18.59B to settle cases about teenagers' mental health. In December, four states sued it again, this time over its AI models. More cases are waiting.
+R|It Is Borrowing More|It owed $83.7B at the end of September, up from $59B at the start of the year, and raised more money in October and November. Mark Zuckerberg controls the votes, so other owners can't stop the spending.
+S|Four states sue over AI models, December 16th, 2026|https://kalshi.com/perps/kxmetaperp?referral=PREDICT60
+K|china|Its apps are blocked in China, but Chinese shops like Temu buy a lot of its ads. A trade fight could shrink that money.
+K|tariffs|It sells ads, not goods. Only its smart glasses and headsets are taxed at the border.
+K|ai|It plans $135B to $145B of spending in 2026. Unlike Amazon or Microsoft, it has no cloud customers to share the bill.
+K|rates_high|It has borrowed more than $80B, so new loans at higher rates cost more. The business can easily pay them.
+K|rates_low|Lower rates would make its loans cheaper. No worry here.
+K|rare|It sells almost nothing you can touch. Shortages could only slow its data centers.
+K|comp|TikTok and YouTube fight for the same free time, and OpenAI wants to sell ads too.
+K|policy|Teen safety, privacy, AI and its share classes are all being fought in court. One deal in 2026 cost up to $18.59B.
+K|recession|Ads are the first thing companies cut. Meta shrank for a few quarters in 2022 and came back.
+K|funding|The ads bring in plenty, but in some quarters it now spends even more.
+K|concentration|No advertiser is more than 10% of its sales.
+K|valuation|The price is modest for such fast growth. That shows investors worry about the spending.
+@TSLA
+B|Cars That Drive Themselves|Tesla started giving rides in its Cybercab, a car with no steering wheel, in Austin in September 2026 and in Miami in December. In December, European countries also voted to allow its assisted driving. If rides without a driver work widely, each car can earn money all day.
+B|Batteries For The Power Grid|Its big storage batteries had their highest number of orders ever last quarter. Data centers and power companies need them to store electricity. This is a real business today, not a promise.
+B|Drivers Now Pay Every Month|Paid subscriptions to its self-driving software grew 67% in a year. Software costs almost nothing to copy, so this earns far more per $1 than selling cars.
+R|The Car Business Is Barely Growing|Sales last quarter were the same as a year before, and it delivered 2% fewer cars. It kept only about 3¢ of every $1 it sold after running costs. Chinese rivals sell good electric cars for less.
+R|You Pay For The Dream, Not For Today|In December 2026 investors paid well over 150 times next year's expected profit. For that to make sense, robotaxis and robots must become huge. Any delay can hit the price hard.
+R|One Man Matters Too Much|Elon Musk runs several companies, and news about him moves the stock. On December 7th, 2026 it fell 10% in a day when merger talks with SpaceX ended.
+S|End of SpaceX talks, December 7th, 2026|https://finance.yahoo.com/markets/stocks/articles/tesla-stock-big-loser-spacex-141545220.html
+S|Cybercab rides in Miami|https://finance.yahoo.com/markets/stocks/articles/tesla-robotaxi-says-miami-cybercab-183925666.html
+K|china|It has a big factory in Shanghai and sells many cars there. Chinese brands like BYD are also its toughest rivals.
+K|tariffs|It builds most cars where it sells them, which helps. Batteries and parts from China still get taxed.
+K|ai|It plans to spend over $20B in 2026, much of it on AI. Its price depends on AI working on the road.
+K|rates_high|Most people buy a car with a loan. When rates go up, the monthly payment goes up and fewer people buy.
+K|rates_low|Cheaper loans help it sell cars. This would be good news.
+K|rare|Motors and batteries need special metals, many from China. It said batteries limited how many cars it could make last quarter.
+K|comp|BYD and other Chinese makers sell electric cars for less, and Waymo is ahead in many robotaxi cities.
+K|policy|US tax credits for electric cars are gone, and each country decides if its cars may drive alone.
+K|recession|A new car is easy to postpone.
+K|funding|It holds $45.5B in cash and investments and still makes a little more than it spends.
+K|concentration|It sells to millions of drivers. No single customer matters.
+K|valuation|This is the big one. The price already includes years of success with robotaxis and robots that don't exist at scale yet.
+@AVGO
+B|It Helps Giants Make Their Own AI Chips|Google and others want AI chips made just for them, and Broadcom designs them. Those AI sales reached $22.3B last quarter, more than three times the year before.
+B|The Orders Are Already Signed|Customers have firmly promised to buy $186B more. For the next quarter it expects total sales of about $38.7B, twice the year before. Few companies this big can see so far ahead.
+B|It Turns Sales Into Cash|About 38¢ of every $1 it sold last quarter was left as spare cash. It hardly builds factories, because others make its chips. Its VMware software adds steady money every year.
+R|A Few Customers Carry It|One distributor alone was 49% of sales last year, and most AI chips go to a handful of giants. If one of them changes plans, the hole is hard to fill.
+R|It Is Now Helping Customers Pay|In December 2026 the Financial Times reported that Broadcom agreed to stand behind most of the financing for OpenAI's chips. If OpenAI can't pay, Broadcom could be left with the bill.
+R|New Export Rules|About 14% of sales went to China last year. In December 2026 Congress passed a stricter bill on AI chips, and its shares fell with the others.
+K|china|About 14% of last year's sales were shipped to China and Hong Kong. New US rules could close part of that, and its chips are made in Taiwan.
+K|tariffs|Chips cross several borders before they reach a customer. Big customers usually accept the extra cost, but not always.
+K|ai|AI chips were about 63% of sales last quarter. If the giants slow their building, Broadcom feels it quickly.
+K|rates_high|It owes $57.2B, mostly at fixed rates. It makes enough cash in about 15 months to cover all of it.
+K|rates_low|Lower rates would make its debt cheaper. No worry here.
+K|rare|Five suppliers provide more than three quarters of its materials, and some have no replacement.
+K|comp|Marvell and MediaTek want the same work, and customers may learn to design more themselves.
+K|policy|Export rules decide which chips it may sell to China, and Europe looks at how it sells VMware.
+K|recession|Its phone, network and storage chips follow the economy. AI orders follow the plans of a few giants.
+K|funding|It makes plenty of cash. The new question is how much it promises to cover for OpenAI.
+K|concentration|One distributor was 49% of sales last year, and a few giants buy most of its AI chips.
+K|valuation|The price is fair if AI sales grow as planned. It leaves little room for a miss.
+@AMD
+B|Data Centers Took Over|Data center sales almost doubled in a year, to $8.6B last quarter. That is now most of AMD. It sells both the main chips and the AI chips inside big servers.
+B|Buyers Want A Second Choice|Companies don't want to depend only on Nvidia. AMD is the clearest other choice for AI chips, and it is starting to sell whole systems, called Helios. It expects growth to speed up again this quarter.
+B|Profit Is Growing Faster Than Sales|Sales rose 45% last quarter, but operating profit more than doubled. Each extra $1 of sales now costs AMD less to make.
+R|Nvidia Is Still Far Ahead|Nvidia sells many times more AI chips, and most AI software is written for them. AMD's new systems must work well at large scale. A delay would cost it a year in a race that moves fast.
+R|China Could Close Again|AMD got some licenses in 2026 to sell certain AI chips in China. In December, Congress passed a stricter bill, and AMD's shares fell almost 6% in a day.
+R|The Price Expects A Lot|The stock swings hard: it rose 22% in two days in December 2026 and then dropped again. Investors already pay for years of fast growth, so a small disappointment can hurt.
+S|Export bill hits chip stocks, December 22nd, 2026|https://cryptorank.io/news/feed/d9831-why-are-nvidia-amd-and-broadcom-stocks-falling-congress-passes-new-ai-chip-bill
+K|china|It needs a US license to sell its AI chips in China, and those chips are made in Taiwan. Both can change with politics.
+K|tariffs|AI chips that pass through the US on their way to China are taxed 25%. Other import taxes make PCs and servers more expensive.
+K|ai|Most of its growth comes from AI data centers. If they stop building, the growth stops too.
+K|rates_high|It has more cash than debt. Higher rates mostly push investors to pay less for growth stocks.
+K|rates_low|Nothing to worry about here.
+K|rare|There is a shortage of memory chips in the whole industry. Without memory, its AI chips can't be shipped.
+K|comp|Nvidia leads in AI chips by far, Intel fights back in servers, and big customers design their own chips.
+K|policy|Washington decides which chips it may sell to China. A stricter bill passed Congress in December 2026.
+K|recession|People delay new PCs and game consoles in bad times. Data center orders hold up better.
+K|funding|It has $15.8B in cash and investments against $7.1B of debt.
+K|concentration|A few cloud giants buy most of its AI chips, and a few deals decide its next years.
+K|valuation|The price already includes several years of very fast growth.
+@TSM
+B|Everybody Needs Its Factories|Nvidia, Apple, AMD and Broadcom design chips, but TSMC makes them. No one else can make the most advanced ones in such numbers. Whoever wins the AI race, TSMC gets paid.
+B|It Is Growing Like A Young Company|Sales in November 2026 were 63.5% higher than a year before. After all its running costs it kept about 58¢ of every $1 it sold in the last 12 months. For a company that runs factories, that is extraordinary.
+B|It Is Building In America|In December 2026 it announced a $22.6B factory in Texas, on top of those in Arizona. That brings it closer to its biggest customers and lowers the danger of having everything on one island.
+R|Taiwan And China|China says Taiwan belongs to it, and most of TSMC's best factories are there. A war or a blockade is unlikely in any one year, but it would hurt almost everything. No insurance covers that.
+R|A Few Customers And One Trend|About 79% of sales come from customers in the United States, and AI chips drive most of the growth. If the giants slow their spending, TSMC feels it a few months later.
+R|Factories Cost A Fortune|It spent about $53B on them in 12 months and approved $40.9B more in November 2026. Factories abroad cost more to run. If demand drops, empty factories still cost money.
+S|Company report to the SEC, December 23rd, 2026|https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm
+K|china|Most of its best factories stand in Taiwan, which China claims as its own. This is the risk that would hurt the most.
+K|tariffs|The US has threatened import taxes on chips. Building in Arizona and Texas is its answer.
+K|ai|AI chips drive most of its growth. It makes them for almost everyone, so it loses only if the whole trend slows.
+K|rates_high|It has $128B of cash and investments and only $32B of debt.
+K|rates_low|It would earn less on its large savings. That is small next to its profit.
+K|rare|It needs special gases, metals and machines, and only one company (ASML) makes the most important machine.
+K|comp|Samsung and Intel try to catch up, but both are behind on the newest chips.
+K|policy|US export rules decide for whom in China it may make chips. Washington and Taipei both have a say in where it builds.
+K|recession|Phones and PCs sell less in bad times. AI orders have covered that so far.
+K|funding|It makes $46B of spare cash a year after paying for its factories.
+K|concentration|Apple and Nvidia are its two biggest customers and together a large part of sales.
+K|valuation|The price is not high for its growth. Part of the reason is the danger around Taiwan.
+@NFLX
+B|It Won The Streaming Race|Its audience is close to a billion people. It keeps about 35¢ of every $1 it sells after running costs, while most rivals earn little from streaming.
+B|It Can Raise Prices|It raised prices again in 2026 and says few people left. Because its shows cost the same however many people watch, higher prices turn almost fully into profit.
+B|It Buys Back A Lot Of Shares|It spent $12.9B on its own shares in 12 months, more than it made in spare cash. Management thinks its shares are cheap: they cost far less for each $1 of profit than their five-year average.
+R|Growth Is Slowing|Sales grew 17% a year ago and 12% last quarter, and it expects about the same now. Most homes that want Netflix already have it.
+R|Ads Are Late|It hoped for $3B of ad sales in 2026 and now expects $2.7B, because some tools weren't ready. Ads were supposed to be the next big engine.
+R|YouTube, TikTok And Expensive Sports|People spend more and more of their time on free videos. To keep them, Netflix buys live events. In December 2026 reports said it won the US rights to the next World Cups for about $4B, which it hadn't confirmed.
+S|World Cup report, December 11th, 2026|https://www.newsquawk.com/headlines/netflix-nflx-climbs-to-session-highs-up-43-after-josh-brown-spoke-very-positively-about-the-fifa-deal-on-cnbc
+K|china|Netflix doesn't work in China, so there is nothing to lose there.
+K|tariffs|A stream isn't stopped at the border. The only worry is talk about taxing films made abroad.
+K|ai|It doesn't sell AI. AI may make shows cheaper to produce, and also help rivals make more of them.
+K|rates_high|It owes $15.1B, mostly at fixed rates, and makes enough to pay it.
+K|rates_low|Nothing to worry about here.
+K|rare|It uses no raw materials.
+K|comp|YouTube, TikTok, Disney and Amazon fight for the same evening. This is its main risk.
+K|policy|Some countries want it to pay for local shows or taxes on streaming. That trims profit but doesn't stop it.
+K|recession|A subscription is cheap fun, so few cancel. Its new ad business would feel it more.
+K|funding|It made $11.4B of spare cash in 12 months and used it to buy back shares.
+K|concentration|Hundreds of millions of homes pay a small amount each.
+K|valuation|The price fell a lot in 2026 and is now below its own average. It can stay low if growth keeps slowing.
+@ORCL
+B|Its Cloud Is Exploding|Sales from renting out computer power rose 146% last quarter, to $10B. Big AI companies come to Oracle because it can build huge data centers fast. It finished a giant one in Texas ahead of schedule.
+B|Orders Worth Eight Years Of Sales|Customers have signed for $638B, about eight times its yearly sales. In one quarter it added $42B of new contracts with Google, Meta and others, so it is no longer only about OpenAI.
+B|The Old Business Pays Well|Banks, hospitals and governments run on Oracle databases and rarely leave. That steady money helps pay for the building.
+R|It Spends Far More Than It Makes|In the last 12 months it put $94.5B into data centers, $43.2B more than the business brought in. It expects to make spare cash again only in the first half of 2028.
+R|Debt And New Shares|It sold 86 million new shares and $10B of loans in November 2026, some at more than 8% interest. That is what lenders ask from a borrower they worry about. New shares make your slice smaller.
+R|Too Much Depends On OpenAI|OpenAI is a very large part of the signed orders, and in December 2026 a report said its sales were below plan. If it can't pay, Oracle is left with the buildings and the debt.
+S|OpenAI below its plan, December 3rd, 2026|https://www.fool.com/investing/2026/12/04/why-oracle-stock-is-falling-today/
+K|china|China is a small part of its sales. The servers it needs depend on chips from Taiwan.
+K|tariffs|Software isn't taxed, but imported servers are. That makes its data centers a little more expensive.
+K|ai|Its whole growth plan is built on AI companies renting its computers. If they slow down, the debt stays.
+K|rates_high|It borrows a lot and in November 2026 already paid up to 8.65%. Higher rates hurt it more than other tech giants.
+K|rates_low|Lower rates would help it a lot.
+K|rare|It buys finished servers. Shortages of chips or power can delay its data centers.
+K|comp|Amazon, Microsoft and Google are much bigger in the cloud and have deeper pockets.
+K|policy|Governments are important customers. Rules on data and on AI chips for some countries can slow it down.
+K|recession|Its databases are hard to switch off. New AI projects could be delayed.
+K|funding|It spends far more than it makes and fills the gap with loans and new shares. This is a real risk, not a small one.
+K|concentration|OpenAI is a very large part of its $638B of signed orders.
+K|valuation|The price fell by about half from its high. It is cheap only if the big contracts are really paid.
+@PLTR
+B|Sales Almost Doubled|Sales rose 96% in a year last quarter, and growth has been speeding up, which is very rare. American companies bought two and a half times as much as a year before.
+B|It Is Hard To Replace|Its software ties together all the data an army, hospital or factory has, and lets AI work with it. Once daily work runs on it, few customers go back.
+B|Lots Of Profit, No Debt|It kept 45¢ of every $1 it sold in the last 12 months after running costs. It has $10.5B in cash and investments and no debt.
+R|The Price Is Extremely High|In December 2026 investors paid over 60 times next year's expected profit. Even great results may not be enough. In November the stock lost more than a quarter of its value in a month, without bad news about the business.
+R|One Big Customer: The Government|The US government still brings in about 41% of sales. Budgets, elections and politics decide on those contracts, and a delay is outside its control.
+R|Bigger Rivals Want In|Microsoft, OpenAI and Anthropic now offer their own tools that let AI work inside companies. If those get good enough and cheaper, new customers may not need Palantir.
+K|china|It refuses to work with China, so there are no sales to lose.
+K|tariffs|It sells software. Import taxes hardly touch it.
+K|ai|Its growth comes from companies putting AI to work. If they lose patience with AI, orders slow down.
+K|rates_high|It has no debt. But expensive stocks usually fall the most when rates go up.
+K|rates_low|It would earn less on its $10.5B of savings. That is small.
+K|rare|It makes software and needs no materials.
+K|comp|Microsoft and the AI labs are building similar tools. So far it still grows much faster.
+K|policy|The US government is its biggest customer, and its work with police and armies brings political fights.
+K|recession|Government contracts hold up well. Companies might start fewer new projects.
+K|funding|It has plenty of cash and no debt.
+K|concentration|Its 20 biggest customers paid $146M each on average in 12 months, about 40% of sales.
+K|valuation|This is the big one. The price needs many years of near-perfect growth.
+@CRM
+B|Companies Can't Easily Leave|Sales teams all over the world keep their customers in Salesforce. Moving all of that is slow and risky. It has $65.3B of signed contracts still to be delivered.
+B|There Are Many Fewer Shares|It bought back 133 million shares in one big deal, 14% of the company. Each share left now owns a bigger piece of the profit.
+B|It Makes A Lot Of Cash|$14.4B of spare cash in 12 months, 32¢ of every $1 it sold. And its shares cost much less than they used to for that cash.
+R|AI Helpers May Need Fewer Seats|Salesforce charges for every person who uses it. If AI does the work of a sales team, companies need fewer users. Salesforce sells its own AI helpers, but nobody knows yet if that makes up for it.
+R|Growth Is Slowing|It expects sales to grow only 8% to 10% this quarter, and about 3 points of this year's growth come from a company it bought, Informatica.
+R|It Borrowed To Buy Its Shares|It borrowed heavily for that and now owes $39.3B. The stock has fallen since, so part of that money bought shares at a higher price than today's.
+K|china|It does very little business in China.
+K|tariffs|It sells software, so import taxes only touch it when customers cut budgets.
+K|ai|AI is both its new product and its biggest threat. If AI helpers replace office workers, companies need fewer Salesforce seats.
+K|rates_high|It now owes $39.3B, mostly at fixed rates. Higher rates would make new loans more expensive.
+K|rates_low|Nothing to worry about here.
+K|rare|It makes software and needs no materials.
+K|comp|Microsoft, HubSpot and new AI companies all want its customers.
+K|policy|Privacy and AI rules add work, but no big case threatens the business.
+K|recession|Companies hire fewer sales people in bad times and then need fewer seats.
+K|funding|It makes $14.4B of spare cash a year, enough to handle its new debt.
+K|concentration|No customer is 10% of sales.
+K|valuation|The price is low for a company that makes this much cash. Investors doubt its future, not its present.
+@ADBE
+B|The Pros Still Use It|Photoshop, Premiere and PDF are the standard in design, film and offices. Files, habits and schools are built around them. Sales reached a record $26.6B last year, up 12%.
+B|It Makes A Lot Of Cash|It turned about 40¢ of every $1 it sold into spare cash. It uses most of it to buy back shares, 34 million of them last year.
+B|The Price Is Very Low|In December 2026 it cost about 7 times next year's expected profit, a price usually paid for companies in trouble. If it just stays steady, that is cheap.
+R|AI Can Make The Picture For You|Tools like ChatGPT and Canva make images from one sentence. Adobe's own boss said in December 2026 that in some areas AI is a headwind. It expects its creative business not to grow at all next year.
+R|Growth Is Almost Stopping|For next year it expects its yearly subscriptions to grow only about 3%. Investors had hoped for about 8%. The shares fell right after.
+R|New People At The Top|It has a new CEO and only a temporary finance chief, right when it must rebuild its products for AI. It is also being sued by the US government over how hard it made canceling.
+K|china|China is a small part of its sales.
+K|tariffs|It sells software. Import taxes hardly touch it.
+K|ai|A slowdown in AI spending would hardly hurt. AI getting better is the real threat, see Competition.
+K|rates_high|It has little debt and a lot of cash coming in.
+K|rates_low|Nothing to worry about here.
+K|rare|It makes software and needs no materials.
+K|comp|AI image tools, Canva and Figma let people do in seconds what used to need Photoshop. This is its biggest danger.
+K|policy|The US government is suing it over hard-to-cancel subscriptions. That can cost money, not the business.
+K|recession|Professionals keep paying for their tools. Marketing teams may cut some.
+K|funding|It makes about $10B of spare cash a year.
+K|concentration|Millions of people and companies pay it a little each month.
+K|valuation|The price is already very low. It falls further only if sales start to shrink.

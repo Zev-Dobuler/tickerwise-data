@@ -1,0 +1,15 @@
+@AMZN|2026-10-29|15|https://s2.q4cdn.com/299287126/files/doc_earnings/2026/q3/presentation/Webslides_Q326.pdf
+L|Where The Sales Come From|Slide 3. Amazon sold $201.9B, 12% more than a year ago. North America brings in 56%, the rest of the world 21% and the cloud 23%. Look at the cloud: it is the smaller part, but it grows the fastest.
+L|Profit Before Interest And Taxes|Slide 5. It rose from $17.4B to $28.1B, or 61%. Then look at slide 7: the final profit fell 2%, to $20.7B. The first number shows better how the business itself is doing.
+L|The Stores In North America|Slide 9. Sales grew only 6%, but profit jumped from $4.8B to $8.7B. An early Prime Day made sales look slower. Watch if the profit stays this high.
+L|The Rest Of The World|Slide 10. Sales grew 5% to $43.1B, and profit was $1.6B. That is a small profit for so many sales. This part still has a lot of room to get better.
+L|The Cloud Is The Engine|Slide 11. Sales jumped 39% to $46B, and profit 55% to $17.8B. More than 60¢ of every $1 of Amazon's profit in this quarter came from here.
+L|More Cash Goes Out Than Comes In|Slide 12. A year ago $14.8B was left over after 12 months. Now $42.4B is missing. Slide 15 shows why: it spent $210.7B on buildings and computers, up from $115.9B. This is the slide to watch.
+OK|60|17.8 of 28.1 is 63%
+@META|2026-10-21|17|https://s21.q4cdn.com/399680738/files/content_files/Earnings-Presentation-Q3-2026.pdf
+L|The Apps Pay For Everything|Slide 4. The apps brought in $64.2B, almost all of it from ads. The part that makes glasses and headsets had sales of only $443M and lost $4.1B in three months.
+L|Meta Keeps Less Of Every $1|Slide 4 also shows what is left after running costs: 20¢ of every $1, against 40¢ a year ago. The big legal bill explains a large part of the drop. Watch if the number comes back.
+L|A Strange Tax Bill|Slide 6. Taxes took 24% of the profit, against 87% a year ago. That quarter had a very large one-time tax cost. So the final profit looks much better than a year ago, but the business itself earned less.
+L|Spending On Computers And Buildings|Slide 9. It spent $34.9B in three months, against $19.4B a year ago. After nine months it is already $85.8B. Most of this is for AI.
+L|People Who Use The Apps|Slide 10. 3.64 billion people open at least one of the apps every day. With so many users, growth has to come more from better ads and higher prices.
+L|Nothing Left Over|Slide 15. A year ago $10.6B was left after all the spending. This time $2.1B was missing. The business brings in a lot of cash, but AI eats all of it.
