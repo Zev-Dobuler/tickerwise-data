@@ -1,0 +1,198 @@
+@AME
+R|g|Record Sales, Up 17%|AMETEK makes electronic instruments and motors for factories, planes, hospitals and power grids. It sold a record $2.22B, 17% more than a year ago. Without the companies it bought, sales grew 10%.
+R|g|Orders Jumped 35%|New orders reached $2.65B. Without purchases they grew 17%. Orders waiting to be filled hit a record $4.54B.
+R|g|Profit Grew Faster Than Sales|Operating profit was a record $595M, up 20%. It kept about 27¢ of every $1 of sales as operating profit. Profit per share was a record $2.21, up 17%.
+R|g|Strong Spare Cash|Free cash flow, the cash left after running the business and buying equipment, was a record $527M, up 26%.
+R|m|More Debt After A Big Purchase|It bought Indicor, a group of industrial instrument businesses with about $1.1B of sales a year. Its debt rose because of the deal. It had $667M in cash at the end of September 2026.
+R|m|Europe Was Weak|Asia grew in the mid-20s percent and the US was strong, but sales in Europe were down a bit.
+C|A Better Year Than Promised|AMETEK raised its 2026 forecast. It now expects profit per share of $8.53 to $8.57, up from $8.20 to $8.30 before. Sales should grow by the mid-teens percent this year.
+C|Prices Beat Rising Costs|Its own costs rose about 3%, and the boss said its price increases were bigger than that.
+C|Still Shopping For Companies|Asked if it would pause buying companies after Indicor, the boss said its "foot's on the gas pedal."
+C|Chips And Planes Are Strong|Its business selling to chip factories is about 6% of sales, and orders there grew more than 30%. Aerospace and defense sales grew in the mid-teens percent.
+C|What Analysts Worried About|How fast will the big pile of orders turn into sales in 2027? How is the Indicor purchase going? And when will Europe pick up?
+S|One straight answer: how much of the order backlog ships within a year? About 80%, the boss said, as a rule of thumb.
+N|Profit per share of $8.53 to $8.57 for 2026
+N|Sales up in the low 20% range in the last three months of 2026, with profit per share of $2.26 to $2.30
+N|Free cash flow of 115% to 120% of profit in 2026
+G|Profit per share this quarter|$2.08 to $2.10 promised|$2.21|g
+G|Profit per share expected for 2026|$8.20 to $8.30|$8.53 to $8.57|g
+E|What did not change: it still expects to spend about $160M on equipment and buildings in 2026, about 2% of sales.
+@CMG
+R|g|Sales Up About 10%|Chipotle sold $3.3B of burritos and bowls, 9.6% more than a year ago, helped by 84 new company-owned restaurants.
+R|m|Older Restaurants Grew Slowly|Restaurants open at least a year sold 2.1% more. The number of orders rose just 0.8%, and higher prices did much of the rest.
+R|r|Each Restaurant Kept Less|After food, staff and rent, its restaurants kept 23.3¢ of every $1, down from 24.5¢ a year ago.
+R|r|Profit Per Share Fell 7%|Adjusted profit per share was $0.27, down 7% from a year ago. Discounts to win back guests and higher costs ate into profit.
+R|g|Apps And Rewards Grow|Online and app orders were $1.3B, 38.8% of sales. The rewards club has over 24 million members, and they bring in over 33% of sales.
+R|g|No Debt, Big Buybacks|It had $1B in cash and no debt. It has bought back $1.4B of its own shares so far this year.
+C|A Rough Start To The Fall|Sales slowed in mid-July and again in early October 2026, as at other restaurants. The company now expects store sales to grow about 2% in the last three months of 2026.
+C|Brisket Is The Big Bet|Smoked Brisket, a beef dish sold for a limited time, launched in November 2026. The bosses hope it lifts growth to 3% to 4% by the end of the year.
+C|Faster Kitchens Help|New kitchen equipment is in over 1,700 restaurants. Those restaurants sell over two more meals in the busiest 15 minutes.
+C|More Restaurants In 2027|It plans 340 to 360 new company-owned restaurants in 2027, plus 15 to 25 run by partners abroad, including Mexico City and Singapore.
+C|What Analysts Worried About|Why did sales drop in October 2026? How much more will it spend on ads? And when will profit per restaurant stop falling?
+S|One straight answer: what does it take to keep margins steady? About one point of growth in orders, just to cover the cost of new restaurants, the money boss said.
+N|Store sales up about 2% in the last three months of 2026
+N|Restaurants keeping just under 22¢ of every $1 in the last three months of 2026
+N|340 to 360 new company-owned restaurants in 2027
+N|Ad spending around 3% of sales in 2027
+G|Price increases|2.7% this quarter|About 3% next quarter|m
+G|Share of sales from rewards members|About 30% or 31% a year ago|Over 33%|g
+E|What did not change: Chipotle still expects store sales to grow by a low single-digit percent for all of 2026.
+OK|24.5|23.3% plus the 1.2 point (120 basis points) drop the money boss named
+@ETR
+R|g|Profit Per Share $1.98|Entergy is a power company in Louisiana, Arkansas, Mississippi and Texas. It earned $1.98 per share on an adjusted basis, more than a year ago, helped by a hot summer and more power sold.
+R|g|Record Demand|In August 2026, customers used a record amount of power at the same moment, 2% above the old peak. In Mississippi it was 11% higher, because of data centers.
+R|g|Google Wants More|Google is growing its data center deal in Arkansas. Entergy will add $600M of batteries, and expects at least $500M more in bill savings for Arkansas customers.
+R|g|New Gas Plant Running|A new 1,200 MW gas power plant in Texas is finished and working.
+R|m|Raising Money To Grow|It sold just over $900M of new shares in September 2026 and borrowed $1.5B through special long-term notes.
+R|m|Factory Growth Slowed|Power sold to factories grew about 5%, down from about 10% last quarter. The money boss said that is because of last year's timing, not weaker demand.
+C|A Tighter Forecast|Entergy raised the bottom of its 2026 profit forecast by $0.10 per share. After 2026 it still expects profit per share to grow more than 8% a year.
+C|More Building|It added about $1.5B to its plan for power plants and lines for 2027 through 2030. That should put profit in the upper half of its ranges.
+C|Data Centers Keep Calling|Data center companies are talking about 7 to 12 GW of new demand, and factories about 3 to 5 GW more.
+C|Few New Shares Needed|New shares should pay for about 9% to 9.5% of the building plan, below its usual 10% to 15% target.
+C|What Analysts Worried About|Can the new demand show up before 2030? How will it pay for all the building? And could a big new Venture Global project bring more business?
+D|Citigroup|Could the new Venture Global project bring Entergy more power business?|The boss said they are not in a position to talk specifically about Venture Global.|Big new customers are what drive Entergy's growth plans.
+N|Profit per share growing more than 8% a year after 2026
+N|Results in the upper half of its ranges for 2027 through 2030
+N|Approval of the Google expansion in the first half of 2027
+N|Customer bills rising around 4% a year
+G|Bottom of the 2026 profit forecast|Before the call|$0.10 higher|g
+G|Growth in power sold to factories|About 10% last quarter|About 5%|m
+E|What did not change: its forecasts for the years after 2026.
+@HEI
+R|g|Record Sales, Up 21%|HEICO makes replacement airplane parts and electronics for defense, space and medical uses. It sold a record $1.459B, 21% more than a year ago.
+R|g|Profit Up 33%|Net income was a record $250.4M, or $1.77 per share, up from $1.33 a year ago.
+R|g|Electronics Boomed|The electronics group sold 35% more, with 25% growth from businesses it already owned. Its operating profit jumped 72%. It kept 29.6¢ of every $1 as operating profit.
+R|m|Airplane Parts Grew Slower|The parts and repair group grew 14%, or 9% without purchases. Customers had pulled some orders into earlier months, and supply problems held sales back.
+R|m|Less Cash This Quarter|Cash from running the business was $271.1M, down from $295.3M, partly from a one-time $76.5M payout to leaders and more inventory.
+R|g|Debt Down, Dividend Up|Debt compared with a year of cash profit fell to 1.4 times, from 1.6. The dividend rises 8% to $0.14 per share in January 2027.
+C|Supply Problems Should Ease|The co-CEO expects supply problems to improve through fiscal 2027, though some will continue.
+C|Parts Growth In The Low Double Digits|The co-CEO said the company's teams forecast low double-digit growth in airplane parts sales next year.
+C|Seven Deals And More Coming|It bought seven companies in fiscal 2026 and more since. The bosses prefer smaller deals at fairer prices.
+C|The Cheaper Share Class|Its Class A shares trade almost 30% below its other shares, with the same economic rights. The co-CEO called the gap "unacceptable" but said buying them back is not the plan for now.
+C|What Analysts Worried About|How much did pulled-forward orders and supply problems cost? Can electronics keep such high margins? And how much of the growth comes from missiles?
+D|Stifel|How much of the electronics group's 25% growth came from missiles?|The co-CEO said they don't break that out.|Missile and defense demand is a big driver, so it matters how much growth depends on it.
+S|One straight answer: how much did pulled-forward orders cut growth? About 1.5 to 2 points in each of the last two quarters, the co-CEO said, plus at least another point from supply problems.
+N|Operating margin of about 24% to 26% for each group in fiscal 2027
+N|Low double-digit growth in airplane parts sales in fiscal 2027
+N|Supply problems improving through fiscal 2027
+G|Electronics group operating margin|23.3% a year ago|29.6%|g
+G|Parts group operating margin|24.1% a year ago|24.9%|g
+G|Debt compared with a year of cash profit|1.6 times a year ago|1.4 times|g
+E|What did not change: HEICO still aims for net income growth of 15% a year.
+@KEYS
+R|g|Sales Up 41%|Keysight sells test equipment and software used to design chips, networks and phones. It sold $1.99B, 41% more than a year ago. Orders grew 53%.
+R|g|AI Tests Drive It|Sales of equipment for testing network gear grew at triple-digit rates. AI orders for the year were about 2.5 times last year's.
+R|g|It Keeps A Lot|It kept 69¢ of every $1 after making its products. Profit on its own measure was $623M, or $3.61 per share.
+R|m|Official Profit Was Lower|By the official accounting rules, profit was $0.49B, below the $623M the company highlights.
+R|m|Demand Beats Supply|It cannot build enough of some AI products. Supply limits added about $200M to $300M to its order backlog.
+R|g|Cash And Buybacks|Free cash flow was $465M. It bought back about 450,000 of its own shares at about $332 each.
+C|20% Growth Planned For 2027|The base plan for fiscal 2027 is 20% sales growth. The CEO said it sees the first half most clearly.
+C|A Strong Start Expected|For the next three months it expects sales of $2.04B to $2.06B, up 28%, and profit per share of $3.63 to $3.69.
+C|6G Is Starting|Its business for 6G, the phone network after 5G, doubled in a year.
+C|A New Money Boss|CFO Neil Dougherty is stepping down after 13 years. Jason Kary, who led investor relations and treasury, takes over in December 2026.
+C|What Analysts Worried About|Can the 20% plan hold in the second half? When will supply catch up with demand? And how big is AI in sales?
+D|Truist|How big is AI revenue, in dollars or as a share of sales?|The CEO said AI orders are easier to put a number on, and gave no revenue number.|AI is the main driver of growth, so its size matters.
+S|One straight answer: any change in orders since the November 2026 election? None, the CEO said.
+N|Sales of $2.04B to $2.06B in the next three months
+N|20% sales growth in fiscal 2027
+N|About $275M spent on equipment and buildings in fiscal 2027
+G|Sales shipped per quarter|About $1.4B a year ago|About $2B|g
+G|Cost savings from companies it bought|$100M target|Fully reached|g
+OK|2.04|$2,040,000,000 in the call
+OK|2.06|$2,060,000,000 in the call
+@MSCI
+R|g|Sales Up 12%|MSCI makes stock market indexes and investment data tools. It took in $892M, 12.4% more than a year ago.
+R|g|Fees From Funds Up 25%|Funds that copy its indexes pay fees based on how much money they hold. Those fees grew 25%. About $23 trillion now follows its indexes.
+R|g|Subscriptions Up 8%|Subscription sales grew 8%. Clients kept 95% of their subscriptions.
+R|g|Record New Sales|It was its best quarter ever for new yearly sales in its analytics and private markets tools.
+R|g|Profit Up 14%|Adjusted profit per share grew 14%.
+R|g|Big Buybacks|From July 1st to October 19th, 2026, it bought back $627M of its own shares, at about $562 each.
+C|No Bigger Margins On Purpose|The CEO said plainly: "no margin expansion." It wants to spend savings from AI on new products, to grow bigger over 10 years.
+C|AI Builds Models Faster|Building a new investment model used to take several weeks. Now it takes a couple of hours.
+C|Costs At The Top Of The Range|Costs for 2026 should land at the top of its forecast, because of purchases, stock pay and job cuts.
+C|The Boss Bought Shares|The CEO said he personally bought 57,000 shares for $30.1M.
+C|What Analysts Worried About|Why not let profit margins grow? Will strong sales last into year end? And could hedge fund demand slow in 2027?
+S|One straight answer: will profit margins grow? No, the CEO said.
+N|Costs at the top of its 2026 forecast ranges
+N|Tax rate of 18% to 19.5% for 2026
+G|Growth in index subscriptions|10.7% in the first quarter of 2026|12%|g
+G|New sales from new products|A year ago|Up more than 50%|g
+E|What did not change: its free cash flow forecast for 2026.
+@PYPL
+R|m|Sales Grew 2%|PayPal runs online payments, Venmo, and Braintree, which handles card payments for big stores. Sales were $8.58B, 2% more than a year ago.
+R|m|Main Checkout Barely Grows|Payments with the PayPal button grew 1% to 2%, the same range for four quarters. A new tax rule in Europe hurt some sellers.
+R|g|Venmo Grows Fast|Pay with Venmo grew 43%. The Venmo debit card has 6.7 million monthly users, up more than 55%.
+R|g|Profit Per Share Up 8%|Adjusted profit per share was $1.45, up 8% and above its own forecast. Costs grew just 1%.
+R|g|Lots Of Cash|It made $2B of free cash and returned over $1.6B to owners through buybacks and dividends.
+R|m|Fewer People|It cut more than 2,000 jobs and three layers of managers.
+C|A Higher Forecast|PayPal now expects about $5.60 of adjusted profit per share for 2026, and at least $6.5B of free cash.
+C|Not For Sale For Now|Asked about takeover offers, the CEO said the board will look at any option, but the best one now is to carry out its own plan.
+C|Same Growth In 2027|It aims for profit per share to grow about as fast in 2027 as in 2026, while spending more on growth.
+C|Shopping By AI Agents|The CEO sees a big chance in AI agents that shop for people, and is working with Meta on it.
+C|What Analysts Worried About|Why is Europe so weak? How fast will the main business grow in 2027? And why won't the holiday quarter speed up?
+D|BMO|How much should transaction margin dollars, the money left after payment costs, grow in 2027?|The money boss said it is a little too early for 2027 guidance, which comes in February 2027.|This is the company's main measure of growth.
+S|One straight answer: will the European tax hit last? Yes, through the end of 2026, the money boss said.
+N|About $5.60 of adjusted profit per share in 2026
+N|At least $6.5B of free cash and about $6B of buybacks in 2026
+N|Cost savings of at least $1.5B a year within two to three years, and more than $700M a year by the end of 2026
+N|PayPal button growth of 1% to 2% in the last three months of 2026
+G|Extra services sold to payment processing customers|5% a year ago|6%|g
+G|PayPal button growth|1% to 2% for four quarters|Still 1% to 2%|m
+@SRE
+R|g|Profit Up 26%|Sempra owns power and gas utilities in Texas and California. Adjusted profit was $917M, or $1.40 per share, up 26% from $1.11 a year ago.
+R|g|Official Profit Jumped|By the official accounting rules it earned $877M, up from $77M a year ago.
+R|g|Texas Leads|Earnings from Oncor, its Texas power line company, rose $154M from new rates and hot weather. Oncor hit a record 33 GW of demand, 6% above last year's peak.
+R|m|California Grew Less|California earnings rose $46M from higher rates, but other items took away $44M.
+R|g|Selling Part Of A Unit|It expects to close the sale of a 45% stake in SI Partners, its energy infrastructure arm, within two weeks, and use the money to pay down debt.
+C|Top Of The 2026 Range|Sempra expects 2026 adjusted profit per share at the high end of $4.80 to $5.30. It kept 2027 at $5.10 to $5.70, but said it could land in the lower half.
+C|A California Setback|California regulators proposed to deny Sempra's request to fix what it calls an error in its approved rates. If that stands, California earnings in 2027 would be near the low end. The company says it only affects 2027.
+C|Texas Spending Up About 20%|Oncor's next five-year building plan, due in February 2027, should be about 20% bigger than its current $47.5B plan.
+C|Not Just Data Centers|Big customers other than data centers asked for 19 GW of power, and such requests rose 23% in a year.
+C|What Analysts Worried About|How will new Texas leaders after the November 2026 election treat power line plans? Will California fix its wildfire rules? And how will Sempra pay for all the building?
+D|JPMorgan|How much more can Sempra invest without selling new shares?|The CEO said the financing plan is still being worked out and will be shown in February 2027.|Spending is rising fast, so how it is paid for matters to owners.
+S|One straight answer: when will the SI Partners sale close? Within the next two weeks, the head of that unit said.
+N|2026 adjusted profit per share at the high end of $4.80 to $5.30
+N|2027 profit per share of $5.10 to $5.70, possibly in the lower half
+N|Oncor's building plan about 20% bigger, shown in February 2027
+N|Profit growth of 7% to 9% a year over the long run
+G|Adjusted profit per share this quarter|$1.11 a year ago|$1.40|g
+G|Oncor peak demand|Last year's record|33 GW, 6% higher|g
+E|What did not change: Sempra still targets long-run profit growth of 7% to 9% a year.
+@VST
+R|g|Sales Up 25%|Vistra owns nuclear, gas and coal power plants, and sells electricity to homes in 16 states plus D.C. Sales were $5.99B, up from $4.78B a year ago.
+R|g|Record Cash Profit|Its cash-style profit, called adjusted EBITDA, hit a record $2.4B, more than 50% above a year ago.
+R|g|Profit Of $1.14B|Net income was $1.14B in three months.
+R|g|A Big Purchase Closed|On October 30th, 2026, it closed the Cogentrix deal: about 5,500 MW of power plants for about $4B. It now owns about 50,000 MW.
+R|g|Plants Ran Well|Its gas, coal and nuclear plants were ready to run almost 95% of the time during record summer heat.
+C|2027 Forecast|It expects 2027 cash profit of $7.7B to $8.5B and free cash of $4.3B to $5.1B.
+C|More Buybacks|It now has about $2.5B approved for buybacks, to use by the end of 2028. It still targets at least $1B of buybacks and $300M of dividends a year.
+C|Big Cash Per Share Goal|It sees free cash per share going from about $10.50 in 2025 to about $14 in 2027, and about $24 by 2030 at today's market prices.
+C|Politics And Data Centers|After the November 2026 elections, analysts asked about new limits on data centers in Texas. The CEO said a full ban would be a problem, but called that idea "a bridge too far."
+C|What Analysts Worried About|Is the 2030 goal realistic with weaker Texas power prices? Will new rules slow data centers? And should it buy back more stock after the price drop?
+S|One straight answer: does the 2030 goal count on power prices going up? No, the CEO said. It uses today's market prices.
+N|2027 cash profit of $7.7B to $8.5B
+N|About $14 of free cash per share in 2027
+N|At least $1B of buybacks and $300M of dividends a year
+N|Cogentrix adding a high single-digit percent to free cash per share at first, and double digits from 2029
+G|Share of power plant profit from Texas|100% in early 2018|Just under 40%|m
+G|2026 cash profit forecast|The first range|$7.1B to $7.5B, with a higher middle|g
+E|What did not change: it still sees power demand growing 4% to 6% a year in Texas and 2% to 3% in PJM, the big grid in the East, through 2030.
+OK|25|$5.99B / $4.78B = 1.25
+@XYZ
+R|g|Gross Profit Up 22%|Block owns Square, which helps shops take payments, and Cash App, a money app. What it kept after payment costs grew 22% to $3.24B. Sales were $6.72B.
+R|g|Profit Nearly Doubled|Adjusted operating profit grew 92% to a record $923M, or 29¢ of every $1 of gross profit. Adjusted profit per share was $1.13, up 109%.
+R|m|Official Profit Was Lower|By the official accounting rules, operating profit was $0.43B and net income $0.57B.
+R|g|Square Speeds Up|Payments through Square grew 14%, the fastest since early 2023.
+R|g|Cash App Grows|Cash App gross profit grew 27%. It had 60 million monthly users in September 2026, up 4%.
+R|m|More Lending, More Risk|Cash App loans grew 40% to $19B. Losses on loans rose too, as it moved to longer loans with higher fees.
+C|A Higher 2026 Forecast|Block now expects $12.626B of gross profit in 2026, up 22%, and adjusted profit per share of $4.15.
+C|2027 Plan|It expects gross profit to grow at least 15% in 2027, and operating profit to grow 30%.
+C|Longer Loans|Its Borrow loans moved from four weeks with a 5% fee to six weeks with a 7.5% fee. The credit boss said customers asked for more time.
+C|First AI Revenue Soon|Block expects its first AI revenue in the last three months of 2026, from tools like Buzz.
+C|What Analysts Worried About|Where will 2027 growth come from? How risky is the lending push? And how fast can Neighborhoods, its program for local shops, grow?
+S|One straight answer: does the 2027 plan count on its newest projects? No, the money boss said.
+N|Gross profit of $12.626B in 2026
+N|At least 15% gross profit growth and 30% operating profit growth in 2027
+N|Cash App users growing at least a low single-digit percent in 2027
+G|2026 plan for gross profit growth|17% a year ago|22%|g
+G|2026 plan for operating profit per $1 of gross profit|23¢ a year ago|28¢|g

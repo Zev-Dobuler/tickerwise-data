@@ -1,0 +1,186 @@
+@A
+R|g|Sales Passed $2B For The First Time|Agilent makes lab machines and supplies that test medicines, food and chemicals. From August to October 2026 it sold $2.04B, up from $1.86B a year earlier. It is the first time one quarter topped $2B.
+R|g|Growth Came From Almost Everywhere|Without currency moves and purchases, sales grew 8.3%. China grew in the high teens and the rest of Asia grew 15%. Drug makers bought 9% more over the full year.
+R|g|It Kept More Of Each Dollar|Not counting a one-time tariff refund, it kept about 56¢ of every $1 after making its products, up from about 54¢ a year ago. Profit per share by its own measure was $1.79, up 13%.
+R|m|A One-Time Boost|A refund of tariffs it had paid added 7¢ to profit per share, bringing it to $1.86. The company does not count on more refunds in its forecast.
+R|g|Strong Cash|It took in $482M of spare cash in the quarter. It spent $28M buying back shares and $72M on dividends.
+R|r|Europe Was Slow|Sales in Europe grew only in the low single digits, against a strong quarter a year earlier. The company expects slow growth there next year too.
+C|A Good Start For Next Year|For the year to October 2027 it expects sales of $8B to $8.15B, growth of 5% to 7% without currency and purchases. The boss said he sees a clear path to the high end.
+C|New Machines Are Selling|It launched 26 products in 2026. Orders for one new machine are more than double what it expected. Labs are replacing old machines, and the boss said that wave is not even halfway done.
+C|Drug Makers Moving Home|Drug companies building factories in the US have already placed orders worth tens of millions of dollars. Agilent sees about $300M of such sales over the next three to four years.
+C|A New Production Line|A new line that makes ingredients for gene based medicines for other drug companies, called Train C, starts in spring 2027. Orders already cover most of its capacity for the year.
+C|What Analysts Worried About|Is the forecast too careful? Can China keep growing this fast? And how much of the next quarter depends on one-time items like a China stimulus and an airport security contract?
+N|Sales of $8B to $8.15B in the year to October 2027, 5% to 7% growth without currency and purchases
+N|Profit per share of $6.73 to $6.86 in the year to October 2027, about 10% more
+N|Sales of $1.96B to $2B from November 2026 to January 2027, with profit per share of $1.54 to $1.57
+N|$450M spent on buildings and machines in the year to October 2027
+N|About $300M of sales from drug makers moving factories home over three to four years
+G|Sales in one quarter|$1.86B a year ago|$2.04B|g
+G|Kept of every $1 after making products, without the refund|About 54¢ a year ago|About 56¢|g
+G|Spending on buildings and machines|$354M in the year to October 2026|$450M planned for the next year|m
+OK|54|55.7% this quarter minus the 1.6 point improvement
+
+@BDX
+R|g|Sales Grew 5.6%|BD makes medical supplies like syringes, catheters and hospital pumps. From July to September 2026 it sold $5.3B, up 5.6% from a year earlier.
+R|g|Profit Per Share Jumped|By the company's own measure, profit per share was $4.15, up 27.3%.
+R|g|The Big Growers|Patient monitoring tools, PureWick (a device that collects urine for patients in bed) and parts for injected drugs like weight loss shots all grew by double digits. Medical Essentials grew 5.9%.
+R|r|Pumps Faced A Hard Comparison|A year ago its Alaris hospital pumps had a huge quarter. So the unit that sells them, Connected Care, grew only 2.1%. Without that comparison, total sales grew in the high single digits.
+R|g|Cash Came Back|Spare cash for the full year was $2.9B, up 42%. It returned $3.6B to owners in 2026 and paid down $2.4B of debt.
+R|m|The Full Year|Sales for the year to September 2026 were $19.5B, up 3.9%. Profit per share by its own measure was $12.70, up 6.7%.
+C|A Slower Year On Paper|BD expects sales to grow only in the low single digits in its year to September 2027. Without the pump comparison, growth would be in the mid single digits. Profit per share should be $13.10 to $13.30.
+C|A Weak First Quarter|Profit per share from October to December 2026 should be $2.32 to $2.37. The company blamed the pump comparison and the move of a monitoring business it bought from Edwards onto its own systems.
+C|A Deal With The US Government|BD agreed to invest $19B in the US over several years, $3B of it in factories. In return it may be spared some future tariffs. None of that is in the forecast.
+C|Buybacks Stay A Priority|The finance chief said buying back shares remains one of the top uses of cash, along with paying down debt and small purchases.
+C|What Analysts Worried About|Why is the forecast so careful after a strong finish? Will parts for weight loss drugs keep growing when a rival warned of a drop? And how will new tariff rules affect BD?
+N|Profit per share of $13.10 to $13.30 in the year to September 2027
+N|Profit per share of $2.32 to $2.37 from October to December 2026
+N|Profit margins roughly flat in the year to September 2027
+N|Back to mid single digit sales growth once the pump comparison is gone, in its 2028 year
+G|Share of profit turned into spare cash|About 57% a year earlier|74%|g
+G|Profit per share in one quarter, by its own measure|About $3.26 a year ago|$4.15|g
+OK|3.26|$4.15 divided by 1.273
+
+@DAL
+R|g|Sales Grew 16%|Delta sold $17.6B of flights and services from July to September 2026, about 16% more than a year earlier, while flying about the same number of seats. Counting fuel its oil refinery sells to others, its filing shows $20.19B.
+R|g|Fares Went Up|Ticket prices rose about 20% this year as fuel costs jumped, and travelers kept paying. Money per seat flown grew 15.4%.
+R|g|Premium Seats And The Card|Premium cabins and the loyalty program each grew nearly 20%. The American Express credit card deal should pay Delta more than $9B this year.
+R|r|Fuel Ate The Gains|Pre-tax profit was $1.5B, the same as a year ago, because fuel cost $1.6B more. Profit per share was $1.72.
+R|r|Delays Cost Money|After a rough summer of cancellations, Delta is spending more on crews and reliability. Its costs per seat, not counting fuel, are growing faster than its goal of a low single digit rise.
+R|g|Paying Down Debt|It made $1.9B of spare cash so far this year and plans to pay down more than $2B of debt in 2026.
+C|A Big Last Quarter|Delta expects sales to grow about 20% from October to December 2026, with profit per share of $1.15 to $1.65. It is already more than 60% booked for that quarter.
+C|Fuel Up, Profit Holds|For 2026 it expects about $4.5B of pre-tax profit, close to last year, even with a fuel bill $6B higher. Its own oil refinery should help by more than $700M.
+C|Rivals Must Change|The boss said the rest of the US airline industry earns about 3% on its money, against 11% for Delta, and that this cannot last. He expects more rivals to cut flights next year.
+C|Careful With AI Shoppers|The boss said Delta will be cautious about letting AI shopping assistants sell its seats. It prefers its own digital helper, Delta Concierge.
+C|What Analysts Worried About|When will costs per seat stop rising so fast? How much will Delta grow in 2027 if fuel stays high? And can the higher fares last when fuel comes down?
+D|Seaport|How big is the money from selling upgrades to better seats, as a share of sales?|The sales chief said it is early and he would stay away from giving an exact number.|Delta calls upgrades a fast growing source of money but would not size it.
+D|Goldman|Setting fuel aside, what helps and hurts profit margins in 2027?|The boss said Delta would not walk through next year's margins and that fuel is the big unknown.|Analysts asked for a 2027 picture and got none, so fuel stays the main thing to watch.
+N|Sales up about 20% from October to December 2026 on about 3% more flying
+N|Profit per share of $1.15 to $1.65 from October to December 2026
+N|Profit per share of $5.10 to $5.60 for all of 2026
+N|About $2.5B of spare cash in 2026 and more than $2B of debt paid down
+N|More than $9B from American Express in 2026, on the way to $10B
+G|Growth in money per seat flown|About 12.4% last quarter|15.4%|g
+G|Pre-tax profit in one quarter|$1.5B a year ago|$1.5B|m
+OK|12.4|15.4% minus the three point speedup from the June quarter
+
+@FANG
+R|g|Sales Jumped 38%|Diamondback pumps oil and gas in the Permian Basin of West Texas. From July to September 2026 it sold $5.43B, up from $3.92B a year earlier, as oil prices rose. These are our numbers from its filing; the call itself gave few.
+R|g|A Big Profit|Profit was $1.60B in the quarter, up from $1.02B a year earlier, by our numbers.
+R|g|It Spends Little To Grow|It spent $1.03B on drilling in the quarter. The boss said it reinvests only about 30% to 32% of its cash, less than the giant oil companies.
+R|g|Debt Down About $4B|An analyst noted its debt is down about $4B. The boss said the plan is to keep paying down debt while oil is high, so it can buy back shares when prices fall.
+R|m|A Huge Tax Bill|The boss said the company will pay nearly $2B in cash taxes this year.
+R|g|Costs Held Down|An analyst said lower running costs at its wells helped the quarter beat expectations. The boss said those costs are what it focuses on most.
+C|No 2027 Plan Yet|The boss said the 2027 plan comes in February, as usual. Drilling spending next quarter should be about the same as this one. Growth next year is still undecided.
+C|A Deeper Layer Pays Off|Wells in the Barnett, a deeper rock layer, are among its best so far. It is moving from testing to full development there, with costs near $800 to $900 per foot drilled.
+C|Getting More Oil Out|Today it gets about 10% of the oil out of the rock. It is testing chemicals that might add 1 or 2 points, worth 50,000 to 100,000 more barrels per well. It plans to spend $50M to $100M on that.
+C|Gas And Power|The boss expects Permian gas to become more valuable over the next decade as power plants and gas exports need more of it. A power project on its land is close to final agreements.
+C|What Analysts Worried About|How much will it spend in 2027 if oil stays near $100? When does the Barnett become a full program? And will the family that sold it a big business keep selling shares?
+N|Drilling spending from October to December 2026 about the same as from July to September
+N|$50M to $100M spent on tests to get more oil out of each well
+N|Its 2027 plan in February 2027
+G|Sales in one quarter|$3.92B a year ago|$5.43B|g
+G|Profit in one quarter|$1.02B a year ago|$1.60B|g
+
+@IDXX
+R|g|Sales Up 10%|IDEXX makes tests and lab machines for vets. From July to September 2026 it sold $1.21B, up from $1.11B a year earlier, 10% growth without currency.
+R|g|Tests Sold Well|Repeat sales of tests at vet clinics grew 11%, even though vet visits fell about 1.8%. Outside the US those sales grew 14%.
+R|g|New Machine Is A Hit|It placed 1,904 inVue Dx machines, which look at cells from a sample without a glass slide. It placed 5,780 premium machines in all.
+R|g|Profit Per Share Up 18%|Profit per share was $4.01, up 18%. It kept about 63¢ of every $1 after making its products.
+R|m|A Software Purchase|In September it bought CoVet, AI software that listens to vet visits and writes the notes. It brings about $20M a year in sales and lowers profit a little for now.
+C|A Higher Forecast|It now expects 2026 sales of $4.741B to $4.767B, $32M more at the middle than before. Profit per share should be $14.96 to $15.16.
+C|Cancer Test For Dogs|More than 14,000 clinics have ordered its Cancer Dx blood test for dogs. It just added a test for a common skin cancer.
+C|Steady Price Rises|Higher prices added about 4% to growth. The boss said it focuses on value and on selling more tests, not on charging the most it can.
+C|More To Come|It will share more on another new machine, MultiCue Dx, at a vet event in Orlando.
+C|What Analysts Worried About|How far can the new machine go? How many clinics keep ordering the cancer test? And can prices hold while a big animal drug maker changes its prices?
+D|KeyBanc|How many of the clinics that ordered the cancer test keep ordering it?|The boss said the company does not split that number out.|Repeat orders show whether the test sticks, and outsiders cannot see that yet.
+N|2026 sales of $4.741B to $4.767B, 9.3% to 10% growth without currency
+N|Profit per share of $14.96 to $15.16 for 2026
+N|More than 5,500 inVue Dx machines placed in 2026
+N|About $160M spent on buildings and machines in 2026
+G|2026 profit per share forecast, middle|About $14.81 last quarter|About $15.06|g
+G|Sales in one quarter|$1.11B a year ago|$1.21B|g
+OK|15.06|middle of $14.96 and $15.16
+OK|14.81|$15.06 minus the 25¢ raise
+
+@LYV
+R|g|Sales Up To $10.11B|Live Nation runs concerts and owns Ticketmaster. From July to September 2026 it sold $10.11B, up from $8.50B a year earlier. The call was only questions, so these are our numbers from its filing.
+R|g|Record Crowds|More than 60 million fans went to its concerts in the quarter, up almost 20%. Fans outside North America were up 29%.
+R|g|Big Stadium Shows|Stadium shows brought over half of the extra fans. Stadium dates came later this year because of the World Cup in the US.
+R|g|Ticketmaster Grew|Ticketmaster added more than 20 million tickets from new clients this year. Big sales for 2027 shows, like Harry Styles and Oasis, happened this quarter.
+R|m|Profit|Operating profit was $892M and net profit $448M, by our numbers.
+C|Almost 180 Million Fans|The company now expects close to 180 million concert fans in 2026, about 3% more than it said before. About 75 million will be at venues it runs.
+C|Fewer Cancellations|More tickets sold per show and fewer shows were canceled than last year, which adds millions of fans.
+C|Its Own Venues Pay More|Fans at venues it runs earn it more per person. But opening new venues costs money first, which holds back profit for a few years.
+C|Saving It For Investor Day|With an investor event a week later, the bosses kept several answers for that day.
+C|What Analysts Worried About|How fast are its new venues ramping up? How will the last quarter of 2026 improve? And how much do partners pay for building venues?
+D|Morgan|Which venue purchases have closed, and when will the rest, in places like Prague and Paris, close?|The boss said they would give that detail at the investor event the next week.|Live Nation is buying many venues, and the timing affects when they add profit.
+D|Wells|How much of the venue building costs do partners pay?|The finance chief said he would save that for the investor event.|It shows how much of the building bill Live Nation carries itself.
+N|Close to 180 million concert fans in 2026
+N|About 75 million fans at its own venues in 2026
+N|Double digit growth in concert profit for 2026, and high single digit growth for Ticketmaster
+G|Concert fans expected in 2026|About 3% fewer last quarter|Close to 180 million|g
+G|Sales in one quarter|$8.50B a year ago|$10.11B|g
+
+@OXY
+R|g|Sales Up To $7.08B|Occidental pumps oil and gas in the US, the Gulf of Mexico and the Middle East. From July to September 2026 it sold $7.08B, up from $5.58B a year earlier, by our numbers.
+R|g|Profit Per Share $1.91|By the company's own measure, profit per share was $1.91. Under standard rules it was $1.61. The gap came mostly from losses on bets on oil prices.
+R|g|More Output Than Planned|It pumped 1.43 million barrels of oil and gas a day, 7,000 more than the middle of its forecast.
+R|g|Debt Paid Down Fast|It paid off $1.8B of debt in the quarter and $10.4B this year, reaching its goal of $10B of debt early. It made about $2.8B of spare cash.
+R|g|Lower Costs|Running costs at US fields were $8.54 per barrel, better than planned. New wells cost more than 7% less this year.
+R|m|Pipelines Helped|Its pipeline and marketing business earned over $300M before tax.
+C|Next Goal: $6B Of Debt|The next goal is $6B of debt. Then yearly interest would be about $400M, about $1B less than in 2025. The finance chief expects to get there in 2027 but would not say when.
+C|A Flat Year|It plans to start 2027 at about $5.9B of spending, with output about flat.
+C|More Cash By 2030|It aims to add more than $4B of yearly cash by 2030 compared with 2025. About $700M to $800M of that should come in 2027.
+C|Cheaper Carbon Dioxide|It signed deals to capture 2 million tons a year of carbon dioxide from gas plants. It now buys about 12 million tons a year to push more oil out of old fields.
+C|What Analysts Worried About|When does debt reach $6B and buybacks start? Will Gulf of Mexico output recover in 2027? And what will its plant that pulls carbon from the air earn?
+N|Output of 1.43 million to 1.47 million barrels a day from October to December 2026
+N|About $1.3B of spending from October to December 2026
+N|About $5.9B of spending in 2027 with output about flat
+N|$700M to $800M more yearly cash in 2027, and more than $4B by 2030
+N|Debt down to $6B, with yearly interest near $400M
+G|Yearly dividend payments|About $175M lower at the end of 2025|About $1.1B now|g
+G|Sales in one quarter|$5.58B a year ago|$7.08B|g
+
+@ROK
+R|m|Sales Flat|Rockwell makes factory controls and software. From July to September 2026 it sold $2.33B, about the same as a year earlier. A tariff refund lowered reported sales by about $85M.
+R|g|Underlying Growth Of 7%|Without the refund and a closed joint venture, sales grew 7%. Its main factory controllers, called Logix, grew 25%.
+R|g|Factory Builders Came Back|Sales to makers of cars, chips and data center equipment grew 20%. Car makers alone bought 15% more.
+R|g|More Profit Per Dollar|It kept 24.5¢ of every $1 of sales as operating profit, 3.2 points more than a year ago. Profit per share by its own measure was $3.88, up 16%.
+R|g|Strong Cash|Spare cash was $602M in the quarter, up $197M from a year earlier.
+R|g|A Strong Year|For the year to September 2026, profit per share by its own measure was $13.42, up 27%.
+C|Next Year's Forecast|For the year to September 2027 it expects sales to grow 6% to 9% without currency and deals, and profit per share of $14.50 to $15.50.
+C|Data Centers Grow|Chip plants and data centers are now about 10% of sales. The boss expects them to grow in the mid teens in 2027.
+C|Memory Chips Cost More|Rising prices for memory chips and electrical parts will hurt the first quarter most. Parts are tight, but it is still shipping.
+C|Not Counting On A Boom|The boss said the forecast does not assume companies suddenly spend more on factories. If they do, results could reach the high end.
+C|What Analysts Worried About|Why are repeat sales of services growing slowly? Why is the first quarter weaker? And how bad is the rise in parts costs?
+N|Sales growth of 6% to 9% without currency and deals in the year to September 2027
+N|Profit per share of $14.50 to $15.50 in the year to September 2027
+N|Profit per share of about $3.00 from October to December 2026
+N|Repeat yearly revenue up 7%, and about $600M of share buybacks
+G|Growth in repeat yearly revenue|5% in its 2026 year|7% expected in its 2027 year|g
+G|Operating profit per $1 of sales|21.3¢ a year ago|24.5¢|g
+OK|3.2|320 basis points is 3.2 points
+OK|21.3|24.5 minus 3.2
+
+@WAT
+R|g|Sales More Than Doubled|Waters makes lab machines that test medicines. This year it merged with BD's lab science businesses. From July to September 2026 it sold $1.767B, up from $0.80B a year earlier, because of the merger.
+R|g|The Old Business Grew 10%|Waters' own business grew 10% without currency moves. China grew over 20% and India in the mid teens.
+R|m|The New Part Grew Slowly|The businesses from BD brought in $896M. Its cell research part grew 2%. On purpose, it let distributors run down their stock.
+R|g|Profit Per Share Up 21%|By its own measure, profit per share grew 21% to $4.10, helped by cost cuts.
+R|r|Real Profit Was Far Lower|Under standard accounting rules, profit was only 82¢ per share, because of merger costs and accounting charges. By our numbers, net profit was $81M.
+R|g|Orders Ahead Of Sales|In the old Waters business, orders were about $20M more than sales.
+C|A Higher Forecast|It raised its 2026 sales forecast by $43M. Profit per share by its own measure should be $14.60 to $14.70, up 11% to 12%.
+C|A First Look At 2027|It expects profit per share to grow in the low teens percent in 2027, with operating margin reaching 29.2%. The formal forecast comes in February.
+C|Extra Sales From The Merger|It expects $50M of extra sales from the merger in 2026 and $60M more in 2027.
+C|AI In The Lab|Its Empower software holds lab data for over 80% of the world's medicines. The boss said AI tools built on it are promising.
+C|What Analysts Worried About|What will it take for the BD businesses to grow 5% to 6%? Why did the profit forecast rise less than sales? How much spare cash will the bigger company make?
+D|Evercore|Can you put a size on what AI adds to sales?|The boss described AI products but said it is too early to put a number on it.|AI is part of the growth story, but there is no number to check yet.
+N|Sales of $1.801B to $1.819B from October to December 2026
+N|Profit per share of $4.58 to $4.68 from October to December 2026
+N|Profit per share up in the low teens percent in 2027, with operating margin of 29.2%
+N|$60M more sales from the merger in 2027, on top of $50M in 2026
+N|Operating margin of 32% by 2030
+G|2026 growth forecast without currency and deals|1.4 points lower last quarter|9.1% to 9.7%|g
+G|Sales in one quarter|$0.80B a year ago|$1.767B|g
+OK|82|$0.82 per share written as 82¢
+OK|1.4|140 basis points is 1.4 points

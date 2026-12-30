@@ -1,0 +1,198 @@
+@ARES
+R|g|Fees Grew 10%|Ares manages money for big investors and wealthy families, mostly by lending to companies. From July to September 2026 its management fees were nearly $1.1B, up 10% from a year earlier.
+R|g|Fee Profit Of $524M|Profit from those fees was $524M. It kept 42.5¢ of every $1 of fees as profit, up from 41.4¢ a year earlier.
+R|g|$691B Under Management|It managed $691B at the end of September 2026, 16% more than a year earlier. Investors gave it over $31B of new money in three months.
+R|g|Dividend Up Over 20%|It will pay $1.35 per share on December 31st, 2026, more than 20% above a year ago. Its own measure of cash profit was $1.26 per share.
+R|m|U.S. Lending Was Slow|Loans made straight to U.S. companies were slow this quarter. The boss said a record pipeline of deals should start turning into loans from October to December 2026.
+R|r|The Official Numbers Look Weaker|Our SEC numbers show total revenue of $1.43B, down from $1.66B a year earlier, and profit of $90M. The call talked only about the company's own adjusted measures.
+C|A Big New Fund|Its newest U.S. lending fund family already raised 80% of its target in its first round, 60% more than the last one raised at the same point.
+C|Careful With AI Chip Loans|Asked why it skipped big loans backed by AI chips, the boss said he does not know how to judge how fast those chips lose value. It sticks to data center buildings with strong tenants.
+C|Buying Another Fund|Ares Capital, a public lending fund it manages, agreed to buy MidCap Financial Investment Corporation. The deal should close in the first half of 2027.
+C|Private Lending Fears Overdone|The boss said worries about people pulling money out of private lending funds get too much attention, since big institutions keep putting money in.
+C|What Analysts Worried About|Higher interest rates and slower U.S. lending, the risk in lending to AI data centers, and how much profit from selling fund holdings will come in 2027.
+N|$115M to $125M of performance fees from credit accounts in October to December 2026
+N|$160M to $185M of realized performance income in October to December 2026
+N|Realized income growth within its 20% to 25% range
+N|About $16B of new money from wealthy individuals in 2026, about the same as 2025
+G|Fee profit per $1 of fees|41.4¢ a year ago|42.5¢|g
+G|Total revenue in our SEC numbers|$1.66B a year ago|$1.43B|r
+OK|90|profit of 0.09B in our SEC numbers
+@COHR
+R|g|Sales Up 50%|Coherent makes lasers and optical parts that move data with light inside AI data centers. From July to September 2026 it sold a record $2.37B, 50% more than a year earlier.
+R|g|Data Centers Drive It|Data center sales grew 85% from a year ago. Data centers and communications are now 82% of all sales.
+R|g|Keeps More Of Each Dollar|After making its products it kept 40.6¢ of every $1, more than last quarter and a year ago, helped by higher prices and better factory yields.
+R|g|Profit Per Share Up 80%|Adjusted profit was $2.09 per share, 80% more than a year earlier. Our SEC numbers show $390M of profit.
+R|m|Spending Big To Grow|It spent $776M on factories and machines in three months, up from $104M a year earlier, and plans to spend more next quarter. Cash fell to $2.34B from $2.59B at the end of June 2026.
+R|m|Factory Lasers Flat|Its industrial business, which sells lasers to factories and chip equipment makers, was flat from a year ago. It expects growth to return this quarter.
+C|A $20B Deal|It signed a five year deal worth about $20B with a major AI company for PhotonLink, its full kit of parts for light based links between chips. Sales from it start in early 2028.
+C|Booked Out For 2027|The boss said 2027 is basically sold out and customers are now ordering for 2028.
+C|A Higher Margin Goal|It now aims to keep more than 45¢ of every $1 after making products in a quarter before the end of 2028. That goal is 3 points above the one it set 18 months ago.
+C|Big Sales Targets|It aims for its first $3B quarter by June 2027 and its first $4B quarter in the year after that.
+C|What Analysts Worried About|Who the $20B customer is, whether supply can keep up, competition from Chinese laser makers, and whether the industry will make too many lasers by 2028.
+D|Barclays|Who is the customer behind the $20B deal, and what exactly does it buy?|The boss said only that it is a leading AI data center company people would recognize, and that the deal is built around its strongest laser.|It is one of the biggest deals the company has signed, and outsiders cannot judge the risk without knowing the buyer.
+N|Sales of $2.55B to $2.75B in October to December 2026
+N|Adjusted profit of $2.28 to $2.48 per share in October to December 2026
+N|Keep 40¢ to 42¢ of every $1 after making products in October to December 2026
+N|Sales growth above 60% in the year to June 2027
+N|PhotonLink sales above $100M in January to March 2027
+G|Sales in three months|$1.58B a year ago|$2.37B|g
+G|Operating profit per $1 of sales|19.5¢ a year ago|23.2¢|g
+G|Spending on factories in three months|$104M a year ago|$776M|m
+OK|390|net income of 0.39B in our SEC numbers
+@EXC
+R|g|Profit Per Share Of $0.87|Exelon owns local power line companies that bring electricity to homes and businesses in Illinois, Pennsylvania, Maryland, New Jersey and Delaware. From July to September 2026 it earned $0.87 per share, up from $0.86 a year earlier.
+R|g|Approved Price Rises Helped|Higher rates approved by regulators added $0.06 per share, and lower costs added $0.03.
+R|r|Storms Cost $0.07|Storms took $0.07 per share. About 31 big weather events hit its areas this year, including three summer storms in Illinois that each hit more than 400,000 customers.
+R|m|Interest And Taxes Took $0.04|Higher interest and taxes took $0.04 per share, so profit only rose by a penny.
+R|g|A $41.7B Building Plan|Its plan to spend $41.7B on its grid should grow the value it can earn a return on by 7.9% a year. Long distance power lines in the plan grow 16% a year.
+C|More To Build|It sees $12B to $17B of extra long distance power line projects and $3B to $7B of large batteries it could own, on top of the plan.
+C|A Big Battery In New Jersey|A 500 MW battery project at Atlantic City Electric would be the largest in its regional grid, with no effect on customer bills in its first five years. A decision is expected late in the first quarter of 2027.
+C|Large Users Still Lining Up|About 11 GW of new large power users are seen as likely. A bigger pool under study fell from 25 GW to 23 GW as some projects dropped out.
+C|Keep The Price Cap|It backs keeping a cap on prices in the regional grid operator's power auctions until more power plants get built, because costs for customers are too high.
+C|What Analysts Worried About|When the extra projects will lift growth, the rules of the regional grid operator PJM, when PECO files its next rate request, and how the company will pay for more building.
+D|Goldman Sachs|When will PECO, its Pennsylvania power company, ask for its next rate increase?|The bosses said only that it will come within the plan period and that talks with the governor and regulators are still going on.|Rate decisions set how much PECO can earn, and the timing stays unclear.
+N|Adjusted profit of $2.85 to $2.91 per share for 2026, at the midpoint or better
+N|Profit growth near the top of 5% to 7% a year from 2025 through 2029
+N|All $850M of planned 2026 share sales settled by December 15th, 2026
+G|Profit per share, July to September|$0.86 in 2025|$0.87 in 2026|g
+G|Large users under study|25 GW|23 GW|m
+@HONA
+R|g|Sales Of $4.6B|Honeywell Aerospace, now its own public company after leaving Honeywell, makes engines, cockpit electronics and parts for planes and the military. From July to September 2026 sales grew 2.4% to $4.6B.
+R|g|Orders Far Ahead Of Output|It took in 1.3 dollars of new orders for every dollar it shipped. The backlog grew 12% from a year ago to more than $19B.
+R|g|New Plane Parts Up 8%|Sales of parts for new planes grew 8%. Repair and spare parts grew 2%, helped by some deals that came in early.
+R|m|Military Barely Grew|Defense and space sales grew just 1% because it put U.S. orders first and held back exports, even though defense orders over 12 months grew 18%.
+R|m|Profit Helped By A Refund|Adjusted profit before interest and taxes was $1.2B, up 4%. About $50M of that was a one time tariff refund. Profit per share was $2.21.
+R|r|Suppliers Hold It Back|About 70 suppliers, mostly in machining, castings, forgings and bearings, cannot keep up. Without that, it says it could have grown 8% or more this year instead of 4% to 5%.
+C|First Dividend|It will pay its first dividend, $0.40 per share, in December 2026, and plans to raise it over time.
+C|Fixing Suppliers|The boss visited the 10 suppliers that slow output the most. One grew its workforce by over 20% and shipped record amounts each week from October.
+C|A $500M Factory|It plans a $500M factory in Arizona to make parts for $15B of control system contracts it has won.
+C|2027 Margins Squeezed|The money boss said profit margins end 2026 in the mid 23% range. More sales of new plane parts and defense gear, which earn less than repairs, will weigh on 2027.
+C|What Analysts Worried About|How fast suppliers will improve, whether plane makers' build rates are at risk, chip shortages, and what 2027 looks like.
+D|Wells Fargo|How big is the chance to raise prices as old contracts with plane makers run out, and how far along is it?|The boss said he will not give any detail on pricing percentages, only that talks are going as expected and help starts in 2027.|Price resets could matter a lot for margins, and investors got no size at all.
+N|Sales growth of 4% to 5% for 2026
+N|Adjusted profit of $7.85 to $8 per share for 2026
+N|$1.2B to $1.4B of spare cash in July to December 2026
+N|About $650M spent on factories and tools in 2026, and more in 2027
+N|Adjusted profit before interest and taxes of about $4.4B for 2026
+G|Orders per dollar shipped|1.1 over 12 months|1.3 this quarter|g
+G|Material with more than one supplier|Less than 15% three years ago|Over 30% by the end of 2026|g
+@LHX
+R|g|Sales Up 7%|L3Harris makes defense gear: satellites, radios, rocket motors for missiles and electronic jammers. From July to September 2026 it sold $6.1B, 7% more than a year earlier, even with one fewer week.
+R|g|Profit Per Share Up 33%|It earned $3.28 per share by official rules, up 33%. Operating profit rose 27% to $786M.
+R|g|A Record Order Book|It won 3.2 dollars of orders for every dollar it shipped. Its backlog hit a record $53B.
+R|g|Missile Motors Booked|It signed $11B of contracts for rocket motors for the PAC-3 and THAAD missile defense systems, covering years of deliveries.
+R|g|Cash Jumped|Spare cash was $1.3B, up 195% from a year earlier.
+R|m|Radios Grew Slowly|The radio and jamming group grew 3% to $2B. Missile sales grew 5%, or 17% without a business it sold.
+C|A New Boss|Sam Mehta led his first call as CEO. He wants more automation and AI in factories, like cutting quality checks per PAC-3 motor from 21 hours to 6.5 hours.
+C|2028 Cash Goal Cut|It now expects $3B of spare cash in 2028 instead of $3.5B. It will pay about $250M of 401(k) contributions in cash instead of new shares, and spend sooner on missile factories.
+C|Missile IPO Waits|A stock sale of the missile business waits until similar companies are valued higher. It will look again around the middle of 2027.
+C|Lots Of Cash To Use|After its investments, it expects more than $5B of extra cash to put to work in 2027 and 2028.
+C|What Analysts Worried About|How fast margins can grow, why the 2028 targets were trimmed, shortages of circuit board materials, and the future of the Army radio business.
+N|Sales of $23.5B to $23.7B for 2026
+N|Profit of $12.25 to $12.35 per share for 2026
+N|$3B of spare cash in 2026, about $1B of it in October to December 2026
+N|Triple THAAD rocket motor deliveries in 2027 compared with 2026
+N|Repay $800M of debt in October to December 2026
+G|2026 profit per share forecast|$11.80 to $12|$12.25 to $12.35|g
+G|Spare cash goal for 2028|$3.5B|$3B|r
+G|Operating profit per $1 of sales|11¢ a year ago|13¢|g
+OK|11|13% margin minus the 200 basis point increase
+@NTRA
+R|g|Sales Up 34%|Natera runs blood tests for pregnant women, for organ transplant patients, and Signatera, which looks for signs that cancer is coming back. From July to September 2026 it took in $794M, 34% more than the $592M a year earlier.
+R|g|Cancer Tests Up 56%|It ran about 316,000 Signatera cancer tests for patients, up from 202,000 a year earlier. All its tests grew 22% to about 1.1 million.
+R|g|Keeps 65¢ Of Each Dollar|After running tests it kept about 65¢ of every $1. Without late payments for old tests, it kept 63.2¢, better than last quarter.
+R|m|Late Payments Shrank|Late payments for tests from earlier periods fell to about $32M, from $52M last quarter.
+R|r|Still Not Profitable|Our SEC numbers show a $60M loss for the quarter. The company said it brought in cash and narrowed its losses, but gave no loss figure on the call.
+C|A New Boss|Steve Chapman handed the CEO job to Solomon Moshkevich, who joined in 2011. He said no big change in strategy is coming.
+C|$6B By 2029|It set a goal to double sales to $6B in 2029. It says it does not need much more than $1,450 per cancer test to get there, up from about $1,290 now.
+C|Medicare Pays For Liver Cancer|Medicare now covers Signatera for liver cancer, and nine or ten more requests are with the Medicare reviewers.
+C|Drug Company Work Grows|Money from drug makers in the first nine months of 2026 was already about 70% above all of 2025.
+C|What Analysts Worried About|How realistic the $6B goal is, why the CEO changed now, costs in 2027, and new competition in pregnancy and cancer tests.
+N|Sales of $3.005B to $3.035B for 2026
+N|Costs up 10% to 12% in 2027
+N|$6B of sales in 2029
+N|Keep 70¢ or more of every $1 after running tests over time
+G|Sales forecast for 2026|$2.85B to $2.91B|$3.005B to $3.035B|g
+G|Signatera patient tests in three months|202,000 a year ago|316,000|g
+G|Late payments for old tests|$52M last quarter|$32M|m
+OK|60|loss of 0.06B in our SEC numbers
+OK|450|the call says $1,450 per test
+OK|290|the call says about $1,290 per test now
+@RBLX
+R|g|Daily Players Up 12%|Roblox is an online platform where people play games made by other users. It had 138 million daily users from July to September 2026, 12% more than in April to June.
+R|g|More Hours Played|People played nearly 34 billion hours, up 17% from last quarter. Users 18 and older in the U.S. grew 18% from a year ago.
+R|g|Bookings Beat Its Forecast|Bookings, the money players spend on its virtual currency, came in above the top of its own forecast. The call gave no dollar figure.
+R|r|Still Losing Money|Our SEC numbers show sales of $1.57B, up from $1.36B a year earlier, but a loss of $230M. The call did not mention the loss.
+R|m|Buying Back Shares|It bought back over $400M of stock over the last two quarters to limit new shares given to staff. It has about $5B of cash beyond its debt.
+C|A Drop Coming|It expects bookings to fall 10% to 15% from a year ago in October to December 2026, against a very strong 2025, partly because of the new GTA game.
+C|AI Builds Games|Two of the top 20 games were made almost only with AI, and over 80% of the top 100 games used AI tools.
+C|Going After Adults|It will spend more on ads to reach users over 18, and plans to put some top games directly into app stores in the first half of 2027.
+C|More Chat After Age Checks|Over 80% of daily U.S. users aged 13 to 17 have checked their age, and chat users grew 24% from last quarter.
+C|What Analysts Worried About|How cautious the forecast is, rising computer costs for AI, competition for game makers, and what age checks did to chat.
+N|Bookings down 10% to 15% from a year ago in October to December 2026
+N|$380M spent on computers and buildings in October to December 2026, $468M for all of 2026
+N|Higher computer costs for AI in October to December 2026 and in 2027
+G|Sales in three months|$1.36B a year ago|$1.57B|g
+G|Daily users and hours played|About half as many in July to September 2023|138 million users and nearly 34 billion hours|g
+OK|230|loss of 0.23B in our SEC numbers
+@STT
+R|g|Profit Per Share Up 33%|State Street holds and keeps records of investments for funds and big investors, and runs a big fund business. From July to September 2026 it earned $3.69 per share, 33% more than a year earlier.
+R|g|Revenue Of $4B|Total revenue was $4B, up 13%. Fees rose 11%, with record fees for holding assets and for managing money.
+R|g|Interest Income Up 21%|It earned $864M from interest, 21% more than a year earlier.
+R|g|Records In Its Care|It held a record $59 trillion for clients and managed a record $6.3 trillion.
+R|m|Currency Trading Cooled|Currency trading brought in $427M, up 17% from a year ago but down 14% from a very busy spring. Another fee line fell when some small investments lost value late in September 2026.
+R|g|Keeps 35¢ Before Tax|It kept 35¢ of every $1 of revenue before tax, and earned 25% on its shareholders' tangible capital.
+C|The Year Was Raised|It now expects fees to grow 13% to 14% in 2026 and interest income 15% to 16%, both higher than in July.
+C|Bigger Buybacks|It plans to return close to 80% of 2026 profit to owners. That means about $700M of buybacks in October to December 2026, up from $400M.
+C|New Business A Bit Behind|New business won adds about $200M of yearly revenue so far in 2026. It expects over $100M more in the last quarter, for a fourth year above $300M.
+C|Buying In Latin America|It agreed to buy Santander CACEIS's Latin American business that holds assets for clients. It should close in 2027.
+C|What Analysts Worried About|Whether interest income keeps rising, the drop in currency trading, slower new business wins, and how rising rates affect its capital.
+N|Fee growth of 13% to 14% in 2026
+N|Interest income growth of 15% to 16% in 2026
+N|Costs up about 8% to 8.5% in 2026
+N|Close to 80% of 2026 profit returned to owners
+N|Average deposits of $275B to $280B in October to December 2026
+G|Fee growth forecast for 2026|12% to 13% in July|13% to 14%|g
+G|Interest income growth forecast for 2026|14% to 15% in July|15% to 16%|g
+G|Buybacks in three months|$400M in July to September 2026|About $700M planned for October to December 2026|g
+@VTR
+R|g|Profit Measure Up 10%|Ventas is a landlord for senior housing and medical buildings. From July to September 2026 it made $0.99 per share of normalized funds from operations, a common profit measure for landlords, 10% more than a year earlier.
+R|g|Senior Housing Profit Up 16%|At senior homes it owns and has operators run, cash profit at the same homes grew 16% from a year ago. That is the 17th quarter in a row above 10%.
+R|g|Fuller Homes|Those homes were 2.9 points fuller than a year earlier on average. U.S. homes are only 89% full, so there is room to grow.
+R|g|Higher Prices|Revenue per occupied room grew 5%, up from 4.7% last year. It kept 30.7¢ of every $1 as cash profit, 1.9 points more than a year ago.
+R|m|A Small Dip|That margin slipped a little from last quarter because of an extra day and higher utility bills.
+R|g|$5.2B Of New Homes|It has bought $5.2B of mostly luxury senior housing in 2026, more than the $4.5B it planned. Our SEC numbers show revenue of $1.83B, up from $1.49B a year earlier.
+C|Baby Boomers Turn 80|The boss said nearly 70 million baby boomers began turning 80 this year, while only about 1,000 new senior housing units were started in the quarter.
+C|Full Homes Charge More|About 15% of its communities are at or near 100% full, up from 10% last quarter, and those raise prices faster.
+C|Selling Other Buildings|It plans about $700M of sales and loan repayments, mostly in October to December 2026, to put money into senior housing.
+C|What Analysts Worried About|Whether growth is leveling off, competition to buy homes as rates rise, rising costs, and how 2027 rent raises will compare.
+D|Goldman Sachs|Why might rent raises in 2027 only match 2026, instead of going higher as homes fill up?|The CEO stepped in and said it is early and the company will say more later.|Rent raises drive much of its growth, and no reason was given.
+N|Normalized funds from operations of $3.87 to $3.90 per share for 2026, 9% to 10% growth
+N|Profit by official rules of $0.64 to $0.67 per share for 2026
+N|About $700M of sales and loan repayments, mostly in October to December 2026
+N|Rent raises for current residents in 2027 around the 8% of last year or better
+G|Revenue per occupied room growth|4.7% last year|5%|g
+G|Communities at or near full|10% last quarter|15%|g
+G|Senior housing bought in 2026|$4.5B planned|$5.2B closed|g
+OK|1.9|the call says margin expanded 190 basis points
+@YUM
+R|g|Pizza Hut Is Sold|Yum owns KFC, Taco Bell and Habit Burger. It finished selling Pizza Hut in September 2026 and got about $2.4B. The sale brought a one time gain of about $1.7B, which is why our SEC numbers show $1.62B of profit.
+R|g|KFC Grew 6%|KFC sales across all its restaurants grew 6%, with 7% more restaurants and 1% more at existing ones. It passed 35,000 restaurants.
+R|r|Taco Bell Hurt By A Food Scare|An industry wide food safety problem this summer pushed sales at existing U.S. Taco Bells down 4%. Abroad they grew 5%.
+R|m|Profit Barely Grew|Without Pizza Hut, sales across all restaurants grew 3% and core operating profit grew 1%.
+R|m|Thinner Restaurant Margins|Taco Bell restaurants it owns kept 20.2¢ of every $1 as profit. KFC restaurants kept 12.3¢, down 1.4 points.
+R|g|Cash Back To Owners|It bought back $543M of stock and paid off $675M of borrowing. It returned $1.8B to owners in the first nine months of 2026.
+C|Taco Bell Is Recovering|The boss called it one of the fastest recoveries in restaurant history. Taco Bell is again beating the industry, helped by loyalty members and a menu of 10 items at $3 or less.
+C|Record Openings|It opened 955 new restaurants in the quarter and expects 2026 to be a record year for new KFCs.
+C|AI At The Drive Through|More than 900 Taco Bells use voice AI to take drive through orders, set to reach over 1,500 by the end of 2026.
+C|Cash Plans After Debt|It will return Pizza Hut money to owners after it handles $1.6B of debt coming due by the first half of 2027.
+C|What Analysts Worried About|KFC's plan, whether Taco Bell can get back to strong growth, protests in Europe, and long term profit growth without Pizza Hut.
+D|Wells Fargo|What is the long term profit growth plan without Pizza Hut, and how will it make up for lost profit and leftover costs?|The boss said he would not get ahead of any long term guidance today.|Investors do not know how fast profit can grow after the sale.
+N|Taco Bell restaurant margins of 21.5% to 23.5% in October to December 2026
+N|Corporate costs of $285M to $305M in October to December 2026
+N|Interest costs of about $130M to $140M in October to December 2026
+N|More than 5% growth in restaurant count in 2026, without Pizza Hut
+N|Refinance $1.6B of debt coming due by the first half of 2027
+G|KFC restaurant margin|13.7% a year ago|12.3%|r
+G|Core operating profit growth|6% for the first nine months of 2026|1% this quarter|r
+OK|13.7|12.3% plus the 140 basis point drop

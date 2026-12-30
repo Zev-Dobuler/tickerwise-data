@@ -1,0 +1,205 @@
+@AFL
+R|m|Japan Sales Dipped Against A Tough Year Ago|Aflac sells insurance that pays cash when people get sick, mostly cancer and medical plans in Japan and the US. New sales in Japan fell 4% against a very strong quarter a year ago. For the first nine months of 2026 they are up 3%.
+R|g|US Sales Grew|New US sales rose 3.5%. Its newer lines, like dental and plans sold through employers, grew 15% together.
+R|m|Profit Per Share Held About Steady|By its own count it earned $2.43 per share. Without the swing of the yen it was $2.46, 1.2% less than a year ago. A yearly review of its forecasts added $0.71, and computer security work in Japan cost $0.06.
+R|r|The Official Profit Was Much Lower|By the usual accounting rules it earned only $0.61 per share. Our SEC numbers show total revenue of $3.27B, down from $4.74B a year ago, and profit of $0.30B. The call said little about this gap.
+R|g|Lots Of Cash Back To Owners|It bought back $804 million of its own shares and paid $305 million in dividends. 2026 is its 44th year in a row of raising the dividend.
+C|Moving Risk To Bermuda|Aflac Japan handed about JPY 500 billion of cancer policy reserves to Aflac's own insurer in Bermuda. That frees about $1 billion of money. Bermuda now holds 15% of those reserves, and Aflac's own limit is 30%.
+C|Swapping Old Bonds For Better Ones|It traded $7 billion of low paying bonds this year for ones that pay more. The investment boss said more of these trades will be harder to find.
+C|Fewer Claims Than Planned|People in Japan claimed less than expected, so it raised its 2026 profit margin goal there to 35% to 38%.
+C|New Bosses In January|Shinsuke Morimoto will lead Aflac Japan and Fred Simard will lead Aflac US from January 1, 2027.
+C|What Analysts Worried About|How much more risk can move to Bermuda, and how fast? Do rising disability claims at rivals hurt Aflac? And will Japan sell more savings plans now that rates there are higher?
+S|One straight answer: are the disability claims hurting rivals a problem for Aflac? No, said the US deputy boss. Its claims cost slightly less than a year ago, and it sees a chance to grow.
+N|Japan sales in 2026 higher than in 2025
+N|A Japan profit margin of 35% to 38% in 2026
+N|US claims below 48% to 52% of premiums in 2026
+N|US sales in 2026 better than in 2025, helped by one extra week in the fourth quarter
+G|Reserves moved from Japan to Bermuda, before and after this deal|10%|15%|g
+G|Profit per share by its own count without the yen, against a year ago|$2.49|$2.46|m
+G|Total revenue by our SEC numbers, against a year ago|$4.74B|$3.27B|r
+E|What did not change: in Japan about 93 of every 100 policies stay in force from year to year (92.9%).
+OK|2.49|2.46 is 1.2% less than a year ago, so a year ago was 2.46 divided by 0.988
+OK|0.988|1 minus 1.2%
+OK|93|92.9 rounded
+OK|100|out of every 100
+@BKR
+R|g|Sales Up, With A New Company Inside|Baker Hughes makes gas turbines, compressors and other gear for energy and power, and runs oilfield services. Sales were $8.03B, up from $7.01B a year ago. Part of that came from Chart, a maker of gas tanks and cooling gear that it bought on July 16, 2026.
+R|g|Orders Poured In|It took in orders worth 1.3 times what it sold. Its equipment unit got $5.9B of orders, including $2.2B of power gear led by data centers.
+R|g|A Record Pile Of Orders|The equipment unit has $39.4B of signed orders still to deliver, 23% more than a year ago.
+R|m|Profit Rose Only A Little|By its own count it earned $0.70 per share, up modestly. Interest on the money borrowed for Chart ate part of the gain. It kept 17.6 cents of every $1 of sales before interest, taxes and wear and tear, about the same as last year.
+R|g|Cash Kept Coming|Free cash was $769 million, even after about $200 million of costs for buying Chart.
+C|Data Centers Became A Big Customer|It booked $4.9B of data center orders this year, about 500% more than a year ago. Venture Global may buy up to 16 gas power plants for its own sites, up to 10 GW in total.
+C|A Bigger Goal For Orders|It now expects more than $50B of equipment orders over the next few years, a period it calls Horizon Two. It raised that goal by $10B in about a year.
+C|Fixing Chart|It wants $325 million of yearly savings from Chart within three years, and $70 million of that is already in motion. It wants Chart to keep 22 to 23 cents of every $1 before interest, taxes and wear and tear by the second half of 2028.
+C|Careful About The Middle East|Oilfield work there recovered this quarter. The boss expects it to slow again in the fourth quarter because of tension in parts of the region.
+C|What Analysts Worried About|Are data center orders safe if customers can't get permits or power? How fast can Chart's profit margin rise? And what happens in the Middle East?
+S|One straight answer: will orders keep beating sales in 2027? Yes, said the money boss, with sales growing and margins widening too.
+N|Fourth quarter 2026: sales of $8.25B and $1.46B before interest, taxes and wear and tear
+N|Orders of $21.5B to $23.5B in 2026
+N|More than $50B of equipment orders over Horizon Two
+N|$325 million of yearly savings from Chart within three years of buying it
+G|Equipment order goal for Horizon Two|$40B|$50B+|g
+G|Sales by our SEC numbers, against a year ago|$7.01B|$8.03B|g
+G|Equipment unit signed orders, against a year ago|$32B|$39.4B|g
+OK|40|50 minus the 10 billion it added
+OK|32|39.4 divided by 1.23
+@EBAY
+R|g|Buyers Spent 13% More|eBay runs an online marketplace. Buyers spent more than $23B on it, 13% more than a year ago without Depop, a used fashion app it bought.
+R|g|eBay's Own Sales Grew 11%|Its revenue was $3.21B. Without Depop it grew 11%.
+R|g|Cards And Collectibles Lead|Its focus areas grew 24%, led by collectibles like Pokémon and sports cards, car parts, fashion and refurbished goods.
+R|g|Live Video Shopping Booms|eBay Live, where sellers sell on live video, sells billions of dollars a year and more than doubled again.
+R|g|Profit Up About 12%|By its own count it earned $1.51 per share, up nearly 12%. By the usual accounting rules it earned $1.11.
+R|m|A Slightly Smaller Cut Of Each Sale|eBay keeps a bit less of each sale, because eBay Live, Depop and sales between ordinary people charge lower fees.
+C|Fewer Workers|The week before the call, eBay said it would cut about 9% of its workers to free money for its fastest growing areas.
+C|Depop More Than Doubles In The US|In the US, Depop's sales, users and items sold more than doubled. It has 11 million active buyers, up from 9 million.
+C|AI Shopping Helpers Are Small For Now|Visits that come from AI assistants are very small today, but they bring in new buyers. 85% of eBay's visits come on their own, not from ads.
+C|Coins Get Checked Too|Since August 2026 experts check coins of $500 or more sold on eBay for free, the same way it checks trading cards.
+C|What Analysts Worried About|Can eBay keep its profit margin while its low fee businesses grow fastest? And does the main marketplace still win new buyers? Without Depop and Tise, active buyers grew only about 1%.
+N|Fourth quarter 2026: buyers spend $23.7B to $24.1B
+N|Fourth quarter revenue of $3.19B to $3.24B
+N|Fourth quarter profit of $1.48 to $1.53 per share, by its own count
+N|About $2B of share buybacks in 2026
+N|A dividend of $0.31 per share for the fourth quarter
+G|Revenue by our SEC numbers, against a year ago|$2.82B|$3.21B|g
+G|Depop active buyers over 12 months|9 million|11 million|g
+E|What did not change: in a normal year it plans to hand 90% to 100% of its normal free cash back to owners.
+@GRMN
+R|g|Record Sales Near $2B|Garmin makes GPS watches, fitness trackers, boat electronics and airplane cockpits. Sales grew 12% to nearly $2B.
+R|g|Watches Lead|Outdoor products grew 20% to $597 million, pulled by the new fēnix 9 adventure watch. Fitness grew 16% to $694 million.
+R|g|Boats And Planes Grew Too|Boat electronics grew 16% to $310 million. Airplane products grew 5% to $253 million.
+R|r|The Car Business Shrank|Sales of car computers fell 20% to $132 million, and that unit lost $12 million.
+R|g|Profit Jumped|It kept 63.3 cents of every $1 after making its products. Profit from operations rose 34% to $612 million. By its own count it earned $2.76 per share, up 39%, helped by $33 million of tariff refunds.
+C|Memory Chips Get Expensive|AI data centers are pushing up the price of memory chips. Garmin bought extra chips cheaply earlier, but those run out, so its margin should drop back to its usual range in 2027.
+C|More Orders Than It Can Fill|Demand for CIRQA, a band without a screen, beat its plans. It is still working through a backlog for the holidays.
+C|A New Factory|Its factories are full. A new one should start making products in the first quarter of 2027.
+C|Mercedes Next Year|A big new car computer deal with Mercedes-Benz should lift car sales in 2027. The boss expects it early in the year, but Mercedes sets the pace.
+C|What Analysts Worried About|How far will margins fall in 2027? Can Garmin raise prices to cover costs? And is the boat market getting soft?
+D|Barclays|Does a normal margin next year mean keeping about 58 to 59 cents of every $1 after making the products?|That many things move in 2027 and they will say more later.|This year it keeps about 61 cents. A drop to 58 or 59 would mean noticeably less profit per watch, and buyers of the stock can't tell yet how much.
+N|2026 sales of $8.15B, up 12%
+N|$10.80 per share in 2026, by its own count
+N|Keep about 61 cents of every $1 after making products in 2026
+N|About $1.1B of free cash in 2026
+G|Sales forecast for 2026|$8.05B|$8.15B|g
+G|Profit per share forecast for 2026|$10|$10.80|g
+G|Kept after making products, 2026 forecast|59.7%|61%|g
+OK|59.7|61 minus the 130 basis points it added
+@KDP
+R|g|Sales Jump After A Big Purchase|Keurig Dr Pepper sells Dr Pepper, 7UP, energy drinks and Keurig coffee pods. It now also owns JDE Peet's, a big European coffee company. Our SEC numbers show sales of $7.34B, up from $4.31B a year ago.
+R|g|Sodas And Energy Drinks Keep Growing|US drinks sales grew 10.9%, mostly from selling more. Dr Pepper Zero sales grew 25% and now pass $1B a year. Its energy drinks now hold more than 10% of that market.
+R|r|Coffee Pods Struggle|Fewer people bought single cup pods than it hoped. US coffee sales grew only a little. Its profit grew only thanks to a one time tariff refund, and without it profit was slightly down.
+R|g|The New Coffee Company Delivers|JDE Peet's brought about $2.6B of sales and $480 million of profit from operations.
+R|g|Profit Per Share Up 22%|By its own count it earned $0.66 per share, 22.2% more. A $99 million tariff refund added $0.05 of that.
+R|m|Abroad, Profit Stood Still|Sales outside the US grew 7.6%, but profit fell 0.6% on costlier coffee beans and a drinks tax in Mexico.
+C|Splitting In Two|It plans to split into a drinks company and a coffee company in early 2027, if markets allow. Russ Torres will run the coffee company.
+C|Selling The Chobani Stake|It is selling its share in the yogurt maker Chobani and a factory for about $925 million before tax. All of it goes to paying down debt.
+C|Cheaper Coffee Wins|The boss said people short on money switch from pods to cheaper ways of making coffee. KDP spends more on deals and promotions to keep them.
+C|Debt Is Coming Down|Its debt is now 4.1 times one year of profit before interest, taxes and wear and tear. It wants that lower by year end.
+C|What Analysts Worried About|What went wrong with coffee pods? Is the split still early 2027? And what does 2027 look like? On that, the money boss said it is too early to say.
+N|2026 sales of $25.9B to $26.4B
+N|Old KDP profit per share up 3% to 5% in 2026
+N|About $2.5B of free cash in 2026
+N|Split into two companies in early 2027
+G|Old KDP profit per share growth forecast for 2026|4% to 6%|3% to 5%|r
+G|What JDE Peet's adds to profit growth, forecast|6 to 7 points|7 to 8 points|g
+E|What did not change: total sales of $25.9B to $26.4B and low double digit profit growth for 2026.
+@MET
+R|g|Profit Per Share Up 22%|MetLife sells life insurance, employee benefits and retirement products. Without one time items it earned $1.8B, or $2.85 per share by its own count, 22% more than a year ago.
+R|g|Official Profit Was Higher Still|Our SEC numbers show revenue of $20.52B, up from $17.36B a year ago, and profit of $2.40B.
+R|g|Private Investments Paid Off|Its private company funds brought in $720 million, far above the $400 million it plans for each quarter.
+R|g|Employee Benefits Steady|Insurance sold through employers earned $523 million, 14% more.
+R|g|Growth Abroad|Asia earned $550 million, up 21%. Latin America earned $229 million. Europe and the Middle East earned $114 million, up 30%.
+R|g|Cash Back To Owners|It bought back $650 million of its shares, and another $265 million in October.
+C|Fewer Working Age Deaths|Life claims ran low at 79.5% of premiums, below its 83% to 88% goal. The bosses expect that to fade slowly over three to five years.
+C|Costs Stay Low|It spends 11.9 cents of each $1 on running the business, better than its 12.1 goal. It still aims for 11.3 by 2029, and says AI helps.
+C|Pension Deals Slower|Fewer US companies handed their pension plans to insurers this year. The bosses call that timing, not a lasting change.
+C|AI Companies Helped|About 10 of its fund managers own stakes in well known AI companies, which helped results.
+C|What Analysts Worried About|Are disability claims rising? How long can low death rates last? And can private fund income stay this high?
+N|Retirement unit earnings slightly above the middle of $1.6B to $1.8B in 2026
+N|Running costs below 12.1 cents per $1 in 2026, and 11.3 by 2029
+N|Private fund income back to about $400 million in the fourth quarter
+N|Turn 65% to 75% of profit into free cash
+G|Life claims as a share of premiums, against a year ago|83.4%|79.5%|g
+G|Revenue by our SEC numbers, against a year ago|$17.36B|$20.52B|g
+G|Book value per share by its own count, against a year ago|$56.58|$59.41|g
+OK|56.58|59.41 is up 5% from a year ago, so 59.41 divided by 1.05
+OK|1.05|1 plus 5%
+@PCAR
+R|g|Sales Up 19%, Profit Up 44%|Paccar makes Kenworth, Peterbilt and DAF trucks. Sales were $7.94B and profit was $847.5 million, 19% and 44% more than a year ago.
+R|m|Fewer Trucks Than Planned|It delivered 40,100 trucks. Some suppliers could not send parts fast enough.
+R|g|Record Parts Sales|Its parts business sold a record $1.78B.
+R|g|Strong Margins|It kept 14.5 cents of every $1 of trucks and parts after making them.
+R|g|Its Bank Did Well|The unit that lends money to truck buyers earned $138 million before tax, 9.4% more.
+C|Waiting On New Engine Rules|New pollution rules start in 2027. Trucking firms want to keep buying today's proven engines and pay a fee per truck instead. The government has not set that fee yet, so many customers wait to order. The boss guesses four to eight weeks.
+C|A Bigger US Market Next Year|It expects 240,000 to 280,000 big trucks sold in the US and Canada in 2027, against 240,000 to 260,000 this year. Europe should stay at 300,000 to 320,000.
+C|Trucks Standing Still|Stricter driver license checks in 2026 took many trucks off the road, and diesel is expensive. So trucking firms put off buying parts.
+C|Built In Connection|New Kenworth and Peterbilt trucks come with PACCAR Connect, a built in tracking system. It lets Paccar sell more services and plan repairs.
+C|What Analysts Worried About|How much do supplier problems cost? What do the engine rules do to 2027 orders? And can parts sales speed up in the fourth quarter?
+D|Wolfe Research|How much of the first quarter of 2027 is already sold?|That it is pretty early, and they will know more in four to eight weeks.|The rest of 2026 is sold out. Early 2027 orders show whether the engine rules slow buyers down.
+N|Deliveries of 41,000 to 43,000 trucks in the fourth quarter of 2026
+N|Keep 14 to 15 cents of every $1 in the fourth quarter
+N|Parts sales up 3% to 5% in 2026
+N|$650 million to $700 million on factories and $460 million to $500 million on research in 2027
+G|Profit of the quarter, against a year ago|$590 million|$847 million|g
+G|Sales by our SEC numbers, against a year ago|$6.67B|$7.94B|g
+@SKYD
+R|m|A Giant Merger Just Closed|Skydance owns Paramount, with CBS and Paramount+. Five weeks before the call it also took over Warner Bros. Discovery, with HBO Max, CNN and the Warner Bros. studio. This quarter shows Paramount alone.
+R|g|Paramount Grew|Sales grew 5%. Paramount+ revenue grew 21%, and people watched over 20% more.
+R|g|Profit Beat Its Own Goal|Before interest, taxes and wear and tear it earned $1B, above the top of its forecast.
+R|r|Tiny Official Profit|Our SEC numbers show sales of $7.03B, profit from operations of $0.37B and only $0.07B of profit. The call did not talk about that.
+R|r|Warner Movies Disappointed|The Warner Bros. film slate did poorly this year and will hurt the fourth quarter.
+C|Huge Cost Cuts Planned|It wants at least $6B of yearly savings within three years, 30% of it by the end of 2027 and 70% by the end of 2028.
+C|Paramount+ And HBO Max Together|A bundle of both comes in early 2027. Both should run on the same technology in about a year. Together they have 203 million subscribers.
+C|At Least 30 Movies A Year|Its deal with the government requires 30 theater releases in the first two years and $300 million more of US filming each year. The boss said that was already in the plan.
+C|No More Quarterly Forecasts|It will forecast only once a year. The 2027 forecast comes next quarter, and an investor day in the first half of 2027.
+C|What Analysts Worried About|Are the $6B of savings real, and when? Can it pay down debt? And does the 30 movie rule cost extra?
+N|At least $6B of yearly savings within three years
+N|Cash flow at break even or better in 2027, even with merger costs
+N|Debt below three times one year of profit by the end of 2029
+N|At least $10B of free cash in 2030
+G|Paramount savings goal|$2B|More than $3B|g
+G|How often it gives forecasts|Every quarter|Once a year|m
+OK|2|more than 3 is over 50% above the first goal, so the first goal was about 2
+OK|50|over 50% above the original goal
+@VMRK
+R|m|A New, Bigger Landlord|Vivmark rents out about 185,000 apartments. It was formed when AvalonBay and Equity Residential merged on August 17, 2026, so this quarter mixes AvalonBay alone with the new company.
+R|g|Rents Rose Faster|Rents on new and renewed leases rose 3.1% in the quarter, faster than a year ago.
+R|g|A Slightly Better Year|It now expects rent from the same buildings to grow 2.2% in 2026, up from 2.0%.
+R|g|More Savings From The Merger|It now expects $185 million a year of savings, up from $175 million in May. After higher property taxes, $135 million is left.
+R|g|The Merger Cost Less|Merger costs should be $725 million, down from $750 million.
+R|r|The Mid-Atlantic Is Still Weak|Rents in the Mid-Atlantic did not recover as hoped. Too many new buildings there still need tenants.
+C|Building More|It has $4.4B of new buildings under way, expected to earn more than 6% a year. They should add $70 million of rental profit in 2027.
+C|A Better Credit Rating|S&P raised its rating from A- to A after the merger, so borrowing gets cheaper.
+C|Buy Back Shares, Not Sell New Ones|The money boss said the shares look cheap, and the company is closer to buying some back than to selling new ones.
+C|Staying In Its 11 Regions|The boss does not plan to move into new cities. It wants to earn more where it already is.
+C|What Analysts Worried About|What went wrong in the merger? Where will the $2B a year of spare money go? And when do the savings really show up?
+D|Scotiabank|What is a clean starting number for property management costs in 2027?|The boss repeated the savings goals and suggested taking the question offline with the money team.|Without that starting number, readers can't check how much of the promised savings really lands in 2027.
+N|$1.03 per share of rental profit (Core FFO) in the fourth quarter of 2026
+N|85% of the savings in place by the end of 2027, all of it by March 2028
+N|At least half of the savings in place by the middle of 2027
+N|$70 million more profit from new buildings in 2027
+N|Occupancy flat to slightly higher in 2027
+G|Rent growth forecast for 2026, same buildings|2.0%|2.2%|g
+G|Yearly merger savings goal|$175 million|$185 million|g
+G|Rent increase on leases, third quarter, against a year ago|1.6%|3.1%|g
+OK|1.6|3.1 minus the 150 basis points
+@XEL
+R|g|Profit Per Share Up 23%|Xcel Energy sells power and gas in the Upper Midwest, Colorado, Texas and New Mexico. By its own count it earned $1.52 per share, up from $1.24 a year ago.
+R|g|Higher Power Revenue|Higher electric revenue added $0.32 per share, from rate decisions, more sales and helpful weather.
+R|m|Borrowing Costs More|Higher interest took away $0.13 per share, and new shares took away $0.10.
+R|g|Customers Use More Power|Weather adjusted electric sales grew 2.5% so far this year, led by oil and gas customers in Texas and New Mexico.
+R|m|Huge Spending|It invested $3.5B this quarter and $10B so far this year in power plants, lines and pipes.
+C|A $70B Plan|It plans to invest $70B from 2027 to 2031: 9 GW of wind and solar, 3 GW of gas plants and 2 GW of batteries.
+C|Data Centers Are Extra|The plan counts no new data centers. Xcel wants to sign 1 GW more by the end of 2026 and 3 GW more by the end of 2027. Those customers pay 75% to 85% of their bill even if they use less.
+C|Bills Stay Low|It said home power and gas bills have been 29% and 11% below the national average over five years.
+C|New Shares Ahead|The plan needs about $26B of new debt and $8B of new shares or similar. Over 40% of that is already arranged.
+C|What Analysts Worried About|How fast can profit grow? Will it really sign the data centers? And how much new stock will it sell?
+D|J.P. Morgan|What price is Xcel getting for its small Michigan business?|That the price is confidential.|It is only 0.2% of the company, so it matters little, but owners can't see what it is worth.
+N|$4.10 to $4.16 per share in 2026, by its own count
+N|$4.48 to $4.62 per share in 2027
+N|About 9%+ yearly profit growth through 2031, and 10%+ from 2027 to 2030
+N|Dividend growth at the low end of 4% to 6%
+N|Electric sales up 3% in 2026 and about 5% in 2027
+G|Profit per share of the quarter, against a year ago|$1.24|$1.52|g
+G|Revenue by our SEC numbers, against a year ago|$3.92B|$4.17B|g
+OK|23|1.52 divided by 1.24 is 1.23
+OK|1.23|1.52 divided by 1.24
