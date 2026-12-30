@@ -683,3 +683,7 @@ Last card on `#/alerts`: every alert that happened, newest first, kept until the
 - `MKP` + `mkBtn()` (app111) put "🔔 Add Market Alert" in the head of the market pages. Each opens the Market tab on that page's measure (`data-alk`: ath, mt, fpe, vix, y10). To add a page, add its hash to `MKP`.
 - The alert box has a fifth item, "Agent Hunt →": a link to `#/my-agents/hunt` (rules on every stock we cover), not a tab.
 - AND | OR (`andor()`) sits between every two rules in the alert box and in all four tabs. It is one setting (`any`: 1 = OR, the start; 0 = AND). `say()` writes the alert as one sentence above Set This Alert.
+
+## Stock Picker Like The Top Search (December 30th, 2026)
+- Put `data-twpick` on any text input (app58, part 1b) and it gets the search-bar list: logo, ticker, name (computers), price, day move, score. All matches, tickers first, scrolls; an empty box shows Recently Viewed. A pick writes the ticker and fires `input` and `change`. Used in the alert box (`#al-t`) and on Agent Hunt, One Stock (`#ag-ot`). Other boxes still use a plain datalist (app6, 17, 19, 31, 42, 68, 70).
+- Alert box, One Stock tab: quick buttons and rules show before a stock is chosen. `S.t` is then '' and a price rule keeps a percent in `pc`; `adopt(t)` fills in the stock's own numbers when it is picked.
