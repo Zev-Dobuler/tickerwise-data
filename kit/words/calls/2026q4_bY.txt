@@ -1,0 +1,188 @@
+@AFRM
+R|g|Loan Volume Up 34%|Shoppers spent 34% more through Affirm loans this quarter than a year earlier.
+R|g|Sales Up About 35%|Revenue was $1.26B, up from $0.93B a year earlier.
+R|g|It Kept 4.3¢ Per $1 Lent|After paying for its own borrowing, bad loans and processing, Affirm kept 4.3% of the value of its loans.
+R|g|Cheaper Money To Lend|Its own borrowing cost about 6% of the loans it holds, lower than a year ago, though a bit higher than last quarter.
+R|m|More Set Aside For Bad Loans|Affirm put more money aside for loans that may not be repaid, and late payments rose a little. The finance chief said test loans made in September and kept on its own books caused most of it.
+R|g|A Real Profit|By our SEC numbers, Affirm earned about $0.16B this quarter, with $0.19B of profit from operations.
+C|At Least 30% Growth This Year|Affirm now promises at least 30% more loan volume this fiscal year, and calls that a floor, not a range. In the first month of the new quarter, volume grew in the high 30s percent.
+C|Its Own Card Matters More|The Affirm Card, its app and wallets like Apple Pay brought in about half the volume. About 30% of card purchases happen in stores.
+C|A New Way To Judge Borrowers|A new AI model reads small patterns in how people repay. The goal is to approve more good borrowers without more losses.
+C|Shopping By AI Helpers|The CEO expects AI shopping agents to favor interest-free loans that stores pay for, which Affirm offers. He warned against counting on it soon.
+C|What Analysts Worried About|Whether growth will slow after 34%, and whether the extra money set aside for bad loans means credit is getting worse. The bosses said no to both.
+D|Wells Fargo|How many banks will be in the first pilots of Edge, its plan to offer Affirm loans through bank debit cards, and how big are they?|That there is nothing to announce today, and that bank partners move slowly.|Edge is one of Affirm's big new bets. Investors got no sense of its size or timing beyond early 2027.
+S|One straight answer: asked whether anything points to slower growth, the finance chief said nothing does, and that September and the start of the new quarter grew faster than 34%.
+N|At least 30% more loan volume this fiscal year
+N|First Edge pilots with banks in the first half of 2027
+G|Revenue|$0.93B a year ago|$1.26B|g
+G|Share of card purchases made in stores|About 30% before|About 30% now|m
+@CBRS
+R|g|Record Core Sales Of $231M|Core revenue rose 70% from a year earlier and 10% from last quarter. It beat Cerebras's own forecast of $215M.
+R|r|Official Numbers Show A Big Loss|By our SEC numbers, revenue was $0.21B, with a loss from operations of $0.22B and a net loss of $0.16B. The call spoke only about its own "core" measures, where the operating loss was about $33M.
+R|m|It Kept 41¢ Of Every $1|On core sales, Cerebras kept 41¢ of every $1 after making its machines and running its cloud, a little better than last quarter.
+R|g|$26.1B Of Signed Orders|Work customers have signed for but not yet received reached $26.1B on September 30th, 2026. That does not count a large new Oracle deal.
+R|m|Data Centers Are Late|Buildings for OpenAI are behind schedule because land, power and the buildings themselves are not ready. Cerebras cut its signed orders figure for late fees it may owe, and expects to be back on schedule in the second half of 2027.
+R|g|Plenty Of Cash|It ended the quarter with $7.8B in cash and investments.
+C|Big New Customers|Microsoft signed a deal, with details and first sales due in the first half of 2027. Oracle is buying Cerebras machines for its own cloud, which should launch in the summer of 2027.
+C|Sales To Triple In 2027|Cerebras still expects revenue to triple in 2027. For October to December 2026 it expects core sales of $310M to $330M, about 85% more than a year earlier.
+C|Profit Near Zero Next Quarter|It expects to keep 47¢ to 49¢ of every $1 next quarter, and a core operating result between a 1% loss and a 1% profit.
+C|Faster Machines Coming|CS-4 machines, twice as fast as CS-3, take over in early 2027. CS-5, twice as fast again, should ship in early summer 2027.
+C|What Analysts Worried About|The late data centers and whether OpenAI could cancel. The CEO said no capacity has been canceled so far.
+D|Barclays|How big are the new deals with Microsoft and others?|That more details on Microsoft come in the first half of 2027. No sizes were given.|These deals are behind the promised tripling of sales, and investors cannot yet judge them.
+S|One straight answer: asked whether any customer has canceled delayed capacity, the CEO said no.
+N|Core revenue of $310M to $330M for October to December 2026
+N|Core revenue of $940M to $960M for all of 2026
+N|Revenue tripling in 2027
+N|More than 10 times its start-of-year factory capacity by the end of 2026
+N|Data centers back on schedule in the second half of 2027
+G|Core revenue|$215M forecast|$231M|g
+G|Core operating loss|About $33M last quarter|About $33M|m
+@COIN
+R|r|Sales Fell From A Year Ago|By our SEC numbers, revenue was $1.22B, down from $1.87B a year earlier. The call compared only with last quarter, when it said revenue was flat.
+R|m|Less Crypto Trading|Regular crypto trading volume fell 10% from last quarter.
+R|g|Betting Markets Took Off|Prediction markets, where users bet on real-world events, launched in February 2026. They already bring in more than $200M a year.
+R|g|Less Tied To Trading|Subscriptions and services made up about 49% of revenue. Prediction markets plus derivatives were about 25% of trading revenue.
+R|m|Most Profit Came From Outside Daily Business|By our SEC numbers, net profit was about $0.72B, but profit from operations was only about $0.06B.
+C|An Unusual Call|Coinbase held its call live on X. Analysts and an online show host asked questions, and the results were in videos posted earlier.
+C|AI Agents That Trade|Coinbase for Agents lets AI helpers trade from a customer's account. That trading grows about 20% a week, from a small base.
+C|One Place For Everything|Coinbase wants to be one place to trade crypto, stocks, prediction markets and derivatives. Deribit, an options exchange it bought, is now part of that.
+C|Digital Dollars|Coinbase holds about 30% of all USDC, a digital dollar it helped create, and gets about 50% of its earnings.
+C|What Analysts Worried About|Whether betting markets just replace crypto trading, and how safe crypto is from AI and quantum computers. The finance chief said the new trading is extra, not a swap.
+N|CEO Brian Armstrong will spend more of 2027 on customers and products and less in Washington
+G|Revenue|$1.87B a year ago|$1.22B|r
+G|Crypto trading volume|Last quarter's level|10% lower|r
+@EIX
+R|m|Profit Of $1.92 A Share|Core profit was $1.92 a share, down from $2.34 a year earlier. Last year's number included a one-time 55¢ catch-up from a rate decision.
+R|g|$4.89 So Far This Year|Core profit for the first nine months of 2026 is $4.89 a share.
+R|g|Safer Power Lines|Southern California Edison (SCE) has hardened about 90% of its lines in high fire risk areas, including more than 7,200 miles of covered wire.
+R|r|Its Equipment Likely Started The Eaton Fire|Official reports found SCE equipment caused the Eaton fire. SCE says it still acted like a careful utility.
+R|m|Fire Payouts Under Way|SCE has made more than 3,200 offers worth about $1.1B to fire victims. Its program takes claims until November 30th, 2026.
+C|Profit Forecast Kept|Edison kept its 2026 forecast of $5.90 to $6.20 a share, likely near the middle, and growth of 5% to 7% a year through 2030.
+C|Pushing California For A Fix|Edison wants a state law that caps what owners pay for wildfires and gives a steady source of money for claims. A bill had to reach the governor by November 15th, 2026.
+C|Waiting Costs Money|Higher borrowing costs from fire risk could cost customers about $300M extra over the life of bonds SCE plans to sell in 2027 alone.
+C|A Big Building Plan|Edison plans to spend about $38B to $41B on the grid from 2026 to 2030, without selling new shares.
+C|What Analysts Worried About|Whether lawmakers will act in a special session, and how big the Eaton fire bill will be. The bosses could not yet estimate the bill.
+D|JPMorgan|Are the utilities offering anything to help get a special session going?|The CEO said he really can't get into the details of the talks underway.|The deal decides how much of future fire costs owners carry. Investors got no hint.
+D|Goldman Sachs|How much smaller could future spending plans get if no wildfire law passes?|No number. The finance chief said the plan is still being built for the next rate filing.|Spending drives Edison's profit growth, so a cut would matter.
+N|Core profit of $5.90 to $6.20 a share in 2026
+N|Core profit growth of 5% to 7% a year through 2030
+N|About $38B to $41B of grid spending from 2026 to 2030
+N|No new shares sold through 2030
+N|Dividends of 45% to 55% of SCE core profit
+G|Core profit per share this quarter|$2.34 a year ago|$1.92|m
+G|2026 profit forecast|$5.90 to $6.20|$5.90 to $6.20, near the middle|g
+E|What did not change: the 2027 and 2028 profit forecasts and the dividend policy.
+@HAL
+R|m|Sales Flat At $5.7B|Revenue was $5.7B, about the same as $5.6B a year earlier.
+R|g|Outside North America Up 9%|International revenue was $3.5B, up 9% from a year earlier and 3% from last quarter.
+R|r|North America Down 9%|North America revenue was $2.2B, down 9% from a year earlier. Drilling services, bits and fluids there still grew 23%.
+R|m|Kept 12.8¢ Per $1 As Profit|Adjusted operating profit was $731M, or 12.8% of sales. Adjusted profit was 60¢ a share.
+R|g|Shares Bought Back|Halliburton bought back about $250M of its own stock.
+R|m|Less Cash This Quarter|Free cash flow fell from last quarter, partly from slow customer payments and more parts on hand.
+C|An Early Look At 2027|Halliburton expects revenue up in the mid-single digits in 2027 and profit margin up about 2 points to about 15%. That does not count on a North America recovery.
+C|Cost Cuts|Cost cuts should save $100M to $150M next year. A big new computer system, S/4, is now live, so spending on it winds down.
+C|Back In Venezuela|Halliburton reopened in Venezuela, where it was a business of more than $500M before it left. It is delivering 12 oil well pumps there this quarter.
+C|Middle East Holding Up|Work there is steady despite trouble around the Strait of Hormuz. Higher shipping costs are built into the 2027 plan.
+C|What Analysts Worried About|When U.S. fracking work and prices pick up. The bosses see early good signs, but the 2027 plan assumes North America stays flat.
+S|One straight answer: asked whether a flat North America in 2027 means compared with all of 2026 or with the year-end pace, the finance chief said full year to full year.
+N|Revenue of about $5.7B for October to December 2026, and profit of 62¢ to 64¢ a share
+N|Revenue up mid-single digits in 2027, with a profit margin of about 15%
+N|About $1.6B of free cash flow for 2026
+N|About $1.1B spent on equipment and buildings in 2026
+N|$3B of added yearly revenue from new growth areas by 2028
+G|Revenue|$5.6B a year ago|$5.7B|m
+G|North America revenue|Down 9% from a year earlier|$2.2B|r
+@LSCC
+R|g|Sales More Than Doubled|Record revenue was $291M, up 118% from a year earlier and 45% from last quarter. It includes two months of AMI, a firmware company bought on July 27th, 2026, which added $39M.
+R|g|Chip Sales Up 90%|Sales of FPGAs, chips customers can reprogram after buying, were $252M, up 90%.
+R|g|AI Servers Lead|Chips for data centers and networks rose 132%. Chips for factories and other machines rose 35%.
+R|g|Adjusted Profit Up Sharply|Adjusted profit was 72¢ a share, 2.5 times a year earlier.
+R|m|Official Profit Was Small|By our SEC numbers, net profit was only about $0.01B and profit from operations about $0.02B. The call spoke only about adjusted profit.
+C|About $1B This Year|For October to December 2026 Lattice expects $325M to $345M of revenue, about 130% more than a year earlier. That makes 2026 about $1B, with adjusted profit of about $2.50 a share.
+C|At Least 60% Growth In 2027|Lattice expects revenue up at least 60% in 2027 and more than 30% a year for five years. It has orders booked into 2028.
+C|More Chips Per Server|The number of Lattice chips in each server now "starts with a four". Servers sold should grow from about 20 million this year to about 25 million next year.
+C|Paying Down Debt|Cash goes first to paying off debt taken on for AMI. Debt should fall below 2 times a year of earnings by the end of 2026.
+C|What Analysts Worried About|Whether customers are ordering twice to be safe, and why the second half of 2027 forecast is cautious. The CEO pointed to orders into 2028 and said he sees no double ordering.
+D|Robert W. Baird|What share of next year's revenue is covered by long-term customer agreements?|"Obviously, no." The CEO said he will not share deal details on the call.|These deals are the base of the 2027 forecast, so investors cannot check how firm it is.
+N|Revenue of $325M to $345M for October to December 2026
+N|About $1B of revenue and about $2.50 of adjusted profit a share for 2026
+N|Revenue up at least 60% in 2027
+N|More than 30% yearly growth for five years
+N|Debt below 2 times a year of earnings by the end of 2026
+G|Revenue|$0.13B a year ago|$291M|g
+G|FPGA chip sales|25% less last quarter|$252M|g
+@NTRS
+R|g|Revenue Up 11%|Leaving out one-time items, revenue grew 11%. By our SEC numbers it was $2.29B, against $2.02B a year earlier.
+R|g|Fees Up 8%|Fees for holding and managing clients' money were $1.4B, up 8%.
+R|g|Interest And Trading Up|Interest income rose 14%. Trading for clients, like currency exchange, rose 38%.
+R|g|Profit Up 40% Per Share|Net income was $642.9M, or $3.40 a share, 40% more per share than a year earlier. Costs rose only 5%.
+R|g|$514M Back To Owners|Northern Trust returned $514.2M this quarter, $161.9M in dividends and $352.3M in buybacks.
+C|The Finance Chief Is Retiring|CFO Dave Fox will retire after two years in the job. He stays through early 2027 while a successor is found.
+C|A Good Next Quarter|For October to December 2026 it expects interest income up 8% to 9% and total revenue up 6% to 7% from a year earlier.
+C|Funds Become ETFs|Six Northern Funds holding about $33B will become ETFs, funds that trade like stocks, in early 2027.
+C|A Bigger UBS Job|UBS will give it more funds to run in Switzerland and Luxembourg, raising the UBS assets it services by more than 50%.
+C|What Analysts Worried About|Costs next quarter, price cuts, whether AI costs hurt it against bigger rivals, and why the CFO is leaving so soon.
+D|Autonomous Research|Where will cost growth land next quarter?|The CFO said he does not give guidance on expenses.|Costs decide whether the profit gains last. Investors have to work it out themselves.
+N|Interest income up 8% to 9% and revenue up 6% to 7% for October to December 2026
+N|Revenue growth beating cost growth by 5 points or more for all of 2026
+N|A tax rate of about 25% from now on
+N|Six Northern Funds turned into ETFs in early 2027
+G|Revenue|$2.02B a year ago|$2.29B|g
+G|Profit before tax as a share of revenue|6 points lower a year ago|Over 30%|g
+@RJF
+R|g|A Record Quarter|Revenue was a record $4.27B, up 15% from a year earlier. Profit before tax was $862M, up 18%.
+R|g|Profit Of $3.40 A Share|Net income was $666M, or $3.40 a share. Leaving out deal costs, it was $3.59.
+R|g|Clients Brought More Money|Client assets hit $1.87T, up 12%. New money from clients this fiscal year was more than $98B, up 88%.
+R|g|Deal Fees Picked Up|Investment banking brought in more than $1.1B this fiscal year. The capital markets unit had $549M of revenue this quarter.
+R|g|More Loans|Loans hit a record $57.5B. Loans backed by clients' investments rose 32%.
+R|m|Bank Margin Slipped|The bank earned a bit less on its money, because it paid more for deposits.
+C|Buybacks Resume|Raymond James paused buybacks while it looked at buying a company. That deal now looks unlikely, so buybacks go back to about $400M a quarter.
+C|Hiring Advisors|It hired advisors who had more than $82B of client money at their old firms. Recruiting costs come before the revenue does.
+C|A Quiet Next Quarter|For October to December 2026, it expects fees up about 1% and interest income plus cash sweep fees up about 1%.
+C|Costs In 2027|Costs other than pay should be about $2.5B in fiscal 2027, up about 8%.
+C|What Analysts Worried About|Whether hiring costs and higher deposit costs will squeeze margins. The CEO said he manages for the next 5 to 10 years, not the next quarter.
+D|Wells Fargo|How do fees work on private investment funds sold through its advisors?|The CEO said he cannot really get specific, as it varies by sponsor and product.|These funds are a growing industry product, so the money in them matters.
+S|One straight answer: asked why buybacks were cut, the CEO said the firm was looking at a purchase that now will likely not happen, and buybacks return at $400M a quarter.
+N|Buybacks of about $400M a quarter
+N|Costs other than pay of about $2.5B in fiscal 2027
+N|Pay at about 65% of revenue
+N|A tax rate of about 25% in fiscal 2027
+G|Revenue|$3.73B a year ago|$4.27B|g
+G|Client assets|12% less a year ago|$1.87T|g
+@U
+R|g|Sales Up 59%|Revenue from its main businesses was $597M, up 59% from a year earlier.
+R|g|Ad Business Nearly Doubled|The Grow ad business brought in $432M, up 90%, and is now 69% of revenue. Vector, its AI ad engine, grew 126% from a year earlier and 40% from last quarter.
+R|g|Game Tools Up 11%|Create, which sells the Unity game engine, brought in $165M, up 11%.
+R|g|First Real Profit|Unity made its first profit under official accounting rules: $122M, or 20% of sales. Adjusted profit before interest and taxes was $257M.
+R|g|Record Cash|Free cash flow was a record $220M, and cash reached $2.65B.
+C|A Strong Next Quarter|For October to December 2026, Unity expects revenue of $683M to $691M, up 65% to 67%, and adjusted profit of $290M to $295M.
+C|Spark|Unity Spark, a tool to build games by typing what you want, launches with Google in a closed test this year and fully in 2027. It will be free to start, with paid extras and ads.
+C|More Advertisers|Vector's number of advertisers rose 27% in one quarter. Still, 90% of the growth came from advertisers already there.
+C|Debt Paid From Cash|Unity will pay off convertible debt due November 15th, 2026, with cash it has.
+C|What Analysts Worried About|Whether Vector's jump can last, and whether AI companies make game engines unneeded. The CEO said he sees plenty of product upgrades ahead.
+N|Revenue of $683M to $691M for October to December 2026
+N|Adjusted profit of $290M to $295M for October to December 2026
+N|Spark fully launched in 2027
+N|Create growing about 9% a year
+G|Vector growth from last quarter|20% forecast|40% delivered|g
+G|Revenue|$0.47B a year ago|$0.62B|g
+@WST
+R|g|Sales Up 12%|Revenue was $874M, up 8.7% as reported and 11.9% leaving out currency and a sold product.
+R|g|Premium Parts Up 20%|High-end stoppers and seals for injectable drugs grew 20%. They are now 53% of all revenue.
+R|g|Weight-Loss Drug Parts Grew Fast|Parts for GLP-1 drugs like weight-loss shots grew well into the 30s percent. They were just under 12% of revenue.
+R|m|Contract Work Down|West Vantage, which makes parts for other companies, brought in $146M, down 6.6%. That was a bit better than expected.
+R|g|Profit Up 36%|Adjusted profit was $2.66 a share, up 36%, and 47¢ above its own forecast.
+R|g|Asia Up 42%|Sales in Asia grew 42%, from a small base, led by India and China.
+C|A New CEO|Michel Lagarde has run West for two months. He wants to grow the business on its own first and sees a very high bar for buying companies.
+C|Forecast Raised|West now expects 2026 revenue of $3.41B to $3.42B and adjusted profit of $9.38 to $9.48 a share.
+C|SmartDose Sold|It sold SmartDose 3.5, a wearable injector, so that revenue is gone from now on.
+C|More Factory Space Coming|New lines in existing plants should take 18 to 24 months to help growth.
+C|What Analysts Worried About|Whether the weight-loss drug boom can keep up, and whether profit margins keep growing.
+D|UBS|Is about 10% still the right planning number for growth in weight-loss drug parts?|No number. The CEO said growth rates get harder to beat but he stays very positive.|These parts drive a big share of growth, so the number shapes forecasts.
+N|2026 revenue of $3.41B to $3.42B
+N|2026 adjusted profit of $9.38 to $9.48 a share
+N|Revenue of $820M to $830M for October to December 2026
+N|Spending on equipment and buildings at 6% to 8% of revenue
+G|2026 revenue forecast|$3.345B to $3.38B|$3.41B to $3.42B|g
+G|2026 profit forecast|$8.85 to $9.05 a share|$9.38 to $9.48 a share|g
+E|What did not change: price increases add 2% to 3% a year over the long run.
