@@ -742,3 +742,11 @@ The average analyst rating (`AN[t][7]`) is no longer in our data. `TWRATS(t)` (t
 - 10Y and All have no averages, volume or RSI (we keep two years of days). A younger stock says "Since March 2024". Compared with a younger stock, both start on its first day.
 - Prices are corrected for splits, not for dividends or spin-offs (Altria falls 70% in 2008: Philip Morris International was split off).
 - Congress trades say "official disclosures"; Quiver's name is gone (December 30th, 2026). Yahoo Finance, FactSet and stockanalysis.com stay until launch: pre-launch checklist item 34.
+
+## One chart for every "Over Time" card (December 30th, 2026)
+Zev: "very boxy, I don't like it ... lines with a circle for each quarter, percentages on the lines ... a dotted line with the average ... 10 years and all time ... any changes I make in one of these, I want made in all of them."
+- **RULE: Compare Over Time (app119), Your Portfolio Over Time and Your Watchlist Over Time (app100) always change together**: same tabs, same periods, same chart, same boxes.
+- `site/app120.js` = `TWLN`, the only chart they use. Periods, dates of the circles, averages: `TWPTONE` in app100 (`PER`, `dates`, `ripe`, `NEED`). 2Y and up = a circle per quarter, 1Y = per month, 1M to 3M = per week.
+- `phq.json` (`kit/fq.py`, nightly, no download) = P/E, sales growth, profit growth, gross, net and free cash flow margin per quarter since 2009, plus the price, for every stock and the S&P 500. The past was read once from SEC EDGAR (`kit/fq.js`, `kit/fq_raw.txt`, `kit/fc_raw.txt`); new quarters come from fin/. A NEW stock needs one pull, else it starts with fin/. SEC quarters count only where the fiscal years agree with fin/; the rest is left out.
+- No 10 years for: Forward P/E (from mid 2024), Upside To Targets (12 months), beats (2 years), scores (November 20th, 2026). No free source has them.
+- Free cash flow: not for banks and insurers. Nvidia has one circle a year before 2023 (its filings used another label for machines and buildings).
