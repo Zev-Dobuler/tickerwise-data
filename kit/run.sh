@@ -50,8 +50,8 @@ python3 "$K/dow.py" "$R" || echo "dow failed: Best Days & Months keeps the previ
 node "$K/ts.js" "$R" || echo "ts failed: Support & Resistance and Technical Breakouts keep the previous data"
 python3 "$K/strat.py" run "$R" || echo "strat FAILED: the Strategy Lab keeps yesterday's numbers; the next good night catches up. Fix before calling the run done"
 python3 "$K/fpe2.py" "$R" || echo "fpe2 failed: Forward P/E 2Y keeps the previous data"
-python3 "$K/ph.py" "$R" || echo "ph failed: Your Portfolio Over Time keeps the previous data"
 python3 "$K/fixup.py" "$R" || echo "fixup failed: check earnings dates, beta and Forward P/E 2Y by hand"
+python3 "$K/ph.py" "$R" || echo "ph failed: Your Portfolio Over Time keeps the previous data"   # after fixup.py: it hides Forward P/E 2Y where the earnings are another kind, and those must not get into the history
 python3 "$K/clean.py" "$R" || echo "clean failed: check pub.json.gz for void 0 / undefined"
 python3 "$K/ind.py" "$R" || echo "ind failed: new stocks may miss their industry"
 python3 "$K/fin_fix.py" "$R" || echo "fin_fix failed: some share counts may be in the wrong unit"
