@@ -1,0 +1,213 @@
+@AON
+R|g|Steady Growth Again|Aon, a big insurance broker and adviser, took in $4.1B, 3% more than a year ago. Without deals and currency changes, sales grew 6%.
+R|g|All Four Parts Grew|Business insurance and reinsurance (insurance for insurance companies) each grew 7%. Health advice grew 6% and retirement advice 4%.
+R|g|New Clients Keep Coming|New business added 12 points of growth in business insurance. Most clients stayed, in the mid 90s out of every 100.
+R|g|It Kept 27¢ Of Every $1|By its own count, profit before interest and taxes was $1.1B, or 27% of sales, a bit more than a year ago. Profit per share grew 10% to $3.36.
+R|g|Plenty Of Spare Cash|It made $1.1B of spare cash in three months.
+R|r|The Part To Watch|To pay for USI, a US broker for mid size companies, Aon borrowed a lot. Interest should be about $410M next quarter, up from $206M this quarter.
+C|Buying USI|Aon expects to close its purchase of USI in the last quarter of 2026. Together with NFP, which it bought earlier, it wants to build the top US broker for mid size companies, with $6.5B of sales.
+C|$395M A Year From The Deal|It plans to get $395M a year in extra profit from USI. $280M of that comes from lower costs, and most of those cuts should be done by 2028.
+C|Hiring Pays Off|Sales people hired in 2024 and 2025 added more than 1 point of growth this quarter. The number of people who bring in money is up 4% this year.
+C|Data Centers Help|Aon helps build very large insurance packages for data centers and energy projects. Its list of data center building projects is at a record.
+C|What Analysts Worried About|Will lower prices in reinsurance slow growth in 2027? Why did profit per $1 of sales not rise more? And will Aon sell parts of itself?
+S|One straight answer: why did profit per $1 of sales not rise more? The money boss said it would have risen over 1 point, but Aon chose to spend part of it on growing the business.
+W|Save $100M from its cost cutting plan in 2026|$20M saved this quarter, still on track|g|On Track
+N|Close the purchase of USI in the last quarter of 2026
+N|About $410M of interest costs in the last quarter of 2026
+N|$100M of savings from cost cutting in 2026, on the way to $450M in all
+N|Spare cash up by more than 10% in 2026, not counting USI costs
+N|$395M a year of extra profit from USI, most cost cuts done by 2028
+G|Interest costs in a quarter|$206M this quarter|About $410M next quarter|r
+G|Profit per share, its own count|About $3.05 a year ago|$3.36|g
+E|What did not change: Aon still expects to reach the 2026 goals it set before the USI deal, for growth, profit, profit per share and spare cash.
+OK|3.05|3.36 divided by 1.10 = 3.05
+@CDNS
+R|g|Sales Grew 22%|Cadence sells software that engineers use to design computer chips. It took in $1.63B, 22% more than a year ago.
+R|g|Every Part Grew Fast|Its main design software grew 20%. Ready made chip pieces it licenses to others grew 24%, and software for designing whole systems grew 30%.
+R|g|A Record $8.2B Of Signed Orders|Customers have signed up for $8.2B of future work, more than ever.
+R|g|It Kept 44¢ Of Every $1|By its own count, profit before interest and taxes was 44.1% of sales. Under the official rules, with all costs, it was 26.2%.
+R|g|Steady Money Grows Faster|Money that comes back every year, like subscriptions, grew 18%. A year ago that growth was 11%.
+R|g|$400M On Its Own Shares|It spent $400M buying back shares. The board added $2.5B more for future buybacks.
+C|AI Helpers For Chip Design|Cadence sells AI "super agents" that do design work. It has more than 100 active projects with customers, and MediaTek and Samsung use them in real work.
+C|Maestro, Its Own AI Models|It launched Maestro, a set of AI models trained for chip design. Customers can still pick models from OpenAI, Anthropic or Gemini when those work better.
+C|More Companies Make Chips|45% of its business now comes from companies that are not chip makers, like big internet firms. Even a space company and finance firms now design their own chips.
+C|Testing Machines Set A Record|Its machines that test chip designs before they are built had another record quarter. The money boss expects a record year.
+C|What Analysts Worried About|How will Cadence earn money from AI helpers? Why did growth in steady money slip from 20% to 18%? And how does it stand against its rival Synopsys?
+S|One straight answer: why did steady money growth slow to 18%? The boss said a year ago some China sales moved around, which made that quarter look bigger.
+N|Sales of $6.387B to $6.417B in 2026, about 21% more than 2025
+N|Sales of $1.695B to $1.725B in the last quarter of 2026
+N|Profit per share of $8.37 to $8.43 in 2026, by its own count
+N|More than half of 2026 spare cash used to buy back its own shares
+G|Profit per share for 2026, its own count|$8.10 expected before|$8.40 expected now|g
+G|Growth of steady yearly money|11% a year ago|18%|g
+OK|8.10|8.40 minus 0.30 = 8.10
+@DASH
+R|g|Sales Jumped 34%|DoorDash delivers food and groceries. It took in $4.62B, up from $3.45B a year ago. Part of that came from Deliveroo, a British delivery company it bought.
+R|g|Restaurants Speed Up|US restaurant orders grew faster than in the quarter before. The money boss said growth from one quarter to the next was the fastest in more than five years.
+R|g|Profit Too|After the direct costs of deliveries it kept $2.44B, about 53¢ of every $1. Profit after all costs was $470M.
+R|g|Deliveroo Grows Twice As Fast|Deliveroo grew twice as fast as a year earlier, before DoorDash owned it. Wolt, its delivery service in Europe, also sped up.
+R|m|A Costly Rebuild|It is moving all its services onto one new computer system. That costs a lot, and should be done in the first half of 2027.
+R|m|AI Helpers Barely Order Yet|AI helpers from other companies have placed only several hundred orders in total so far. Almost everyone still orders in the DoorDash app.
+C|DoorDash Will Buy Instacart|DoorDash announced it will buy Instacart, the grocery delivery company. It pays partly with its own shares, because Instacart owners wanted a share of the upside.
+C|$500M A Year By Year Three|In the first year, all savings go back into the business. By year three, the money boss expects $500M a year of extra profit, after those costs.
+C|Groceries Need Better Service|The boss said grocery delivery is far from what it could be. Orders from its own stores (DashMart) are near perfect, but from other stores only in the low 90s out of 100.
+C|Why Now|The boss said the main business is strong and the big projects of the year are on track, so the company had room to "play offense".
+C|What Analysts Worried About|Will regulators allow the deal? Will grocery chains worry about one very big delivery company? And why pay with shares instead of cash?
+D|Bank of America|How big is the Instacart grocery business next to DoorDash's own?|The money boss said DoorDash will not share anything about Instacart.|The deal is the biggest news of the call. Without that number, outsiders can't judge how much the two overlap.
+N|The new computer system done in the first half of 2027
+N|$500M or more a year of extra profit from Instacart by year three, after costs
+N|DoorDash restaurants listed on Instacart after the deal
+G|Sales in three months|$3.45B a year ago|$4.62B|g
+G|Deliveroo growth|Before DoorDash owned it|Twice as fast|g
+OK|34|4.62 divided by 3.45 = 1.34
+OK|53|2.44 divided by 4.62 = 0.53
+OK|470|0.47B = $470M
+@FAST
+R|g|Sales Up 15.5%|Fastenal sells screws, bolts, tools and safety gear to factories and builders. It took in $2.46B, $330M more than a year ago.
+R|g|Big Customers Grow Fastest|Sites that spend $50,000 or more a month with it grew from about 2,800 to about 3,300. Their spending rose about 28%.
+R|g|Factories Buy More|Heavy manufacturing, about 45% of sales, grew about 20%. Data centers added 4 to 5 points of growth.
+R|m|It Kept 45¢ Of Every $1|After paying for the goods it kept about 45¢ of every $1, a bit less than a year ago. Big customers pay lower prices.
+R|g|Profit Grew Faster Than Sales|Profit before interest and taxes was 21.5% of sales, up from a year ago. Profit per share grew about 20%.
+R|g|More Sales, Barely More People|Its staff grew less than 1%, while sales grew 15.5%. New AI tools cut some price quotes from days of work to 15 minutes.
+C|Price Rises Fade|Higher prices added about 2.4% to growth. That push is getting smaller, because the big price rises of 2025 are now a year old.
+C|September Was Slower|Sales grew 14.4% in September, less than in July and August. The bosses called it a cooling from very strong levels, not a change.
+C|Machines At Customer Sites|It signed about 7,500 machines (FMI devices) that hand out supplies at customer sites. It expects 27,000 to 29,000 this year.
+C|$328M Back To Owners|It paid $298M in dividends and $30M for its own shares, nearly 82% of profit.
+C|What Analysts Worried About|Will what it keeps per $1 keep slipping? Will help from prices fade in 2027? And why did the sales team shrink by over 400 people since June?
+S|One straight answer: how much will big customers weigh on what it keeps per $1? About half a point a year, the money boss said, as long as it keeps winning big customers.
+N|27,000 to 29,000 supply machines signed in 2026
+N|$310M to $330M spent on buildings, trucks and computers in 2026
+N|Price rises and cost rises back in balance, maybe by early 2027
+G|Sites spending $50,000 a month|About 2,800|About 3,300|g
+G|Machines signed per day|110 a year ago|117|g
+G|Daily sales growth|14.7% last quarter|15.5%|g
+@HON
+R|g|Sales Grew 7%|Honeywell, now without its aerospace business, makes automation for factories, buildings and energy plants. It took in $4.99B. Without deals and sold units, sales grew 7%.
+R|g|Profit Per Share Up 34%|By its own count, profit per share was $2.27, 34% more than a year ago.
+R|g|It Keeps More|Profit of its business units was 21.3% of sales, 3.7 points more than a year ago.
+R|g|All Three Parts Grew|Building automation grew 8% and energy plants 8%. Factory automation is back to low single digit growth.
+R|g|Nearly $19B Of Orders Waiting|Orders not yet delivered rose to nearly $19B, 7% more without sold units.
+R|m|Spare Cash $690M|Spare cash grew 15% to about $690M, 95¢ of each $1 of profit.
+C|Leftover Costs Gone Early|After splitting off aerospace, some costs were left over. Honeywell will remove all of them by the end of 2026, just six months after the split.
+C|Data Centers Get Bigger|Orders from data centers for energy plants more than doubled this year. The boss thinks data centers could one day be a mid single digit share of all sales.
+C|Prices Up|Costs of parts are rising. Honeywell raised prices about 4.5% in the second half of 2026, and sees price rises around 3% to 4% next year.
+C|Paying Down Debt|It wants to cut its debt from $18B in the second quarter to under $13B at the end of 2026. Buying companies comes later.
+C|What Analysts Worried About|Can factory automation keep improving? When will profit per $1 rise again at the energy plant business? And what will 2027 look like?
+W|Remove all leftover costs from the split|All gone by the end of 2026, ahead of plan|g|Early
+N|Profit per share of $8.40 to $8.45 in 2026, about 30% more
+N|Spare cash of $2.1B in 2026
+N|Debt under $13B and about $3B of cash at the end of 2026
+N|Orders up by a high single digit percentage in the last quarter of 2026, not counting a big order a year ago
+N|Profit per share of $12 or more by 2029
+G|Spare cash expected for 2026|$2.0B|$2.1B|g
+G|On time deliveries in factory automation|Just under 40%|60%|g
+G|Head office costs for 2027|Less than $600M|About $400M|g
+OK|3.7|370 basis points = 3.7 points
+OK|2.0|2.1 minus 0.1 = 2.0
+@KMI
+R|g|Profit Up 22%|Kinder Morgan runs pipelines that move about 40% of all natural gas in the US. Profit was $764M, 22% more than a year ago.
+R|g|Sales Rose 12%|It took in $4.18B, up from $3.72B a year ago.
+R|g|By Its Own Count|Profit before interest, taxes and wear on equipment grew 9% to $2.18B. Profit per share was 35¢, 21% more.
+R|g|More Gas Moving|Gas moved through its pipes rose 3%. Gas gathered from wells rose 14%, mostly in the Haynesville area.
+R|g|Ahead Of Its Own Plan|Profit per share was 15% above its own budget for the quarter.
+R|m|Some Of 2026 Won't Repeat|A winter storm and high oil and gas prices helped this year. The company said those gains may not come back.
+C|Two Huge New Pipelines|It added $5.4B of new projects. The biggest are Southeast Connector, bringing gas to the Southeast, and Permian Link. Its share of the two is about $4.7B.
+C|Approved Projects Jump|Approved projects grew from $9.6B to $14.4B. Once built, they should add about $2.5B a year of profit before interest and taxes.
+C|Power For The South|Requests to connect big users like data centers in the Southeast top 200 gigawatts. That could need about 8 billion cubic feet of gas a day.
+C|About $4B A Year To Build|The boss expects to spend around $4B a year on projects for the next few years.
+C|What Analysts Worried About|How big can the new pipelines get? Could too many pipes get built in West Texas? And what does 2027 look like after a lucky 2026?
+D|JPMorgan|What should we expect for profit in 2027?|The money boss said they will not preview 2027 yet, only that some of this year's one time gains likely won't repeat.|Part of the 2026 profit came from weather and prices, so the starting point for 2027 matters.
+N|Profit per share more than 13% above budget for 2026
+N|Debt about 3.6 times yearly profit at the end of 2026
+N|The Trident pipeline done in February 2027
+N|Southeast Connector in service between 2030 and 2032
+N|A dividend of $1.19 a share a year, 2% more than 2025
+G|Approved projects|$9.6B|$14.4B|g
+G|Debt compared to yearly profit|3.8 times at the start of 2026|3.5 times|g
+OK|12|4.18 divided by 3.72 = 1.12
+@NSC
+R|g|Sales Up 14%|Norfolk Southern runs freight trains in the eastern US. It took in $3.53B, 14% more. Without fuel charges, sales grew 6% to a record.
+R|g|More Freight Everywhere|Shipments rose 3% in each part: goods like metals and chemicals, containers, and coal.
+R|m|Fuel Ate Into Profit|Fuel prices rose. Costs went up 17%, and more than half of that was fuel.
+R|g|Profit Up 10%|By its own count, profit per share was $3.62, 10% more. It spent 65.4¢ to earn each $1.
+R|g|Safer And On Time|Its train accident rate was the best ever. Trains that left on time went up by 12 points.
+R|g|Longer Trains|It moved 5% more freight with trains 4% longer and heavier, and cut 95 crew starts a week.
+C|The Merger With UP|The company has asked regulators to approve its merger with UP. The boss says one network can win more freight from trucks.
+C|Trucks Lose Ground, For Now|High fuel prices make trucks more costly, so some freight moved to rail. The boss warned it can go back when fuel gets cheaper.
+C|It Won't Share Its Tracks|Asked if a rival could get to use its lines in Eastern Pennsylvania, the boss said that is "not going to happen".
+C|Spending More|It now plans about $2.1B on tracks and equipment in 2026, up from $1.9B. Costs this year should be just over $9B, with about $700M more for fuel.
+C|What Analysts Worried About|Can it keep the freight that left trucks? How much will costs rise in 2027? And is there room on the network for more trains?
+D|RBC|How many extra carloads will new factories along the network bring next year?|That over 50 projects are being built, but he could not give a number.|Those projects are a big part of the growth story.
+N|At least $650M of total cost savings
+N|About $2.1B spent on tracks and equipment in 2026
+N|Costs of just over $9B in 2026
+N|Wages up 3.5% in July 2027, under contracts already signed
+G|Spending on tracks and equipment in 2026|$1.9B planned|About $2.1B|m
+G|Trains that leave on time|A year ago|12 points higher|g
+@ORLY
+R|g|Sales Up 9%|O'Reilly sells car parts to repair shops and to drivers who fix their own cars. It took in $5.12B, $416M more. Stores open a year or more sold 7.2% more.
+R|g|Repair Shops Lead|Sales to repair shops grew slightly more than 10% in older stores. Sales to drivers grew by a mid single digit.
+R|m|Fewer Drivers Came In|Slightly fewer drivers came to the stores, but each spent more. Prices on the same items were up slightly more than 4%.
+R|g|It Kept 52¢ Of Every $1|After paying for the parts it kept 52.4¢ of every $1. $39M of that came from tariff refunds, a one time gain.
+R|g|Profit Per Share Up 14%|Profit came to $790M. Profit per share grew 14%, on top of 12% a year earlier.
+R|g|$1B On Its Own Shares|It bought back 12 million shares this quarter, and $3.7B so far this year.
+C|More Stores In 2027|It opened 63 stores this quarter. It plans 265 to 275 new stores in 2027, more than the 225 to 235 of 2026.
+C|A Higher Guess For 2026|Older stores should sell 5.5% to 6.5% more this year. Total sales should be $19B to $19.3B.
+C|Store Costs Rise|Costs per store will grow 4.5% to 5% in 2026, mostly from more staff and bonuses to keep up with demand.
+C|Oil Prices Bite|Prices for oil and similar products rose fast, and O'Reilly did not raise its own prices as quickly. That cost it a little of what it keeps per $1.
+C|What Analysts Worried About|Are drivers with less money under pressure? Will price rises fade in 2027? And why do costs per store keep rising faster than in the past?
+N|Profit per share of $3.25 to $3.35 in 2026
+N|265 to 275 new stores in 2027
+N|Total sales of $19B to $19.3B in 2026
+N|$1.3B to $1.4B spent on stores and warehouses in 2026
+G|Older store sales growth for 2026|4% to 6%|5.5% to 6.5%|g
+G|Price rises on the same items, last quarter of 2026|About 1% expected last quarter|2.5% to 3%|m
+G|Spare cash in the first nine months|$1.2B a year ago|$1.7B|g
+OK|9|5.12 divided by 4.71 = 1.09
+OK|790|0.79B = $790M
+@TDG
+R|g|Sales Up 23%|TransDigm makes airplane parts, many of which only it supplies. It took in $2.99B in three months, up from $2.44B a year ago. Bought companies helped.
+R|g|Spare Parts For Airlines Up 17%|Sales of parts that keep planes flying grew about 17%, and 14% for the full year.
+R|g|Defense Up 12%|Military sales grew about 12%, and 10% for the year. Orders came in well above last year.
+R|g|It Keeps More Than Half|By its own count, profit before interest, taxes and wear was 53% of sales, its best this year.
+R|g|Record Buybacks|It spent about $940M on its own shares this quarter and $2.75B in the year, a record.
+R|r|Lots Of Debt|Its debt is 5.9 times a year of profit, a bit more than 5.8 times last quarter.
+C|$4.4B On Companies|It bought four companies, including Simmonds Precision Products and Prince & Izant, plus 12 small ones. New companies earn less at first, which lowered profit per $1 by about 2 points.
+C|Next Year Should Grow 14%|For fiscal 2027 it expects sales of about $12.05B and profit per share of about $47.51 by its own count.
+C|Supply Watch|Some parts for circuit boards take longer to arrive. It also watches rare earth metals, since US defense can no longer use Chinese ones.
+C|Shares Bought When Cheap|The boss said it buys back shares when they look cheap next to what they are worth, aiming for at least a 20% return.
+C|What Analysts Worried About|How much do the new companies add to next year? Is the airline parts business slowing? And will it keep buying shares or pay a special dividend?
+D|Wolfe Research|How much sales from bought companies are in the 2027 forecast?|The boss said they have never given that number and will not start now.|Bought companies are a big part of growth, so it is hard to see how much the old businesses grow alone.
+W|Spare cash of about $2.6B in fiscal 2026|About $2.8B|g|Better
+N|Sales of about $12.05B in fiscal 2027, about 14% more
+N|Profit per share of about $47.51 by its own count in fiscal 2027
+N|About $380M on factories and equipment in fiscal 2027, about $100M more
+N|Debt below 5 times yearly profit by the end of fiscal 2027, if it buys nothing and pays nothing out
+N|Defense sales up by a high single digit percentage in fiscal 2027
+G|Debt compared to yearly profit|5.8 times last quarter|5.9 times|m
+G|Profit per $1 of sales, its own count|52.7% in fiscal 2026|About 52% expected in fiscal 2027|m
+OK|23|2.99 divided by 2.44 = 1.23
+@VRT
+R|g|Sales Up 61%|Vertiv makes power and cooling equipment for data centers. It took in $4.31B, 61% more than a year ago. Without bought companies, growth was about 55%.
+R|g|Every Region Grew|Without deals, the Americas grew 66%, Asia 48% and Europe 19%.
+R|g|Orders More Than Doubled|It usually does not share orders, but said they rose more than 100% this quarter.
+R|g|Profit Per Share Up 78%|By its own count, profit per share was $2.21. Profit before interest and taxes was 25.2% of sales.
+R|g|Spare Cash Up 50%|It made $652M of spare cash, and it has more cash than debt.
+R|m|Sales Delayed From Spring|About $100M to $150M of sales slipped from the second quarter into this one, after problems in its factories.
+C|A Bigger 2026|It now expects sales of $14.65B in 2026, $650M more than it said in July, and profit per share of $7.15.
+C|Quality Questions|Analysts asked about reports of parts that overheat. The boss said the quality data looks good, but "we are not perfect".
+C|New Power Systems|Vertiv is building 800 volt power systems for the newest AI data centers. Full versions should reach customers in 2028.
+C|A New Factory Boss|It hired a new head of manufacturing and supply to help fix the factory problems.
+C|What Analysts Worried About|Is Vertiv losing ground because of quality problems? How fast can it grow in 2027? And how much of its business is liquid cooling?
+D|Bank of America|How often do buyers also sign up for service?|That Vertiv will not go into details, only that it is pleased with the direction.|Service brings steady money and is a main reason buyers pick Vertiv.
+D|Morgan Stanley|Is liquid cooling a bigger share of orders and sales, and what does it do to profit?|That they would not be specific, only that they are satisfied.|Liquid cooling is the fastest changing part of data centers.
+W|Sales of about $14.0B in 2026, said in July|Now $14.65B|g|Raised
+N|Sales of about $4.4B in the last quarter of 2026
+N|Sales of $14.65B and profit per share of $7.15 in 2026
+N|Spare cash of $2.7B in 2026
+N|Full 800 volt systems sold to customers in 2028
+G|Profit per share for 2026|$6.70 expected in July|$7.15|g
+G|Profit per $1 of sales for 2026|23.8% expected in July|24%|g
+OK|14.0|14.65 minus 0.65 = 14.0
+OK|6.70|7.15 minus 0.45 = 6.70
+OK|23.8|24 minus 0.2 = 23.8

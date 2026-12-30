@@ -1,0 +1,231 @@
+@AJG
+R|g|Sales Up 18%|Gallagher helps companies buy insurance and handles claims for them. Its two main businesses took in 18% more than a year ago. Without the companies it bought, growth was 5%.
+R|g|Profit Grew 25%|Net earnings rose 25%. It was the 26th quarter in a row of double-digit growth in its main profit measure.
+R|g|Brokers Kept More|The insurance broker part kept 35.3¢ of every $1 as profit before interest and taxes. That is 2 points more than a year ago.
+R|g|The Claims Business Is Fast|Gallagher Bassett handles claims for other companies. It grew 10% without purchases and kept 22.8¢ of every $1 before interest and taxes.
+R|m|Insurance Prices Are Softer|Clients paid 6% less to renew property insurance. Other kinds of insurance cost 3% more. Only about 1 point of growth now comes from higher prices.
+R|g|More Small Firms Bought|It bought five small firms this quarter, with about $100M of yearly sales. That makes 21 this year.
+C|Next Year Should Look Like This Year|The finance chief expects the old Gallagher brokers to grow a lot like in 2026. AssuredPartners, the big firm it bought, grows a bit slower and may pull the total down by less than half a point.
+C|Savings From The Big Deal|It expects $160M a year of savings from AssuredPartners by the end of 2026 and $325M by early 2028. Most of it comes from lower costs, not extra sales.
+C|Money To Buy More|Gallagher thinks it can spend more than $12B on purchases over the next two years. The boss said fewer small brokers want to sell right now, and their prices are down.
+C|Clients Are Busy|Changes clients make to their policies during the year are a sign that their businesses grow. This quarter there were almost twice as many as a year ago.
+C|What Analysts Worried About|Insurance prices are falling in some areas. Analysts asked how long growth can hold up, and how fast AssuredPartners can catch up with the rest of Gallagher.
+D|Barclays|How much new business comes from existing clients and how much from new ones?|That he does not have a number. He explained how they look for gaps in each client's coverage.|It would show where the growth really comes from.
+S|One straight answer: asked if insurers now pay lower commissions, the finance chief said they see no squeeze on their base rates at all.
+N|Brokerage growth of about 5% without purchases in the fourth quarter of 2026 and for the full year
+N|The claims business keeps more than 22¢ of every $1 before interest and taxes in the fourth quarter of 2026
+N|$160M a year of savings from AssuredPartners by the end of 2026, $325M by early 2028
+N|Claims business growth of about 9% without purchases for 2026
+G|Price to renew property insurance, last quarter and now|Down 10%|Down 6%|m
+G|Brokers' profit before interest and taxes per $1, a year ago and now|33.3¢|35.3¢|g
+G|Total sales, a year ago and now|$3.37B|$3.98B|g
+E|What did not change: brokerage growth without purchases was 5%, just as Gallagher forecast in September 2026.
+OK|33.3|35.3 minus the 2 point rise (200 basis points in the call)
+@BSX
+R|r|Growth Nearly Stopped|Boston Scientific makes medical devices like heart implants and stents. Sales were $5.14B, only 1.5% more than a year ago. It had expected 3% to 5%.
+R|r|A Cyberattack Hurt|Hackers shut down its systems. For eight business days it could not make or ship products. It thinks this cost about $150M of sales and $0.07 of profit per share.
+R|r|Two Big Products Shrink|Sales of WATCHMAN, an implant that lowers stroke risk, fell 6%. Tools to treat an irregular heartbeat fell 5%, as rivals win customers.
+R|g|Other Parts Grew Fast|Treatments for pain and the brain grew 13%. Stents and tools for blocked blood vessels grew 12%.
+R|m|Profit Per Share Fell|Adjusted profit was $0.73 per share, 3% less than a year ago. It had expected $0.80 to $0.82. It kept 68¢ of every $1 after making its products, 3 points less.
+R|g|Cash Still Came In|Spare cash was $867M in three months.
+C|2027 Will Be The Low Point|The boss expects 2027 to be the bottom. Without the Penumbra purchase, sales and profit may not grow at all. He aims for strong growth again in 2028.
+C|Cutting Costs|A restructuring should save more than $500M over three years. More than half should be in place by the end of 2027.
+C|New Products Are Late|Several launches slipped. FARAPULSE Ultra, an upgrade to its heartbeat system, is about a quarter late. FARAFLEX, a newer one, now aims for early 2029.
+C|Penumbra Takes Longer|The purchase of Penumbra, which makes tools to remove blood clots, should now close in early 2027. Higher interest rates make it cost more per share at first.
+C|What Analysts Worried About|Can the company trust its own forecasts, and why did so many new products slip? The finance chief said they must rebuild confidence in their forecasts.
+D|Piper|Is the Penumbra delay about regulators or about the products?|That they will not give more updates on Penumbra.|It is a big purchase, and investors want to know if it is at risk.
+D|Jefferies|How much will Penumbra cut profit per share in the first year now?|That higher interest rates make it worse than the $0.06 to $0.08 said in January 2026. No new number until the deal closes.|It shows what owners will pay for the deal at first.
+S|One straight answer: asked why profit per share will not grow in 2027, the finance chief said the mix of products is the biggest reason, with WATCHMAN and heartbeat tools under pressure and lower prices in China.
+N|Sales in the fourth quarter of 2026 between 1% and 3% lower than a year ago
+N|Profit of $0.77 to $0.79 per share in the fourth quarter of 2026
+N|Profit of $3.16 to $3.18 per share for all of 2026
+N|More than $500M of savings over three years
+N|Penumbra deal closes in early 2027
+G|Sales growth this quarter, forecast and actual|3% to 5%|1.5%|r
+G|Profit per share this quarter, forecast and actual|$0.80 to $0.82|$0.73|r
+G|Kept of every $1 after making products, a year ago and now|71¢|68¢|r
+E|What did not change: the rest of the company, about 75% of sales, still grows about 6% a year, the boss said.
+OK|71|68.0% plus the 3 point drop (300 basis points in the call)
+@COR
+R|g|Sales Up 6%|Cencora delivers medicines from drug makers to pharmacies, hospitals and doctors. It took in $88.4B in three months, 6% more than a year ago.
+R|m|Huge Volume, Thin Margin|It kept about 4¢ of every $1 after paying for the medicines. That is more than a year ago, thanks to the cancer clinics it bought.
+R|g|Profit Up 22%|Operating profit was $1.2B, 22% more. Adjusted profit was $4.66 per share, up 21%.
+R|g|Cancer Doctors Help|OneOncology, a group of cancer clinics bought in February 2026, lifted results. Clinic groups like this brought about 10% of its profit for the year.
+R|m|Drug Makers Cut Prices|Lower list prices from drug makers took $2.8B off sales growth. Weight-loss drugs added $2.8B.
+R|g|A Record Year|For the year that ended in September 2026, sales were $337B, up 5%. Profit was $17.97 per share, up 12%. It made $3.8B of spare cash.
+C|Specialty Medicines Are The Focus|Expensive medicines for cancer and eye disease grow fastest. Cencora split its reporting in two so investors can see this part on its own. It expects about $100B of specialty sales in fiscal 2027.
+C|Profit Per Share Should Rise 8% To 10%|For fiscal 2027 it expects $19.40 to $19.75 per share. Without the merger of its animal health business, growth would be 10% to 12%.
+C|More Money To Owners|The dividend goes up 10%. It plans to buy back $1.25B of shares in fiscal 2027.
+C|Spending More On Warehouses And Systems|It expects to spend about $1B on warehouses, computer systems and its clinics. That is more than in recent years.
+C|What Analysts Worried About|Big customers. Analysts asked about Cigna's new wholesale business and about Option Care, a customer whose contract could end.
+D|UBS|Did the forecast count on any hit from Cigna's new wholesale business?|That all customer deals are in the forecast, and they will not comment further.|A big customer that leaves can hurt sales for years.
+S|One straight answer: asked how big the clinic groups are, the finance chief said about 10% of the company's operating profit in 2026.
+N|Profit of $19.40 to $19.75 per share in fiscal 2027, which ends in September 2027
+N|Sales growth of 3% to 5% in fiscal 2027
+N|About $4.55 per share from October to December 2026
+N|$1.25B of share buybacks and about $3.5B of spare cash in fiscal 2027
+N|Operating profit of the specialty part up 18% to 21%
+G|Profit per share for the year, fiscal 2026 and fiscal 2027 forecast|$17.97|$19.40 to $19.75|g
+G|Kept of every $1 after paying for medicines, a year ago and now|3.47¢|4.04¢|g
+G|Sales in three months, a year ago and now|$83.73B|$88.36B|g
+E|What did not change: its long-term goal of 10% to 14% yearly growth in profit per share.
+OK|3.47|4.04 minus 0.57 (57 basis points in the call)
+@ET
+R|g|Profit Jumped To $5B|Energy Transfer owns pipelines that move natural gas, oil and other fuels. Its main profit measure was about $5B, against $3.8B a year ago.
+R|g|More Cash For Owners|Cash available for the owners was about $2.5B, up from $1.9B.
+R|g|Wild Markets Helped|Big swings in fuel prices let it earn extra. Fuel liquids alone added about $177M from this. Part of these gains will be given back in the next months.
+R|g|New Texas Pipe Fills Up|Its Texas gas pipelines made $346M, up from $230M, as the new Hugh Brinson pipeline ramps up.
+R|g|Record Gas In West Texas|Volumes in the Permian Basin rose about 8% as new plants opened.
+R|m|Sales Swelled|Revenue was $37.1B, up from $19.95B a year ago. Much of it moves with fuel prices, so profit tells more.
+C|Forecast Raised Again|For 2026 it now expects $19.7B to $19.9B of its main profit measure, about $850M more than three months ago. About $285M comes from a settled dispute with a customer.
+C|Spending Even More|It expects about $7B of spending on new projects in 2027, up from $5.4B to $5.6B in 2026. The finance chief said 2027 is probably the peak.
+C|Gas For Power Plants And Data Centers|Since early 2025 it signed deals for over 9.5 million MMBtu a day with data centers, power plants and other big users. A new 215-mile pipe in Mississippi will cost about $1.6B.
+C|A Purchase In West Texas|It is buying Vaquero Midstream, a gas gathering business, for about $2.625B in cash and units.
+C|One Boss From January 2027|Co-CEO Mackie McCrea thanked the team. From January 2027, Tom Long will be the only chief executive.
+C|What Analysts Worried About|Will the extra trading gains of 2026 come back? The finance chief said they usually plan for $200M to $400M a year, and 2026 was closer to $1.5B.
+D|Jefferies|How does your Mississippi project tie in with the plans Entergy announced?|That he won't talk about specific customers.|It would show how much more gas the project could carry.
+S|One straight answer: asked if some of the 2026 boost could last, the finance chief said some of it could very well extend into 2027.
+N|$19.7B to $19.9B of its main profit measure in 2026
+N|About $7B of spending on new projects in 2027
+N|Hugh Brinson phase II in the first quarter of 2027, for more than 2.3 billion cubic feet of gas a day
+N|Vaquero purchase closes in the fourth quarter of 2026
+G|2026 profit forecast midpoint, last quarter and now|$18.95B|$19.8B|g
+G|Main profit measure, a year ago and now|$3.8B|$5B|g
+G|Texas gas pipelines profit, a year ago and now|$230M|$346M|g
+OK|19.8|midpoint of $19.7B to $19.9B
+OK|18.95|$19.8B minus the $850M raise
+@GWW
+R|g|Sales Up 11%|Grainger sells tools, safety gear and repair parts to businesses. Sales were $5.18B, 11.3% more than a year ago. Counted the same way as last year, growth was 14.9%.
+R|g|Profit Per Share Up 22%|It earned $12.54 per share. It kept 16.1¢ of every $1 as operating profit.
+R|g|Online Store Zoro Grows Fast|Zoro, its online shop in the US, grew 25.2%. Almost all of that came from existing customers buying more.
+R|g|Data Centers Help|All major customer groups bought more. Contractors and firms building data centers stood out.
+R|m|Freight Costs Hurt|Diesel prices rose, and a fire at its Louisville warehouse ruined some stock. A small tariff refund mostly made up for the fire.
+R|g|Cash To Owners|It returned $396M to shareholders through dividends and buybacks.
+C|Forecast Raised|For 2026 it now expects $47 to $48 of profit per share and sales growth of 13% to 14.5%, counted the same way.
+C|October Was Strong|Sales grew 18% in October 2026. Without a one-time boost from the government shutdown, about 16%.
+C|Price Rises|Grainger raised prices about 1% in September 2026. It is still deciding what to do in January 2027, and the war in the Middle East will play a part.
+C|A New Tracking Tool|It bought a technology that uses cameras and scales to track what workers take from storage bins. It will cost a little profit while it grows.
+C|What Analysts Worried About|How much of the fourth quarter boost comes from supplier rebates that will not repeat, and how bonus pay changes in 2027.
+D|Stephens|How much of the margin jump in the fourth quarter comes from supplier rebates?|That they don't usually share the number. He only said it is significant.|It shows how much profit may not come back next year.
+S|One straight answer: asked if Zoro grows from new or old customers, the boss said almost entirely from existing customers buying more.
+N|$47 to $48 of profit per share for 2026
+N|Fourth-quarter sales of more than $4.9B
+N|Operating margin of 16% to 16.2% for 2026
+G|Sales, a year ago and now|$4.66B|$5.18B|g
+G|Zoro's operating margin, a year ago and now|5.8%|8.4%|g
+G|Operating margin, a year ago and now|15.2%|16.1%|g
+OK|5.8|8.4% minus the 2.6 point rise (260 basis points in the call)
+OK|15.2|16.1% minus the 0.9 point rise (90 basis points in the call)
+@ITW
+R|g|Sales Up 4%|ITW makes many industrial products, from welding gear to car parts and kitchen equipment. Sales were $4.24B, 4.4% more than a year ago.
+R|m|A Tornado Hit Welding|A tornado damaged two welding plants and cost about $40M of sales. Without it, welding would have grown 15% instead of 7%.
+R|g|Chip And Circuit Board Tools Boom|Test and electronics sales rose 16%. Electronics alone grew 31%, as factories make more chips and circuit boards for AI.
+R|g|Record Profit|It kept 27.8¢ of every $1 as operating profit, and operating income was a quarterly record. Profit was $3 per share, up 7%.
+R|r|Car Parts Fell|Automotive sales fell 2%, and 7% in Europe. Higher plastic costs cut the margin there.
+R|g|New Ideas Help|New products from its own ideas added more than 3% to growth this year, against 2.4% in 2025.
+C|Forecast Raised A Little|ITW now expects $11.45 to $11.55 per share for 2026, 10% more than last year.
+C|A Busy End To The Year|It expects 5% or more growth in the fourth quarter. Orders for welding and test gear grow faster than sales.
+C|Rising Costs|Raw materials like resin, steel and electronic parts cost 4% to 5% more. ITW raised prices to cover it.
+C|Long-Term Goals Intact|It still aims for 4% or more yearly growth and 30% operating margins by 2030.
+C|What Analysts Worried About|How long the boom in chip-making tools will last, and whether prices can keep up with costs.
+D|Truist|How much did prices beat costs this quarter, in numbers?|That it was a little favorable, and they won't give more detail because conditions change quickly.|Rising costs can eat into profit fast.
+S|One straight answer: asked if electronics can keep growing like this, the boss said it is very sustainable, based on strong orders.
+N|$11.45 to $11.55 per share for 2026
+N|5% or more growth without purchases in the fourth quarter of 2026
+N|Share buybacks of about $1.5B in 2026
+N|Operating margin of 26.5% to 27.5% for 2026
+G|Operating margin, a year ago and now|27.4%|27.8%|g
+G|Growth from new products, 2025 and 2026|2.4%|More than 3%|g
+G|Food equipment margin, a year ago and now|29.2%|29.8%|g
+OK|27.4|27.8% minus the 0.4 point rise (40 basis points in the call)
+OK|29.2|29.8% minus the 0.6 point rise (60 basis points in the call)
+@MPWR
+R|g|Sales Up 63%|Monolithic Power makes chips that manage electric power in AI servers, cars and more. Sales were $1.2B, 63% more than a year ago and 22% more than the quarter before.
+R|g|First $1B Quarter|For the first time it sold more than $1B in three months.
+R|g|AI Servers Lead|Sales for data center computers should grow at least 150% this year. Last quarter the company said at least 130%.
+R|g|It Keeps A Lot|After making its chips it kept about 55¢ of every $1. Profit was $271M.
+R|g|Big Buybacks|It bought back more than $450M of its own shares.
+C|More Capacity|It can now make enough for $6B of yearly sales. It plans $8B by the second half of 2027, on the way to $10B.
+C|New Markets|First orders came in for 48-volt power systems in cars. It started selling chips for robots and won its first big data converter deal.
+C|800-Volt Data Centers Come Later|New high-voltage power for data centers should bring money from late 2027, and more in 2028.
+C|Costs Are Shared|Costs go up, and the company shares them with customers. Higher prices are not a big part of its growth.
+C|What Analysts Worried About|How fast spending can grow at this pace, and whether rival technology could hurt. The boss would not talk about other companies.
+D|William|Are new rival power chips, like the ones Analog Devices bought, a threat in data centers?|That they don't comment on other companies. They have their own solutions.|Data centers are its biggest growth driver.
+D|TD|How much could the first big data converter deal bring in?|That they cannot tell. It will not move the needle in 2026.|It would show how big this new market can get.
+S|One straight answer: asked about margins, the finance chief said 55% to 60% kept after making chips is the sweet spot, and they grow it slowly.
+N|Capacity for $8B of yearly sales by the second half of 2027
+N|Data center sales growth of at least 150% for 2026
+N|Money from 800-volt data center power from late 2027
+G|Sales in three months, a year ago and now|$737M|$1.2B|g
+G|Lowest growth it expects for data center sales, last quarter and now|130%|150%|g
+G|Yearly sales it can make, now and second half of 2027|$6B|$8B|g
+@NXPI
+R|g|Sales Up 19%|NXP makes chips for cars, factories and devices. Sales were $3.79B, 19% more than a year ago.
+R|g|Car Chips Pass $2B|Car chip sales topped $2B in three months for the first time.
+R|g|Factories And Data Centers|Industrial sales grew nearly 50%. Chips for data centers and secure cards grew 54% to $503M.
+R|r|Phones Slipped|Chips for phones fell 4% to $411M.
+R|g|Profit Up 35%|Adjusted profit was $4.20 per share. It kept 58.6¢ of every $1 after making its chips.
+R|g|$5B More For Buybacks|The board approved $5B more for buying back shares.
+C|Next Quarter|It expects $3.85B of sales in the fourth quarter of 2026, 15% more than a year ago.
+C|Cars Run By Software|Such cars need 2 to 3 times more NXP chips. Sales here run above $1.5B a year, on the way to $2B in 2027.
+C|Data Centers Double|It expects more than $500M of data center sales in 2026 and $1B in 2028.
+C|Prices Hold Up|Costs rise, and NXP passes them on. Prices were flat for 2026, instead of the small drop it expected.
+C|What Analysts Worried About|Are customers stocking up on chips? The boss said no. Some also asked why data centers stay small for NXP.
+S|One straight answer: asked if car makers are building up big stocks of chips, the boss said they are just not seeing it.
+N|Sales of $3.85B in the fourth quarter of 2026, $100M more or less
+N|Keep 60¢ of every $1 after making chips during 2027
+N|Data center sales of $1B in 2028
+N|Investor Day on March 3rd, 2027 in Boston
+G|Kept of every $1 after making chips, a year ago and now|57¢|58.6¢|g
+G|Share of products that take more than 16 weeks to deliver, a year ago and now|25%|80%|m
+G|Data center sales forecast for 2026, earlier in the year and now|$500M|More than $500M|g
+OK|57|58.6 minus the 1.6 point rise (160 basis points in the call)
+@SLB
+R|g|Sales Up 5% In Three Months|SLB provides services and equipment for oil and gas wells. Sales were $9.45B, 5% more than in the quarter before.
+R|g|Middle East Recovers|Middle East sales rose 13% from the quarter before to $1.9B, after the war there cut activity.
+R|m|Profit Below A Year Ago|Adjusted profit was $0.64 per share. That is $0.09 more than last quarter but $0.05 less than a year ago.
+R|g|North America Grew|North America grew 7% from the quarter before.
+R|m|Pension Charge|A $187M charge came from moving a pension plan, without any cash going out. Net income was $735M.
+R|g|Buybacks|It bought back $656M of shares and is on track for about $2.4B this year.
+C|A Bigger Fourth Quarter|SLB expects about $10B of sales, 5% to 7% more than this quarter.
+C|2027 Looks Like Growth|Even if the Middle East stays flat, it expects its market to grow by a mid-single-digit percent in 2027, and wants to do better.
+C|Deep Sea And Exploration|Oil companies spend more on new deep-sea fields. SLB took part in about 80% of the big exploration wells this year.
+C|Venezuela|Work there could double this year, with much more growth in 2027.
+C|Data Centers Too|SLB makes cooling and power equipment for data centers, now also for Asia.
+C|What Analysts Worried About|What happens if peace comes and oil prices drop, and what margins look like in 2027.
+D|Bank|How far can margins go in 2027 if the Middle East returns to normal?|That they are not going to give the answer today. More in January 2027.|The Middle East is the biggest swing in SLB's profit.
+D|Goldman|Where across regions do you see customer spending grow in 2027?|That he will not go into detail, but he expects growth in every region.|It would show where the growth comes from.
+S|One straight answer: asked if Digital can keep growing by double digits in 2027, the boss said that is the ambition.
+N|About $10B of sales in the fourth quarter of 2026
+N|About $2.4B of buybacks in 2026
+N|More than $9B of orders for undersea equipment across 2025 and 2026
+N|ChampionX savings of about $200M by the end of 2026
+G|Middle East sales, last quarter and now|$1.68B|$1.9B|g
+G|Profit per share, last quarter and now|$0.55|$0.64|g
+G|Profit per share, a year ago and now|$0.69|$0.64|r
+OK|1.68|$1.9B divided by 1.13 (up 13%)
+OK|0.55|$0.64 minus $0.09
+OK|0.69|$0.64 plus $0.05
+@TRV
+R|g|Big Profit|Travelers sells insurance to businesses and families. It earned $1.95B, or $9.18 per share.
+R|g|Insurance Made Money|For every $1 of premiums it paid 86.8¢ in claims and costs. The rest is profit, before investment income.
+R|g|Record Investment Income|Its bonds and other investments earned $908M after tax, 7% more.
+R|m|Premiums Barely Grew|It took in $11.5B of premiums. Business insurance grew 4%, not counting the Canadian business it sold. Property is the weak line.
+R|g|$1.8B To Owners|It returned $1.8B to owners, including $1.5B of buybacks.
+R|m|Storms And Old Claims|Storms cost $538M. A yearly review of old asbestos claims cost $295M.
+C|Steady Insurance Profit|The bosses say the big profit from insurance itself is lasting, though 2027 could be a bit higher or lower.
+C|More Bond Income|They expect $3.3B from bonds in 2026 and more than $3.6B in 2027.
+C|AI Shopping Is Early|AI assistants that sell insurance are still small. Simple products like renters insurance sell online. Complex ones still need people.
+C|Fighting Lawsuit Abuse|Liability claims keep pushing costs up. Travelers invests to settle fair claims fast and fight the rest.
+C|What Analysts Worried About|Prices are softening. Analysts asked about growth in 2027 and how the company will hold on to its car and home customers.
+D|Autonomous|How do you see growth in business insurance as you look at 2027?|That they won't give a number or a trend. They feel great about next year.|Growth is getting harder as prices soften.
+D|Mizuho|Are this year's flat business insurance results a fair guide to the future?|That they will not give guidance on that, only that profit is really strong.|It would show if margins can hold.
+S|One straight answer: asked if loss costs in business insurance are getting worse, the boss said "quite the contrary", no surprises at all.
+N|About $875M of bond income after tax in the fourth quarter of 2026
+N|More than $3.6B of bond income in 2027
+N|Costs a little below 29% of premiums in 2026, and about the same in 2027
+G|Investment income after tax, a year ago and now|$849M|$908M|g
+G|Bond income for the year, 2026 and 2027 forecast|$3.3B|More than $3.6B|g
+G|Home and car insurance, claims and costs per $1 without storms, a year ago and now|77.7¢|76.7¢|g
+OK|849|$908M divided by 1.07 (up 7%)
+OK|77.7|76.7 plus the 1 point improvement

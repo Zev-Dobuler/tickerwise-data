@@ -1,0 +1,219 @@
+@ALL
+R|g|Sales Edged Up|Allstate took in $17.35B, against $17.25B a year ago. Premiums that people paid for car and home insurance rose 2.5% to $16B.
+R|g|More Customers|The number of insurance policies grew 3.9% in a year. Policy growth has sped up for four quarters in a row.
+R|m|Storms Cost More|It paid much more for storm and disaster damage than a year ago. Still, for every $1 of premiums it spent only 86.6¢ on claims and costs, so insurance stayed very profitable.
+R|g|Profit Of Nearly $2.5B|Adjusted profit was nearly $2.5B, or $9.76 per share. Money it earns by investing the premiums grew 24%.
+R|m|Car Insurance Got Cheaper|The average car insurance bill fell 2.7% over the year, as more customers moved to its newer, simpler policies. Home insurance prices kept rising with repair costs and home values.
+R|g|Cash Back To Owners|It returned $1.5B to shareholders this quarter. Over 12 months it returned $4.4B and bought back 5.7% of its shares.
+C|Its Own AI Shopping Helper|Allstate plans to launch a personal AI assistant in early 2027. It should help people shop for and buy insurance, from Allstate and from more than 30 other insurers it already sells for.
+C|Not Afraid Of Muse|After an AI helper called Muse came out in summer 2026, investors asked if it could hurt Allstate's agents. The boss says it creates a chance for Allstate, and that some people will still want a local agent they trust.
+C|Still Reporting Every Quarter|Regulators may let companies report results only twice a year. Allstate says it will keep reporting every three months.
+C|New Ways For Agents To Work|By the middle of 2027 its agents will pick one of three new ways to run their offices, which start on January 1st, 2028.
+C|What Analysts Worried About|Why car insurance profits shrank from a year ago, whether the large releases of money set aside for old claims will go on, and whether AI shopping tools will hurt its agents.
+D|TD Cowen|How often are crashes happening now, and how much does each one cost?|That Allstate does not break out those numbers. It pointed to its average loss figures instead.|These two trends decide whether car insurance prices must rise again.
+S|One straight answer: asked if analysts should count on more money released from old claim reserves, the boss said he would not model anything, and that if Allstate got the number right, next quarter would show zero.
+N|An AI shopping assistant in early 2027
+N|Three new ways for agents to work, chosen by the middle of 2027
+N|A yearly result of about 95¢ of claims and costs for every $1 of premiums, its long-time target
+N|Keep reporting results every quarter
+G|Growth in car insurance policies, last year and now|1.3%|3.4%|g
+G|Claims and costs for every $1 of premiums, a year ago and now|80.1¢|86.6¢|r
+G|Sales, a year ago and now|$17.25B|$17.35B|g
+OK|80.1|86.6 minus 6.5 points, both said in the call
+
+@CAH
+R|g|Sales Grew 5%|Cardinal Health took in $67.5B from July to September 2026. Most of it comes from delivering medicines to pharmacies, hospitals and doctors.
+R|g|Weight Loss Shots Helped|Popular weight loss and diabetes shots added about five points of growth to the medicine unit. Lower list prices under a US drug law took about four points away.
+R|g|Profit Grew Faster Than Sales|Operating profit rose 17% to $1B, the first time it reached that in one quarter. Profit per share grew 28% to $3.26.
+R|g|The Medicine Unit Did Best|Profit in the medicine delivery unit rose 17% to $783M. Specialty drugs, costly medicines for diseases like cancer, grew in the high teens.
+R|m|Medical Supplies Were Flat|Sales of gloves, gowns and other supplies stayed at about $3.2B. High oil prices from the Iran conflict raise costs there.
+R|g|Plenty Of Cash|It ended with $5.3B of cash after bringing in $1.6B of spare cash. It spent $500M buying back shares and about $125M on dividends.
+C|Biggest Customer Stays|Cardinal renewed its deal with CVS Health, its largest customer, until June 2032.
+C|Higher Forecast For The Year|It now expects $12.80 to $13 of profit per share for fiscal 2027, up from $12.40 to $12.60.
+C|Smaller Units Grow Fast|Its other businesses (home health supplies, nuclear medicine and shipping services) grew sales 7% to $1.8B and profit 16% to $193M.
+C|Buying Doctor Groups|Cardinal has been buying groups of specialist doctors, such as urologists. The boss says more deals are possible, but only if they can be merged in well.
+C|What Analysts Worried About|Whether the strong demand for medicines will last, how new government payment rules for hospitals will affect it, and what it plans to buy next.
+N|Profit of $12.80 to $13 per share for fiscal 2027
+N|Medicine unit profit up 10% to 12%, with sales up 3% to 5%
+N|About $700M spent on buildings and equipment
+N|Spare cash of $3.5B to $4B
+N|Supplies unit profit near the low end of $200M to $220M, because of oil costs
+G|Profit per share forecast for fiscal 2027, last quarter and now|$12.40 to $12.60|$12.80 to $13|g
+G|Medicine unit profit growth forecast, last quarter and now|8% to 11%|10% to 12%|g
+G|Other units' profit growth forecast, last quarter and now|15% to 18%|17% to 20%|g
+
+@CRH
+R|g|Sales Up 3%|CRH, which makes crushed stone, cement, asphalt and building products, took in $11.40B, against $11.07B a year ago.
+R|m|Main Profit Was Flat|Its main profit measure (before interest, taxes and wear on equipment) was $2.7B, the same as a year ago. It kept about 24¢ of every $1 of sales on that measure, a little less than a year ago.
+R|g|Stone Prices Rose|It sold 2% more crushed stone and charged 5% more for it. Cement prices fell 2%.
+R|r|Diesel And Housing Hurt|Since July 2026, diesel and trucking costs jumped, and US home building got weaker. Profit in its US building products unit fell 18%.
+R|g|Big Purchase Done|It finished buying Arcosa for $8.5B and spent $1.9B more on 27 smaller companies this year.
+R|g|Profit Of $1.25B|Final profit was $1.25B. Before a write-down, it earned $2.09 per share.
+C|Lower Forecast For 2026|CRH now expects $7.8B to $8.0B of its main profit measure for the year. The boss blamed higher energy costs, weaker housing, and only two months of Arcosa this year.
+C|A New Plan To Save Money|A program called Velocity should add about $400M a year to profit by the end of 2028. Setting it up will cost about $400M once. About 40% of the gain should come in 2027.
+C|$6B To Buy Back Shares|CRH announced a new $6B plan to buy back its own shares through 2030.
+C|Next Year Looks Better|The bosses expect prices to catch up with costs in 2027 and margins to grow again. They expect costs to rise by mid-single digits.
+C|What Analysts Worried About|Why the forecast went down, how much prices must rise to cover costs, and how the new buyback fits with buying more companies.
+N|$7.8B to $8.0B of its main profit measure in 2026
+N|Final profit of $3.1B to $3.3B in 2026
+N|About $400M a year of savings from Velocity by the end of 2028
+N|A $6B share buyback through 2030
+N|Keep about 24¢ of every $1 of sales on its main profit measure in 2030
+G|Sales, a year ago and now|$11.07B|$11.40B|g
+G|Main profit measure, a year ago and now|$2.7B|$2.7B|m
+
+@EW
+R|g|Sales Grew 11%|Edwards, which makes artificial heart valves, sold $1.72B, against $1.55B a year ago.
+R|g|Main Valve Up 8.8%|Its valves put in through a thin tube instead of open-heart surgery (TAVR) sold $1.2B, 8.8% more than a year ago.
+R|g|Newer Valves Grew Fast|Devices that fix or replace two other heart valves, the mitral and the tricuspid, sold $207M, up 45.6%.
+R|m|Surgery Valves Up 3%|Valves used in open-heart surgery sold $264M, up 3%.
+R|g|It Keeps A Lot|After making its products it kept 78.7¢ of every $1, up from 77.9¢. Adjusted profit was $0.80 per share.
+R|m|A Write-Down Cut Official Profit|Under standard accounting rules it earned $0.53 per share, mainly because it wrote down a research project.
+C|Higher Forecast For 2026|Edwards now expects sales to grow about 11.5% this year, and profit of $2.97 to $3.05 per share, 18% more than last year at the middle.
+C|A Study Could Widen Use|A big study called PROGRESS showed benefits of treating patients with moderate valve narrowing earlier. The company says that group is one to two times as big as the severe group.
+C|Less From Taking Rivals' Customers|Gains from winning customers away from rivals have leveled off. Future growth should come mostly from more patients being treated.
+C|A Goal For The Newer Valves|It aims for $2B of sales from mitral and tricuspid devices in 2030.
+C|What Analysts Worried About|Whether valve growth will slow in 2027, when moderate patients could be approved, and why the forecast for the last three months of 2026 looks cautious.
+D|JPMorgan|When will Edwards ask for approval to treat moderate patients, and when could it come?|That they don't usually comment on talks with the FDA, and won't now. More news at its investor meeting on December 4, 2026.|This group of patients could add a lot of new demand.
+N|Sales growth of about 11.5% in 2026
+N|$2.97 to $3.05 of profit per share in 2026
+N|$780M to $790M of mitral and tricuspid sales in 2026
+N|Sales of $1.67B to $1.75B in the last three months of 2026
+N|About 10% average yearly sales growth over the long term
+G|Kept after making products, out of $1, a year ago and now|77.9¢|78.7¢|g
+G|Sales, a year ago and now|$1.55B|$1.72B|g
+G|Research spending as a share of sales, a year ago and now|18.1%|16.4%|m
+
+@HLT
+R|g|More Money Per Room|Hilton hotels earned 5.8% more per available room than a year ago. Both prices and the share of rooms filled beat its own expectations.
+R|g|Business Travel Led|Business travelers brought 8.3% more per room and groups 8.2% more. Holiday travel grew only 1.6%.
+R|g|Record Room Openings|It added over 180 hotels and more than 27,000 rooms, its most ever in one quarter without buying another company.
+R|g|Main Profit Up 8.4%|Its main profit measure (before interest, taxes and wear) was $1.058B, above the top of its forecast. Sales were $3.33B, against $3.12B a year ago.
+R|g|A Big Pipeline|More than 543,000 rooms are planned or being built. Hotels that switched from other brands made up 37% of openings.
+R|m|Some Weak Spots|The Middle East conflict, big renovations in hotels it owns, and lower fees from timeshares hold back profit. Revenue per room in China should fall a little this year.
+C|2027 Looks Good|The boss expects revenue per room to grow 3% to 4% in 2027, led by business travel, then groups, then holidays.
+C|Big Returns To Owners|Hilton plans to return about $3.5B to shareholders in 2026 through buybacks and dividends.
+C|AI Booking Is Still Tiny|Hilton works with every new AI booking helper, like Muse. The boss called this traffic insignificant right now, but said it is the future and could bring cheaper direct bookings.
+C|Hotel Owners Feel Better|After a rough few years for hotel owners, the boss says they now feel a lot better.
+C|What Analysts Worried About|Demand in 2027, whether higher interest rates will slow new hotel building, and how AI booking tools change the role of travel websites.
+S|One straight answer: asked how much of next year's room growth is already certain, the boss said a little over 80% is already on the books.
+N|Revenue per room up 4% to 4.5% in 2026
+N|Main profit measure of $4.06B to $4.08B in 2026
+N|Room count growth of 6% to 7% a year for the next several years
+N|About $3.5B returned to shareholders in 2026
+N|Revenue per room up 3% to 3.5% in the last three months of 2026
+G|Sales, a year ago and now|$3.12B|$3.33B|g
+G|Share of new rooms from hotels switching brands, long-term average and this year|about 30%|about 40%|g
+
+@KMB
+R|m|Sales Were Flat|Kimberly-Clark, maker of Huggies diapers and Kleenex tissues, took in $4.13B, against $4.15B a year ago.
+R|r|A Soft Quarter In North America|Stores keeping less stock cut North America growth by more than a point. Losing some club store space for diapers cost about another point. A new product was pushed back because a new machine did not make it well enough.
+R|g|Tissue Gained Ground|Its tissue business won a bit more market share for the third quarter in a row. Online sales grew more than 20%.
+R|r|China Diapers Hit Hard|In China, bad news about its diapers spread fast and hurt sales. A government review came out in its favor, but the company expects that business to stay weak through the end of 2026.
+R|m|Costs Went Up|It now expects about $250M of extra costs from higher prices this year, $50M more than it said in August 2026, mostly because of trucking.
+R|g|Kenvue Brands Improved|Kenvue, the maker of Tylenol that it just bought, grew about 3% in the quarter. Zyrtec, Nicorette and Rogaine all sold more this year.
+C|The Kenvue Deal Is Done|Kimberly-Clark finished buying Kenvue in the first week of November 2026. The boss wants the merger to be "boring", with no surprises.
+C|$1.9B Of Cost Savings|The company plans about $1.9B of yearly cost savings from the deal, and the boss thinks it will beat that. There will be big staff changes throughout 2027.
+C|Profit Dips In 2027|Compared with Kimberly-Clark alone, profit per share should be down by mid-single digits in 2027. By 2028 it expects to be back on its normal growth path.
+C|Cheaper Diapers With Amazon|It launched a lower price diaper brand, Big Dreams, together with Amazon.
+C|What Analysts Worried About|Why North America was weak, how fast China will recover, and whether the hoped-for extra sales from the deal are realistic.
+S|One straight answer: asked if earnings will fall in 2027 and then bounce back, the finance chief said "that is exactly it."
+N|About $1.9B of yearly cost savings from the Kenvue deal
+N|Profit per share in 2027 down by mid-single digits against Kimberly-Clark alone, then recovery in 2028
+N|About flat prices for 2026
+N|Launch the delayed new product, likely early in 2027
+G|Sales, a year ago and now|$4.15B|$4.13B|m
+G|Extra costs from higher prices expected for 2026, August 2026 and now|$200M|$250M|r
+OK|200|250 minus 50, both said in the call
+
+@NDAQ
+R|g|Revenue Up 14%|Nasdaq's revenue after rebates it pays to traders was $1.5B, up 14% from a year ago.
+R|g|Software And Data Lead|Sales of its software, data and index services rose 18% to $1.2B. Yearly subscription revenue grew 14% to $3.4B.
+R|g|Index Business Boomed|Index revenue jumped 39%. Money in funds that follow its indexes topped $1.1 trillion.
+R|g|IPO Wins|It won eight of the ten biggest stock market debuts this quarter. 15 new companies listed, raising $32B.
+R|g|Profit Up 19% Per Share|Profit was $588M, or $1.04 per share, up 19%. It kept 57¢ of every $1 of revenue as operating profit.
+R|m|Trading Grew Slowly|Its trading business grew only 2%, to $309M.
+C|Trading Almost Around The Clock|Nasdaq plans to start trading stocks 23 hours a day on weekdays on December 6, 2026.
+C|Against A New SEC Exemption|The SEC let new venues trade digital "tokens" of stocks with fewer rules. Nasdaq opposes this and will keep its own stock out. It is building its own stock token, to launch in the first half of 2027.
+C|Bought A Trading Venue|It closed its purchase of LeveL, the third largest US stock trading venue outside the exchanges, on October 15, 2026.
+C|AI In Its Fraud Software|Many banks now use AI agents in its anti-fraud software, Verafin, and 70 already pay for them.
+C|Buying Back Shares|It spent $323M on its own shares this quarter and $1.2B so far this year, about twice last year's pace.
+C|What Analysts Worried About|Mostly tokens: what the new SEC rule means, whether listed companies want tokenized shares, and how much money this could bring.
+N|23-hour weekday trading from December 6, 2026
+N|A Nasdaq stock token in the first half of 2027
+N|Costs of $2.55B to $2.58B for 2026
+N|$7M to $8M of revenue from LeveL in the last three months of 2026
+G|Cost forecast for 2026, last quarter and now|$2.53B to $2.57B|$2.55B to $2.58B|m
+G|Operating profit kept per $1 of revenue, a year ago and now|56¢|57¢|g
+OK|56|57% minus 1 percentage point, both said in the call
+
+@OKE
+R|g|Main Profit Up 6%|ONEOK, which moves and processes natural gas and gas liquids through pipelines, earned $2.24B on its main profit measure (before interest, taxes and wear), 6% more than a year ago.
+R|g|Profit Of $1.35B|It earned $1.35B, or $2.13 per share. That includes a one-time tax benefit of $336M from a deal.
+R|g|Sales Jumped|Revenue was $12.46B, against $8.63B a year ago.
+R|g|More Volume|It handled 6% more raw gas liquids, nearly 1.7 million barrels a day. Volumes from the Permian area in West Texas rose 16%.
+R|g|Debt Cut By $5.5B|The investor Apollo put $9B into part of its business. ONEOK used it to pay off nearly $5.5B of debt and got better credit ratings.
+R|m|Spending More|It now expects to spend about $3.5B on new pipelines and plants this year, up from about $3.2B.
+C|Forecast Raised A Third Time|Its 2026 forecast for the main profit measure is now about $8.55B at the middle, $200M more than last quarter and $450M more than in February 2026.
+C|Less Debt From Now On|It now targets debt of about 3.25 times yearly profit or less, down from about 3.5 times. It expects to get below 3 times within a few years.
+C|2027 Is Set Up Well|It gives no 2027 forecast until February 2027. The boss said he really likes how 2027 looks. Spending should be around $3B in 2027, then $2.5B to $3B a year.
+C|Brazos Is Going Well|The pipelines and plants it bought from Brazos carry more than expected. Its plant there is full.
+C|What Analysts Worried About|Whether the forecast for the last three months is too cautious, how much it will spend on new projects, and why its crude oil volumes looked weak.
+S|One straight answer: asked if the year-end forecast is cautious, the finance chief said that if conditions stay as they are, it is "probably on the conservative side."
+N|Main profit measure of about $8.55B in 2026
+N|Final profit of about $4.18B in 2026
+N|About $3B of spending in 2027
+N|Debt at about 3.25 times yearly profit or lower
+N|Mid to high single digit yearly growth in its main profit measure for five to seven years
+G|2026 forecast for the main profit measure, February 2026 and now|$8.1B|$8.55B|g
+G|Spending forecast for 2026, last quarter and now|$3.2B|$3.5B|m
+G|Debt target, before and now|3.5 times|3.25 times|g
+OK|8.1|8.55 minus 0.45, both said in the call
+
+@SNPS
+R|g|Sales Up 16%|Synopsys, which makes software and ready-made parts used to design computer chips, sold $2.61B from August to October 2026, against $2.25B a year ago.
+R|g|Full Year Up 39%|For the year it sold $9.774B, including about $3B from Ansys, the simulation software company it bought.
+R|g|Chip Design Tools Up 14%|Its core chip design tools grew 14% this quarter and 11% for the year. Ansys grew about 17%.
+R|g|Chip Parts Up 29%|Ready-made chip parts it licenses to customers grew about 29% this quarter, but only about 6% for the year.
+R|g|Record $14B Of Signed Orders|Customers have signed orders worth about $14B that it will deliver later, up $3.1B in three months.
+R|m|Official Profit Was Small|Under standard rules it earned $0.84 per share this quarter. Its own adjusted measure, which leaves out some costs, was $4.42.
+C|2027 Forecast Kept|It still expects $11.1B to $11.2B of sales in fiscal 2027, the same as it said on September 30, 2026.
+C|AI Helpers For Chip Designers|More than 100 customers are working with its AI agents that do engineering work. Renesas saw checking work go up to 20 times faster. It also built GPT-Synopsys with OpenAI.
+C|Savings A Year Early|It expects to reach $400M of yearly cost savings from the Ansys deal in 2027, one year earlier than planned.
+C|Cash Came Early|Spare cash was about $3B for the year, $400M more than planned, because some big customers paid early. That will make 2027 look weaker in comparison.
+C|What Analysts Worried About|Why it didn't raise the 2027 forecast, how much more it can earn from AI tools, and whether AI models could replace its software.
+D|Barclays|If a customer spends $100 on chip design tools, how much more could Synopsys earn when that customer adds its AI agents?|It listed three ways it charges for AI, but gave no number or range.|This is the main way AI could add to sales.
+D|JPMorganChase|How many new chip designs are customers starting, compared with a year ago?|That design starts keep growing for AI chips, but no number.|New chip designs drive demand for its tools.
+S|One straight answer: asked how much of the $14B in signed orders is due within a year, the finance chief said the low 40s, in percent.
+N|Sales of $11.1B to $11.2B in fiscal 2027
+N|$8.16 to $8.61 of profit per share under standard rules in fiscal 2027
+N|About $3.1B of spare cash in fiscal 2027
+N|Sales of $2.825B to $2.875B in the first quarter of fiscal 2027
+N|$400M of yearly savings from the Ansys deal in 2027
+G|Sales this quarter, a year ago and now|$2.25B|$2.61B|g
+G|Signed orders still to deliver, last quarter and now|$10.9B|$14B|g
+G|Adjusted operating profit per $1 of sales, last year and this year|37.3¢|41.8¢|g
+OK|10.9|14 minus 3.1, both said in the call
+OK|37.3|41.8 minus 4.5 points, both said in the call
+
+@URI
+R|g|Record Sales|United Rentals, which rents out construction and industrial equipment, took in $4.9B, up 16%. Rental revenue rose 18% to $4.3B.
+R|g|Profit Up 33% Per Share|Adjusted profit was $15.55 per share, up 33% and a record.
+R|g|It Kept More|Its main profit measure (before interest, taxes and wear) was a record $2.3B. It kept 47.6¢ of every $1 on that measure, more than a year ago.
+R|g|Specialty Rentals Boomed|Rental revenue in its specialty unit grew 35%. It opened 12 new specialty branches this quarter and 40 so far this year.
+R|m|Renting From Others|Equipment it rents from others to pass on to customers, plus extra services, grew over 37%. The boss says that shows it needs more machines of its own.
+R|m|Used Machines Sold|It sold used equipment that cost $677M new, and got $348M for it.
+C|Higher Forecast|It now expects $18B to $18.2B of sales in 2026, $450M more than before, and $8.3B to $8.4B of its main profit measure, $300M more.
+C|Buying More Machines|It raised its spending on new rental equipment by $300M, to $5.2B to $5.5B, because demand is strong right now.
+C|Big Projects Keep Coming|Data centers, power, gas export plants and factories drive demand. Even without data centers, its business with non-home building grows by strong double digits.
+C|Customers Feel Positive|The company surveys customers often. Despite worries about energy prices and interest rates, they still feel good about their prospects.
+C|What Analysts Worried About|Whether rivals and an equipment maker will flood the market with machines, and why profit gains in the last three months of 2026 may look smaller.
+N|$18B to $18.2B of sales in 2026
+N|$8.3B to $8.4B of its main profit measure in 2026
+N|$5.2B to $5.5B spent on rental equipment in 2026
+N|Spare cash of $2.15B to $2.45B in 2026
+N|About $2.8B of used equipment (at original cost) sold in 2026
+G|Sales growth without used sales, January 2026 and now|close to 6%|better than 13%|g
+G|Equipment spending forecast, last quarter and now|$4.9B to $5.2B|$5.2B to $5.5B|m
+G|Kept on its main profit measure, a year ago and now|46¢|47.6¢|g
+OK|46|47.6 minus 1.6 points (160 basis points in the call)

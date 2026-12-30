@@ -1,0 +1,233 @@
+@AEP
+R|g|Profit Per Share Up 24%|AEP runs power lines and power plants in 11 states. By its own count it earned $2.23 per share, up from $1.80 a year ago. In total that was $1.2B.
+R|g|Every Part Earned More|All its business groups earned more than a year ago. Approved price raises, more demand and new lines and plants all helped.
+R|g|Much More Power Signed Up|Customers have now signed up for 84 GW of extra power through 2031, up from 69 GW three months ago. Data centers, factories and energy projects drive it.
+R|g|Some Must Pay Even If They Don't Use It|35 GW of that is under contracts where the customer pays whether it uses the power or not.
+R|m|Texas Is Still Waiting|In Texas, 46 GW is signed in letters of agreement. But the state grid operator is still checking all the data center requests, and that review is late.
+R|m|New Shares Pay For Part Of It|About 24% of the new spending will be paid by selling new shares. It already has over $5B of shares sold for delivery later.
+C|A $100B Plan|AEP plans to spend $100B in five years, mostly on plants and long power lines. What it owns and may charge customers for should grow from $87B in 2026 to $162B by 2031.
+C|Faster Growth Promised|It now expects profit per share to grow 9% to 11% a year through 2031, up from 7% to 9% before.
+C|A New Group For Long Contracts|AEP Infrastructure holds projects with long contracts, like fuel cells in Wyoming that will power Google for 20 years.
+C|Small Dividend Raises|The dividend should grow only about 2% a year, so more cash goes into building.
+C|What Analysts Worried About|How many new shares will it sell? How much of the Texas demand is already in the plan? And will new gas plants sit in the regulated companies or in a separate one?
+W|Sell $1B of new shares this year|Done well before the end of September|g|Done
+W|Profit per share of $6.25 to $6.55 in 2026|Now at or above the top of that range|g|Better
+N|Profit per share at or above $6.55 in 2026
+N|Profit per share of $6.75 to $7.05 in 2027 and $7.40 to $7.70 in 2028
+N|Profit per share up 9% to 11% a year from 2027 through 2031
+N|$100B of spending in five years, with about $55B of cash from the business
+N|Dividend growth of about 2% a year
+G|Extra power signed up through 2031|69 GW last quarter|84 GW|g
+G|Yearly growth goal for profit per share|7% to 9%|9% to 11%|g
+G|Savings for households from big new customers|Up to $16B last quarter|Up to $21B|g
+OK|24|2.23 divided by 1.80 = 1.24
+@BE
+R|g|Sales More Than Doubled|Bloom makes fuel cells that turn gas into electricity on site, often for data centers. Sales were $1.24B, up 138% from a year ago.
+R|g|The Machines Passed $1B|Sales of the power machines alone were $1.07B, up 179%. It was the first quarter over $1B.
+R|g|It Keeps More|After paying to make its products, it kept 34.5¢ of every $1. That is about 4 points more than a year ago.
+R|g|A Real Profit|Operating profit was $286M, up over 500%. Profit was 78¢ per share, against a loss of 10¢ a year ago.
+R|r|Cash Went Out|The business used $27M of cash, because it built up stock and waits for customers to pay. After paying for new factory machines, $181M more went out than came in.
+R|g|Plenty Left In The Bank|It ended the quarter with $2.5B of cash.
+C|A Much Higher Forecast|In the spring it expected sales to grow 60% this year. Now it expects about 122%, or $4.4B to $4.6B.
+C|A Bigger Factory|It is adding space in Fremont, California, to go past 5 GW of machines a year.
+C|A Big Deal With AEP And Google|AEP will use 700 MW of Bloom machines with carbon capture to give Google almost carbon free power.
+C|Fast Power For Data Centers|The boss says Bloom will not hold back Nebius, a data center company in New Jersey, from turning on all 300 MW.
+C|What Analysts Worried About|Why does cash lag behind profit? How fast can it add factory space? And how fast do its orders grow?
+D|Mizuho|Your orders grow faster than sales. How fast exactly?|That exact numbers come next quarter, and that he would not even give a direction. No number.|Orders show what sales next year could look like.
+W|Sales growth of about 60% this year|Now about 122%|g|Better
+W|Keep about 32¢ of every $1 after making products this year|Now about 34¢|g|Better
+N|Sales of $4.4B to $4.6B in 2026
+N|About 34¢ of every $1 kept after making products in 2026
+N|Operating profit of $960M to $1.03B in 2026, by its own count
+N|Profit per share of $3.10 to $3.40, by its own count
+G|Kept after making products|30.3% in 2025|34.5% this quarter|g
+G|Forecast operating profit as share of sales|14% in February|22%|g
+G|Profit per share, by its own count|15¢ a year ago|94¢|g
+OK|4|412 basis points is about 4 points
+@CMI
+R|g|Sales Up 13%|Cummins makes engines, generators and parts. It sold $9.4B, 13% more than a year ago. Growth sped up from 3% in the first quarter and 9% in the second.
+R|g|Record Profit|Profit before interest, taxes and wear was a record $1.8B, or 18.9% of sales. A year ago it was 14.3%, hurt by a $240M charge.
+R|g|Data Centers Drive It|Its power systems unit sold a record $2.3B, up 15%, and kept 25.4% as that profit. Generator sales in China rose 42%.
+R|g|Truck Engines Came Back|It sold 24,000 heavy truck engines, 68% more. Medium truck engines rose 88%.
+R|r|Pickup Engines Fell|It shipped 34,000 engines for pickup trucks, 16% fewer. In China it sold 15% fewer truck engines, as more buyers pick battery trucks.
+R|g|Cash For Owners|It made $1.4B of cash from its business and gave $661M back to owners in buybacks and dividends. Profit was $8.25 per share.
+C|Sales A Bit Short|Sales came in below its own hopes. About half was a supplier problem it expects to catch up, and half was weak pickup demand.
+C|Waiting For New Truck Rules|The US EPA should publish its 2027 engine rule, likely in December. Some truck buyers wait until then.
+C|Generator Orders Reach Into 2028|Orders for its large generators now reach into the second half of 2028. Data center orders outside the US now about match those at home.
+C|Costs Creep Up|Freight and other costs are rising. Price, costs and tariffs together were a slight negative.
+C|What Analysts Worried About|Can it reach its profit goals with the new engine rules? Why will power systems profit dip next quarter? And is the generator boom safe from the debate over data centers?
+W|Sales growth of 10% to 13% in 2026|About 10%, the low end|m|Low End
+W|125,000 to 140,000 pickup engines in 2026|Now 118,000 to 122,000|r|Worse
+W|130,000 to 140,000 medium trucks built in North America in 2026|Now 125,000 to 130,000|r|Worse
+N|Sales up about 10% in 2026, with 18.2% kept as profit before interest, taxes and wear
+N|About 15% sales growth in the last quarter of 2026
+N|Power systems sales up 15% to 18% in 2026
+N|More capacity for big generators next year, and more again in 2028
+N|Detailed 2027 forecast in February
+G|Kept as profit before interest, taxes and wear|14.3% a year ago|18.9%|g
+G|Power systems profit share|22.9% a year ago|25.4%|g
+G|Sales growth|3% in the first quarter|13% this quarter|g
+@EOG
+R|g|Record Production|EOG drills for oil and gas in the US. It pumped more oil, gas liquids and gas than ever, and costs per barrel came in below its own plan.
+R|g|Sales Jumped With Oil Prices|Sales were $8.55B, up from $5.85B a year ago. By its own count it earned $4.87 per share.
+R|g|$2.2B Of Spare Cash|After paying for new wells, it had $2.2B of cash left over in three months.
+R|g|$1.5B Back To Owners|About $540M went to dividends and $1B to buying back shares.
+R|g|A Strong Balance Sheet|It holds $5.7B of cash. Its debt minus cash is only about $2.2B.
+R|g|Fewer Shares|Since it started buying back shares in 2023, the number of shares fell 13%.
+C|Dividend Up 8%|The yearly dividend rises to $4.40 per share. It has paid one for 28 years without a cut.
+C|A Gas Deal Tied To Asia|A 10 year deal with ENGIE, a French energy company, links the price of part of its gas to Asian prices from 2030.
+C|A Bigger Gas Plant|It will double its Janus gas plant to 600 million cubic feet a day by the second half of 2028. It expects a return over 30%.
+C|Early Wells In The UAE|Its first two long wells in the United Arab Emirates average 700 barrels a day each.
+C|A New Money Boss|CFO Ann Janssen retires. Jeff Hibbard takes over on January 1, 2027.
+C|What Analysts Worried About|Will drilling costs rise in 2027? Will EOG buy other companies? And can it still hand back 70% of spare cash with the year almost over?
+S|One straight answer: can it still hand back 70% of this year's spare cash? Yes. It expects to return $6.8B, with $2.2B as dividends and the rest as buybacks.
+N|At least 70% of this year's spare cash back to owners
+N|5% more oil and 14% more total production in 2026, with spending of $6.5B
+N|$9.7B of spare cash in 2026 at today's prices
+N|Low single digit oil growth in 2027
+N|About $200M in 2027 for the bigger gas plant
+G|Sales|$5.85B a year ago|$8.55B|g
+G|Shares outstanding|2023|13% fewer|g
+G|Regular dividend per share|Before the raise|$4.40 a year, 8% more|g
+@GM
+R|g|Record Sales|General Motors sold $50B, 3% more than a year ago.
+R|g|Profit Up 22%|Profit before interest and taxes, by its own count, was $4.1B. Profit per share rose over 30% to $3.70.
+R|g|North America Kept More|In North America it kept 8.7% of sales as that profit, 2.5 points more than a year ago.
+R|g|Software Grows|Money for software and services that it will count later is up 40% from a year ago. It should near $7.5B by year end.
+R|r|Costs Jump|Steel and copper cost about 50% more than last year's average. Metals, shipping and memory chips add about $2B of costs this year.
+R|m|Smaller Electric Car Losses|It expects to lose $1B to $1.5B less on electric cars this year, mostly by building fewer of them.
+C|New Pickups Arrive|The new Silverado and Sierra pickups reach showrooms by the end of the year. Truck numbers stay about flat in 2027 while three plants switch over.
+C|$20B For Buybacks|The board approved $20B more for buying back shares. Since 2023 the number of shares has fallen 37%.
+C|2027 Should Be Better, If Costs Ease|The bosses expect 2027 to beat 2026, but only if demand stays strong and metal and shipping costs come down a bit.
+C|Hands Off Driving On Highways|In 2028 the Escalade IQ is to drive itself on highways, with no limits on which highways.
+C|What Analysts Worried About|How will GM make up for higher costs? Will buyers keep paying for expensive trucks? And how much can AI save?
+D|Morgan Stanley|How much can cuts in fixed costs save in 2027?|"I am not going to quantify it right now." Numbers come with the 2027 forecast.|Savings are one of the main ways to cover the higher costs.
+D|Morgan Stanley|Will buybacks speed up in 2027, when it owes suppliers less?|That GM never says ahead how much it will buy back.|Buybacks are a big part of what owners get.
+S|One straight answer: how much tariff money comes back this year? About $600M to $800M, from its own refunds and its suppliers'.
+W|Profit before interest and taxes of $14B to $16B in 2026|Now $14.5B to $15.5B|m|Narrowed
+W|Spare cash from cars of $9.5B to $11.5B|Now $11.5B to $12.5B|g|Better
+W|Tariff costs of $2.5B to $3.5B|Now at the low end|g|Better
+N|Profit before interest and taxes of $14.5B to $15.5B in 2026
+N|Profit per share of $12.75 to $13.75 in 2026
+N|$11.5B to $12.5B of spare cash from cars in 2026
+N|Super Cruise, its hands free driving, in close to 50% more cars next year
+N|Software money growing by double digits in 2027
+G|Profit kept in North America|6.2% a year ago|8.7%|g
+G|Steel and copper prices|Last year's average|About 50% higher|r
+G|Software money to count later|A year ago|40% more|g
+OK|6.2|8.7 minus 2.5 = 6.2
+@INTU
+R|g|Sales Up 12%|Intuit makes TurboTax, QuickBooks and Credit Karma. It sold $4.4B, 12% more, above the top of its own forecast.
+R|g|Profit Jumped|Operating profit was $0.9B, up 63%. Profit per share was $2.59, also up 63%.
+R|g|Business Software Leads|Sales to businesses grew 15%. Online QuickBooks and its add ons grew 20%.
+R|g|Bigger Customers Grow Fastest|Products for mid sized companies grew 41%. Intuit Enterprise Suite, for bigger firms, now brings in $177M a year.
+R|r|Credit Karma Fell Short|Credit Karma, a free app that earns money from loan and card offers, grew 9%, less than Intuit wanted. Higher interest rates slowed it, and more people now search with AI tools.
+R|m|TurboTax Barely Moved|TurboTax grew 1%, about as expected. Fewer late tax returns from disaster areas than a year ago held it back.
+C|Mailchimp Is Sold|Intuit is selling Mailchimp, its email marketing tool, to Bending Spoons. All the cash goes to buying back shares.
+C|Free Taxes Inside Credit Karma|Credit Karma Tax offers free federal filing and $15 state filing. In a test, 70% of its users were new to Intuit.
+C|Next Quarter Looks Slow|Sales should grow only 6% to 7%, and TurboTax sales should fall, as more people use cheaper and free options early in the tax season.
+C|Forecast Cut For Credit Karma|It lowered this year's sales forecast because of Credit Karma. The profit forecast stays, thanks to lower costs for shares paid to workers.
+C|What Analysts Worried About|How much of the Credit Karma slowdown comes from AI and how much from rates? Can growth speed up later in the year? And why did profit after making products drop?
+D|JPMorgan|Why did the share kept after making products fall so much from last quarter?|That operating profit beat its plan and that it looks at costs over the full year. No reason for the drop.|It is the first step to profit, and it fell more than analysts expected.
+S|One straight answer: will all the Mailchimp money go to buybacks? Yes, all of the cash, within this fiscal year.
+N|Sales of $23.081B to $23.365B this fiscal year, 8% to 9% more
+N|Sales up 6% to 7% next quarter
+N|Credit Karma up 3% to 7% this fiscal year, TurboTax up 2% to 3%
+N|Profit per share of $20.12 to $20.36
+N|Mailchimp sale closing in early 2027
+G|Buybacks|A year ago|$1.5B, 73% more|g
+G|Quarterly dividend|A year ago|$1.38, 15% more|g
+G|Mid sized customers|A year ago|30% more|g
+@MPLX
+R|g|Profit Up 5%|MPLX owns pipelines and gas plants and works closely with Marathon Petroleum. Profit before interest, taxes and wear was $1.9B, 5% more than a year ago. Without assets it sold in late 2025, it grew 7.3%.
+R|g|More Gas Collected|It gathered 14% more gas than a year ago. In the Utica area of Ohio, volumes rose about 20%.
+R|g|Plants Run Nearly Full|Its gas plants in the Northeast ran at 93% of capacity.
+R|m|Bonus Costs Rose|Pay plans for staff cost $77M this quarter, $37M more than a year ago.
+R|g|$1.1B Back To Owners|It paid about $1.1B to its unit holders.
+C|Payout Up 12.5% Again|It raised its payout 12.5% for the third year in a row, to $4.84 a unit per year.
+C|Selling Assets|It sells pipes and other assets that serve two refineries Marathon is selling, for $750M.
+C|Next Year's Raise May Be Smaller|Because of that sale, another 12.5% raise in 2027 may not happen. It still expects a big raise, faster than its cash grows.
+C|A New Pipeline Out Of Texas|Solitude, a new gas pipeline out of the Permian area, should start in late 2029.
+C|What Analysts Worried About|Will Marathon buy all of MPLX? What does a merger of two big gas drillers mean for its prices? And how fast will the sale money be spent?
+D|Wolfe Research|Would Marathon use this moment to buy out the rest of MPLX?|That it always looks at the structure, and that the share swap price is not the only test. No yes or no.|It would change what unit holders own.
+N|Profit before interest, taxes and wear growing by mid single digits, faster in 2027
+N|A payout covered 1.3 times by cash each year
+N|The first new 150,000 barrel a day splitter and the export dock in the first half of 2028
+N|Lower spending in 2027 than in 2026
+N|The Solitude pipeline in late 2029
+G|Use of Utica plants|73% last quarter|89%|g
+G|Yearly payout per unit|$4.30 a year ago|$4.84|g
+G|Staff pay plan costs|$40M a year ago|$77M|r
+OK|4.30|4.84 divided by 1.125 = 4.30
+OK|40|77 minus 37 = 40
+@NUE
+R|g|Best Quarter In Three Years|Nucor makes steel. It earned $1.3B, or $5.80 per share, a bit above its own forecast.
+R|g|Sales Much Higher|Sales were $11.25B, up from $8.52B a year ago.
+R|g|Record Shipments|Its mills shipped over 7.2 million tons, a record for the third quarter in a row.
+R|g|Mills Earned More|The steel mills earned $1.8B before tax, $232M more than last quarter, as prices rose.
+R|g|Fewer Imports|Finished steel imports are down more than 13% from a year ago, helped by tariffs.
+R|m|Costs Crept Up|Energy, freight and supplies cost more. Its raw materials unit earned $105M, down from $146M last quarter.
+C|A New Mill In West Virginia|Its new sheet steel mill made its first steel in September and ramps up through 2027. Start up costs stay high in 2027.
+C|Towers For Power Companies|Orders for utility towers more than doubled since January. It now expects $200M a year from that business.
+C|Data Centers And The Border Wall|Data centers are about 15% of its order book. It ships thousands of tons a week for the border wall.
+C|Spending Falls|Spending on new mills should be about $2.5B this year and lower in 2027.
+C|What Analysts Worried About|How much more can it ship without the new mill? Why did costs rise? And can it win more work from car makers?
+D|Goldman Sachs|How much more can your current mills ship in 2027, without West Virginia?|A long list of strong markets, and that 2027 should be even stronger. No number.|It shows how much growth is left in the mills it already has.
+W|$150M a year from towers and structures|Now $200M|g|Raised
+W|About $2.5B of spending in 2026|At or slightly below that|g|On Plan
+N|Fourth quarter profit about the same as or a bit higher than this quarter
+N|Steel shipments up near the top of its 5% to 10% range in 2026
+N|The new galvanizing line at 50% use in the second quarter of 2027
+N|$200M a year from towers and structures in the long run
+N|Lower spending in 2027
+G|Steel products profit before tax|$353M last quarter|$465M|g
+G|Raw materials profit before tax|$146M last quarter|$105M|r
+G|Finished steel imports|A year ago|More than 13% lower|g
+OK|353|465 minus 112 = 353
+@RSG
+R|g|Sales Up 8.2%|Republic Services collects trash and recycling. Sales grew 8.2% to $4.56B.
+R|g|Prices Rose|Prices for the same customers rose 6.3%. With higher fuel fees, it was over 8%.
+R|g|Hazardous Waste Jumped|Its environmental unit, which handles hazardous and industrial waste, grew 21%. A few big emergency cleanups helped. Without them, it grew about 9%.
+R|m|Volume About Flat|The amount of trash fell 0.7%. Without one time landfill loads a year ago, it rose 0.2%.
+R|m|Profit Grew Slower Than Sales|Profit before interest, taxes and wear grew 4.8%. Fuel and health care costs cut into it. It kept 31.8% of sales as that profit.
+R|g|Cash And Buybacks|It made $2.28B of spare cash so far this year and gave $1.43B back to owners.
+C|AI Sets Prices|AI pricing tools now run across the business. Better truck routes help mostly in 2027 and 2028, worth about $100M a year by the end of 2028.
+C|More Electric Trucks|It runs over 280 electric trash trucks and expects more than 300 by year end.
+C|Buying Small Rivals|It spent $1.1B on purchases this year, in about 25 deals, and expects at least $1.2B.
+C|Volume Should Turn Up|The boss expects trash volume to grow in 2027, if the economy holds up.
+C|What Analysts Worried About|Can the hazardous waste unit keep growing this fast? Will customers keep accepting higher prices? And how much will AI save?
+S|One straight answer: did customers push back on prices? A little. The boss said it held back slightly on some raises, but customers mostly accept them.
+W|Its July sales forecast|About $200M higher now, mostly from fuel fees|g|Raised
+N|Sales of $17.425B to $17.475B in 2026
+N|Profit before interest, taxes and wear of $5.5B to $5.575B
+N|Spare cash of $2.565B to $2.585B
+N|At least $1.2B spent on buying companies in 2026
+N|The 2027 forecast in February
+G|Environmental unit profit share|21.0% a year ago|25.4%|g
+G|Diesel price|About $6.50 in September|About $6.35 now|g
+G|Small and large container volume|Falling for over three years|Both up 0.5%|g
+OK|21.0|25.4 minus 4.4 = 21.0
+OK|0.7|70 basis points
+OK|0.2|20 basis points
+OK|0.5|50 basis points
+@TRGP
+R|g|Record Gas Volumes|Targa gathers and processes gas, mostly in the Permian area of Texas and New Mexico. It handled a record 7.5 billion cubic feet a day, 14% more than a year ago.
+R|g|Faster Than The Area|So far this year its Permian volumes rose 13%, while the whole area grew about 7%.
+R|g|Records Down The Line|It moved a record 1.17 million barrels a day of gas liquids and split a record 1.26 million barrels a day.
+R|m|Profit Dipped From Last Quarter|Profit before interest, taxes and wear was $1.5B, 6% less than last quarter. Fewer trading gains and lower exports offset the records.
+R|g|Exports Still Strong|It loaded 13.7 million barrels a month of propane and butane for export, 10% more than a year ago.
+C|A 20 Year Deal With Exxon|New fee based contracts with ExxonMobil lead to new gas plants. Exxon "drove a hard bargain", the boss said.
+C|Dividend Up 20% In 2027|It plans to raise the yearly dividend to $6 per share, after a 25% raise this year.
+C|Building A Lot|It spends about $5B on growth in 2026, and 2027 stays high. Several new plants start early.
+C|Years Of Double Digit Growth|The bosses expect Permian volumes to grow by double digits for several years.
+C|What Analysts Worried About|How much will new gas pipelines out of Texas help? Can deeper rock layers add more gas? And does the Exxon deal earn enough?
+D|Goldman Sachs|Can you turn years of volume growth into a profit growth number?|That the 2027 forecast comes in February, and that there are "enough breadcrumbs" to work it out. No number.|Volume growth only helps owners if profit follows.
+N|Profit before interest, taxes and wear of at least $6B in 2026, over 21% more than 2025
+N|A dividend of $6 per share in 2027
+N|Permian volume growth in 2027 similar to 2026
+N|The Speedway pipeline and a bigger export dock in the third quarter of 2027
+N|A 14th splitter at Mont Belvieu in early 2029
+G|Quarterly dividend|$1.00 a year ago|$1.25|g
+G|Yearly profit before interest, taxes and wear|Over $1B less in 2025|At least $6B in 2026|g
+G|Copperhead, Yeti and Yeti II plants|Planned later|Ahead of schedule|g
+OK|1.00|1.25 divided by 1.25 = 1.00

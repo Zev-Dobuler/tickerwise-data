@@ -1,0 +1,187 @@
+@APD
+R|g|Sales Grew 8% This Year|Air Products sells gases like hydrogen, oxygen and nitrogen to factories, refineries and chip makers. In its year to September 2026, sales grew 8% and profit per share grew 12% to $13.45.
+R|g|A Solid Last Quarter|From July to September 2026 it sold $3.56B, up from $3.17B a year earlier. Profit per share grew 6%, helped by new plants and the sale of an old one.
+R|g|Hydrogen Sold Out|Refineries wanted so much hydrogen that the boss said the company basically sold out in 2026. It sold a mid single digit percentage more.
+R|g|Much Less Spending|It spent $3.3B on new plants this year, $1.8B less than in 2025. For three years before, it had spent about $5B a year.
+R|g|Fewer People, Lower Costs|Cost cuts saved about $95M this year. It has 15% fewer workers than at its peak in 2024.
+R|r|Helium And Energy Hurt|Helium cut 3% from profit per share. Gas and power prices jumped in Europe late in the year, and it could not raise its own prices fast enough.
+C|A Bigger Order Book|Projects it has won but not yet built are worth about $3.3B, up from about $3B last quarter. Over $2B of wins in the last year are for chip makers.
+C|The Green Projects Wind Down|It has a little over $2B left to spend on its clean energy projects, like NEOM, a huge green hydrogen plant in Saudi Arabia. About $1.5B goes out in 2027 and the rest in 2028.
+C|Interest And Taxes Will Bite|Interest on canceled projects now hits profit, and its tax rate rises to 19%. Together they take about 2% off profit per share in its 2027 year.
+C|Buybacks Maybe Later|Asked about buying back shares, the boss said the company will probably get there once the big projects are paid for, but the board must agree first.
+C|What Analysts Worried About|Can it raise prices as fast as its rival Linde? What does NEOM cost and when does it pay back? And how long will the Middle East war keep hydrogen demand high and helium short?
+D|Morgan Stanley|On the loans for NEOM, who pays the interest and when does repayment start?|The boss said the company does not disclose the terms it has with the banks and its partners.|NEOM is one of the biggest projects the company has ever built, and outsiders cannot see these terms.
+N|Profit per share of $14.15 to $14.50 in the year to September 2027, 5% to 8% more
+N|$3.35 to $3.45 per share for October to December 2026, 6% to 9% more than a year ago
+N|$3B to $3.5B spent on new plants in the year to September 2027
+N|More cash coming in than going out in the year to September 2027
+N|The Edmonton hydrogen plant in Canada finished by the end of 2027
+G|Projects won but not yet built|About $3B last quarter|About $3.3B|g
+G|Spending on new plants|About $5B a year for three years|$3.3B in the year to September 2026|g
+G|Operating profit per $1 of sales|23.7¢ a year ago|24.4¢|g
+OK|23.7|24.4% this year minus the 0.7 point improvement
+@CI
+R|g|Sales Of $73.68B|Cigna is a health insurer that also runs Evernorth, a big business that handles prescription drugs for employers and health plans. It took in $73.68B from July to September 2026, up from $69.75B a year earlier.
+R|g|Profit Per Share $7.98|Adjusted profit was $2.1B, or $7.98 per share. That leaves out $146M of one time charges.
+R|g|Specialty Drugs Grew 15%|The part that sells and ships very expensive drugs earned $1.1B before taxes, 15% more than a year ago.
+R|m|Drug Benefits Stood Still|The part that runs drug plans for employers earned $765M before taxes, as expected. It lost some customers and prescriptions this year.
+R|g|Insurance Did Better|Cigna Healthcare earned 15% more before taxes. It paid 85¢ of every $1 of premiums in medical bills, as planned. Medical customers grew 2% this year to 18.5 million.
+R|m|Paying Down Debt|Debt fell to 41.8% of its total funding. It also bought back about $250M of its own shares.
+C|The Year Was Raised|It now expects at least $30.60 of adjusted profit per share for 2026.
+C|Tough Spots In 2027|Smaller discounts from drug makers, and fewer employers paying for weight loss drugs, will push drug plan profit down by a single digit percentage in 2027.
+C|Leaving The Exchange Market|Cigna is leaving the market where people buy their own health insurance. That costs about $200M in 2027, including leftover overhead.
+C|A New Drug Plan Model|Signature is a simpler drug plan with clear fees. Cigna's own insured customers move to it on January 1st, 2027, with wider use in 2028. It also targets $3B of yearly savings by 2030.
+C|What Analysts Worried About|How big each 2027 problem is, what leaving the exchange market costs, and whether state laws against owning both drug plans and pharmacies could hurt it.
+D|Bank of America|How much of the drag from leaving the exchange market comes back in 2028 and later?|The money boss said it costs about $200M in 2027 and that the company will work to remove leftover costs, but gave no number for 2028.|Without a number, nobody outside can tell how long the drag lasts.
+N|At least $30.60 of adjusted profit per share in 2026
+N|At least 10% more profit per share in 2027, starting from about $30
+N|Evernorth profit up by a low single digit percentage in 2027
+N|The full 2027 forecast on the next call
+N|At least $45 of profit per share in 2030
+G|Debt as a part of total funding|About 42.8% in June|41.8%|g
+G|Medical customers|At the start of 2026|18.5 million, 2% more|g
+OK|42.8|41.8% plus the 1 point drop during the quarter
+@DDOG
+R|g|Sales Grew 35%|Datadog sells software that watches over companies' apps and computer systems. It took in $1.2B from July to September 2026, 35% more than a year ago and above its own forecast.
+R|g|Regular Customers Sped Up|Customers that are not AI companies grew their spending by a high 20s percentage, up from about 20% a year ago. It was the fifth quarter in a row of faster growth.
+R|g|More Big Customers|About 4,860 customers pay $100,000 or more a year, up from about 4,060. They bring about 91% of its yearly revenue.
+R|g|Good Profit And Cash|It kept about 81¢ of every $1 after running its service. Before counting pay in shares, operating profit was $334M. Spare cash was $251M.
+R|g|Signed Orders Grew 38%|Contracts signed but not yet turned into sales reached $3.85B.
+R|m|The Largest Customer Slowed|Its biggest customer used less, but still more than its minimum contract. The forecast counts only that minimum.
+C|A Slower Forecast|For October to December it expects $1.19B to $1.2B, 25% to 26% more. Without the largest customer, growth would be in the low to mid 30s percent.
+C|Early Renewals Cost A Little Now|Some big AI customers renewed early for bigger contracts at lower prices. The bosses say that is good later but trims sales right now.
+C|AI Customers Keep Coming|Over 850 AI companies use Datadog, up from about 750 last quarter. All 15 of the top 15 AI leaders are customers.
+C|Bits AI Is A Hit|Bits AI is a helper that looks into problems on its own. The boss called it the strongest product launch the company has ever had.
+C|What Analysts Worried About|How much of the beat came from the largest customer, how early renewals change the numbers, and what 2027 will look like.
+D|JPMorgan|How much of the beat came from the largest customer spending above its minimum?|The money boss said the company is not being specific.|The largest customer swings the numbers, and outsiders cannot see by how much.
+N|$1.19B to $1.2B of sales in October to December 2026
+N|$4.515B to $4.525B of sales in 2026, about 32% more
+N|$280M to $290M of operating profit before some costs in October to December, 24¢ of every $1
+N|The 2027 forecast on the next call
+G|Growth from customers that are not AI companies|About 20% a year ago|High 20s percent|g
+G|Customers using 4 or more products|54% a year ago|61%|g
+G|Customers using 10 or more products|8% a year ago|16%|g
+@FCX
+R|g|Sales Of $7.42B|Freeport digs copper, gold and molybdenum, a metal that makes steel stronger. It sold $7.42B from July to September 2026, up from $6.82B a year earlier.
+R|g|Profit Up Over 80%|Higher metal prices helped a lot. Net profit grew over 80% from a year ago, and operating profit at its US mines more than doubled.
+R|m|Grasberg At 67%|Its huge Indonesian mine is still coming back after a mud rush. It ran at 67% of capacity this quarter.
+R|r|Weather Slowed Work|Storms and dry weather got in the way. It cut its 2026 copper sales by about 2% because US mines made less.
+R|r|Energy Cost More|Energy costs about $500M more this year than in 2025. Diesel prices more than doubled.
+R|g|Nearly $1B To Owners|This year it returned nearly $1B to owners, including $300M of share buybacks.
+C|Big Growth Ahead|It expects over 20% more copper and over 50% more gold in 2027, then 10% more copper and 20% more gold in 2028.
+C|The Copper Price Matters A Lot|At $5 copper it would earn over $12B a year before interest, taxes and wear, and $19.5B at $7. Copper now sells for about $6.58 a pound.
+C|A New Recipe For Old Rock|Freeport is testing new chemicals that pull more copper out of old piles of low grade rock. The forecast counts 300 million pounds a year from this. The hope is 800 million, but that is not in the forecast.
+C|A Big Arizona Decision|The board will decide on a $4.5B expansion of the Bagdad mine in Arizona. It already has the permits.
+C|What Analysts Worried About|How fast Grasberg comes back, why US mines get less copper out of the rock, whether spending stays high, and whether it might buy another company.
+D|Raymond James|If the new chemicals work, could the extra copper go above 800 million pounds by 2030?|The boss said that she did not want to guess, and asked for a few more quarters.|It is one of the biggest upsides the company talks about, and there is no firm number yet.
+N|Its strongest quarter of 2026 in October to December, with 17% more copper and nearly three times the gold of July to September
+N|Over 20% more copper and over 50% more gold in 2027
+N|Grasberg at 80% by mid 2027 and near full by the end of 2027
+N|Net cash cost of $1.90 per pound of copper in 2026
+N|About $2B for optional new projects in 2027
+G|Copper price|$6.09 a pound on average this year|About $6.58 now|g
+G|Spending plan for 2027|The plan given last quarter|$400M higher, for more trucks and inflation|m
+G|US mine operating profit|A year ago|More than double|g
+@HOOD
+R|g|Record Sales Of $1.42B|Robinhood runs an app for trading stocks, options and crypto. It took in $1.42B from July to September 2026, 12% more than a year ago.
+R|g|Trading Set Records|Trading in shares, options and borrowing to trade all set records, each up around 50%. Bets on real world events grew 7 times.
+R|g|Profit Of 51¢ A Share|Profit per share was 51¢. Without losses on its own investments, it was 60¢.
+R|g|Money Keeps Coming In|Customers put in $16B more than they took out. Their total assets on the app were about $400B.
+R|g|Gold Grew Over 30%|5 million people pay for Robinhood Gold, its paid membership, over 30% more than a year ago.
+R|m|Less Earned On Crypto Trades|It earned less per crypto trade, mainly because a stablecoin savings product earns it less.
+C|Its Own Blockchain Started Fast|Robinhood Chain launched on July 1st, 2026. It saw over $100B of trading and about $50M of fees, and Robinhood kept about half of that.
+C|Trump Accounts Bring Money|These are new US government savings accounts for children. In October, over $13B came in, including $6B from a gift by the Dell family.
+C|Costs Kept In Check|It lowered the top of its 2026 cost forecast by $25M, to $2.675B to $2.75B.
+C|Sending Money By Text|The boss showed a new way to send money to friends by text message, even to people without the app.
+C|What Analysts Worried About|Lower earnings per trade, how much the blockchain can earn, costs in 2027, and interest rates. Each 0.25 point change in rates moves sales about 1.5%.
+D|JPMorgan|Could average revenue per customer reach a figure like $300?|The boss said that he was reluctant to give a goal, because many new young and foreign customers could pull the average down.|It is a simple way to see how much more each customer could be worth.
+N|$2.675B to $2.75B of costs before pay in shares in 2026
+N|More spending on Trump Accounts and credit cards in October to December 2026
+N|At least 20% growth in money put in each year, already reached for 2026
+N|Over half of the business outside the US in the long run
+G|Money put in this year|A goal of 20% growth|Already above it by October|g
+G|Event bets not about sports|15% last quarter|About 30%|g
+G|Event bets|A year ago|About 7 times bigger|g
+@LNG
+R|g|Sales Of $6.10B|Cheniere turns US natural gas into liquid gas, called LNG, and ships it around the world. It sold $6.10B from July to September 2026, up from $4.29B a year earlier.
+R|g|Record Shipments|It shipped a record 188 cargoes, about 17% more than a year ago.
+R|g|Profit Of About $1.2B|Profit before interest, taxes and wear was about $1.9B. Net profit was about $1.2B.
+R|g|New Plant Done Early|The seventh and last unit of its Corpus Christi Stage 3 project was finished ahead of schedule and on budget.
+R|g|More For Owners|It bought back about 2.8 million shares for about $730M and raised its dividend over 12% to $0.625 a quarter.
+C|Forecast Raised A Third Time|It now expects $8.75B to $9.25B of profit before interest, taxes and wear in 2026. At the middle, that is $2B more than it said in February.
+C|Qatar Became A Customer|QatarEnergy, a giant LNG maker hit hard by the Gulf war, signed long contracts for up to 4 million tons a year until 2054. Petrobras of Brazil signed for 0.8 million tons a year for 22 years.
+C|Prices Jumped|The price for its leftover gas went from over $10 in August to over $20 now. Customers with long contracts pay about $6.
+C|Growing At Home|It is close to deciding on a new unit at Sabine Pass that adds over 6 million tons a year. Permits for a Corpus Christi expansion should come by the third quarter of 2027.
+C|What Analysts Worried About|Will high prices kill demand in Europe and Asia? How much of 2027 is already sold, and at what price? How fast do permits come?
+N|$8.75B to $9.25B of profit before interest, taxes and wear in 2026
+N|53 million to 54 million tons of LNG made in 2026
+N|About 52 million tons sold under long contracts in 2027
+N|The dividend up at least 10% a year through the rest of the decade
+N|A decision on the Sabine Pass expansion in the coming months
+G|Tons sold under long contracts|46 million to 47 million in 2026|About 52 million in 2027|g
+G|Price for its leftover gas|Over $10 in August|Over $20 now|g
+G|LNG bought by China|83 million tons at its high three years ago|About 60 million this year|r
+@NTES
+R|m|Sales Of CNY 27.9B|NetEase makes video games, mostly in China. It took in CNY 27.9B, about $4.2B, from July to September 2026.
+R|m|Games Dipped A Little|Online games brought CNY 22.4B, down from CNY 22.8B a year ago and CNY 24.5B last quarter. Some of its own games earned less.
+R|g|It Kept More|It kept 68.4¢ of every $1 after making its products, up from 64.1¢ a year ago. It now shares less money with partners.
+R|g|Profit Of CNY 9.2B|Profit before some costs was CNY 9.2B, about $1.4B.
+R|g|A Mountain Of Cash|It has CNY 175.2B more cash than debt, up from CNY 163.5B at the end of 2025.
+R|m|Side Businesses Shrank|Youdao, its learning business, fell to CNY 1.4B from CNY 1.6B. Cloud Music brought CNY 1.9B, close to last year.
+C|Old Games Still Strong|Onmyoji had its most monthly players since 2022 after its 10th birthday. Infinite Borders had its most daily players since it launched in 2015.
+C|Where Winds Meet Passed 100 Million|Its open world martial arts game passed 100 million players worldwide in August.
+C|Ananta Comes In January|Ananta, a new open world game set in a city, launches worldwide on January 15th, 2027, on PC, PlayStation 5 and phones. It will mainly sell looks, not random characters.
+C|Blizzard Games Do Well|The relaunched World of Warcraft: Forever set records in China, and Hearthstone had its most players of the year.
+C|What Analysts Worried About|Can Ananta earn enough by only selling looks? Will short videos made with AI steal time from games? Only three analysts asked questions.
+N|Ananta launches worldwide on January 15th, 2027
+N|A dividend of $0.117 per share, or $0.585 per US traded share
+N|One big new map for Where Winds Meet every year
+N|More buybacks under a $5B program, with about $2.3B used by September 30th, 2026
+G|Kept of every $1 from games|69.3¢ a year ago|74.3¢|g
+G|Marketing costs out of every $1 of sales|15.7¢ a year ago|14.7¢|g
+G|Cash above debt|CNY 163.5B at the end of 2025|CNY 175.2B|g
+@PSA
+R|g|Sales Of $1.37B|Public Storage rents out self storage units. It took in $1.37B from July to September 2026, up from $1.22B, mostly thanks to companies it bought.
+R|m|Older Stores Barely Grew|In storage places it has owned for a while, sales and profit each grew only 0.5%.
+R|g|New Customers Pay More|Rent for new customers rose 9%, the most since spring 2022. But about 7% fewer people moved in.
+R|g|Customers Stay Longer|Fewer people move out, which lets it raise rents on customers who stay.
+R|m|Profit Per Share $4.34|Its main profit measure for property companies (FFO) was $4.34 per share, only 0.7% more than a year ago.
+R|g|A Big Buying Year|It bought National Storage Affiliates and Public Storage Canada, and has spent or promised over $12.5B this year.
+C|The Year Was Raised|It now expects $16.90 to $17.10 of FFO per share for 2026, 10¢ more than before.
+C|Los Angeles Is Back|After emergency price limits from the fires ended, Los Angeles grew again. About half of the raised sales forecast comes from there.
+C|Less New Competition|Fewer new storage buildings in 2027 should help Sun Belt markets. Coastal and Midwest markets already grow 2% to 4%.
+C|AI Helps Run Things|Nearly 90% of customer contacts are online. Its AI helper Ellie has handled over 300,000 conversations.
+C|What Analysts Worried About|Can the 9% rent jump last? Will AI agents make it easier for customers to fight rent increases? Do higher mortgage rates hurt demand?
+D|KeyBanc|What does the data deal with Welltower cost?|The money boss said the company is not able to publicly disclose it, like with any vendor.|Outsiders cannot check what the deal costs.
+D|Green Street|How are new customer rents and leasing going at Public Storage Canada?|The boss said the company did not disclose anything on Canada yet, and would say more next quarter.|Canada is a new market, and there are no numbers for it yet.
+N|$16.90 to $17.10 of FFO per share in 2026
+N|About $4.26 of FFO per share in October to December 2026
+N|Older store sales up about 1% in October to December 2026
+N|Nearly $400M from selling new shares later at about $326 each
+G|Rent for new customers|The level at the end of 2025|28% higher|g
+G|Older store sales forecast for 2026|About 0.2% down last time|About 0.25% up|g
+G|FFO per share|$4.34 this quarter|About $4.26 expected next quarter|m
+OK|0.2|0.25% now minus the 0.45 point raise
+@TEL
+R|g|Sales Of $5.31B|TE Connectivity makes connectors and sensors for cars, factories and data centers. It sold $5.31B from July to September 2026, up from $4.75B. Without currency and deals, growth was 13%.
+R|g|Orders Jumped 29%|Orders were $6.1B, 29% more than a year ago. Orders for its industrial part rose 47%.
+R|g|Profit Per Share Up 21%|Adjusted profit per share grew 21% to $3.14.
+R|g|AI Data Centers Lead|Its data center business grew 17% from last quarter. Orders there grew about 70% this year.
+R|g|A Strong Year|Sales in the year to September 2026 were nearly $20B, 15% more. Profit per share rose 24% to $11.52.
+R|g|Plenty Of Cash|It made $1.2B of spare cash in the quarter, and about $800M went back to owners.
+C|Another Strong Year Expected|It expects double digit growth again in the year to September 2027, similar to the 12% of this year without currency and deals.
+C|$1B More From Data Centers|It expects over $1B more data center sales next year, mostly from AI, and that business to double again in a few years.
+C|Cars Are Flat|Fewer cars will be made, but TE expects to grow 4 to 6 points faster than car making, because cars use more electronics.
+C|A Record Backlog|Orders waiting to ship are about $8B, up about 30%. Most of the growth is data centers and aerospace.
+C|What Analysts Worried About|Will glass fiber replace the copper cables it sells inside AI racks? How uneven will data center sales be through the year? Can it pass on higher metal costs?
+N|Sales of $5.35B in October to December 2026, 15% more
+N|Adjusted profit per share around $3.30, 21% more
+N|Double digit growth in the year to September 2027
+N|Over $1B more data center sales in the year to September 2027
+N|Restructuring costs below $100M in the year to September 2027
+G|Orders in a quarter|About $4.7B a year ago|$6.1B|g
+G|Operating profit per $1 of sales for the year|20.8¢ last year|22¢|g
+G|Orders waiting to ship|About $6B a year ago|About $8B|g
+OK|4.7|$6.1B minus the nearly $1.4B increase
+OK|20.8|22% minus the 1.2 point increase
+OK|6|$8B backlog minus the $2B it grew

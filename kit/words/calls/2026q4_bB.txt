@@ -1,0 +1,228 @@
+@ELV
+R|g|Profit Beat The Plan|Elevance runs Anthem health plans. It took in $50.4B this quarter, just under 1% more than a year ago. Adjusted profit was $6.99 per share, above its own outlook.
+R|m|Much Of The Beat Was One-Off|About $0.50 per share came from running the business better. Another $1.85 came from investment gains and tax items that are not part of the daily business.
+R|g|Less Of Each $1 Went To Care|It paid 90.6¢ of every $1 of premiums for members' medical care. A year ago it was about 91.3¢.
+R|m|Fewer Members|It covers about 44.9 million people. More employers that pay their own bills made up for people leaving its Medicaid plans, the state plans for families with low income.
+R|g|The Pharmacy Arm Did Well|CarelonRx, its drug benefits business, kept 5.3¢ of every $1 of sales as operating profit.
+R|g|Cash Came In|It made $1.3B of cash from its business this quarter.
+C|A Higher Bar For 2026|It now expects at least $29 of adjusted profit per share this year. The base it grows from next year went up by $0.75 to at least $26.75.
+C|At Least 12% More In 2027|The boss repeated that profit per share should grow at least 12% in 2027, from that higher base. She said the plan does not depend on any single business.
+C|Medicaid Has Hit Bottom|The company calls 2026 the low point for profit in its Medicaid plans. States now pay rates that fit the higher costs better, and it expects better margins in 2027.
+C|Medicare Plans Get Back On Track|Its Medicare Advantage plans for older people should keep at least 2¢ of every $1 this year, and more next year, on the way to its goal of 3¢ to 5¢. About half of these members will be in plans with four stars or more in 2027.
+C|What Analysts Worried About|Most questions were about Medicaid: new work rules for members, state rates, and how long the repair takes. Others asked about rising costs in employer plans and about Carelon.
+D|Bank of America|How long until Medicaid gets back to its target profit, and what are the biggest risks besides the work rules?|That margins should improve in 2027 and more detail comes on the January call. No timeline.|Medicaid is the weakest part right now. Without a date, nobody outside can check the progress.
+D|Morgan Stanley|How much share buying is built into the 2027 plan?|That details come in January and that it will buy shares when it sees a good chance. No number.|Buying back shares lifts profit per share, so it matters for the 12% goal.
+S|One straight answer: are people leaving its plans that they buy themselves faster than planned? No. It had about 1.3 million at the end of September and expected about 1.2 million.
+W|An earnings base of at least $26 per share for 2026|Raised to at least $26.75|g|Better
+N|At least $29 of adjusted profit per share in 2026
+N|At least 12% more profit per share in 2027, from a base of at least $26.75
+N|At least $6.5B of cash from the business in 2026
+N|At least 1.2 million members in plans people buy themselves at the end of 2026
+N|Better Medicaid margins in 2027, with details on the January call
+G|Share of premiums paid for care|About 91.3% a year ago|90.6%|g
+G|Days it takes to pay medical bills|About 41.4 days a year ago|44.9 days|m
+G|The 2026 earnings base|At least $26 per share|At least $26.75|g
+E|What did not change: the goal of at least 12% more profit per share in 2027.
+OK|91.3|90.6 plus 0.7 (70 basis points better)
+OK|41.4|44.9 minus 3.5 days
+OK|26|26.75 minus 0.75
+@EMR
+R|g|Orders Jumped 14%|Emerson makes control systems, sensors, valves and software for factories, power plants and energy sites. New orders grew 14% in July to September 2026. North America grew 15% and the Middle East 42%.
+R|g|Sales Up 7%|Sales were $5.2B, 7% more than a year ago without currency and deals. Software and control systems grew 14%.
+R|g|More Profit Per $1|It kept 29.1¢ of every $1 of sales as segment profit, up 1.6¢. Profit per share rose 15% to $1.86.
+R|g|A Strong Year|For the year that ended in September, sales grew 4% on that basis and profit per share grew 10% to $6.59. Spare cash was $3.5B, up 9%.
+R|g|Power Is Booming|Its business with power plants, about $2.5B a year, grew 25%. Control systems for new power plants grew close to 45%.
+R|m|Europe And China Are Weak|Both are still a worry. In China, 40% of its sales go to chemical plants and refineries, and those are not building much.
+C|The Plan For 2027|For the year to September 2027 it expects sales to grow about 5% and profit of $7.25 per share. It wants to keep about 29¢ of every $1 as segment profit.
+C|$3.8B Back To Owners|It plans $2.5B for buying its own shares and $1.3B for dividends. The dividend goes up 7%, or $0.16 per share a year.
+C|Most Of The Buying Comes Early|Much of the share buying is planned for the first quarter. The money boss said this leaves room for small purchases of other companies later, and that the share price looked good at the time.
+C|AspenTech Is Done|It finished joining AspenTech, its industrial software arm, two years early and reached $100M of savings. Software contracts grew 10.1% to $1.7B a year.
+C|What Analysts Worried About|Is the 5% sales plan too careful after orders rose 14%? How long will the Middle East keep buying? And when will Europe and China turn around?
+S|One straight answer: does the big buyback mean no large purchases of other companies? Yes. The boss said big deals are not in this plan, only small ones.
+W|Sales growth and profit goals for 2026|Sales grew 4% and profit per share 10%, both above plan|g|Better
+N|About 5% sales growth in the year to September 2027
+N|$7.25 of adjusted profit per share in that year
+N|$2.5B for buying back shares and $1.3B for dividends in 2027
+N|About 29% segment margin in 2027
+N|$50M to $75M of rebuilding work in the Middle East still to come
+G|Order growth|7% last quarter|14%|g
+G|Orders due within 12 months|75% of the backlog for a long time|70%|m
+G|Price increases|3% in 2026, one point from tariffs|About 2% planned for 2027|m
+E|What did not change: the 2028 goals set a year ago. It says it is on track.
+@EPD
+R|g|Cash Grew Fast|Enterprise owns pipelines, gas plants and export docks for oil, gas and gas liquids. It made $2.8B of profit before interest, taxes and wear on its assets, 16% more than a year ago.
+R|g|Records In The Pipes|Its pipes moved a record 14.8 million barrels a day, counting gas as barrels too. Its docks shipped 2.5 million barrels a day abroad.
+R|g|Permian Gas Keeps Coming|Its gas plants in the Permian, the big oil field in Texas and New Mexico, took in a record 4.6 billion cubic feet a day, 12% more.
+R|g|Plenty Of Cash Left Over|Cash for owners grew 27% to $2.3B, 1.9 times what it pays out. It kept $1.1B to reinvest.
+R|m|A Small Raise For Owners|It pays $0.56 per unit this quarter, 2.8% more than a year ago. It spent $112M on buying back its own units.
+C|The Boss Says Goodbye|Co-CEO Jim Teague said this was his last earnings call. He joined in 1999, when the company was worth less than $2B. Today it is close to $120B. Co-CEO Randy Fowler stays.
+C|More Gas Than Expected|It now thinks gas and gas liquids from the Permian will grow 34% from 2025 to 2030. In April it said 23%. The oil forecast barely changed.
+C|Two New Plants A Year|Because of the extra gas, it expects to build about two gas plants a year, up from one to two.
+C|New Projects Soon|A bigger dock for propane and butane, 300,000 barrels a day, should start by the end of the year, and it is already fully booked. It has $6.3B of projects under construction.
+C|What Analysts Worried About|How much can 2027 grow after a strong 2026? Can the gas forecast rise again? And what will it do with so little debt?
+D|Citi|What does "more modest" growth in 2027 mean in percent?|That it depends on world conflicts, which helped this year. The boss said he was not looking to put a percent on it.|It once spoke of up to 10% growth in 2027. Now there is no number.
+W|Up to 10% growth in 2027|Profit is up 15% so far in 2026, and 2027 may be "more modest"|m|Less Clear
+N|Growth spending of $2.9B to $3.4B in 2026, after $600M from selling assets
+N|Growth spending around $3B in 2027, with an update next quarter
+N|Debt between 2.7 and 3.25 times yearly profit
+N|About 55% to 60% of cash from the business to owners, as payouts and buybacks
+G|Permian gas and liquids growth to 2030|23% forecast in April|34%|g
+G|Debt compared to yearly profit|Target of about 3 times|2.9 times|g
+G|Payout per unit|A year ago|2.8% higher, $0.56|g
+E|What did not change: no big purchases at high prices. It still prefers to build its own projects.
+@GLW
+R|g|Sales Up 19%|Corning makes glass and fiber for phones, TVs, cars and data networks. It sold $5.1B, 19% more than a year ago. Profit per share rose 36% to $0.91.
+R|g|AI Wants Fiber|Its fiber business sold $2.4B, 44% more. Sales for AI data centers more than doubled.
+R|g|It Keeps More|It kept 40.5¢ of every $1 after making its products, up 1.5¢. Spare cash was $661M after spending over $500M on new factories.
+R|m|TV And Laptop Glass Slips|Display glass sold $1.5B, 3% less. TV sales fell 4% and laptop and tablet sales about 20%.
+R|m|Solar Grows But Still Loses|Solar sold $436M, 37% more, but lost $7M. The factories ramp up slower than planned.
+C|$20B A Year Already|Its plan was a $20B yearly sales pace by the end of 2026. It says it is already past that, and aims for $40B by the end of 2030.
+C|Phone Companies Sign Up|It signed long deals with Verizon, AT&T and Zayo for fiber. Its goal of a $1B business linking data centers will be beaten, it says, both sooner and bigger.
+C|Customers Pay Up Front|Big customers give cash early to pay for new factories. They get it back as they buy. $639M came in this way in nine months.
+C|All iPhone Glass From Kentucky|By the end of 2026, all cover glass for iPhone and Apple Watch sold worldwide will be made in Harrodsburg, Kentucky.
+C|What Analysts Worried About|Will AI spending last? Can it make enough fiber for everyone? And how big are the new price increases for display glass?
+D|Bank of America|How big is the price increase for display glass, and does it make up for the weak yen?|The money boss said they are not sharing the size, only that it is like past increases.|Display is a big business, and its profit slipped this quarter.
+N|Sales of $5.2B to $5.3B next quarter, about 19% more
+N|Profit of $0.96 to $1.00 per share next quarter, about 36% more
+N|Sales of $30B a year by the end of 2028 and $40B by the end of 2030
+N|Solar profit improving slowly through 2027
+G|Sales growth|17% last quarter|19%|g
+G|Profit kept per $1 in the fiber business|Mid teens of cents|Low 20s|g
+G|Yearly growth plan|15% a year in the first three years|19% a year from 2027 to 2030|g
+E|What did not change: its yen hedges. It still covers most of that risk.
+@HWM
+R|g|Sales Up 29%|Howmet makes engine parts, fasteners and wheels for planes and trucks. It sold $2.7B, 29% more than a year ago, and 25% more without companies it bought.
+R|g|Gas Turbines Jumped|Parts for gas turbines that make electricity grew 45%.
+R|g|Planes Did Well|Sales for planes grew 32%. Spare parts grew 30% to about $570M, 21% of all sales.
+R|g|Profit Grew Faster|Profit per share rose 54% to $1.46. Profit before interest, taxes and wear was $879M, 32.5¢ of every $1.
+R|g|$500M Back To Owners|It bought $500M of its own shares, $1.1B so far this year. It made $562M of spare cash. The share count fell below 400 million.
+C|A Higher Forecast Again|For 2026 it now expects $10.3B of sales, $5.50 of profit per share and $2B of spare cash.
+C|First Look At 2027|Sales should grow about 12%, to about $11.5B. More detail comes in February 2027.
+C|Building Fast|It is at seven new factories and thinking about three more. The boss said planes, defense and power plants all want more at once, and that it is "straining us."
+C|More For Buybacks And Dividends|The board added $5B for buying back shares. The dividend went up 17%, from $0.12 to $0.14 per share.
+C|What Analysts Worried About|Will engine makers like GE make their own blades? Could SpaceX make its own turbine parts? And will the power demand still be there in 2030?
+S|One straight answer: are profits on power plant parts higher than on plane engine parts? No. The boss said they are roughly the same.
+W|The 2026 forecast from last quarter|Raised again for sales, profit and cash|g|Better
+N|About $2.75B of sales and $1.50 per share next quarter
+N|About $10.3B of sales and $5.50 per share in 2026
+N|About $2B of spare cash in 2026
+N|About 12% sales growth in 2027, to about $11.5B
+N|More defense sales in 2027
+G|Growth without bought companies|19% in the first quarter, 21% in the second|25%|g
+G|Dividend per share|$0.12|$0.14|g
+G|Shares outstanding|Over 100 million more eight years ago|399.5 million|g
+@ICE
+R|g|Best Third Quarter Ever|Intercontinental Exchange runs the New York Stock Exchange, futures markets and mortgage software. Net revenue grew 15% to $2.8B. Adjusted profit per share rose 18% to $2.02.
+R|g|Busy Markets|Exchange revenue grew 22% to $1.5B. Trading in energy grew 26%, interest rates 48%, and farm products and metals 62%.
+R|g|Steady Subscriptions|Revenue that comes back every month, mostly data and listings, hit a record $1.4B, 7% more.
+R|g|Bond Data Hits A Record|Its bond and data business took in a record $674M, 9% more.
+R|m|Mortgage Software Grows Slowly|The mortgage business took in $549M, only 4% more.
+R|g|Lots Of Cash|It made $1.1B of spare cash. It bought $400M of its own stock and paid $293M in dividends.
+C|MarketAxess Closes Early|It is buying MarketAxess, a platform where investors trade bonds. The US Justice Department approved it, and closing is now expected in the first quarter of 2027.
+C|A Step Into Crypto Style Trading|It will run regulated US markets for Trade[XYZ], which offers contracts that never expire and can be traded around the clock. ICE also invests in the company.
+C|Data Centers Need Power|Data centers use a lot of power, and that drives trading in US power and gas markets. Both grew 15%.
+C|Bigger Savings From An Old Deal|It expects $270M a year of savings from buying Black Knight, a mortgage software firm, by the end of 2026. The first goal was $200M over five years.
+C|What Analysts Worried About|Will mortgage software pick up next year? Should ICE keep the mortgage business at all? And how will the new crypto partners make money for ICE?
+D|UBS|Are you still the right owner of the mortgage business, when others spin off parts?|The boss said that as a public company CEO he can't answer directly. He added that if the parts don't add up, it will find different parts.|Mortgage is the slowest growing part of ICE.
+D|Bank of America|Will mortgage software growth pick up next year, even with higher rates?|That it gives the forecast for next year in January or February.|The company had said growth should pick up once old contract resets were done.
+W|Exchange subscription growth in the high single digits for 2026|Now about 9%, the upper end|g|Better
+W|Bond and data subscription growth for 2026|About 8%, the top of the range|g|Better
+W|Close MarketAxess in the first half of 2027|Now expected in the first quarter|g|Sooner
+N|Running costs of $1.08B to $1.09B next quarter
+N|About $1.05B of spending on buildings and computers in 2026, with a new campus in Atlanta
+N|About $270M of yearly savings from the Black Knight deal by the end of 2026
+N|MarketAxess closing in the first quarter of 2027
+G|Debt compared to yearly profit|Just over 2.9 times a year ago|2.65 times|g
+G|Yearly savings from Black Knight|Goal of $200M|About $270M|g
+G|Open futures positions|A year ago|13% more|g
+OK|1.09|$1,092,000,000 written as billions
+OK|1.05|$1,050,000,000 written as billions
+OK|1.08|$1,082,000,000 written as billions
+@JCI
+R|g|Orders Jumped 44%|Johnson Controls makes big cooling machines called chillers, controls and fire systems for buildings and data centers. Orders grew 44% in July to September 2026, mostly from data centers.
+R|g|Record Backlog|Signed orders not yet delivered grew 43% to a record $23B.
+R|g|Sales Up 12%|Sales were $7.1B, 12% more without currency and deals. Systems grew 13% and service 8%.
+R|g|Profit Up 32%|Adjusted profit per share was $1.66, 32% more than a year ago.
+R|g|A Strong Year|For the full year, adjusted profit per share grew 37%. It made $3.2B of spare cash and returned $2.5B to owners.
+C|The Plan For 2027|For the year to September 2027 it expects sales to grow 11% to 12% and profit of $6.15 to $6.30 per share, about 21% more.
+C|Spending To Keep Up|It plans about $900M for factories and tools. The money boss said it would need about twice that without its new way of working.
+C|Data Centers In A Box|With Nvidia and Armada it plans 500 MW of small, ready made data centers in 2027. It also bought a maker of cold plates, which cool chips directly.
+C|More Cost Cuts|A new program costs about $400M over two years and should save about $600M a year by 2029. The old program already saves $100M to $150M more than its $500M goal.
+C|What Analysts Worried About|Can it deliver the huge backlog faster? Will data centers need fewer chillers? And when does Europe catch up?
+S|One straight answer: could it deliver the whole backlog in 12 months? Yes, on its side. Customers can't always take it, so it expects 70% to 80% to become sales in the next 12 months.
+W|The first forecast for 2026 and the higher one during the year|Beat both|g|Better
+N|Sales growth of 11% to 12% in the year to September 2027
+N|$6.15 to $6.30 of adjusted profit per share that year, and $1.15 to $1.20 in the first quarter
+N|About $900M for factories and tools
+N|About $600M of yearly savings by 2029 from the new cuts
+N|Selling its home alarm business, with about $500M of yearly sales, around the end of March 2027
+G|Backlog|A year ago|43% more, $23B|g
+G|Profit before interest and taxes per $1|15¢ a year ago|18¢ for the year|g
+G|Profit turned into spare cash|103% in 2026|About 95% planned for 2027|m
+E|What did not change: 70% to 80% of the backlog turns into sales within 12 months.
+OK|15|18 minus 3 (300 basis points)
+@KKR
+R|g|Record Fee Profit|KKR is a big private investment firm. Profit from fees hit a record $1.3B, or $1.42 per share. It kept about 71¢ of every $1 of that business.
+R|g|Profit Per Share Up|Adjusted net income was $1.78 per share, 26% more than a year ago. Total operating earnings were $1.88 per share, up 21%.
+R|g|Management Fees Up 16%|Fees for managing money grew 16%, not counting one-time catch-up fees.
+R|g|$25B Of New Money|It raised $25B from investors this quarter and $116B in 12 months. It has a record $146B ready to invest.
+R|m|Insurance Earned Less|Global Atlantic, its insurance arm, made $230M of operating profit. Without a yearly review of its assumptions, it would have been $257M.
+R|m|Reported Revenue Fell|Under standard accounting rules, revenue was $4.56B, about 18% less than a year ago.
+C|Selling USI|It is selling USI, an insurance broker it bought in 2017, for about 6 times its cost. KKR expects $3.3B of cash after taxes and about $2B of profit, a little over $2 per share.
+C|Record Money Back To Clients|With deals already announced, it expects to give clients over $40B in 2026, more than 50% above its old record.
+C|How Much AI|Its seven data center companies are 6% of its infrastructure money. Everything tied to AI data centers is 1% to 2% of all the money it manages.
+C|A New Group|KKR Solutions, a new group that includes sports and fund stakes bought from other investors, should manage $100B or more over time.
+C|What Analysts Worried About|Is the profit solid when one-time fees help so much? Will management fees slow after a big fundraising cycle? And how risky is AI?
+D|UBS|Is 20% or more growth in performance fees from sales possible in 2027?|The money boss said there are no predictions for 2027.|These fees come when KKR sells investments, so they swing a lot.
+S|One straight answer: do fees from deals for its insurance arm matter yet? About $50M this quarter. The goal is several hundred million dollars a year.
+W|More than $350M of operating profit from long-held companies in 2026|Still on track, $277M so far|g|On Track
+N|More than $350M of operating profit from long-held companies in 2026 and $1.1B in 2030
+N|A record year for raising money for credit
+N|Over $200M of yearly operating profit from an insurance deal closing in the first quarter of 2027
+N|A new fund for buying stakes in other funds in 2027
+N|$15 or more of adjusted net income per share by 2034 or sooner
+G|Money not yet paying fees|About $60B at the start of the year|$75B|g
+OK|60|75 divided by 1.24 = 60.5
+G|Money paying fees|$108B three years ago|$176B|g
+@MCO
+R|m|Sales Flat After A Big Year|Moody's rates bonds and sells data and software. Sales were $2.02B, about the same as the record a year ago. It is the third quarter in a row over $2B.
+R|m|Ratings Slightly Down|The ratings business took in $1.1B, 1% less. Rated bond sales fell 2%. It kept 64.4¢ of every $1 there as operating profit.
+R|g|Software And Data Grow|Moody's Analytics has $3.7B of yearly subscriptions, about 8% more. It kept 35.3¢ of every $1 as profit, up 1¢.
+R|g|Profit Per Share Up 6%|Adjusted profit per share grew 6%. Overall it kept 52.6¢ of every $1 of sales as profit.
+R|g|More First Time Customers|First time ratings for companies new to Moody's grew 40%. Rated private credit deals grew more than 40%.
+C|AI Borrowing Drives Growth|Borrowing for AI made up a little over half of the growth in bond sales this year, and close to 40% of the revenue growth. Its analysts expect about $800B of spending on AI buildings and computers in 2026 and over $1T in 2027.
+C|Same Forecast|It still expects revenue to grow in the high single digits and $16.50 to $17 of profit per share in 2026, 12% more at the middle.
+C|Up To $3B Of Buybacks|It bought about $2.6B of its own shares so far this year and expects up to $3B, more than 130% of its spare cash.
+C|AI In Every Product|The boss said AI shows up across all products and not as one line in the numbers. AI usage grew more than 10 times in three months.
+C|What Analysts Worried About|Does AI bring new money or only keep customers? How big is borrowing by the big tech companies? And will customers pay more for AI tools?
+W|The full year forecast for 2026|Kept the same|m|Unchanged
+N|$16.50 to $17 of adjusted profit per share in 2026
+N|Up to $3B of share buybacks in 2026
+N|900 to 950 first time ratings in 2026
+N|Ratings revenue next quarter lower than this one, but a little higher than a year ago
+G|Ratings of risky company bonds and loans|Earlier forecast|Lowered after recent weakness|r
+G|Ratings of bundled loans and banks|Earlier forecast|Raised|g
+G|Peak year for bonds coming due|2028|2031|g
+E|What did not change: the full year forecast for the whole company.
+@MDLZ
+R|m|Sales Up A Little|Mondelez makes cookies, chocolate and other snacks. Sales were $9.97B, 2% more than a year ago.
+R|g|It Kept 39¢ Of Every $1|After making its products it kept 39¢ of every $1 of sales. Cheaper cocoa helped, the money boss said, along with savings in factories and buying.
+R|g|Solid Profit|It made $1.3B of profit, 13¢ of every $1 of sales.
+R|g|More Volume In Europe|Europe sold 1.6 points more by volume and mix, even though a hot summer cost about 1 point of growth.
+R|g|Big Payouts|It spent $633M on its own shares and $640M on dividends.
+R|m|Argentina Still Hurts|Latin America volumes turned slightly up. Argentina is still the biggest drag.
+C|A Small Gluten Free Snack|It bought a majority stake in Undercover Snacks, a chocolate covered quinoa crisp. The boss said it won't make a big difference in 2027.
+C|Cocoa Looks Calmer|It expects a record surplus of about 500,000 tons of cocoa this season, and a deficit of about 190,000 tons next season. Prices stayed in a range.
+C|More Shops In Big Countries|It added about 130,000 shops in India this year and is in over 1 million stores in Brazil. In China, India and Brazil it is still missing from about 25% of shops.
+C|Strong Profit Growth In 2027|The money boss said several times that profit per share should grow strongly in 2027, despite higher costs for dairy, oil, packaging and freight.
+C|What Analysts Worried About|Can sales growth get back to its usual goal after at least 2% this year? Where will the fourth quarter land? And will costs rise again?
+D|Wells Fargo|Where in the yearly range will the fourth quarter land?|Without getting into quarterly guidance, more volume and strong profit growth. No number.|The yearly range leaves a wide spread for the last quarter.
+D|Bernstein|Can sales growth get back to the usual goal in 2027?|The money boss said it is premature to talk about 2027.|It says profit will grow strongly, but not how fast sales will grow.
+S|One straight answer: will chocolate prices in Europe stay below last year for the next couple of quarters? Yes, said the operations boss.
+W|The sales and profit forecast for 2026|Kept the same|m|Unchanged
+N|Strong profit per share growth in 2027
+N|More volume growth in the fourth quarter
+N|Small purchases of up to about $1B of sales each, nothing bigger planned
+G|Cocoa supply|Shortage in 2024|Record surplus of about 500,000 tons|g
+G|Latin America volume|Falling for over two years|Flat to slightly up|g
+E|What did not change: its forecast for 2026.
