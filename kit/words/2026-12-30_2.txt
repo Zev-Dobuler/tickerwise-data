@@ -1,0 +1,171 @@
+@SPG
+B|The Best Malls In America|Simon owns malls and outlet centers and rents the space to shops. On September 30th, 2026, 96.5% of the space was rented.
+B|Rents Go Up|The basic rent rose 6.1% in a year, to $62.75 per square foot. Shops in its malls also sold 14.8% more per square foot.
+B|A Bigger Dividend|In November 2026 it raised the dividend to $2.30 a quarter. It also raised its forecast for the year to $13.30 to $13.40 of cash profit per share from its buildings.
+R|Loans Get Dearer|Its new loans of November 2026 cost 6.05% a year on average. The bosses expect higher interest to cost about $0.30 per share in 2027.
+R|Shops Can Go Broke|When a store chain fails, Simon has to find a new one for the space. It has managed that before, but it takes time.
+R|Lower Profit On Paper|In the third quarter of 2026 profit fell to $499M from $606M. Investments that lost value were a part of that. The rent business itself grew.
+K|china|It owns a part of only two malls in China. That is tiny next to the rest.
+K|tariffs|Import taxes make clothes and shoes dearer for its shops. If shops earn less, they can pay less rent.
+K|ai|Some people shop online with the help of AI. Still, more visitors came to its malls for three quarters in a row.
+K|rates_high|This is a real worry. It owes about $28.4B, and new loans cost more than old ones. That should take about $0.30 per share in 2027.
+K|rates_low|Cheaper loans would help it. This is good news, not a risk.
+K|rare|Malls don't need rare metals.
+K|comp|It competes with online shops and other malls. Its good places and full buildings help.
+K|policy|Rules for buildings and taxes matter a little. Nothing big stands out now.
+K|recession|In bad times people buy less and some store chains close. Then space stands empty for a while.
+K|funding|It had about $9.0B of cash and open credit lines at the end of September 2026. That is plenty.
+K|concentration|No shop chain brings 5% or more of its sales.
+K|valuation|At $223.62 on December 24th, 2026 it cost about 17 times the cash profit from its buildings. That is a fair price, not a cheap one.
+@JCI
+B|Cooling For Big Buildings|Johnson Controls makes cooling, heating, fire and security systems for buildings. Data centers need a lot of cooling, and that is where it grows fast.
+B|Orders Jumped 44%|In the three months to September 2026 customers ordered 44% more. It now has $23.0B of work waiting, 43% more than a year ago.
+B|A Huge Plan To Buy Its Own Shares|In December 2026 it got permission to buy back $9B of its own shares. That was about 10% of the whole company.
+R|It Moves With The AI Story|On December 7th, 2026, the stock fell 5.9% in one day, because people worried about all companies that sell to AI builders.
+R|The Price Is Full|It cost about 30 times its yearly profit in late December 2026. That leaves little room for a bad surprise.
+R|Dearer Materials|Steel, copper and aluminum cost more because of import taxes. It has to pass that on to customers.
+K|china|It sells and builds in Asia, but most of its work is in America. Trouble with China would hurt only a part.
+K|tariffs|It said that import taxes made its materials dearer. It can raise prices, but that takes time.
+K|ai|A lot of its growth comes from data centers. If AI builders slow down, orders can fall, and the stock reacts at once.
+K|rates_high|High rates make new buildings dearer. Repairs and service go on anyway.
+K|rates_low|Lower rates would mean more new buildings. That is good for it.
+K|rare|Some of its parts use chips and rare earth metals. A shortage could slow it down.
+K|comp|Several big companies make cooling for buildings, so it has to stay good and fast. Orders show that it wins a lot right now.
+K|policy|Rules about energy and chemicals matter. It also has old lawsuits about chemicals from fire foam.
+K|recession|Companies put off new buildings in bad times. The $23.0B of waiting work would soften that.
+K|funding|It made $3.4B of spare cash in 12 months. That is enough for its dividend and a lot of share buying.
+K|concentration|It has very many customers. But data centers are becoming a big share of new orders.
+K|valuation|In December 2026 it cost about 21 times the profit expected for the coming year. Good news is already in that price.
+@NOW
+B|Software That Runs The Office|ServiceNow helps large companies handle requests, repairs and work between teams. Most customers pay a yearly fee.
+B|Still Growing By A Fifth|In the third quarter of 2026 sales grew 20.5% to $4.11B. It also has $29.7B of signed contracts that it has not booked as sales yet.
+B|AI Sells Better Than Planned|It now wants $1.7B of yearly AI contracts by the end of 2026. At the start of the year the goal was $1B.
+R|The Stock Was Cut In Half|At $80.26 on December 24th, 2026 it was 49.7% below its high of the last 12 months. People worry that AI could replace software like this.
+R|It Spent Its Savings|At the end of 2025 it had $7.65B more cash than debt. By September 2026 it had $1.45B more debt than cash.
+R|Lawyers Ask Questions|A law firm said in December 2026 that it looks into how the company reported its signed contracts. That is only a question so far, not a court case.
+K|china|It hardly depends on China.
+K|tariffs|It sells software. There is no import tax on that, only a little effect if customers save money.
+K|ai|AI is both a chance and a danger. Its own AI sells well, but smart new helpers could also do some of its work.
+K|rates_high|Fast growing companies are worth less when rates are high. Its business itself hardly feels them.
+K|rates_low|Lower rates would help the stock a little.
+K|rare|Software needs no rare metals.
+K|comp|This is the main worry. Salesforce, Microsoft and new companies offer AI helpers for the same work.
+K|policy|One partner that sells to the US government brings 12% of its sales. Cuts in Washington could hurt.
+K|recession|Companies don't switch off software that runs their daily work. New deals could come more slowly.
+K|funding|It made $4.8B of spare cash in 12 months. Money is no problem.
+K|concentration|Its customers are spread over many industries. Only one partner is above 10% of sales.
+K|valuation|It cost about 17 times the profit expected for the coming year, by its own way of counting. With all costs counted, it was about 58 times its past profit.
+@MCO
+B|It Grades Loans|When a company or a country borrows money, Moody's says how safe that loan is. Lenders want that grade, so borrowers pay for it.
+B|Very Profitable|In the third quarter of 2026 it kept about 45 cents of every $1 of sales, before interest and taxes.
+B|It Also Sells Data|Banks and insurers pay every year for its data and tools. Those yearly contracts are worth $3.69B, 8% more than a year ago.
+R|Growth Slowed Down|In the third quarter of 2026 sales grew only 1%. The part that grades loans even shrank by 1%.
+R|It Needs Busy Markets|When fewer companies borrow, there are fewer loans to grade. Then sales can fall quickly.
+R|Others Want This Business Too|S&P Global and Fitch do the same work. More loans are also made privately, where the old grades matter less.
+K|china|It earns a little in Asia. China is not a big part.
+K|tariffs|It sells no goods. Trade fights matter only when they scare companies away from borrowing.
+K|ai|Big tech companies borrow a lot to build AI, and Moody's grades those loans. AI could also copy some of its data work.
+K|rates_high|High rates make companies wait with new loans. Fewer loans mean fewer grades to sell.
+K|rates_low|Lower rates bring more loans. That is good for it.
+K|rare|It has nothing to do with rare metals.
+K|comp|Only a few companies are trusted for these grades. But the data part has many rivals.
+K|policy|Governments watch closely how grades are made, and private loans get more attention now. New rules could cost money.
+K|recession|This is the biggest risk. In a bad economy companies borrow less, and its best business shrinks.
+K|funding|It made $3.0B of spare cash in 12 months and spent all of that on its own shares.
+K|concentration|No customer owed it 10% or more of its open bills at the end of 2025.
+K|valuation|In December 2026 it cost about 26 times the profit expected for the coming year. That is a high price while growth is slow.
+@USB
+B|One Of The Largest US Banks|U.S. Bank takes savings, gives loans, runs credit cards and handles payments for shops. In the third quarter of 2026 it earned $2.2B, 10% more than a year ago.
+B|Two Ways To Earn|It earns interest on loans, and that grew 5.6%. It also earns fees, for example for payments, and those grew 14.9%.
+B|A Good Dividend|It pays $0.54 per share every quarter. At the price of December 24th, 2026 that is about 4% a year.
+R|Bad Loans Cost Money|Some people and companies don't pay back. In the third quarter of 2026 it lost about half a cent per year on every $1 it had lent.
+R|Stricter Rules Are Coming|It expects to move into a stricter group of banks by the summer of 2027. Then it has to follow tougher rules about its safety money.
+R|2027 May Be Less Rosy|On December 11th, 2026, the boss said that 2027 looks good, but not as good as 2026. The stock was about 19% below its high of the last 12 months.
+K|china|It is a bank for Americans. China plays almost no role.
+K|tariffs|Import taxes hurt some of the companies that borrow from it. Then more loans could go bad.
+K|ai|AI can make its office work cheaper. It does not take away its main business.
+K|rates_high|High rates let it earn more on loans. But they also make it harder for people to pay back.
+K|rates_low|If rates fall, it earns less on loans. Savings get cheaper too, and that helps a bit.
+K|rare|A bank needs no rare metals.
+K|comp|It fights with much larger banks and with payment apps. Fees still grew 14.9%, so it holds up well.
+K|policy|Rules decide how much money a bank must keep safe. It should fall under stricter rules by the summer of 2027.
+K|recession|In a bad economy more people can't pay back their loans. Every bank feels that.
+K|funding|Customers keep about $527B with it. That is a steady and cheap source of money.
+K|concentration|Its loans and savings are spread over very many people and companies.
+K|valuation|It cost about 9 times the profit expected for the coming year. That is low, and banks often are.
+@EPD
+B|Pipes For Oil And Gas|Enterprise moves and stores oil, gas and what is made from them. It takes a fee for that, a bit like a toll road.
+B|More Than Ever Before|In the third quarter of 2026 its pipes carried a record 14.8 million barrels a day. Profit per share grew 21%.
+B|A Payout With Room To Spare|It pays $0.56 per share every quarter. It earned 1.9 times the cash that it needs for that.
+R|A Lot Of Debt|It owes about $33.7B. New loans until 2037 cost 5.65% a year, and high rates make that heavier.
+R|New Shares Could Come|In December 2026 it set up a plan to sell up to $2.54B of new shares over time. Each old share would then own a smaller piece.
+R|It Lives From Oil And Gas|If the world needs less of them, its pipes carry less. More and more of it also goes on ships to other countries, and trade fights could slow that down.
+K|china|China buys gas products and makes a lot of plastic. If trade stops, some ships would have to go somewhere else.
+K|tariffs|Much of its oil and gas goes abroad on ships, so trade fights matter. Shipments grew 28% in the third quarter of 2026.
+K|ai|AI does not replace pipes. Data centers even need more gas for power.
+K|rates_high|It owes $33.7B, so high rates hurt when old loans end. People also compare its payout with safe interest.
+K|rates_low|Lower rates would make its loans cheaper and its payout look better.
+K|rare|Pipes need steel, not rare metals.
+K|comp|Other pipe companies want the same customers. But nobody builds a second pipe next to it easily.
+K|policy|Washington sets rules for some of its fees and has to allow new pipes. That can take long.
+K|recession|People and factories use less fuel in bad times. Its fees fall more slowly than oil prices do.
+K|funding|It builds a lot and pays out a lot, so it borrows often. It may also sell new shares.
+K|concentration|No customer brought 10% of sales in 2025.
+K|valuation|It cost about 12 times the profit expected for the coming year. That is not expensive.
+@SHW
+B|Paint And Its Own Stores|Sherwin-Williams makes paint and sells it mostly in its own stores, to painters who come back every week.
+B|It Grows In A Slow Market|In the third quarter of 2026 sales grew 7.9% to $6.86B, even though few houses are sold and built.
+B|48 Years Of Higher Dividends|It has raised its dividend 48 years in a row. It now pays $0.80 per share every quarter.
+R|Few People Move|High interest rates keep people in their old homes. Fewer moves mean less painting, and the boss sees little improvement into 2027.
+R|Making Paint Costs More|It kept 47.8 cents of every $1 after making the paint, 1.4 cents less than a year ago. Materials should get dearer still.
+R|The Stock Is Not Cheap|It cost about 32 times its yearly profit in December 2026. On December 14th, 2026, the bank BMO stopped telling people to buy it.
+K|china|It has a little business there. China is not important for it.
+K|tariffs|Import taxes can make the materials for paint dearer. It raised prices by 8% in September 2026 to cover higher costs.
+K|ai|Nobody paints a wall with AI. It is hardly touched.
+K|rates_high|This is a real worry. High rates keep people from buying homes, and new owners paint the most. It also owes about $11.8B.
+K|rates_low|Lower rates would bring more moves and more paint. That is good for it.
+K|rare|Paint needs chemicals, not rare metals. For a few materials it has only one supplier.
+K|comp|Other paint makers sell through big home stores. Its own stores bring painters back.
+K|policy|Rules about chemicals and old polluted sites cost some money each year. It can carry that.
+K|recession|This is its biggest risk. In bad times people put off painting and builders stop building.
+K|funding|It made $3.1B of spare cash in 12 months. That covers the dividend, but it spends most of the rest on its own shares.
+K|concentration|No customer brings 10% of its sales.
+K|valuation|It cost about 26 times the profit expected for the coming year. That is a lot while people buy little paint.
+@NOC
+B|Bombers, Rockets And Satellites|Northrop Grumman builds the B-21 bomber, rocket motors, radars and satellites, mostly for the US military.
+B|A Record Pile Of Work|At the end of September 2026 it had $110B of orders waiting. Sales in the third quarter grew 7% to $11.1B.
+B|It Raised Its Forecast|In October 2026 it raised its goal for profit per share by $0.70. It also got a $1.6B order for rocket motors in November.
+R|One Very Expensive Program|Its new nuclear missile, Sentinel, could cost up to $185B. In 2020 the plan was $77.7B. The program goes on, but Washington watches it closely.
+R|Almost Everything Depends On One Buyer|The US government brought 84% of its sales in 2025. If the military has to save, Northrop feels it.
+R|The Stock Has Fallen|At $582.24 on December 24th, 2026 it was 24.8% below its high of the last 12 months.
+K|china|It does not sell weapons to China. Tension there can even bring more orders.
+K|tariffs|The company says that import taxes have not hurt it much and should not.
+K|ai|AI helps in its planes and radars. It does not replace them.
+K|rates_high|It has debt, but steady orders pay for it easily.
+K|rates_low|Lower rates would help it only a little.
+K|rare|Planes and rockets need rare metals. A shortage could slow it down, and it says so in its report.
+K|comp|Few companies can build a bomber. But it has to win every large order against the same strong rivals.
+K|policy|This is a big one. Washington decides the budget, and the Sentinel missile already costs far more than planned.
+K|recession|The military keeps buying in bad times.
+K|funding|It made $3.8B of spare cash in 12 months. That is far more than its $1.4B of dividends.
+K|concentration|The US government is behind 84% of its sales. There is no second buyer of that size.
+K|valuation|It cost about 20 times the profit expected for the coming year. That is a normal price for a defense company with a full order book.
+@MDLZ
+B|Snacks Everybody Knows|Mondelez makes Oreo cookies, Cadbury and Milka chocolate and Ritz crackers. It sells them all over the world.
+B|People Buy More Again|In the third quarter of 2026 sales grew 2.3% to $9.97B. Most of that came from selling more, not from higher prices.
+B|Money For Owners|In nine months of 2026 it gave back $2.8B with dividends and by buying its own shares.
+R|Slow Growth|It expects at least 2% more sales in 2026 and profit per share that stays flat or grows up to 5%. That is not much.
+R|Europe Sells Less|Sales in Europe fell 3.3% in the third quarter of 2026. It lowered prices there, and that brought in a bit more volume but less money.
+R|Cocoa Can Get Expensive|Chocolate needs cocoa, and its price jumps with the weather. Then the company has to choose between higher prices and less profit.
+K|china|It sells cookies in China, but it is only one of many countries.
+K|tariffs|It brings in cocoa and other goods and sells across borders. Import taxes can make that dearer, but it makes snacks in many countries.
+K|ai|People will still eat cookies. AI only helps in the office and with ads.
+K|rates_high|It owes $21.7B. Steady sales make that easy to carry, even if new loans cost more.
+K|rates_low|Lower rates would save it a little interest.
+K|rare|Cookies need cocoa, sugar and wheat, not rare metals.
+K|comp|Cheaper store brands and new small brands want the same shelf. Its famous names help it.
+K|policy|Some lawsuits say that ready made food is unhealthy. New food rules or taxes could hurt.
+K|recession|Snacks are cheap, so people keep buying them. Some switch to store brands.
+K|funding|It expects about $3B of spare cash in 2026. That covers its dividend.
+K|concentration|No customer brings 10% of its sales.
+K|valuation|It cost about 19 times the profit expected for the coming year. That is fair for a steady company that grows slowly.

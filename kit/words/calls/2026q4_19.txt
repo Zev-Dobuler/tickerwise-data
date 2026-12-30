@@ -1,0 +1,223 @@
+@ABNB
+R|g|The Fastest Growth In Over Three Years|Airbnb took in $4.9B, 19% more than a year ago. Part of that came from currencies. Without them, sales grew 16%.
+R|g|More Nights Everywhere|Guests booked 155 million nights and seats, 16% more. Latin America and Asia grew over 20%, North America grew by a little more than 10%.
+R|g|It Kept 39¢ Of Every $1|Profit was $1.9 billion. Summer is always its best season, so the other quarters look smaller.
+R|g|Cheaper Help For Guests|About 40% of the questions to customer support were solved without a person. Support now costs over 17% less per booking.
+R|m|Book Now, Pay Later Helped A Lot|People can now reserve without paying at once. That added about 3 points to the growth in nights. Without it, nights grew about 13%.
+R|m|Cash Grew Only A Little|It made $1.4 billion of spare cash, only a bit more than a year ago. When guests pay later, the money comes in later too.
+C|Hotels Are The Next Big Thing|Airbnb now sells rooms in thousands of small hotels. The boss says that hotels grow much faster than homes, and that they will bring in billions of dollars in the coming years.
+C|Better Prices From Hosts|It is testing prices that move with demand, like airlines do. The boss calls pricing one of the biggest tools it has.
+C|A Travel Helper That Runs On AI|It plans a helper that can also use the services of other travel companies. It should come in the first half of 2027.
+C|A Deal With American Express|Since October more than 1 million Airbnb homes can be booked through the travel service of American Express.
+C|What Analysts Worried About|Will AI helpers from other companies take over travel bookings? Do guests who pay later cancel more often? And can it grow this fast and stay this profitable?
+D|Mizuho|How fast do hotels grow next to homes, and how big can they get in the next few years?|Much faster, from a very small start, and billions of dollars one day. No growth number and no date.|Hotels are the big new plan. Without numbers, nobody outside can check how well it goes.
+D|Bank of America|Can the homes that only Airbnb has help it get better deals with AI helpers?|The boss said that he does not know yet, it is too early.|Over 60% of its homes are only on Airbnb. That could be its best protection.
+S|One straight answer: do guests cancel more with pay later? Yes. About 19% of bookings are canceled now, about 16% a year ago.
+W|Keep at least 35.5% of sales as profit this year, before some costs|It now expects about 36%|g|Better
+N|Sales of $3.22 billion to $3.28 billion in the last quarter of 2026, 16% to 18% more than a year ago
+N|About 36% of this year's sales kept as profit, before interest, taxes and some other costs
+N|A smaller push from pay later in the last quarter than in this one
+N|A travel helper with AI in the first half of 2027
+N|Up to $12 billion more for buying back its own shares
+G|Bookings that get canceled|About 16% a year ago|About 19%|r
+G|Support questions solved without a person|A third last quarter|About 40%|g
+G|Hosts and fees|Two fee systems|Almost all hosts pay one fee of 15.5%|m
+E|What did not change: growth comes first. The money boss said that again, and the 2027 plan is being made with that in mind.
+OK|10|"low double digits" growth in North America
+@REGN
+R|g|Sales Jumped 36%|Regeneron took in $5.1B. Most of the jump came from Dupixent, a shot for eczema, asthma and other diseases that it shares with the French company Sanofi.
+R|g|Dupixent Set Another Record|Sanofi sold $6.5 billion of it in three months, 35% more. Regeneron gets a share of the profit, and that share grew 77%.
+R|g|A Bigger Slice From Now On|It finished paying Sanofi back for old research costs. That happened in the second quarter, so more of the Dupixent money now stays with Regeneron.
+R|g|The Cancer Drug Grows Fast|Libtayo brought in $550 million, 51% more without currency changes. In the US it grew 81%.
+R|m|The Eye Drug Changes Over|Eylea sold $1.1 billion in the US, 1% less. The new, stronger version grew 62%, but the old one lost 41% as cheap copies arrive.
+R|g|Plenty Of Money|It has $16.2 billion more in cash and investments than debt. This year it has already spent $2.3 billion on its own shares.
+C|A New Deal With Sanofi|The two will also work together on four new shots that should last longer than Dupixent. Sanofi pays $1 billion at the start, and they split the profit in half.
+C|What Comes After Dupixent|The furthest of the four is already being tested in people with eczema. The goal is one shot every three to six months.
+C|Many Late Tests|It wants to start more than 15 large, late stage studies this year. They cover cancer, eyes, allergies, blood clots and weight loss.
+C|Research Will Cost More|Because of those studies, research costs should grow by a mid teens percentage in 2027.
+C|What Analysts Worried About|Who else builds long lasting shots against eczema? Could a pill replace Dupixent? And does the company try to do too many things at once?
+D|BMO|What do the four new shots do that Dupixent can't? Do they add to it, protect it or replace it?|That this call is not the right place to show the plan, and that it will talk about it later together with Sanofi.|Dupixent brings in most of the growth. What follows it is the biggest question for this company.
+D|RBC|What did you learn while you prepared to launch the new muscle disease drug, and who will use it first?|That the team is ready. The sales boss said that she won't say much about the launch plan.|It is one of the next new products, so the start matters.
+N|A US decision about cemdisiran, a drug for a muscle weakness disease, in November 2026
+N|Sales of the new Eylea up over 50% for all of 2026
+N|The full $1 billion from Sanofi booked in the last quarter of 2026
+N|About $3 billion spent on its own shares in 2026
+N|Research costs up by a mid teens percentage in 2027
+G|The new Eylea in the US|$431 million a year ago|$699 million|g
+G|The old Eylea in the US|$678 million a year ago|$400 million|r
+G|Its share of the Dupixent profit|Part of it paid back old research costs|That debt is paid, it keeps more|g
+OK|431|699 divided by 1.62 = 431
+OK|678|400 divided by 0.59 = 678
+@SNOW
+R|g|Growth Speeds Up Again|Snowflake keeps and sorts the data of big companies. Sales from its product grew 45% to $1.68 billion. A quarter ago it was 37%, a year ago 29%.
+R|g|Customers Spend More|For every $100 a customer spent a year ago, it now spends $129. Last quarter that was $126.
+R|g|More Big Customers|906 customers now spend over $1 million a year, a record 78 more than last quarter. One signed up for $100 million a year.
+R|g|Growing With Few New People|It added only 353 workers this year. A year ago it had added about 1,200 by this time.
+R|r|Still A Loss|After all costs, including shares it gives to workers, it lost $229 million. By its own count, without those shares and some other costs, it earned 17¢ of every $1 of sales.
+R|m|AI Work Earns Less|Its AI helpers leave less profit per $1 of sales than its older business. For the whole year it now expects to keep 73.5¢ of every $1 of product sales after running costs.
+C|Two AI Helpers Lead The Way|CoCo helps computer people write code. CoWork answers questions for everybody else in an office. 8,500 customer accounts now use CoWork, 2,700 more than last quarter.
+C|Old Data Moves Over Faster|Cisco moved a huge store of data a year ahead of plan. More than half of such moves now use Snowflake's own AI tools.
+C|New Borrowed Money|It borrowed $4.3 billion with bonds that can turn into shares. Part of it paid for older bonds that end in 2027.
+C|A New Money Boss|Brad Floering is the new CFO. He has been with Snowflake for nearly ten years.
+C|What Analysts Worried About|How low can profit on AI work go? How much of the growth is AI and how much is the old business? And will customers renew in the last quarter, when many contracts end?
+D|Stifel|Where does the profit on AI work stop falling?|That more users come first now, and that there is a long list of ways to improve it later. No number.|If AI keeps growing faster than the rest, it can pull the profit of the whole company down.
+D|Bank of America|How many users work with CoWork, and how much more do customers spend after they start?|That it is hard to count, because it reaches people who never used Snowflake before. No spending number.|CoWork is the new star. Its effect on sales is still unclear from outside.
+W|First forecast for this year's product sales|Raised by more than $570 million in steps, now $6.232 billion|g|Better
+N|Product sales of $1.719 to $1.724 billion next quarter, 40% to 41% more than a year ago
+N|Product sales of $6.232 billion for the whole fiscal year, 39% more
+N|A real profit, with all costs counted, in the fourth quarter of fiscal 2028
+G|Growth of product sales|37% last quarter|45%|g
+G|What old customers spend, for every $100 a year ago|$126 last quarter|$129|g
+G|Data moves done with its AI tools|43% last quarter|55%|g
+E|What did not change: the goal for spare cash. It still plans to keep 23% of this year's sales as spare cash.
+OK|100|for every $100 a customer spent a year ago (129%)
+OK|126|126% net revenue retention last quarter
+OK|129|129% net revenue retention
+@HCA
+R|g|More Patients|HCA runs hospitals. Its hospitals treated 3% more patients than a year ago. It was the 22nd quarter in a row with more patients.
+R|m|Sales Grew Slowly|It took in $19.85B, about 4% more. Profit per share, by its own count, also grew almost 4%.
+R|r|More People Without Insurance|About 10.5% of its patients had no insurance, up from 8.5%. Many of them lost the plans that people buy for themselves.
+R|r|That Costs Real Money|Patients with such plans fell about 19%. HCA thinks this shift cost it about $400 million of profit in three months.
+R|g|Costs Under Control|The cost per patient stayed about the same as a year ago. It was also a little lower than last quarter.
+R|g|A Lot Of Cash For Owners|It made $4.5 billion of cash from its business and spent about $3 billion on its own shares.
+C|2027 Looks Flat|The bosses expect 2% to 3% more patients in 2027, but about the same profit as in 2026. After that they want to grow at their usual speed again.
+C|Less Money From Special State Programs|States paid extra this year, some of it for earlier years. In 2027 that will be $550 million to $650 million less.
+C|Fewer Planned Operations|Operations in its outpatient centers fell 5.4%. The bosses say that people without insurance wait, and that many others find care expensive.
+C|A Long Plan To Save|It wants to collect bills better, move patients faster and share more office work. The savings should go on in 2027 and later.
+C|What Analysts Worried About|How many more people lose their insurance in 2027? Can savings make up for it? And when do planned operations come back?
+D|UBS|How much could the loss of insurance plans cost you in 2027? Even a wide range would help.|That it has to see the last quarter and the new sign ups first, and will say more in January. No range.|It cost about $400 million this quarter alone. This is the largest unknown for 2027.
+D|Deutsche Bank|Will your core profit still grow 4% to 6% in 2027?|That core profit grew about 10% this quarter, and that details for 2027 come with the next report. No yes or no.|That speed decides if savings can cover what it loses elsewhere.
+S|One straight answer: did you lose more patients with such insurance plans than you thought? Yes. It planned for 15% or 16% fewer, and it was about 19%.
+W|15% or 16% fewer patients with plans they buy themselves|About 19% fewer|r|Worse
+N|Profit in the upper half of its 2026 forecast
+N|$600 million to $800 million more from special state programs in 2026 than the year before
+N|2% to 3% more patients in 2027
+N|Profit in 2027 about the same as in 2026
+G|Patients without insurance|8.5% a year ago|About 10.5%|r
+G|Patients with plans they buy themselves|Last quarter|8% more than last quarter, 19% fewer than a year ago|m
+G|Extra money from states|High in 2026|$550 million to $650 million less in 2027|r
+E|What did not change: the official forecast for 2026. HCA only said that it now points to the upper half.
+@EQIX
+R|g|A Record In New Orders|Equinix rents space in data centers, the buildings where companies put their computers. New yearly orders reached $533 million, 35% more than a year ago.
+R|g|Steady Money Grows|Rent and fees that come in every month grew 11%. It was the fourth quarter in a row above 10%.
+R|g|Higher Prices|New deals cost customers 12% more than a year ago. There is not enough space for everyone who wants it.
+R|g|Few Customers Leave|Only 1.7% of the monthly income went away.
+R|m|Building Eats Cash|It spent $1.56B on buildings and equipment in three months. For the year it plans $5 billion to $6 billion.
+R|g|Nobody Is Too Big|No customer brings more than 2.5% of sales. If one leaves, it hardly shows.
+C|Building Faster|It will finish almost 40% more space for normal customers this year than it planned. The last quarter should be the biggest ever.
+C|Space Is Sold Before It Opens|Over 20% of the space that opens in the last quarter is already sold, and 15% of the space for 2027.
+C|A Purchase In The North|With a Canadian pension fund it finished buying atNorth, a builder of data centers in northern Europe. That adds room to grow over the next five years.
+C|Smaller Buildings, Less Trouble|Many towns protest against giant data centers. Equinix says that its buildings are much smaller and mostly in places where it has been for years.
+C|What Analysts Worried About|Can it get enough power? Will towns stop new buildings? Do higher interest rates hurt? And how risky are the young AI cloud companies it rents to?
+D|BMO|How fast can income from your older buildings grow, with all these price increases?|That the team does a great job, and that it won't go into the details. No number.|It was 7% this quarter. Higher prices for old customers are a big part of the story.
+D|MoffettNathanson|How much will your two new AI products add to sales in the coming years?|That prices come first, after a test with customers. Only then can it share more.|They are the newest reason why AI should help Equinix.
+S|One straight answer: how much comes from the young AI cloud companies? Less than 2% of the monthly income, said the boss.
+N|Sales 12% to 13% higher in the last quarter of 2026
+N|About 12% more sales for the whole of 2026
+N|Cash profit per share up 11% to 12% this year
+N|More than 13,000 new cabinets for computers in the last quarter, a record
+N|Over 53% of sales kept as profit by 2029, before interest, taxes and some other costs
+G|Plan for new space this year|The plan at the start|Almost 40% more|g
+G|Monthly income that goes away|2% to 2.5% is what it plans for|1.7%|g
+G|Price of new deals|A year ago|12% higher|g
+E|What did not change: the plan to spend $5 billion to $6 billion on building this year.
+@VLO
+R|g|Six Times The Profit|Valero makes gasoline and diesel from oil. It earned $6.8 billion, or $23.89 per share. A year ago it was $1.1 billion.
+R|g|Fuel Sells For Much More Than Oil Costs|Its refineries earned $8.8 billion before interest and taxes, up from $1.6 billion. The conflict in the Middle East made fuel scarce and expensive.
+R|g|Diesel From Fat And Plants Earns Again|This business earned $353 million. A year ago it lost $28 million.
+R|g|Fuel From Corn Too|Ethanol brought $272 million, up from $183 million.
+R|g|A Mountain Of Cash|It holds $9.8 billion. It normally wants only $4 billion to $5 billion.
+R|g|Money For Owners|It bought back $3.36B of its own shares in three months and paid $0.34B in dividends.
+C|Why It Keeps So Much Cash|If oil prices fall quickly, a refiner suddenly needs cash. With a full account it can keep buying its own shares even then.
+C|People Still Buy Fuel|Its gasoline sales in the US are 4% above last year. The bosses were surprised that high prices did not scare more drivers away.
+C|Cheap Heavy Oil Helps|Its plants on the Gulf Coast can use heavy oil from Canada and Venezuela, which costs less. It used more oil from Venezuela than ever before.
+C|The Closed Plant Stays Closed|Its refinery in Benicia, California stopped in April. There are no plans to start it again.
+C|What Analysts Worried About|How long can these profits last? When do high prices make people drive less? And what will it do with all that cash?
+S|One straight answer: what if oil gets even more expensive? Then profit per barrel could shrink, the boss said. He called it a fair point.
+N|About $2 billion of spending on its plants in 2026
+N|A lot of fuel again in the last quarter: about 1.9 million barrels a day on the Gulf Coast alone
+N|A cost of about $4.85 for each barrel it turns into fuel in the last quarter
+N|Extra cash goes to shareholders over time
+G|Profit per share|$3.53 a year ago|$23.89|g
+G|Cost to turn one barrel into fuel|$5.03 this quarter|About $4.85 planned for next quarter|g
+G|Gasoline sales in the UK|Falling last quarter|Back at last year's level|g
+E|What did not change: the rules. It says that it won't pay more for new plants or other companies just because it has a lot of cash.
+OK|1.9|1.855 to 1.905 million barrels a day
+@MAR
+R|g|Hotels Earned More Per Room|Marriott's US and Canada hotels took in 7.4% more per room than a year ago. Hotels in other countries took in over 4% more.
+R|g|Rich Travelers Lead|Luxury hotels in the US and Canada grew 12%. Simpler hotels grew too, by over 6%, for the third good quarter in a row.
+R|g|Profit Grew Faster|By its own count it earned $3.02 per share, 22% more.
+R|g|More Fees|Marriott mostly runs hotels for other owners and gets fees. Those fees grew 14% to $1.52 billion, helped by its credit cards.
+R|r|The Middle East Is Still Weak|Hotels there took in 12% less per room. That is much better than last quarter, when it was over 40% less.
+R|m|Its Own Hotels Earned Less|The few hotels it owns or rents brought $41 million, down from $70 million. Some are being renovated and one was sold.
+C|A Better Year Than Planned|It now expects 4.5% to 5% more money per room for 2026. At the start of the year it had planned only 1.5% to 2.5%.
+C|A First Look At 2027|Money per room could grow 3.5% to 4.5%. The bosses are still working on the plan.
+C|Many Hotels Change Their Name|Over 40% of its new rooms were hotels before and now join Marriott. That is faster than building new ones.
+C|New Computers|More than 3,000 hotels now use its new computer system. The rest follow in 2027.
+C|What Analysts Worried About|Are hotel owners unhappy with the costs? Will AI change how people book? And does the growth of 2026 go on?
+D|Bank of America|What do hotel owners tell you, and what will you change for them?|That talks are open and constructive and will go on. No concrete change was named.|Most hotels belong to others. If owners are unhappy, they can choose another brand.
+D|J.P. Morgan|How do vacations, business trips and groups add up in your 2027 growth?|That it is a month or two too early to say.|Vacations grew most this year. If they slow down, something else has to fill the gap.
+S|One straight answer: how important is the Middle East? About 3% of its open rooms and 3% of last year's fees.
+W|1.5% to 2.5% more money per room in 2026|Now 4.5% to 5%|g|Better
+W|4.5% to 5% more rooms this year|Still close to 4.5%, the low end|m|On The Low End
+N|4.5% to 5% more money per room in the last quarter
+N|Profit per share up 20% to 21% in 2026, by its own count
+N|At least $4.8 billion for shareholders in 2026, with dividends and by buying its own shares
+N|3.5% to 4.5% more money per room in 2027, a first guess
+G|Middle East, money per room|Over 40% less last quarter|12% less|g
+G|Rooms that are planned or being built|A year ago|Over 6% more, a record of over 634,000|g
+G|New hotels being started in the US and Canada|A year ago|20% more|g
+E|What did not change: it still spends $1.25 billion to $1.35 billion this year, much of it to win new hotels.
+@CVS
+R|m|CVS Wants To Split In Two|One company keeps the insurer Aetna, the drug plans of Caremark, the specialty pharmacy and the clinics for older people. The other gets the CVS stores and pharmacies. It should be done in the first half of 2028.
+R|g|Sales Passed $108B|That is about 5% more than a year ago.
+R|g|Profit Per Share Up Over 30%|By its own count it earned $2.09 per share. All parts of the business earned more.
+R|g|Aetna Gets Better|The insurer earned about $900 million, nearly $600 million more. It paid out 91.3¢ of every $1 it collected for care, about 1.5¢ less than a year ago.
+R|g|The Stores Do Well|Stores and pharmacies earned over $1.6 billion, 10% more. They filled nearly 4% more prescriptions.
+R|g|A Lot Of Cash|It made $15.3 billion of cash from its business in nine months, and its debt goal was reached early.
+C|Why Split|The boss said that each company can focus, decide faster and spend its money in its own way. He said that no problem forces it to do this.
+C|It Buys Its Own Shares Again|It had stopped. It starts again in the last quarter of 2026.
+C|One Weak Spot In 2027|The part with the drug plans should earn at least $7 billion in 2027. That is the low point, and it should grow after that.
+C|People Still Need A Lot Of Care|It expects medical costs to stay high in 2027 and set its insurance prices with that in mind.
+C|What Analysts Worried About|Why split now? What does it cost? Will the stores and the drug plans lose what they gain from each other today? And how weak will the drug plans be in 2027?
+D|Wells Fargo|How much more will it cost to run two companies, and who pays for it?|That the costs are manageable and normal for such a step, and that details come later. No number.|Extra costs could eat part of what the split should bring.
+D|Mizuho|How fast can each of the two new companies grow?|That it gives no forecast beyond 2028, and that more comes in February.|The split only pays off if both can grow on their own.
+S|One straight answer: does the 2027 forecast count on buying back many shares? No. It only makes up for new shares given out, so more buying would come on top.
+W|Profit of $7.90 to $8.10 per share in 2026|Now at least $8.20|g|Better
+W|At least $8.44 per share in 2027|Now at least $8.65|g|Better
+N|At least $8.20 of profit per share in 2026, by its own count
+N|At least $8.65 per share in 2027
+N|At least $420 billion of sales in 2026
+N|At least $15.5 billion of cash from its business in 2026
+N|Two separate companies in the first half of 2028
+G|How it is built|One company|Two companies, planned for 2028|m
+G|Profit of Aetna|Nearly $600 million less a year ago|About $900 million|g
+G|Buying its own shares|Stopped|Starts again in the last quarter|g
+OK|1.5|150 basis points = 1.5 cents per $1
+OK|5|108.40B against 102.87B = 5%
+OK|30|over 30% said in the call
+@GD
+R|g|Twice As Much Work Waiting|General Dynamics builds submarines, tanks and Gulfstream jets. Nearly $99 billion of new orders came in. It now has $220 billion of work waiting, twice as much as a year ago.
+R|g|Submarines Made The Difference|The US Navy ordered 14 of them: five of one kind for $29.5 billion and nine of another for $42.1 billion.
+R|g|Sales And Profit Up|Sales grew 13% to $14.57 billion. It earned $4.49 per share, 15.7% more.
+R|g|Ships Grow Fastest|Sales of ships and submarines rose 21%, and profit there rose 34.4%.
+R|g|Business Jets Sell Well|It delivered 40 Gulfstream jets. Orders for new jets were over 30% higher in the first nine months than a year ago.
+R|m|Tanks Earn A Little Less|Sales of tanks and ammunition grew 6%, but profit fell by $5 million. Old programs end and new ones are still being developed.
+C|The Boss Says Goodbye|Phebe Novakovic led the company for 14 years. Danny Deep, the president, takes over.
+C|The Shipyards Get Faster|They get 30% more done than a year ago. 6,000 new workers joined the submarine yard, and it should be 8,000 by the end of the year.
+C|200 Jets A Year|It wants to deliver 200 Gulfstreams in 2030. To go beyond that, it would need more buildings and machines.
+C|A Gap Between Two Jets|The smaller G280 ends around the middle of 2027, and the new G300 comes only after that. Larger jets should more than make up for it.
+C|What Analysts Worried About|Can the shipyards keep up with all these orders? How much more must it spend on them? And does the war in the Middle East slow down jet sales?
+D|Morgan Stanley|Will you buy other companies?|That it never talks about that, and won't start now.|It has a lot of cash coming in, and a big purchase would change the company.
+S|One straight answer: can ships grow by $2 billion again next year? Maybe not quite that fast, the next boss said, because the business is so big now.
+W|Profit of $16.80 to $16.90 per share in 2026|Now $17.20 to $17.30|g|Better
+N|Profit of $17.20 to $17.30 per share in 2026
+N|Sales of $56.5 billion to $56.8 billion in 2026
+N|The first submarine of the new large class ready by the end of 2028
+N|200 Gulfstream jets delivered in 2030
+N|The forecast for 2027 comes in January
+G|Work waiting to be done|About half as much a year ago|$220 billion|g
+G|Forecast for profit per share|$16.80 to $16.90 in July|$17.20 to $17.30|g
+G|Debt minus cash|$3 billion higher at the start of the year|$2.6 billion|g
+E|What did not change: it still buys back only as many shares as it needs to make up for new ones.
+OK|14|5 + 9 submarines
