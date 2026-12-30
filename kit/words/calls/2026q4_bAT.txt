@@ -1,0 +1,218 @@
+@AGNC
+R|r|A Very Bad Quarter For Its Bonds|AGNC borrows money to buy home loan bonds backed by the US government. Rates jumped fast, those bonds lost value, and its total return for the quarter was minus 12.7%.
+R|r|Each Share Is Worth Less|What each share owns, after debts, fell by $1.45. It also paid $0.36 per share in dividends. By the official count it lost $1.28 per share.
+R|m|Earnings From The Bonds Slipped|The interest it earns minus what it pays came to $0.37 per share, $0.03 less than the quarter before, because borrowing got more expensive.
+R|g|It Raised Money At A Good Price|It sold $992M of new shares, helped by joining the S&P MidCap 400 index. That let it buy $2.5B more bonds while debt rose only a little, to 7.9 times its own money.
+R|g|A Big Cash Cushion|It ended with $6.3B of cash and easy to sell bonds, equal to 57% of its own money.
+R|g|Some Of The Loss Came Back|By mid October 2026, what each share owns was up about 3% from the end of September.
+C|The Boss Likes The Bonds Now|He said new bonds pay close to 6.5% and look cheap compared with company bonds. He expects returns of 18% to 20% on new money from here.
+C|The Dividend Stays In Line|Asked if more rate hikes would change the dividend, he said no. He said it still matches what the business earns.
+C|Safety First, Then More Buying|It hedged almost all of its interest rate risk this quarter. It has room to borrow more and buy, but waits for markets to calm down first.
+C|More Hedges Of One Kind|It used mostly government bonds to hedge this quarter. Future purchases will likely be hedged with swaps, a kind of rate contract.
+C|What Analysts Worried About|Will it borrow more to buy cheap bonds? Is the dividend safe if the Fed keeps raising rates? And when will the new money be put to work?
+D|JonesTrading|When will the money you raised be fully invested?|That they are not fully invested, that they can't speak to the timing, and that they will only say so after the fact.|About $992M of new money is still partly in cash. Until it is invested, it earns less and drags a little on earnings.
+S|One straight answer: would four more rate hikes change the dividend? No, said the boss.
+N|Expected returns of 18% to 20% on new bonds at today's prices
+N|New bond purchases hedged with swaps
+G|Expected return on new money|15% to 17%|18% to 20%|g
+G|Debt compared with its own money|7.4 times|7.9 times|m
+G|Net interest earnings per share, against last quarter|$0.40|$0.37|r
+E|What did not change: its view that the dividend fits what the business earns.
+OK|0.40|0.37 plus the 0.03 drop the company named
+@BMRN
+R|g|Sales Passed $1B For The First Time|BioMarin makes medicines for rare genetic diseases. Sales grew 32% to $1.02B, up from $0.78B a year ago.
+R|g|The New Medicines Pay Off|The drugs it got by buying Amicus grew fast. Galafold, a pill for Fabry disease, sold $152M. Pombiliti plus Opfolda, for Pompe disease, sold $49M, 58% more.
+R|g|More Children On Voxzogo|Voxzogo helps children with a form of dwarfism grow. Sales rose 12% to $245M, and 17% more children take it. A big order slipped into the next quarter.
+R|r|A Loss By The Official Count|Our SEC numbers show a loss of $0.12B this quarter. The call talked mostly about its own count, $0.23 per share, which already includes the cost of buying Alesta.
+R|m|One Customer Waits To Order|One customer outside the US put off about $70M of orders. Some will move into early 2027.
+C|The Year Gets A Bit Smaller|It now expects $3.8B to $3.9B of sales this year. The money boss said this is about timing, not fewer patients.
+C|A New Medicine Could Come In May|US regulators should decide by May 30th, 2027 on Voxzogo for hypochondroplasia, a milder form of dwarfism.
+C|Buying More Early Ideas|It added four new experimental drugs this year, the newest one BMN 450 for Fabry disease. It expects $4B to $5B of buying power by mid 2027.
+C|The Amicus Deal Pays Off Sooner|Cost savings from Amicus come faster than planned. It still aims for $220M of savings by 2028.
+C|What Analysts Worried About|Will Voxzogo keep growing as rivals arrive? Will its next growth drug, BMN 333, beat Voxzogo? And what happens with the delayed orders?
+S|One straight answer: will Voxzogo still grow in 2027? Yes, said the money boss.
+N|Sales of $3.8B to $3.9B this year
+N|A decision on Voxzogo for hypochondroplasia by May 30th, 2027
+N|$220M of yearly savings from Amicus by 2028
+N|First results for BMN 333 in 2027
+G|Sales of the quarter, against a year ago|$0.78B|$1.02B|g
+G|Pombiliti plus Opfolda sales, against a year ago|$31M|$49M|g
+G|Galafold sales, against a year ago|$138M|$152M|g
+@CHYM
+R|g|Growth Got Faster Again|Chime is a phone bank for everyday Americans. Sales grew 32% to $718M. Growth was 25% in the first quarter and 27% in the second.
+R|g|A Record Number Of New Members|It has 10.9 million active members, 20% more than a year ago. It added 1.8 million in a year, its most ever.
+R|g|Each Member Brings More|A member brings in $270 a year, 10% more than a year ago.
+R|g|Small Loans Work Well|MyPay lets members get part of their pay early. It doubled the top amount to $1000, and it made a record $80M of profit on it, nearly twice a year ago.
+R|g|Profitable Three Quarters In A Row|It made $137M before interest, taxes and some costs, 19 cents of every $1. It also made a profit by the official count for the third quarter in a row.
+C|Buying A Bank|It plans to buy Stride Bank and expects over $100M a year of extra profit after tax. It hopes the deal closes in the first half of 2027.
+C|Richer Customers Sign Up|Chime Prime is a top tier for people who get $3,000 or more a month paid in. People earning $75,000 or more are its fastest growing group.
+C|Bigger Loans For Longer|Instant Loans last 3 to 12 months. Lending reached $381M this quarter and is already worth $115M of sales a year.
+C|Costs Grow Slower Than Sales|Costs were 55 cents of every $1 of sales, down from 65 a year ago.
+C|What Analysts Worried About|How high can profits go? Will more people fail to pay back loans? And what does buying Stride really add?
+N|Sales of $757M to $767M next quarter
+N|$161M to $166M of profit before interest, taxes and some costs next quarter
+N|Sales of $2.792B to $2.802B this year
+N|Over $100M a year of extra profit from Stride Bank
+N|Close the Stride Bank deal in the first half of 2027
+G|Sales growth, against last quarter|27%|32%|g
+G|Top MyPay amount|$500|$1000|g
+G|Costs per $1 of sales, against a year ago|65 cents|55 cents|g
+G|Active members, against a year ago|9.1 million|10.9 million|g
+OK|500|half of the new $1000 limit, which the company said it doubled
+OK|9.1|10.9 million minus the 1.8 million added over 12 months
+@DCI
+R|g|Sales Passed $1B|Donaldson makes filters for engines, factories and machines. Sales grew 10% to over $1B, 7% without the company it bought.
+R|g|Profit Grew Faster|It earned $1.07 per share, 14% more. It kept 16.8 cents of every $1 of sales as profit from its business.
+R|g|Spare Filters Sell Well|Replacement filters for trucks and machines sold $514M, 7% more. China grew 16%.
+R|g|Planes And Defense Jump|Sales for planes and defense rose 68% to $71M, with help from Facet, a filter maker it bought.
+R|m|A Plant In Mexico Struggles|Power plant filters had a rough quarter. Large turbine jobs moved, and a factory in Monterrey costs profit while it changes what it builds.
+R|g|Cash To Owners And Lenders|It paid $37M in dividends, bought back $39M of shares and paid back $101M of debt.
+C|A Better Year Than Planned|It still expects sales to grow 5.5% to 9.5%, and now expects $4.29 to $4.45 per share, 7 cents more than before.
+C|Prices Go Up To Cover Costs|Costs rise faster than expected. Higher prices should add 3 points of growth, one more than before.
+C|Strong Orders For Power|Customers ask for power plant filters into fiscal 2028. The Mexico plant should work normally later this fiscal year.
+C|Medicine And Data Filters Grow|Filters for food, medicine and computer disk drives grew 14%. The boss called it a lasting change.
+C|What Analysts Worried About|Why is the next quarter weaker? When does the Mexico plant recover? And will farm machines ever pick up?
+N|Sales up 5.5% to 9.5% this fiscal year
+N|Profit of $4.29 to $4.45 per share this fiscal year
+N|Keep 16.8 to 17.4 cents of every $1 as profit from the business this fiscal year
+N|Interest costs of $55M to $60M this fiscal year
+G|Profit per share, forecast for the year|$4.22 to $4.38|$4.29 to $4.45|g
+G|Growth from higher prices, forecast for the year|2 points|3 points|m
+G|Profit per share of the quarter, against a year ago|$0.94|$1.07|g
+OK|4.22|4.29 minus the 7 cents it added
+OK|4.38|4.45 minus the 7 cents it added
+OK|0.94|1.07 is 14% more than a year ago
+@ELS
+R|g|Steady Growth Again|Equity LifeStyle owns land for mobile homes and RV parks, mostly for people over 55. Its own profit measure grew 4.6% to $0.79 per share.
+R|g|Mobile Home Rents Keep Rising|Rent from its mobile home parks grew 5.7%. Nearly 100 more homes are filled.
+R|g|More Year Round RV Guests|People who rent an RV spot for a whole year paid 5.3% more. It filled 444 more of those spots.
+R|r|Short RV Stays Fall|Guests who stay weeks or a season paid less: seasonal down 4.4% and short stays down 5.8%.
+R|g|Profit From Parks Grew|Profit from its own parks grew 6.7%.
+C|The Year Stays The Same|It still expects $3.18 per share for the year.
+C|The Winter Looks Weak|Bookings for winter RV stays haven't picked up, so it cut its view for the next quarter. The recent hurricane in Florida was not the reason.
+C|Next Year's Rents Are Already Sent|Mobile home rents should grow 5.1% in 2027 and RV yearly rents 4.7%. New residents pay about 12% more when their lease ends.
+C|Lots Of People Turning 65|About 10,000 Americans turn 65 every day, and that supports demand.
+C|What Analysts Worried About|Why is the winter weaker than they said last time? Why aren't 2027 rent increases higher with prices up? And where are the costs going?
+N|$3.18 per share this year, the middle of $3.15 to $3.21
+N|$0.78 to $0.84 per share next quarter
+N|Mobile home rent growth of 5.1% in 2027, before new homes are filled
+N|RV yearly rent growth of 4.7% in 2027
+G|Its own profit per share, against a year ago|$0.76|$0.79|g
+G|Short RV stays, plan for the last half of the year|about flat|lower|r
+E|What did not change: the forecast for the year, $3.18 per share.
+OK|0.76|0.79 is 4.6% more than a year ago
+@GDDY
+R|g|Sales Above Its Own Forecast|GoDaddy sells website names and tools for small businesses. Sales grew 6% to $1.34B, above its own top number.
+R|g|Its New AI Builder Doubles|Airo builds a website for you with AI. Its yearly sales run rate more than doubled to over $100M, from $50M the quarter before.
+R|g|More Profit From Each Dollar|By its own count it kept over 33 cents of every $1 before interest, taxes and some costs.
+R|g|Lots Of Cash And Buybacks|It made $481M of spare cash and bought back 5 million shares for $477M.
+R|m|Tools Grow, Names Grow Slowly|Business tools grew 9% to $524M. Selling website names grew 4%. Outside the US sales grew only 3%.
+C|Airo Replaces The Old Builder|Airo now comes first when people buy a website name. It takes customers from the old builder, but adds more than it takes.
+C|AI Costs Money To Run|The money boss said Airo keeps less of each dollar than the old builder. Savings elsewhere should make up for it.
+C|Google Changes How People Search|Google now shows AI answers for most searches in its field. GoDaddy will test new bundles and prices in 2027.
+C|The Year Ends High|It expects sales at the top of $5.215B to $5.255B and about $1.8B of spare cash.
+C|What Analysts Worried About|Is Airo really new money or just old customers moving? How much does AI cost to run? And do price fights hurt website name sales?
+S|One straight answer: will gross profit per dollar keep falling? Yes, a little, said the money boss.
+N|Sales near the top of $5.215B to $5.255B this year
+N|About $1.8B of spare cash this year
+N|Over 33 cents of every $1 kept before interest, taxes and some costs this year
+N|Test new bundles and prices in 2027
+G|Airo yearly sales run rate, against last quarter|$50M|over $100M|g
+G|Sales of the quarter, against a year ago|$1.26B|$1.34B|g
+G|Business tools orders growth, against last quarter|7%|8%|g
+@HZN
+R|g|Profit Grew|Black Hills sells power and gas in the middle of the US. By its own count it earned $0.57 per share, up from $0.45 a year ago.
+R|m|The Official Count Is A Bit Lower|By the official count it earned $0.54. Costs of its merger took $0.03.
+R|g|Better Prices And Weather|New rates it is allowed to charge and better weather added $0.28 per share. That beat higher costs for work, loans and wear on equipment.
+R|g|Nine Months Look Good|So far this year it earned $2.89 per share by its own count, up from $2.68.
+R|m|Spending Is Big|Our SEC numbers show it spent $270M on power plants and lines this quarter, more than half of its $0.46B of sales.
+C|A Big Google Deal|It signed contracts to power a planned Google data center in Wyoming. Power starts in late 2027 and peaks in 2030.
+C|What Google Brings|It will build $1.8B of gas power plants and manage 2.1 GW more from others. It expects about $150M of profit a year by 2030.
+C|More Data Centers Wait|It is in talks for 600 MW more and sees 2.5 GW or more of other chances in Wyoming.
+C|The Merger Waits For Montana|Its merger with NorthWestern Energy needs one more yes, from Montana. The new company will be called Bright Horizon.
+C|What Analysts Worried About|What does Google really pay? How fast does profit come before 2030? And can it handle even more demand?
+D|Bank of America|How much of the $150M from Google comes from power plants and how much from the management fee?|That those factors are confidential.|Fees from managing power and returns on plants carry different risks. Investors can't check the mix.
+N|Profit of $4.25 to $4.45 per share this year, by its own count
+N|About $150M of profit a year from Google by 2030
+N|Start earning on the Google power plants in mid 2027
+N|A new plan for 2027 to 2031 in February
+G|Profit per share of the quarter, its own count, against a year ago|$0.45|$0.57|g
+G|Profit per share of nine months, its own count, against a year ago|$2.68|$2.89|g
+@MKC
+R|g|Sales Jumped, Mostly From A Purchase|McCormick sells spices and flavors. Sales grew 17% to $2.02B. Without the company it bought in Mexico, they grew 2%.
+R|m|Shoppers In America Buy Less|In its home region spice sales stayed flat. Prices rose 2%, but people bought less.
+R|g|Europe And Asia Do Well|Shoppers in Europe bought more for the 11th quarter in a row. Asia grew 4%.
+R|g|More Profit From Each Dollar|By its own count it kept 1.8 cents more of every $1 after making its products.
+R|m|Profit Per Share Barely Moved|By its own count it earned $0.86 per share, up 1%, because taxes were higher.
+C|Costs Go Up|It now expects costs to rise 6% to 7% this year. Before, it expected a bit less.
+C|Still Keeping More Of Each Dollar|It still expects to keep 1.0 to 1.2 cents more of every $1 this year, and now at the high end.
+C|A Packaging Problem|A shortage of one kind of packaging could cut up to one point of sales growth next quarter in America.
+C|The Unilever Deal|It is joining with Unilever's food business. Debt starts at 4 times profit and should drop to 3 times in two years.
+C|What Analysts Worried About|Why are mixes for recipes still weak? Do higher rates make the Unilever deal worse? And how long will costs keep rising?
+S|One straight answer: will prices in America go down to win shoppers back? No, said the boss.
+N|Organic growth this year between the low end and middle of its range
+N|Keep 1.0 to 1.2 cents more of every $1 this year, at the high end
+N|Debt down from 4 times to 3 times profit within two years of the Unilever deal
+G|Cost rise, forecast for the year|mid single digits|6% to 7%|r
+G|Extra profit per $1 kept, forecast at the start of the year|0.6 cents|1.2 cents|g
+G|Sales of the quarter, against a year ago|$1.73B|$2.02B|g
+OK|0.6|60 basis points, as the money boss said
+OK|1.2|120 basis points
+OK|1.0|100 basis points
+OK|1.8|180 basis points
+@PINS
+R|m|Sales Grew, But Less Than Planned|Pinterest is a picture app for ideas and shopping. Sales grew 12% to $1.174B, below its own range.
+R|g|US And Canada Stay Strong|Sales there grew 14% to $894M.
+R|r|Europe Stopped Growing|Sales in Europe stayed flat at $193M. New EU rules made sellers from abroad pull back.
+R|g|More Users Than Ever|It has 661 million users each month, 10% more. Gen Z is now 57% of them.
+R|g|Cash Keeps Coming|It made $339M before interest, taxes and some costs and $300M of spare cash.
+C|Why Growth Slowed|Growth fell from 18% to 12%. Three points came from the EU rules, two from shopping events that came earlier, and one from currencies.
+C|More Ways To Sell Ads|It now works with ad buying tools that cover two thirds of that market, including Google and Amazon.
+C|Ads In Picture Search|People make over 80 billion searches a month. New ads now show up in searches made with a photo.
+C|A Cautious Forecast|It made its range for next quarter wider to be careful.
+C|What Analysts Worried About|When does Europe grow again? Why did US growth slow from last quarter? And how big can new ad partners get?
+N|Sales of $1.425B to $1.475B next quarter, 8% to 12% more
+N|$538M to $588M before interest, taxes and some costs next quarter
+N|About 30 cents of every $1 kept before interest, taxes and some costs this year
+G|Sales growth, against last quarter|18%|12%|r
+G|Users, against a year ago|601 million|661 million|g
+G|Sales of the quarter, against a year ago|$1.05B|$1.17B|g
+OK|601|661 million is 10% more than a year ago
+@SCI
+R|g|Profit Grew|SCI runs funeral homes and cemeteries. By its own count it earned $0.97 per share, 11% more than $0.87 a year ago.
+R|m|Fewer Funerals|Its own funeral homes held 0.5% fewer services. The bosses had expected a small rise.
+R|g|Each Funeral Brings More|The average funeral brought 2.8% more money. Funeral sales grew $19M, just over 3%.
+R|g|Cemeteries Sell Well|Plots and services sold ahead of need grew 5%, or $17M.
+R|m|Costs Rise|Fixed costs grew 4% in cemeteries, more than planned. Health care, advertising and fuel cost more.
+C|A Lower Year|It now expects $3.99 per share this year. In February 2026 it said $4.20.
+C|Why It Fell Short|Funerals came in about 2 points lower than planned. Costs were higher, and a new pay plan for sales people costs more for now.
+C|Next Year Looks Better|The boss expects funerals in 2027 to be flat or a bit higher. It plans to raise some prices and cut costs.
+C|A Huge Backlog|It has $18B of services already paid for or promised, which turn into sales later.
+C|What Analysts Worried About|Are the higher costs here to stay? Why are funerals weaker? And can it grow profit again next year?
+S|One straight answer: will it grow profit in 2027 as in its long term plan? Yes, the boss said he believes so.
+N|$1.10 to $1.20 per share next quarter
+N|About $3.99 per share this year
+N|Funerals in 2027 flat to slightly higher
+N|Plots sold ahead of need up 6% to 7% this year
+G|Profit per share, forecast for the year|$4.20|$3.99|r
+G|Plots sold ahead of need, forecast for the year|4% to 5%|6% to 7%|g
+G|Profit per share of the quarter, against a year ago|$0.87|$0.97|g
+E|What did not change: it still expects about $1.085B of cash from its business this year.
+@UNM
+R|r|Profit Fell|Unum sells disability, life and dental insurance through employers. By its own count it earned $2.20 per share, down from $2.81 a year ago.
+R|r|A Loss By The Official Count|Our SEC numbers show a loss of $420M this quarter. The call did not talk about it.
+R|r|Many More Disability Claims|Workers filed many more long-term disability claims than expected, many for mental health. It paid out 70.6 cents of every $1 of premiums in that business, up from 61.3.
+R|g|Premiums Still Grew|Its main businesses took in nearly 5% more premiums.
+R|g|Less Long-Term Care Risk|It handed $3.8B of old long-term care policies to Fortitude Re. That cuts that risk by about 40% in total.
+R|g|Buybacks Continue|It bought back about $200M of shares this quarter and about $800M so far this year.
+C|Raising Prices|The bosses plan to charge employers more when contracts renew, often by double digits for short leave.
+C|Too Early To Know|It does not know yet how many of the new claims will be paid. It will know more next quarter.
+C|The Goal Stays|It still wants to pay about 65 cents of every $1 in group disability over the long run.
+C|Money For Owners|It expects to return about $1.3B this year and keep $1.5B to $2B of cash.
+C|What Analysts Worried About|Why are claims rising? How fast can higher prices fix it? And is anyone trying to buy Unum?
+D|UBS|Has anyone made a serious offer to buy Unum?|That they would not speculate on anything like that.|Talk of deals in insurance is growing. Shareholders don't learn whether interest exists.
+N|Profit of $8.30 to $8.50 per share this year, by its own count
+N|Return about $1.3B to shareholders this year
+N|Keep $1.5B to $2B of cash at the parent company
+G|Disability payouts per $1 of premiums, against a year ago|61.3 cents|70.6 cents|r
+G|Profit per share of the quarter, its own count, against a year ago|$2.81|$2.20|r
