@@ -1,0 +1,238 @@
+@AKAM
+R|g|Sales Grew 6%|Akamai runs a huge network that keeps websites fast and safe. It sold $1.12B this quarter, up from $1.05B a year earlier.
+R|g|Renting Out Computers Grew Fastest|Its cloud business, which rents computing power to other companies, sold $109M, 34% more than a year ago. It is still the smallest part.
+R|g|Security Is The Biggest Part|Tools that protect companies from hackers sold $622M, up 9%.
+R|r|The Old Business Shrinks|Delivering videos and websites brought in $391M, 3% less than a year ago.
+R|m|Huge Spending Before The Money Comes|It spent $464M on computers and buildings in three months, 41¢ of every $1 of sales. Next quarter it plans to spend about $2.5B, mostly on memory chips for one big customer.
+R|m|Profit By Its Own Count Fell|By its own count it earned $1.77 per share, 5% less than a year ago. By the usual accounting rules, profit was $0.12B.
+C|$14B Of Signed Deals|This year it signed more than $14B of multi-year deals to rent out computers. The biggest is $11.6B over seven years with Anthropic, an AI company.
+C|A Small Delay Now, A Big Jump Next Year|Problems with parts and data centers push about $30M of sales from this quarter into 2027. The boss called it a delay of a couple of months.
+C|Sales Should Grow Much Faster|It expects 2027 sales to grow 17% to 22%, and sales above $7B in 2028. That counts no new orders from Anthropic beyond the $11.6B deal.
+C|Mostly Normal Computer Chips|Well over 90% of the new servers use regular chips, not the pricey AI chips. The boss says they last longer and use less power.
+C|Paying For It|It had about $4.2B of cash at the end of September. It plans to pay mostly with that cash and the money the business brings in, and maybe borrow a bit.
+C|What Analysts Worried About|Can it really hit the big 2027 forecast after missing before? Does it earn enough on each dollar it spends? And will it need to raise money?
+S|One straight answer: did Anthropic get a better price than other customers? Yes, said the money boss, because it signed for seven years and a lot of volume.
+N|Sales of $1.145B to $1.170B next quarter
+N|Sales of $4.44B to $4.465B for all of 2026
+N|Cloud sales of $1.1B to $1.3B in 2027, more than double this year
+N|Sales growth of 17% to 22% in 2027, and above $7B of sales in 2028
+N|Profit of $6.47 to $6.68 per share for 2026, by its own count
+G|Sales of the quarter, against a year ago|$1.05B|$1.12B|g
+G|Profit per share by its own count, against a year ago|$1.86|$1.77|r
+G|Spending on computers and buildings, this quarter and next|$464M|about $2.5B|m
+E|What did not change: it still expects security sales to grow in the high single digits this year, and old delivery sales to shrink a little.
+OK|1.86|$1.77 is 5% less than a year ago, so about $1.86 then
+@CRL
+R|m|Sales Look Smaller, But Grew|Charles River tests new medicines for drug companies before they go into people. It sold $0.98B. That is less than a year ago only because it sold some businesses. Without that, sales grew 4.7%, the most in three years.
+R|g|Safety Tests Led|Its biggest part, safety tests for new drugs, sold $596M, up 5.9% without the sold businesses.
+R|g|More New Orders|Customers signed $652M of new work, 32% more than a year ago. For every $1 it billed, it won $1.09 of new work. Work still waiting to be done grew to $2.03B.
+R|g|Profit Rose Faster|By its own count it earned $3.09 per share, 27% more than a year ago. It kept 23¢ of every $1 of sales as operating profit, up from about 20¢.
+R|m|A One-Time Boost|By the usual accounting rules, profit was $0.33B. The money boss said a tax release helped a lot, and the company's own count leaves it out.
+R|g|More Spare Cash|Free cash flow, the money left after running and building the business, was $207M, up $29M from a year ago.
+C|The Year Looks Better|It raised its forecast. Its own business should grow at least 1.5% this year, 1 point more than before. Profit should be $11.35 to $11.55 per share.
+C|Cheaper Monkeys For Tests|Many safety tests use monkeys. It now owns farms that cover about 80% of what it needs, and they cost less now. That helps profit.
+C|Higher Prices Come Slowly|It is giving smaller discounts on new offers. The boss warned not to expect much from that before the second half of 2027.
+C|Saving Money|A cost program should save over $300M in total over the next four years.
+C|What Analysts Worried About|Does AI help or hurt drug testing? Are monkeys for tests getting scarce? And will the good orders turn into growth in 2027?
+S|One straight answer: did higher prices help the new orders this quarter? No, said the money boss. That has not shown up yet.
+N|Its own business grows at least 1.5% in 2026
+N|Profit of $11.35 to $11.55 per share for 2026, by its own count
+N|Free cash flow of $400M to $420M in 2026
+N|Spending of about $200M on buildings and equipment in 2026
+N|Over $300M of savings over the next four years
+G|Growth of its own business, forecast for the year|0.5%|1.5%|g
+G|Profit per share, middle of the forecast for the year|$11.30|$11.45|g
+G|Operating profit for every $1 of sales, against a year ago|19.7¢|23¢|g
+E|What did not change: it still aims for 5% to 7% yearly growth in safety tests over the long run.
+OK|0.5|1.5 minus the 100 basis points it added
+OK|11.30|the midpoint of 11.35 and 11.55 is 11.45, minus the $0.15 it added
+OK|11.45|the midpoint of 11.35 and 11.55
+OK|19.7|23% minus the 330 basis points it gained in a year
+OK|20|23% minus the 330 basis points it gained in a year, rounded
+@EVRG
+R|g|Profit Jumped|Evergy sells electricity in Kansas and Missouri. By its own count it earned $610M, or $2.58 per share, up from $2.03 a year ago.
+R|g|A Hot Summer Helped|The summer needed 31% more cooling than last year, so people ran more air conditioning. Weather and new big customers added $0.46 per share.
+R|g|People Used More Power|Even without the weather, customers used 4.5% more electricity than a year ago. Shops and offices, which include data centers, used 8.7% more.
+R|m|Bigger Bills To Build|More spending on repairs, power plants and interest took $0.15 per share away.
+R|g|A Higher Dividend|It raised its quarterly dividend by 4%, to $2.89 per share a year.
+C|The Year Gets Better|It raised its 2026 forecast to $4.35 to $4.50 per share, from $4.14 to $4.34.
+C|Data Centers Are Coming|Big customers, mostly data centers, use about 350 to 400 megawatts today. It expects about 2,250 megawatts in 2030. They must pay a minimum each month for 15 to 17 years, even if they use less.
+C|A Possible Giant Deal|It signed a first agreement with Digital Realty, a data center company, for a 1.4 gigawatt site in Kansas. Serving it could need about $4B of new building. It is not in the plan yet.
+C|Prices Stayed Low|The boss said its prices rose about 7% in total since 2017, while prices in general rose 33%.
+C|What Analysts Worried About|How much of the $4B falls in the next five years? Will Kansas's new governor change the rules for data centers? And how will all this be paid for?
+D|Truist|How much of the $4B for the Digital Realty site falls in the next five years, and what does it do to growth?|That they won't go into those details today. Later the money boss said only that some of it would come in the new five-year plan.|It could be one of the biggest projects the company ever builds. Without a number, nobody outside can tell how much it adds.
+N|Profit of $4.35 to $4.50 per share for 2026, by its own count
+N|Profit per share grows 6% to 8% or more a year through 2030
+N|Growth above 8% a year from 2028 to 2030
+N|Electricity sales grow about 7% to 8% a year through 2030
+N|A new five-year plan in February 2027
+G|Profit per share, forecast for 2026|$4.14 to $4.34|$4.35 to $4.50|g
+G|Profit per share of the quarter, against a year ago|$2.03|$2.58|g
+G|Power used by big customers, today and in 2030|350 to 400 MW|2,250 MW|g
+E|What did not change: it still aims for profit per share to grow 6% to 8% or more each year through 2030.
+@GFS
+R|g|Sales Grew 13%|GlobalFoundries makes computer chips that other companies design. It sold $1.90B this quarter, up from $1.69B a year earlier.
+R|g|Data Center Chips Boomed|Chips for networks and data centers sold 81% more than a year ago. They are now 17% of sales. Chips that send data with light, called silicon photonics, lead the way.
+R|g|It Kept More Of Each Dollar|After paying to make the chips, it kept 31¢ of every $1, a record and up from 26¢ a year ago.
+R|g|Profit By Its Own Count|By its own count it earned $0.53 per share. Operating profit was $340M.
+R|r|A Loss By The Usual Rules|Our SEC numbers show a net loss of $0.27B this quarter. The call only gave the company's own count and did not mention it.
+R|m|Phone Chips Shrink|Chips for phones should sell a bit more than 10% less this year. For the first time, more than 2/3 of sales came from other kinds of chips.
+C|The Government Gets A Piece|The U.S. government will own about 7% of the company when all deals are done. The board says it does not plan any more.
+C|Light Chips A Year Early|It expects $0.5B of sales from silicon photonics in 2026. It now expects a pace of about $1B a year by the end of 2027, a year earlier than planned.
+C|A Deal With TSMC|The world's biggest chip maker signed a five-year, $2B deal for GlobalFoundries to make parts that connect AI chips in New York, starting in 2028.
+C|Much More Building|It plans to spend about $4B on factories in 2027. Customers pay about 1/3 of that ahead of time to make sure they get chips.
+C|What Analysts Worried About|How much more can it keep from each dollar? Is the market for light chips getting crowded? And will car makers run short of chips again?
+S|One straight answer: are the light chips sold out? Yes, said the boss. It is booked out through 2027 and more and more through 2028.
+N|Sales of about $2B next quarter
+N|Keep about 31.5¢ of every $1 after making the chips next quarter
+N|Profit of $0.59 per share next quarter, give or take $0.05, by its own count
+N|About $4B of factory spending in 2027
+N|A pace of about $1B a year of light chip sales by the end of 2027
+G|Sales of the quarter, against a year ago|$1.69B|$1.90B|g
+G|Kept after making the chips, of every $1, against a year ago|26¢|31¢|g
+G|Number of shares, now and from 2027|558M|about 600M|r
+E|What did not change: it still aims to keep 35¢ of every $1 by the end of 2027 and 40¢ by the end of 2028.
+OK|26|31.4% minus the 540 basis points it gained in a year
+OK|31|31.4% rounded
+@LUV
+R|g|Record Sales|Southwest flies people around the U.S. It sold a record $8.4B in three months, up from $6.95B a year ago.
+R|g|Each Seat Brings More|It earned 21.6% more for each seat it flew a mile. That is a record. Fares rose a lot, and planes stayed just as full.
+R|g|Profit Came Back|By its own count it earned $0.66 per share, up from $0.11 a year ago. It kept 5.4¢ of every $1 as operating profit, up 4.8 points.
+R|r|Fuel Cost Much More|Fuel cost $820M more than a year ago.
+R|g|Business Travelers Came Back|20 of the 50 best days ever for company bookings fell in this quarter.
+R|m|Late Planes|The boss admitted that planes are not on time as often as he wants. That also raises costs.
+C|New Seats Pay Off|Assigned seats and extra legroom should bring $1B of profit in 2026 and about $1.5B in 2027. Bag fees bring about $1B. The money boss said both are on track or ahead.
+C|Lounges And A New Card|It will open its first airport lounges, called Southwest Icon, and launch a premium credit card in 2027.
+C|No Big Planes|The boss said reports that Southwest is about to order big long-distance planes have no credibility.
+C|More Planes Next Year|More new planes should arrive in 2027 than in 2026, and more old ones will leave. Numbers come in three months.
+C|What Analysts Worried About|Will high fares scare people away? How much more can the loyalty program bring? And will costs keep rising?
+D|TD Cowen|Could other sales, mostly from the loyalty program and credit card, grow faster next year, into the high single digits or low double digits?|That they will talk more about specific numbers at the Capital Markets Day and when they give the 2027 forecast.|The credit card is a big and steady source of money. A new premium card could change it a lot.
+S|One straight answer: are higher fares pushing people away? No, said the boss. More people flew, not fewer.
+N|Profit of $0.55 to $0.80 per share next quarter, by its own count
+N|Profit of $2.60 to $2.85 per share for 2026, by its own count
+N|Each seat earns 19% to 21% more next quarter than a year ago
+N|About $1.5B of profit from the new seats in 2027
+N|A Capital Markets Day on March 2, 2027
+G|Sales of the quarter, against a year ago|$6.95B|$8.4B|g
+G|Profit per share by its own count, against a year ago|$0.11|$0.66|g
+G|Profit from new seats, 2026 and 2027|$1B|$1.5B|g
+E|What did not change: it still expects profit to grow in 2027.
+OK|0.11|$0.66 is a 500% increase, so about $0.11 a year ago
+@PFG
+R|g|Profit Grew A Little|Principal sells retirement plans, insurance and investment funds. By its own count it earned $482M, or $2.22 per share, up 6%.
+R|m|Some Bad Luck On Investments|Some investments earned less than expected. Without that, profit was $2.49 per share, up 7%.
+R|g|Retirement Savings Grew|Regular money paid into its retirement plans rose 8%, to nearly $13B in three months.
+R|r|Money Left Its Funds|$11B more left its investment funds than came in. Most of it left funds where managers pick stocks.
+R|g|Cash For Owners|It paid owners $429M: $250M to buy back shares and $179M in dividends. The dividend rises to $0.85 a share.
+C|A New Small Business|It bought Beam Benefits on September 1st, 2026. Beam adds more than 26,000 small business customers for dental and other benefits. It loses a little money for now.
+C|Fewer Buybacks|Because of Beam, share buybacks this year will be at the low end of the plan.
+C|On Top Of Its Goals|Profit per share grew 12% so far this year, the top of its 9% to 12% goal.
+C|Brazil Is Calm For Now|After the election there, the money boss said less than 1% of its pension money there is in Brazilian stocks.
+C|What Analysts Worried About|Will money keep leaving the stock funds? What did Beam cost? And is it about to sell a stake to Samsung?
+D|Evercore|Did Beam cost about $400M, the same as you got for selling your Chile business?|That the price and the capital do not always mean the same thing, and that the two roughly offset in capital.|It is the company's biggest new deal this year. Owners don't learn what it paid.
+D|UBS|Is Samsung trying to buy a stake in Principal?|That they don't comment on market rumors.|A big new owner could change the company's plans and the share price.
+S|One straight answer: will money keep leaving the stock funds? Yes, said the head of investments. He expects the pressure to continue for now.
+N|Profit per share grows 9% to 12% this year, by its own count
+N|Return $1.5B to $1.8B to owners and deals in 2026
+N|A dividend of $0.85 a share next quarter
+N|Pay out about 40% of profit as dividends
+G|Profit per share without bad luck, against a year ago|$2.33|$2.49|g
+G|Quarterly dividend, against a year ago|$0.79|$0.85|g
+G|Money it manages for pensions abroad, against a year ago|$151B|$166B|g
+E|What did not change: it still aims for a return of 15% to 17% on owners' money, and got 16.6%.
+OK|2.33|$2.49 is 7% more than a year ago, so about $2.33 then
+OK|0.79|$0.85 is 8% more than a year ago, so about $0.79 then
+OK|151|$166B is 10% more than a year ago, so about $151B then
+@RIVN
+R|g|Sales Grew 38%|Rivian makes electric pickups, SUVs and delivery vans. It sold $2.155B this quarter, up from $1.56B a year earlier.
+R|g|The New, Cheaper SUV Leads|It built 19,751 cars and delivered 19,248. The R2, its new smaller SUV that starts at $45,000, already sells more than any other Rivian.
+R|m|A Thin Gain On Each Car|After paying to make its cars and services, it kept 8¢ of every $1. On the cars alone it still lost $80M, better than the $130M loss a year ago.
+R|g|Software Helps|Software and services, much of it from a joint company with Volkswagen, brought $605M, up 45%, and kept 42¢ of every $1.
+R|r|Still A Big Loss|By its own count it lost $435M. By the usual accounting rules it lost $0.91B in three months.
+R|m|Cash Left|It had about $5.5B of cash at the end of September. With money promised by Uber, Volkswagen and a government loan, it counts about $13B.
+C|More Cars This Year|It now expects to deliver 67,000 to 70,000 cars in 2026, up from 65,000 to 70,000.
+C|A Smaller Yearly Loss|It expects a loss of $1.75B to $1.85B for 2026 by its own count, $100M better than before.
+C|Self-Driving Comes Next|A feature that drives the car all the way to an address, called Point to Point, starts with a small group of owners and goes to all subscribers in 2027. Robotaxis with Uber should start in 2028.
+C|Parts Cost More|Memory chips and other parts got pricier. The boss said engineers are hunting for savings to protect the profit on each R2.
+C|What Analysts Worried About|How much does each R2 really earn? How fast can suppliers keep up? And how many buyers pay for the driving help?
+D|UBS|Without the startup costs, how much does each R2 earn today?|That cost per car fell about $12,000, and that the car business made a little cash this quarter, without giving the R2 number.|The R2 is the car that has to make Rivian profitable. Nobody outside knows how close it is.
+D|RBC|How many buyers pay for the driving help, Autonomy+? Is it close to Tesla?|That they are not giving that number, maybe someday.|The boss says self-driving will drive sales. Without the number, nobody can check.
+S|One straight answer: will the cars make money for the whole fourth quarter? No, said the finance boss. Only by the end of the year.
+N|Deliver 67,000 to 70,000 cars in 2026
+N|A loss of $1.75B to $1.85B in 2026, by its own count
+N|Spend $1.4B to $1.5B on factories in 2026, and much more in 2027
+N|Make a profit on its cars by the end of 2026
+N|$250M more from Uber when a goal is met by the end of the year
+G|Cars to deliver in 2026, forecast|65,000 to 70,000|67,000 to 70,000|g
+G|Loss on the cars alone, against a year ago|$130M|$80M|g
+G|Sales of the quarter, against a year ago|$1.56B|$2.155B|g
+E|What did not change: it still plans robotaxis with Uber in 2028.
+@SNA
+R|m|Sales Flat|Snap-on sells tools to mechanics from its own vans, and to factories and repair shops. It sold $1.18B, up 0.6%. Without money changes and companies it bought, sales fell 2.8%.
+R|r|The Van Business Fell|Its tools group sold $471.5M, 7% less, without those changes. Van owners bought less to keep cash because diesel prices jumped.
+R|g|Factories And Industry Did Great|Tools for factories and other industries sold $404.3M, up 7.4% without the companies it bought. Profit there rose 29.9% to $74.7M, a record margin.
+R|r|Car Dealers Ordered Less|Shop equipment and software sold $454.7M. Sales to car dealers fell because car makers slowed new car launches.
+R|m|Profit Per Share Fell|It earned $4.64 per share, down from $5.02. A year ago a one-time legal gain added $0.31.
+R|g|It Still Keeps Half|After making its products, it kept 51¢ of every $1, slightly more than a year ago.
+C|Diesel Spooked The Van Owners|The boss said diesel rose 40% in three months. Van owners cut their stock to have a cushion, even though mechanics still bought a bit more from them.
+C|Cheaper Tools That Pay Back Fast|It sells more power tools and smaller tool carts at lower prices that mechanics can afford.
+C|No Cutbacks|The boss said it will keep spending on its brand, products and people even when sales are weak.
+C|What Analysts Worried About|Did orders get worse in October? Are the van owners in trouble? And when will car makers start new programs again?
+D|ROTH|Did the van owners' orders turn around in October?|That the company does not give forecasts, so he won't comment on October.|The van business is the biggest part. October would show whether the drop is over.
+S|One straight answer: will van owners cut their stock even more? No, the boss does not expect that in the near term.
+N|About $100M of spending on buildings and equipment in 2026
+N|A tax rate of about 22% for 2026
+G|Profit per share, against a year ago|$5.02|$4.64|r
+G|Tools group profit, against a year ago|$109.9M|$84.8M|r
+G|Factory tools profit, against a year ago|$57.5M|$74.7M|g
+G|Cash at hand, end of 2025 and now|$1.62B|$1.67B|g
+OK|1.62|$1,624,500,000 in the call
+OK|1.67|$1,670,000,000 in the call
+E|What did not change: the boss said mechanics still buy tools as before. Only the van owners pulled back.
+@TOST
+R|g|Sales Grew 21%|Toast sells software, card machines and payments for restaurants. It sold $1.98B this quarter, up from $1.63B a year earlier.
+R|g|More Restaurants Signed Up|It added 8,500 locations and now has about 189,000, 21% more than a year ago.
+R|g|Steady Money Grew Faster|What it keeps from subscriptions and payments grew 27%. Yearly subscription and payment income grew 24%.
+R|g|Real Profit|Operating profit nearly doubled to $165M by the usual accounting rules. By its own count it earned $240M.
+R|g|Card Payments Grew|Restaurants ran $62B of card payments through Toast, 20% more than a year ago.
+C|A New Money Boss|CFO Elena Gomez leaves after almost six years. Michael Senno takes over at the start of 2027.
+C|Beyond Restaurants|It now sells to shops, hotels and big chains too. These new markets should reach $200M a year in about four years. Bagel Brands, owner of Einstein Bros, brings 800 stores.
+C|AI Saves Money|The finance boss said using AI in customer help is a big reason it keeps more of each subscription dollar.
+C|A Higher Forecast|It raised its yearly forecast. The 2027 forecast comes in February.
+C|What Analysts Worried About|Are diners spending less? Can AI tools let rivals catch up? And why no early 2027 outlook?
+S|One straight answer: did it change its mind about giving an early 2027 outlook? No, said the new money boss. Numbers come in February.
+N|Steady money grows 22% to 24% next quarter
+N|Profit of $200M to $210M next quarter, by its own count
+N|Steady money grows 26% in 2026
+N|Profit of $840M to $850M in 2026, by its own count
+N|Growth of 20% or more in 2027, the same plan as this year
+G|Sales of the quarter, against a year ago|$1.63B|$1.98B|g
+G|Restaurants and shops on Toast, against a year ago|156,000|189,000|g
+G|What it keeps from each $100 of card payments, against a year ago|98¢|$1.04|g
+E|What did not change: it still aims for 20% or more yearly growth in its steady money.
+OK|156,000|189,000 is 21% more than a year ago, so about 156,000 then
+OK|98|104 basis points minus the 6 it gained in a year
+OK|1.04|104 basis points of each $100
+@VTRS
+R|m|Sales Flat|Viatris sells mostly cheaper copies of medicines whose patents ran out, plus some brands. It sold $3.75B this quarter, about the same as a year ago.
+R|g|North America Grew|Sales there rose about 7%, led by harder-to-make copies like hormone patches for women in menopause.
+R|g|China Still Grew|Sales in Greater China rose about 10%, slower than the 16% to 17% of the first half.
+R|r|A Factory Problem In India|The FDA, the U.S. drug regulator, gave its Nashik plant in India its worst rating. Supply problems cost about $100M of sales.
+R|g|Lots Of Cash|By its own count it earned $0.71 per share and brought in $814M of free cash, money left after running the business.
+R|r|A Loss By The Usual Rules|Our SEC numbers show a net loss of $0.33B this quarter. The call only gave the company's own count and did not mention it.
+C|Buying Pacira|It is buying Pacira, maker of the pain drugs EXPAREL and ZILRETTA. It expected the deal to close before the end of November 2026, paid with cash and short-term loans.
+C|New Medicines Coming|A fast-acting pain pill had an FDA decision date of December 27th, 2026. Two big studies, for lupus and heart attacks, report results in the first half of 2027.
+C|Patches Sell Out|Demand for its hormone patches jumped. The plant now runs around the clock, 7 days a week.
+C|A Higher Forecast|It raised its 2026 forecast. Sales should grow about 2%, and profit per share about 8%, by its own count.
+C|What Analysts Worried About|Can EXPAREL keep growing before cheap copies come in 2030? How much will China slow? And could profit jump faster than planned in 2027?
+D|Piper Sandler|What will you do to make EXPAREL grow faster in the next few years?|That they don't own Pacira yet, so it would not be right to share specific plans.|EXPAREL is the main reason for the deal. Owners can't tell yet how the company plans to grow it.
+D|Evercore|What price will you charge for the new fast-acting pain pill?|That they won't make final price decisions until they see the final label.|The price decides how much the new pill can earn.
+S|One straight answer: will China still grow in 2027? Yes, said the money boss, but slower, in the low to mid single digits.
+N|Sales grow about 2% in 2026
+N|Profit per share grows about 8% in 2026, by its own count
+N|More than $1B of sales from its U.S. brand medicines in 2027, with Pacira
+N|More than $50M of yearly savings from Pacira by the end of 2028
+N|Over 100 new product approvals this year
+G|Growth in Greater China, first half and this quarter|16% to 17%|10%|r
+G|Sales of the quarter, against a year ago|$3.75B|$3.75B|m
+E|What did not change: it still aims for its long-term targets for 2030.

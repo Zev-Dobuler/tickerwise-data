@@ -1,0 +1,180 @@
+@CMS
+R|g|Profit So Far Is Up|CMS Energy runs Consumers Energy, the power and gas company for much of Michigan. In the first nine months of 2026 it earned an adjusted $2.95 per share, $0.29 more than a year earlier.
+R|g|Higher Prices Did The Work|New prices approved by Michigan regulators added $0.34 per share so far this year. Hot summer weather added $0.08 more than it planned.
+R|r|Storms Cost Money|Repair and upkeep costs were $0.16 per share worse than last year, mostly from storms, including an ice storm early in the year. Regulators let it collect part of that bill later.
+R|g|Gas Price Rise Approved|Regulators approved a $139M gas price increase, about 60% of what it asked for, with a 9.8% return on its investment.
+R|g|More Factories Signed Up|It signed about 745 megawatts of new business customers, like chip, factory and food plants. About 450 megawatts of that is already switched on.
+R|m|Selling A Side Business|It is selling most of NorthStar, its clean energy side business. More than 35% of those assets are sold or under signed deals, and it expects to finish by the end of 2026.
+C|A Long Plan For Michigan|In September it filed a plan for Michigan power through 2040. It includes about $27B of new clean power, batteries and gas plants it could build.
+C|Paid For Power It Buys|Michigan law lets it earn a fee on power it buys from others. It expects about $125M a year from that by 2031 and about $195M by 2040. The boss said "we don't see" that fee going away.
+C|A Big Electric Price Request|In October it asked for a $443M electric price increase. State staff suggested $265M, about 60% of the ask.
+C|Data Centers Not In The Plan Yet|A large data center has signed a deal, but the building it needs is not in the five-year spending plan until the site is approved. The finance chief said each extra gigawatt of demand could mean $2B to $5B of new spending.
+C|What Analysts Worried About|Analysts asked about Michigan politics around the governor election, whether the fee on bought power will last, when data centers enter the spending plan, and why some slides were left out. The bosses said nothing should be read into the shorter slide deck.
+N|Adjusted profit of $3.83 to $3.90 per share in 2026, toward the high end
+N|Adjusted profit of $4.08 to $4.17 per share in 2027
+N|Profit per share growing 6% to 8% a year over the long run, toward the high end
+N|Nearly all profit growth coming from the regulated utility after 2027
+N|An updated spending plan in the fourth quarter
+G|Adjusted profit per share, first nine months|$2.66 a year ago|$2.95|g
+G|Batteries in the long plan|850 megawatts in the old plan|4.1 gigawatts|g
+G|Clean power in the long plan|10.8 gigawatts already approved|15.8 gigawatts|g
+OK|2.66|2.95 minus the $0.29 gain the finance chief named
+
+@ESS
+R|g|Profit Per Share A Bit Above Plan|Essex owns apartment buildings on the West Coast. Its core profit, the measure landlords use, was $4 per share, $0.01 above the middle of its own forecast.
+R|g|Rent From The Same Buildings Up 3%|Income from buildings it owned a year ago grew 3%.
+R|g|Northern California Leads|Rents on new and renewed leases rose 7.3% in Northern California. Seattle rose 2.1%, and Southern California less than 1%.
+R|m|Renewals Cooling A Bit|Tenants who renewed paid 5.3% more this quarter. For the last months of 2026, renewals are coming in near 4.5%.
+R|g|Bought Another Building|The day before the call it bought a 474 unit building from 2022 in Hayward, in the East Bay, for over $200M.
+R|m|Borrowing Costs Are Rising|Some interest rate deals are resetting from 2.7% to 5.3%. The finance chief said that adds $0.10 to $0.12 per share of interest cost next year.
+C|Forecast Raised Again|It raised its forecast for income from the same buildings to 2.9% growth for 2026, and its profit forecast by $0.02 per share.
+C|Fewer New Buildings Coming|The company expects new apartment supply in its markets to fall about 20% next year, which makes it easier to raise rents.
+C|Room To Raise Rents In San Francisco|Rent takes 25.7% of the typical income in San Francisco, below the 20 year average of just under 30%. The company says that leaves room to grow.
+C|Defense Money For Los Angeles|The boss pointed to $1.5 trillion of planned defense spending, a third of it in Southern California, as a future boost, but said new jobs take time.
+C|What Analysts Worried About|Analysts asked about weak growth in Los Angeles, Microsoft job cuts near Seattle, higher interest costs next year, and California limits on rent increases.
+N|Income from the same buildings up 2.9% in 2026
+N|Rent increases on new and renewed leases of about 2.9% for 2026
+N|About $575M of debt due in 2027, mostly $350M of bonds due in May
+N|Property taxes rising 3% to 4% next year, back to normal
+G|Free rent offered to new tenants|about 6 days a year ago|about 10 days|m
+G|San Francisco homes rented|96.1% last quarter|95.6%|m
+G|Rent increase on renewals|5.3% this quarter|near 4.5% now|m
+
+@GEN
+R|g|Sales Up 12%|Gen Digital sells Norton and Avast antivirus, LifeLock identity protection and MoneyLion money apps. Sales grew 12% to $1.37B, above the top of its forecast.
+R|g|More Paying Customers|It had 83 million paying customers, 6 million more than a year ago.
+R|g|Money Products Grew Fastest|The identity and money part grew 26%. The antivirus part grew 5% and kept 62¢ of every $1 as operating profit.
+R|g|Partners Sold A Lot More|Sales through partners like employers and phone companies grew 40% to $295M.
+R|g|Adjusted Profit Up 19%|Adjusted profit was $0.74 per share, up 19% and above its forecast.
+R|r|The Official Profit Is Lower|The call put profit at $444M. Under standard accounting rules, the company's SEC filing shows $287M.
+C|AI Helpers Bring New Risks|The boss said AI agents that shop and handle email for people open new ways to get hacked. Norton now checks AI add-ons, and the ones it marked safe were installed over 100 million times.
+C|No Big Purchase Planned|After news reports, the boss said "we are not working" on a transformative acquisition today.
+C|AI Cuts Its Own Costs|75% of the code it shipped in the first half was written by AI, and its ad studio made 4 times as many ads as last year at a fraction of the cost.
+C|Buying Back Shares|It bought back $171M of shares and has $1.8B left in its program. The company said its share price does not reflect its value.
+C|What Analysts Worried About|Analysts asked whether AI shopping agents could cancel subscriptions, what big deals might fit, and whether the money business can keep 30% margins while growing. The boss said renewals were the best in four quarters.
+N|Sales of $1.365B to $1.39B next quarter, up 10% to 12%
+N|Sales of $5.465B to $5.515B for the full fiscal year
+N|Adjusted profit of $2.93 to $2.98 per share for the fiscal year, up 16% to 18%
+N|About $100M of extra sales from selling money products across its brands, growing into fiscal 2028
+G|Full year sales growth forecast|9% to 11% before|10% to 11%|g
+G|Full year profit growth forecast|14% to 18% before|16% to 18%|g
+G|Paying customers|77 million a year ago|83 million|g
+
+@LNT
+R|g|Profit Of $1.52 Per Share|Alliant Energy sells power and gas in Iowa and Wisconsin. Under standard accounting rules it earned $1.52 per share this quarter.
+R|g|Why Profit Grew|Money spent on new plants paid off through rates, a warm summer added $0.05 per share, and business customers used more power. Part of the gain was tax timing that reverses in the fourth quarter.
+R|g|Year Forecast Narrowed Up|It now expects adjusted profit of $3.41 to $3.46 per share for 2026, the top half of its original range.
+R|g|Data Centers Are Coming|Five data centers support over 60% more contracted demand by 2031. Google, QTS and Meta are taking power or finishing buildings now.
+R|g|Cheap Government Loans|The Department of Energy closed a $5.1B loan program for it. The company says that could save customers up to $1.2B over 30 years.
+R|g|Iowa Prices Frozen Longer|It extended its Iowa base electric price freeze by one more year, through the end of 2030.
+C|A Much Bigger Building Plan|It plans to spend $15.9B from 2027 through 2030, 19% more than its last plan. That includes more gas turbines and batteries.
+C|Faster Growth Target|It now aims for profit per share to grow at least 8% a year from 2027 through 2030.
+C|More Shares To Sell|About 40% of the extra spending will be paid with new shares. It has already lined up about $1.1B of the $2.7B of new shares it needs.
+C|More Data Centers Wanted|The boss said she would be "disappointed" if it did not sign another gigawatt of demand in the next six months. Each gigawatt means about $2B to $3B of extra spending.
+C|What Analysts Worried About|Analysts asked which year the 8% growth starts from, how big the 10 sites in talks are, and how new shares will dilute owners.
+N|Adjusted profit of $3.63 to $3.73 per share in 2027
+N|A dividend of $2.25 per share in 2027, up 5%
+N|Profit per share up at least 8% a year from 2027 through 2030
+N|Up to $2.8B of new long term debt in 2027
+G|Yearly growth of what it earns on|12% in last year's plan|13%|g
+G|Share of extra spending paid with new shares|40% to 50% before|about 40%|g
+
+@NVT
+R|g|Sales Up 44%|nVent makes electrical boxes, connectors and liquid cooling for data centers. Sales grew 44% to $1.52B, all from its own business, not from purchases.
+R|g|Data Centers Drove It|Sales to data centers, power grids and other infrastructure grew over 70%. New products added about 30 points of growth.
+R|g|Profit Up Even More|Adjusted operating profit grew 57% to $335M, and adjusted profit per share rose 67% to $1.52.
+R|g|Cash And Orders|It made $268M of spare cash. Orders it has yet to ship grew to $2.6B.
+R|m|Price Rises Covered Costs|Costs rose almost $60M, including about $20M of tariffs. Higher prices and savings made up for it.
+C|Bought Maverick Power|It closed the purchase of Maverick Power on October 1st, 2026. Maverick makes power equipment for data centers and has more than 1,000 workers.
+C|Building More Factories|A new 400,000 square foot plant in Arizona and a second plant in Blaine will start making products in mid 2027.
+C|Forecast Raised A Lot|It now expects sales to grow 48% to 49% this year, up from 37% to 39%.
+C|Next Quarter Looks Flat|Sales next quarter are expected to be about the same as this one, even with Maverick added. The finance chief pointed to normal seasons and tight supplies.
+C|What Analysts Worried About|Analysts asked about Maverick's lower profit margin, in the mid teens, why orders grow slower than sales, and whether data center buyers are slowing down. The boss said they are not.
+N|Sales up 48% to 49% in 2026
+N|Adjusted profit of $5.36 to $5.39 per share in 2026
+N|Adjusted profit of $1.30 to $1.33 per share next quarter
+N|Strong double digit growth from Maverick
+N|Debt back within 2 to 2.5 times yearly earnings by the end of 2026
+G|Full year sales growth forecast|37% to 39% before|48% to 49%|g
+G|Full year profit per share forecast|$5.00 to $5.10 before|$5.36 to $5.39|g
+G|Operating profit kept from each $1 of sales|about 20¢ a year ago|22.1¢|g
+
+@RGLD
+R|g|Sales Up 84%|Royal Gold does not run mines. It pays miners up front for a share of their gold, silver and copper. Sales grew 84% to $465M, on a record 109,000 ounces measured as gold.
+R|g|Metal Prices Jumped|Compared to a year ago, gold was up 23%, silver 59% and copper 44%. Gold was 73% of sales.
+R|g|Profit Nearly Doubled|Profit was $227M, or $2.68 per share, up from $127M a year ago. Before taxes, interest and wear on its assets, it kept 84¢ of every $1.
+R|g|Record Cash|Cash from the business was a record $344M, up 98%.
+R|g|Now Debt Free|It repaid $250M of its loan in the quarter and the last $150M in October. It now owes nothing on it.
+R|r|A Mine Stopped|Work at the Antamina mine stopped on October 27th after a worker died there.
+C|Sandstorm Deal Paying Off|The boss called the purchase of Sandstorm and Horizon "an absolute success". Since closing, it repaid over $1.2B of debt.
+C|New Deals Come First|The boss said finding new deals is priority one. With interest rates higher, it may hold more cash instead of borrowing.
+C|Kinross Buying Back A Royalty|Kinross plans to buy back 25% of one royalty in the fourth quarter for about $43M in cash.
+C|Big Mine Projects Ahead|Newmont plans a decision on a big Red Chris expansion by early 2027. Ivanhoe expects a second Platreef plant done by the end of 2027.
+C|What Analysts Worried About|Analysts asked whether copper at 10% of sales is too much, what next year looks like at Cortez, and about deals in Australia and Argentina.
+D|UBS|Is it looking at a deal for Bingham Canyon, as talked about in the market?|The boss said "we don't make comments on specific opportunities."|A deal that size would change where owners' money goes.
+N|General costs near the top of $50M to $60M for 2026
+N|A tax rate within 17% to 22% for 2026
+N|A final $50M payment to Solaris for the Warintza project
+N|Paying its 15% share of Hod Maden building costs from mid 2027
+G|Profit per share|$1.92 a year ago|$2.68|g
+G|Money owed on its loan|$150M at the end of September|zero|g
+
+@SMCI
+R|g|Sales Almost Four Times Bigger|Supermicro builds servers and full racks of computers for AI data centers. Sales were $19.9B, up 298% from a year ago and far above its own forecast of $14.5B to $15.5B.
+R|m|Some Of It Was Catch Up|About $2.3B came from deliveries that slipped from earlier quarters. Without that, sales were about $17.6B.
+R|r|Thin Profit On Each Sale|It kept 12.8¢ of every $1 after making its products, better than a year ago but down from 17.6¢ last quarter. Big AI orders pay less.
+R|g|Profit Far Above Plan|Profit under standard accounting rules was $1.75 per share, against its forecast of $0.89 to $0.98. Total profit was $1.59B.
+R|r|One Big Customer|One data center customer was 44% of sales. Two customers owed it 49% and 17% of the bills it is waiting to be paid.
+R|m|Still Using Cash|It used $434M of cash running the business, so spare cash was negative $481M. That is much better than negative $7B for all of last fiscal year.
+C|Forecast Raised Again|It now expects $72B to $82B of sales this fiscal year, up from $65B to $72B.
+C|Profit Per Sale Stays Low|It expects to keep 11.8¢ to 12.2¢ of every $1 for the year, as more sales come from big AI jobs.
+C|Parts Are The Limit|The boss said shortages of key parts and the economy are why the forecast is cautious. Demand "far outstrips" supply, said Mark Long, the new finance chief.
+C|Customers Pay Sooner|Some customers now pay in advance: advance payments rose by $3.1B. The company has no plans to sell new shares.
+C|What Analysts Worried About|Analysts asked how many of its projects have committed buyers, why growth slows in the second half, and whether it needs more money.
+D|Goldman|What share of the projects in its forecast have known buyers and committed volume?|The boss talked about power and chip shortages and about winning market share, but gave no share.|Sales this big depend on a few buyers taking the racks on time.
+N|Sales of $19.5B to $21.5B next quarter
+N|Keeping 12% to 12.5% of sales after product costs next quarter
+N|Profit of $1.59 to $1.83 per share next quarter under standard rules
+N|Sales of $72B to $82B for the fiscal year
+N|Inventory and build time down to 50 days, from 74 now
+G|Yearly sales forecast|$65B to $72B last quarter|$72B to $82B|g
+G|Kept from each $1 of sales|17.6¢ last quarter|12.8¢|r
+G|Days until customers pay|59 days last quarter|36 days|g
+
+@TLN
+R|g|Sales More Than Doubled|Talen owns power plants, including the Susquehanna nuclear plant, and sells power into the PJM grid. Sales were $1.66B, up from $697M a year ago, after it bought more plants.
+R|g|Cash Nearly Doubled|It made $669M before interest, taxes and wear on its plants, its main measure, and $433M of adjusted spare cash, nearly double a year ago.
+R|m|Standard Profit Is Smaller|Under standard accounting rules, profit was $138M, down from $207M a year ago. The call did not mention this figure.
+R|g|Plants Ran More|Its gas plants that run in busy hours ran 52% of the time, up from about 36% a year ago, as power use in PJM rose.
+R|g|Big Buyback|It raised its buyback program to $3B through 2028, including $1.5B bought in one go. When that is done, it will have bought back about a third of its shares in three years.
+C|Next Year's Forecast|For 2027 it expects $2.675B of its main earnings measure and $1.625B of adjusted spare cash, more than 25% above 2026.
+C|Cash Per Share To Double|It expects $56 to $60 of adjusted spare cash per share in 2029 if it keeps buying back shares, more than double the $26.60 base for 2026.
+C|Amazon Deal Growing|Its power contract with AWS, Amazon's cloud unit, keeps growing, to at least 840 megawatts in 2029.
+C|Prices Locked In Ahead|About 70% of its 2027 power is already sold ahead at set prices, and about 35% of 2028.
+C|What Analysts Worried About|Analysts asked about low local power prices near its plants, when new data center deals come, and how much tech companies care about power costs.
+D|Wolfe|Which upside on its list is it most sure will happen soon?|The finance chief went through all of them and said "I know I'm not answering your question directly."|It shows how much of the upside depends on others.
+N|$2.125B of the main earnings measure and $1.275B of adjusted spare cash in 2026
+N|About $38 of adjusted spare cash per share in 2027
+N|About $6B of total adjusted spare cash through 2029
+N|About 70% of spare cash returned to owners
+N|Debt back to 3.5 times yearly earnings in the second half of 2027
+G|2028 cash per share outlook|about 20% lower last quarter|$48 per share|g
+G|Gas plants' running time|about 36% a year ago|52%|g
+
+@VNOM
+R|g|Sales Up 67%|Viper owns rights to a cut of oil and gas pumped from land in the Permian oil region, much of it drilled by its parent Diamondback. Sales were $656M, up 67% from a year ago.
+R|g|More Oil|Oil production averaged over 69,000 barrels a day, above its forecast and up more than 6% from last quarter.
+R|g|Lots Of New Wells|Drillers turned on 689 new wells on its land, including 123 by Diamondback.
+R|g|Keeps Most Of Its Cash|It made $520M of spare cash, almost 80¢ of every $1 of sales.
+R|g|Paid Owners|It declared a $0.50 per share dividend and bought back $90M of shares.
+R|m|Standard Profit|Under standard accounting rules, profit was $140M.
+C|Buying More Land Rights|It closed the McElroy Ranch purchase for $529M and agreed to buy Buckhorn Minerals for $280M in cash plus 1.8 million shares.
+C|Deals Paid With Cash|The boss said it did over $1B of deals with cash this year and will still end the year with debt around one times yearly earnings.
+C|A Mistake Admitted|The boss, who also runs Diamondback, said Diamondback selling Viper shares in March probably "sent the wrong message".
+C|Buybacks Depend On Price|If the share price falls, the boss said, it will lean in and buy back more stock.
+C|What Analysts Worried About|Analysts asked about growth next year, new deals, land for data centers and power, and paying down debt from the deals.
+N|Oil production of 70,000 to 71,000 barrels a day next quarter
+N|An average of 67,500 barrels a day for all of 2026
+N|Paying down the debt from the deals quickly
+G|Oil per day|about 6% less last quarter|over 69,000 barrels|g
+G|Sales|$393M a year ago|$656M|g
