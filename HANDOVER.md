@@ -691,3 +691,5 @@ Last card on `#/alerts`: every alert that happened, newest first, kept until the
 ## Agent Hunt Head In Two Columns (December 30th, 2026)
 - app65 `render()`: `.ag-hd` puts title, text, tabs and the "Open to everyone" line on the left and the robot banner on the right (`TWBOT.scene('hunt', '240 0 890 290')`, a fixed view). Under 1000 px it is one column with a 115 px banner. Only Agent Hunt so far; the other My Agents pages keep the full-width banner.
 - Your Agents moved under the results. `#ag-jump` next to Which Stocks shows the count and jumps there.
+
+- Bodyguard (app68 `picks()`): with no portfolio, paper trades or watchlist (`none`) the three empty tabs are hidden and the 10 popular stocks come first (December 30th, 2026).
