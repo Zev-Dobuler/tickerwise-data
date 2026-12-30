@@ -729,7 +729,7 @@ Last card on `#/alerts`: every alert that happened, newest first, kept until the
 - Stock chart (app103): 50-Day, 200-Day, Volume and RSI are the standard view for everyone. `C.v = 2` put them back once for people with older saved settings; after that each person's own choice stays.
 - Comparing with a stock on the stock chart shows the Tickerwise Score under each name and a Full Comparison button to `#/compare/A,B` (not for the S&P 500 or without a comparison).
 - The Agent Hunt tab in New Alert has the Agent Hunt robot.
-- `site/app113.js` `names()`: removes TipRanks, Zacks and MarketBeat from every sentence and tooltip on every page, for everyone, because the base files on Wix still write a few (for example "informative trade · TipRanks"). Links to articles stay.
+- `site/app113.js` `names()`: removes TipRanks, Zacks, MarketBeat and Dataroma (famous investors now say "official 13F filings") from every sentence and tooltip on every page, for everyone, because the base files on Wix still write a few (for example "informative trade · TipRanks"). Links to articles stay.
 
 ## Rated Buy (December 30th, 2026)
 The average analyst rating (`AN[t][7]`) is no longer in our data. `TWRAT(t)` (top of site/app25.js) counts the latest ratings instead, up to 6 per stock: [buy, hold, sell, all]. Used on Compare, in What Analysts Think (app32, My Portfolio and My Built Portfolios, weighted by money) and in Your Portfolio / Watchlist Over Time (app100, history from December 29th, 2026 in ph.json `S`, saved by kit/ph.py with the same count). The older yes/no values were removed, because they were another number.

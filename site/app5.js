@@ -398,10 +398,10 @@ function superInv(s) {
   if (window.TWNV && window.TWNV(s.t)) return ''; /* merged into Famous Investors (app12 famousTab; Zev, December 26th, 2026) */
   const D = (NX.SI || {})[s.t]; if (!D) return '';
   const [n, pct, hp, R] = D, buys = R.filter(r => /^(Buy|Add)/i.test(r[2])).length, sells = R.filter(r => /^Reduce/i.test(r[2])).length;
-  const body = !n ? `<p class="muted" style="margin:6px 0 0">None of the ~80 well-known value and growth investors tracked by Dataroma reported owning ${esc(s.t)} in their latest 13F filing.</p>`
+  const body = !n ? `<p class="muted" style="margin:6px 0 0">None of the ~80 well-known value and growth investors we follow reported owning ${esc(s.t)} in their latest 13F filing.</p>`
     : `<div class="th-k"><div><span>Superinvestors holding</span><b>${n}</b></div><div><span>Share of all their portfolios</span><b>${esc(pct || '—')}</b></div><div><span>Latest quarter, top 10 holders</span><b><span class="up">${buys} added</span> · <span class="dn">${sells} cut</span></b></div>${hp ? `<div><span>Their average buy price</span><b>${esc(hp)}</b></div>` : ''}</div>
     <div class="tbl-wrap" style="max-height:none"><table class="tw"><thead><tr><th>Investor</th><th class="num">% of their portfolio</th><th>Latest quarter</th><th class="num">Shares</th></tr></thead><tbody>${R.map(r => `<tr><td><b>${esc(r[0])}</b></td><td class="num">${r[1].toFixed(2)}%</td><td><b class="${actCls(r[2])}">${esc(r[2] || 'No change')}</b></td><td class="num">${esc(r[3])}</td></tr>`).join('')}</tbody></table></div>`;
-  return card('Superinvestors', 'famous fund managers who own ' + esc(s.t) + ' (13F filings)', body + src('Dataroma, from each fund\'s latest quarterly 13F filing (filed up to 45 days after quarter-end, so it can be months old)', ND.SI), 'si-' + s.t);
+  return card('Superinvestors', 'famous fund managers who own ' + esc(s.t) + ' (13F filings)', body + src('Each fund\'s latest quarterly 13F filing (filed up to 45 days after quarter-end, so it can be months old)', ND.SI), 'si-' + s.t);
 }
 function congress(s) {
   const D = (NX.CG || {})[s.t]; if (!D) return '';
