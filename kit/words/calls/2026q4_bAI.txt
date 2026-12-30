@@ -1,0 +1,205 @@
+@BEKE
+R|m|Sales Fell, Deals Grew|KE Holdings runs Beike, a big Chinese network of websites, stores and agents for buying, selling and renting homes. The value of homes sold through it grew 4.5%, but its sales fell 8.9% to CNY 20.99B, mostly because it now counts rent money in a different way.
+R|g|Profit Doubled|Its main profit, leaving out some costs, was CNY 2.605B, up 102.6% from a year ago.
+R|g|It Keeps More Of Each Sale|After paying agents and other direct costs, it kept 27.7¢ of every $1 of sales, 6.3¢ more than a year ago.
+R|m|Used And New Homes Grew A Little|Sales from used homes grew 1.8% to CNY 6.1B. Sales from new homes grew 2.9% to CNY 6.83B.
+R|r|Renovation And Rent Shrank|Renovation sales fell 22.9% to CNY 3.31B. Rent sales fell 25.4% to CNY 4.27B, even though it now manages over 830,000 rental homes, about 25% more than a year ago.
+R|g|Lower Costs, Shares Bought Back|Operating costs fell 22.4%. It bought back about $160M of its own shares in three months, and about $610M in 2026 through September.
+C|Prices In Big Cities Are Steadying|The money boss said home prices across China were broadly flat in the first 10 months of 2026. In the biggest cities they rose 4.1%, with Shanghai up about 12%.
+C|A New Way To Sell New Homes|China is moving toward selling new homes only when they are finished. The bosses think this may cut new home supply for a while and push some buyers to used homes, where Beike is strong.
+C|More Buyers Renovate With Beike|For every 100 used home deals, 4 now lead to a renovation order, up from 3.2 last quarter. Signed renovation orders grew from a year ago again.
+C|More Deals Per Agent|After the cost cuts, the company wants each agent and store to close more deals, without adding people at the same pace.
+C|What Analysts Worried About|Will the home market keep steadying? What does the finished-home rule change? And is the rent business really getting better, behind the new way of counting?
+N|More renovation orders from used home buyers, after 4 in every 100 this quarter
+N|More rental homes under management, past 830,000
+N|Keep costs low while each agent closes more deals
+G|Renovation orders per 100 used home deals|3.2 last quarter|4|g
+G|Kept from each $1 of sales|21.4¢ a year ago|27.7¢|g
+G|Rent deals counted the new way|Over 24% a year ago|Over 65%|m
+OK|21.4|27.7 minus 6.3
+@EFX
+R|g|Sales Up 10%|Equifax is one of the three big US credit bureaus. It collects data on people's loans, jobs and pay, and sells it to lenders, employers and governments. It took in $1.693B, 10% more than a year ago.
+R|g|Profit Per Share Up 11%|It earned $2.26 per share on its main measure, above the top of its own forecast.
+R|r|Home Loans Hurt|Mortgage rates rose to about 7.5%, from 6.6% in July 2026. Fewer people applied for home loans, and that cost Equifax about $20M of sales in the quarter.
+R|g|Job And Pay Checks Grew|Workforce Solutions, which checks people's jobs and pay through its database The Work Number, grew 7%. Checks for hiring grew over 20%.
+R|g|It Keeps More|Leaving out FICO score fees it simply passes on, its main profit margin rose 1.3 points, helped by AI doing more of the work.
+R|m|Less Money Back To Owners|It returned $158M to shareholders in three months, including $92M of buybacks. That is less than before, because it is saving cash to buy Círculo de Crédito, a Mexican credit bureau, for $750M.
+C|A Cheaper Credit Score Is Catching On|About 2,000 mortgage lenders now use VantageScore, a rival to the FICO score, 7 times more than in April 2026. Equifax sells it for $1 and plans to keep that price through the end of 2028.
+C|States Signed Big Contracts|In 2026, states signed contracts worth over $550M a year for Equifax pay data, used to check food aid and Medicaid. About $150M of that is new business.
+C|A Risk From Washington|Regulators have talked about letting lenders pull two credit reports instead of three. Equifax said that would cost it about $80M of yearly sales, which it called manageable.
+C|AI Savings Doubled|The goal for yearly costs cut with AI went from $75M in February 2026 to $150M in July 2026.
+C|What Analysts Worried About|How much will high mortgage rates hurt in 2027? Will regulators drop the three-report rule? And how fast will lenders switch to the cheaper score?
+D|Stifel|What share of sales will home loans be in 2027?|The money boss said they are not going to give 2027 guidance, and not that number either.|Home loans are the part of the business most hurt by high rates.
+D|Bank of America|Will government and mortgage checks grow faster in the last quarter of 2026?|The money boss said they do not give guidance by business line.|Government contracts are a big part of its growth story.
+S|One straight answer: will most of the $150M of new state business show up in 2026? No. The boss said substantially all of it comes in 2027.
+W|Profit margin up three quarters of a point in 2026 (said in July 2026)|Now up 1 point|g|Better
+W|Sales in line with the July 2026 forecast|Slightly below the middle, because of home loans|m|A Bit Short
+N|Sales of about $6.661B in 2026
+N|Sales of $1.605B to $1.635B in the last quarter of 2026
+N|Profit of about $8.50 per share in 2026
+N|Over $1B of spare cash in 2026
+N|Close the Círculo de Crédito purchase in the last quarter of 2026
+G|30-year mortgage rate|6.6% in July 2026|About 7.5%|r
+G|Yearly AI cost savings goal|$75M in February 2026|$150M|g
+@FTAI
+R|g|Sales Up About Half|FTAI Aviation rebuilds and swaps engines for older Boeing 737 and Airbus A320 planes, and leases planes and engines. Our SEC numbers show sales of $0.98B, up from $0.67B a year ago.
+R|g|Engine Business Up 76%|Aerospace Products, which rebuilds engine modules (big sections of an engine), took in $910M, up 76%. It kept 31¢ of every $1 as cash profit.
+R|g|Record Output|It built a record 311 engine modules in three months, 877 so far in 2026, and now has about 15% of that market.
+R|g|Cash Profit Up 17%|Its main cash profit measure was $348.3M, 17% more than a year ago.
+R|g|Big Buyback Coming|It started a $500M fast share buyback, to finish by the end of 2026, and raised its total buyback plan to $1B.
+R|m|Spending More To Grow|It now plans to spend $463M on growth in 2026, $173M more than first planned, mostly on its new power business.
+C|Jet Engines For Data Centers|Its new Mod-1 unit turns an old jet engine into a power plant. Tests reached 25 MW, and over 100 units are under contract for 2027 and 2028. Customers paid $234M in deposits.
+C|Big Plane Deals|A fund it runs with partners closed a $1B deal for 30 planes after the quarter. WestJet sold it 27 planes: 17 it keeps flying under lease, and 10 for parts.
+C|A Big 2027 Goal|The company kept its goal of $2.3B of cash profit in 2027, with the power business bringing $450M to $750M.
+C|A Chinese Partner|Its power partner Jereh is Chinese. The president said a new US order on Chinese grid equipment should not cover the Mod-1, which sits right next to the data center.
+C|What Analysts Worried About|Can power production really ramp up? Will high fuel prices hurt airlines? And does the Chinese partner create risk?
+W|1,200 engine modules in 2026 (said before)|877 done by September 2026, still on track|g|On Track
+N|1,200 engine modules in 2026 and 1,700 in 2027
+N|$1.05B of cash profit from the engine business in 2026
+N|$2.3B of cash profit in 2027
+N|100 Mod-1 power units in 2027, building 10 to 15 a month by the end of 2027
+N|Finish the $500M buyback by the end of 2026
+G|Growth spending planned for 2026|$290M at the start|$463M|r
+G|Debt compared with yearly cash profit|2.6 times last quarter|2.2 times|g
+@KEY
+R|g|Record Sales|KeyCorp is a bank based in Cleveland. It took in over $2B, a record and 8% more than a year ago.
+R|g|Profit Per Share Up 24%|It earned $0.51 per share.
+R|g|More Loans To Companies|Loans to businesses grew 5% in three months. Companies used 33% of their credit lines, the most in over three years.
+R|g|Deposits Grew|Average deposits grew $3.6B, while the rate it pays on them barely rose.
+R|g|Few Bad Loans|It wrote off 32¢ of every $100 lent, at a yearly pace, and problem loans fell to the lowest level since late 2023.
+R|g|Buying Back Shares|It bought back $320M of its own stock, and over $1B so far in 2026.
+C|A Better Year Than Planned|It now expects interest income to grow about 10% in 2026 and loans about 5%. Write-offs should be 37¢ to 39¢ per $100 of loans.
+C|New Bankers Are Paying Off|It added about 10% more bankers last year. The boss said 90% of the middle-market group brought in business early.
+C|Careful With Data Centers|It lends less than $1B to data centers, mostly to the giant tech companies. The boss said that when something grows this fast, it is time to be a little cautious.
+C|Deals Still Slow For Smaller Companies|Deals under $1B are down 11% this year, while bigger ones are up 12%. Its investment banking pipeline is up 20% from a year ago.
+C|What Analysts Worried About|How long can loans to companies keep growing? How much risk is in data centers? And can margins keep rising in 2027?
+D|UBS|Is about 10% interest income growth the right ballpark for 2027?|The boss said they will give 2027 guidance at the end of the year.|Interest income is most of what the bank earns.
+S|One straight answer: is a big new cost coming? No. The boss said there is no huge expense on the horizon.
+W|Interest income up 9% to 11% in 2026 (said last quarter)|Now about 10%|m|Narrowed
+W|$3B of new client deposits in the second half of 2026 (said last quarter)|Nearly reached in the third quarter alone|g|Ahead
+N|Interest income up about 10% in 2026
+N|About $250M more in buybacks, to reach $1.3B in 2026
+N|Costs up 4% in 2026
+N|Earn 15¢ or more a year on every $1 of owners' tangible money by the end of 2027
+G|Write-offs per $100 of loans, 2026|40¢ to 45¢ expected before|37¢ to 39¢|g
+G|Average loan growth expected for 2026|4% to 5%|About 5%|g
+G|Share of credit lines companies use|31% last quarter|33%|g
+OK|31|33% minus a 2 point rise
+@NI
+R|g|Profit Per Share Up|NiSource delivers gas and electricity. Its biggest piece, NIPSCO, serves Indiana. It earned $0.27 per share on its main measure, up from $0.19 a year ago.
+R|m|Sales Up A Little|Our SEC numbers show sales of $1.30B, up from $1.24B a year ago.
+R|g|A Third Big Tech Customer|Microsoft signed a 20-year deal for power starting in 2028. It joins Amazon and Alphabet, which signed before.
+R|m|Building A Lot|It spent $1.20B on pipes, power plants and other buildings in three months, almost as much as its sales.
+R|r|A Big Storm|On August 11, 2026, winds up to 110 miles per hour hit northern Indiana, one of the worst storms in NIPSCO's history. Power was broadly back by August 25, 2026.
+R|g|Customers Should Save|It says the data center deals will save its regular electric customers about $1.75B, up from $1.4B last quarter. That is about $140 a year per home at full ramp.
+C|A Bigger Seven-Year Plan|It plans to invest $40B through 2033, including $8B in power plants for data centers. It raised its goal for profit per share growth to 10% to 11% a year.
+C|Credits On Bills|Bill credits for customers could start as early as January 2027, if Indiana regulators approve.
+C|More Data Centers Possible|About 5 GW is signed, 2 GW is in serious talks and 2 GW more is behind that. The boss said the full pipeline is much larger than 9 GW.
+C|One Plant Pushed Back|One of the gas plants for Amazon moves to 2030. The company says batteries and other plants fill the gap, and the cost did not change.
+C|What Analysts Worried About|How big is the Microsoft deal? What do Indiana regulators and the storm review mean? And how will it pay for all this building?
+D|Wells Fargo|How big is the Microsoft site, and is this the first phase of something larger?|The boss said they cannot comment on any customer's site or its size.|Data center demand is the main driver of its growth plan.
+N|$2.22 to $2.30 per share in 2027
+N|2026 profit in the upper half of $2.02 to $2.07 per share
+N|Profit per share growing 10% to 11% a year through 2033
+N|File the Microsoft contract with Indiana regulators by the end of 2026
+G|Savings for regular electric customers|$1.4B last quarter|$1.75B|g
+G|Profit per share this quarter|$0.19 a year ago|$0.27|g
+G|Data center profit per share at full ramp|$0.40 to $0.60|$0.52 to $0.68|g
+@RDDT
+R|g|Sales Up 53%|Reddit is a website of online discussion groups. Our SEC numbers show sales of $0.89B, 53% more than a year ago.
+R|g|Ads Did The Work|Ad sales grew 54% to $847M. Clicks on ads grew over 50%, and purchases and sign-ups after ads more than tripled.
+R|g|Very Profitable|Profit was $283M, or $1.40 per share. Spare cash was $363M, up 98%.
+R|r|Google Sends Fewer Visitors|Visits from Google searches fell a lot, as Google shows AI answers instead of links. In October 2026 it lost more than 1 million search visits a week on average.
+R|r|Daily Users Could Drop|If that keeps up, daily users could fall by a low double-digit percent in the last quarter of 2026, from 130 million.
+R|g|New Users Come Back More|The share of new app users who return in their first week is up over 50% from a year ago.
+C|Logging In Will Be Required|Reddit will test making people log in to read it, first in a few countries outside the US. Over 80% of its money comes from logged-in users.
+C|Why Google Changed|The boss blamed Google's AI Overviews and AI Mode, which answer questions without sending people to other websites.
+C|AI Data Deals|Reddit lets AI companies like OpenAI and Google use its posts, for a fee. The boss said there are no updates, but talks continue, and no deal at all is also possible.
+C|More Ads Than It Could Show|September 2026 demand was so strong that on some days it could not deliver all the ads it had booked.
+C|What Analysts Worried About|How many users will the log-in change lose? Will Google traffic come back? And can money per user keep growing faster than users?
+S|One straight answer: is the log-in change only a test? No. The boss said they are going to make this transition.
+N|Sales of $1B to $1.03B in the last quarter of 2026, up 38% to 42%
+N|Cash profit of $480M to $510M in the last quarter of 2026
+N|Log-in tests in some countries outside the US in the last quarter of 2026
+N|New shares for staff adding only 1% to 3% a year to the share count
+G|Sales growth|Nearly 70% last year|53%|m
+G|Daily users|130 million now|Could fall a low double-digit percent in the last quarter of 2026|r
+@RVTY
+R|g|Sales Up 7%|Revvity sells lab machines, chemicals and software to drug makers and researchers, plus tests for newborns and diseases. Leaving out a China business it is selling, it took in $710M, up 7% without currency and deals.
+R|g|Profit Per Share Up 21%|It earned $1.37 per share on its main measure, $0.08 above its own forecast.
+R|g|The Lab Business Led|Life Sciences grew 9%. Signals, its lab software, grew in the high teens.
+R|g|It Keeps More|It kept 29.4¢ of every $1 of sales as operating profit on its main measure.
+R|m|Diagnostics Steady|Tests for newborns and pregnancy grew a little. Immune system tests grew high single digits, and over 20% in the US.
+C|AI Is Helping Drug Research|The boss said drug makers use AI to find new drugs, which needs more of its imaging machines. Orders waiting to be filled grew across all its machine groups.
+C|A Better Year Than Planned|It now expects sales to grow about 5% in 2026, up from 2% to 3% at the start of the year, and profit of $5.40 to $5.45 per share.
+C|A New Diabetes Test|It launched a test in Europe that can spot type 1 diabetes in children years before symptoms, from a dried drop of blood.
+C|Drug Makers Are Buying Again|Leaving out software, sales to drug makers still grew high single digits, the best in over a year and a half.
+C|What Analysts Worried About|How much did one big order help? Why will growth slow in the last quarter? And how big is the AI effect really?
+D|Leerink Partners|Can you give numbers on orders and backlog for the Opera Phenix imaging machine?|The boss said they are not going to start giving numbers for parts of the machines business.|This machine is the main sign of the AI demand the company talks about.
+W|4% growth in the last quarter of 2026 (said last quarter)|Now about 5%|g|Better
+N|Sales growth of about 5% in the last quarter and in all of 2026
+N|$5.40 to $5.45 per share in 2026, about 12% more than 2025
+N|Sales of about $2.86B in 2026
+N|Debt below 3 times yearly cash profit by the end of 2026
+G|Sales growth expected for 2026|2% to 3% at the start of the year|About 5%|g
+G|Operating profit per $1 of sales, 2026|28¢ expected at the start of the year|28.8¢|g
+OK|28|28.8 minus 0.8 points
+@SYF
+R|m|Interest Income Up 2%|Synchrony issues store credit cards for retailers like Lowe's and Amazon, and the CareCredit card for health care. Interest income grew 2% to $4.8B.
+R|g|Profit Of $892M|It earned $892M, or $2.68 per share.
+R|g|Shoppers Spent More|Card spending was nearly $50B, up 8% and a record for this time of year.
+R|g|Customers Pay Their Bills|The bosses said credit looks really good and they see no signs of stress right now.
+R|g|Big Buybacks|Our SEC numbers show it spent $1.10B buying back its own shares in three months.
+R|m|Faster Payoffs Slow Growth|Customers pay off balances faster than before, which slows loan growth. The money boss said most of that comes from new card programs like Walmart's OnePay.
+C|A Good Year In Tough Times|It now expects about $9.50 per share for 2026, the top of its first forecast, even after a war in Iran, higher gas prices and rate rises.
+C|Double-Digit Growth Next Year|The money boss said its plan should allow profit per share to grow by double digits in 2027.
+C|AI Shopping Agents|The boss thinks AI shopping helpers could make store cards easier to use, since an agent can remember to use the card that gives 5% off.
+C|New Partners|It signed Stripe to offer CareCredit, and CareCredit is now at nearly 20,000 health locations.
+C|What Analysts Worried About|Is the forecast for the last quarter too low? Why are customers paying off so fast? And will AI agents hurt store cards?
+N|About $9.50 per share in 2026
+N|Loans up by mid-single digits by the end of 2026
+N|Write-offs below 5.5% of loans in 2026
+N|Double-digit growth in profit per share in 2027
+G|2026 profit per share forecast|$9.10 to $9.50 at the start of the year|About $9.50|g
+G|Card spending in three months|About $46.3B a year ago|Nearly $50B|g
+OK|46.3|$50B divided by 1.08
+@TSCO
+R|m|Sales Up 5.1%|Tractor Supply runs rural stores that sell pet food, animal feed and tools. Sales grew 5.1% to $3.91B, mostly from new stores.
+R|m|Same Stores Barely Grew|Stores open a year or more sold 0.4% more. Shoppers spent a bit more per visit, but there were 0.3% fewer visits.
+R|r|It Keeps Less|It kept 36.4¢ of every $1 after buying its products, a bit less than a year ago, mostly because shipping and fuel cost more.
+R|r|Thin Profit|Profit was $0.43 per share. Operating profit was $307.7M, about 7.9¢ of every $1 of sales.
+R|g|Online Sales Up 16%|Digital sales grew about 16%, with more visitors and more of them buying.
+R|m|Pet Sales Still Soft|Pet sales at older stores fell about 2%, better than the 4% drop in the first quarter of 2026.
+C|Sales Picked Up During The Quarter|Same-store sales went from a small drop in July 2026 to solid growth in September 2026, and October kept that pace.
+C|Lower Prices On 50 Basics|It cut prices on about 50 everyday items, and plans to keep leaning into that.
+C|A Line At 9%|The boss said they are not comfortable running the company with less than 9¢ of operating profit per $1 of sales. It aims to cut more than $75M of yearly costs over 2027 and 2028.
+C|Fewer New Stores|It will open about 85 to 90 stores in 2027 and spend less on buildings, below 4% of sales.
+C|What Analysts Worried About|What will profit margins look like in 2027? Do the price cuts hurt profit? And did weather help the sales pickup?
+N|The 2026 forecast, kept as it was
+N|Share buybacks of $425M to $450M in 2026
+N|Net spending on stores and buildings of $675M to $700M in 2026
+N|About 85 to 90 new stores in 2027
+N|More than $75M of yearly cost cuts over 2027 and 2028
+G|Pet sales at older stores|About 4% lower in the first quarter of 2026|About 2% lower|m
+G|Stores with Freshpet fridges by year end|More than 700 planned|About 1,000|g
+@ZBH
+R|m|Sales Up 3.1%|Zimmer Biomet makes artificial hips, knees and other bone and joint products. It sold $2.063B, 3.1% more than a year ago, or 3.7% without currency swings.
+R|g|Hips Strong|Hip sales grew 7%, helped by a new hip stem now used in over 50% of its US hip stems.
+R|r|Knees Weak|Knee sales fell 2.6%, including 2% in the US.
+R|g|Robots And Feet Grew Fast|Robots, data and AI tools grew 20%. Paragon 28, its foot and ankle business, grew over 18%.
+R|m|Profit Flat|It earned $1.90 per share on its main measure, the same as a year ago, because it is spending on a new US sales team.
+R|m|Keeps A Bit Less|It kept 71.7¢ of every $1 after making its products, a little less than a year ago.
+C|A Robot Ahead Of Schedule|It will very soon ask the FDA to approve Monogram, a knee robot that can cut bone on its own. It now hopes to launch it in the first half of 2027, not 2028.
+C|Changing The US Sales Team|It is moving to its own US sales force, an eight-quarter project now three quarters in. The boss said the riskiest part is happening now.
+C|China Is A Drag|Changes in China cost about 1 point of growth this quarter and will again next quarter. That ends in January 2027.
+C|2027 Should Be Better|The boss expects 2027 to beat 2026, thanks to China, Monogram and a full year of Paragon 28.
+C|What Analysts Worried About|When will knees get better? Is the joint market slowing? And how risky is the sales team change?
+D|Bank of America|Can profit per share grow faster than sales in 2027?|The boss said they will talk about that on the early 2027 call.|Investors want to know if spending on the sales team keeps holding back profit.
+N|Organic sales growth of 3% to 3.5% in 2026
+N|$8.50 to $8.60 per share in 2026
+N|About $1B of share buybacks in 2026
+N|Launch Monogram in the first half of 2027, if approved
+N|Hire at least 225 robot sales specialists
+G|2026 sales growth forecast|2.25% to 3.25%|3% to 3.5%|g
+G|2026 profit per share forecast|$8.47 to $8.59|$8.50 to $8.60|g
+G|New Z1 stem share of its US hip stems|About 40% last quarter|Over 50%|g
