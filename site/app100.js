@@ -129,6 +129,8 @@ document.addEventListener('click', e => { const q = s => e.target.closest && e.t
 let rw = innerWidth; window.addEventListener('resize', () => { if (Math.abs(innerWidth - rw) > 30) { rw = innerWidth; draw(); } });
 const prev = window.__mpAfter; window.__mpAfter = (st, P, R) => { if (prev) prev(st, P, R); try { mount(R); } catch (e) { if (window.console) console.error('Portfolio over time', e); } };
 window.TWPTAPI = { calc: (k, h) => { H = h; cache = {}; return calc(k); }, start, ready: () => !!D };
+/* the same numbers for one stock at a time: Compare Over Time on the Compare page (site/app119.js) */
+let DP = null; window.TWPTONE = { M, PER, pc, sg, x1, load: () => DP || (DP = Promise.all([D ? 0 : get('ph.json').then(j => { D = D || j; }), scores()]).catch(e => { DP = null; throw e; })), days: () => D.B.d, maker, spx: k => (k === 'fpe' || k === 'pe') ? spx(k) : (B => B ? d => { const i = bis(D.B.d, d); return i < 0 ? null : B[i]; } : null)(D.B.v[k]) };
 if (/^#\/watchlist/.test(location.hash) && document.getElementById('wq-st')) window.TWPTW(document.getElementById('wq-st').parentElement, window.TWWLP.list());
 if (/^#\/myportfolio/.test(location.hash) && window.TWMPAPI && window.TWMPAPI.page) window.TWMPAPI.page();
 })();
