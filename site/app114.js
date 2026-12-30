@@ -122,7 +122,7 @@ const SCSS = `.tg-strip{display:block;margin:8px 0 0;padding:8px 10px;border:1px
 .tg-strip .tg-sg{display:flex;justify-content:space-between;gap:4px}.tg-strip .tg-si{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:0}
 .tg-strip .tg-si small{font-size:12px!important;line-height:1.2!important;color:#475569;white-space:nowrap;margin:0!important}.tg-strip .tg-g{display:inline-block;min-width:28px;padding:3px 6px;border-radius:7px;font-weight:800;font-size:14px;text-align:center}.sp-score .tg-strip{margin-top:12px}`;
 function stripHTML(t, g) { const ar = g[11], ir = g[8] && g[9] ? `Industry #${g[8]} of ${g[9]}` : '';
-  return `<div class="tg-st"><span><b>Grades</b> · Overall <b>${esc(ar || '—')}</b></span><span>${esc(ir)} ›</span></div><div class="tg-sg">${NAMES.map((n, i) => `<span class="tg-si">${chip(g[i])}<small>${n}</small></span>`).join('')}</div>`; }
+  return `<div class="tg-st"><span><b>Grades</b> · All-Round <b>${esc(ar || '—')}</b></span><span>${esc(ir)} ›</span></div><div class="tg-sg">${NAMES.map((n, i) => `<span class="tg-si">${chip(g[i])}<small>${n}</small></span>`).join('')}</div>`; }
 function strip() { const m = /^#\/stock\/([A-Z0-9.\-]+)/i.exec(location.hash); if (!m) return; const t = m[1].toUpperCase(), g = GR(t); if (!g) return;
   if (!$('#tg-scss')) { const c = document.createElement('style'); c.id = 'tg-scss'; c.textContent = SCSS; document.head.appendChild(c); }
   const go = e => { e.preventDefault(); const to = () => { const c = $('#tw-gr'); if (c) c.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
