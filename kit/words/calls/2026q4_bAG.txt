@@ -1,0 +1,216 @@
+@BALL
+R|g|More Cans Than Ever|Ball makes aluminum cans, mostly for drinks and some for sprays and creams. It shipped 4.7% more cans than a year ago, and it has grown seven quarters in a row.
+R|g|South America Led|Cans sold there grew by low double digits. Europe grew mid single digits, helped by two plants it bought in Hungary and Belgium. North America grew a little, because its plants there are full.
+R|m|Profit Grew A Little|By its own count, operating profit rose 2.5% and profit per share rose 6.8%. About $20 million of that came from a gain on the price of aluminum that should reverse next quarter.
+R|r|Our SEC Numbers Show A Loss|Sales were $4.19B, up from $3.38B a year ago. But our SEC numbers show a loss of $0.09B for the quarter, and the call never talked about it.
+R|m|A New Plant Costs Money|Starting up its new plant in Millersburg cost about $10 million this quarter.
+R|g|Cash Goes Back To Owners|It plans to return about $800 million in 2026, with at least $600 million used to buy back its own shares.
+C|Customers Are Locked In For 2027|The boss said nearly all of next year's cans are already under contract, and nothing big comes up for renewal. Customers ask for more cans, not fewer.
+C|New Plants In Germany And India|It will build a plant in Germany for one big customer, starting up in late 2028, and one in India, working in 2029. In India, can sales grow by mid teens each year.
+C|Plants Are Too Full|Demand is so strong that its plants in North America and Europe run very tight. That causes extra costs, which the bosses call friction.
+C|Spending More On Plants This Year|It raised what it spends on plants and machines in 2026 to $650 million, from $600 million. The boss said this is just doing work earlier.
+C|What Analysts Worried About|Will drink companies raise prices and sell fewer drinks? Will customers buy only the minimum in their contracts? And when do the extra costs from full plants go away?
+D|Jefferies|Will the extra costs from full plants be gone when 2027 starts?|That it is really still too early to tell.|These costs held profit back this year. Without an answer, nobody knows if next year starts cleaner.
+S|One straight answer: has any customer taken back orders for 2027? The exact opposite, said the boss. Customers want to be sure they get enough cans.
+W|Cost of starting the Millersburg plant in 2026: $35 million|Now about $25 million|g|Cheaper
+N|Profit per share grows more than 10% in 2026, by its own count
+N|About $900 million of spare cash in 2026
+N|Return about $800 million to owners in 2026, at least $600 million of it in buybacks
+N|The Millersburg plant reaches full speed in 2027
+N|New plants in Germany from late 2028 and in India in 2029
+G|Spending on plants and machines in 2026|$600 million|$650 million|m
+G|Cost of starting the Millersburg plant in 2026|$35 million|$25 million|g
+G|Sales of the quarter, against a year ago|$3.38B|$4.19B|g
+E|What did not change: it still aims for 2% to 3% more cans a year in the long run.
+@DD
+R|g|Sales Grew 5% On Their Own|DuPont makes materials like Tyvek, water filters and parts for planes and cars. Sales were $1.9B, up 4%. Without currency swings they grew 5%.
+R|g|Profit Per Share Up 31%|By its own count it earned $2.09 per share. It kept 25.1% of sales as profit before interest, taxes and wear on machines.
+R|g|Higher Prices Covered Higher Costs|Oil and gas made its materials cost more. It raised prices and says it covered every extra dollar. Higher prices should bring about $110 million this year, not $90 million.
+R|m|Water Waits On The Middle East|Water sales grew only a little. Big water projects in the Middle East are ordered, but now expected in 2027. Without the Middle East, water grew by mid single digits.
+R|g|Planes And Car Batteries Grow|Plane parts, about $300 million a year, grow by double digits. Sales for electric car batteries rose about 60% this year.
+R|g|Buying Back Shares|It finished a $250 million buyback, bought $100 million more, and plans another $250 million next quarter.
+C|The Year Gets Better Again|It raised its forecast again: sales of about $7.19B and profit of $7.50 per share at the middle, 22% more than last year.
+C|Cheaper Factories|It cut its factory costs by a little over 2% this quarter. The goal is 3%.
+C|Water For Chip Factories|Its water filters for chip plants sold about 20% more, helped by AI data centers.
+C|Sales Staff Paid By Results|From January 1st, 2027, its sales people get paid by commission, except some in Europe who have to wait a year.
+C|What Analysts Worried About|How much of the extra sales came from price? Will big buybacks keep going? And what does 2027 look like?
+S|One straight answer: how much of the extra $30 million of sales came from price? About $10 million, said the money boss. The other $20 million came from selling more.
+W|Profit of about $7.25 per share in 2026, at the middle|Now $7.50|g|Raised
+N|Sales of about $7.19B in 2026
+N|Profit of $7.50 per share in 2026, at the middle, by its own count
+N|$1.90 to $1.95 per share next quarter
+N|Another $250 million of buybacks next quarter
+N|The full 2027 forecast comes on the next call
+G|Profit per share, forecast for 2026|$7.25|$7.50|g
+G|Money from higher prices, forecast for 2026|$90 million|$110 million|g
+G|Sales of the quarter, against a year ago|$1.79B|$1.87B|g
+E|What did not change: the water orders from the Middle East are still there. They are only late.
+OK|7.25|$7.50 minus the $0.25 increase, said in the call
+@FCNCA
+R|g|Profit Of $55.37 Per Share|First Citizens is a big US bank that also owns Silicon Valley Bank. By its own count it earned $652 million this quarter.
+R|g|Loans Grew 4.1%|Loans grew $6.2B in three months. Loans to investment funds led, up 11%.
+R|g|Deposits Jumped|Deposits grew $11.8B. About $4.9B came with branches it bought from BMO.
+R|g|Fewer Bad Loans|It wrote off 0.27% of its loans, the lowest since early 2023.
+R|g|Paying Back The FDIC|It owes the FDIC for buying Silicon Valley Bank. It paid back $8B this quarter, the top of its plan, and $1.5B more in October. About 47% is now gone.
+R|m|Fewer Buybacks Ahead|It bought back $600 million of shares. Its safety cushion of capital is now at its target, so buybacks will slow.
+C|More Interest Income|It raised its forecast for interest income in 2026 to $6.68B to $6.75B.
+C|Rate Hikes Would Help|It counts on one more rate hike this year and two in 2027. Then interest income would grow by mid to high single digits next year.
+C|New Money Costs More|The FDIC loan is cheap. The money that replaces it costs more, but the bosses say higher loan income will more than make up for it.
+C|Open To Buying More Branches|It has no deal on the table, but would like to buy more branches with deposits.
+C|What Analysts Worried About|Can loans to funds keep growing? Will higher rates slow down startups? And how much does paying back the FDIC cost?
+S|One straight answer: are you taking customers from rivals in loans to funds? Yes, said the head of that business, and existing clients also borrow more.
+W|Pay back the FDIC loan at the top of its range this quarter|Paid $8B, the high end|g|Done
+N|Interest income of $6.68B to $6.75B in 2026
+N|Loans of $158B to $161B and deposits of $189B to $192B next quarter
+N|Write off 30 to 35 cents of every $100 of loans next quarter
+N|Pay back $3.5B to $4B of the FDIC loan each quarter, all of it by the end of 2027
+G|Share of loans written off, against the quarter before|0.29%|0.27%|g
+G|Share of the FDIC loan paid back, against a year ago|0%|47%|g
+E|What did not change: what it earns on its money stayed about the same as the quarter before.
+OK|0.29|0.27% after an improvement of 2 basis points, said in the call
+@IFF
+R|g|Sales Grew About 5%|IFF makes flavors, scents and ingredients for food, drinks and soaps. Sales were just under $2B. Without currency swings they grew about 5%.
+R|g|Flavors And Scents Lead|Taste sales grew 6% to $687 million. Scent grew 6% to $689 million.
+R|r|Health Is Weak|Health & Biosciences grew only 1%, to $566 million. People in the US and Europe buy fewer vitamin pills.
+R|m|Profit Grew 6%|By its own count, profit before interest, taxes and wear on machines was $403 million, or 20.8% of sales.
+R|r|A Loss In Our SEC Numbers|Our SEC numbers show a loss of $0.06B for the quarter. The call did not talk about it.
+R|g|More Spare Cash|In nine months it kept $371 million of spare cash, $245 million more than last year.
+C|Selling Food Ingredients|It sells that business to CVC Capital Partners for about $4.3B. The sale should close by the end of the first half of 2027.
+C|Costs Rise, Prices Follow|Oil pushes up its energy and shipping costs. It is talking with customers about higher prices right now, but next quarter prices still lag behind costs.
+C|Buybacks Pause|It finished a $500 million buyback, about 2.3% of its shares, and plans none next quarter.
+C|What Analysts Worried About|When does the health business recover? How fast can prices catch up with costs? And why does growth slow next quarter?
+S|One straight answer: will costs rise about 3% in 2027? That feels right, said the money boss.
+N|Sales of $7.5B to $7.6B in 2026
+N|Profit before interest, taxes and wear on machines of $1.55B to $1.6B in 2026
+N|Sales growth of about 3% next quarter
+N|Close the sale of Food Ingredients by the end of the first half of 2027
+N|Cut 2/3 of the leftover costs from that sale within 12 months
+G|Sales of the quarter, against a year ago|$1.87B|$1.94B|g
+G|Spare cash in the first nine months, against a year ago|$126 million|$371 million|g
+E|What did not change: it still aims for 4% to 6% sales growth a year in a normal world.
+OK|126|$371 million minus the $245 million gain, said in the call
+@MTSI
+R|g|Sales Jumped|MACOM makes chips that move signals by light and radio, for data centers, the military and phone networks. Sales were $424.8M this quarter, up from $0.26B a year ago.
+R|g|Data Centers Lead|Data center sales were $188.1M, about 37% more than the quarter before. Industry and defense grew 23%, phone networks 1%.
+R|g|A Record Year|Sales for the fiscal year were $1.3B, up 37%. By its own count, profit per share rose 61% to $5.60.
+R|g|Profit Of $2.09 Per Share|That is by its own count for the quarter. Our SEC numbers show a profit of $0.14B.
+R|g|Record Orders|It took in $1.40 of new orders for every $1 it sold and ended the year with its biggest pile of orders ever.
+C|Data Centers Could Grow 80%|That is its base case for this fiscal year. Industry and defense should grow over 30%, phone networks by low double digits. The boss called $2B of sales an assumption, not a forecast.
+C|A New Laser For 2028|It made progress on a laser that shines all the time, used in fast data links. It wants to sell it from 2028.
+C|More Factory Space|It will spend $100 million to $110 million on factories this fiscal year, mostly in Massachusetts.
+C|No Dividend, No Buybacks|It keeps its cash. The boss wants sales of $5B by 2030 and may buy companies for that.
+C|What Analysts Worried About|Will data centers still be built in 2028 after the election? Can its chips compete in new designs? And are there enough factories?
+D|Jefferies|When will deals for NPO, new chips placed right next to the main processor, be awarded?|That they keep their cards close to the chest and can't comment.|The boss calls this a multi-billion dollar chance. Nobody outside knows when money comes.
+D|BNP Paribas|Do you agree that this market can grow 65% a year until 2030?|That they don't comment on the size or growth of markets.|Its high value rests on fast growth for years. It would not say how fast.
+S|One straight answer: will you start buybacks or a dividend? No plans at this point, said the boss.
+N|Sales of $450M to $460M next quarter, ending January 1st, 2027
+N|$2.21 to $2.29 per share next quarter, by its own count
+N|Operating profit above 40% of sales during this fiscal year
+N|Data center sales grow about 80% this fiscal year, as its base case
+N|Sell its new laser from 2028
+G|Sales of the quarter, against a year ago|$0.26B|$0.42B|g
+G|Spending on factories in a fiscal year|$64.4M|$100M to $110M|m
+G|Tax rate, by its own count|3%|6%|r
+@PKG
+R|g|Profit Up 11%|PCA makes cardboard and boxes. By its own count it earned $3.04 per share, up from $2.73 a year ago.
+R|g|Sales Grew To $2.6B|A year ago they were $2.3B. Most of the jump came from the mills it bought from Greif.
+R|g|Box Prices Rose|Higher prices and a better mix added $0.75 per share against a year ago.
+R|m|Its Old Business Shipped A Bit Less|Box shipments grew about 11% with Greif, but its own business shipped half a percent less. Farm customers shipped fewer boxes.
+R|g|The New Mills Pay Off|The Greif business earned $0.13 per share this quarter. A year ago it lost $0.11.
+R|r|Costs Climb|Workers cost $0.28 per share more than a year ago, freight $0.26 and wood fiber $0.12.
+C|A Third Price Rise|It asked $70 more per ton. Most of that comes in early 2027.
+C|Greif Saves More Than Planned|The savings from joining Greif's mills now run at $40 million to $50 million a year.
+C|Machines Cost Twice As Much|Equipment and the people to install it have doubled the cost of big projects in two years. Data centers compete for workers and steel.
+C|Close To 6 Million Tons|Its mills should soon make 6 million tons of cardboard a year.
+C|What Analysts Worried About|Did higher prices cost it customers? Why did its own shipments slip? And what comes after next quarter?
+S|One straight answer: will savings from Greif beat the $30 million planned? Yes, said the president, they already run at $40 million to $50 million.
+W|Earn $2.91 per share this quarter|Earned $3.04|g|Beat
+N|$2.81 per share next quarter, by its own count
+N|$865 million to $890 million for plants and machines in 2026
+N|Most of the $70 price rise comes in early 2027
+N|Mills reach 6 million tons a year
+G|Profit per share of the quarter, against a year ago|$2.73|$3.04|g
+G|Sales of the quarter, against a year ago|$2.3B|$2.6B|g
+G|Profit before interest, taxes and wear on machines, against a year ago|$503 million|$577 million|g
+E|What did not change: price is still its top focus, the president said.
+OK|11|$3.04 divided by $2.73 is 1.11
+@ROL
+R|m|Sales Grew 6.2%|Rollins kills bugs and termites in homes and businesses, mostly under the Orkin name. Sales were $1.09B. Without companies it bought, growth was 4.4%, below its own plan.
+R|r|Fewer Homes Call|Its home business grew only 2.3% on its own. More people now ask AI chat tools for help, and fewer of them find Orkin.
+R|g|Businesses Stay Strong|Sales to businesses grew 6.6% on their own. Orkin's core business sales grew over 8%.
+R|r|Profit Slipped|Operating profit was $223 million, down 1%. Insurance claims cost more, and so did fuel.
+R|m|Profit Of $0.33 Per Share|Profit was $158 million.
+C|Showing Up In AI Search|Orkin put its prices on its website, and AI tools now pick that up. The bosses test, learn and move money every day.
+C|No Big Jump In Ad Spending|The bosses said more ads don't create demand that isn't there. They protect profit instead.
+C|Door To Door Booms|Its Fox brand, which sells door to door, grows by double digits.
+C|The Long Goal Stays|The boss says growth of 7% to 8% a year is still possible, but he does not know when.
+C|What Analysts Worried About|Did calls from homes get better in September? Why not spend more on ads? And what does this mean for 2027?
+S|One straight answer: did the case over rules that kept workers from joining rivals hurt? No, said the boss, it was a non-event.
+W|Grow 6% on its own in 2026|Now 4% to 6%|r|Lowered
+N|Growth of 4% to 6% on its own in 2026
+N|2% to 3% more growth from companies it buys
+N|A tax rate under 25% in 2026
+N|The 2027 plan comes with the results in February
+G|Growth of its own business, forecast for 2026|6%|4% to 6%|r
+G|What it kept of every $1 after the cost of service, against a year ago|54.4¢|53.5¢|r
+G|Sales of the quarter, against a year ago|$1.03B|$1.09B|g
+E|What did not change: it still buys companies the same way.
+OK|54.4|53.5% plus the 90 basis point decrease, said in the call
+@SW
+R|m|Sales Barely Grew|Smurfit Westrock makes paper and boxes in 40 countries. Our SEC numbers show sales of $8.16B, against $8.00B a year ago.
+R|r|Energy And Freight Ate Profit|By its own count, profit before interest, taxes and wear on machines was about $1.2B, or 14.8% of sales.
+R|r|Gas In Europe Is Very Expensive|Gas in Europe costs about 10 times what it costs in the US. The boss said some rivals there can't afford to run their mills.
+R|m|Prices Start To Rise|Prices in North America rose about 5% from the quarter before, in Europe about 2%.
+R|m|Fewer Boxes In North America|Sickness from tainted vegetables hit farm customers. In October, shipments were back to last year's level.
+C|A Weaker Year|It now expects $4.7B of profit before interest, taxes and wear on machines in 2026. Energy and freight cost about $700 million more than last year.
+C|The 2030 Plan Stays|The money boss said only the timing moved, not the goals.
+C|Less Spending On Plants|It cut about $150 million from this year's spending on plants. A few projects wait some months.
+C|Mills May Close In Europe|If gas stays this high, the boss expects mills to close, take downtime or raise prices again.
+C|What Analysts Worried About|When do prices catch up with costs? What does 2027 look like? And will new mills in Europe push prices down?
+D|Seaport|How much does each move in Europe's gas price cost you?|That it is a deeper question and they will deal with it separately.|Gas is its biggest cost risk in Europe. Without a number, outsiders can't check the forecast.
+D|Barclays|If prices stay where they are, how much more will energy and freight cost in 2027?|That they have no budget yet and couldn't give a view.|These costs already took about $700 million this year.
+S|One straight answer: will prices catch up with costs in every region? Yes, said the money boss. Europe takes a couple of months longer than North America.
+N|$4.7B of profit before interest, taxes and wear on machines in 2026
+N|Get back the full latest price rise in early 2027
+N|Reach the 2030 goals on time
+G|Sales of the quarter, against a year ago|$8.00B|$8.16B|m
+G|Price rise in Europe per ton, asked and seen in the market|€100|€70|m
+E|What did not change: it does not buy gas ahead at these prices, because prices could fall.
+@TPL
+R|g|Record Sales|Texas Pacific Land owns a huge area of land in West Texas. It earns from oil royalties, water and fees for using its land. Sales were $273 million, up 35%.
+R|g|Record Oil From Its Land|Wells on its land made 17.1 thousand barrels of oil a day, and 42.3 thousand counting gas.
+R|g|Better Gas Prices|It got $2.40 per thousand cubic feet of gas, up from $0.40 the quarter before.
+R|g|Land Fees Jumped 53%|Fees for roads, pipes and materials on its land brought $36 million.
+R|g|Profit Up 38%|Profit was $167 million, or $2.42 per share. It kept 87% of sales as profit before interest, taxes and wear on machines.
+C|A New Governor In Texas|The old governor paused permits for data centers. The bosses expect the new one to act in a similar, careful way.
+C|Data Centers On Its Land|It works on several projects for power plants and data centers. Next year it plans to spend on water pipes and cleaning for them.
+C|Cleaning Oilfield Water|Its test plant cleans salty water from oil wells. By the end of 2026 it switches from test water to real oilfield water.
+C|Room For Buybacks|The bosses said the drop in the share price after the election lets them buy back shares.
+C|What Analysts Worried About|Almost all questions were about the election in Texas and what it means for data centers.
+S|One straight answer: does a harder climate for data centers elsewhere help your plan in West Texas? It is a fair view, said the boss.
+N|Switch its water cleaning plant to real oilfield water by the end of 2026
+N|Spend on water pipes and cleaning next year for the first power and data center projects
+G|Gas price per thousand cubic feet, against the quarter before|$0.40|$2.40|g
+G|Sales of the quarter, against a year ago|$0.20B|$0.27B|g
+@WWD
+R|g|Record Sales|Woodward makes fuel and motion controls for planes, and parts for engines in power plants, ships and oil fields. Sales in the quarter rose 17% to $1.2B. For the year they rose 22% to $4.4B.
+R|g|Plane Parts Lead|Plane sales grew 22% this year, to $2.8B. That business earned $666 million.
+R|g|Industry Grew Too|Industrial sales grew 22% to $1.5B, and its earnings rose 64% to $300 million. Data centers that need their own power helped.
+R|g|Profit Per Share Up 35%|By its own count it earned $2.83 per share in the quarter and $9.78 for the year, up 42%.
+R|m|More Debt|It borrowed $450 million to buy back shares. Interest will rise to about $75 million.
+C|Next Year Grows Slower|It expects sales to grow 6% to 10% this fiscal year, and profit of $10.20 to $10.70 per share.
+C|Moving Its Factories|It closes two plants, including one in Santa Clarita, and opens one in Spartanburg. From 2028 that should save about $50 million a year.
+C|A Business In China Ends|Its parts for trucks in China wind down. That costs $110 million of sales.
+C|Automation|The boss plans to replace a bit over 1,000 jobs with machines over three years.
+C|What Analysts Worried About|Why does interest cost so much more? How much do the factory moves cost? And how much comes from new plane parts versus repairs?
+D|Noah, an analyst|How much extra do you spend on these factory moves in 2027?|That they are not going to release that level of detail.|These costs hold back plane profit margins this year. Owners can't check how big they are.
+D|David Strauss, an analyst|How much of the plane forecast comes from new parts and how much from repairs?|That the boss is terrible at predicting that and won't try.|The two earn very different money. It is the biggest part of the forecast.
+S|One straight answer: is the interest rate on the new debt higher? No, said the money boss. It is the amount of debt.
+N|Sales grow 6% to 10% this fiscal year
+N|$10.20 to $10.70 per share, by its own count
+N|$400 million to $450 million of spare cash
+N|Return about $675 million to owners
+N|Save about $50 million a year in plane parts from 2028
+G|Interest cost for a year|$50 million|$75 million|r
+G|Sales of the quarter, against a year ago|$0.99B|$1.16B|g
+G|Profit per share, by its own count|$9.78 in 2026|$10.20 to $10.70 forecast|g
