@@ -96,6 +96,8 @@ const C = [
 ];
 /* columns removed (Zev, Nov 24, 2026): Reaction Days Up, Net Income 1Y, Current Ratio, Institutions Own, Industry Rank, EV/EBITDA, 1 Month, Price/FCF, Interest Coverage */
 ['rup', 'nig', 'cr', 'inst', 'ir', 'eve', 'r1m', 'pfcf', 'ic'].forEach(k => { const i = C.findIndex(c => c[0] === k); if (i >= 0) C.splice(i, 1); });
+/* the Tickerwise Score is always the first column (Zev, December 30th, 2026) */
+['bz', 'ws'].forEach(k => { const i = C.findIndex(c => c[0] === k); C.unshift(C.splice(i, 1)[0]); });
 const CK = {}; C.forEach(c => { CK[c[0]] = c; });
 const GROUPS = [...new Set(C.map(c => c[2]))];
 /* ---------- ready-made screens ---------- */
@@ -147,7 +149,7 @@ Object.assign(PEX, {
   'Clean Books': 'Little goodwill, so few old deals that could be written down, plus low debt and good cash. An A in both checks.',
   'Trend Leaders': 'An A in Momentum, inside an industry that ranks in the strongest third.',
   'Analyst Upside': 'The average analyst target is at least 20% above today\'s price, and our own score is 6 or more.' });
-/* Why It's Here (Zev approved, December 30th, 2026): a ready-made screen opens with the columns that explain it, first after the stock name, best match on top.
+/* Why they're here (Zev approved, December 30th, 2026): a ready-made screen opens with the columns that explain it, first after the stock name, best match on top.
    Then price, 1 day and score. People add any group with the pills; leaving the screen brings back their own columns and order. */
 const WHY = {
   'Top Scores': [['ws', 'm', 'e', 'g', 'p', 'b'], [['ws', -1]]],
@@ -179,8 +181,10 @@ const swap = () => { if (ST.pre === LASTP) return false; const w = WHY[ST.pre];
   if (w) { ST.hide = GROUPS.slice(); ST.sort = w[1].map(x => x.slice()); } else if (BASE) { ST.hide = BASE.hide; ST.sort = BASE.sort; BASE = null; }
   LASTP = ST.pre; return true; };
 const cols = () => { const w = WHY[ST.pre]; if (!w) return C.filter(c => !ST.hide.includes(c[2]));
-  const as = (k, gn, wy) => { const c = CK[k].slice(); c[2] = gn; c.wy = wy; return c; }, a = w[0].filter(k => CK[k]), b = ['price', 'd1', 'ws'].filter(k => !a.includes(k));
-  return [...a.map(k => as(k, 'Why It’s Here', 1)), ...b.map(k => as(k, 'The Basics')), ...C.filter(c => !ST.hide.includes(c[2]) && !a.includes(c[0]) && !b.includes(c[0]))]; };
+  const as = (k, gn, wy) => { const c = CK[k].slice(); c[2] = gn; c.wy = wy; return c; }, a = w[0].filter(k => CK[k]), own = a.includes('ws'), b = ['price', 'd1'];
+  if (own) a.sort((x, y) => (y === 'ws') - (x === 'ws')); const all = [...(own ? [] : ['ws']), ...a, ...b];
+  return [...(own ? [] : [as('ws', 'Score')]), ...a.map(k => as(k, WY, 1)), ...b.map(k => as(k, 'The Basics')), ...C.filter(c => !ST.hide.includes(c[2]) && !all.includes(c[0]))]; };
+const WY = 'why';
 /* ---------- state ---------- */
 const FKEYS = C.filter(c => c[5]).map(c => c[0]);
 let ST = { q: '', th: '', sec: '', f: {}, cons: [], acc: [], ch: {}, pre: '', sort: [['ws', -1]], hide: [], open: false };
@@ -211,7 +215,7 @@ const css = `
 #s2 .s2-pre button{border:1.5px solid #F28C28;background:#fff;color:#C2410C;font:700 12.5px 'Inter',sans-serif;padding:6px 11px;border-radius:999px;cursor:pointer}
 #s2 .s2-pre button.on{background:#F28C28;color:#fff}
 #s2 .s2-pre button.clr{border-color:#0F172A;color:#0F172A}
-#s2 .s2-ex{flex:1 1 320px;min-width:0;align-self:center;font:500 13.5px/1.5 'Inter',sans-serif;color:#334155;background:#FFF7ED;border:1px solid #FED7AA;border-radius:10px;padding:7px 12px}#s2 .s2-ex b{color:#C2410C;font-weight:700}
+#s2 .s2-ex{flex:1 1 100%;min-width:0;align-self:center;font:500 13.5px/1.5 'Inter',sans-serif;color:#334155;background:#FFF7ED;border:1px solid #FED7AA;border-radius:10px;padding:7px 12px}#s2 .s2-ex b{color:#C2410C;font-weight:700}
 #s2 .s2-clr{border:1.5px solid #C00000;background:#fff;color:#C00000;font:700 12.5px 'Inter',sans-serif;padding:6px 12px;border-radius:999px;cursor:pointer;white-space:nowrap}#s2 .s2-clr:hover{background:#C00000;color:#fff}#s2 .s2-clr.off{opacity:.4;cursor:default;border-color:#94A3B8;color:#64748B;background:#fff}
 #s2 .s2-clrg{margin-left:8px;border:0;background:#FEE2E2;color:#B91C1C;font:700 11px 'Inter',sans-serif;padding:3px 9px;border-radius:999px;cursor:pointer;text-transform:none;letter-spacing:0;vertical-align:middle}#s2 .s2-clrg:hover{background:#C00000;color:#fff}
 #s2 .s2-bar{display:inline-block;width:34px;height:6px;border-radius:3px;background:#EEF2F7;margin-right:6px;vertical-align:middle;overflow:hidden}#s2 .s2-bar i{display:block;height:100%}
@@ -237,7 +241,11 @@ const css = `
 #s2 .s2-pills span.l{font:700 12px 'Inter',sans-serif;color:#64748B;margin-right:4px}
 #s2 .s2-pills button{border:1px solid #CBD5E1;background:#fff;border-radius:999px;padding:4px 10px;font:600 12px 'Inter',sans-serif;cursor:pointer}
 #s2 .s2-pills button.on{background:#0F172A;color:#fff;border-color:#0F172A}
-#s2 .s2-cols{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0 10px}
+#s2 .s2-cols{display:flex;gap:14px;align-items:flex-start;margin:10px 0 12px}
+#s2 .s2-cl{flex:none;display:flex;flex-direction:column;gap:11px;padding-top:6px}#s2 .s2-ln{display:flex;align-items:center;gap:2px}#s2 .s2-cg{display:grid;grid-template-columns:repeat(var(--n),auto);gap:7px;min-width:0}#s2 .s2-cg button[data-grp]{justify-content:center;white-space:nowrap;min-height:30px}
+#s2 .s2-cg button i{font:700 11px 'Inter',sans-serif;color:#A7F3D0}#s2 .s2-sv{height:30px!important;font-size:12px!important;margin-left:auto;flex:none;white-space:nowrap}
+@media(max-width:1180px){#s2 .s2-cg{grid-template-columns:repeat(4,auto)}}@media(max-width:760px){#s2 thead th.wy>div{max-width:calc(100vw - 150px)}#s2 table.wyt thead tr.gr th{height:58px}#s2 table.wyt thead tr:not(.gr) th{top:58px}#s2 .s2-cols{flex-wrap:wrap;gap:8px}#s2 .s2-cl{flex-direction:row;align-items:center;padding:0;flex:1}#s2 .s2-cg{order:3;flex:1 1 100%;grid-template-columns:repeat(2,minmax(0,1fr))}#s2 .s2-cg button[data-grp]{padding-left:6px;padding-right:6px}}
+#s2 table.wyt thead tr.gr th{height:46px;vertical-align:middle}#s2 table.wyt thead tr:not(.gr) th{top:46px}#s2 table.wyt thead tr.gr th.wy{white-space:normal;text-transform:none;letter-spacing:0;font-size:12px;line-height:1.2;color:#7C2D12;padding:2px 10px}#s2 thead th.wy span{font-weight:800;color:#C2410C}
 #s2 .s2-cols span.l{font:700 12px 'Inter',sans-serif;color:#64748B}
 #s2 .s2-cols button[data-grp]{border:1px dashed #CBD5E1;background:#fff;border-radius:999px;padding:4px 11px 4px 9px;font:600 12px 'Inter',sans-serif;cursor:pointer;color:#64748B;display:inline-flex;align-items:center;gap:5px}
 #s2 .s2-cols button[data-grp]::before{content:'＋';font-weight:800;color:#94A3B8}
@@ -299,9 +307,10 @@ function view() {
       <button type="button" class="s2-btn${ST.open ? ' pri' : ''}" id="s2f" title="${ST.open ? 'Hide the extra filters' : 'Open more filters: valuation, growth, earnings, analysts, technicals and more'}"><span style="font-size:13px;margin-right:2px">⚙︎</span> ${ST.open ? 'Hide Filters' : 'More Filters'}${act ? ' (' + act + ')' : ''} ${ST.open ? '▴' : '▾'}</button>
       ${act ? clrAll() : ''}<span class="s2-cnt">Showing <b>${L.length}</b> of ${S.length}${CNT}</span></div>
     ${ST.open ? panel() + `<div style="display:flex;justify-content:flex-end;align-items:center;gap:12px;margin:8px 2px 2px">${clrAll()}<span class="s2-cnt" style="margin-left:0">Showing <b>${L.length}</b> of ${S.length}${CNT}</span></div>` : ''}
-    <div class="s2-cols"><span class="l">Show Columns:</span>${GROUPS.map(gn => `<button type="button" data-grp="${esc(gn)}" class="${ST.hide.includes(gn) ? '' : 'on'}" title="Click to ${ST.hide.includes(gn) ? 'show' : 'hide'} the ${esc(gn)} columns">${esc(gn)}</button>`).join('')}<button type="button" data-cola="all"${ST.hide.length ? '' : ' hidden'}>Show All</button>${ST.hide.length && ST.hide.length < GROUPS.length ? '<span class="s2-dot">·</span>' : ''}<button type="button" data-cola="none"${ST.hide.length >= GROUPS.length ? ' hidden' : ''}>Hide All</button>${!WHY[ST.pre] && !isStd(ST.hide) ? '<span class="s2-dot">·</span><button type="button" data-cola="std" title="Overview, Scores, Performance and Valuation">Standard Columns</button>' : ''}
-      <span style="margin-left:auto;display:flex;gap:6px"><button type="button" class="s2-btn" style="height:30px;font-size:12px" data-paid="Saved screens" data-paid-sub="Save your filters and sorts as named screens, synced to your account on every device.">🔒 Save screen</button></span></div>
-    <div class="s2-wrap"><table><thead><tr class="gr"><th></th>${grp.map(([n, k]) => `<th colspan="${k}"${n === 'Why It’s Here' ? ' class="wy"' : ''}>${esc(n)}</th>`).join('')}</tr><tr><th data-k="t">Stock ${arrow('t')}</th>${vis.map(c => `<th data-k="${c[0]}"${c.wy ? ' class="wy"' : ''}>${esc(c[1])}${arrow(c[0])}</th>`).join('')}</tr></thead>
+    <div class="s2-cols"><div class="s2-cl"><span class="l">Show Columns:</span><span class="s2-ln">${[...(ST.hide.length ? [['all', 'All', 'Show every column']] : []), ...(WHY[ST.pre] ? (ST.hide.length < GROUPS.length ? [['none', 'Main Only', 'Only the columns that explain this screen']] : []) : [...(ST.hide.length < GROUPS.length ? [['none', 'None', 'Hide every column']] : []), ...(isStd(ST.hide) ? [] : [['std', 'Standard', 'Scores, Overview, Performance and Valuation']])])].map(x => `<button type="button" data-cola="${x[0]}" title="${x[2]}">${x[1]}</button>`).join('<span class="s2-dot">·</span>')}</span></div>
+      <div class="s2-cg" style="--n:${Math.ceil(GROUPS.length / 2)}">${GROUPS.map(gn => { const all = C.filter(c => c[2] === gn).length, on = vis.filter(c => CK[c[0]][2] === gn).length, some = on && on < all; return `<button type="button" data-grp="${esc(gn)}" class="${on ? 'on' : ''}${some ? ' some' : ''}" aria-pressed="${!!on}" title="${some ? `${on} of the ${all} ${esc(gn)} columns are shown. Click to add the rest` : on ? `Click to hide the ${esc(gn)} columns` : `Click to show the ${esc(gn)} columns`}">${esc(gn)}${some ? `<i>${on}/${all}</i>` : ''}</button>`; }).join('')}</div>
+      <button type="button" class="s2-btn s2-sv" data-paid="Saved screens" data-paid-sub="Save your filters and sorts as named screens, synced to your account on every device.">🔒 Save screen</button></div>
+    <div class="s2-wrap"><table${WHY[ST.pre] ? ' class="wyt"' : ''}><thead><tr class="gr"><th></th>${grp.map(([n, k]) => `<th colspan="${k}"${n === WY ? ` class="wy"><div><span>Why they’re here:</span> ${esc((PRE.find(x => x[0] === ST.pre) || [])[1] || '')}</div>` : `>${esc(n)}`}</th>`).join('')}</tr><tr><th data-k="t">Stock ${arrow('t')}</th>${vis.map(c => `<th data-k="${c[0]}"${c.wy ? ' class="wy"' : ''}>${esc(c[1])}${arrow(c[0])}</th>`).join('')}</tr></thead>
     <tbody>${(REST = { L, vis, i: 40 }, L.slice(0, 40)).map(s => rowH(s, vis)).join('') || `<tr><td colspan="${vis.length + 1}" style="text-align:center;padding:30px" class="muted">No stocks pass every filter. Clear a filter to see more.</td></tr>`}</tbody></table></div>
     <div id="s2-hunt"></div>
     ${act ? `<div style="display:flex;justify-content:flex-end;align-items:center;gap:12px;margin:10px 2px 0">${clrAll()}<span class="s2-cnt" style="margin-left:0">Showing <b>${L.length}</b> of ${S.length}${CNT}</span></div>` : ''}
