@@ -9,6 +9,10 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
 ---
 
 
+## Article archive (December 30th, 2026)
+
+Daily Insights articles are written in the browser from the night's data, and their address carries the data date (#/insights/a/earnings-2026-12-29), so each night's new edition used to replace the old one and old links showed "Article not found". Now every edition is saved: the nightly run (kit/nx.js step 1z) runs kit/arts.js on the live site BEFORE pushing new data, kit/arts.py writes arts/<id>.json and arts/index.json, and run.sh commits arts/. The article page (site/app8.js) opens arts/<id>.json for any dated address that is no longer in today's list, labelled "Archived edition". If an edition was never saved (anything before December 29th, 2026), the page says so and links to the latest edition of the same article.
+
 ## History cleaned (December 30th, 2026)
 
 Zev asked for the old Zacks and TipRanks numbers to be taken out of the public history. The history was rewritten on December 30th, 2026: code (`kit/`, `site/`) and the `.md` docs keep their full history; every old version of the data files was removed, and today's data sits in one commit on top ("Data snapshot, December 30th, 2026"). The four test branches (chart-test, concepts, desk, wl-test) were cleaned the same way and lost their copies of pub.json.gz, zs.json, bb.json and priv.bin.

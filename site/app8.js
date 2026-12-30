@@ -181,10 +181,23 @@ function latest() {
   $('#in-q').oninput = e => { IQ = e.target.value; clearTimeout(window.__inq); window.__inq = setTimeout(() => { const p = e.target.selectionStart; latest(); const i = $('#in-q'); i.focus(); i.setSelectionRange(p, p); }, 250); };
   $$('#app [data-k]').forEach(b => b.onclick = () => { IK = b.dataset.k; N = 30; latest(); }); $$('#app [data-p]').forEach(b => b.onclick = () => { IP = b.dataset.p; N = 30; latest(); }); const m = $('#in-more'); if (m) m.onclick = () => { N += 30; latest(); };
 }
-function article(id) {
-  const L = library(), a = L.find(x => x.id === id); if (!a) { app.innerHTML = head('News &amp; Analysis', 'Article not found.', '') + wrap('<a class="btn ghost" href="#/insights">← All articles</a>'); return; }
+const ARCH = {};
+function article(id, old) {
+  const L = library(); let a = old || L.find(x => x.id === id);
+  if (!a) {
+    /* Archive (December 30th, 2026): dated articles change address every night; older editions are saved in arts/<id>.json by the nightly run. */
+    if (/^[a-z0-9-]+-\d{4}-\d\d-\d\d$/.test(id) && ARCH[id] !== 0) {
+      app.innerHTML = head('News &amp; Analysis', 'Opening the archived edition…', '');
+      const base = window.TW_BASE || 'https://raw.githubusercontent.com/Zev-Dobuler/tickerwise-data/main/';
+      fetch(base + 'arts/' + id + '.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null).then(x => {
+        if (location.hash.indexOf(encodeURIComponent(id)) < 0 && location.hash.indexOf(id) < 0) return;
+        if (x && x.id === id && x.body) { x.min = x.min || 1; x.arch = 1; ARCH[id] = x; article(id, x); } else { ARCH[id] = 0; article(id); } });
+      return;
+    }
+    const k = (id.match(/^([a-z-]+)-\d{4}-\d\d-\d\d$/) || [])[1], now = k && L.find(x => x.id.indexOf(k + '-') === 0);
+    app.innerHTML = head('News &amp; Analysis', 'Article not found.', '') + wrap((now ? `<p>The latest edition: <a href="#/insights/a/${encodeURIComponent(now.id)}">${esc(now.title)}</a></p>` : '') + '<a class="btn ghost" href="#/insights">← All articles</a>'); return; }
   const rel = L.filter(x => x !== a && x.t.some(t => a.t.includes(t))).slice(0, 4);
-  app.innerHTML = `<section class="sec" style="padding-top:26px"><div class="wrap"><div class="in-art"><a href="#/insights" style="font-size:14px">← Insights</a><div class="in-m" style="margin-top:10px">${badge(a)}</div><h1>${esc(a.title)}</h1><p class="dek">${esc(a.dek)}</p><div style="border-radius:16px;overflow:hidden;height:220px;margin:0 0 16px">${cover(a, 780, 220, 1)}</div>
+  app.innerHTML = `<section class="sec" style="padding-top:26px"><div class="wrap"><div class="in-art"><a href="#/insights" style="font-size:14px">← Insights</a><div class="in-m" style="margin-top:10px">${badge(a)}</div><h1>${esc(a.title)}</h1><p class="dek">${esc(a.dek)}</p>${a.arch ? `<p class="muted" style="font-size:14px;margin:0 0 12px">📁 Archived edition: written from the data of ${dfmt(a.date)}. Numbers are as of that night, not today.</p>` : ''}<div style="border-radius:16px;overflow:hidden;height:220px;margin:0 0 16px">${cover(a, 780, 220, 1)}</div>
     <div class="in-auth">${avA(a.au)}<div style="flex:1"><b>${esc(AU[a.au][0])}</b><div class="in-m">${dfmt(a.date)} · ${a.min} min read</div></div>${fbtn('a', a.au)}</div>
     ${a.prem ? '<div class="in-lock"><div class="in-pv">🔒 <b>Premium article</b>, free to read during the preview. It will be part of Tickerwise Pro.</div></div>' : ''}
     <div class="in-body">${a.body}</div><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px"><span class="muted" style="font-size:13px">Follow the stocks in this article:</span>${a.t.slice(0, 6).map(t => fbtn('t', t, t)).join('')}</div>${disclose}

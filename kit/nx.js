@@ -6,6 +6,10 @@
    ALSO EVERY RUN (added Nov 22, 2026, for the home page Market Movers, the Market Heatmap index tabs, Latest News and the S&P 500 forward P/E card):
    (1) INDEX UNIVERSE: follow the header of kit/ix.js (pullIX on a stockanalysis.com tab, then pullIXR on a finance.yahoo.com tab) and save
        /home/claude/tw2/data/ix_raw.json and ixr_raw.json. run.sh merges them (kit/ix.py). Step 3 there (pullStrip -> strip_raw.json) feeds the My Portfolio market strip.
+   (1z) ARTICLE ARCHIVE (added December 30th, 2026, Zev: an article link must never die): at the START of the run, BEFORE anything new is pushed, open the live
+       site in a NEW tab (?v=<anything>), paste kit/arts.js, read window.__ARTS with get_page_text (about 25K, one slice) and save it exactly as
+       /home/claude/tw2/data/arts_raw.json, then python3 kit/arts.py /home/claude/tw2/data/arts_raw.json <repo>; arts/ goes into the night's commit (run.sh adds it).
+       This saves the outgoing edition, so every edition is kept. If it fails, say so in the hand-over: that edition's links will show "Article not found" with a link to the latest one.
    (1m) MARKET TEMPERATURE (added December 30th, 2026; replaces CNN Fear & Greed on the whole site): on a finance.yahoo.com tab paste kit/mt.js, set window.__SYMS = the
        pub.json R tickers (funds are skipped by the script), run pullMT() fire-and-forget, poll window.__done === window.__total (about 3 to 5 minutes), then
        o = JSON.parse(window.__OUT); delete o.EP; read JSON.stringify(o) (about 16K, one slice) with get_page_text and save it exactly as /home/claude/tw2/data/mt_raw.json.
