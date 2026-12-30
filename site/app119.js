@@ -36,6 +36,9 @@ function prices(r) {
   return { xs, ser, lab: i => long(xs[i]), tick: i => xs[xs.length - 1] - xs[0] > 2600 ? String(DT(xs[i]).getUTCFullYear()) : shrt(xs[i], sh), from: long(xs[0]), late: st > from + 9 ? `Our prices for ${esc(late)} start on ${long(st)}, so every line starts there.` : '' };
 }
 /* ---------- the other tabs ---------- */
+/* A number whose history is still too short to draw is left out (Zev, December 30th, 2026: "there's no point in putting things that have no data"). kit/ph.py and scores_hist.json keep saving it every night, so it comes back by itself. Days needed: 60, and 120 for the four grades that only move when a company reports */
+const NEED = { fpe2: 60, peg: 60, sig: 60, g: 120, p: 120, b: 120, e: 120 };
+const ripe = k => { if (!NEED[k]) return true; const f = P.spx(k), G = P.days(); if (!f) return false; const i = G.findIndex(d => ok(f(d))); return i >= 0 && G[G.length - 1] - G[i] >= NEED[k]; };
 const nums = k => { const m = P.M.find(x => x[0] === k), hv = m[2] === 'val' && k !== 'peg', G = P.days(), T = S.sp ? [...L, '~'] : L, W = T.map(t => { const f = t === '~' ? P.spx(k) : P.maker(k, t); return G.map(d => { const v = f ? f(d) : null; return ok(v) && !(hv && (v <= 0 || v >= 400)) ? v : null; }); }); return { m, G, T, W, first: Math.min(...W.slice(0, L.length).map(v => { const i = v.findIndex(ok); return i < 0 ? 1e9 : i; })) }; };
 const lastv = v => { for (let i = v.length - 1; i >= 0 && i >= v.length - 6; i--) if (ok(v[i])) return v[i]; return null; };
 const GRID = { be: 1, br: 1, bb: 1 }, YN = { gd: 1, buy: 1 };
@@ -78,7 +81,7 @@ function pxTab(b) { const D = prices(S.r); b.innerHTML = `${per(RNG.map(r => r[0
 
 function numTab(b) {
   if (!P) { b.innerHTML = '<p class="ct-e">Loading the history…</p>'; const A = window.TWPTONE; if (!A) return; A.load().then(() => { P = A; draw(); }).catch(() => { const e = b.querySelector('.ct-e'); if (e) e.textContent = 'The history could not load. Try again in a minute.'; }); return; }
-  const MM = P.M.filter(m => m[2] === S.tab); let k = S.k[S.tab]; if (!MM.some(m => m[0] === k)) k = S.tab === 'val' ? 'fpe' : MM[0][0]; const m = MM.find(x => x[0] === k);
+  const MM = P.M.filter(m => m[2] === S.tab && ripe(m[0])); let k = S.k[S.tab]; if (!MM.some(m => m[0] === k)) k = S.tab === 'val' ? 'fpe' : MM[0][0]; const m = MM.find(x => x[0] === k);
   b.innerHTML = `<div class="ct-w"><div class="ct-l">${MM.map(x => `<button type="button" data-ck="${x[0]}" class="${x[0] === k ? 'on' : ''}" aria-pressed="${x[0] === k}"><b>${x[1]}</b><span>${L.map((t, i) => `<i style="color:${COL[i]}">${now(x[0], t)}</i>`).join('')}</span></button>`).join('')}</div><div class="ct-m"><h4>${m[1]}</h4><p class="ct-y">${WHY[k] || m[5]}</p><div class="ct-x"></div></div></div>`; const x = b.querySelector('.ct-x');
   if (GRID[k]) return grid(x, k); if (k === 'buy') { analysts(x, m); return; } if (YN[k]) { const G = P.days(); x.innerHTML = `<div class="ct-cs" data-n="${L.length}">${L.map((t, i) => { const v = now(k, t); return chip(COL[i], esc(t), v, v === '—' ? 'No forecast to compare' : k === 'gd' ? v === 'Yes' ? 'Higher than expected' : 'Not higher' : v === 'Yes' ? 'Rated Buy' : 'Not a Buy', v === 'Yes'); }).join('')}</div><p class="ct-n">As of ${long(G[G.length - 1])}.</p>`; return; }
   const N = nums(k), G = N.G, n = G.length; if (N.first > n) { x.innerHTML = `<p class="ct-e">We have no ${m[1]} for ${L.map(esc).join(' or ')}.</p>`; return; }
