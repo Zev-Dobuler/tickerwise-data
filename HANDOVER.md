@@ -638,3 +638,12 @@ Window behind the 🔔 Alert button next to Compare (**AMD only**: `ON` in app11
 - **Alerts on events** (app111): new rule kinds `ins` (Buys Or Sales / Buys Only / Sales Only) and `dil` (share sales, convertibles, ATM programs from shares.json). v = the date of the newest event already seen, and every newer one fires (there is no 10-day quiet).
   - Group alerts use t = `@port`, `@wl` or `@built`. Tickers live in a.T and in localStorage `tw_alert_groups`; app110 refreshes them (TWAL.group) every time the page opens. They are made from the "🔔 Alert Me When There's A New One" buttons on the Insider and Share Sales cards, or by typing "My Portfolio" / "My Watchlist" in the #/alerts stock box.
 - **Compare With S&P 500** (app117, December 30th, 2026): a checkbox at the bottom of the visible stock chart card (the "Price Chart + Timeline" card #ptl on computers, the Price Chart on phones). Ticking it opens a chart of the stock vs SPY in % change from the same day, with 1M to 5Y buttons and a hover read-out. Off by default; the choice is remembered in `tw-vs-spx`. Class names are `sx-*`, because app74's Returns Vs The S&P 500 card already uses `vs-*`. AMD's new chart (app103) has its own Compare With menu. Portfolio, watchlist and built portfolios already had their own S&P 500 charts (app31 bench, app80 wq-ix).
+- **NVDA / AMD audit (December 30th, 2026)**:
+  - The Alert button at the top of the stock page is on for every stock (app111 ON).
+  - Phones: a ready-made screen picked in the menu moves to the front of the screen row (app30 sets window.TW_PREFIRST, app28 orders PRE).
+  - Still only on test stocks:
+    - the full chart (app103 PREVIEW = AMD; needs ohlc/<T>.json for every stock, nightly);
+    - the free Team Debate is always AMD (debate.json);
+    - NVDA's hand-read 10-Q extras in fin/extra.json: plat, cust, give, past, stk, debtNote; app86 "What Is Driving The Growth?" is gated to NVDA;
+    - NVDA's hand-written One-Page Report text (report/NVDA.json; every other stock gets the rules-based text).
+  - The ?side= and ?bar= layout tests (app94, app96) are address-only experiments, not features.
