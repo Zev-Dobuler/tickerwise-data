@@ -733,3 +733,11 @@ Last card on `#/alerts`: every alert that happened, newest first, kept until the
 
 ## Rated Buy (December 30th, 2026)
 The average analyst rating (`AN[t][7]`) is no longer in our data. `TWRAT(t)` (top of site/app25.js) counts the latest ratings instead, up to 6 per stock: [buy, hold, sell, all]. Used on Compare, in What Analysts Think (app32, My Portfolio and My Built Portfolios, weighted by money) and in Your Portfolio / Watchlist Over Time (app100, history from December 29th, 2026 in ph.json `S`, saved by kit/ph.py with the same count). The older yes/no values were removed, because they were another number.
+
+## 10Y and All on the charts (December 30th, 2026)
+- `max/<T>.txt` (809 stocks, 2.3 MB together, about 3 KB each): every price since the first trading day we could get (Yahoo, weekly; every 4th week before the last 11 years). Pulled ONCE; `kit/max.py` in run.sh adds the weeks that are about to fall out of px.json. "pull needed" in its output = a stock new on the site: `kit/max.js`. The format is explained in kit/max.py.
+- app103 `older()` / `longer()` load it only on 5Y, 10Y and All, join it to our own prices and correct a split since then. About 560 stocks had only two years in px.json, so their 5Y button really showed two; fixed the same day.
+- `max/_SPX.txt` = the S&P 500 index since 1927, used for comparing on 5Y/10Y/All (the fund SPY started in 1993).
+- 10Y and All have no averages, volume or RSI (we keep two years of days). A younger stock says "Since March 2024". Compared with a younger stock, both start on its first day.
+- Prices are corrected for splits, not for dividends or spin-offs (Altria falls 70% in 2008: Philip Morris International was split off).
+- Congress trades say "official disclosures"; Quiver's name is gone (December 30th, 2026). Yahoo Finance, FactSet and stockanalysis.com stay until launch: pre-launch checklist item 34.
