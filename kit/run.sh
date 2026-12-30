@@ -4,6 +4,7 @@ set -euo pipefail
 K="$(cd "$(dirname "$0")" && pwd)"; R="$(dirname "$K")"; B=/home/claude/tw2/build; export TW_REPO="$R"
 cp "$K"/*.py "$B"/
 cd "$B"
+python3 "$K/erfix.py" pre "$R" || echo "erfix FAILED: 11 stocks may show a wrong report date, fix before publishing"
 python3 bp.py
 python3 "$K/rets.py" pre "$R" || echo "rets pre FAILED: returns are the old ones, fix before publishing"
 [ -f /home/claude/tw2/data/qs_raw.json ] && python3 qs.py

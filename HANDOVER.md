@@ -708,3 +708,9 @@ Last card on `#/alerts`: every alert that happened, newest first, kept until the
 - app103: the gear and the full-screen button sit beside the range buttons on computers; under them "Compare With": S&P 500, or any stock with the search-style list (`data-twpick`). It left Chart Settings. Hidden on 1D and 5D, where comparing doesn't work.
 - The row of numbers has a checkbox for the 50-day and 200-day averages, Volume and RSI (always there) and for any other line that was once on (`TG`, `KEPT`). Same settings as the gear, saved in `tw_chart1`.
 - app117's "Compare With S&P 500" checkbox under the chart now does the same job; asked Zev whether to remove it.
+
+## Wrong report dates (December 30th, 2026)
+- TipRanks repeated another quarter's date for 9 stocks (BEKE, CPB, MOH, MOS, PFE, PNC, SCHW, SPG, UAL) and listed one report twice for AFL and BKR. The right dates, from the companies' own releases, are in `kit/erfix.json`; `kit/erfix.py pre` applies them to erscore.json / wishx.json as the first step of run.sh (dates, order, beat rates, price reactions). `erfix.py pub <repo>` does the same on pub.json.gz between runs.
+- "erfix CHECK" in the run log = another stock has two reports on one date: look up the company's release and add a line to erfix.json.
+- Seen but NOT fixed, waiting for Zev: the same report listed twice a day apart (PSX, TFC, WY); a quarter-end date in place of the report date (BROS, CDE, CPNG, DIS, DLTR, GME, HSIC, KHC, KMX, LEVI, QXO, SKYD, SMR, SOUN); latest reports missing (AMCR, FDX).
+- app117's "Compare With S&P 500" checkbox is hidden by app103 (`#ptl.has-tch>*:not(.tch)`): nobody sees it. Zev was told; removal waits for his yes.
