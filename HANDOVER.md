@@ -8,6 +8,15 @@ The private portfolio parts (holdings, the nightly report prompt) are not in thi
 
 ---
 
+
+## History cleaned (December 30th, 2026)
+
+Zev asked for the old Zacks and TipRanks numbers to be taken out of the public history. The history was rewritten on December 30th, 2026: code (`kit/`, `site/`) and the `.md` docs keep their full history; every old version of the data files was removed, and today's data sits in one commit on top ("Data snapshot, December 30th, 2026"). The four test branches (chart-test, concepts, desk, wl-test) were cleaned the same way and lost their copies of pub.json.gz, zs.json, bb.json and priv.bin.
+- **Any clone made before that date is stale.** Delete it and clone again. Never `git push --force` from an old clone, and never merge an old clone into main: that would bring the old data back.
+- Scheduled tasks clone fresh on every run, so they are unaffected.
+- Nightly guards against new leaks: kit/own.py drops any Bull vs Bear bullet naming Zacks, TipRanks or Smart Score (public data and bb.json), rewords "Zacks consensus" / "TipRanks consensus", and moves the owner-only scores into own.bin. Fund names (NX) and news publisher credits (WH) may still say Zacks or TipRanks; that is normal.
+- GitHub can still serve an old commit to someone who already has its exact link until GitHub clears its cache; GitHub Support can purge it on request.
+
 ## 1. What Tickerwise Is
 
 - A stock research website. The idea is "the greatest platform for any stock investor": one place instead of many paid subscriptions, user friendly, educational. ("Ticker" + "wise".)
