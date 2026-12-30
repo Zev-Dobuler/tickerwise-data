@@ -81,7 +81,7 @@ function field(host) {
 function countUp(b) { if (b.__cu || RM) return; const m = (b.textContent || '').match(/^([^\d−-]*)([−-]?)([\d,]*\.?\d+)(.*)$/); if (!m) return; b.__cu = 1;
   const pre = m[1], neg = m[2], num = +m[3].replace(/,/g, ''), dec = (m[3].split('.')[1] || '').length, suf = m[4], comma = m[3].includes(',');
   const fmt = v => pre + neg + (comma ? v.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec }) : v.toFixed(dec)) + suf; b.textContent = fmt(0);
-  const io = new IntersectionObserver(es => { if (!es[0].isIntersecting) return; io.disconnect(); const t0 = performance.now(), run = ts => { const k = Math.min(1, (ts - t0) / 1400), e = 1 - Math.pow(1 - k, 3); b.textContent = fmt(num * e); if (k < 1) requestAnimationFrame(run); }; requestAnimationFrame(run); }); io.observe(b); }
+  const io = new IntersectionObserver(es => { if (!es[0].isIntersecting) return; io.disconnect(); const t0 = performance.now(), run = ts => { const k = Math.max(0, Math.min(1, (ts - t0) / 1400)), e = 1 - Math.pow(1 - k, 3); b.textContent = fmt(num * e); if (k < 1) requestAnimationFrame(run); }; requestAnimationFrame(run); }); io.observe(b); }
 
 /* ---------- trade tape ---------- */
 function tape(el) { if (el.__tape || !window.TWSO) return; el.__tape = 1; const L = window.TWSO.leads(), ev = window.TWSO.trades(L).slice(0, 18); if (!ev.length) return;

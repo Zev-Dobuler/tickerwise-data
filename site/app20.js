@@ -48,7 +48,7 @@ function confetti(n = 160) { if (RM) return; const c = document.createElement('c
 const NUM = /^([^\d−-]*)([−-]?)([\d,]+(?:\.\d+)?)(.*)$/;
 function roll(el) { if (RM || el.dataset.rl) return; el.dataset.rl = 1; if (el.children.length) return; const m = (el.textContent || '').trim().match(NUM); if (!m) return; const v = parseFloat(m[3].replace(/,/g, '')), dec = (m[3].split('.')[1] || '').length, com = m[3].includes(','); if (!isFinite(v) || v === 0) return; const t0 = performance.now(), fin = el.textContent;
   const fmt = x => { const s = x.toFixed(dec); return com ? Number(s).toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec }) : s; };
-  const st = now => { if (!el.isConnected) return; const k = Math.min(1, (now - t0) / 700), e = 1 - Math.pow(1 - k, 3); el.textContent = m[1] + m[2] + fmt(v * e) + m[4]; if (k < 1) requestAnimationFrame(st); else el.textContent = fin; }; requestAnimationFrame(st); }
+  const st = now => { if (!el.isConnected) return; const k = Math.max(0, Math.min(1, (now - t0) / 700)), e = 1 - Math.pow(1 - k, 3); el.textContent = m[1] + m[2] + fmt(v * e) + m[4]; if (k < 1) requestAnimationFrame(st); else el.textContent = fin; }; requestAnimationFrame(st); }
 new MutationObserver(ms => { ms.forEach(m => m.addedNodes.forEach(n => { if (n.nodeType !== 1) return; $$('.r2-k b, .r3-k b, .r4-k b, .tz-k b, .ta-k b', n).forEach(roll); if (n.matches && n.matches('.r2-k b, .r3-k b, .r4-k b, .tz-k b')) roll(n);
   [n].concat($$('p.muted', n)).forEach(p => { if (p.tagName === 'P' && /^Loading…$/.test((p.textContent || '').trim())) p.classList.add('r4-skel'); }); })); }).observe(app, { childList: true, subtree: true });
 /* confetti on wins: Tickerdle solved, Academy lesson completed */

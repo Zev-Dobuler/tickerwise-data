@@ -200,7 +200,7 @@ function realAnim() { RPT.forEach(clearInterval); RPT = []; const still = matchM
       ${PIL.map(([k, n], i) => { const v = Math.max(0, Math.min(100, +s.P[k] || 0)); return `<div class="mx-rs-pl"><span>${n}</span><div><i style="--w:${v}%;background:${col(v)};transition-delay:${i * 140}ms"></i></div><b data-v="${v}" style="color:${col(v)}">0</b></div>`; }).join('')}</div>
       <div class="mx-rs-card mx-rs-mn"><div class="mx-rs-t">Pillar Average<small>${PIL.length} pillars</small></div><b class="big" style="color:${col(avg)}">${Math.round(avg)}</b></div>`;
     requestAnimationFrame(() => requestAnimationFrame(() => { ce.querySelectorAll('.mx-rs-pl i').forEach(b => b.classList.add('in')); const t0 = performance.now();
-      const cnt = t => { if (!alive(ce)) return; const k = still ? 1 : Math.min(1, (t - t0) / 1300); ce.querySelectorAll('.mx-rs-pl b').forEach(b => b.textContent = Math.round(+b.dataset.v * k)); if (k < 1) requestAnimationFrame(cnt); }; requestAnimationFrame(cnt); })); });
+      const cnt = t => { if (!alive(ce)) return; const k = still ? 1 : Math.max(0, Math.min(1, (t - t0) / 1300)); ce.querySelectorAll('.mx-rs-pl b').forEach(b => b.textContent = Math.round(+b.dataset.v * k)); if (k < 1) requestAnimationFrame(cnt); }; requestAnimationFrame(cnt); })); });
 }
 let TK = 0, TY = 0;
 function liveBits() { clearInterval(TK); clearTimeout(TY); if (matchMedia('(prefers-reduced-motion: reduce)').matches) { const a = $('#mx-a'); if (a) a.textContent = CHAT[0][1]; return; }
@@ -265,7 +265,7 @@ function motion() {
   /* reveal on scroll */
   if ('IntersectionObserver' in window && !still) { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 }); $$('.mx-rv', root).forEach(el => io.observe(el)); } else $$('.mx-rv', root).forEach(el => el.classList.add('in'));
   /* counters */
-  const count = el => { const to = +el.dataset.n, t0 = performance.now(), d = 1600, f = to === 1950 ? v => String(Math.round(v)) : v => Math.round(v).toLocaleString('en-US'); const step = t => { const p = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - p, 3); el.textContent = f(to === 1950 ? 1900 + 50 * e : to * e); if (p < 1) requestAnimationFrame(step); }; requestAnimationFrame(step); };
+  const count = el => { const to = +el.dataset.n, t0 = performance.now(), d = 1600, f = to === 1950 ? v => String(Math.round(v)) : v => Math.round(v).toLocaleString('en-US'); const step = t => { const p = Math.max(0, Math.min(1, (t - t0) / d)), e = 1 - Math.pow(1 - p, 3); el.textContent = f(to === 1950 ? 1900 + 50 * e : to * e); if (p < 1) requestAnimationFrame(step); }; requestAnimationFrame(step); };
   if ('IntersectionObserver' in window && !still) { const io2 = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { count(e.target); io2.unobserve(e.target); } }), { threshold: .6 }); $$('[data-n]', root).forEach(el => io2.observe(el)); } else $$('[data-n]', root).forEach(el => { const v = +el.dataset.n; el.textContent = v === 1950 ? '1950' : v.toLocaleString('en-US'); });
   /* rotating word */
   let wi = 0; if (!still) ROT = setInterval(() => { const r = $('#mx-rot'); if (!r) { clearInterval(ROT); return; } wi = (wi + 1) % WORDS.length; r.innerHTML = `<span>${WORDS[wi]}</span>`; }, 2200);
