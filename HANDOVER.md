@@ -717,3 +717,4 @@ Last card on `#/alerts`: every alert that happened, newest first, kept until the
 - Volume and RSI share one panel when both are on (`duo` in app103 `draw`); RSI is now on by default on phones too. One of them off = the other keeps its own panel.
 - $ | % buttons left of the gear (`.tch-u`, `C.pct`) replace "Show % Instead Of Price" in Chart Settings. While comparing, only % works. On phones the big number has its own line and the small text sits beside the buttons.
 - app117 (the old hidden "Compare With S&P 500" checkbox) is removed: file deleted and out of bundle.sh.
+- Comparing: the top line and the row of numbers show both changes in % and the gap between them (stock minus the other, in % points; rest, hover and measure), no prices. `put()` now replaces everything when app83 has split a text into colored pieces (it used to leave old red numbers behind).
