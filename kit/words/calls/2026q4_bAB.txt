@@ -1,0 +1,199 @@
+@ATO
+R|g|Profit Grew For The 24th Year|Atmos Energy delivers natural gas to homes and businesses, mostly in Texas. For the year that ended in September 2026 it earned $8.49 a share. It is the 24th year in a row that profit per share went up.
+R|g|Sales Rose In The Last Quarter|In the three months to September it took in $0.80B, against $0.74B a year ago. Profit for those three months was $0.20B.
+R|g|Much More Spent On Pipes|It spent $4.2B on its gas system during the year, 17% more than the year before. It replaced nearly 1,100 miles of old pipe.
+R|g|More Customers In Texas|It added about 49,000 homes as customers, over 37,000 of them in Texas. It also added 17 big industrial users.
+R|m|Running Costs Stayed Flat|Day-to-day running costs were $875M, about the same as the year before.
+C|A $29B Plan For Five Years|Atmos plans to spend about $29B on its system through 2031. About $23B of that goes to Texas, and more than 85% is for safety and reliability.
+C|Profit Per Share Should Grow 6% To 8% A Year|For the year to September 2027 it expects $9.05 to $9.25 a share. For 2031 it expects $12.35 to $12.55.
+C|A Bigger Dividend|The yearly dividend rises 9% to $4.36 a share. It is the 172nd quarterly dividend in a row and the 42nd year of increases.
+C|Its Texas Pipeline Earns Mostly Fixed Fees|About 85% to 90% of the money from its big Texas pipeline comes from fixed fees paid by 11 local gas companies. So swings in gas prices matter only for a small part.
+C|What Analysts Worried About|How it will pay for the bigger plan, whether growth slows in 2028, and why the forecast for how fast its system grows in value dropped a little.
+S|One straight answer: asked if changes in Texas politics change its plans, the boss said "the short answer is no".
+N|Profit of $9.05 to $9.25 a share in the year to September 2027
+N|About $29B spent on its gas system over five years, through 2031
+N|Profit of $12.35 to $12.55 a share in the year to September 2031
+N|The value of the system that regulators let it earn on grows from about $25B to about $46B by 2031
+N|Day-to-day running costs rising about 4% a year
+G|Profit per share, year to September 2026 and forecast for 2027|$8.49|$9.05 to $9.25|g
+G|Yearly dividend per share, 2026 and 2027|$4.00|$4.36|g
+G|Yearly growth forecast for the value of its system, last plan and new plan|13% to 15%|12% to 14%|m
+E|What did not change: profit per share should still grow 6% to 8% a year, and the dividend should grow at the same pace.
+OK|4.00|the call says $4.36 is a 9% increase: 4.36 / 1.09 = 4.00
+@CFG
+R|g|Record Income|Citizens is a big US bank. Its total income was a record $2.32B, against $2.12B a year ago.
+R|g|Profit Per Share Rose 34%|It earned $1.41 a share, 34% more than a year ago and 8.5% more than last quarter.
+R|g|Lending Earns More|The money it earns on loans, minus what it pays on deposits, rose 13% from a year ago. The gap between the two rates widened to 3.19%.
+R|m|Fees Dipped A Little|Fees fell 1% from last quarter because some deals moved into the next quarter. Fees for managing rich clients' money rose 17% from a year ago, a record.
+R|g|Few Bad Loans|It wrote off about 37¢ of every $100 it lent, at a yearly pace. That is the same as last quarter.
+R|g|More Money Back To Owners|The dividend rises 13% to $0.52 a share. The room to buy back its own shares grew by $1.3B to $1.95B.
+C|The Lending Gap Should Keep Widening|The bank expects that gap to reach 3.23% to 3.26% in the last three months of 2026, and 3.30% to 3.50% by the end of 2027.
+C|The Private Bank Keeps Growing|Its bank for wealthy clients started in 2023 with 150 people and now has almost 700. It grew by $6B in one year.
+C|Lending For AI Data Centers|The bank lends to builders of AI data centers. It says most tenants are strong companies and power is already secured. The boss still asked himself if "the pin goes in the bubble someday".
+C|A Savings Plan Got Bigger|Its plan called Reimagine the Bank first aimed for $200M a year of benefit by the end of 2027. The goal is now $225M.
+C|What Analysts Worried About|Deposits that cost more as rates rise, the bank's safety cushion after its bonds lost value, and how fast income grows in 2027.
+D|UBS|Why should interest income grow more slowly in 2027 than the 10% to 12% of this year?|That the bank gives 2027 numbers only on the January call. He added that around 10% would still be good.|This income is most of what the bank earns.
+D|Stephens|What did deposits cost at the end of the quarter?|The finance chief said it was hard to pinpoint and gave no number.|Rising deposit costs eat into the bank's main income.
+S|One straight answer: the boss said he thinks the stock is cheap and below its fair value, and that the bank wants to keep buying it back.
+W|Reimagine the Bank: $200M a year of benefit by the end of 2027|The goal was raised to $225M|g|Raised
+N|Interest income up about 2.5% to 3% and fees up about 4% to 5% in the last three months of 2026
+N|At least $200M of share buybacks in the last three months of 2026
+N|A lending gap of 3.30% to 3.50% by the end of 2027
+N|A return of 16% to 18% on owners' money by the end of 2027
+N|About $450M a year of benefit from Reimagine the Bank by the end of 2028
+G|Profit per share, last quarter and now|$1.30|$1.41|g
+G|Return on owners' money, last quarter and now|13.9%|15.1%|g
+G|Dividend per share, before and now|$0.46|$0.52|g
+E|What did not change: the goal of a 16% to 18% return on owners' money by the end of 2027.
+OK|1.30|the call says $1.41 is $0.11 more than last quarter: 1.41 - 0.11 = 1.30
+OK|0.46|the call says $0.52 is a 13% increase: 0.52 / 1.13 = 0.46
+@DLTR
+R|g|Sales Rose 6.9%|Dollar Tree took in $5.1B in the three months to October 2026. Stores open at least a year sold 4.6% more, above its own 3% to 4% forecast.
+R|g|More Shoppers Came|The number of shopper visits rose 3.8%. The amount spent per visit rose 0.8%.
+R|m|Basics Sold Best|Food and everyday basics sold 8.9% more. Other things like toys and party goods sold only 0.4% more. Halloween was a bit below plan.
+R|m|Kept A Little Less Per Dollar|It kept 35.7¢ of every $1 after paying for the goods, a little less than a year ago.
+R|g|Profit Beat Its Own Forecast|Adjusted profit was $1.16 a share, above its $0.80 to $0.95 forecast. That is after $0.42 of costs from spending tariff refunds, money the government paid back for import taxes.
+R|g|Buying Back Shares|Over 12 months it returned over $1.6B to owners, mostly by buying back its shares. The number of shares fell 8%.
+C|Refund Money Went To Shoppers|Dollar Tree spent the tariff refunds on lower prices, marketing and nicer stores. The boss says the new $1 items actually hurt sales a little.
+C|More Items Above The Basic Price|Items that cost more than its basic price of $2 or less were 18% of sales. Baskets that mix both kinds were about 25% of visits but nearly half of sales.
+C|Fuel And Freight Cost More|Fuel, trucking and product costs are rising. The boss says raising prices is the last of its five ways to deal with that.
+C|A Higher Year Forecast|It now expects $8.05 to $8.25 a share this year. That includes about $0.65 of one-time help from the tariff refunds.
+C|What Analysts Worried About|How much profit grows in 2027 without the refund money, fuel and freight costs, and whether Dollar Tree will raise prices.
+D|Gordon Haskett|How much does Dollar Tree spend on marketing?|That it has not given a number. It is low compared with most businesses but has grown a lot.|Marketing is one of the reasons it gives for more shoppers.
+D|Gordon Haskett|Can profit per share still grow 8% to 10% next year, as promised at its Investor Day?|That he will not talk about next year until March. He told analysts to run the old plan forward themselves.|Without the one-time refund money, next year starts from a lower base.
+W|Profit of $0.80 to $0.95 a share this quarter|$1.16 a share|g|Beat
+N|Sales of $5.7B to $5.8B in the three months to January 2027
+N|Stores open a year selling 3% to 4% more in those three months
+N|Profit of $2.46 to $2.66 a share in those three months, after about $0.25 of refund spending
+N|Sales of $20.6B to $20.7B and profit of $8.05 to $8.25 a share for the full year
+G|Growth in shopper visits, last quarter and now|0.4%|3.8%|g
+G|Share of sales from items above the basic price, a year ago and now|15%|18%|g
+G|Sales per square foot, a year ago and now|$236|$244|g
+E|What did not change: Dollar Tree still aims for the three-year profit plan it shared at its Investor Day.
+OK|15|the call says 18% is up 300 basis points (3 points) from last year: 18 - 3 = 15
+@FE
+R|g|Profit Rose 18%|FirstEnergy sells electricity in Ohio, Pennsylvania, New Jersey, West Virginia and nearby states. Core profit was $0.98 a share, against $0.83 a year ago.
+R|g|Official Profit Rose Too|Profit under the official accounting rules was $0.96 a share, against $0.76 a year ago.
+R|g|Nine Months Up 9%|Through September, core profit was $2.20 a share, against $2.02 a year before.
+R|g|More Spent On The Grid|It invested $4.9B in its power system through September, 23% more than a year before.
+R|g|Data Centers Sign Up|Data centers have signed up for 7.9 GW of power. One GW is roughly what one large power plant makes. Talks cover about 4 GW more.
+R|m|Power Use Grew A Little|Power use, adjusted for weather, rose 1.2%. Factories used 3.3% more.
+C|A New Gas Power Plant In West Virginia|FirstEnergy wants to build a gas power plant called Maidsville for data centers. It reserved the turbines for delivery in 2030 and expects a decision from regulators soon.
+C|Even More Plants Could Follow|It asked suppliers for offers on 3 GW more of gas plants. In West Virginia, the demand it is talking about grew about six times to nearly 6 GW.
+C|A Bigger Plan For Power Lines|Its $19B plan for power lines should grow by at least 25%. The full new plan comes in February 2027.
+C|Asking New Jersey For More|It asked New Jersey for $253M more a year. It says its prices there would still be about 18% below the state average.
+C|What Analysts Worried About|How it will pay for all this with new shares, who will own the new plants, and new rules in New Jersey.
+S|One straight answer: asked if new shares for Maidsville could be less than 35% of the cost, the finance chief said there is some room, but it will probably be about 35%.
+N|Core profit of $2.62 to $2.82 a share in 2026, at or a bit above the middle
+N|Core profit growth near the top of 6% to 8% a year through 2030
+N|An update on the 3 GW of new gas plants in early 2027
+N|A new five-year plan in February 2027 with at least 25% more for power lines
+N|Up to $2B of new shares or similar to help pay for its $36B plan through 2030
+G|Core profit per share, a year ago and now|$0.83|$0.98|g
+G|Official profit per share, a year ago and now|$0.76|$0.96|g
+G|Core profit per share for nine months, a year ago and now|$2.02|$2.20|g
+E|What did not change: the 2026 forecast of $2.62 to $2.82 a share.
+OK|18|0.98 / 0.83 = 1.18, so 18% more
+@HUBB
+R|g|Sales Rose 25%|Hubbell makes electrical parts for power grids, buildings and data centers. It took in $1.87B, against $1.50B a year ago. Without the companies it bought, sales grew 11%.
+R|g|Data Center Sales Up More Than 80%|Its electrical unit grew 22% without purchases, led by data centers. With a bought company called NSI, that unit's sales rose 51% to $845M.
+R|m|The Utility Unit Grew Slower|Sales to power companies grew 5% without purchases. A missing part at a supplier slowed meter production, which moves about $15M of sales into the next quarter.
+R|g|Profit Up 33%|Adjusted operating profit was $477M. It kept 25.5¢ of every $1 of sales as operating profit. Adjusted profit per share was $5.91, 14% more.
+R|g|More Cash|Free cash, the money left after running the business and investing, was $280M, up 10%.
+C|A Higher Year Forecast|It now expects $20.40 to $20.60 a share for 2026, and sales up 18% to 19%.
+C|Prices Go Up Early|Costs are rising, so Hubbell raises prices on electrical products in November 2026, and on utility products around the new year.
+C|More Machines And Lines|It keeps adding machines and production lines for power lines, substations and data centers. Its pile of orders for power companies is up about 30% since January.
+C|2027 Looks Good|The finance chief expects growth in 2027 of at least the mid-single digits it targets over the long run, without purchases.
+C|What Analysts Worried About|The lower forecast for the utility unit, lower margins in the last quarter of 2026, and how fast data center sales can grow from here.
+D|JPMorgan|Will the electrical unit's margin be higher than a year ago in the last quarter?|That Hubbell does not give margins by unit, only that this unit has things working in its favor.|Analysts want to know if the profit jump can last.
+D|Evercore|How fast will data center sales grow in 2027?|That more detail comes in January, only that growth stays "very attractive".|Data centers drive much of Hubbell's growth.
+N|Profit of $20.40 to $20.60 a share in 2026
+N|Sales up 18% to 19% in 2026, and 10% to 11% without purchases
+N|The meter parts problem fixed by the end of 2026, with about $15M of delayed sales in the last quarter
+N|Growth of at least the mid-single digits in 2027 without purchases
+G|Sales, a year ago and now|$1.50B|$1.87B|g
+G|Operating profit kept per $1 of sales, a year ago and now|23.9¢|25.5¢|g
+G|Adjusted profit per share, a year ago and now|$5.18|$5.91|g
+E|What did not change: about 90% of adjusted profit should turn into free cash this year.
+OK|5.18|the call says $5.91 is 14% more: 5.91 / 1.14 = 5.18
+OK|23.9|the call says 25.5% is 160 basis points higher than a year ago: 25.5 - 1.6 = 23.9
+@MSTR
+R|g|A Record Profit On Paper|Strategy, once called MicroStrategy, mostly holds bitcoin. Bitcoin rose from about $58,700 to about $83,600 during the quarter, so the company booked a $20.9B gain. Profit was $19.1B, or $44.75 a share.
+R|m|Few New Bitcoin|It added a net 1,666 bitcoin in the quarter. It now holds 848,517, about 4% of all bitcoin that will ever exist.
+R|r|Less Bitcoin Per Share|Bitcoin per share is 3.7% lower this year, because the company sold many new shares.
+R|m|Raised $5.4B|It raised about $5.4B in the quarter and $21.2B this year. An analyst noted most of the new share money went to cash and to buying back its own preferred shares.
+R|r|The Old Software Business Shrank|Its software business took in $0.12B, against $0.13B a year ago.
+C|The Finance Chief Leaves|Andrew Kang steps down as finance chief on November 5th, 2026, for personal reasons.
+C|Stretch Fell, Then Came Back|Stretch is a special share that pays 12% a year and is meant to trade near $100. It fell to $75 and is now back near $99.99. From November 2026 it pays dividends every day.
+C|Credit Before New Shares|The bosses plan to buy bitcoin mainly by selling shares like Stretch that pay a fixed dividend, not by selling more common shares.
+C|Cash For 49 Years|Its bitcoin and dollar reserves would cover 49 years of interest and dividends. Bitcoin needs to rise only 2.2% a year to pay them, the company says.
+C|What Analysts Worried About|When selling common shares makes sense again, its other special shares still trading around 70, and the risk of piling debt on top of bitcoin.
+S|One straight answer: the boss admitted Stretch grew too fast, from $2.5B to $10.5B in about eight months, and that some of the money it drew "was not the most healthy".
+N|Daily dividends on Stretch from November 2026
+N|Buying bitcoin mainly by selling Stretch and similar shares, with part of the money kept as dollar cash
+N|New common shares mainly to pay dividends and interest, sold only when the shares are worth more than the bitcoin behind them
+N|Room for $10B to $30B more of such credit without new common shares, the chairman says
+G|Bitcoin price, start and end of the quarter|$58,700|$83,600|g
+G|Value of its bitcoin, start and end of the quarter|$49.7B|$70.8B|g
+G|Stretch price, low point and now|$75|$99.99|g
+@OTIS
+R|g|Sales Grew 6%|Otis makes and services elevators and escalators. It took in $3.91B, against $3.69B a year ago. Without currency moves and purchases, sales grew 6%.
+R|g|Service Grew 7%|Service is most of its profit. Upgrades of old elevators rose 20%, and repairs rose 9%.
+R|r|More Customers Left|Regular maintenance grew only 2%. Prices rose 3% and it added 3% more units, but more customers left than expected.
+R|m|New Elevators Grew For The First Time Since 2023|Sales of new elevators rose 3%. The Americas grew 13%, while China fell more than 20%.
+R|g|More Cash|Free cash was $272M in the quarter, and $834M in nine months, 9% more than a year before.
+C|China Is Smaller Now|China is now 17% of new elevator sales. Government money to upgrade old buildings there should go on into 2027, the boss says.
+C|Service Margins Rose|Otis kept 24.2¢ of every $1 in service as operating profit, up 1 point from last quarter. Part of it came from a one-time cut in bonus costs.
+C|Rivals May Sell Parts Of Europe|Asked about reports that rivals must sell European units, the boss said Otis would look at an offer but wants no distraction.
+C|Year Forecast Held|Otis still expects sales of $15.1B to $15.3B and adjusted profit of $4.01 to $4.05 a share in 2026.
+C|What Analysts Worried About|Customers leaving, how much service margins can grow next year, and China.
+D|Wells Fargo|How big was the one-time bonus benefit this quarter?|The boss said "we are not going to quantify that", only that it is done every third quarter.|It makes service profit look better this quarter.
+N|Sales of $15.1B to $15.3B in 2026
+N|Adjusted profit of $4.01 to $4.05 a share in 2026
+N|About $1.5B of free cash in 2026
+N|Service margins in the last quarter about the same as this quarter
+G|Sales, a year ago and now|$3.69B|$3.91B|g
+G|Service profit kept per $1, last quarter and now|23.2¢|24.2¢|g
+G|Maintenance growth, last quarter and now|3%|2%|r
+G|Growth of upgrade orders still to do, end of 2025 and now|30%|20%|m
+E|What did not change: the 2026 forecast for sales, profit and cash.
+OK|23.2|the call says 24.2% is up 100 basis points (1 point) from last quarter: 24.2 - 1 = 23.2
+@TCOM
+R|g|Sales Up 5%|Trip.com is China's biggest travel booking site. It took in CNY 19.3B, 5% more than a year ago.
+R|g|Hotels Up 6%|Hotel bookings brought in CNY 8.5B, helped by hotels abroad.
+R|r|Tickets Down 1%|Train and plane tickets brought in CNY 6.2B. Higher fuel charges and new airline rules hurt.
+R|g|Tours Up 14%|Package tours brought in CNY 1.8B. Business travel brought in CNY 822M, 9% more.
+R|g|Its Site Outside China Grew Over 50%|Its global site, also called Trip.com, grew more than 50%. Asia-Pacific grew nearly 40%.
+R|m|Profit About Flat|Adjusted earnings before interest, tax and write-offs were CNY 6.3B, the same as a year ago. Profit per share fell a lot, but a year ago had a one-time gain from selling an investment. Without that, it rose 3%.
+C|New Hotel Rules In China|In September regulators asked for fairer competition in online hotel booking. Trip.com changed how it works with hotels and expects this to hurt more in late 2026 and early 2027.
+C|Growth Should Pick Up From Mid-2027|The bosses expect growth to improve from the second half of 2027, as the comparison gets easier.
+C|More Foreign Visitors To China|Foreign visitors made 11.6M entries in the quarter, 15.6% more. Hotel bookings by these visitors grew at a high double-digit rate.
+C|AI Does Much Of The Service|More than 80% of customer service in China is already automated. Abroad, it expects service cost per order to fall by double digits.
+C|What Analysts Worried About|Hotels and tickets in China after the new rules, and how much profit can grow over the next years.
+S|One straight answer: the boss said plainly that the new hotel rules will hurt growth and how much it earns in China in the near term.
+N|Its global site above 20% of total sales in 2027
+N|Growth picking up from the second half of 2027
+N|A double-digit cut in service cost per order abroad
+G|Profit per share (ADS), a year ago and now (a year ago had a one-time gain)|$3.87|$1.32|m
+G|Adjusted earnings before interest, tax and write-offs, a year ago and now|CNY 6.3B|CNY 6.3B|m
+@VICI
+R|g|Sales Rose 5.8%|VICI owns casino buildings, such as Caesars Palace in Las Vegas, and rents them to casino companies. It took in $1.06B, against $1.01B a year ago.
+R|g|Cash Profit Per Share Up 4.3%|AFFO, the profit landlords use that leaves out non-cash items, was $0.62 a share, against $0.60 a year ago.
+R|r|A Big Charge On Paper|VICI set aside $458M for possible losses, $313M of it for Caesars after a rating agency cut Caesars' rating. No cash left the company. Official profit was $0.34B.
+R|g|Low Debt|It owes $17.2B, about 4.8 times its yearly earnings. Its own target is 5 to 5.5 times.
+R|m|A New Tenant|A company called Highfield takes over two Canadian casinos from an old tenant, with rent of CAD 10.7M a year. It becomes VICI's 17th tenant.
+C|Buybacks Are Possible|VICI set up a plan to buy back up to $2B of its shares. For now most spare cash goes to loans it already promised. The boss said he is disappointed with the share price.
+C|Thinking About The Caesars Lease|The bosses are studying all their choices for the Caesars lease outside Las Vegas. They said they cannot speak for Caesars on timing.
+C|Selling Or Sharing Buildings|VICI is open to selling buildings or sharing them with insurers and other investors who like steady rent.
+C|A Higher Year Forecast|It now expects AFFO of $2.47 to $2.48 a share for 2026, about 4% more than in 2025.
+C|What Analysts Worried About|Caesars, buybacks versus new deals, loans that are not paying, and $1.5B of debt due in February 2027.
+S|One straight answer: asked what drove the Caesars charge, the finance chief said it came from the rating cut and from accounting rules for a lease that runs to 2055, not from a view on what rent Caesars will pay.
+W|AFFO of $2.45 to $2.47 a share in 2026|Raised to $2.47 to $2.48|g|Raised
+N|AFFO of $2.47 to $2.48 a share in 2026
+N|Refinance $1.5B of debt due in February 2027
+N|Keep paying out about 75% of AFFO as dividends
+N|Money from the Fontainebleau loan back by 2028
+G|AFFO per share, a year ago and now|$0.60|$0.62|g
+G|Year forecast for AFFO per share, before and now|$2.45 to $2.47|$2.47 to $2.48|g
+E|What did not change: the debt target of 5 to 5.5 times yearly earnings, and paying out about 75% of AFFO.
+OK|2.45|the call says the low end rose $0.02 to $2.47: 2.47 - 0.02 = 2.45

@@ -1,0 +1,205 @@
+@ARXS
+R|g|Sales Jumped 36%|Arxis makes small electronic and metal parts for planes, missiles and factories. It sold $564M, 36% more than a year earlier. Not counting companies it bought, growth was 29%.
+R|g|Many Customers Built More At Once|Planes and missiles that use its parts, like the Patriot missile, the F-35 and the 737, were all built in bigger numbers at the same time. The company calls this "ramp capture."
+R|g|Profit Before Some Costs Rose 67%|Profit before interest, taxes and some other costs was $256M, or 45.4¢ of every $1 it sold.
+R|m|Official Profit Was Smaller|Under official accounting rules, profit was $84M. A year earlier it lost $10M. Interest on its loans and costs tied to past purchases take a big bite.
+R|g|More Cash Came In|$150M of spare cash came in, 117% more than a year before.
+R|g|Less Debt For Its Size|Its debt fell to 1.6 times a year of profit, from 1.8 times three months earlier.
+C|It Raised This Year's Forecast|Sales should be $2.05B to $2.07B in 2026, $90M more at the middle than it said before. Part of that comes from three companies it bought.
+C|A First Look At 2027|Sales of $2.4B to $2.5B. Growth without purchases of 10% to 15%, slower than this year.
+C|Don't Expect 45¢ Every Quarter|Asked if 45.4¢ is the new normal, the boss said no. For the whole year it should be about 41.7¢. Price rises were bigger than usual this quarter.
+C|The Last Months Of The Year Are Slower|There are fewer working days because of holidays and planned repairs in its factories. It says that happens every year.
+C|Small Purchases At Low Prices|It bought two small firms for about $151M together, less than 10 times their expected 2027 profit. It keeps track of over 1,000 companies it might buy.
+C|What Analysts Worried About|How long the fast growth can last. The company itself said not to expect this pace forever. Over the long run it aims for growth in the high single digits.
+S|One straight answer: asked if shortages of parts like chips hurt it, the boss said no, because it starts from raw metals and chemicals.
+W|The earlier forecast for 2026 sales|Raised by $90M at the middle|g|Raised
+N|2026 sales of $2.05B to $2.07B
+N|2026 profit before interest, taxes and some costs of $855M to $865M
+N|2027 sales of $2.4B to $2.5B
+N|2027 profit before interest, taxes and some costs of $1.01B to $1.06B
+G|Growth without purchases|17% in the first three months of 2026|29% this quarter|g
+G|Debt compared to a year of profit|1.8 times three months ago|1.6 times|g
+G|Official profit|A $10M loss a year ago|$84M profit|g
+E|What did not change: its long-term goal of growth in the high single digits, with about half of each extra dollar of sales turning into profit.
+@CDW
+R|g|Sales Rose 18%|CDW resells computers, software and services to companies, schools and governments. It sold $6.8B, 18% more than a year earlier.
+R|g|Servers And Storage More Than Doubled|Hardware sales grew 21%. Machines that store data and run programs more than doubled, partly because companies are building systems for AI.
+R|m|It Kept Less Of Each $1|It kept 20.5¢ of every $1 after paying for what it sold, 1.4¢ less than a year before. Big hardware orders earn less per dollar.
+R|g|Costs Grew Slower Than Profit|What it kept after paying for products rose 10%, to $1.4B. Its own running costs grew less, so profit before one-time items rose 17%, to $620M.
+R|g|Lots Of Cash Back To Owners|So far this year it returned about $892M through buybacks and dividends, more than all its spare cash. Official net profit was $310M, up 7%.
+C|A Better Year|It now expects what it keeps after paying for products to grow by a mid to high single digit percent in 2026, up from mid single digit.
+C|Orders Are Piling Up|Customers signed more new orders than CDW delivered, so its list of waiting orders keeps growing. It says customers are not buying early out of fear of higher prices.
+C|Laptops Cost More|Sales of computers for workers rose 19%. Fewer units were sold, but at higher prices, partly because buyers pick better models.
+C|A Savings Plan Ahead Of Schedule|A cost plan called Geared for Growth is at or above what it expected. It had 14,600 workers.
+C|What Analysts Worried About|Margins. Several asked why it keeps less of each dollar and how much of its sales comes from AI.
+D|Bank of America|What part of sales or profit comes from AI hardware, and does it earn less?|That AI is a full package over many years, and that a single AI chip can earn less than its usual 21¢ per $1. It gave no share of sales.|AI is a main reason for its growth. Without a number you can't see how much depends on it.
+W|What it keeps after paying for products to grow by a mid single digit in 2026|Raised to mid to high single digit|g|Raised
+N|What it keeps after paying for products to grow by a mid to high single digit percent in 2026
+N|Interest costs of $255M to $260M in 2026
+N|Return 50% to 75% of spare cash to owners in 2026, a goal it has already passed
+G|Kept of every $1 after paying for what it sold|21.9¢ a year ago|20.5¢|r
+G|Forecast for what it keeps in 2026|Mid single digit growth|Mid to high single digit growth|g
+G|Services work for customers|Shrinking|Up 2%|g
+@CTSH
+R|m|Sales Rose 4.8%|Cognizant runs computer systems and writes software for big companies. It sold $5.7B. Not counting currency moves, that is 4.8% more than a year earlier, partly from companies it bought.
+R|g|Banks Kept Spending|Sales to banks and insurers grew 12%, the third quarter in a row above 10%. Health care did not grow.
+R|g|A Bit More Profit Per Dollar|Adjusted operating profit was 16.3¢ of every $1 it sold. That was higher than a year before for the seventh quarter in a row.
+R|g|Official Profit More Than Doubled|Net profit was $627M, up from $274M a year earlier, when it paid an unusually large tax bill.
+R|m|New Deals Grew Slowly|Deals signed over the last 12 months rose 4%. Three deals were worth more than $100M each.
+R|g|Cash Back To Owners|It returned $2.3B to owners so far this year through buybacks and dividends. Adjusted profit was $1.49 a share, up 7%.
+C|It Cut This Year's Forecast|Growth of 4% to 4.4% in 2026, not counting currency moves, down from 4% to 5.5%. More staff take unpaid time off at year end than it had hoped, and health care work is weaker.
+C|Next Quarter|Growth of 3.2% to 4.7%, not counting currency moves.
+C|A Cheaper Cost Plan|Its plan called Project Leap should now cost $180M to $250M, less than the $230M to $320M it said before, because it can retrain more staff instead of letting them go. It saved about $200M this year.
+C|AI Helps Some Parts|Four kinds of work, 40% of the business, grow faster thanks to AI. More than half of its software writing is now done with AI help.
+C|Waiting On Clients|Clients are holding back on extra projects because of world events. The boss said that has to change before spending picks up.
+C|What Analysts Worried About|Whether growth will speed up in 2027. The company gives no 2027 forecast until early 2027.
+D|Wells Fargo|How much will the Project Leap cost cuts save in 2027?|That it has not said, and will tell with its 2027 forecast.|The plan was cut back. Without the 2027 number, you can't check how much it still adds to profit.
+W|Growth of 4% to 5.5% in 2026|Cut to 4% to 4.4%|r|Lowered
+W|Project Leap costs of $230M to $320M|Now $180M to $250M|g|Cheaper
+N|Growth of 4% to 4.4% in 2026, not counting currency moves
+N|Adjusted profit of $5.72 to $5.79 a share in 2026, 8% to 10% growth
+N|Adjusted operating profit of about 16.1¢ of every $1 in 2026
+N|About $2.6B to owners in 2026
+G|Growth forecast for 2026|4% to 5.5%|4% to 4.4%|r
+G|Official net profit|$274M a year ago|$627M|g
+G|Cost of Project Leap|$230M to $320M|$180M to $250M|g
+@EXPE
+R|g|Bookings Rose 11%|Expedia sells hotel rooms, flights and holiday homes online, under names like Expedia, Hotels.com and Vrbo. Bookings rose 11% and its sales rose 12%, to $4.9B.
+R|g|Selling To Other Companies Grew Fastest|Its B2B arm, which runs travel booking for banks, airlines and other travel sites, grew bookings 19%. Its own websites grew 7%.
+R|g|More Nights Booked|Hotel nights booked grew 7%, and the price per night 3%, not counting currency moves.
+R|g|Profit Rose Faster Than Sales|Profit before interest, taxes and some costs was $1.7B, or 34.2¢ of every $1 it sold. Official net profit was $1.03B, up 7%.
+R|g|It Bought Back Shares|It spent $576M buying back about two million shares. Spare cash over the last 12 months was $3.7B, up 25%.
+C|A Slower End Of The Year|Bookings should grow 3.3% to 5.2% in the last three months. Its big fall sale came earlier this year, the US election season softens demand, and trouble in the Middle East and Europe weighs on travel.
+C|A Better Full Year|Bookings of $131.4B to $131.9B in 2026, about 10% growth, and sales of $16.37B to $16.43B. Both beat the top of what it promised at the start of the year.
+C|AI Assistants Are Small For Now|It links its prices into AI chat assistants. Visitors from them are few but ready to book, and it can't yet draw conclusions.
+C|AI Answers Customers|On Vrbo, a voice assistant already solves over 15% of incoming calls.
+C|What Analysts Worried About|Profit in the B2B arm, and whether AI assistants change how people find and book trips.
+D|Rothschild|Can you split B2B growth into growth from existing partners and from new ones, as you used to?|That it would look at what to share in the future. It has 75,000 partners and none is too big.|B2B is the fastest growing part. Without the split you can't tell where the growth comes from.
+W|The full-year forecast from the start of 2026|Now expected to beat the top for bookings and sales|g|Beat
+N|Bookings of $27.9B to $28.4B in the last three months of 2026
+N|Sales of $3.69B to $3.75B in the same months
+N|Profit before interest, taxes and some costs of $830M to $880M in the same months
+N|Profit per $1 for 2026 about 1.8¢ to 2¢ better than last year
+G|Growth in the price of a hotel night|About 5% in the spring quarter|2%, or 3% without currency moves|m
+G|Bookings growth|11% this quarter|3.3% to 5.2% expected next quarter|m
+OK|1.8|180 basis points is 1.8¢ per $1
+@HPQ
+R|g|Sales Rose 9%|HP sold $16B in the three months to October 2026, 9% more than a year earlier.
+R|g|Office PCs Sold Well|PC sales rose 14%. Sales to businesses rose 23%, at higher prices, even with fewer units. Sales to homes fell 7%.
+R|g|AI PCs Took Over|Nearly 60% of PCs it shipped were AI PCs, computers with a chip that runs AI on the machine itself. Its goal was 50%.
+R|r|Little Profit On PCs|PCs kept only 3¢ of every $1 as operating profit, below its 5¢ to 7¢ goal. Memory chips got much more expensive: they were close to 40% of the parts cost of a PC by now.
+R|m|Printers Held Up|Printer sales were $4.3B, down 1%, but they kept 19.7¢ of every $1 as profit, helped by refunds of import taxes.
+R|m|Official Profit Dipped|It kept 17.5¢ of every $1 after making its products, down from 20.2¢ a year before. Net profit was $769M, 3% less. Profit was $0.83 a share, including $0.15 from tax refunds.
+C|A New Boss|Emma Walmsley becomes CEO on January 4th, 2027.
+C|A Careful Forecast|Profit of $3.15 to $3.45 a share for the year to October 2027, with no more tax refunds. Spare cash of $2.9B to $3.1B, less than this year's $3.3B.
+C|PC Profit Should Recover Slowly|It raised prices, launched cheaper models and expects PC profit to be back at 5% to 7% before the end of October 2027.
+C|Fewer PCs Next Year|It expects fewer PCs to be sold in 2027. Memory keeps getting more expensive, but more slowly.
+C|What Analysts Worried About|PC profit and memory prices. Nearly every question came back to those.
+D|Morgan Stanley|How will parts costs and prices change from one quarter to the next to lift PC profit?|That both are hard to predict. Memory was close to 40% of parts cost, and it will not give a new number.|PC profit is the key to next year. Without parts and price numbers, it is hard to check the plan.
+S|One straight answer: asked if it has enough memory chips for next year, the finance chief said yes, it has all the parts it needs.
+W|AI PCs at 50% of shipments|Nearly 60%|g|Beat
+W|The profit per share forecast set at the start of the year|Came in above the middle|g|Kept
+N|Profit of $3.15 to $3.45 a share in the year to October 2027
+N|Profit of $0.66 to $0.76 a share in the three months to January 2027
+N|Spare cash of $2.9B to $3.1B for the year
+N|PC profit back to 5¢ to 7¢ of every $1 before the end of October 2027
+G|Memory and storage as part of a PC's parts cost|15% to 18% at the start of the year|Close to 40%|r
+G|Kept of every $1 after making its products|20.2¢ a year ago|17.5¢|r
+G|Spare cash for the year|More than $3.3B in this fiscal year|$2.9B to $3.1B planned for the next|r
+@MKL
+R|g|Insurance Made Money|Markel is an insurer that also owns many smaller companies. It paid out 91.9¢ in claims and costs for every $1 of insurance it sold. Under $1 means a profit.
+R|g|Core Profit Rose 14%|Adjusted operating profit, which leaves out swings in its stock investments, rose 14% to $707M. Per share it rose 15%.
+R|r|Official Profit Fell|Counting a drop in the value of its stocks, operating profit was $383M, against $1B a year earlier. Net profit was $259M, down by about two thirds.
+R|g|Its Companies Did Well|Its industrial companies, which make things like precast concrete and fire safety gear used in data centers, grew profit 29%. Their sales grew 10% without purchases.
+R|m|Bond Prices Fell|Higher interest rates lowered the value of its bonds by $416M after tax.
+R|g|Buybacks|It bought back $315M of its shares in the quarter, more than 1% of all shares.
+C|Handing Off Old Risks|It moves $2.25B of reserves for old, closed businesses to Enstar, a firm that takes over old insurance, plus $1.2B of protection if claims come in worse. It pays $120M for this. The goal is less uncertainty.
+C|Property Insurance Got Cheaper|Prices for property cover are down 25% to 30% this year. Few hurricanes hit land, so it expects prices to soften more.
+C|Less Building Risk|Premiums in its main US unit fell 3% as it wrote less cover for construction. Overseas premiums grew 45%.
+C|Money Freed Up|The Enstar deal frees a little under half a billion dollars. Markel wants to use it to grow, and calls its own shares a top choice to buy.
+C|What Analysts Worried About|The Enstar deal, and how long its insurance profits can last as prices soften.
+N|Keep buying back its own shares
+N|The losses from Global Re, a closed business, stop weighing on results in 2027
+N|Release reserves again in the last three months of 2026
+G|Claims and costs per $1 in its Programs and Solutions unit|94.2¢ a year ago|87¢|g
+G|Reserves released so far this year|$397M a year ago|$445M|g
+G|Official operating profit|$1B a year ago|$383M|r
+@ON
+R|g|Sales Rose 11%|onsemi makes power chips and image sensors for cars, factories and data centers. It sold $1.72B, 11% more than a year earlier and 7% more than three months before.
+R|g|AI Data Centers Boomed|Sales of chips for AI data centers were $180M, up 175% from a year earlier.
+R|m|Cars Slipped|Car chip sales were $777M, down 1%. It moved supply to data centers and factories on purpose.
+R|g|Factories Grew|Industrial sales rose 9%, to $467M, helped by power grids and factory machines.
+R|g|More Kept Of Each $1|It kept 41.4¢ of every $1 after making its products, up from 37.8¢ a year before. Net profit was $314M, up 23%. Spare cash was $489M.
+C|Next Quarter|Sales of $1.715B to $1.815B and adjusted profit of $0.95 to $1.07 a share. Car sales fall by a high single digit percent, then recover in early 2027.
+C|A Bigger AI Goal|About $620M of AI data center sales in 2026, double that in 2027, and more than $3B in 2030.
+C|Two Purchases|It buys Ferric for $600M, plus up to $175M more if sales goals are met. Ferric makes tiny power parts that sit right next to AI chips. It is also buying Synaptics, and then wants to pay down debt.
+C|Factories Running Fuller|Its plants ran at 83% of what they can make. Fuller plants should lift profit per dollar in 2027.
+C|What Analysts Worried About|Whether giving car makers less supply loses customers. The boss said no customers were lost and car growth returns in 2027.
+D|Wolfe Research|What will Ferric add to sales in 2027 and 2028?|That he would not give a forecast for it. He spoke about its technology instead.|Ferric is part of why the 2030 goal went up by $500M. Without a number you can't check that.
+W|More than $2.5B of AI data center sales in 2030|Raised to more than $3B|g|Raised
+W|AI data center sales to double in 2027|Still the plan, from a higher base|g|On Track
+N|Sales of $1.715B to $1.815B in the last three months of 2026
+N|Adjusted profit of $0.95 to $1.07 a share in the same months
+N|AI data center sales of more than $3B in 2030
+N|Spending on factories of about 5% of sales in 2027
+G|Plant use|77% earlier in 2026|83%|g
+G|AI data center sales goal for 2030|More than $2.5B|More than $3B|g
+G|Kept of every $1 after making its products|37.8¢ a year ago|41.4¢|g
+OK|2.5|the $3B goal minus the $500M raise
+@STZ
+R|g|Sales Rose 6%|Constellation Brands sells Mexican beers like Modelo and Corona in the US, plus wine and spirits. It sold $2.63B in June to August 2026, 6% more than a year earlier.
+R|m|Wholesalers Were Refilled|Much of the extra came from shipping more beer to wholesalers, whose stock had run too low. Beer sold to shoppers only started to turn up in September.
+R|m|Prices Stood Still|Beer prices after mix were roughly flat. It used discounts and coupons to keep buyers.
+R|g|It Keeps 53¢ Of Each $1|It kept 53¢ of every $1 after making its drinks.
+R|m|Operating Profit Fell|Operating profit was $805M, 8% less than a year earlier, as running costs rose. Net profit rose 21% to $566M.
+R|g|Pacifico Is Growing|Pacifico, a smaller beer, grows about 20% this year and is now a top 10 US beer.
+C|It Kept Its Forecast|Profit of $11.20 to $11.90 a share in the year to February 2027, and the high end if September trends hold.
+C|Marketing Stays High|Marketing should be about 10% of sales in the second half of the year, and above 11% in September to November, for baseball and college football.
+C|A Small Purchase|It buys SpikedAde, a canned alcoholic drink brand that should sell about 2 million cases in 2026.
+C|A New Brewery Costs Later|Its brewery in Veracruz, Mexico, opens early in the fiscal year that starts in March 2027. Wear and tear on it will cost about $75M a year.
+C|What Analysts Worried About|Whether demand is really back or just the timing of shipments to wholesalers, and why Corona isn't doing better.
+N|Profit of $11.20 to $11.90 a share in the year to February 2027
+N|Beer operating profit of 34.5¢ to 35.5¢ of every $1 in the second half
+N|Shipments and sales to stores within 99% of each other for the year
+N|$2.5B left for buybacks through February 2028
+G|Official operating profit|$874M a year ago|$805M|r
+G|Official net profit|$466M a year ago|$566M|g
+E|What did not change: its forecast for the year, and its plan to keep buying back shares.
+@UTHR
+R|g|Record Sales|United Therapeutics makes medicines for a rare, serious lung disease called PAH. It sold a record $833M, 4% more than a year earlier.
+R|g|Tyvaso Led|Tyvaso, a medicine patients breathe in, sold a record $504M.
+R|r|Official Profit Fell 24%|Net profit was $259M, down from $339M a year earlier. Research costs more than doubled, to $279M from $128M. The call did not talk about this drop.
+R|g|It Keeps Most Of Each $1|It kept 88¢ of every $1 after making its medicines.
+R|m|Big Buybacks|It spent $500M buying back its own shares.
+C|A Court Win|A court upheld its patents. In a settlement, Yutrepia, a rival breathe-in drug by Liquidia, loses one lung disease from its label.
+C|Record Referrals|It got over 1,000 patient referrals in October 2026, the most ever in one month.
+C|A Filing Slips|After a meeting with the FDA, the request to approve a soft mist inhaler moves to 2027, from the end of 2026.
+C|A Pill Decision Is Coming|The FDA decides on ralinepag, a pill for PAH, by June 24th, 2027. The factory that makes its main ingredient has an FDA problem that it is working to fix.
+C|What Analysts Worried About|Delays at the FDA: the inhaler filing, a three-in-one pill whose study the FDA says is not enough, and the supplier problem.
+D|Wells Fargo|How did you value the buyout of the ralinepag royalty?|That the price came from long talks and it won't share details.|It is paying real money for a drug that is not yet approved. Without the price you can't judge the deal.
+W|Soft mist inhaler filing by the end of 2026|Moved to 2027|r|Delayed
+N|An FDA decision on ralinepag by June 24th, 2027
+N|The soft mist inhaler filing in 2027
+G|Soft mist inhaler filing|End of 2026|2027|r
+G|Official net profit|$339M a year ago|$259M|r
+G|Research costs|$128M a year ago|$279M|m
+@ZM
+R|g|Sales Rose 4.9%|Zoom sold $1.29B in August to October 2026, 4.9% more than a year earlier.
+R|g|Big Customers Grew Faster|Sales to businesses through its sales team grew 8.6%, the fastest in 13 quarters. Sales to small buyers online fell 0.6%.
+R|g|It Keeps 79¢ Of Each $1|It kept 79¢ of every $1 after running its service.
+R|r|Official Profit Halved|Net profit was $312M, down 49% from $613M a year earlier. Operating profit was about the same, $318M, so the drop came from items outside the business. The call did not talk about it.
+R|g|Lots Of Cash|Spare cash was $558M, or 43.2¢ of every $1. It bought back 3.9 million shares for about $376M.
+C|A First Dividend|It starts paying $0.25 a share every quarter, on top of buybacks.
+C|Forecast Raised|Sales of $5.1B to $5.105B for the year to January 2027, and adjusted profit of $6.24 to $6.25 a share.
+C|Fewer Big Customers Leave|Existing big customers now spend as much as they did a year ago, the best in 11 quarters, as fewer of them leave.
+C|AI Notes Catch On|1.9 million people a month use My Notes, its AI note taker.
+C|One Team To Sell|Zoom no longer has a sales chief or a marketing chief. The two teams became one, to find more leads.
+C|What Analysts Worried About|Why growth slows next quarter, and whether AI companies that join meetings will compete with it.
+S|One straight answer: asked if business sales would have sped up even without a company it bought, the finance chief simply said yes.
+N|Sales of $1.293B to $1.298B in November 2026 to January 2027
+N|Adjusted profit of $6.24 to $6.25 a share for the year to January 2027
+N|Spare cash near the top of $1.78B to $1.82B for the year
+N|Sales growth of 6% to 8% by its fiscal year 2030
+G|What existing big customers spend against a year ago|98%|100%|g
+G|Official net profit|$613M a year ago|$312M|r
+OK|98|100% after a two point rise

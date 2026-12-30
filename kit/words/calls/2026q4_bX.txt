@@ -1,0 +1,206 @@
+@ADM
+R|g|Sales Up, Profit Up More|ADM buys, stores and processes crops like soybeans and corn into food, animal feed and fuel. Our SEC numbers show sales of $22.34B, up from $20.37B a year ago. Its main profit per share was $1.77, up 92%.
+R|g|Soybean Crushing Came Back|Crushing soybeans into oil and meal earned $311M, about $300M more than a year ago. Strong demand for biofuel made from soybean oil drove it.
+R|g|Corn Did Well Too|The corn unit earned $470M, up 40%. Its ethanol plants did better, helped by a government tax credit for clean fuels.
+R|m|Food Ingredients Were Flat|Sales of food ingredients and animal feed fell 4% to $1.8B. Profit there rose only 3% to $134M, partly because one plant had unplanned downtime.
+R|r|Grain Trading Slipped|Buying, moving and selling grain earned $172M, down 9%. Trouble shipping out of Ukraine forced it to mark down some grain there.
+R|g|Cash Back To Owners|It paid about $254M in dividends and bought back about $360M of its own shares in three months.
+C|Third Raise This Year|ADM raised its 2026 profit forecast for the third time this year, to $5.50 to $5.80 per share.
+C|A Bigger Tax Credit|It now expects about $350M this year from 45Z, a tax credit for clean fuels. Earlier it expected about $250M.
+C|Spending Less On Plants|It cut planned 2026 spending on plants and equipment to $1.2B to $1.3B. The money boss said it is about picking the projects that pay best.
+C|2027 Should Look Like 2026|The boss said next year should be in the ballpark of 2026, a little better or worse depending on conditions.
+C|What Analysts Worried About|Have soybean crushing profits already peaked? Why will the last quarter of 2026 be weaker than this one? And will biofuel rules hold up after the midterm elections?
+D|Morgan Stanley|How much money could the new carbon removal credits from the Columbus, Nebraska plant bring in next year?|The boss said he would be "shy on putting a number out there" for 2027 until that young market develops.|The plant can store more than 800,000 tons of carbon a year, so this could become a new source of money.
+S|One straight answer: will the boost from released insurance reserves repeat in the last quarter of 2026? No. The money boss said it was a one-time benefit.
+W|Profit per share of $5.15 to $5.60 in 2026 (said last quarter)|Now $5.50 to $5.80|g|Better
+N|Profit per share of $5.50 to $5.80 in 2026
+N|About $350M from the 45Z clean fuel tax credit in 2026
+N|Plant spending of $1.2B to $1.3B in 2026
+N|The first carbon removal credits from Columbus by the end of 2026
+N|$80M to $100M more yearly profit from natural food colors over time
+G|45Z tax credit expected for 2026|About $250M|About $350M|g
+G|Plant spending planned for 2026|$1.3B to $1.5B|$1.2B to $1.3B|m
+@CASY
+R|g|Sales Up 30%|Casey's runs gas station stores, mostly in small Midwest towns, and is known for its pizza. Sales were $5.88B, up 30.5%, mostly because gas cost more: the average price rose from $2.96 to $4.24 a gallon.
+R|g|Profit Up 7%|Net income was $221M, up 7%. Profit per share was $5.95, up 8%.
+R|g|Food Keeps Growing|Sales of prepared food and fountain drinks at stores open a year rose 4.5%. Casey's kept almost 60¢ of every $1 of those sales after paying for the food. Whole pizzas sold rose over 6%.
+R|m|Fewer Gallons, Better Profit Per Gallon|Gallons sold at older stores fell 1.4%, as diesel hit $6.30 a gallon. In its region, gallons fell more than 5%. Casey's earned $0.435 per gallon, up over 4%.
+R|g|Grocery And Energy Drinks|Grocery and other goods at older stores rose 3.8%. Nicotine pouches and other tobacco alternatives grew 47%.
+R|m|Card Fees Jumped|Store costs at older stores, not counting card fees, rose 4.1%. Credit card fees rose 23% because fuel cost more.
+C|A Better Year Expected|Casey's now expects its main cash profit to grow 10% to 12% this fiscal year, which ends in April 2027.
+C|Pan Pizza Hit Big|It launched a new pan pizza just before the quarter ended on October 31st, 2026. A few days later it had the biggest pizza day in its history. The boss said about 30% of pan pizza sales are new sales, not taken from other pizzas.
+C|Wings Spread Out|Sauced wings are now in over 1,250 stores, and should be in about 1,600 by April 2027. In the first test market, wing sales rose 50%.
+C|More Stores By Buying Chains|It now expects to add about 140 stores this year, more than planned, mostly by buying small chains that struggle without size.
+C|What Analysts Worried About|Will gallons come back as gas prices fall? How much did cheaper cheese help food profit? And can the food growth last?
+S|One straight answer: will Casey's raise food prices? Not for now. The boss said he is comfortable where prices sit, though he would "never say never."
+N|Main cash profit up 10% to 12% for the fiscal year ending April 2027
+N|Inside sales at older stores up 3% to 4.5% this fiscal year
+N|Gallons at older stores from down 2% to flat
+N|About 140 new stores this fiscal year
+N|Sauced wings in about 1,600 stores by April 2027
+G|Cheese cost per pound|$2.11 a year ago|$1.92|g
+G|Average gas price per gallon|$2.96 a year ago|$4.24|m
+@CNP
+R|g|Profit Per Share 53¢|CenterPoint delivers electricity and gas, mostly around Houston, and also in Indiana, Minnesota and Ohio. Its main profit was $0.53 per share this quarter. By strict accounting rules it was $0.50.
+R|g|New Rates Helped|Compared with a year ago, new rates and customer growth added 9¢ per share. Hotter weather and more use added 3¢.
+R|r|Debt Cost More|About $3B of new debt and a few new shares cost 4¢ per share. A one-time tax gain a year ago made this year look 5¢ worse.
+R|g|Costs Held Down|Running costs were flat this quarter and are down 1% so far this year.
+R|g|Building Fast|It invested $4.1B in its network through September 2026. It says the year should end a bit below its $6.8B goal, only because of timing.
+C|A $4B Bigger Plan|CenterPoint added $4B to its 10-year building plan, now $70.7B through 2035. It also moved $1.5B of projects earlier. Most of it is new power lines around Houston.
+C|Houston Wants Much More Power|Data centers and factories asked for about 14 GW of power in Texas's new sign-up round for big users. The boss is confident about 10 GW of it. About 2 GW of other customers pulled out.
+C|Selling More Shares To Pay|It will sell $1.6B more of new shares than planned, including $500M to $700M in 2027.
+C|Forecast Raised|It raised its 2026 forecast to $1.90 to $1.92 per share and expects $2.07 to $2.09 in 2027.
+C|What Analysts Worried About|How much will the new shares dilute profit? Will the big Texas customers stick? And can bills stay affordable as spending climbs?
+S|One straight answer: does the growth plan already leave out the sale of its Ohio gas business? Yes. The boss said the Ohio sale was removed.
+W|Profit per share of $1.89 to $1.91 in 2026 (first forecast)|Now $1.90 to $1.92|g|A bit better
+N|Profit per share of $1.90 to $1.92 in 2026
+N|Profit per share of $2.07 to $2.09 in 2027
+N|Profit per share growth near the top of 7% to 9% a year through 2030
+N|$500M to $700M of new shares sold in 2027
+N|An update on power line needs in the first half of 2027
+G|10-year building plan|$66.7B|$70.7B|g
+G|New shares planned over 10 years|$2.9B|$4.5B|r
+OK|2.9B|The call says the plan rose by $1.6B to $4.5B, so before it was $4.5B minus $1.6B
+@DTE
+R|m|Profit Per Share $2.30|DTE supplies electricity and gas in Michigan. Its main profit was $481M, or $2.30 per share.
+R|r|Electric Earned Less|The electric company earned $468M, $73M less than a year ago. The main cause was the timing of tax credits, which DTE says reverses in the last quarter of 2026.
+R|g|Gas Up A Little|The gas company earned $8M more than a year ago.
+R|g|Vantage Beat Its Plan|DTE Vantage, which makes gas from waste and runs energy projects, earned $110M, up $69M, mostly from tax credits.
+R|g|Trading Helped|Energy trading earned $34M, $11M more than a year ago.
+C|Selling Vantage For About $3B|DTE agreed to sell almost all of Vantage for about $3B to investors advised by JPMorgan. It should close in the first half of 2027. After taxes and fees, DTE expects $2.7B to $2.8B.
+C|Google Deal Approved|Michigan regulators approved a contract in October 2026 to power a 1 GW Google data center. With the 1.4 GW Oracle deal, DTE has 2.4 GW signed and 5 to 6 GW more in talks.
+C|A Much Bigger Spending Plan|It plans to invest about $44B in its utilities over five years, nearly $10B more than before, mostly for data centers.
+C|Faster Growth From A Lower Start|Selling Vantage lowers the 2027 starting point to $7.59 to $7.73 per share. From there DTE expects profit to grow more than 9% a year.
+C|What Analysts Worried About|Why sell Vantage now? How fast will profit catch up to the old path? And how much new stock will DTE need to sell?
+D|Barclays|Could profit growth top 10% in 2028 and 2029?|The boss said they don't typically give guidance for future years, only that the growth will not be even from year to year.|Those two years carry most of the promised catch-up after the Vantage sale.
+S|One straight answer: will a settlement end the current electric rate case? Not likely. The boss said more than 30 groups are taking part, and she expects a decision in February 2027.
+N|Profit per share at the high end of the 2026 range
+N|A 7% higher dividend in 2027
+N|About $1B a year of new shares from 2027 to 2031
+N|At least one more data center deal by the end of 2026
+N|Profit growth above 9% a year after 2027, from $7.66 per share
+G|Data center power signed|1.4 GW (Oracle only)|2.4 GW|g
+G|Long-term yearly profit growth goal|6% to 8%|Above 9%|g
+@GPN
+R|g|Sales Up After Worldpay|Global Payments helps shops, restaurants and websites take card payments. It merged with Worldpay, another big payments firm, about 10 months ago. Our SEC numbers show sales of $3.31B, up from $2.02B a year ago, mostly because of the merger.
+R|g|Steady Growth Underneath|By its own measure, sales were $3.18B, up over 4% when leaving out businesses it sold.
+R|g|Keeping More Of Each Dollar|It kept 42.5¢ of every $1 as main operating profit, 2.2 points more than a year ago. Main profit per share was $3.58, up 10%.
+R|g|Genius Is Catching On|Genius, its registers and kiosks for restaurants and shops, sold about 65% more locations than a year ago.
+R|m|Small Shops Slower Than Big Ones|Sales to small businesses grew 5% to $1.55B. Sales to big companies grew 8% to $836M.
+R|g|Strong Cash|It made $870M of free cash this quarter.
+C|More Savings From Worldpay|It raised its yearly savings goal from the merger to $650M by the end of 2028, from $600M.
+C|Big Cash Back Planned|It expects to return more than $2B to shareholders in 2026 and about $7.5B over 2025 to 2027. That leaves about $4B for 2027.
+C|Forecast Held|It still expects profit per share of $13.60 to $13.80 in 2026, up 11% to 13%.
+C|War Still Hurts Travel|The war in the Middle East keeps hurting payments from travel clients like airlines. The company says that drag ends in the first quarter of 2027.
+C|What Analysts Worried About|Is the company about to be taken private? Can sales speed up in 2027? And how will AI shopping agents change payments?
+D|Mizuho|Where do things stand on the reports that the company may be taken private?|The boss said they do not comment on market rumors or speculation.|A buyout would change everything for people who own the stock.
+S|One straight answer: is Worldpay doing as well as expected on its own? Yes. The boss said nothing outside the Middle East problem looks different from what they expected.
+W|Worldpay savings of $600M a year by the end of 2028 (said before)|Now $650M|g|Better
+N|Profit per share of $13.60 to $13.80 in 2026
+N|More than $2B back to shareholders in 2026
+N|About $7.5B back to shareholders over 2025 to 2027
+N|$650M a year of Worldpay savings by the end of 2028
+N|Debt at 3 times yearly profit by the end of 2027
+G|Worldpay savings goal|$600M|$650M|g
+G|Main operating profit kept per $1|40.3¢ a year ago|42.5¢|g
+OK|40.3|42.5 minus the 2.2 points it grew
+@KHC
+R|r|Sales Slipped|Kraft Heinz makes Heinz ketchup, Kraft foods, Philadelphia cream cheese and Oscar Mayer meats. Our SEC numbers show sales of $6.12B, down from $6.24B a year ago. The call itself was only questions, with no results speech.
+R|m|Profit Held Up|Our SEC numbers show it kept $1.99B after making its food, about 33¢ of every $1. Net profit was $0.54B.
+R|g|Restaurants And Stadiums Grew|Sales to restaurants and stadiums in the US and in Canada grew a little again, helped by deals with the NFL and Disney.
+R|r|Cream Cheese Struggled|Philadelphia cream cheese gained share, but people bought less cream cheese and more cottage cheese. A price cut on tubs did not work.
+R|m|Market Share Slowly Better|The part of sales that is gaining market share rose from about 25% in the first half to 28%.
+C|Selling Coffee|Kraft Heinz agreed to sell its North American coffee business to One Rock, a private investment firm. It will keep a 30% stake.
+C|Prices Will Go Up In 2027|Costs are rising faster. It now expects costs to rise slightly above 5% next year, more than the 4% to 5% it said last quarter. The boss said price increases are likely in 2027.
+C|Spending $700M To Turn Around|It is spending $700M this year on lower prices, ads and people, and plans the same next year. About 70% is spent so far.
+C|Oscar Mayer Can Be Fixed|The boss called the meat brand fixable, but said it needs new products and an answer to worries about processed food.
+C|What Analysts Worried About|Why is market share not rising faster? Will rising costs squeeze profit? And what will 2027 look like?
+S|One straight answer: will the $700M yearly investment need to grow next year? No. The money boss said it stays at the same level.
+N|$700M of investment in 2026, and the same in 2027
+N|Price increases in 2027 to protect profit
+N|Growth in the number of store shelves carrying its products in 2027
+G|Cost increase expected for 2027|4% to 5%|Slightly above 5%|r
+G|Share of sales gaining market share|About 25% in the first half of 2026|28%|m
+@NRG
+R|g|Big Jump In Profit|NRG sells power to homes and businesses, mostly in Texas and the East, and owns power plants. Our SEC numbers show sales of $9.34B, up from $7.50B a year ago. All four of its main measures grew at least 50%.
+R|g|Profit Per Share $4.68|Its main profit per share was $4.68. Its main cash profit was $2B.
+R|g|Strong Cash|Free cash before growth spending was $1.2B.
+R|g|Smart Home Grew|Smart Home, its home security business, grew main profit 14%.
+R|r|Cheap Texas Power|Texas power prices have been nearly 40% below what NRG planned for this year. It now expects 2026 to end slightly below the middle of its forecast.
+C|Selling Plants For $4B|NRG agreed to sell six power plants, just under 4.9 GW in New York, Texas and New England, to LS Power for $4B. LS Power made the offer unasked. It should close in the second quarter of 2027.
+C|More Buybacks|It added $1B of share buybacks, for $3B over 2026 and 2027. $2B of the sale money will pay down debt.
+C|2027 Forecast|For 2027 it expects profit per share of about $9.05, up from $8.90 in its original 2026 forecast, and cash before growth of about $3.15B.
+C|Data Center Deal Close|It is close on a 1.2 GW power project for a Texas data center, and is talking with the same customer about more.
+C|What Analysts Worried About|When will Texas power prices recover? How will NRG pay for data center projects? And will AI shopping agents pull home customers away?
+D|Wolfe Research|Is the $1B set aside in 2027 the right amount for the data center project?|The money boss said he was not going to comment specifically on the 1.2 GW project, since a partner could change the numbers.|It is NRG's biggest new project, so its cost shapes how much cash is left for buybacks.
+S|One straight answer: will NRG sell new shares to pay for data center projects? No. The money boss said "certainly not equity issuance."
+N|$3B of buybacks across 2026 and 2027
+N|$2B of debt paid off when the sale closes in the second quarter of 2027
+N|Profit per share of about $9.05 in 2027
+N|More than 14% yearly growth in profit per share through 2030
+N|A financing partner for the data center project by early 2027
+G|Profit per share (forecast midpoint)|$8.90 for 2026|$9.05 for 2027|m
+G|Free cash before growth per share|$14.50 for 2026|$15.60 for 2027|g
+@Q
+R|g|Sales Up 22%|Qnity makes the special materials used to build computer chips and circuit boards. It became its own company about a year ago. Sales were $1.6B, up 22% from a year ago.
+R|g|Keeping More Of Each Dollar|It kept 47.8¢ of every $1 after making its products, 2.7 points more than a year ago.
+R|g|Profit Per Share Up 55%|Its main profit per share was $1.46, up 55%. Its main cash profit was $503M, up 36%.
+R|g|Chip Materials Up 15%|Materials for making chips brought in $797M, up 15%.
+R|g|Boards And Cooling Up 29%|Materials for circuit boards, chip packaging and cooling grew 29%, driven by AI servers.
+C|Forecast Raised By $200M|It now expects 2026 sales of $5.77B to $5.83B and profit per share of $4.95 to $5.05, 50¢ more at the middle.
+C|New Chip Factories Coming|It is tracking more than 15 advanced chip factories that should start making chips within a year, and they use more of its materials.
+C|Aiming For 50¢ Kept|The bosses want to keep more than 50¢ of every $1 after making products over time.
+C|Cheap Phones Are Weak, It Is Not There|Demand for low and middle priced phones is weak, but Qnity mostly sells into premium devices, which held up.
+C|What Analysts Worried About|Can growth last if data center building slows? Is there enough factory room for 2027? And will spending on plants fall short this year?
+S|One straight answer: does Qnity have enough factory room for 2027? Yes. The boss said they can support 2027 volumes.
+N|Sales of $5.77B to $5.83B in 2026
+N|Profit per share of $4.95 to $5.05 in 2026
+N|Free cash of $800M to $900M in 2026
+N|$450M to $470M of spending on plants in 2026
+N|Advanced chip materials at 50% of chip sales before 2030
+G|Kept per $1 after making products|45.1¢ a year ago|47.8¢|g
+G|Kept per $1 after making products|46.6¢ last quarter|47.8¢|g
+OK|45.1|47.8 minus the 2.7 points it grew from a year ago
+OK|46.6|47.8 minus the 1.2 points it grew from last quarter
+@TWLO
+R|g|Sales Up 20%|Twilio sells tools that let companies text, call and email their customers through software. Sales were $1.56B, up 20%. Without extra phone carrier fees it passes on, growth was 16%.
+R|g|Record Profit|Main operating profit was a record $326M, up 39%. It kept 21¢ of every $1 that way. By strict accounting rules operating profit was $149M.
+R|g|Texting Still Leads|Texting, about 60% of sales, grew 24%, with about 7 points from carrier fees.
+R|g|Voice Is Hot|Voice calls grew more than 20%. Among small customers who sign up online, voice grew about 55%.
+R|g|Record Cash|It made a record $370M of free cash and bought back $127M of its own shares.
+R|g|Customers Spend More|Existing customers spent 14% more than a year ago.
+C|Forecast Raised|It now expects 15% growth in 2026 without the extra fees, up from 13% to 13.5%.
+C|An Early Look At 2027|For 2027 it expects at least 10% growth, at least $1.35B of operating profit and at least $1.35B of free cash.
+C|AI Voice Agents Are Early|The boss said AI voice agents are only about 1% of voice calls so far, so most of the chance is still ahead.
+C|Investor Day In April 2027|Twilio will hold an investor day in San Francisco on April 13th and 14th, 2027.
+C|What Analysts Worried About|Why did texting slow a little? Should profit from sales grow faster than sales? And will AI agents help or hurt the business?
+D|Jefferies|What does the 2027 outlook assume for texting compared with the other products?|The money boss said they are not going to get much more specific than that right now.|Texting is about 60% of sales and slowed a little this quarter.
+S|One straight answer: why was the beat smaller this quarter? Texting slowed from 18% to 17% growth, the money boss said, as some software partners faced tougher comparisons.
+W|Growth of 13% to 13.5% in 2026 without extra fees (said last quarter)|Now 15%|g|Better
+W|2027 operating profit of at least $1.23B (said in early 2026)|Now at least $1.35B|g|Better
+N|Sales of $1.595B to $1.605B in the last quarter of 2026
+N|15% growth in 2026 without extra fees
+N|At least 10% growth in 2027
+N|At least $1.35B of free cash in 2027
+G|2026 operating profit forecast|$1.135B to $1.155B|$1.19B to $1.2B|g
+G|Yearly growth goal|7% to 8% (2025 investor day)|At least 10% in 2027|g
+@WRB
+R|m|Revenue About Flat|W. R. Berkley sells insurance to businesses, much of it for unusual risks. Our SEC numbers show revenue of $3.74B, about the same as $3.77B a year ago.
+R|g|Record Insurance Profit|It made a third quarter record $296M from insurance itself. It paid out and spent 90.8¢ of every $1 of premiums.
+R|g|Profit Per Share $1.17|Operating earnings were $456M, or $1.17 per share. That is an 18.8% yearly return on owners' money.
+R|g|More From Investments|Investment income rose to $384M, as the core portfolio grew 12%.
+R|m|Premiums Grew Slowly|Premiums in its main insurance unit grew 4.9% to $3.6B. It wrote 11.6% less reinsurance, insurance for other insurers, on purpose.
+R|r|Paper Losses On Bonds|Rising interest rates added $800M of paper losses on its bonds. Owners' equity stayed flat at more than $9.6B.
+C|Pulling Back From Reinsurance|The boss expects reinsurance prices for property to drop 10% to 20% at the January 1st, 2027 renewals. He thinks that business will keep shrinking.
+C|Faster Quotes Win Small Clients|New technology lets it take in and quote 20% more business requests, which helps it win more small accounts.
+C|Claim Costs Calming, Except Auto|Claim cost growth is starting to calm in most lines. Commercial auto is the exception and drove most of the money added for old claims.
+C|Few Buybacks This Quarter|It bought back little stock this quarter. The boss said not to read too much into it.
+C|What Analysts Worried About|Will lower prices slow growth? Why were buybacks light? And will AI and robots change workers' comp claims?
+S|One straight answer: does Berkley still have extra capital it could return? Yes. The boss said it still has "a 10 figure number" of extra capital.
+N|Investment fund income of $10M to $15M a quarter
+N|Reinsurance falling 10% to 20% in price at January 1st, 2027, with Berkley writing less
+N|Buying longer bonds as rates rise, earning about 0.8 to 1 point more than its 4.7% yield
+G|Claims paid per $1 of premiums, leaving out storms|59.9¢ a year ago|59.5¢|g
+G|Storm losses|$79M a year ago|$86M|m
+OK|59.9|59.5% plus the 40 basis points it improved
+OK|79|$86M minus the $7M it rose
