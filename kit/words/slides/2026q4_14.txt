@@ -1,0 +1,115 @@
+@FE|2026-10-27|25|https://www.sec.gov/Archives/edgar/data/1031296/000103129626000142/ex992-3q26festrategicand.htm
+L|Where The Extra Profit Came From|Slide 7. Core profit went from $0.83 to $0.98 per share. Look at the last step: 10¢ of that 15¢ came mostly from lower income taxes. Local delivery added 7¢, and the big power lines took 6¢ away.
+L|Data Centers|Slide 14. Signed contracts are for 7.9 GW, nearly double the number at the end of 2025. The tall bar for 2036 says 27 GW. Most of that is still only talk, so watch the signed part.
+L|A New Gas Plant|Slide 5. The Maidsville plant in West Virginia would sell its power to a data center for many years. That contract is not signed yet, and the state still has to say yes. The turbines are reserved for 2030.
+L|More Power Lines|Slide 6. It wants to spend at least 25% more on big power lines than in its $19B plan. The company earns money on what it builds, so this is where growth should come from.
+L|Who Pays|Slide 11. The plan through 2030 costs $36B, with up to $2B from new shares or something similar. For extra projects, new shares could pay up to 35%. More shares make each old one a smaller piece.
+L|Asking For Higher Rates|Slide 10. New Jersey and Maryland should both decide by the middle of 2027. In New Jersey, customers would not feel it in their bills until 2028.
+OK|15|0.98 minus 0.83
+@CNP|2026-10-27|32|https://www.sec.gov/Archives/edgar/data/1130310/000110465926118963/tm2628051d1_ex99-2.htm
+L|Promises And Results|Slide 3. The left side is the 10-year plan, the right side is what happened. It raised its 2026 forecast to $1.90 to $1.92 per share by its own count. For 2027 it expects $2.07 to $2.09.
+L|From 50¢ To 53¢|Slide 4. New rates and more customers added 9¢ per share, and weather added 3¢. A tax gain from last year that did not come back took 5¢ away. So the business did better than the total shows.
+L|Houston Needs More Lines|Slide 6. The plan through 2030 grew from $34.2B to $38.7B. The extra $4.5B is for power lines that bring more electricity into Houston.
+L|How Fast Demand Could Grow|Slide 12. Big users could need about 3 GW in 2027 and about 12 GW in 2030. That is over 55% on top of today's busiest hour. It is a forecast, and some of it still needs a yes from the grid operator.
+L|New Shares|Slide 7. It plans to sell $1.6B more of new shares than before. After the part that is already sold, about $4.5B is left to sell through 2035. Each old share then becomes a smaller piece.
+L|Ohio Is Sold|Slide 14. The gas business in Ohio went for about $2.6B, or $2.4B after taxes and costs. Part of the price comes only in September 2027, and the buyer pays 6.5% interest until then.
+OK|2.6|$2,620MM on slide 14
+@WST|2026-10-29|22|https://www.sec.gov/Archives/edgar/data/105770/000010577026000118/a3q26earningsdeck-final.htm
+L|The Quarter On One Page|Slide 4. Sales grew 8.7%, and it kept 25.3¢ of every $1 as operating profit by its own count, up from 21.1¢. In nine months it had $278M of spare cash, but it spent $685M on its own shares.
+L|Price Or Volume|Slide 12. A staircase from last year's sales to this year's. Higher prices added $34M. Selling more, and more of the expensive parts, added $58M. Growth that comes mostly from volume is a good sign.
+L|Weight-Loss Drugs|Slide 5. Parts for GLP-1 drugs are now 21% of sales, if you count both halves of the company. That is the fastest growing piece, and also a lot to have in one kind of drug.
+L|The Best Part|Slide 6. High-end stoppers and seals grew 20% to $467M. They pull the whole group up: it kept 31.6¢ of every $1, and 27.1¢ a year ago.
+L|The Weak Part|Slide 7. Work for other companies shrank 7.3%, because a maker of glucose monitors left as planned. It kept 10.6¢ of every $1, down from 14.2¢, but more than three months earlier.
+L|Forecast|Slide 13. For the last three months of 2026 it expects $820M to $830M of sales. Without currency and a product it sold, that is 6% to 7% growth. This quarter it was 11.9%, so it plans for a slower end of the year.
+@ES|2026-11-04|22|https://www.sec.gov/Archives/edgar/data/13372/000110465926122703/tm2628949d1_ex99-3.htm
+L|Every Part Earned Less|Slide 7. The column on the right of the quarter is all red. Local power delivery earned 53¢ per share, down from 60¢. The big power lines earned 48¢, down from 50¢. The water business is sold and earned nothing.
+L|Asking Connecticut For Money|Slide 8. It wants $451M more a year from customers in Connecticut. Two thirds of that, $300M, is for equipment it already built or is building. The new rates should start in July 2027.
+L|The Fight About Power Lines|Slide 10. The federal regulator lets it earn 9.57% on its big power lines. Eversource asks for 11.39% from now on. At the same time it is in court about refunds for past years, due in May 2027.
+L|Less Pressure From Debt|Slide 11. Cash from the business was 15.4% of its debt by the S&P count, up from 14.2% at the end of 2025. Below 12% its rating could be cut. The sale of the water business helped.
+L|Building Plan|Slide 12. It wants to spend $26.5B from 2026 to 2030. The bars go from $5.1B this year to $5.5B in 2030. Another $1B of smart meters in Connecticut is not in the plan yet.
+L|Ten Years Of Profit|Slide 18. Profit per share, without one-time items, rose every year from $2.96 in 2016 to $4.76 in 2025. This year it expects $4.62 to $4.70. That would be the first step down in this chart.
+OK|60|$0.60 on slide 7
+OK|5.1|$5,072M on slide 12
+OK|5.5|$5,536M on slide 12
+@VICI|2026-10-28|26|https://www.sec.gov/Archives/edgar/data/1705696/000170569626000119/vici3q26financialsupplem.htm
+L|Who Pays The Rent|Page 14. The pie matters most: Caesars pays 38% of the rent and MGM 32%. Together that is 70%. If one of them gets into trouble, VICI feels it.
+L|Official Profit|Page 8. It fell to $343M from $762M a year ago. The reason is one line, $458M put aside for possible losses. No cash left the company.
+L|Cash Profit|Page 10. This is the number landlords use, and it leaves out what is only on paper. It grew to $685M from $638M. Per share it is $0.62, only 2¢ more, because there are more shares now.
+L|Debt Due Soon|Page 17. Two bonds of $750M each must be paid back in February 2027. One of them costs only 3.75% a year. The bonds it sold in August 2026 cost 5.4% and 5.75%, so replacing old debt gets more expensive.
+L|Forecast|Page 15. It expects cash profit of $2.47 to $2.48 per share in 2026. Before it said $2.45 to $2.47. A small raise, and that is how a landlord with fixed rents usually moves.
+L|Rent That Climbs|Page 19. The table shows how each rent grows. For the biggest leases it is about 2% a year or more, and with many of them it follows prices in the shops. That helps when life gets more expensive.
+OK|70|38% plus 32% on page 14
+OK|2|0.62 minus 0.60, and 2% on page 19
+@OMC|2026-10-22|34|https://www.sec.gov/Archives/edgar/data/29989/000002998926000024/a2026q3investorpresentat.htm
+L|What It Keeps|Slide 4. Three bars, one for each quarter of this year: 14.8¢, 17.8¢ and 18.2¢ of profit from every $1, by its own count. The savings from the merger show up here.
+L|Two Ways To Count Sales|Slide 13. Sales were $6.42B. Without the businesses it is selling they were $6.01B, and the same businesses made $5.60B a year ago. The second pair tells you more, because both companies are in it.
+L|Real Growth|Slide 16. Without currency, buying and selling of companies, sales grew 7.2%. Slide 32 shows the quarters before: 3.9% and then 6.1%. So it is speeding up.
+L|What Clients Buy|Slide 17. Planning and buying ad space brings in 53% of sales. Making the ads, the job people think of first, is only 16%.
+L|Cash Out, Cash In|Slide 20. It made $2.35B of spare cash in nine months and spent $3.21B on its own shares alone. All together about $2.05B more went out than came in. That can't go on for many years.
+L|Debt|Slide 21. It owes $10.2B, up from $6.3B a year ago. Of that, $2.95B came along with Interpublic, the rival it bought.
+@EIX|2026-10-30|47|https://www.sec.gov/Archives/edgar/data/92103/000082705226000075/a10eixoctober2026busines.htm
+L|The Eaton Fire|Slide 17. The most important slide says that it can't tell you the number. The company does not know yet what the fire will cost in total. It only shows where the money for claims comes from.
+L|Who Pays For A Fire|Slide 15. An example with a fire that costs $10B. Insurance pays $1B and a state fund pays $9B. If the state finds that the company was not careful, it may have to give back up to about $4.3B.
+L|Waiting For A New Law|Slide 11. California's lawmakers went home without changing the fire rules. The company wants a limit on what owners have to pay. If nothing happens in 2026, the work starts again in 2027.
+L|Safer Lines|Slide 10. Where the fire danger is high, about 90% of the local lines are now covered or under the ground. That is more than 14,880 miles, and up to 880 more are planned through 2028.
+L|Building Plan|Slide 32. The full plan grows from $7.3B in 2026 to $9.1B in 2030. The company earns money on what it builds. There is also a lower line in the chart, in case permits come late.
+L|Forecast|Slide 35. It expects $5.90 to $6.20 per share this year, $6.25 to $6.65 in 2027 and $6.74 to $7.14 in 2028. The number of shares stays the same. The cost of the Eaton fire is the big unknown.
+@COIN|2026-10-29|42|https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm
+L|A Bigger Piece Of The Market|Slide 7. The line to look at first. By its own count, Coinbase handled 10.7% of all crypto trading, up from 5.6% a year ago. It has gone up four quarters in a row.
+L|But The Market Is Quiet|Slide 20. Sales were $1.22B, down from $1.87B a year ago and $2.27B at the end of 2024. When crypto prices don't move, people trade less, and Coinbase earns less.
+L|Income Without Trading|Slide 22. Subscriptions and services are now 49% of net sales. That sounds like growth, but the amount fell to $570M from $717M a year ago. The share went up because trading fell even more.
+L|The Real Profit|Slide 24. Two rows of bars. The official profit is $719M, and most of that is because its own crypto went up in price. Without that and other special items it was $78M by its own count, down from $421M a year ago.
+L|Betting On Events|Slide 12. This business only started in 2026 and already runs at more than $200M a year. It is growing fast, but it is still small next to the $1.2B of sales in one quarter.
+L|Next Quarter|Slide 27. It expects $550M to $630M from subscriptions and services. Costs should be $1.01B to $1.16B, up from $975M. So it needs more trading to keep its profit.
+OK|2024|Q4 2024 on slide 20
+OK|719|$718.7M on slide 24 and 31
+@CFG|2026-10-16|38|https://www.sec.gov/Archives/edgar/data/759944/000075994426000206/a3q26earningspresentatio.htm
+L|The Gap Between Rates|Slide 17. This is what a bank lives from: what it earns on loans minus what it pays for money. It is 3.19% now, up from 2.77% two years ago. By the end of 2027 the bank wants 3.30% to 3.50%.
+L|The Private Bank|Slide 22. The bank for wealthy clients earned $66M, up from $35M a year ago. That is 16¢ of the $1.41 per share. Its loans about doubled in one year, to $11.7B.
+L|Bonds Lost Value|Slide 13. What each share is worth on the books fell to $35.78 from $38.29 in three months. Higher interest rates made its bonds worth less. It earned well, and still this number went down.
+L|The Savings Plan|Slide 15. The plan should bring $100M a year by the end of 2026, $225M by the end of 2027 and over $450M by the end of 2028. So most of it is still ahead.
+L|Office Buildings|Slide 12. The bank has put aside 7.6% of its office loans for losses. For all loans it is 1.47%. This tells you where the bank itself sees the danger.
+L|Next Quarter|Slide 16. It expects interest income to grow 2.5% to 3% from this quarter and fees 4% to 5%. Costs should go up only about 1%. If that works, more is left as profit.
+@BR|2026-11-03|29|https://www.sec.gov/Archives/edgar/data/1383312/000138331226000030/exhibit992earningspresen.htm
+L|Three Businesses|Slide 4. Votes and reports for shareholders are the biggest part, with $568M of steady fees, 10% more. Software for trading grew fastest, 17% to $327M. Some of that came from a company it bought.
+L|Two Kinds Of Profit|Slide 6. The official profit fell to $0.83 per share from $1.40. By its own count it rose to $1.56 from $1.51. The biggest reason for the gap is on slide 15: a digital coin it owns.
+L|The Digital Coin|Slide 15. Broadridge owns Canton coins worth $185M and shares of a related company worth $41M. It lost $40M on the coins this quarter. A year ago it had a gain. This has little to do with its real work.
+L|One-Time Jobs|Slide 10. Big votes and fights between companies and shareholders brought in $67M, down from $114M. The usual level is $66M, so this quarter was normal and last year was special.
+L|What It Keeps|Slide 11. It kept 13.8¢ of every $1 as operating profit by its own count, down from 15.8¢. Don't compare that with a whole year, where the bars have stayed near 20¢. The first quarter is much lower.
+L|Forecast|Slide 16. Nothing changed. It expects steady fees to grow 6% to 8% and profit per share 8% to 12% this fiscal year, by its own count. Steady fees grew 11% this quarter, so it has a head start.
+OK|20|20.0% and 20.5% on slide 11
+@TSN|2026-11-16|29|https://www.sec.gov/Archives/edgar/data/100493/000010049326000077/tysonfoods4q26investorpr.htm
+L|Beef Is The Problem|Slide 8. Beef lost $654M in fiscal 2026, and $275M the year before. It charged 10% more and sold 12.2% less. There are not enough cattle, so every animal costs Tyson too much.
+L|Chicken Pays The Bills|Slide 7. Chicken earned $1.86B on $17.2B of sales. It sold 2.1% more, but kept a bit less of every $1 than a year ago, 10.7¢.
+L|The Brands|Slide 6. Jimmy Dean, Hillshire Farm and Ball Park are in this group. It earned $1.33B and kept 12.9¢ of every $1, the best of the big groups. It sold almost the same amount and charged 3.6% more.
+L|Spare Cash|Slide 11. Spare cash jumped to $1.66B from $1.18B. One reason is that it spent less on its plants, $770M. Next year it wants to spend a lot more, so this number should fall.
+L|Next Year|Slide 12. It expects $1.7B to $2.15B of operating profit by its own count, about the same as this year's $1.98B. Beef should land between a loss of $300M and a profit of $100M. That wide range is the thing to watch.
+@FCNCA|2026-10-23|50|https://www.sec.gov/Archives/edgar/data/798941/000079894126000041/a3q26investorpresentatio.htm
+L|Paying Back The FDIC|Slide 23. When it bought Silicon Valley Bank, it borrowed $36B from the FDIC, a US government agency. Now $20.5B is left, and it paid $1.5B more in October. It wants to be done by the end of 2027.
+L|The Gap Between Rates|Slide 12. What it earns on loans minus what it pays for money is 3.07%, down from 3.26% a year ago. Interest income was $1.70B, 2% less than a year ago, although it has more loans.
+L|One Kind Of Loan Drives Growth|Slide 18. Loans to investment funds grew 38% in a year to $43.2B. Almost all of the bank's growth comes from there. Slide 25 says that these loans go bad much less often than others, but it is a lot in one basket.
+L|Bad Loans|Slide 24. It wrote off 0.27% of its loans, down from 0.65% a year ago. A year ago one single client cost it $82M, so the drop looks bigger than it is.
+L|The Safety Cushion|Slide 26. The bank's own money, compared with its risks, fell to 10.24% from 11.65% in one year. It bought its own shares and branches from BMO. There is less room for that now.
+L|What Comes Next|Slide 29. For the last three months of 2026 it expects $1.70B to $1.77B of interest income. It also expects to write off a bit more, 0.30% to 0.35% of its loans.
+OK|0.27|27 bps on slide 29 and 0.27% on slide 24
+OK|0.30|30 bps on slide 29
+OK|0.35|35 bps on slide 29
+OK|38|37.8% on slide 18
+@CMS|2026-10-27|19|https://www.sec.gov/Archives/edgar/data/201533/000110465926118972/tm2628313d1_ex99-2.htm
+L|Selling NorthStar|Slide 4. It sells most of its clean energy side business. More than 35% is sold or signed. After 2027 nearly all profit should come from its power and gas company. It also needs at least $500M less from outside through 2030.
+L|The Price Of That Sale|Slide 9, the small table. The official profit for nine months fell to $1.86 per share from $2.59. The company leaves out the write-off for NorthStar and says $2.95. Both numbers are true, so know which one you read.
+L|A Plan Until 2040|Slide 5. It could build for about $27B in wind, sun, batteries and gas. It also gets a fee when it buys power from others. The bars show that fee growing from $20M to about $125M a year from 2031.
+L|Rates|Slide 7. A calendar of what Michigan's regulators still have to decide. The big one is due by April 2nd, 2027: it asks for $443M more for electricity.
+L|Forecast|Slide 8. It expects $3.83 to $3.90 per share this year and $4.08 to $4.17 in 2027, by its own count. It says that it aims for the top of the range.
+L|New Shares|Slide 10. It planned to sell about $700M of new shares this year and has done about $495M. The price was about $76 a share. New shares pay for new power lines, but each old share becomes a smaller piece.
+@ENTG|2026-10-29|18|https://www.sec.gov/Archives/edgar/data/1101302/000110130226000159/entgq32026ex992.htm
+L|Eight Quarters Side By Side|Slide 10. For more than a year sales stood still near $800M. Then came $883M, and now $1.01B. The jump is new, so the next quarters must show if it lasts.
+L|Filters Did The Work|Slide 5. The part with filters and wafer boxes grew 31%, and its profit grew 80%. It kept 35.2¢ of every $1, up from 25.7¢. Chemicals and materials kept 20.9¢.
+L|A Small Extra|Slides 3 and 4. After making its products it kept 49.7¢ of every $1 in the official count and 48.9¢ in its own. The official one is higher because the US paid back $8M of import taxes. That comes only once.
+L|Cash And Debt|Slides 6 and 7. It made $224M of spare cash and used $200M of cash to pay back debt. It still owes $3.26B, down from $3.84B a year ago. That is a lot, so it is good to see it go down.
+L|Next Quarter|Slide 8. It expects sales of $1.025B to $1.055B and $1.09 to $1.17 per share in the official count. That is 2% to 5% more sales than now, after a jump of 14% this quarter.
+OK|800|between 773.2 and 823.9 on slide 10
+OK|2|1,025 against 1,005.7
+OK|5|1,055 against 1,005.7
+OK|1.025|1,025 million on slide 8
+OK|1.055|1,055 million on slide 8
