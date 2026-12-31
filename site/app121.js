@@ -33,4 +33,11 @@ const cv = document.createElement('canvas').getContext('2d');
 const hints = () => document.querySelectorAll('#app input[placeholder]').forEach(e => { if (e.dataset.h121 || !e.clientWidth || !/e\.g\./.test(e.placeholder)) return; const c = getComputedStyle(e); cv.font = c.fontWeight + ' ' + c.fontSize + ' ' + c.fontFamily;
   if (cv.measureText(e.placeholder).width <= e.clientWidth - parseFloat(c.paddingLeft) - parseFloat(c.paddingRight)) return; e.dataset.h121 = 1; const v = e.placeholder.replace(/[\s,.…(:]*e\.g\..*$/, ''); if (v.length > 3) e.placeholder = v; });
 let ht = 0; new MutationObserver(() => { if (ht) return; ht = setTimeout(() => { ht = 0; hints(); }, 350); }).observe(document.body, { childList: true, subtree: true }); hints();
+/* Large text on phones: when something on the page no longer fits the screen, step the size down a little until it does */
+const app = document.getElementById('app'); let zt = 0, zh = '';
+const fit = () => { if (!app) return; const z = app.classList.contains('r5-z2') ? 1.22 : app.classList.contains('r5-z1') ? 1.1 : 0; const k = location.hash + z;
+  if (k !== zh) { zh = k; app.style.zoom = ''; } if (!z || window.innerWidth > 640) return;
+  const over = () => [...app.querySelectorAll('.wrap')].some(w => w.clientWidth && w.scrollWidth > w.clientWidth + 2);
+  for (const q of [1.16, 1.1, 1.05, 1]) { if (!over()) break; const now = +app.style.zoom || z; if (q < now) app.style.zoom = q; } };
+new MutationObserver(() => { clearTimeout(zt); zt = setTimeout(fit, 500); }).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] }); window.addEventListener('hashchange', () => setTimeout(fit, 700));
 })();

@@ -41,7 +41,9 @@ window.pullStrip = async () => { const S = [['^GSPC', 'S&P 500'], ['^DJI', 'Dow 
   const r4 = v => v == null ? null : +(+v).toPrecision(6);
   for (const [s, n] of S) { let row = null;
     for (let k = 0; k < 3 && !row; k++) { try { const j = await fetch('https://query1.finance.yahoo.com/v8/finance/chart/' + encodeURIComponent(s) + '?range=1d&interval=5m').then(r => r.json());
-        const r = j.chart.result[0], m = r.meta, cl = (r.indicators.quote[0].close || []), pts = cl.filter(v => v != null).map(r4);
+        const r = j.chart.result[0], m = r.meta, cl = (r.indicators.quote[0].close || []), _p = cl.filter(v => v != null).map(r4); let pts = _p;
+        /* December 31st, 2026: in the futures' daily break (5 to 6 PM New York) range=1d comes back empty for gold and oil: take the last day from 5d instead */
+        if (pts.length < 10) { const j5 = await fetch('https://query1.finance.yahoo.com/v8/finance/chart/' + encodeURIComponent(s) + '?range=5d&interval=5m').then(q => q.json()), r5 = j5.chart.result[0], c5 = r5.indicators.quote[0].close || [], end = m.regularMarketTime; pts = r5.timestamp.map((x, i) => [x, c5[i]]).filter(x => x[1] != null && x[0] <= end && x[0] > end - 82800).map(x => r4(x[1])); }
         if (m.regularMarketPrice != null && m.chartPreviousClose != null) row = [s, n, r4(m.regularMarketPrice), r4(m.chartPreviousClose), new Date(m.regularMarketTime * 1000).toISOString(), pts]; } catch (e) {}
       if (!row) await new Promise(r => setTimeout(r, 1500)); }
     if (row) rows.push(row); window.__done++; }
