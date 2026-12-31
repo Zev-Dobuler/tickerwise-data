@@ -1,0 +1,95 @@
+@OWL|2026-10-29|36|https://www.sec.gov/Archives/edgar/data/1823945/000182394526000050/blueowlearningsdeck93026.htm
+L|Money It Manages|Slide 12. The total grew 12% to $330B. But the part that pays fees grew only 5%, to $192B. Watch that second number, because fees pay the bills.
+L|New Money|Slide 13. Clients put in $10.2B, less than the $11.2B of a year ago. Wealthy families brought $1.9B of it, a slower pace than the $11.4B they brought over 12 months.
+L|Lending|Slide 14. Its biggest business, loans to companies, stood still: $97.0B pays fees, and a year ago it was $97.3B. New loans were $5.2B, but a bit more than that was paid back.
+L|Money Taken Out|Slide 20. Clients took $1.1B out of its loan funds. At the end of 2025 it was $1.55B in one quarter, so fewer are leaving now.
+L|Buildings And Data Centers|Slide 15. The fastest grower. It manages $94.9B here, 27% more than a year ago.
+L|Official Profit|Slide 7. Under the standard rules it earned $20M on $807M of sales. Slide 10 shows its own number, $385M, which leaves out several costs.
+@NLY|2026-10-20|28|https://www.sec.gov/Archives/edgar/data/1043219/000104321926000078/a2026q3finsupp991.htm
+L|The Quarter On One Page|Slide 3. It lost $1.36 per share under the standard rules, after a profit of $1.06 the quarter before. Its own measure, without the price swings of its bonds, was $0.80.
+L|Why The Value Fell|Slide 10. Each share stood for $20.15 of value in June 2026 and $17.86 in September 2026. The table shows it step by step: the loss, then the $0.75 dividend.
+L|What It Owns|Slide 4. $85.3B of the $140.5B is home loan bonds with a guarantee behind them. The pile of other home loans grew fastest, to $42.5B from $29.5B a year ago.
+L|Borrowing|Slide 5. By its own count it borrowed $5.90 for every $1 of its own, up from $5.60. Much of that money must be renewed about every 30 days.
+L|If Rates Move Again|Slide 17. If interest rates jump by half a point, it expects to lose 3.7% of its value. Three months earlier the same jump would have cost 2.2%.
+OK|85.3|slide 4: $85,294,151 thousand
+OK|140.5|slide 4: $140,537,305 thousand
+OK|42.5|slide 4: $42,459,566 thousand
+OK|29.5|slide 4: $29,512,309 thousand
+OK|5.90|slide 5: economic leverage 5.9x
+OK|5.60|slide 5: economic leverage 5.6x the quarter before
+@S|2026-12-03|44|https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/sq3fy27earningspresentat.htm
+L|Sales And Subscriptions|Slide 30. Sales climbed every quarter for a year, from $258.9M to $314.7M. Yearly subscriptions reached $1.276B, up 21%.
+L|What It Keeps|Slide 31. Its adjusted profit doubled to 14.4% of sales from 6.8%. One number went the other way: after the cost of running the service it kept 77.3%, down from 78.5%.
+L|Customers Buy More|Slide 32. At the end of its last fiscal year, 65% of big customers used 3 or more of its products. Two years earlier it was 31%.
+L|Forecast|Slide 33. It expects $326M of sales next quarter, 20% more than a year ago. For the full year it expects $1.209B.
+L|The Loss Behind The Profit|Slide 40. Under the standard rules it lost $41M from its business, better than $73M a year ago. The biggest gap to its own number is $71M of pay in shares.
+OK|1.276|slide 30: $1,276 million
+@AVY|2026-10-29|17|https://www.sec.gov/Archives/edgar/data/8818/000000881826000162/ex9928k10-29x26.htm
+L|Growth Without The Noise|Slide 5. Customers stocked up early in 2026 and then used up that stock. Without this, the company thinks sales grew about 6% this quarter, not 4%.
+L|Labels And Sticky Materials|Slide 6. The bigger half sold $1.6B, up 8.5%. It kept a little less of each sale: 14.1%, more than one point lower than a year ago.
+L|Tags For Clothes And Stores|Slide 7. Sales here slipped 1.8% to $687M. Profit went the other way: it kept 10.8% of sales, up from 10.0%.
+L|Smart Tags|Slide 9. Tags that a scanner can read from a distance. Clothing and stores grew about 10%, but food and shipping together fell by a double-digit rate.
+L|Forecast|Slide 10. It expects adjusted profit of $10.10 to $10.24 per share for 2026. Most of the leftover customer stock should be used up by the end of the year, so watch the next report.
+@BAH|2026-10-23|16|https://www.sec.gov/Archives/edgar/data/1443646/000162828026066971/q2fy27bahexhibit992.htm
+L|Four Bars|Slide 5. Sales fell 3.9%, but adjusted profit per share rose 18.1% to $1.76. Spare cash dropped to $263M from $395M.
+L|Where The Money Went|Slide 6. It spent $795M on buying companies and stakes in three months, and gave $170M to shareholders.
+L|More Debt|Slides 14 and 15. Debt after cash is now 3.3 times a year of its adjusted profit. A year ago it was 2.5 times.
+L|Forecast|Slide 7. It expects sales of $11.3B to $11.6B for the year, and adjusted profit of $6.50 to $6.70 per share.
+L|Why Sales Fell|Slide 16. The company explains it in words: slow buying by the government a year ago meant new projects started late, mostly at civilian agencies. A lower tax bill helped profit.
+@DTM|2026-10-29|28|https://www.sec.gov/Archives/edgar/data/1842022/000114036126041104/ef20084510_ex99-2.htm
+L|Projects Until 2030|Slide 5. It plans about $3.4B of new projects, and 70% now has a final yes. The other 30% can still change.
+L|New Pipeline Work|Slide 6. More gas for southern Indiana, with a side line to a new power plant. It costs $275M to $325M, customers signed for 20 years, and the main part opens at the end of 2029.
+L|Forecast|Slide 10. It now expects $1.185B to $1.225B of profit before interest, taxes and wear on its pipes in 2026. The low end went up, the high end did not.
+L|Compared With Last Quarter|Slide 12. Pipelines earned $202M, a bit more. Collecting gas from wells earned $99M, down from $105M.
+L|Gas Flowing|Slide 14. The Northeast carried 15% more gas than a year ago, but less than in the three quarters before. Producers are holding gas back, so it expects lower amounts at the end of 2026.
+OK|1.185|slide 10: $1,185 million
+OK|1.225|slide 10: $1,225 million
+@PNFP|2026-10-21|37|https://www.sec.gov/Archives/edgar/data/2082866/000208286626000087/pnfp_09302026xex992filin.htm
+L|Hiring Bankers|Slide 8. This is its growth plan: hire bankers who bring their clients along. It hired 222 so far in 2026, 89% of the goal for the year.
+L|Earned On Loans|Slide 15. Income from interest rose 3% to $986M. But it earned 3.40% on its money, down from 3.53% at the start of the year, because deposits cost more.
+L|Other Income|Slide 16. Up 32% in one quarter. A big part came from BHG, a lender it partly owns, which doubled to $48M, and a $23M gain that will not repeat.
+L|Bad Loans|Slide 18. It wrote off 0.23% of its loans, about the same all year. It put a little more aside, in case the economy gets worse.
+L|Safety Cushion|Slide 19. Its own money covers 10.01% of its loans and other risks. The goal is 10.25%, and it does not expect to buy back shares in 2026.
+L|Forecast|Slide 22. It expects $91B to $93B of loans at the end of 2026, near the high end, and adjusted sales of $5.0B to $5.2B, above the middle.
+@CG|2026-11-05|39|https://www.sec.gov/Archives/edgar/data/1527166/000152716626000049/cg202609308-kexx992edgar.htm
+L|Its Own Profit Measure|Slide 8. $433M this quarter, up from $368M a year ago. The bars jump up and down, because part of it only comes when investments are sold.
+L|Profit From Fees|Slide 9. The steady part went down: $293M, 6% less than a year ago. It still kept 47¢ of every $1 of fees.
+L|Profit Still To Come|Slide 10. If everything were sold today, its share would be $2.1B. At the end of 2025 it was $2.9B. Some was paid out, and some funds lost value.
+L|Funds Doing Well Enough|Slide 12. Carlyle only gets a share of the profit when a fund does well enough. That is true for 67% of the money, down from 79% a year ago.
+L|Fees Next|Slide 13. $330B pays fees, 1% less than a year ago. Another $28B is promised and will pay later, up from $19B.
+@PNW|2026-11-03|31|https://www.sec.gov/Archives/edgar/data/7286/000076462226000051/q3_2026xearningsxfinal.htm
+L|From Last Year To This Year|Slide 3. Profit per share went from $3.39 to $3.49. People and businesses used more power, which added $0.35. More shares took away $0.07.
+L|Forecast|Slide 4. It expects $5.05 to $5.25 per share for 2026, if the weather is normal for the rest of the year.
+L|Higher Bills|Slides 13 and 16. The most important slides. It asked for higher prices, about 14.69% more for customers. The state's own staff suggested 10.22%. The company expected the decision in December 2026.
+L|Big New Customers|Slide 20. Factories, data centers and others have signed up for 5.8 GW, and about 4.9 GW of that still needs power. The most Arizona Public Service ever had to deliver in 2026 was 9.2 GW.
+L|Paying For It|Slide 9. It plans $1.0B to $1.2B of new shares from 2026 to 2028, and about $920M is already priced. New shares mean profit is split among more owners.
+@SEIC|2026-10-21|13|https://www.sec.gov/Archives/edgar/data/350894/000035089426000051/q32026seicearningspresen.htm
+L|Profit Per Share, Step By Step|Slide 4. It went from $1.30 to $1.38 in a year. Every business helped or stood still, and then a $33M charge for a canceled purchase took a big bite.
+L|The Four Businesses|Slide 5. Banks brought in 11% more and their profit rose 38%. Only the business for big institutions shrank, by 2%.
+L|New Sales|Slide 7. $47M of new business this quarter. The first nine months of 2026 already beat its best full year ever.
+L|Client Money|Slide 8. It looks after $1,458B for others, up 16% in a year. The money it invests itself, $606B, did not grow in the last three months.
+L|Buybacks|Slide 9. It bought back $215M of its own shares and has $400M of cash. It expects to buy a similar amount next quarter.
+OK|458|slide 8: $1,458 billion
+@ALLY|2026-10-20|29|https://www.sec.gov/Archives/edgar/data/40729/000119312526425698/d116845dex992.htm
+L|Late Payments|Slide 9. Look here first. 4.96% of car loans were at least 30 days late, and it wrote off 1.89%. Both are a hair above a year ago, after four quarters of getting better.
+L|Car Loans|Slide 10. New loans rose 10% to $12.9B. Profit from cars still fell by $84M to $337M, because it put more aside for loans that may go bad.
+L|Earned On Its Money|Slide 7. It earns 3.66% after paying for deposits, up from 3.55% a year ago. Deposits got cheaper: 3.12%, down from 3.50%.
+L|Loans To Companies|Slide 12. The small, very profitable part. Loans grew to $15.8B from $11.3B in one year. When something grows this fast, watch the bad loans.
+L|Forecast|Slide 13. It expects to write off 1.8% to 2.0% of its car loans in 2026 and says it is heading for the middle. Costs should stay flat or rise 1%.
+@ASTS|2026-11-09|15|https://www.sec.gov/Archives/edgar/data/1780312/000119312526453758/asts-ex99_2.htm
+L|The Quarter On One Page|Slide 3. Sales of $42.3M next to $3.2B of cash. It is still building, so the cash matters more than the sales for now.
+L|First Service|Slide 5. It promised phone service in five countries before the end of 2026, but service that comes and goes, not all day long. Watch if it really started.
+L|Building Satellites|Slide 7. The goal is six satellites a month in December 2026, with its own new chip inside from number 34 on.
+L|Launches|Slide 10. The slide that matters most. It wants about 45 satellites in space by the middle of 2027. Three were waiting for a SpaceX date, and three more were due to ship in November 2026.
+L|Its Own Rocket|Slide 11. It plans a rocket that can be used again, with a first flight at the end of 2028. The company says this gives it more control over when its satellites fly.
+L|Money Going Out|Slide 13. Daily costs, by its own count, rose to $133.6M from $119.1M in three months. Spending on satellites and buildings fell to $310.4M from $610.4M.
+OK|133.6|chart on slide 13
+OK|119.1|chart on slide 13
+OK|310.4|chart on slide 13
+OK|610.4|chart on slide 13
+@AAL|2026-10-22|16|https://www.sec.gov/Archives/edgar/data/4515/000000620126000064/earningspresentation.htm
+L|Results|Slide 3. Sales grew 19.3%, but fuel cost $1.9B more. So a strong quarter for tickets still ended in a loss of $0.41 per share.
+L|Better Seats|Slide 7. The roomier seats brought in 22.9% more. They are about 30% of the seats and roughly half of the ticket money.
+L|Loyalty|Slide 8. New sign-ups for its miles program rose 27.4%, and spending on its credit cards rose nearly 10%. New York, Los Angeles and Chicago grew fastest.
+L|Debt|Slide 9. After cash it owes $28.1B, down from $35.1B at the end of 2023. This is the good news in the deck.
+L|Forecast|Slide 10. It expects to lose $0.50 to $1.10 per share next quarter, even with about 20% more sales. It counts on fuel at about $4.70 a gallon, so watch the oil price.
