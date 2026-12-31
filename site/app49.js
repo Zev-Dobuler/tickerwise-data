@@ -195,7 +195,7 @@ function render() {
   $$('#gl-c button').forEach(b => b.onclick = () => { CAT = b.dataset.c; $$('#gl-c button').forEach(x => x.classList.toggle('on', x === b)); list(); });
   const t = location.hash.split('/')[2]; if (t) { const el = $('#t-' + t); if (el) { el.classList.add('hit'); setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'start' }), 150); } }
 }
-function foot() { const f = $('footer.foot'); if (!f) return; $$('a[href="#/method#glossary"]', f).forEach(a => { a.href = '#/glossary'; }); }
+function foot() { const f = $('footer.foot'); if (!f) return; $$('a[href="#/glossary"]', f).forEach(a => { a.href = '#/glossary'; }); }
 foot(); new MutationObserver(foot).observe(document.body, { childList: true });
 const on = () => ROUTES.includes(location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0]);
 window.addEventListener('hashchange', () => { if (on()) { render(); if (!location.hash.split('/')[2]) window.scrollTo(0, 0); } });
