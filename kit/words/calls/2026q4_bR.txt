@@ -42,7 +42,7 @@ G|Spare cash forecast for 2026|$450M|$350M to $400M|r
 G|Sales of the quarter, against a year ago|$0.71B|$0.91B|g
 @CIEN
 R|g|Sales Up 33% In The Quarter|Ciena makes the gear that sends data through fiber optic cables, between cities and between data centers. Sales were $1.80B, against $1.35B a year ago.
-R|g|A Year Far Above Plan|Sales for the year that ended in October were $6.5 billion, up 30%. At the start of the year it expected 17%.
+R|g|A Year Far Above Plan|Sales for the year that ended in October were $6.5 billion, up 36%. At the start of the year it expected 17%.
 R|g|A Record Pile Of Orders|It ended the year with nearly $11 billion of orders still to deliver. That is more than the $10 billion it had expected.
 R|m|A Write-Off Hit The Quarter|It wrote off old parts it no longer expects to use, so it kept only 41.5¢ of every $1 after making its products, below its own forecast. The charge cost $0.34 per share.
 R|g|Profit Per Share Up 164%|By its own count it earned $6.98 per share for the year. It also had $684 million of spare cash and spent $450 million buying back its own shares.
@@ -105,7 +105,7 @@ G|Sales of the quarter, against a year ago|$6.80B|$8.49B|g
 @IRM
 R|g|Sales Up 13%|Iron Mountain stores paper records, runs data centers and wipes and resells old computers. Sales were $1.99B.
 R|g|Data Centers Up 34%|It rented out a record 102 MW of data center space. Signed rent still to start reached $575M.
-R|g|Old Computers Boom|Its business that wipes and resells old company computers grew more than 60%. It now expects it to pass $1 billion of sales this year.
+R|g|Old Computers Boom|Its business that wipes and resells old computers grew 43%, and the part that works for big companies more than 60%. It now expects the whole business to pass $1 billion of sales this year.
 R|g|Boxes Still Grow|The old storage business grew a little, on track for its 38th year in a row of growth.
 R|m|Small Profit Under Official Rules|Under official accounting rules it kept $0.12B of profit on $1.99B of sales. Its own cash measure looks much better.
 R|g|Dividend Up 15%|The quarterly dividend rises to $0.993 per share from January 2027.
@@ -118,7 +118,7 @@ N|About $2.03B of sales next quarter
 N|Cash profit for owners of $5.94 to $6.00 per share in 2026, by its own count
 N|Computer recycling up 25% in 2027, at flat prices
 N|Data center sales of $1.3B or more in 2027
-G|Computer recycling growth, goal at the start of 2026 and this quarter|25%|more than 60%|g
+G|Computer recycling for big companies, goal at the start of 2026 and this quarter|25%|more than 60%|g
 G|Sales of the quarter, against a year ago|$1.75B|$1.99B|g
 @MTD
 R|g|Sales Up 6% To $1.1B|Mettler-Toledo makes lab scales, pipettes and machines that check food and medicine in factories. Lab and factory sales both grew 6% without currencies.

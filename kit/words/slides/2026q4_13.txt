@@ -1,0 +1,96 @@
+@NU|2026-11-12|37|https://www.sec.gov/Archives/edgar/data/1691493/000129281426005275/nu20261112_6k.htm
+L|How The Machine Works|Slide 6. Four years in five small charts. Nu went from 70 million to 143 million customers, and each active one now brings in about $18 a month, up from $8. Running costs fell to 19¢ of every $1, from 49¢.
+L|Loans Keep Growing|Slide 12. People and companies owe Nu $41.6B, 33% more than a year ago without currency swings. Loans without collateral grew fastest, up 39%. They pay Nu well, but they are also the first to go bad in hard times.
+L|What It Earns On Loans|Slide 14. The bars pointing up are what it earns on interest after paying for deposits, $3.9B this quarter. The ones pointing down are the cost of loans that go bad, $1.8B. So bad loans eat almost half of it.
+L|Late Payments|Slide 16. The slide to look at twice. Loans more than 90 days late rose to 7.3%, the highest in this chart. Counting only the loans that earn interest it is 12.1%, up from 11.0% in March, though still below the 13.3% of late 2023.
+L|Against Other Banks|Slide 19. Credit cards in Brazil only. Among people with small incomes, 9.2% of Nu's card debt is more than 90 days late, and at the big banks it is 14.7%. Among people with high incomes the big banks do better, 4.5% against 5.7%.
+L|Beyond Latin America|Slide 10. Nu opened in the US on September 10th, 2026 and already has customers in all 50 states. The slide doesn't say how many or what it costs, so that is the question for next time.
+@CIEN|2026-12-10|30|https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9922026q4earningsprese.htm
+L|How Big It Could Get|Slide 8. Ciena thinks its market grows from $27B in 2026 to about $52B in 2029. Look at the top block: $12B for links inside data centers, where it is only starting. It is a forecast and not signed orders.
+L|Promise And Result|Slide 15. Two columns, what it promised in September 2025 and what happened. It promised $5.7B of sales and made $6.5B. Profit from running the business was 19.6¢ of every $1, and the plan was 15¢ to 16¢.
+L|One Weak Spot|Slide 17. It kept 41.5¢ of every $1 after making its products, down from 46.4¢ three months earlier. Most of that is a write-off of old parts. The next report should show if it really was a one-time thing.
+L|Cash|Slide 18. Spare cash was $195M this quarter, 40% less than a year ago, although sales grew 33%. Debt minus cash rose to $639M from $182M.
+L|Next Year|Slide 20. It expects about $8.6B of sales in the new fiscal year, give or take $200M. That is about a third more. It also wants to keep 27¢ of every $1 as operating profit, up from 19.6¢.
+L|Who Buys|Slide 23. The big cloud companies now bring in 53% of sales, up from 42% a year ago. That is where the growth comes from. It also means that a few very large customers decide how good the year gets.
+OK|27|the bar for 2026 on slide 8 (picture)
+OK|52|the bar for 2029 on slide 8 (picture)
+OK|12|the top block for 2029 on slide 8 (picture)
+OK|53|cloud share, chart on slide 23 (picture)
+OK|42|cloud share a year ago, chart on slide 23 (picture)
+@EL|2026-11-04|69|https://www.sec.gov/Archives/edgar/data/1001250/000100125026000066/a992beautyreimagined_tur.htm
+L|Every Region Grew|Page 4. These slides are from its investor day in Shanghai, two days after the report. Sales grew in every region for the second quarter in a row, without currency swings. Mainland China sped up to 9% from 7%, and the Americas slowed to 4% from 5%.
+L|A Better Forecast|Page 9. For the fiscal year that ends in June 2027 it now expects sales to grow 4% to 5.5% without currency swings. Before it said 3% to 5%. Profit per share should grow 28% to 38% by its own count.
+L|Where Each $1 Goes|Page 11. A bar that shows how $1 of sales was spent last fiscal year. About 37¢ went to what customers see, such as ads. That is more than the 25¢ it cost to make the products. Only 11¢ was left as operating profit, by its own count.
+L|What It Keeps After Making Products|Page 12. It went from 71.7¢ of every $1 to 75.5¢ in two years. The goal for fiscal 2030 is 76¢ to 78¢. So most of that climb is already done, and the rest must come from spending less elsewhere.
+L|The 2030 Goal|Page 13. Operating profit should reach 16.5¢ to 18.5¢ of every $1 by fiscal 2030, up from 11.2¢ last year. The same page shows its tax rate falling to 30% or less, from 35.7%. Both are goals, and nobody can promise them.
+OK|37|36.6¢ on page 11, rounded
+OK|25|24.5¢ on page 11, rounded
+OK|69|17 pages with 4 slides and one with 1
+@IRM|2026-11-05|25|https://www.sec.gov/Archives/edgar/data/1020569/000102056926000081/q32026earningspresentati.htm
+L|New Businesses Pull It Along|Slide 6. Data centers, digital work and reselling old computers should make up 34% of sales in 2026, up from 24% in 2024. They grow about 37% this year, and the rest grows about 7%.
+L|The Paper Boxes|Slide 9. The old business still brings in most of the money, $5.3B in 2025. A box stays for about 15 years on average, so this income is very steady. It pays for the new projects.
+L|Data Centers|Slide 10. The chart on the right matters most. Data center sales went from $0.3B in 2021 to about $1.1B this year. Contracts it has already signed are enough for about $1.7B a year, once everything is built.
+L|Two Kinds Of Profit|Slide 13. The official profit was $129M. Its own cash count, which leaves out wear on buildings, was $458M. Both are on this slide, so you can see how far apart they are.
+L|Full Year Forecast|Slide 14. It now expects sales of $7.95B to $8.02B in 2026, about 16% more. The cash profit for owners, by its own count, should be $5.94 to $6.00 per share, about 15% more.
+L|Debt|Slide 15. It owes 4.8 times what it earns in a year before interest, taxes and wear. Its own target is 4.5 to 5.5 times. Building data centers costs a lot, so watch if this number goes up.
+OK|0.3|bar for 2021 in the chart on slide 10 (picture)
+OK|1.1|bar for 2026 in the chart on slide 10 (picture)
+@WTW|2026-10-29|40|https://www.sec.gov/Archives/edgar/data/1140536/000117184326006942/exh_992.htm
+L|The Official Count|Slide 5. Sales rose 8%, but official profit rose only 1%. It kept 17.4¢ of every $1 as operating profit, down from 18.3¢. On slide 6, by its own count, the same number went up to 21.9¢.
+L|Health, Pensions And Pay|Slide 8. Its biggest group. Advice on pay grew 9% and health plans 6%. Pension work slowed to 2% from 5%, and running benefits for employers shrank 2%.
+L|Insurance|Slide 9. Selling insurance to companies grew 5%, a little less than the 6% of a year ago. This group kept 19.8¢ of every $1, up from 18.8¢.
+L|The AI Plan|Slide 10. It is spending about $650M through 2028 to do more work with AI. That should save about $400M a year. So far it has saved $18M a year, so nearly all of it is still ahead.
+L|The 2028 Goal|Slide 23. A staircase from 25.2¢ of operating profit per $1 in 2025 to about 30¢ in 2028. The biggest step comes from the AI plan. If the plan is late, so is the goal.
+L|Cash And Debt|Slide 11. Cash fell to $1.9B from $3.1B at the end of 2025, and debt rose a little to $6.5B. It bought other companies and its own shares in that time.
+@PCG|2026-10-22|41|https://www.sec.gov/Archives/edgar/data/75488/000100498026000056/q326earningspresentation.htm
+L|Forecast|Slide 3. By its own count it expects $1.64 to $1.66 per share this year and $1.78 to $1.82 in 2027. It also says it needs no money from new shares through 2030. That is good for owners, because new shares make each old one a smaller piece.
+L|Fewer Fires|Slide 5. How often its equipment starts a fire on dangerous days, adjusted for the weather. The bars fell 74% since 2017. This is the most important chart for PG&E, because one big fire can cost billions.
+L|Data Centers In Line|Slide 6. Projects for 12,870 megawatts want power from it. That sounds huge, but only 240 are being built. Most are still in the first step, with an application and early planning.
+L|The Gray Bars|Slide 9. It plans to build for $12.4B in 2026 and for $11.4B in 2027. The bars for 2028 to 2030 are gray, because it took that forecast back. New homes, new solar and wind projects and some big customers may have to wait.
+L|Lower Running Costs|Slide 11. It cut the cost of running the company by 5.5% in 2023, 4% in 2024 and 2.5% in 2025. The goal is 2% a year, so it beat it each time, but by less and less.
+OK|5.5|5½% on slide 11
+OK|2.5|2½% on slide 11
+@RJF|2026-10-28|25|https://www.sec.gov/Archives/edgar/data/720005/000072000526000080/rjf0930q426presentation.htm
+L|Who Earns The Money|Slide 7. Advice for private clients brought in $3.06B of the $4.27B. Managing money grew fastest, with 30% more revenue. The bank earned 13% less before tax than three months ago.
+L|Clients' Cash|Slide 9. Clients keep $58B in cash with it, and Raymond James earns on that. It is only 3.4% of what they own there, down from 3.7%. When clients move cash into stocks or funds, this income shrinks.
+L|What It Earns On Interest|Slide 10. The line goes down: 2.60% now, 2.71% a year ago. Interest income still grew a little, because it made more loans. Watch if the line stops falling.
+L|Pay Is The Big Cost|Slide 11. 65¢ of every $1 of revenue goes to its people. That is normal for a company that lives from its advisors, and it means pay moves up and down with revenue.
+L|Buybacks Almost Stopped|Slide 14. It bought back only $50M of its own shares this quarter. In each of the three quarters before it was $400M. It may still buy back $1.05B more.
+OK|58|$58.0B on slide 9
+@DTE|2026-11-05|27|https://www.sec.gov/Archives/edgar/data/28385/000093634026000166/q326presentationfinal8k.htm
+L|A Flat Year, Then Faster|Slide 4. It is selling Vantage, the part that makes gas from waste. So 2027 starts at $7.59 to $7.73 per share, the same as this year. After that it wants to grow more than 9% a year through 2031. The old plan was 6% to 8%.
+L|A Bigger Building Plan|Slide 5. It wants to build for about $44B in the next five years, almost 30% more than in the plan before. Utilities earn money on what they build, so this is where the growth should come from.
+L|Selling Vantage|Slide 6. The buyers are investors advised by J.P. Morgan, and the price is about $3B. The sale should close in the first half of 2027. The money goes into power lines and plants, so it has to borrow less.
+L|Data Centers|Slide 18. Oracle signed for 1.4 gigawatts and Google for 1.0. Another 5 to 6 are being discussed and are not in the plan. It hopes to sign one more deal by the end of 2026.
+L|Power Bills|Slide 9. Bills for homes rose 12.5% from 2021 to 2026. In the whole country they rose 29.4%. Bills that rise slowly make it easier to get a yes for new projects.
+L|New Shares|Slide 11. To pay for all this it plans to sell about $1B of new shares each year from 2027 to 2031. Each old share then becomes a smaller piece of the company. The dividend goes up 7% in 2027.
+@NTRS|2026-10-21|16|https://www.sec.gov/Archives/edgar/data/73124/000007312426000063/q32026presentationmateri.htm
+L|The Quarter On One Page|Slide 4. Profit was $642.9M, 40% more than a year ago and 19% less than three months ago. The quarter before had a big one-time gain from Visa shares, so the drop looks worse than it is.
+L|Rich Families|Slide 5. It looks after $536B for wealthy clients, and earned $392M from them before tax. Be careful with that number: $34M of it came once, from selling a small business.
+L|Work For Big Investors|Slide 6. Profit before tax jumped 38% to $405M. It now keeps 30¢ of every $1 here, up from 25¢ a year ago. This was the weaker half, so that is good to see.
+L|Interest Income|Slide 7. It earned $679M on interest, 14% more than a year ago but 1% less than last quarter. Clients kept less cash there than in spring.
+L|What Comes Next|Slide 10. For the last three months of 2026 it expects revenue to grow 6% to 7% and interest income 8% to 9%. Both are slower than this quarter.
+@CTSH|2026-10-29|21|https://www.sec.gov/Archives/edgar/data/1058290/000105829026000039/exhibit9939302026.htm
+L|Where Growth Comes From|Slide 2 and slide 6, the small print. Of its 4.6% growth, about 2.1 points came from companies it bought. About 1.9 points came from reselling products of others. Its own work grew much less.
+L|Banks And Insurers|Slide 8. The strongest part, and the bars show it: growth went from 5.6% in early 2025 to 12.0% now. It is also the biggest part, with $1.77B of sales.
+L|Health Care|Slide 7. This one stopped. Sales were $1.59B, 1.1% less than a year ago, after growing 10.9% in early 2025.
+L|New Deals|Slide 11. It signed $28.7B of deals in 12 months, 4% more. But the bars have gone down for two quarters, and this quarter alone was 7% below a year ago. New deals are the sales of tomorrow.
+L|Forecast|Slide 4. It expects sales of $22.05B to $22.14B in 2026. For the last three months it expects 3.0% to 4.5% growth, and about 2 points of that come from companies it bought.
+L|Cash And Debt|Slide 13. Debt rose to $1.55B from $584M a year ago, and cash fell to $1.55B from $2.35B. It used the money to buy companies and its own shares.
+OK|2.1|210 basis points on slide 2
+OK|1.9|190 basis points on slide 6
+@EXPE|2026-11-04|24|https://www.sec.gov/Archives/edgar/data/1324424/000132442426000059/earningspresentation-q32.htm
+L|Nights Booked|Slide 5. People booked 115.7M nights, 7% more. The rest of the world grew fastest. The U.S. grew more slowly, and Europe slowest of all. An average night costs $215.
+L|Its Own Websites|Slide 7. Bookings grew 7% to $22.9B. It now keeps 43.5¢ of every $1 before interest, taxes and some costs, up from 40.7¢. One reason is on slide 9: it spends less on ads for each booking.
+L|Booking For Other Companies|Slide 8. Bookings for banks, airlines and other travel sites grew 19% to $11.1B. But it keeps less here than before, 27.5¢ of every $1 and 28.9¢ a year ago, because of the mix of partners and a company it bought.
+L|Slower Winter Ahead|Slide 12. It expects bookings to grow only 3.3% to 5.2% in the last three months of 2026, after 11% this quarter. Check this one first in the next report.
+L|Cash And Fewer Shares|Slide 11. It bought back $1.7B of its own shares in 12 months and paid $0.2B in dividends. There are 4% fewer shares than a year ago, so each one gets a bigger piece of the profit.
+@MTB|2026-10-16|30|https://www.sec.gov/Archives/edgar/data/36270/000003627026000057/a3q26earningspresentatio.htm
+L|Loans|Slide 12. Loans grew $2.6B in three months to $143.3B on average. Most of it, $1.6B, was for buildings, mainly apartments and health care. Those loans had been shrinking until early 2026, so this is a turn.
+L|The Price Of Deposits|Slide 14. Customers left more money, $166.8B on average. But the bank now pays 2.05% on accounts that earn interest, up from 1.95%. Money in accounts without interest went down again.
+L|Costs|Slide 16. Costs rose 3% in three months. The line that jumps out is software and computers: $173M, 25% more than a year ago.
+L|Loans That Go Bad|Slide 17. It wrote off $127M, up from $80M three months ago, but less than the $146M of a year ago. Loans that stopped paying rose to $1.3B from $1.2B. Still low, but look here first next time.
+L|Loans To Watch|Slide 18. Loans to companies that the bank worries about grew to $6.1B, after falling for a year from $7.8B. Most of the rise is one loan to a company that leases cars. Of those that still pay interest, 97% are paid on time.
+L|Next Quarter|Slide 22. It expects $1.83B to $1.85B from interest, a little more than now, and costs of $1.39B to $1.41B. It also expects to write off 0.35% to 0.40% of its loans a year.
+OK|1.3|$1,298 million on slide 17
+OK|1.2|$1,208 million on slide 17
