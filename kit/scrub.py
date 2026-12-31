@@ -100,6 +100,7 @@ def fix(o, key=None, tk=None):
         return res
     if isinstance(o, str):
         if bad_host(o): STATS['url'] += 1; return ''
+        if re.fullmatch(r'(?i)\s*(kalshi|polymarket)(\s*(\+|and|&|,|/)\s*(kalshi|polymarket))?\s*', o): STATS['pub'] += 1; return 'prediction market'
         m = re.fullmatch(r'(?i)(.+?)\s+via\s+(?:the\s+)?' + N + r'(?:\.com)?', o.strip())
         if m and not NRX.search(m.group(1)): STATS['pub'] += 1; return m.group(1)
         if name_only(o): STATS['pub'] += 1; return ''
