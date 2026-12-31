@@ -759,3 +759,9 @@ Zev: "very boxy, I don't like it ... lines with a circle for each quarter, perce
 - **app121.js:** phone layout repairs, a shorter search hint, search hints that lose their "e.g." part when they don't fit, and large text (the A button) on phones: rows that must sit side by side keep the normal size, and the page steps its size down when something would not fit.
 - Sizes in app121 are in rem on purpose: app5 adds 4 px to every px font on phones.
 - **Market strip:** on December 30th Yahoo sent no 5-minute points for gold and oil, so their small charts were empty. pullStrip in kit/ix.js now falls back to hourly points for the last day.
+
+## December 31st, 2026: Share Count (AMD and NVDA only, waiting for Zev's yes)
+- `site/app122.js`: (1) a "Share Count: Is Your Slice Growing Or Shrinking?" panel at the end of the stock page's "Valuation & Cash Flow by Quarter" card; (2) a "Share Count" tab in Compare Over Time (app119), shown only when every compared stock is in `ON`. Bundle order: 120, 122, 119.
+- Data: `fin/<T>.json` diluted shares. The file's Q4 is the full-year average, so Q4 = 4 x year minus the other three quarters.
+- The explanation under the chart is written by `explain()` from the stock's own numbers: fewer / same / more shares, buybacks against staff stock, one big deal (`DEAL`, each checked in a filing), and "why the line starts in ..." for a stock whose count jumped more than 60% in a year (usually a new listing; the line starts after it).
+- **Rollout, only after Zev approves:** make `on()` true for every stock with a fin file, check every jump over 60% for a real deal and add it to `DEAL`, use company names in `NM`, and add the same tab to Portfolio and Watchlist Over Time (the change-together rule).
