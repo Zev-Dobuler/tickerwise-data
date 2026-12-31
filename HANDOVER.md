@@ -758,4 +758,4 @@ Zev: "very boxy, I don't like it ... lines with a circle for each quarter, perce
 - **Analyst counts (AN[t][3..7]):** they left the public data on December 30th, and every Analysts tab said "null Of null Say Buy". app25.js now counts them from our own list of each firm's latest rating (TWRATS), only when asked for. The owner's sealed values still overwrite them.
 - **app121.js:** phone layout repairs, a shorter search hint, search hints that lose their "e.g." part when they don't fit, and large text (the A button) on phones: rows that must sit side by side keep the normal size, and the page steps its size down when something would not fit.
 - Sizes in app121 are in rem on purpose: app5 adds 4 px to every px font on phones.
-- **Market strip:** in the futures' daily break (5 to 6 PM New York) Yahoo sends no intraday points for gold and oil; pullStrip in kit/ix.js now takes them from the 5-day series.
+- **Market strip:** on December 30th Yahoo sent no 5-minute points for gold and oil, so their small charts were empty. pullStrip in kit/ix.js now falls back to hourly points for the last day.
