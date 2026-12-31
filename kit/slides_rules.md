@@ -8,3 +8,11 @@ Zev approved this on December 29th, 2026 for the 106 companies whose slides are 
 
 **Format:** `@T|date|number of slides|link`, then 4 to 6 lines `L|name of the slide|text`. Each text starts with "Slide 6." and says in 2 or 3 short sentences what it shows, the one number that matters, and what to watch. Choose the slides that tell the story: forecast, the biggest business, profit, cash, something to worry about. Same plain words as in kit/calls_rules.md, no long dashes. Our own words only; never copy a slide or its picture to the site.
 Then `python3 kit/calls.py slides kit/words/slides/<file>`, publish, look at one page.
+
+**Notes from the run of December 31st, 2026 (no cloud browser in that session):** WebSearch limited to the company's own site finds the deck link, and the page reader returns the text of a PDF but no pictures and often no page breaks. Slide numbers can then be off by one: check them against the call (MA, GE and RTX say "turning to slide 6"). Decks found but not written, because the slide numbers or the number of slides were not certain or the file could not be opened; they need a browser that shows the pages:
+- GOOGL https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/2026q3-alphabet-earnings-slides.pdf
+- PLTR https://investors.palantir.com/files/Palantir%20-%20Q3%202026%20Business%20Update.pdf
+- JNJ https://s203.q4cdn.com/636242992/files/content_files/JNJ-Earnings-Presentation-Q3-2026-Final.pdf
+- PANW https://investors.paloaltonetworks.com/static-files/633a3ac1-9b2a-4ab6-b12e-ae2ad9e74006
+- XOM https://investor.exxonmobil.com/earnings (link "Presentation"), MRK https://www.merck.com/investor-relations/financial-information/ (3Q26 Merck Earnings Presentation), INTC https://www.intc.com/news-events/ir-calendar/detail/20261029-q3-2026-intel-corporation-earnings-conference-call (Earnings Presentation)
+- Not checked to the end: AAPL, SPCX. No earnings slides on their own pages: KO, AVGO (only a general company overview), ABBV.

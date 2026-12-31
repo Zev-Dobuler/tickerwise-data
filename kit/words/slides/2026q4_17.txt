@@ -1,0 +1,38 @@
+@MU|2026-12-17|43|https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1-27-Earnings-Deck.pdf
+L|Phones And PCs|Slide 13. The weak spot. Phone sales should fall by a high teens percentage in 2026, and PCs by a bit more than 10% in both 2026 and 2027. Those devices need memory chips too.
+L|Two Kinds Of Chips|Slide 22. Chips that computers work with brought in $46.5B, and storage chips $16.6B. Storage grew only because of price: Micron shipped slightly fewer of them, but for over 20% more money each than three months ago.
+L|Who Buys|Slide 23. Look at the line Core Data Center: sales of $20.9B, against $2.4B a year ago. It keeps 90¢ of every $1 there after making the chips.
+L|Cash|Slide 27. The business brought in $48.25B in three months. New factories and machines cost $11.73B of it, and $36.52B was left over.
+L|Buying Its Own Shares|Slide 28. After that quarter ended, it bought back about $19B of its own shares. It may still buy for about $52B more.
+L|Next Quarter|Slide 29. The forecast: sales of $68B, give or take $1.5B, and $43.50 per share by its own count, give or take $1.00. It expects to keep about 87¢ of every $1, the same as now.
+@CSCO|2026-11-12|29|https://s21.q4cdn.com/812015656/files/doc_earnings/2027/q1/presentation/Q1-27-Earnings-Slides.pdf
+L|The AI Giants|Slide 12. The bar for this fiscal year stands at $9B of sales to the companies with the biggest data centers. Three months earlier Cisco still expected about $7.5B.
+L|Sales By Product|Slide 15. Network equipment brought in $11.1B, up 43%, so it carries almost all the growth. Security grew 7% and service only 1%.
+L|New Orders|Slide 17. Internet and cloud companies ordered 47% more. Ordinary companies ordered 15% more and governments 13%, so the growth depends a lot on a few big buyers.
+L|The Official Count|Slide 18. After making its products it kept 63.7¢ of every $1, down from 65.5¢ a year ago. After all running costs it kept more: 30.2¢, up from 22.6¢.
+L|Parts It Must Pay For|Slide 20. The page to watch. Cisco has promised to buy parts for $21.9B, up from $8.3B a year ago, and it has $6.4B of goods in stock. That is good if sales keep growing, and expensive if they stop.
+L|Next Quarter|Slide 23. The forecast: sales of $18.0B to $18.2B, and $1.34 to $1.36 per share by its own count. That is a little less than this quarter.
+@CVX|2026-10-30|29|https://chevroncorp.gcs-web.com/static-files/01bc23b1-43e8-4c09-9e47-6e24614391ce
+L|Venezuela|Slide 4. The plan is about 600,000 barrels a day by 2031, for less than $20 a barrel. The promised return is worked out with oil at $70. In this quarter oil cost about $97.
+L|The Quarter On One Page|Slide 8. Profit of $9.9B, and $16.0B of cash from the business. Its debt, minus its cash, equals less than half of the cash it brings in during a year.
+L|Where The Cash Went|Slide 10. Owners got $6.0B, through dividends and buybacks. The cash left after investments was $14.2B by its own count.
+L|What Comes Next|Slide 14. Remember this one: selling its share in the pipeline company Hess Midstream should cost it a one-time loss of $3.0B to $4.0B in the next report.
+L|Oil Or Gasoline|Slide 22. The refinery side earned $4.9B, up from $1.1B a year ago. Oil and gas from the ground earned $5.7B, much less than the $8.2B of the quarter before.
+@RTX|2026-10-20|27|https://investors.rtx.com/static-files/0c5441fa-025b-4f41-870c-047e352056a9
+L|New Orders|Slide 3. It won more than $81B of new work in one quarter. The pile of signed work grew 36% to $340B.
+L|Forecast|Slide 6. It raised all its numbers for 2026: sales of $97.0B to $97.5B, and $7.65 to $7.75 per share by its own count. Before, it expected at most $96.0B and $7.25.
+L|Airplane Parts|Slide 7. Collins kept 21.3¢ of every $1, up from 15.7¢ a year ago. But about $250M of the profit was returned import taxes, and that won't come every quarter.
+L|Jet Engines|Slide 8. Two different stories. By its own count, profit at Pratt & Whitney rose to $968M. By the official count it fell to $608M from $751M, mostly because a customer's bankruptcy cost $363M.
+L|Missiles|Slide 9. Raytheon got $6.54 of new orders for every $1 it delivered. It now has $130B of work waiting, and it kept 14.1¢ of every $1, up from 12.2¢.
+@GE|2026-10-20|21|https://www.geaerospace.com/sites/default/files/geaerospace_webcast_presentation_10202026.pdf
+L|Passenger Jet Engines|Slide 8. Sales grew 21%, and it kept 27.9¢ of every $1, about the same as a year ago. For the first nine months it kept 1.3¢ less than last year.
+L|Forecast|Slide 10. It raised its numbers for 2026: $10.9B to $11.0B of profit from the business, and $8.00 to $8.10 per share by its own count. Before, it was $7.65 to $7.85.
+L|Debt|Slide 15. It owes $19.3B. In 2027 it plans to borrow more, to pay part of the price for CPP, a maker of metal parts for engines.
+L|Orders For New Engines|Slide 16. Orders for new passenger jet engines more than tripled to $5.3B. Orders for repairs and parts are still bigger, $9.9B, and grew 23%.
+L|Why Cash Fell|Slide 20. Spare cash was $2.0B, down from $2.4B a year ago. The table shows why: bills that customers have not paid yet took $1.7B out of the quarter.
+@MA|2026-10-29|16|https://s25.q4cdn.com/479285134/files/content_files/3Q26-Mastercard-Earnings-Presentation.pdf
+L|How Much People Paid|Slide 4. People and companies paid almost $3 trillion with its cards in three months. That is 7% more, with 6% in the US and 8% in the rest of the world.
+L|Two Businesses|Slide 6. The card network brought in $5.7B, up 11%. The extras, like security and data, brought in $4.1B and grew 19%. Read the small print: what Mastercard gives back to banks and other customers grew 18%, faster than the network itself.
+L|What Brings The Fees|Slide 7. Payments across borders are worth a lot: fees of $3.8B, up 16%. That is more than the $3.2B from payments inside a country.
+L|Costs|Slide 8. Running the company cost $3.9B without one-time costs. That is 12% more, while sales grew 14%, so a bit more is left over.
+L|The First Weeks Of October|Slide 9. Payments on its network grew 10% until October 21st, a little faster than in the quarter. The soft spot is shopping between countries in Europe: 8% growth, down from 12% in spring.
