@@ -1,0 +1,113 @@
+@RF|2026-10-16|36|https://www.sec.gov/Archives/edgar/data/1281761/000128176126000063/rf-2026930xexhibit993.htm
+L|More From Loans|Slide 5. What it earns on loans, minus what it pays savers, grew $21M in three months to $1,298M. The biggest help was old loans and bonds with low interest that ran out and were replaced at higher rates. That alone added $10M.
+L|Fewer Bad Loans|Slide 8. It gave up on 0.29% of its loans, measured for a full year. Three months earlier it was 0.42%, and a year ago 0.55%. Loans in trouble fell to $585M from $758M a year ago.
+L|Income From Fees|Slide 6. Helping companies with deals and markets had its best quarter ever, up 23% to $106M. For the last three months of 2026 it expects $90M to $105M, so do not count on another record.
+L|Cheaper Savings|Slide 4. It paid 1.17% on average for the money of its customers. A year ago it was 1.39%. Deposits got a little smaller in three months, partly because a few large companies moved money.
+L|Offices|Slide 20. Office loans are only 0.8% of all loans, but 17.3% of them are in trouble. About two thirds come due in the next 12 months. The total is $773M, so it is a small problem.
+L|Forecast|Slide 11. It expects to earn 1% to 2% more from loans in the last three months of 2026. Fees should grow 3% to 5% for the year, but near the low end. Lost loans should also end near the low end, and there low is good.
+OK|0.55|the chart on slide 8, the text glues two numbers together
+@SW|2026-10-28|17|https://www.sec.gov/Archives/edgar/data/2005951/000110465926119345/tm2628367d1_ex99-2.htm
+L|Where The Profit Went|Slide 12. A staircase from last year's profit to this year's, before interest, taxes and wear. Higher prices added $111M and selling more added $33M. Then one red block of other costs took $243M away.
+L|North America|Slide 6. The biggest part sold $4.9B and kept 15.6¢ of every $1 by the same count. It shipped 3.4% fewer boxes. The factories that make the paper are sold out, and prices went up again in September.
+L|Europe And Asia|Slide 7. Sales were $2.8B and box volume grew 0.4%. It kept 13.4¢ of every $1. Paper got more expensive, and the company expects to pass all of that on to customers by the middle of 2027.
+L|Latin America|Slide 8. The smallest part, with $0.6B of sales, keeps the most: 21.4¢ of every $1. Boxes fell 1.8%. A purchase in Chile should make it bigger there.
+L|Forecast And Costs|Slide 11. It expects about $1.3B of this profit in the last three months of 2026 and about $4.7B for the year. Look at the right side: trucks and energy each cost about $350M more than in 2025.
+@TPL|2026-11-04|47|https://www.sec.gov/Archives/edgar/data/1811074/000181107426000075/a3q2026tplinvestorpresen.htm
+L|The Quarter On One Page|Slide 3. Sales grew to $273.4M from $203.1M a year ago. Its share of the oil and gas from its land rose to 42.3 thousand barrels a day from 36.3, and oil sold for $83.57 instead of $65.14.
+L|The Weak Spot|Slide 3, the row with water sales. They fell to $28.4M from $44.6M a year ago. Oil companies buy this water to open new wells, and the amount can jump from one quarter to the next.
+L|Wells In The Waiting Room|Slide 21. These wells are allowed, drilled or finished, but do not pay yet. Its share is 16.8 wells, down from 24.3 in early 2025. Watch this one, because today's waiting wells are tomorrow's income.
+L|More Than Oil|Slide 12. From 2022 to 2025 the oil price fell 31% and gas fell 45%. In the same years its income from water sales doubled. The land earns money in several ways, and that softens the bad years for oil.
+L|No Debt|Slide 5. It has $370M in cash and owes nothing. It owns about 896,000 acres in Texas, but gets oil and gas money from a much smaller part.
+L|Cash Per Share|Slide 11. Spare cash grew from $2.29 per share in 2018 to $7.22 in 2025. It is not a straight line. It fell in 2020 and again in 2023.
+@SYF|2026-10-20|14|https://www.sec.gov/Archives/edgar/data/1601712/000160171226000040/a3q26earningspresentatio.htm
+L|Who Is Spending|Slide 3. Young adults, Gen Z, spent 29% more with its cards than a year ago. Baby boomers spent 4% more. On the right, people with weaker credit grew 12%, faster than the others. That is good for sales and something to watch.
+L|Profit Went Down|Slide 5. Profit fell 17% to $892M, although it earned a little more on its loans. It put more money aside for bad loans, and its costs rose. Per share it was $2.68, down from $2.86.
+L|People Pay Back|Slide 8. It gave up on 4.79% of its loans, measured for a full year, and a year ago it was 5.16%. The real change is in the money put aside. Last year it took $152M back out, and this year it added $30M.
+L|Costs|Slide 7. Costs grew 10% to $1,371M. The company names three reasons: what it calls operational losses, which are not bad loans, then technology and marketing. It used 35.9¢ of every $1 it brought in, up from 32.6¢.
+L|A Smaller Cushion|Slide 9. Its safety cushion went from 14.3% to 12.9% in a year. Buying back its own shares and paying dividends used more than it earned.
+L|Forecast|Slide 10. It expects about $9.50 per share for 2026 and loans that grow a few percent. Lost loans should stay under 5.5%.
+OK|1,371|$1,371 on slide 7
+OK|371|the checker cuts $1,371 in two
+@KEY|2026-10-20|20|https://www.sec.gov/Archives/edgar/data/91576/000009157626000020/a3q26earningspresentatio.htm
+L|More From Loans|Slide 7. What it earns on loans, minus what it pays savers, grew 10% in a year to $1,308M. The line above the bars is what it keeps on its money. It went from 2.75% to 2.95%.
+L|Old Money At Low Rates|Slide 14. In 2027, $19.9B of old bonds, home loans and rate contracts run out. They earn only 3.46% on average. If rates stay higher than that, new ones will earn more. The company counts on this help.
+L|Fees From Deals|Slide 8. Help with deals and raising money brought in $214M, up 16% from a year ago. Not everything grew. Looking after loans on business buildings brought in 27% less.
+L|Loans In Trouble|Slide 10. They fell to $627M from $818M in only three months. Loans that the bank watches more closely went up a little, to $5,553M from $5,398M.
+L|Buying Its Own Shares|Slide 11. It bought back $320M in the quarter and plans $1.3B for the year. The lower line counts losses on its bonds that are only on paper. That cushion shrank to 9.0% from 10.3% a year ago.
+L|Forecast|Slide 12. It expects about 8% more sales in 2026. Bad loans should be 0.37% to 0.39% of all loans, better than the 0.40% to 0.45% it said before.
+OK|0.37|37 bps on slide 12
+OK|0.39|39 bps on slide 12
+OK|0.40|40 bps on slide 12
+OK|0.45|45 bps on slide 12
+@SSNC|2026-10-22|21|https://www.sec.gov/Archives/edgar/data/1402436/000119312526428977/ssnc-ex99_2.htm
+L|Growth By Business|Slide 7. Without purchases and currency, sales grew 5.2%. Running the books for investment funds grew 9%. Software for automation and rules shrank 4.5%, and it was already shrinking three months earlier.
+L|Growth Slowed|Slide 8. Sales grew 7.8%, after 10.3% three months earlier. The bars below show profit before interest, taxes and wear, by its own count. It kept 39.9¢ of every $1, the most in these five quarters.
+L|Money It Looks After|Slide 11. It keeps the books for $3,116B of money in hedge funds, private funds and similar. That is $628B more than two years ago. It earns fees for this work, so a taller bar helps.
+L|Customers Stay|Slide 9. It kept 96.6% of its sales from old customers over the last year. The bars hardly move, between 96.4% and 96.9%. That is a steady business.
+L|Where The Cash Goes|Slide 5. In three months it paid back $130M of debt, bought $154.8M of its own shares and paid $70.5M in dividends. Debt is still 2.63 times a year of profit by its own count.
+L|Forecast|Slide 13. For 2026 it now expects $7.11 to $7.17 per share by its own count. The middle is 5¢ higher than in July. Expected sales hardly changed.
+OK|5|$7.14 minus $7.09
+@RIVN|2026-10-29|29|https://www.sec.gov/Archives/edgar/data/1874178/000187417826000065/ex-9923q26rivianearnings.htm
+L|The Cars Still Lose Money|Slide 13. It delivered 46% more vehicles than a year ago, but making them still cost $80M more than they brought in. Three months earlier it was $36M. Starting up the new R2 cost about $120M extra.
+L|Software Earns It|Slide 14. Software and services sold $605M and kept 42¢ of every $1. Much of it is work for Volkswagen. The small print says that this job runs until about the middle of 2028.
+L|Cash Going Out|Slide 18. Look at the line called free cash flow. $1,124M went out in three months, and $849M in the three months before. This is the number that has to get better.
+L|How Much Money Is Left|Slide 15. It can use about $7.1B, and $5.5B of that is cash. The first big debts are due in 2029. Another $250M from Uber only comes if it reaches certain goals.
+L|Two Factories|Slide 9. The one in Illinois can build up to 215,000 vehicles a year. The one in Georgia should add 300,000, but the photo shows a building site. The company itself says that this is not what it builds today.
+L|Forecast|Slide 11. It expects to deliver 67,000 to 70,000 vehicles in 2026. The loss, by its own count, should be $1.75B to $1.85B. That is $100M better than it said before, partly because of a tariff refund.
+OK|7.1|$7,095M on slide 15
+OK|5.5|$5,502M on slide 15
+@CW|2026-11-05|12|https://www.sec.gov/Archives/edgar/data/26324/000162828026070580/ex992_cwxq326.htm
+L|Forecast|Slide 7. It raised the main lines. Profit per share should be $15.40 to $15.60 in 2026 by its own count, after $15.10 to $15.40 before. That would be 16% to 18% growth.
+L|Three Businesses|Slide 4. Parts for the Navy and power plants are the biggest piece and grew 12% to $412M. Electronics for the military is the weak one. It kept 27.0¢ of every $1, down from 29.2¢, because it sold more of the less profitable products.
+L|Who Buys|Slide 5. The Navy is 27% of sales and should grow 9% to 11% this year. Work for the army on the ground should shrink 2% to 4%. All military and aircraft work together is 70% of sales.
+L|Orders And A New Boss|Slide 3. Signed orders reached $4.6B, 12% more than at the start of the year. Kevin Rayment becomes the new boss on January 1st, 2027, and the finance chief is only there for now. So watch the change at the top.
+L|Ahead Of Its Goals|Slide 8. In 2024 it promised to grow profit per share by more than 10% a year. It is on the way to about 18% a year. New goals should come in May 2027.
+@TPG|2026-10-29|44|https://www.sec.gov/Archives/edgar/data/1880661/000188066126000054/tpg3q26earningsrelease.htm
+L|Steady Fees|Slide 8. Profit from steady fees grew to $321M from $225M a year ago. Read the small print. $62M of the fees was catch-up money for earlier months, and a year ago that was only $4M.
+L|Money It Manages|Slide 15. It now looks after $346B, 21% more than a year ago. Lending is the biggest part with $108B. Fees come from only $190B of the total.
+L|Money That Waits|Slide 17. For $53.8B, the full fee has not started yet. The company thinks this could add about $330M of fees a year. It has to invest the money first.
+L|Success Fees|Slide 10. When it sells an investment with a good profit, it gets a share. In this quarter that was only $7M, and in nine months $110M. A year ago it was $30M and $157M, so this part got smaller.
+L|New Money|Slide 21. Investors gave it $15.2B in three months, less than the $18.1B a year ago. In nine months it was $41.6B, more than last year. It has $85.6B ready to invest.
+L|Dividend|Slide 24. It pays $0.55 per share for this quarter, and it was $0.59 for the one before. The dividend is 85% of its cash profit, so it goes up and down.
+@CHRW|2026-10-28|31|https://www.sec.gov/Archives/edgar/data/1043277/000104327726000039/q32026earningsdeck.htm
+L|Trucks Got Expensive|Slide 7. The two lines are the price it charges and the price it pays truckers. It paid 33.5% more per mile and charged 31.5% more. When the dark line is on top, the squeeze is on.
+L|It Still Earned More|Slide 6. It moved 3.5% more truckloads and earned 17% more on each one. But it kept only 13.5¢ of every $1 before its own costs, down from 15¢, because trucking itself costs so much more.
+L|Ships And Planes|Slide 9. This part earned 15.4% more before its own costs. Higher prices did most of the work. By air it moved 4% less, and customs work brought in 12.9% less.
+L|Fewer People|Slide 24. The American truck business works with 4,597 people, and a year ago it had 5,187. Profit there still grew 17.9%. The company says its own computer helpers do more of the work.
+L|Less Cash|Slide 15. The business brought in $124M of cash, down from $275M a year ago. Higher freight prices tie up more money. It has also stopped buying its own shares, because it is buying RXO.
+L|The Big Purchase|Slide 19. RXO, a rival, costs $5.8B with its debts. The company hopes to save about $300M a year and to finish in the first half of 2027. It still needs a yes from regulators and from the owners of RXO.
+OK|17|17.0% on slide 6
+@H|2026-10-29|27|https://www.sec.gov/Archives/edgar/data/1468174/000146817426000029/finalq32026supplementald.htm
+L|The Quarter On One Page|Slide 12. Income per room, full or empty, grew 7.2%. The number of rooms grew 3.8%. Rooms that are planned grew 12.1%, so more hotels are coming.
+L|Forecast|Slide 13. It expects income per room to grow 5% to 5.5% this year and rooms to grow about 6%. After 3.8% in the last 12 months, that asks for many openings at the end of the year.
+L|Selling The Buildings|Slide 14. Hyatt sells hotels and keeps running them for a fee. The hotels it still owns could be worth $2.2B to $2.5B. It is the company's own guess.
+L|Room To Grow|Slide 7. In the 50 biggest hotel markets, Hyatt has 10 hotels in each one on average. Its big rivals have 33. The company sees this as a chance to grow.
+L|Money For Owners|Slide 17. It gave $336M back to shareholders in nine months, with dividends and by buying its own shares. For the whole year it plans $375M to $425M.
+L|Debt Due|Slide 18. None of its bonds is due in 2026. Then $600M is due in 2027 and $899M in 2028. It has $0.5B in cash and can borrow another $1.3B.
+@CRS|2026-10-22|19|https://www.sec.gov/Archives/edgar/data/17843/000001784326000047/a1q27earningspresentatio.htm
+L|The Road To 2029|Slide 13. Three bars show profit from the business. It was $702M last year, should be $850M to $880M this year and $1.2B to $1.3B in the year to June 2029. The last bar is a goal, not a result.
+L|Record Start|Slide 5. Profit from the business grew 28% to $196M. The main part kept 37.7¢ of every $1, after 32¢ a year ago. That leaves out the extra charge for raw materials, which customers pay back.
+L|Planes First|Slide 6. Aerospace and defense is 67% of sales and grew 10% in a year. Metal for energy fell 23% and for medical use 16%. So most of the story hangs on one group of customers.
+L|Cash Comes Later|Slide 11. In this quarter $24.8M more went out than came in, while it bought $133.9M of its own shares. For the full year it promises $400M to $430M of spare cash. Watch if it catches up.
+L|The Small Part|Slide 10. The smaller business earned $7.3M, down from $9.4M a year ago. It sold less titanium for medical use. The company expects about the same in the next quarter.
+L|Next Quarter|Slide 9. The main part should earn $214M to $218M, about the same as now. Holidays mean the machines run less. New machines should only help from the middle of 2027.
+OK|1.2|1,200 on slide 13
+OK|1.3|1,300 on slide 13
+@CF|2026-11-04|20|https://www.sec.gov/Archives/edgar/data/1324404/000110465926122757/tm2628886d1_ex99-1.htm
+L|Why It Earns So Much|Slide 7. Fertilizer is made from gas. On the left, gas in America is the lowest line and Europe is far above it. On the right, making a ton in Europe costs $1,189 at this winter's gas prices, by its own estimate. That is well above what it sells for.
+L|Less In The World|Slide 8. Ships should carry about 50 million tons of urea, a common fertilizer, this year. In 2025 it was 55 million. The biggest gap comes from the Middle East. So watch if that supply comes back.
+L|Cash From Profit|Slide 9. Over the years, about 60% of its profit before interest, taxes and wear became spare cash. In the last 12 months it was 53%, because it paid $306M to Canada in an old tax fight.
+L|Fewer Shares|Slide 10. Since 2010 it can make 36% more, and there are 58% fewer shares. So each share stands for much more fertilizer than before.
+L|What It Builds|Slide 6. The new plant called Blue Point costs about $3.7B with its partners and should start in 2029. The Yazoo City plant is still closed and should run again in the first half of 2027.
+L|A Normal Year|Slide 11. It thinks a normal year brings $2.9B of profit by its own count, and about $3.3B around 2030. The last 12 months brought $3.8B, on slide 4. So today is better than normal.
+OK|50|~50MMT on slide 8
+OK|55|~55MMT on slide 8
+@EWBC|2026-10-20|26|https://www.sec.gov/Archives/edgar/data/1069157/000106915726000048/ewbc3q26earningspresenta.htm
+L|Forecast|Slide 12. It raised one line. What it earns on loans, minus what it pays savers, should grow 9% to 10% this year, not 8% to 9%. Lost loans should be 0.15% to 0.20% of all loans.
+L|Best Quarter Ever|Slide 3. Profit was $382M, or $2.76 per share, and sales were $823M. Both are records. So far this year profit is up 14%.
+L|Loans In Trouble|Slide 9. They grew to $256M from $201M a year ago. The bank put $45M aside for losses, after $33M three months earlier. The numbers are still small, but this chart goes the wrong way.
+L|More Savings|Slide 4. Customers kept $70.3B at the bank on average, 6% more than a year ago. Money in accounts that pay no interest grew 16%. That is the cheapest money a bank can get.
+L|Building Loans|Slide 17. It has lent $22.1B on shops, homes for rent, offices and other buildings. On average the loan is 49% of what the building is worth. That leaves a cushion if prices fall.
+L|A Lean Bank|Slide 8. It spent 34.4¢ to bring in $1, down from 35.6¢ a year ago. Costs fell $9M in three months. The company plans 8% to 9% higher costs for the full year.
+OK|0.15|15bps on slide 12
+OK|0.20|20bps on slide 12
