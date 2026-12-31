@@ -1,0 +1,69 @@
+@RDDT|2026-10-29|22|https://www.sec.gov/Archives/edgar/data/1713445/000171344526000114/exhibit992q326.htm
+L|Daily And Weekly Users|Slide 3. The weak spot is easy to miss here. Daily users were 130.3 million, the same as last quarter. In the U.S. they fell to 50.7 million, 2% fewer than a year ago.
+L|The Letter From The Boss|Slides 4 and 5. He says plainly that search sites send far fewer visitors, and that daily users could drop by a low double-digit percent in the last quarter of 2026. He also explains why people will have to log in.
+L|Sales And Profit|Slide 8. Sales grew 53% to $895M, and costs grew 42%. Profit rose 74% to $283.3M, because sales grew faster than costs.
+L|Money Per User|Slide 9. Reddit made $6.87 per daily user, 36% more than a year ago. A U.S. user brings in $13.82, a user in another country $2.43. So losing U.S. users hurts most.
+L|Forecast|Slide 11. It expects sales of $1B to $1.03B in the last quarter of 2026, and cash profit of $480M to $510M by its own count.
+@GLPI|2026-10-30|15|https://www.sec.gov/Archives/edgar/data/1575965/000157596526000075/quarterlysupplementalq32.htm
+L|Forecast For 2026|Slide 5. It now expects cash profit of $4.11 to $4.12 per share. Only the low end moved up, by $0.01. Last year it was $3.88.
+L|Five Quarters Side By Side|Slide 6. Two lines go in opposite directions. Cash profit per share rose every quarter, to $1.04. Official profit per share fell to $0.71 from $0.85 a year ago.
+L|Can The Casinos Pay The Rent|Slide 7. One bar per casino company: how many times its earnings cover the rent. Caesars is lowest with 1.70 times and Bally's has 2.06. The numbers are one quarter old, so watch the next ones.
+L|Casinos Being Built|Slide 8. It promised $2B for new projects and still has to pay out about $1.2B of it. The biggest is Bally's in Chicago, with $299.3M to go. It expects to earn 8.77% a year on all of them together.
+L|Debt|Slide 10. It owes $7.9B after counting its cash. That is 4.78 times what it earns in a year before interest, and the debt costs it 5.10% on average.
+L|From Profit To Cash Profit|Slide 12. This shows why the two numbers differ. The biggest swing is money set aside in case tenants don't pay: $36.2M this quarter. A year ago that line helped profit by $37.4M.
+@RIOT|2026-11-04|38|https://www.sec.gov/Archives/edgar/data/1167419/000110465926122368/riot-ex99d2.htm
+L|The Big New Lease|Slide 8. An AI lab rents its whole site in Corsicana, Texas, for 15 years and about $28B. The first part should be ready in September 2027 and the last in July 2028.
+L|Who Pays For What|Slide 9. A simple table of the deal. The renter pays for power, upkeep and its own computers, and pays rent even if it doesn't use the space. Riot delivers the land and the power.
+L|All Leases Together|Slide 12. Three leases add up to 1,151 MW and about $2.3B of sales a year. Building it all should cost $7.7B to $7.9B.
+L|When The Rent Arrives|Slide 13. The most useful chart. Rent is only $17M in the second half of 2026 and reaches $1.15B per half year in 2029. Until the middle of 2027 there is very little.
+L|How It Pays For This|Slide 18. Most of the money should be borrowed: $6.1B to $7B. Riot itself needs $0.8B to $1.5B, and it counts $1.2B as ready or on the way. The plan only works if lenders say yes, and several loans are not signed yet.
+L|The Quarter In Numbers|Slide 20. Data centers brought in $18M of the $181M in sales, so Riot is still mostly a Bitcoin miner. It made 1,637 Bitcoin at a cost of $39,265 each, by its own count.
+@LUMN|2026-11-04|26|https://www.sec.gov/Archives/edgar/data/18926/000001892626000071/lumen3q26quarterlypresen.htm
+L|New Services Against Old Ones|Slide 15. The whole story in one chart. Newer services are now 55% of business sales, up from 40% in early 2024. But the whole bar is shorter than it was then.
+L|Sales By Customer|Slide 16. Only big companies bought more: $810M, up 3.6%. Sales to government customers fell 9.9% and mid-size companies fell 7.3%.
+L|Cash|Slide 18. The business brought in $518M, but $796M went into the network. By its own count that left it $76M short this quarter. For the first nine months it is still $1B ahead.
+L|Why The Mix Matters|Slide 19. Newer services keep more than 80¢ of each $1 after direct costs. Old ones keep about 65¢. So each switch helps profit, even when sales stand still.
+L|Fiber For AI Companies|Slide 20. Signed deals passed $13.5B, but they are slow to show up in sales: only $66M this quarter. Customers paid $117M in cash, while Lumen spent $269M on building.
+L|Forecast|Slide 23. Nothing changed. It still expects $1.9B to $2.1B of spare cash this year. It has $1B after nine months, so watch if the last quarter brings the rest.
+OK|1|$1,007M of free cash flow for nine months on slide 18
+@WULF|2026-11-06|27|https://www.sec.gov/Archives/edgar/data/1083301/000162828026071306/terawulfq32026investorpr.htm
+L|The Quarter|Slide 5. Rent from AI data centers rose 71% in three months to $46M. The huge profit of $709.9M comes mostly from a paper gain of $728.4M, so look at the rent instead.
+L|What Runs And What Doesn't Yet|Slide 6. Only 102 MW is working today. Another 737 MW is being built, and about 2,100 MW more is just a plan without a renter.
+L|What Comes When|Slide 10. A calendar to check the company against. One building in New York should be handed over in November and December 2026, the next in early 2027. Kentucky starts in late 2027.
+L|The Two Big Leases|Slide 11. New York is worth about $8B over 10 years and Kentucky about $19B over 20 years. Google backs payments at both. Together they should earn about $1.5B a year once everything runs.
+L|Money Owed|Slide 21. It shows which part of the company holds the cash and the debt: $2.5B at the parent and $3.2B at the New York data centers. The Kentucky column still says "TBD", so that money plan is not ready.
+L|More Shares Ahead|Slide 26. There are about 502 million shares today. Counting the ones it may have to hand out, it could be 611 million or more, and the number grows when the share price goes up.
+OK|2,100|about 2.1 GW
+@QBTS|2026-11-10|42|https://www.sec.gov/Archives/edgar/data/1907982/000190798226000180/d-wavequantum3q26earning.htm
+L|The Numbers|Slide 11. Six small charts. Signed work still to deliver jumped to $38.3M from $2.9M. But the small print matters: new orders this quarter were only $1.9M, less than the $2.4M a year ago.
+L|Government Money|Slide 4. It can get up to $100M from the U.S. government. The money comes in steps, only when it reaches agreed goals, and the government got a small stake in the company.
+L|How It Makes Money|Slide 19. Three ways: selling whole machines, renting time on them over the internet, and helping customers use them. A machine counts as a sale mostly when it ships, so sales can jump up and down.
+L|Machines It Sells Today|Slide 28. The plan for its first kind of quantum computer: from 4,500 qubits in 2025 to 20,000 in 2029 and 100,000 in 2031. Qubits are the parts that do the math.
+L|The Second Kind Of Machine|Slide 38. It starts with 17 qubits in 2026 and 49 in 2027. The first uses in chemistry and AI are only planned for 2032, so this is a long wait.
+@ONDS|2026-11-12|30|https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_2.htm
+L|Sales Every Quarter|Slide 7. Sales went from $4.2M in early 2025 to $167.5M now. The last bar, more than $250M, is a goal and not a result.
+L|Growth Without The Shopping|Slide 8. Most of the jump comes from buying companies. If it had owned them all along, sales would have grown 64%. That is the fairer number.
+L|Profit And Loss|Slide 11. It lost $189.5M from running the business. Its own count shows a smaller loss of $59.7M, because it leaves out things like $59.8M of pay in shares.
+L|What It Owns And Owes|Slide 12. It has $820M in cash and investments and almost no loans. But $919M is written down for warrants, rights to buy its shares that investors got in 2025 and 2026.
+L|Work Waiting|Slide 17. Signed work is $835M. The biggest part is strike weapons with $358M. By region, the U.S. and Canada come first with $405M and the Middle East is second with $269M.
+L|Forecast|Slide 24. It expects at least $550M of sales in 2026 and $1.1B in 2027. The date for a profit by its own count moved up to the third quarter of 2027.
+@NVTS|2026-11-03|12|https://www.sec.gov/Archives/edgar/data/1821769/000162828026069489/exhibit992-navitas3q26ea.htm
+L|Results And Forecast|Slide 3. Sales should go from $14M to about $16M next quarter. Look at the cost line too: it jumps from $16.5M to about $25M, because Navitas bought Claros.
+L|Out Of Phones, Into AI|Slide 4. The bars show sales falling to $7.3M in late 2025 and then growing again. The blue line shows why: chips for phones and cheap gadgets went from most of the sales to almost nothing.
+L|How Big It Could Get|Slide 9. It thinks the markets it can sell to will be worth over $8B in 2030, twice as much as before. AI data centers are $5.3B of that. This is the size of the market, not its own sales.
+L|Four Steps To More Chips|Slide 10. How power gets from the grid to an AI chip, in four steps. Navitas wants to sell more parts at each step. The last steps are still in the future.
+L|Official Numbers|Slide 11. The small print. Counted by the official rules it kept 21.5¢ of each $1 after making its chips, not the 40¢ on the other slides. A year ago it was below zero.
+@FCEL|2026-12-17|28|https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-ex99d2.htm
+L|From Talks To Contracts|Slide 11. It made offers for more than 15 GW of power in a year, and about 97% of its latest talks are with data centers. Offers are not orders, and the slide says so itself.
+L|The Factory|Slide 12. It reached a pace of 100 MW a year in December 2026 and wants 500 MW by June 2028. The place for the second factory is not chosen yet.
+L|Losing Money On Each Sale|Slide 16. The most worrying chart. What it sold cost $26.4M more to make than it brought in. A year ago the gap was $6.6M.
+L|Orders|Slide 17. The total jumped to $4.03B from $1.19B. But the signed part stayed at $1.18B. The new $2.85B is promised work that is not under contract.
+L|Cash|Slide 18. It has $719.1M, up from $341.8M a year ago. $638.6M of it is free to use.
+L|Forecast|Slide 19. Sales should drop to between $20M and $24M next quarter, less than half of the $52.7M it just had. The big deliveries to South Korea are finished.
+@SERV|2026-11-05|26|https://www.sec.gov/Archives/edgar/data/1832483/000183248326000048/finalserve_investorxdeck.htm
+L|The Promise|Slide 8. A delivery by a person costs $8 to $10 today, the company says. With its robots it hopes for less than $1. That is a goal for a much bigger fleet, not today's cost.
+L|Robots On The Street|Slide 14. It went from 100 to 2,000 sidewalk robots in twelve months. In 2026 the job is different: keep the robots busy and earn more with each one.
+L|Doors That Stay Closed|Slide 13. Two out of three delivery orders in its areas can't go by robot, because the restaurant is not set up for it. Beacon, a small device that tells staff a robot is waiting, should fix that.
+L|Sales Path|Slide 17. Sales were $1.8M in 2024 and $2.7M in 2025. For 2026 it expects $12M.
+L|The Quarter|Slide 22. Sales were $2.8M, and it has $198M in cash and investments. It plans to spend about $150M on running costs in 2026, by its own count.
+L|The Full Plan For 2026|Slide 25. This page at the back shows the gap. Running the service should cost $44M to $48M, about four times the $12M it expects to sell.
