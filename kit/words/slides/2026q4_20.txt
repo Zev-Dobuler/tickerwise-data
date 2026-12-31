@@ -1,0 +1,9 @@
+@XOM|2026-10-30|43|https://d1io3yog0oux5.cloudfront.net/_46da4813b850caafc967d46b14ac5ffc/exxonmobil/db/2288/22725/presentation/3Q26_Earnings_presentation.pdf
+L|Where The Extra Profit Came From|Slide 6. If you look at one slide, look at this one. Without special items, profit in nine months went from $22.5B to $41.0B. Higher prices alone added $22.7B, more than the whole increase, so watch what happens when prices fall.
+L|Prices Now And Before|Slide 4. Oil, gas, fuel and chemicals next to their range of ten normal years. What Exxon earns on turning oil into fuel is at a record. Chemicals went the other way: they earn less because there is more supply.
+L|Where The Cash Went|Slide 7. In nine months the business brought in $57.9B. Of that, $28.0B went to shareholders and $20.0B into new projects and equipment.
+L|What Comes Next|Slide 8. The forecast for the last three months of the year. The conflict in the Middle East should cost it about as much oil and gas as before, and more repairs are planned than in the summer.
+L|The Plan For 2030|Slide 11. Exxon wants to pump about 5.5 million barrels a day, up from 4.6 million this year. That counts gas too. It also wants $20B a year in lower costs than in 2019, and it is at $16.9B.
+L|What $1 More For Oil Does|Slide 24. When a barrel costs $1 more for a year, Exxon earns about $700M more. It works the same way when oil gets cheaper.
+OK|22.5|22,457 million on slide 6
+OK|22.7|22,680 million on slide 6, and the bars add up: 7,960 + 13,100 + 870 + 750 on slides 12 to 15
