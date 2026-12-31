@@ -90,6 +90,6 @@ OK|610.4|chart on slide 13
 @AAL|2026-10-22|16|https://www.sec.gov/Archives/edgar/data/4515/000000620126000064/earningspresentation.htm
 L|Results|Slide 3. Sales grew 19.3%, but fuel cost $1.9B more. So a strong quarter for tickets still ended in a loss of $0.41 per share.
 L|Better Seats|Slide 7. The roomier seats brought in 22.9% more. They are about 30% of the seats and roughly half of the ticket money.
-L|Loyalty|Slide 8. New sign-ups for its miles program rose 27.4%, and spending on its credit cards rose nearly 10%. New York, Los Angeles and Chicago grew fastest.
+L|Loyalty|Slide 8. New sign-ups for its miles program rose 27.4%, and spending on its credit cards rose nearly 10%. In New York, Los Angeles and Chicago sign-ups grew 35% to 65%.
 L|Debt|Slide 9. After cash it owes $28.1B, down from $35.1B at the end of 2023. This is the good news in the deck.
 L|Forecast|Slide 10. It expects to lose $0.50 to $1.10 per share next quarter, even with about 20% more sales. It counts on fuel at about $4.70 a gallon, so watch the oil price.
