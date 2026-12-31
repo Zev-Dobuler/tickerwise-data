@@ -24,3 +24,6 @@ Steps for one stock:
 - `up` / `down`: 2 to 4 lines each (4 to 25 words): what would make us like it more / less.
 - `next`: dated coming events [YYYY-MM-DD, text], on or after `read` (the next earnings date is in the fact sheet).
 - `src`: 1 to 8 × [title, https link] of what you actually used.
+
+## No outside names (Zev, December 31st, 2026: no outside data site is ever named)
+- Never name, quote as a source or link any stock-data, stock-research, stock-rating or investing-newsletter website, and never the sites our numbers come from. Sources may be the company itself (press releases, filings, the call), sec.gov and general news outlets. kit/scrub.py removes anything that slips through, but write it right the first time.

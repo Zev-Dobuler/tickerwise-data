@@ -28,3 +28,6 @@ OK|number|how I got it    only when the number check stops a number that is righ
 **Which quarter:** "before" in G is last quarter or a year ago; say so when it is not clear.
 
 Slides: see kit/slides_rules.md.
+
+## No outside names (Zev, December 31st, 2026: no outside data site is ever named)
+- Never name, quote as a source or link any stock-data, stock-research, stock-rating or investing-newsletter website, and never the sites our numbers come from. Sources may be the company itself (press releases, filings, the call), sec.gov and general news outlets. kit/scrub.py removes anything that slips through, but write it right the first time.

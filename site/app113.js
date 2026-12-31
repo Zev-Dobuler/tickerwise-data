@@ -1,76 +1,52 @@
-/* Tickerwise app113: OWNER-ONLY data (Zev, December 30th, 2026). Zacks Rank / Score / Style Scores / Industry Rank, TipRanks Smart Score and
-   analyst consensus rating, the Zev Score, CNN Fear & Greed and the AAII survey are seen only by the owner.
-   - kit/own.py takes them out of pub.json.gz every night and seals them into own.bin, which only the owner key (tw_key) opens.
-   - Owner: open own.bin, put every number back where it always was (TW.F, TW.ZS, TW.AN, TW.MK), redraw the page; add the CNN card on
-     Markets > Sentiment and the Market Temperature page, labelled "Only you see this".
-   - Everyone else: hide every box, column, button, card and rule that would have shown them (base Wix pages and add-ons alike).
-   The full list lives in the prelaunch checklist, section "Owner-only (locked view)". */
+/* Tickerwise app113 (Zev, December 31st, 2026): no outside data company or competitor is named or linked anywhere on the site, for anyone.
+   The owner-only view (own.bin: Zacks, TipRanks, Zev Score, CNN, AAII) is gone. What is left here is a safety net:
+   - hides any leftover box, column, button or card of the old paid scores (base pages on Wix still draw a few)
+   - links and pictures that point at a listed site are taken off; source names are taken out of sentences
+   The lists are base64 so the page source does not spell the names out (plain list: project doc claude/tickerwise-outside-names.md).
+   The data is cleaned at the source by kit/scrub.py every night; anything this net catches is listed in window.__twLeft. */
 (function () {
 if (window.TW113) return; window.TW113 = 1;
-const $$ = (s, r) => [...(r || document).querySelectorAll(s)];
-let KEY = null; try { KEY = localStorage.getItem('tw_key'); } catch (e) {}
-const TW = window.TW || {}, esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-/* ---------- owner ---------- */
-if (KEY) {
-  window.TW_OWNER_PENDING = 1;
-  const base = window.TW_BASE || 'https://raw.githubusercontent.com/Zev-Dobuler/tickerwise-data/main/';
-  const go = () => fetch(base + 'own.bin?h=' + Math.floor(Date.now() / 6e5), { cache: 'no-store' }).then(r => { if (!r.ok) throw r.status; return r.arrayBuffer(); })
-    .then(b => window.TW_OPEN(b, KEY)).then(o => { merge(o); window.TW_OWNER = 1; delete window.TW_OWNER_PENDING; document.documentElement.classList.add('tw-owner');
-      window.dispatchEvent(new HashChangeEvent('hashchange')); setTimeout(cnnCards, 600); })
-    .catch(e => { delete window.TW_OWNER_PENDING; if (window.console) console.warn('owner data not opened', e); });
-  if (window.TW_OPEN) go(); else setTimeout(go, 800);
-}
-function merge(o) { if (!o) return; window.TW_OWN = o; TW.F = TW.F || {};
-  Object.entries(o.F || {}).forEach(([t, x]) => { TW.F[t] = Object.assign(TW.F[t] || {}, x); });
-  if (o.ZS) { TW.ZS = o.ZS; TW.ZSd = o.ZSd; }
-  Object.entries(o.AN || {}).forEach(([t, a]) => { const r = (TW.AN || {})[t]; if (Array.isArray(r)) for (let i = 0; i < 5; i++) r[3 + i] = a[i]; });
-  TW.MK = TW.MK || {}; if ((o.MK || {}).aaii) TW.MK.aaii = o.MK.aaii; if ((o.MK || {}).cnn) TW.MK.cnn = o.MK.cnn; }
-/* CNN Fear & Greed, owner only: a card on Markets > Sentiment and on the Market Temperature page */
-function cnnCard(c) { const z = v => v < 25 ? ['Extreme Fear', '#DC2626'] : v < 45 ? ['Fear', '#F97316'] : v <= 55 ? ['Neutral', '#64748B'] : v <= 75 ? ['Greed', '#16A34A'] : ['Extreme Greed', '#15803D'];
-  const ch = (n, v) => v == null ? '' : `<div class="mt-chip"><span>${n}</span><b style="color:${z(v)[1]}">${v}</b><small>${z(v)[0]}</small></div>`;
-  const N = { market_momentum_sp500: 'Market Momentum', stock_price_strength: 'Stock Price Strength', stock_price_breadth: 'Stock Price Breadth', put_call_options: 'Put And Call Options', market_volatility_vix: 'Market Volatility', junk_bond_demand: 'Junk Bond Demand', safe_haven_demand: 'Safe Haven Demand' };
-  return `<div class="card" id="own-cnn" style="border:2px dashed #6D28D9"><div class="card-h"><h3>CNN Fear &amp; Greed Index</h3><span>🔒 Only you see this · reading of ${esc(c.t)}</span></div>
-  <div style="display:flex;flex-wrap:wrap;gap:22px;align-items:center"><p style="margin:0;font:800 56px/1 'Space Grotesk',Inter,sans-serif;color:${z(c.s)[1]}">${c.s} <span style="font-size:24px">${z(c.s)[0]}</span></p>
-  <div class="mt-chips" style="flex:1 1 320px">${ch('Previous Close', c.pc)}${ch('1 Week Ago', c.pw)}${ch('1 Month Ago', c.pm)}${ch('1 Year Ago', c.py)}</div></div>
-  ${(c.comp || []).length ? `<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin-top:14px">${c.comp.map(([k, v]) => `<div style="border:1px solid #E2E8F0;border-radius:10px;padding:8px 10px"><span style="font:600 12.5px Inter,sans-serif;color:#475569">${N[k] || esc(k)}</span><br><b style="color:${z(v)[1]}">${v}</b> <small>${z(v)[0]}</small></div>`).join('')}</div>` : ''}
-  <p style="margin:10px 0 0;font:13px Inter,sans-serif;color:#64748B">0 = extreme fear, 100 = extreme greed. Visitors see only the Tickerwise Market Temperature.</p></div>`; }
-function cnnCards() { const c = (TW.MK || {}).cnn; if (!window.TW_OWNER || !c || document.getElementById('own-cnn')) return;
-  const h = location.hash; let at = null;
-  if (/^#\/market-temperature/.test(h)) { const cs = $$('#app .sec .wrap > .card'); at = cs[0]; }
-  else if (/^#\/markets\/sentiment/.test(h)) { const hh = $$('#app .card-h h3').find(x => /^Market Temperature History/.test(x.textContent)); at = hh && hh.closest('.card'); if (!at) { const m = $$('#app .card-h h3').find(x => /^Market Temperature$/.test(x.textContent.trim())); at = m && m.closest('.card'); } }
-  if (at) at.insertAdjacentHTML('afterend', cnnCard(c)); }
-/* ---------- everyone else: hide ---------- */
-const LAB = /^(zev score( change)?|zacks( rank| score)?|zacks rank \(.*\)|smart score|tipranks smart score|zacks style( scores?)?( \(vgm\))?|zacks (value|growth|momentum|vgm) score|zacks (value|growth|momentum) grade|(zacks )?industry rank|analyst consensus|vgm)\b/i;
-const CARD = /^(zacks style scores|aaii investor survey|analyst consensus)/i;
+const $$ = (s, r) => [...(r || document).querySelectorAll(s)], D = s => { try { return decodeURIComponent(escape(atob(s))); } catch (e) { return ''; } };
+const NM = D('WWFob28gRmluYW5jZXxZYWhvbyF8WWFob298WmFja3MgSW52ZXN0bWVudCBSZXNlYXJjaHxaYWNrc3xUaXAgP1JhbmtzfEZpc2NhbFwuP1xzP2FpfFNlZWtpbmcgP0FscGhhfE1hcmtldEJlYXR8U3RvY2sgP0FuYWx5c2lzKD86XC5jb20pP3xGaW52aXp8U2ltcGx5IFdhbGwgU3RcLj98KD86VGhlICk/TW90bGV5IEZvb2x8Rm9vbFwuY29tfFRJS1J8R3VydUZvY3VzfEJhcmNoYXJ0fEJlbnppbmdhfEludmVzdGluZ1wuY29tfE1hY3JvYXhpc3xUcmVmaXN8UXVpdmVyKD86IFF1YW50aXRhdGl2ZSk/fFVudXN1YWwgV2hhbGVzfFN0b2NrU3Rvcnl8U3RvY2sgP1RpdGFufDI0LzcgV2FsbCBTdFwuP3xJbnNpZGVyIE1vbmtleXxLYWxraW5lfFN0b2NrdHdpdHN8RWFybmluZ3MgP1doaXNwZXJzfEtveWZpbnxRdWFydHJ8TWFya2V0U2NyZWVuZXJ8VHJhZGluZyA/RWNvbm9taWNzfEFBSUl8RmFjdFNldCg/OiBFYXJuaW5ncyBJbnNpZ2h0KT98RGF0YXJvbWF8RmluYW5jaWFsIE1vZGVsaW5nIFByZXB8TmFzZGFxXC5jb218Q05OIEZlYXIgKD86JnwmYW1wO3xhbmQpIEdyZWVkKD86IEluZGV4KT98Q05OIEJ1c2luZXNzfFRoZVN0cmVldHxXYWxsU3RyZWV0WmVufEZpbnRlbHxBSW52ZXN0fE1hcmtldFdhdGNofEJhcnJvbic/c3xJbnZlc3RvcidzIEJ1c2luZXNzIERhaWx5fERlZmVuc2UgV29ybGR8VHJhZGluZ1ZpZXd8UlRUTmV3c3xNYWNyb3RyZW5kc3xQYW5hYmVlfFN3aW5nVHJhZGVCb3R8U2FobXxMb25nYnJpZGdlfFdlYnVsbCBOZXdzfEZpbmFuY2lhbENvbnRlbnR8U2VjdXJpdGllc1wuaW98SW52ZXN0aW5nTmV3c3xIREZDIFNreQ=='), HS = D('eWFob28uY29tfHlhaG9vLm5ldHx6ZW5mcy5jb218emFja3MuY29tfHRpcHJhbmtzLmNvbXxmaXNjYWwuYWl8c2Vla2luZ2FscGhhLmNvbXxtYXJrZXRiZWF0LmNvbXxzdG9ja2FuYWx5c2lzLmNvbXxmaW52aXouY29tfHNpbXBseXdhbGwuc3R8Zm9vbC5jb218bW9ybmluZ3N0YXIuY29tfHRpa3IuY29tfGd1cnVmb2N1cy5jb218YmFyY2hhcnQuY29tfGJlbnppbmdhLmNvbXxpbnZlc3RpbmcuY29tfG1hY3JvYXhpcy5jb218dHJlZmlzLmNvbXxxdWl2ZXJxdWFudC5jb218dW51c3VhbHdoYWxlcy5jb218c3RvY2tzdG9yeS5vcmd8c3RvY2t0aXRhbi5uZXR8MjQ3d2FsbHN0LmNvbXxpbnNpZGVybW9ua2V5LmNvbXxrYWxraW5lLmNvbXxrYWxraW5lLmNvbS5hdXxrYWxraW5lLmNhfHN0b2NrdHdpdHMuY29tfGVhcm5pbmdzd2hpc3BlcnMuY29tfGtveWZpbi5jb218cXVhcnRyLmNvbXxtYXJrZXRzY3JlZW5lci5jb218dHJhZGluZ2Vjb25vbWljcy5jb218YWFpaS5jb218ZmFjdHNldC5jb218a2Fsc2hpLmNvbXxwb2x5bWFya2V0LmNvbXxkYXRhcm9tYS5jb218ZmluYW5jaWFsbW9kZWxpbmdwcmVwLmNvbXxuYXNkYXEuY29tfGNubi5jb218dGhlc3RyZWV0LmNvbXx3YWxsc3RyZWV0emVuLmNvbXxmaW50ZWwuaW98YWludmVzdC5jb218bWFya2V0d2F0Y2guY29tfGJhcnJvbnMuY29tfGludmVzdG9ycy5jb218ZGVmZW5zZXdvcmxkLm5ldHx0cmFkaW5ndmlldy5jb218cnR0bmV3cy5jb218bWFjcm90cmVuZHMubmV0fHBhbmFiZWUuY29tfHN3aW5ndHJhZGVib3QuY29tfHNhaG1jYXBpdGFsLmNvbXxsb25nYnJpZGdlLmNvbXx3ZWJ1bGwuY29tfGZpbmFuY2lhbGNvbnRlbnQuY29tfHNlY3VyaXRpZXMuaW98aW52ZXN0aW5nbmV3cy5jb218aGRmY3NreS5jb218dGhlY2VyYmF0Z2VtLmNvbXxkYWlseXBvbGl0aWNhbC5jb218dGhlc3RvY2tvYnNlcnZlci5jb218am91cm5hbGFydGEuY29tfHRpY2tlcnJlcG9ydC5jb218ZmluYW5jZWNoYXJ0cy5jb218Y2hhcnRtaWxsLmNvbXxhbHBoYXNwcmVhZC5jb218ZmluZXh1cy5uZXR8YWQtaG9jLW5ld3MuZGV8YWt0aWVuY2hlY2suZGV8Z29sZGVzZWwuZGV8a3IuYmVuemluZ2EuY29t').split('|'), LAB = new RegExp(D('Xih6ZXYgc2NvcmUoIGNoYW5nZSk/fHphY2tzKCByYW5rfCBzY29yZSk/fHphY2tzIHJhbmsgXCguKlwpfHNtYXJ0IHNjb3JlfHRpcHJhbmtzIHNtYXJ0IHNjb3JlfHphY2tzIHN0eWxlKCBzY29yZXM/KT8oIFwodmdtXCkpP3x6YWNrcyAodmFsdWV8Z3Jvd3RofG1vbWVudHVtfHZnbSkgc2NvcmV8emFja3MgKHZhbHVlfGdyb3d0aHxtb21lbnR1bSkgZ3JhZGV8KHphY2tzICk/aW5kdXN0cnkgcmFua3xhbmFseXN0IGNvbnNlbnN1c3x2Z20pXGI='), 'i'), CARD = new RegExp(D('Xih6YWNrcyBzdHlsZSBzY29yZXN8YWFpaSBpbnZlc3RvciBzdXJ2ZXl8YW5hbHlzdCBjb25zZW5zdXN8Y25uIGZlYXIp'), 'i');
+const host = u => { try { return new URL(u, location.href).hostname.toLowerCase(); } catch (e) { return ''; } };
+const bad = u => { const h = host(u); return !!h && h !== location.hostname && HS.some(x => h === x || h.endsWith('.' + x)); };
+const ANY = new RegExp('(?:^|[^\\w.])(?:' + NM + ')(?![\\w])', 'i'), N = '(?:' + NM + ')';
+window.TWBAD = u => /^https?:/i.test(u || '') && bad(u);
+window.TWBADN = s => ANY.test(' ' + (s || ''));
+const LEFT = window.__twLeft = [];
 const txt = e => (e.textContent || '').replace(/\s+/g, ' ').trim();
 function hide(root) {
   $$('table', root).forEach(t => { const hr = t.tHead ? t.tHead.rows[t.tHead.rows.length - 1] : t.rows[0]; if (!hr) return; const idx = [];
     [...hr.cells].forEach((c, i) => { if (LAB.test(txt(c)) && !c.dataset.own) idx.push(i); }); if (!idx.length) return;
     [...t.rows].forEach(r => { if (r.cells.length !== hr.cells.length) return; idx.forEach(i => { const c = r.cells[i]; if (c) { c.style.display = 'none'; c.dataset.own = 1; } }); }); });
   $$('tr', root).forEach(r => { const c = r.cells && r.cells[0]; if (c && r.cells.length > 1 && LAB.test(txt(c)) && txt(c).length < 40) r.style.display = 'none'; });
-  $$('.card-h h3, .card h3, h2, h3', root).forEach(h => { if (CARD.test(txt(h))) { const c = h.closest('.card') || h.parentElement; if (c && c.id !== 'own-cnn') c.style.display = 'none'; } });
+  $$('.card-h h3, .card h3, h2, h3', root).forEach(h => { if (CARD.test(txt(h))) { const c = h.closest('.card') || h.parentElement; if (c) c.style.display = 'none'; } });
   $$('button, option, label, a.chip, .chip, .pill, summary, li, th', root).forEach(b => { const s = txt(b); if (s.length < 40 && LAB.test(s) && b.style.display !== 'none') b.style.display = 'none'; });
   $$('dt', root).forEach(d => { if (!LAB.test(txt(d))) return; const p = d.parentElement; if (p && p.tagName !== 'DL') p.style.display = 'none'; else { d.style.display = 'none'; const n = d.nextElementSibling; if (n && n.tagName === 'DD') n.style.display = 'none'; } });
-  $$('.page-h p', root).forEach(p => { if (/AAII/.test(p.textContent)) p.textContent = p.textContent.replace(/,? the AAII survey/, ''); });
-  /* stat tiles and number boxes: a short label leaf inside a small box */
   $$('span, small, p, div, em, b, dt', root).forEach(e => { if (e.children.length > 1) return; const s = txt(e); if (s.length > 40 || !LAB.test(s)) return; let box = e.parentElement; for (let k = 0; k < 3 && box && txt(box).length < 90; k++) { if (txt(box.parentElement || box).length >= 90) break; box = box.parentElement; } if (box && txt(box).length < 120 && box !== document.body && !box.matches('#app, main, section, .wrap')) box.style.display = 'none'; });
 }
-/* ---------- no other company's name in any sentence, for everyone (Zev, December 30th, 2026) ---------- the base page on Wix still writes a few ("informative trade · TipRanks"); links to articles stay */
-const NAME = '(?:tip ?ranks|zacks|marketbeat|dataroma|quiver quantitative|quiverquant|quiver quant)(?:\\.com)?(?:[’\']s?)?', NS = NAME + '(?:\\s*(?:,|and|&|or)\\s*' + NAME + ')*', ANY = /tip ?ranks|zacks|marketbeat|dataroma|quiver ?quant/i, RX = [new RegExp('\\s*\\(\\s*(?:source:?\\s*|from |via |by )?' + NS + '\\s*\\)', 'gi'), new RegExp('\\s*[·|,–—-]\\s*(?:source:?\\s*|from |via |by )?' + NS + '(?=\\s*(?:$|[·|,.;)]))', 'gi'), new RegExp('\\s*\\b(?:source:?|from|via|by|at|on)\\s+' + NS + '(?=\\s*(?:$|[·|,.;)]))', 'gi'), new RegExp(NS + '\\s*', 'gi')];
-const clean = t => { let o = t; RX.forEach(r => { o = o.replace(r, ''); }); if (/^[\s.·,]*$/.test(o)) return ''; if (/^\s*[a-z]/.test(o) && /^\s*[A-Z]/.test(t)) o = o.replace(/[a-z]/, c => c.toUpperCase()); return o; };
-function names(root) { const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); let n; while ((n = w.nextNode())) { if (!ANY.test(n.data)) continue; const p = n.parentElement; if (!p || p.closest('script,style,textarea,[contenteditable]') || (KEY && LAB.test(txt(p)))) continue; const v = clean(n.data); if (v !== n.data) n.data = v; }
-  $$('[title],[aria-label]', root).forEach(e => ['title', 'aria-label'].forEach(k => { const v = e.getAttribute(k); if (v && ANY.test(v)) e.setAttribute(k, clean(v).trim()); })); }
-if (!KEY) {
-  const st = document.createElement('style'); st.textContent = '.zs-g,.zs-rk,.mi-pv{display:none!important}'; document.head.appendChild(st);
-  /* a page with a moving picture (Compare) changes all the time: never push the clean-up back, run it at most every 0.3 seconds (Zev, December 30th, 2026) */
-  let tt = 0, was = 0; const run = () => { if (tt) return; tt = setTimeout(() => { tt = 0; was = Date.now(); const R = document.getElementById('app') || document.body; try { hide(R); names(R); } catch (e) { if (window.console) console.error(e); } }, Math.max(40, 300 - (Date.now() - was))); };
-  const still = m => !(m.target.closest && m.target.closest('svg, canvas'));
-  new MutationObserver(M => { if (M.some(still)) run(); }).observe(document.body, { childList: true, subtree: true }); window.addEventListener('hashchange', run); run();
-} else {
-  /* Zev, December 30th, 2026: no Zacks / TipRanks / Zev Score columns in any screener or table, even for the owner.
-     The owner keeps them only on stock pages (#/stock/...) and the CNN card. */
-  let tt, th = 0; const ownRun = () => { if (th) return; th = setTimeout(() => { th = 0; try { names(document.getElementById('app') || document.body); } catch (e) {} if (/^#\/stock\//.test(location.hash)) return; try { hide(document.getElementById('app') || document.body); } catch (e) {} }, 150); };
-  new MutationObserver(M => { if (!M.some(m => !(m.target.closest && m.target.closest('svg, canvas')))) return; clearTimeout(tt); tt = setTimeout(cnnCards, 150); ownRun(); }).observe(document.body, { childList: true, subtree: true }); window.addEventListener('hashchange', ownRun); ownRun();
-}
-window.TWOWN = { clean, hide, merge, cnnCards };
+/* sentences: "(Name, Dec 20)" -> "(Dec 20)", "from Name" -> "", "· Name" -> "" ; fund names (Name ... ETF) stay */
+const FUND = new RegExp(N + '[\\w\\s&.\']{0,40}\\b(ETF|Fund|Portfolio|Factor|Index|Trust|Analyst|Income|Dividend|Value|Growth|Capital|100|Inc\\.?|Corp)', 'i');
+const RX = [
+  [new RegExp('\\(\\s*(?:source:?\\s*|sources:?\\s*|from |via |per |by )?' + N + '(?:[’\']s)?\\s*(?:,\\s*|;\\s*|/\\s*)?', 'gi'), '('],
+  [new RegExp('\\s*\\b(?:according to|source:?|sources:?|from|via|per|by|at|on|citing)\\s+(?:the\\s+)?' + N + '(?:[’\']s)?(?:\\s+(?:data|estimates|consensus|figures))?(?=\\s*(?:$|[·|,.;:)]))', 'gi'), ''],
+  [new RegExp('\\s*[·|,–—-]\\s*' + N + '(?=\\s*(?:$|[·|,.;)]))', 'gi'), ''],
+  [new RegExp('^\\s*' + N + '\\s*(?:[·|:–—-]\\s*)', 'i'), ''],
+  [new RegExp('\\b(?:a|an)\\s+' + N + '\\s+(item|report|article|story|note|post)', 'gi'), 'a news $1'],
+  [new RegExp('(^|[^\\w.])' + N + '(?:[’\']s)?(?![\\w])', 'gi'), '$1']];
+const clean = t => { if (FUND.test(t)) return t; let o = t; RX.forEach(([r, w]) => { o = o.replace(r, w); }); o = o.replace(/\(\s*\)/g, '').replace(/\(\s*,\s*/g, '(').replace(/\s+([,.;:)])/g, '$1').replace(/ {2,}/g, ' ');
+  if (/^[\s.·,|:;-]*$/.test(o)) return ''; if (/^\s*[a-z]/.test(o) && /^\s*[A-Z]/.test(t)) o = o.replace(/[a-z]/, c => c.toUpperCase()); return o; };
+function names(root) {
+  $$('a[href]', root).forEach(a => { const h = a.getAttribute('href'); if (!/^https?:/i.test(h) || !bad(h)) return; LEFT.push([location.hash, 'link', host(h)]); const s = document.createElement('span'); s.className = a.className; s.innerHTML = a.innerHTML; if (!clean(txt(a)) || /^(read|open|source|link)\b/i.test(txt(a))) s.textContent = clean(txt(a)).replace(/^(read|open|source|link)\b.*$/i, ''); a.replaceWith(s); });
+  $$('img[src]', root).forEach(i => { const s = i.getAttribute('src'); if (/^https?:/i.test(s) && bad(s) && !/financialmodelingprep\.com\/image-stock\//.test(s)) i.remove(); });
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); let n; const L = [];
+  while ((n = w.nextNode())) { if (!ANY.test(' ' + n.data)) continue; const p = n.parentElement; if (!p || p.closest('script,style,textarea,input,[contenteditable],a[href^="#/stock/"],[data-keep]')) continue; L.push(n); }
+  L.forEach(n => { const v = clean(n.data); if (v !== n.data) { LEFT.push([location.hash, n.data.slice(0, 100)]); n.data = v; } });
+  $$('[title],[aria-label],[alt],[placeholder],[data-tip]', root).forEach(e => ['title', 'aria-label', 'alt', 'placeholder', 'data-tip'].forEach(k => { const v = e.getAttribute(k); if (v && ANY.test(' ' + v) && !FUND.test(v)) e.setAttribute(k, clean(v).trim()); })); }
+const st = document.createElement('style'); st.textContent = '.zs-g,.zs-rk,.mi-pv{display:none!important}'; document.head.appendChild(st);
+/* a page with a moving picture (Compare) changes all the time: run at most every 0.3 seconds */
+let tt = 0, was = 0; const run = () => { if (tt) return; tt = setTimeout(() => { tt = 0; was = Date.now(); const R = document.getElementById('app') || document.body; try { hide(R); names(R); const h = document.querySelector('header'); if (h) names(h); } catch (e) { if (window.console) console.error(e); } }, Math.max(40, 300 - (Date.now() - was))); };
+const still = m => !(m.target.closest && m.target.closest('svg, canvas'));
+new MutationObserver(M => { if (M.some(still)) run(); }).observe(document.body, { childList: true, subtree: true }); window.addEventListener('hashchange', run); run();
+window.TWOWN = { clean, hide };
 })();

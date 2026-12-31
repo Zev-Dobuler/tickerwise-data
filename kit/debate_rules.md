@@ -29,3 +29,6 @@ The 676 companies that are not in `kit/featured.json` are rewritten once a week,
 2. Split WRITE between parallel helpers, about 10 companies each. Each helper reads this file, then for each company T: `DEBATE_T=T python3 kit/debate_brief.py > /tmp/T.txt`, write `/tmp/T.json`, `DEBATE_T=T python3 kit/debate_check.py /tmp/T.json --save`, up to 4 tries. Never GOOD = keep the old one. After a new earnings report, both debates open with that report.
 3. `python3 kit/debweek.py done` (updates `debates/due.json` and `debates/index.json`). Commit and push only `debates/`, about every 30 companies, with `git pull --rebase` first.
 - Never name Zacks, TipRanks or MarketBeat in a text (Zev, December 30th, 2026). Give the fact and its date alone.
+
+## No outside names (Zev, December 31st, 2026: no outside data site is ever named)
+- Never name, quote as a source or link any stock-data, stock-research, stock-rating or investing-newsletter website, and never the sites our numbers come from. Sources may be the company itself (press releases, filings, the call), sec.gov and general news outlets. kit/scrub.py removes anything that slips through, but write it right the first time.

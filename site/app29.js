@@ -32,7 +32,7 @@ const BOT = 'BOT', BOTN = 'Tickerwise Score Bot';
 const FEATURED = [];
 const POOL = () => S.filter(s => ser(s.t).length > 20 && s.t !== 'SPY').sort((a, b) => (b.ws || 0) - (a.ws || 0) || (a.t < b.t ? -1 : 1));
 const ago = s => { if (!s) return ''; const m = (Date.now() - Date.parse(s)) / 6e4; return m < 1 ? 'just now' : m < 60 ? Math.round(m) + 'm ago' : m < 1440 ? Math.round(m / 60) + 'h ago' : Math.round(m / 1440) + 'd ago'; };
-const IC = { yt: 'YouTube', x: 'X', sa: 'Seeking Alpha', web: 'Website' };
+const IC = { yt: 'YouTube', x: 'X', sa: 'Articles', web: 'Website' };
 const safeUrl = u => /^https:\/\/[^\s"'<>]+$/i.test(u || '') ? u : '';
 
 /* ---------- styles ---------- */

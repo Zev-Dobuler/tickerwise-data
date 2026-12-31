@@ -371,9 +371,6 @@ const FCOLS = [
   ['Price', 'px', 'Price', r => lastPx(r.t), r => usd(lastPx(r.t)), 1],
   ['Price', 'dayP', 'Today', r => dayPx(r.t), r => sgn(dayPx(r.t), 2), 1],
   ['Scores', 'ws', 'Tickerwise Score', r => r.s.ws, r => nz(r.s.ws) ? `<span class="mp-sc" style="background:${scCol(r.s.ws)[0]};color:${scCol(r.s.ws)[1]}">${r.s.ws}/10</span>` : '—', 1],
-  ['Scores', 'zs', 'Zev Score', r => FCV(r.s, 'Zev Score'), r => nz(FCV(r.s, 'Zev Score')) ? FCV(r.s, 'Zev Score') : '—', 1],
-  ['Scores', 'zk', 'Zacks Rank', r => FCV(r.s, 'Zacks Score'), r => nz(FCV(r.s, 'Zacks Score')) ? FCV(r.s, 'Zacks Score') : '—', 1],
-  ['Scores', 'ss', 'Smart Score', r => FCV(r.s, 'Smart Score'), r => nz(FCV(r.s, 'Smart Score')) ? FCV(r.s, 'Smart Score') : '—', 1],
   ['Analysts', 'up', 'Analyst Upside', r => anUp(r.t), r => sgn(anUp(r.t)), 1],
   ['Analysts', 'tgt', 'Avg Price Target', r => ((TW.AN || {})[r.t] || [])[0], r => usd(((TW.AN || {})[r.t] || [])[0]), 1],
   ['Analysts', 'cons', 'Consensus', r => CONSR[((TW.AN || {})[r.t] || [])[7]] || null, r => { const v = ((TW.AN || {})[r.t] || [])[7]; return v && v !== 'void 0' ? esc(v) : '—'; }],
@@ -407,11 +404,6 @@ const FCOLS = [
   ['Earnings', 'l4', 'Beat Rate (4 Qtrs)', r => (r.s.earn || {}).l4, r => p0((r.s.earn || {}).l4), 1],
   ['Earnings', 'stk', 'Beat Streak', r => (r.s.earn || {}).streak, r => nz((r.s.earn || {}).streak) ? r.s.earn.streak : '—', 1],
   ['Earnings', 'er', 'Next Earnings', r => daysTo((r.s.earn || {}).next), r => { const d = daysTo((r.s.earn || {}).next); return d != null && d >= 0 ? `<span class="${d <= 14 ? 'mp-er' : ''}">${esc(erOf(r.s))}</span>` : '—'; }, 1],
-  ['Zacks Style', 'zv', 'Value', r => ZN[ZSV(r.t, 'v')] || null, r => ZSV(r.t, 'v') || '—', 1],
-  ['Zacks Style', 'zg', 'Growth', r => ZN[ZSV(r.t, 'g')] || null, r => ZSV(r.t, 'g') || '—', 1],
-  ['Zacks Style', 'zm', 'Momentum', r => ZN[ZSV(r.t, 'm')] || null, r => ZSV(r.t, 'm') || '—', 1],
-  ['Zacks Style', 'zvgm', 'VGM', r => ZN[ZSV(r.t, 'vgm')] || null, r => ZSV(r.t, 'vgm') || '—', 1],
-  ['Zacks Style', 'zir', 'Industry Rank', r => ZSV(r.t, 'ir'), r => ZSV(r.t, 'ir') ? ZSV(r.t, 'ir') + ' of ' + (ZSV(r.t, 'irn') || '—') : '—', 1],
   /* Tickerwise Grades (December 30th, 2026; kit/grades.py, X[t].gr) */
   ...[['tgv', 'Value Grade', 0], ['tgg', 'Growth Grade', 1], ['tgm', 'Momentum Grade', 2], ['tgq', 'Quality Grade', 3], ['tgc', 'Calm Grade', 4], ['tgw', 'Goodwill', 5], ['tgd', 'Debt & Cash', 6], ['tga', 'All-Round', 11]].map(([k, n, i]) => ['Tickerwise Grades', k, n, r => { const g = (((TW.X || {})[r.t] || {}).gr || [])[i]; return g ? 'FDCBA'.indexOf(g) : null; }, r => { const g = (((TW.X || {})[r.t] || {}).gr || [])[i]; return g ? `<b style="color:${'AB'.includes(g) ? '#00A862' : g === 'C' ? '#B07A00' : '#D72B45'}">${g}</b>` : '—'; }, 1]),
   ['Tickerwise Grades', 'tgi', 'Industry Rank', r => { const g = ((TW.X || {})[r.t] || {}).gr || []; return g[8] || null; }, r => { const g = ((TW.X || {})[r.t] || {}).gr || []; return g[8] ? '#' + g[8] + ' of ' + g[9] : '—'; }, 1],
@@ -420,7 +412,7 @@ const FCOLS = [
   ['About', 'th', 'Theme', r => r.s.th, r => esc(r.s.th || '—')],
   ['About', 'sec', 'Sector', r => r.s.sec, r => esc(r.s.sec || '—')]];
 /* owner only (December 30th, 2026): Zacks, TipRanks and the Zev Score are not in the public data, so visitors don't get their columns */
-/* Zev, December 30th, 2026: gone for everyone, owner included */ for (let i = FCOLS.length - 1; i >= 0; i--) if (FCOLS[i][0] === 'Zacks Style' || ['zs', 'zk', 'ss', 'cons'].includes(FCOLS[i][1])) FCOLS.splice(i, 1);
+/* Zev, December 30th, 2026: gone for everyone, owner included */ for (let i = FCOLS.length - 1; i >= 0; i--) if (['cons'].includes(FCOLS[i][1])) FCOLS.splice(i, 1);
 const FT = {};
 /* a column added after a member saved an order goes next to its neighbor, not to the far right */
 const slot = (out, all, k) => { const i = all.indexOf(k); for (let j = i + 1; j < all.length; j++) { const at = out.indexOf(all[j]); if (at >= 0) { out.splice(at, 0, k); return; } } out.push(k); };

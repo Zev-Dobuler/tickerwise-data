@@ -88,21 +88,19 @@ function concentration(W, rs) { const ws = W.map(x => x.w * 100).sort((a, b) => 
 function render(st, P, R, wl) { /* wl = My Watchlist (app80): every stock counted equally, returns the two blocks instead of drawing them */
   const W = holdingsW(R); if (!wl) $$('.mi-sec').forEach(e => e.remove()); if (!W.length) return;
   const kp = $('.mp-k'), app = $('#app'); if (!wl && (!kp || !app)) return;
-  const ws = wav(W, x => x.s.ws), zr = wav(W, x => Fv(x.t, 'Zacks Score')), sm = wav(W, x => Fv(x.t, 'Smart Score')), rs = riskStats(W), cc = concentration(W, rs);
+  const ws = wav(W, x => x.s.ws), zr = { v: null }, sm = { v: null }, rs = riskStats(W), cc = concentration(W, rs);
   const zs = k => wav(W, x => LET[((TW.ZS || {})[x.t] || {})[k]]), PIL = k => wav(W, x => (x.s.P || {})[k]);
   const zLab = v => v == null ? '—' : v <= 1.5 ? 'Strong Buy' : v <= 2.5 ? 'Buy' : v <= 3.5 ? 'Hold' : v <= 4.5 ? 'Sell' : 'Strong Sell';
   const smLab = v => v == null ? '—' : v >= 8 ? 'Outperform' : v >= 4 ? 'Neutral' : 'Underperform';
-  const zTop = W.filter(x => Fv(x.t, 'Zacks Score') != null && Fv(x.t, 'Zacks Score') <= 2).reduce((a, x) => a + x.w, 0) * 100;
+  const zTop = 0;
   const beta = rs ? rs.beta : wav(W, x => x.s.beta).v, gr = (PIL('g').v || 50), vl = (zs('v').v != null ? (zs('v').v - 1) / 4 * 100 : 50);
   const persona = beta > 1.4 && gr > 65 ? ['🚀', 'Aggressive Growth', 'High-growth, high-swing stocks: big upside, bigger drops.'] : beta > 1.15 ? ['⚡', 'Growth Seeker', 'Growth-tilted and more volatile than the market.'] : vl > 65 && beta < 1 ? ['🏛️', 'Value Investor', 'Cheaper, steadier companies.'] : beta < 0.85 ? ['🛡️', 'Defensive', 'Steadier than the market: smaller swings both ways.'] : ['⚖️', 'Balanced', 'Close to the market in both risk and style.'];
   const pctl = v => v == null ? '' : `better than ${Math.round(v)}% of the stocks we cover`;
   /* 1. Scorecard on top */
   const top = document.createElement('div'); top.className = 'mi-sec'; top.innerHTML = card('Portfolio Scorecard', 'value-weighted across your holdings', `
     <div class="mi-gg">${gauge(ws.v != null ? (ws.v - 1) / 9 * 100 : null, 'Tickerwise Score', ws.v != null ? pctl(pctRank(ws.v, x => x.s.ws)) : 'no covered holdings', { big: ws.v != null ? ws.v.toFixed(1) + '/10' : '—' })}
-      ${SHOW_PAID ? gauge(zr.v != null ? (5 - zr.v) / 4 * 100 : null, 'Zacks Rank <em class="mi-pv">preview</em>', zr.v != null ? zLab(zr.v) + ' · ' + zTop.toFixed(0) + '% of money in Rank 1–2' : '', { big: zr.v != null ? zr.v.toFixed(1) : '—' }) : ''}
-      ${SHOW_PAID ? gauge(sm.v != null ? (sm.v - 1) / 9 * 100 : null, 'TipRanks Smart Score <em class="mi-pv">preview</em>', smLab(sm.v), { big: sm.v != null ? sm.v.toFixed(1) + '/10' : '—' }) : ''}
       ${wl ? '' : gauge(cc.score, 'Concentration Risk', cc.lab + ' risk · lower is safer', { rev: 1, big: cc.score + '/100' })}</div>
-    ${SHOW_PAID ? `<div class="mi-z"><span>Zacks Style Scores <em class="mi-pv">preview</em></span>${[['v', 'Value'], ['g', 'Growth'], ['m', 'Momentum'], ['vgm', 'VGM']].map(([k, n]) => { const v = zs(k).v; return `<b class="mi-l mi-l${letOf(v)}">${n} ${letOf(v)}</b>`; }).join('')}</div>` : ''}
+    
     ${(() => { const G = i => { let sw = 0, sp = 0; W.forEach(x => { const g = ((((window.TW || {}).X || {})[x.t] || {}).gr || [])[i]; if (g) { sw += x.w; sp += x.w * 'FDCBA'.indexOf(g); } }); if (!sw) return null; const p = sp / sw; return p >= 3.5 ? 'A' : p >= 2.5 ? 'B' : p >= 1.5 ? 'C' : p >= 0.5 ? 'D' : 'F'; };
       const L = [['Value', 0], ['Growth', 1], ['Momentum', 2], ['Quality', 3], ['Calm', 4], ['Goodwill', 5], ['Debt & Cash', 6]].map(([n, i]) => [n, G(i)]).filter(x => x[1]);
       return L.length ? `<div class="mi-z"><span>Tickerwise Grades <a href="#/how-we-score" style="font-weight:600">(how)</a></span>${L.map(([n, g]) => `<b class="mi-l mi-l${g}">${n} ${g}</b>`).join('')}</div>` : ''; })()}

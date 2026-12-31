@@ -65,14 +65,14 @@ function movers() {
   return `<div class="card" id="tw-mv"><div class="mn-h"><h3>Market Movers</h3><div class="mn-tabs">${IDX.map(x => `<button type="button" class="${x[0] === mvI ? 'on' : ''}" data-i="${x[0]}">${x[1]}</button>`).join('')}</div>
     <div class="mn-tabs per" style="margin-left:auto">${PER.map(x => `<button type="button" class="${x[0] === mvP ? 'on' : ''}" data-p="${x[0]}">${x[0]}</button>`).join('')}</div></div>
     <div class="mn-cols"><div><h4>TOP</h4>${top.map(row).join('')}</div><div><h4>BOTTOM</h4>${bot.map(row).join('')}</div></div>
-    <p class="mn-src">${L.length} stocks · ${mvP === '1D' ? 'last session' : mvP === 'YTD' ? 'since Jan 1' : 'past ' + (mvP === '1W' ? 'week' : 'month')} · as of ${fd(NX.IX.read)} close. Stocks we cover open their page. Index lists from stockanalysis.com, prices from Yahoo Finance. <a href="#/markets/heatmap">See all on the heatmap →</a></p></div>`;
+    <p class="mn-src">${L.length} stocks · ${mvP === '1D' ? 'last session' : mvP === 'YTD' ? 'since Jan 1' : 'past ' + (mvP === '1W' ? 'week' : 'month')} · as of ${fd(NX.IX.read)} close. Stocks we cover open their page. <a href="#/markets/heatmap">See all on the heatmap →</a></p></div>`;
 }
 const when = ts => { const d = new Date(ts * 1000), h = (Date.now() - d) / 36e5; if (h < 1) return Math.max(1, Math.round(h * 60)) + ' min ago'; if (h < 24) return Math.round(h) + (Math.round(h) === 1 ? ' hour ago' : ' hours ago'); return d.toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' }); };
 function news() {
   if (!TOPN || !(TOPN.A || []).length) return '';
   const chip = t => { const v = IX && IX[t], own = BY && BY[t], r = v ? v[4] : null; return `<${own ? `a class="tk" href="#/stock/${esc(t)}"` : 'span class="tk"'}>${esc(t)}${r != null ? ` <span class="${r >= 0 ? 'up' : 'dn'}">${pc(r)}</span>` : ''}</${own ? 'a' : 'span'}>`; };
   return `<div class="card" id="tw-nw"><div class="mn-h"><h3>Latest News</h3><span class="muted" style="font-size:12px;margin-left:auto">Updated ${when(TOPN.at)}</span></div>
-    <div class="nw-list">${TOPN.A.map((a, i) => `<div class="nw-i${i >= 8 ? ' more' : ''}"><div class="nw-t">${when(a[3])}</div><a class="hl" href="${esc(a[2])}" target="_blank" rel="noopener nofollow">${esc(a[0])}</a><div class="nw-m"><span>${esc(a[1])} ↗</span>${(a[4] || []).map(chip).join('')}</div></div>`).join('')}</div>
+    <div class="nw-list">${TOPN.A.map((a, i) => `<div class="nw-i${i >= 8 ? ' more' : ''}"><div class="nw-t">${when(a[3])}</div>${/^https?:/.test(a[2] || '') ? `<a class="hl" href="${esc(a[2])}" target="_blank" rel="noopener nofollow">${esc(a[0])}</a>` : `<span class="hl">${esc(a[0])}</span>`}<div class="nw-m">${a[1] ? `<span>${esc(a[1])}${/^https?:/.test(a[2] || '') ? ' ↗' : ''}</span>` : ''}${(a[4] || []).map(chip).join('')}</div></div>`).join('')}</div>
     <button type="button" class="btn nw-more">Show all ${TOPN.A.length}</button>
     <p class="mn-src">Headlines are written by Tickerwise from the day's reporting; each links to the original source. Chips show the stock's last-session move.</p></div>`;
 }

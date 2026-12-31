@@ -31,7 +31,7 @@ const css = document.createElement('style'); css.textContent = `.ph-s,.ph-k,.ph-
 .ph-clip>.ph-btn{position:absolute;left:0;right:0;bottom:0;width:100%;margin:0;padding:44px 0 14px;border:0;border-radius:0;background:linear-gradient(to bottom,rgba(255,255,255,0),#fff 55%)}
 }@media(min-width:761px){.ph-ch,.ph-btn{display:none!important}}`; document.head.appendChild(css);
 
-const FOLD = [/^Quarterly Results/, /^Valuation & Cash Flow/, /^Fair Value/, /^Zacks Style/, /^Performance/, /^Compare With Similar/, /^Tickerwise Research/, /^Community/, /^Latest Earnings Call/, /^Calendar-Year/, /Ask AI/, /^ETFs That Own/, /^Returns Vs/], ST = {};
+const FOLD = [/^Quarterly Results/, /^Valuation & Cash Flow/, /^Fair Value/, /^Performance/, /^Compare With Similar/, /^Tickerwise Research/, /^Community/, /^Latest Earnings Call/, /^Calendar-Year/, /Ask AI/, /^ETFs That Own/, /^Returns Vs/], ST = {};
 const put = (el, h) => { if (el.dataset.h !== h) { el.dataset.h = h; el.innerHTML = h; } };
 const pc = (v, d) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toLocaleString('en-US', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 }) + '%', xx = v => v >= 100 ? Math.round(v).toLocaleString('en-US') + 'x' : v.toFixed(1) + 'x';
 function head(t, s) {

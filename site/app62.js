@@ -11,7 +11,7 @@
 #app .iv-grp{max-width:100%;min-width:0}
 #app .card-h{flex-wrap:wrap;gap:8px}
 #app .sec-h{flex-wrap:wrap;gap:8px}
-/* stock pages: Returns vs the S&P 500 boxes, earnings stat boxes, Zacks style tiles */
+/* stock pages: Returns vs the S&P 500 boxes, earnings stat boxes */
 #app .vs-grid,#app .stat-grid,#app .formula{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 #app .vs-box,#app .stat,#app .formula>.card,#app .zs-t{min-width:0;overflow-wrap:break-word}
 #app .vs-r{flex-wrap:wrap;gap:2px 6px}
