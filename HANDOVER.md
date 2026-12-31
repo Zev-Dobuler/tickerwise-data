@@ -765,3 +765,12 @@ Zev: "very boxy, I don't like it ... lines with a circle for each quarter, perce
 - Data: `fin/<T>.json` diluted shares. The file's Q4 is the full-year average, so Q4 = 4 x year minus the other three quarters.
 - The explanation under the chart is written by `explain()` from the stock's own numbers: fewer / same / more shares, buybacks against staff stock, one big deal (`DEAL`, each checked in a filing), and "why the line starts in ..." for a stock whose count jumped more than 60% in a year (usually a new listing; the line starts after it).
 - **Rollout, only after Zev approves:** make `on()` true for every stock with a fin file, check every jump over 60% for a real deal and add it to `DEAL`, use company names in `NM`, and add the same tab to Portfolio and Watchlist Over Time (the change-together rule).
+
+## December 31st, 2026: The Bigger Picture and the insider columns (AMD and NVDA only, waiting for Zev's yes)
+- `site/app123.js`, bundle order 120, 122, 123, 119. Which stocks = `ON` in app122. app120 now also keeps numbers off the names at the end of the lines (every Over Time chart).
+- Compare Over Time, tab "The Bigger Picture": At The Same Size, What $1,000 Buys You, What Moved The Price?, Where Did The Cash Go?, Insider Trades (bars).
+- Stock page: What Moved The Price? (Valuation, card `bp-move`, listed in app74 VIEW), Where Did The Cash Go? (Cash & Dilution, `bp-cash`, after `#cr84`), Insider Buying And Selling, Month By Month (Insiders, `bp-ins`, before Latest Informative Transactions).
+- What Moved The Price: price = sales x margin x P/E / shares; each part gets its share of the change by its logarithm, so the parts add up. Losses at either end: sales and price-to-sales instead.
+- Cash: a deals number that is missing in the file is never shown as zero; it stays inside Everything Else and the note says so.
+- Insiders: TW.X[t].i[7] buys and i[8] sales, informative only, with the reason on the card. 298 of 800 stocks had an informative buy on December 30th, 2026.
+- **Rollout, only after Zev approves:** same list as Share Count above, plus banks and insurers (cash flow means something else there: hide Where Did The Cash Go), companies with two reports a year, foreign-currency filers (What $1,000 Buys You), and stocks without `max/<T>.txt`.
