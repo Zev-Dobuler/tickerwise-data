@@ -20,7 +20,7 @@ if (AUTH) {
   (PRIV.schwab || []).forEach(r => { SCH[r.Tickers] = r; });
   (D.verdicts || []).forEach(r => { VER[r.ticker] = r; });
   (D.dailyupd || []).forEach(r => { DUP[r.ticker] = r; });
-  (D.tipranks_ta || []).forEach(r => { TRK[r.ticker] = r; });
+  (D.x_ta || []).forEach(r => { TRK[r.ticker] = r; });
 }
 const HOLD = t => AUTH && !!SCH[t];
 const parseJ = v => { if (typeof v !== 'string') return v; try { return JSON.parse(v); } catch (e) { return v; } };
@@ -131,13 +131,13 @@ function portfolio() {
   if (!AUTH) return locked('My Portfolio');
   const rows = PRIV.schwab.map(r => { const s = BY[r.Tickers] || {}, f = F[r.Tickers] || {}, v = VER[r.Tickers] || {};
     return { t: r.Tickers, n: s.n || '', val: r['Holdings Value'], w: r['% Holdings'], sh: r['Shares Owned'], cost: r['Purchase Price'], px: r.Price, g: r['Holding Gain Change $'], gp: r['Holding Gain Change %'],
-      vd: v.verdict || '', act: v.action || '', zev: f['Zev Score'] ? f['Zev Score'][0] : null, zk: f['Zacks Score'] ? f['Zacks Score'][0] : null, sm: f['Smart Score'] ? f['Smart Score'][0] : null, ws: s.ws, th: s.th || '' }; });
+      vd: v.verdict || '', act: v.action || '', zev: f['x_zs'] ? f['x_zs'][0] : null, zk: f['x_zk'] ? f['x_zk'][0] : null, sm: f['x_ss'] ? f['x_ss'][0] : null, ws: s.ws, th: s.th || '' }; });
   const tot = rows.reduce((a, r) => a + (r.val || 0), 0), gain = rows.reduce((a, r) => a + (r.g || 0), 0), cost = tot - gain;
   const best = rows.slice().sort((a, b) => b.gp - a.gp)[0], worst = rows.slice().sort((a, b) => a.gp - b.gp)[0];
   const byTh = {}; rows.forEach(r => { byTh[r.th] = (byTh[r.th] || 0) + r.val; });
   const th = Object.entries(byTh).sort((a, b) => b[1] - a[1]);
   const vc = v => v === 'Buy' ? 'b-up' : v === 'Sell' ? 'b-dn' : v === 'Hold' ? 'b-am' : 'b-gr';
-  const cols = [['t', 'Stock'], ['val', 'Value'], ['w', '% of Portfolio'], ['sh', 'Shares'], ['cost', 'Avg Cost'], ['px', 'Price'], ['g', 'Gain $'], ['gp', 'Gain %'], ['vd', 'Verdict'], ['act', 'Action'], ['zev', 'Zev Score'], ['zk', 'Zacks'], ['sm', 'Smart Score'], ['ws', 'Tickerwise']];
+  const cols = [['t', 'Stock'], ['val', 'Value'], ['w', '% of Portfolio'], ['sh', 'Shares'], ['cost', 'Avg Cost'], ['px', 'Price'], ['g', 'Gain $'], ['gp', 'Gain %'], ['vd', 'Verdict'], ['act', 'Action'], ['zev', 'x_zs'], ['zk', 'Retired'], ['sm', 'x_ss'], ['ws', 'Tickerwise']];
   $('#app').innerHTML = `<section class="page-h"><div class="wrap"><h1>My Portfolio</h1><p>From your Schwab sheet, with the verdicts and scores from the nightly report. Only you can see this page.</p></div></section>
   <section class="sec" style="padding-top:22px"><div class="wrap" style="display:flex;flex-direction:column;gap:18px">
   <div class="tw-big">${[['Total Value', usd(tot)], ['Total Gain', `<span class="${cls(gain)}">${usd(gain)}</span>`], ['Gain on Cost', `<span class="${cls(gain)}">${sg(cost ? gain / cost * 100 : null)}</span>`], ['Positions', rows.length],
@@ -190,7 +190,7 @@ function scoresCard(s) {
     nz(last && last.m50) && nz(last && last.m200) ? (() => { const g = (last.m50 / last.m200 - 1) * 100; return t2('50-Day Vs 200-Day', pc(g), g >= 0 ? 'Golden-cross regime' : 'Death-cross regime', g >= 0 ? YEL : PINK, g < 0 ? '#D72B45' : ''); })() : '',
     t2('RSI (14)', nz(rsi) ? Math.round(rsi) : '—', nz(rsi) ? (rsi >= 70 ? 'Overbought (70+)' : rsi <= 30 ? 'Oversold (30 or less)' : 'Neutral (30–70)') : '', nz(rsi) ? (rsi >= 70 ? PINK : rsi <= 30 ? BLU : GRN) : '')];
   const psc = nz(f['P/S'] && f['P/S'][0]) && nz(f['Forward P/S'] && f['Forward P/S'][0]) && f['P/S'][0] > 0 ? (f['Forward P/S'][0] / f['P/S'][0] - 1) * 100 : null;
-  const sc = [ft('Zev Score', 'Zev Score', 'n'), ft('Smart Score', 'Smart Score', 'n'), ft('Zacks Score', 'Zacks Score', ''), ft('Analyst Consensus', 'Analyst Consensus', '')];
+  const sc = [ft('x_zs', 'x_zs', 'n'), ft('x_ss', 'x_ss', 'n'), ft('x_zk', 'x_zk', ''), ft('Analyst Consensus', 'Analyst Consensus', '')];
   const peG = f['P/E Growth'] && nz(f['P/E Growth'][0]) && +f['P/E Growth'][0] > -100 ? +f['P/E Growth'][0] : null, pec = nz(peG) ? (100 / (100 + peG) - 1) * 100 : null;
   const SP = '<div class="ov-sp"></div>', or = x => x || SP;
   const vg = [ft('EPS Growth', 'EPS Growth', 'pct'), ft('P/E', 'P/E', 'x'), ft('Forward P/E', 'Forward P/E', 'x'), nz(pec) ? t2('P/E Compression', pc(pec), 'forward vs trailing · EPS ' + pc(peG) + ' next 12M', '', pec < 0 ? '#D72B45' : '#00995A') : ''].map(or)

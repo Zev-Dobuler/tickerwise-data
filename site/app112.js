@@ -120,7 +120,7 @@ function render() { css(); const f = FG(); document.title = 'Market Temperature 
     try { w.innerHTML = page(o); wireHist(o); } catch (e) { w.innerHTML = '<div class="card"><p style="margin:0">Something went wrong.</p></div>'; if (window.console) console.error(e); } }); }
 /* ---------- Markets > Sentiment: swap the three old index cards ---------- */
 function sentiment() { const hs = $$('#app .card-h h3'); const c = t => { const h = hs.find(x => t.test(x.textContent.trim())); return h && h.closest('.card'); };
-  const c1 = c(new RegExp('^(' + CN + ' )?' + FGR + ' Index$')), c2 = c(new RegExp('^' + FGR + ' History$')), c3 = c(/^What Drives The Reading$/); if (!c1 && !c2 && !c3) return false; css();
+  const c1 = c(new RegExp('^((' + CN + ' )?' + FGR + '|Market Mood) Index$')), c2 = c(new RegExp('^(' + FGR + '|Market Mood) History$')), c3 = c(/^What Drives The Reading$/); if (!c1 && !c2 && !c3) return false; css();
   const f = FG(); if (c1 && f) c1.innerHTML = `<div class="card-h"><h3>Market Temperature</h3><span>reading of ${dl(f.t)} · <a href="#/market-temperature">how it works</a></span></div><div class="mt-sent"><div>${dial(f.s, 300)}</div><div><p class="mt-num" style="color:${col(f.s)};font-size:44px">${f.s}° ${esc(band(f.s)[2])}</p><p class="mt-say" style="font-size:15.5px">${MEAN[band(f.s)[2]][0]}: ${MEAN[band(f.s)[2]][1]}</p>${chips(f)}</div></div>${scale(f.s)}`;
   load().then(o => { if (!o) return;
     if (c2) { c2.innerHTML = `<div class="card-h"><h3>Market Temperature History</h3><span>weekly, 0° to 100°</span></div>${histCard(o, 'mt-h2', '1Y')}`; wireHist(o); }

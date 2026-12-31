@@ -220,7 +220,7 @@ function qChart(s) {
     return `<polyline fill="none" stroke="${c}" stroke-width="2.4" points="${p.map(a => a[0].toFixed(1) + ',' + a[1].toFixed(1)).join(' ')}"/>` + p.map(a => `<circle cx="${a[0]}" cy="${a[1]}" r="3.8" fill="${c}"/>`).join(''); };
   g += ln('gm', '#F28C28') + ln('npm', '#0EA5E9') + ln('y', '#9B6BDE');
   q.forEach((x, i) => { g += `<rect class="hv" x="${pl + i * bw}" y="${pt}" width="${bw}" height="${ih}" fill="transparent" data-tip="${esc([x.p, '~Reported quarter', 'Revenue: ' + money(x.rev), nz(ni(x)) ? 'Net income: ' + money(ni(x)) : '', nz(x.gm) ? 'Gross margin: ' + x.gm.toFixed(1) + '%' : '', nz(x.npm) ? 'Net margin: ' + x.npm + '%' : '', nz(x.y) ? '!Revenue growth y/y: ' + sg(x.y, 0) : ''].filter(Boolean).join('|'))}" data-c="${cls(x.y)}"/>`; });
-  return `<div class="chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Quarterly revenue, net income and margins">${g}</svg></div><div class="legend"><span><i style="background:#2F6FDE"></i>Revenue</span><span><i style="background:#1AA37A"></i>Net Income</span>${q.some(x => nz(x.gm)) ? '<span><i style="background:#F28C28;border-radius:50%"></i>Gross Margin %</span>' : ''}<span><i style="background:#0EA5E9;border-radius:50%"></i>Net Profit Margin %</span><span><i style="background:#9B6BDE;border-radius:50%"></i>Revenue Growth Y/Y %</span></div><p class="muted" style="font-size:12.5px;margin:8px 0 0">Reported (GAAP) results by calendar quarter. Net income is estimated from revenue × net margin. Gross margin from stockanalysis.com. Growth above 300% is drawn at the top edge; hover for the real number.</p>`;
+  return `<div class="chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Quarterly revenue, net income and margins">${g}</svg></div><div class="legend"><span><i style="background:#2F6FDE"></i>Revenue</span><span><i style="background:#1AA37A"></i>Net Income</span>${q.some(x => nz(x.gm)) ? '<span><i style="background:#F28C28;border-radius:50%"></i>Gross Margin %</span>' : ''}<span><i style="background:#0EA5E9;border-radius:50%"></i>Net Profit Margin %</span><span><i style="background:#9B6BDE;border-radius:50%"></i>Revenue Growth Y/Y %</span></div><p class="muted" style="font-size:12.5px;margin:8px 0 0">Reported (GAAP) results by calendar quarter. Net income is estimated from revenue × net margin. Growth above 300% is drawn at the top edge; hover for the real number.</p>`;
 }
 /* ---------- Compare With Similar Stocks (Nov 21, 2026, v2): chips on top pick the chart lines (any number); "Compare" ticks on the cards pick up to 3 for the Compare page. Same for every stock. ---------- */
 const PEER_P = {}, PEER_ON = {}, PEER_CK = {}, PEER_R = [['1M', '1 Month', 30], ['3M', '3 Months', 91], ['YTD', 'YTD', 'ytd'], ['1Y', '1 Year', 365]];
@@ -268,7 +268,7 @@ window.twPeerLine = (t, x) => { const o = PEER_ON[t]; if (!o) return; o.has(x) ?
 window.twPeerGo = t => { const sel = [...(PEER_CK[t] || [])].slice(0, 3); if (!sel.length) return; location.hash = '#/compare/' + [t].concat(sel).join(','); };
 document.addEventListener('change', e => { const c = e.target.closest && e.target.closest('.pc-ck'); if (!c) return; const box = c.closest('.card'), t = box.id.replace(/^peer-/, ''), K = PEER_CK[t]; if (!K) return;
   if (c.checked) { if (K.size >= 3) { c.checked = false; return; } K.add(c.value); } else K.delete(c.value); peerRedraw(t); });
-/* ---------- Quarterly history from stockanalysis.com (Nov 21, 2026): gross margin, forward P/E, P/S and FCF margin by quarter. Same source for every stock. ---------- */
+/* ---------- Quarterly history from public data (Nov 21, 2026): gross margin, forward P/E, P/S and FCF margin by quarter. Same source for every stock. ---------- */
 const qhLab = k => { const M = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], [m, y] = String(k).split(' '), mo = M.indexOf(m) + 1; if (!mo) return k;
   const mm = mo - 1 || 12, yy = +y - (mo === 1 ? 1 : 0); return 'Q' + (Math.floor((mm - 1) / 3) + 1) + ' ' + String(yy).padStart(2, '0'); };
 function qhMap(s, f) { const Q = (TW.QH || {})[s.t], o = {}; if (!Q || !Q[f]) return o; Q.k.forEach((k, i) => { if (nz(Q[f][i])) o[qhLab(k)] = Q[f][i]; }); return o; }
@@ -301,25 +301,25 @@ function qhCard(s) {
   const idx = Q.k.map((_, i) => i).reverse(), L = idx.map(i => qhLab(Q.k[i])), col = f => idx.map(i => Q[f] ? Q[f][i] : null);
   const val = f => col(f).map(v => nz(v) && v > 0 && v <= 400 ? v : null), cur = (j) => Q.c && nz(Q.c[j]) && Q.c[j] > 0 && Q.c[j] <= 400 ? Q.c[j] : null;
   const fcf = col('fcf').map(v => nz(v) ? Math.max(-200, Math.min(200, v)) : null);
-  return `<div class="card"><div class="card-h"><h3>Valuation &amp; Cash Flow by Quarter</h3><span>at each quarter-end, and today · stockanalysis.com, read ${dfmt(TW.QHd || TW.asof)}</span></div>
+  return `<div class="card"><div class="card-h"><h3>Valuation &amp; Cash Flow by Quarter</h3><span>at each quarter-end, and today · read ${dfmt(TW.QHd || TW.asof)}</span></div>
     ${qhPanel('Forward P/E at each quarter-end, and today', L, val('fpe'), '#C9A000', 'x', cur(0))}
     ${qhPanel('Price / Sales at each quarter-end, and today', L, val('ps'), '#E04B4B', 'x', cur(1))}
     ${qhPanel('Free Cash Flow Margin by quarter', L, fcf, '#D946EF', '%', null, (avg, ok, F) => `Avg ${F(avg)} over ${ok.length} quarters (dotted line) · latest ${F(ok[ok.length - 1][1])}`)}
     <p class="muted" style="margin:6px 0 0;font-size:12.5px">Dotted line = average of the quarter-ends shown. A multiple below its own average can mean the stock is cheaper than usual, or that the market expects slower growth. Price / sales uses the past 12 months of sales. Multiples above 400x or below zero (losses) are left out.</p></div>`;
 }
-/* ---------- What's Happening (last 30 days) and Zacks Style Scores + Industry Rank (Nov 21, 2026). Same data and layout for every stock. ---------- */
+/* ---------- What's Happening (last 30 days) and Retired Style Scores + Industry Rank (Nov 21, 2026). Same data and layout for every stock. ---------- */
 const ZG = { A: ['#00B86B', '#E7F8EF'], B: ['#3FA34D', '#EEF8EA'], C: ['#C99A00', '#FFF7DB'], D: ['#E8743B', '#FFF0E6'], F: ['#F0324F', '#FFEDF0'] };
 function zsCard(s) {
   const Z = (TW.ZS || {})[s.t]; if (!Z) return '';
-  const zr = fcv(s, 'Zacks Score'), zn = ['', 'Strong Buy', 'Buy', 'Hold', 'Sell', 'Strong Sell'][zr] || '';
+  const zr = fcv(s, 'x_zk'), zn = ['', 'Strong Buy', 'Buy', 'Hold', 'Sell', 'Strong Sell'][zr] || '';
   const tile = (l, v, sub) => { const c = ZG[v] || ['#94A3B8', '#F1F5F9']; return `<div class="zs-t" style="--c:${c[0]};--b:${c[1]}"><span>${l}</span><b>${v || '—'}</b><small>${sub}</small></div>`; };
   const pctTop = nz(Z.ir) && nz(Z.irn) ? Z.ir / Z.irn * 100 : null, top = nz(pctTop) && pctTop <= 50;
   const ir = nz(pctTop) ? `<div class="zs-ir"><div class="zs-irh"><b>Industry Rank #${Z.ir} of ${Z.irn}</b><span class="badge ${top ? 'b-up' : 'b-dn'}">${top ? 'Top' : 'Bottom'} ${Math.round(top ? pctTop : 100 - pctTop)}%</span></div>
     <div class="zs-bar"><i style="left:${(pctTop).toFixed(1)}%"></i></div><div class="zs-bl"><span>#1 best industry</span><span>#${Z.irn}</span></div>
-    <p class="muted" style="margin:8px 0 0;font-size:13px">${esc(s.t)} is in <b>${esc(Z.ind || 'its industry')}</b>. Zacks ranks all ${Z.irn} industries by the average Zacks Rank of their stocks; industries in the top half have historically beaten those in the bottom half.</p></div>` : '';
-  return `<div class="card"><div class="card-h"><h3>Zacks Style Scores &amp; Industry Rank</h3><span>Zacks, read ${dfmt(TW.ZSd || TW.asof)}</span></div>
-    <div class="zs-g">${nz(zr) ? `<div class="zs-t zs-rk"><span>Zacks Rank</span><b>#${zr}</b><small>${zn}</small></div>` : ''}${tile('Value', Z.v, 'cheap vs earnings, sales, cash')}${tile('Growth', Z.g, 'earnings and sales growth')}${tile('Momentum', Z.m, 'price and estimate trend')}${tile('VGM', Z.vgm, 'all three combined')}</div>${ir}
-    <p class="muted" style="margin:10px 0 0;font-size:12.5px">Grades run A (best) to F (worst). Zacks pairs them with the Zacks Rank: a Rank #1 or #2 with an A or B in your style is its strongest setup. Not investment advice.</p></div>`;
+    <p class="muted" style="margin:8px 0 0;font-size:13px">${esc(s.t)} is in <b>${esc(Z.ind || 'its industry')}</b>. Retired ranks all ${Z.irn} industries by the average Retired Rank of their stocks; industries in the top half have historically beaten those in the bottom half.</p></div>` : '';
+  return `<div class="card"><div class="card-h"><h3>Retired Style Scores &amp; Industry Rank</h3><span>Retired, read ${dfmt(TW.ZSd || TW.asof)}</span></div>
+    <div class="zs-g">${nz(zr) ? `<div class="zs-t zs-rk"><span>Retired Rank</span><b>#${zr}</b><small>${zn}</small></div>` : ''}${tile('Value', Z.v, 'cheap vs earnings, sales, cash')}${tile('Growth', Z.g, 'earnings and sales growth')}${tile('Momentum', Z.m, 'price and estimate trend')}${tile('VGM', Z.vgm, 'all three combined')}</div>${ir}
+    <p class="muted" style="margin:10px 0 0;font-size:12.5px">Grades run A (best) to F (worst). Retired pairs them with the Retired Rank: a Rank #1 or #2 with an A or B in your style is its strongest setup. Not investment advice.</p></div>`;
 }
 function whCard(s) {
   const W = (TW.WH || {})[s.t] || {}, A = (TW.AN || {})[s.t], XI = ((TW.X || {})[s.t] || {}).i, E = s.earn || {};
@@ -328,7 +328,7 @@ function whCard(s) {
   (W.e || []).forEach(e => { if (in30(e[0])) ev.push({ d: e[0], k: 'News', c: 'b-bl', h: esc(e[1]), src: e[3] ? `<a href="${esc(e[3])}" target="_blank" rel="noopener">${esc(e[2] || 'source')}</a>` : esc(e[2] || '') }); });
   const act = a => ({ upgraded: 'upgraded', downgraded: 'downgraded', reiterated: 'reiterated', assigned: 'initiated', initiated: 'initiated', maintained: 'maintained' }[a] || a || 'rated');
   if (A) (A[10] || []).forEach(r => { if (in30(r[5])) ev.push({ d: r[5], k: 'Analyst', c: r[2] === 'buy' ? 'b-up' : r[2] === 'sell' ? 'b-dn' : 'b-am', h: `${esc(r[0])} ${esc(act(r[3]))} ${esc(s.t)} ${/grade/.test(act(r[3])) ? 'to' : 'at'} <b>${esc((r[2] || '').replace(/^./, c => c.toUpperCase()) || '—')}</b>${nz(r[4]) ? `, $${r[4]} target` : ''}`, src: esc(r[1] || '') }); });
-  if (XI && Array.isArray(XI[5])) XI[5].forEach(([nm, role, side, v, d]) => { if (in30(d) && (side === 'B' || side === 'S')) ev.push({ d: d, k: 'Insider', c: side === 'B' ? 'b-up' : 'b-dn', h: `${esc(role || 'Insider')} ${esc(nm)} ${side === 'B' ? 'bought' : 'sold'} ${money(v)} of stock`, src: 'informative trade · TipRanks' }); });
+  if (XI && Array.isArray(XI[5])) XI[5].forEach(([nm, role, side, v, d]) => { if (in30(d) && (side === 'B' || side === 'S')) ev.push({ d: d, k: 'Insider', c: side === 'B' ? 'b-up' : 'b-dn', h: `${esc(role || 'Insider')} ${esc(nm)} ${side === 'B' ? 'bought' : 'sold'} ${money(v)} of stock`, src: 'informative trade' }); });
   (E.h || []).forEach(h => { if (in30(h.d)) { const b = nz(h.e) && nz(h.ee) ? (h.e > h.ee ? 'beat' : h.e < h.ee ? 'missed' : 'matched') : null;
     ev.push({ d: h.d, k: 'Earnings', c: b === 'beat' ? 'b-up' : b === 'missed' ? 'b-dn' : 'b-am', h: `Reported ${esc(h.q)} results${b ? `: EPS of $${h.e.toFixed(2)} ${b} the $${h.ee.toFixed(2)} estimate` : ''}`, src: '' }); } });
   ev.sort((a, b) => a.d < b.d ? 1 : a.d > b.d ? -1 : 0);
@@ -370,7 +370,7 @@ function analystsTab(s) {
   const act = a => ({ upgraded: 'Upgraded', downgraded: 'Downgraded', reiterated: 'Reiterated', assigned: 'Initiated', initiated: 'Initiated', maintained: 'Maintained' }[a] || (a ? a[0].toUpperCase() + a.slice(1) : '—'));
   const pos = p => p === 'buy' ? nbBadge('Buy', 'b-up') : p === 'sell' ? nbBadge('Sell', 'b-dn') : p === 'hold' ? nbBadge('Hold', 'b-am') : '—';
   const rows = (tx || []).map(r => `<tr><td>${dfmt(r[5])}</td><td><b>${esc(r[0])}</b><div class="muted" style="font-size:12.5px">${esc(r[1])}</div></td><td>${esc(act(r[3]))}</td><td>${pos(r[2])}</td><td class="num">${nz(r[4]) ? '$' + r[4] : '—'}</td><td class="num ${cls(up(r[4]))}">${nz(up(r[4])) ? sg(up(r[4]), 0) : '—'}</td></tr>`).join('');
-  return `<div class="card"><div class="card-h"><h3>Analyst Consensus</h3><span>Wall Street analysts, last 3 months · TipRanks, read ${dfmt(rd)}</span></div>
+  return `<div class="card"><div class="card-h"><h3>Analyst Consensus</h3><span>Wall Street analysts, last 3 months · read ${dfmt(rd)}</span></div>
     <div class="an-top"><div><span class="badge ${cc}" style="font-size:15px;padding:7px 14px">${esc(cons || '—')}</span><div class="muted" style="margin-top:8px;font-size:13.5px">${n} analysts${nz(t12) ? ` · ${t12} ratings in the past year` : ''}</div></div>
     <div class="an-bar"><div style="width:${buy / tot * 100}%;background:#00B86B" class="hv" data-tip="Buy|${buy} analysts"></div><div style="width:${hold / tot * 100}%;background:#F5B400" class="hv" data-tip="Hold|${hold} analysts"></div><div style="width:${sell / tot * 100}%;background:#F0324F" class="hv" data-tip="Sell|${sell} analysts"></div></div>
     <div class="an-leg"><span><i style="background:#00B86B"></i>Buy <b>${buy}</b></span><span><i style="background:#F5B400"></i>Hold <b>${hold}</b></span><span><i style="background:#F0324F"></i>Sell <b>${sell}</b></span></div></div></div>
@@ -390,7 +390,7 @@ function qualityTab(s) {
   const f = (v, u) => !nz(v) ? '—' : u === '%' ? sg(v, 1) : u === 'x' ? (+v).toFixed(v >= 100 ? 0 : 1) + 'x' : (+v).toFixed(v >= 10 ? 0 : 2).replace(/\.00$/, '');
   const col = (v, g, b, inv) => !nz(v) ? '' : inv ? (v <= g ? 'up' : v >= b ? 'dn' : '') : (v >= g ? 'up' : v <= b ? 'dn' : '');
   return QS_D.map(([h, L]) => `<div class="card"><div class="card-h"><h3>${h}</h3>${h === 'Growth' && Q.fy ? `<span>annual results through ${esc(Q.fy)}</span>` : ''}</div><div class="stat-grid">${L.map(([k, n, sub, u, g, b, inv]) => nbStat(n, f(Q[k], u), sub, col(Q[k], g, b, inv))).join('')}</div></div>`).join('')
-    + `<div class="card"><div class="card-h"><h3>How to read this</h3></div><p class="muted" style="margin:0">Green is strong and red is weak against common rules of thumb. Growth uses fiscal-year results; ROIC above 15% usually means a real competitive edge. Rising share counts dilute existing owners, which matters most for young companies that fund themselves by selling stock. Source: stockanalysis.com, read ${dfmt(TW.QSd || TW.asof)}.</p></div>`;
+    + `<div class="card"><div class="card-h"><h3>How to read this</h3></div><p class="muted" style="margin:0">Green is strong and red is weak against common rules of thumb. Growth uses fiscal-year results; ROIC above 15% usually means a real competitive edge. Rising share counts dilute existing owners, which matters most for young companies that fund themselves by selling stock. Read ${dfmt(TW.QSd || TW.asof)}.</p></div>`;
 }
 window.twAnalystsTab = analystsTab; window.twQualityTab = qualityTab; window.twPxData = pxData;
 function retChart(s) {
@@ -678,7 +678,7 @@ function pillarWhy(s, k) {
 }
 
 /* screener */
-/* Zev's sheet scores (Zacks, TipRanks Smart Score, consensus, Zev Score, analyst target), colored as in his Excel. */
+/* Zev's sheet scores (Retired, Retired Score, consensus, Retired Score, analyst target), colored as in his Excel. */
 const CONS_RANK = { 'Strong Buy': 5, 'Moderate Buy': 4, 'Buy': 4, 'Hold': 3, 'Moderate Sell': 2, 'Sell': 2, 'Strong Sell': 1 };
 const fcv = (s, k) => { const a = ((TW.F || {})[s.t] || {})[k]; return a && a[0] !== '-' && a[0] !== '' ? a[0] : null; };
 const fclr = c => c && /^#?[0-9a-f]{6}$/i.test(String(c)) && !/^#?(ffffff|000000)$/i.test(c) ? (c[0] === '#' ? c : '#' + c) : null;
@@ -687,9 +687,9 @@ const fcell = (s, k, f) => { const a = ((TW.F || {})[s.t] || {})[k], v = fcv(s, 
 const COLS = [
   ['t', 'Stock', s => s.t, s => `<div style="display:flex;align-items:center;gap:10px">${logo(s)}<div><b>${esc(s.t)}</b><div class="muted" style="font-size:12.5px;max-width:200px;overflow:hidden;text-overflow:ellipsis">${esc(s.n)}</div></div></div>`],
   ['ws', 'Score', s => s.ws, s => `<span class="badge" style="background:${SC_COL(s.ws)}1A;color:${SC_COL(s.ws)};font-size:13px">${s.ws}/10</span>`, 1],
-  ['zs', 'Zev Score', s => fcv(s, 'Zev Score'), s => fcell(s, 'Zev Score'), 1],
-  ['zk', 'Zacks Score', s => fcv(s, 'Zacks Score'), s => fcell(s, 'Zacks Score'), 1],
-  ['ss', 'Smart Score', s => fcv(s, 'Smart Score'), s => fcell(s, 'Smart Score'), 1],
+  ['zs', 'x_zs', s => fcv(s, 'x_zs'), s => fcell(s, 'x_zs'), 1],
+  ['zk', 'x_zk', s => fcv(s, 'x_zk'), s => fcell(s, 'x_zk'), 1],
+  ['ss', 'x_ss', s => fcv(s, 'x_ss'), s => fcell(s, 'x_ss'), 1],
   ['at', 'Analyst Target', s => fcv(s, 'Analyst Price Target %'), s => fcell(s, 'Analyst Price Target %', v => (v > 0 ? '+' : '') + Math.round(v) + '%'), 1],
   ['ac', 'Analyst Consensus', s => CONS_RANK[fcv(s, 'Analyst Consensus')] || null, s => fcell(s, 'Analyst Consensus')],
   ...PILLARS.map(([k, n]) => [k, n === 'Financial Health' ? 'Health' : n === 'Profitability' ? 'Profit' : n, s => s.P[k], s => `<span class="mini"><i style="width:${s.P[k]}%;background:${P_COL(s.P[k])}"></i></span>${s.P[k]}`, 1]),
@@ -857,7 +857,7 @@ function compare(list) {
   const bigM = v => !nz(v) ? '—' : v >= 1e12 ? '$' + (v / 1e12).toFixed(2) + 'T' : v >= 1e9 ? '$' + (v / 1e9).toFixed(1) + 'B' : '$' + (v / 1e6).toFixed(0) + 'M';
   const mult = v => nz(v) && v > 0 ? (+v).toFixed(1) + 'x' : 'n/m', posv = v => nz(v) && v > 0 ? +v : null;
   const fF = k => s => N(fcv(s, k)), fP = k => s => { const v = fcv(s, k); return nz(v) ? pct(+v, 0) : '—'; };
-  const zk = s => { const v = fcv(s, 'Zacks Score'); return nz(v) ? `${fcell(s, 'Zacks Score')} <span class="muted">${['', 'Strong Buy', 'Buy', 'Hold', 'Sell', 'Strong Sell'][v] || ''}</span>` : '—'; };
+  const zk = s => { const v = fcv(s, 'x_zk'); return nz(v) ? `${fcell(s, 'x_zk')} <span class="muted">${['', 'Strong Buy', 'Buy', 'Hold', 'Sell', 'Strong Sell'][v] || ''}</span>` : '—'; };
   const run = s => { const r = XX(s).rw; return !r ? '—' : r[0] === 1 || r[1] >= 120 ? badge('Self-funding', 'b-up') : nz(r[1]) ? Math.round(r[1]) + ' months' : '—'; };
   const runV = s => { const r = XX(s).rw; return !r ? null : r[0] === 1 || r[1] >= 120 ? 999 : N(r[1]); };
   const ins = s => { const i = XX(s).i; return i ? `<span class="up">${i[1]} buys</span> · <span class="${i[2] ? 'dn' : ''}">${i[2]} sells</span>` : '—'; };
@@ -865,11 +865,11 @@ function compare(list) {
   // [label, render, value-for-best (optional), 1 = higher is better / -1 = lower is better]
   const R = [SEC('Scores'),
     ['Tickerwise Score', s => `<b style="color:${SC_COL(s.ws)};font-size:20px">${s.ws}/10</b>`, s => s.ws, 1],
-    ['Zev Score', s => fcell(s, 'Zev Score'), fF('Zev Score'), 1],
-    ['Zacks Rank (1 = best)', zk, fF('Zacks Score'), -1],
-    ...[['v', 'Zacks Value Score'], ['g', 'Zacks Growth Score'], ['m', 'Zacks Momentum Score'], ['vgm', 'Zacks VGM Score']].map(([k, n]) => [n, s => { const z = (TW.ZS || {})[s.t]; const v = z && z[k]; return v ? `<b style="color:${(ZG[v] || ['#0B1B3F'])[0]}">${v}</b>` : '—'; }, s => { const z = (TW.ZS || {})[s.t]; const v = z && z[k]; return v ? 'FDCBA'.indexOf(v) + 1 : null; }, 1]),
-    ['Zacks Industry Rank', s => { const z = (TW.ZS || {})[s.t]; return z && nz(z.ir) ? `#${z.ir} <span class="muted">of ${z.irn} · ${esc(z.ind || '')}</span>` : '—'; }, s => { const z = (TW.ZS || {})[s.t]; return z && nz(z.ir) ? z.ir : null; }, -1],
-    ['Smart Score (1–10)', s => fcell(s, 'Smart Score'), fF('Smart Score'), 1],
+    ['x_zs', s => fcell(s, 'x_zs'), fF('x_zs'), 1],
+    ['Retired Rank (1 = best)', zk, fF('x_zk'), -1],
+    ...[['v', 'Retired Value Score'], ['g', 'Retired Growth Score'], ['m', 'Retired Momentum Score'], ['vgm', 'Retired VGM Score']].map(([k, n]) => [n, s => { const z = (TW.ZS || {})[s.t]; const v = z && z[k]; return v ? `<b style="color:${(ZG[v] || ['#0B1B3F'])[0]}">${v}</b>` : '—'; }, s => { const z = (TW.ZS || {})[s.t]; const v = z && z[k]; return v ? 'FDCBA'.indexOf(v) + 1 : null; }, 1]),
+    ['Retired Industry Rank', s => { const z = (TW.ZS || {})[s.t]; return z && nz(z.ir) ? `#${z.ir} <span class="muted">of ${z.irn} · ${esc(z.ind || '')}</span>` : '—'; }, s => { const z = (TW.ZS || {})[s.t]; return z && nz(z.ir) ? z.ir : null; }, -1],
+    ['Retired Score (1–10)', s => fcell(s, 'x_ss'), fF('x_ss'), 1],
     ['Analyst consensus', s => fcell(s, 'Analyst Consensus'), s => CONS_RANK[fcv(s, 'Analyst Consensus')] || null, 1],
     ['Analyst target (upside)', s => fcell(s, 'Analyst Price Target %', v => (v > 0 ? '+' : '') + Math.round(v) + '%'), fF('Analyst Price Target %'), 1],
     ...PILLARS.map(([k, n]) => [n + ' pillar', s => `<span class="mini" style="width:80px"><i style="width:${s.P[k]}%;background:${P_COL(s.P[k])}"></i></span> <b>${s.P[k]}</b>`, s => s.P[k], 1]),
