@@ -1,0 +1,51 @@
+@GOOGL|2026-10-28|13|https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/2026q3-alphabet-earnings-slides.pdf
+L|People Who Pay|Slide 4. YouTube Music and Premium have 150 million subscribers, free trials included. Google also says that the number of searches grows faster than at any time in the last 5 years.
+L|Why Profit Fell|Slide 5. Look at the line Other Income. It was $12.8B a year ago and minus $8.2B now, because investments lost value. The business itself earned 30% more.
+L|Search And YouTube|Slide 8. The old core still makes most of the money: $39.2B of profit. It kept 40.7¢ of every $1, up from 38.5¢ a year ago.
+L|The Cloud|Slide 9. Profit there more than tripled, from $3.6B to $11.1B. The bars show how fast this second leg is growing.
+L|Computers And Buildings|Slide 11. The slide to remember. The bill went up every quarter: $24.0B a year ago, then $27.9B, $35.7B, $44.9B and now $51.4B.
+L|Spare Cash|Slide 12. In the last 12 months $19.7B was left. A year ago it was $73.6B. Watch if this number falls below zero.
+@PLTR|2026-11-02|34|https://investors.palantir.com/files/Palantir%20-%20Q3%202026%20Business%20Update.pdf
+L|American Companies|Slide 12. Sales to them went from $214M to $984M in less than two years. In the last three months alone they grew 29%.
+L|Growth Plus Profit|Slide 15. Many software companies add their growth and their profit in percent, and 40 counts as good. Palantir shows 158, after 114 a year ago. It uses its own count of profit.
+L|Companies And Governments|Slide 18. All over the world, companies now pay a little more than governments: $1.17B against $1.15B. A year ago it was the other way around.
+L|Number Of Customers|Slide 22. It has 1,090 customers, 20% more than a year ago. Sales grew much faster than that, so each customer pays a lot more.
+L|Cash|Slide 24. It has $10.4B and no debt. The business brought in $1.20B of cash in three months, 52¢ of every $1 of sales.
+L|Forecast|Slide 25. For all of 2026 it expects sales of $8.53B and at least 143% growth with American companies. That is a very high bar for 2027.
+@CRWD|2026-11-30|23|https://ir.crowdstrike.com/static-files/4a7edbf0-1cc6-43dc-ab90-be521a1991d6
+L|Many Tools From One Company|Slide 13. 52% of its customers use six or more of its tools, and 26% use eight or more. The more tools they use, the harder it is to leave.
+L|Growth|Slide 15. Almost everything comes from subscriptions: $1.50B of $1.58B in sales. That money comes back every year if customers stay.
+L|The Flexible Package|Slide 17. Customers with this package now pay $2.79B a year, twice as much as a year ago. About 900 of them have already bought a bigger one.
+L|Forecast|Slide 18. For this fiscal year it expects $1.28 of profit per share. This is its own count, which leaves out the shares it gives to employees. That cost is big here.
+L|Goals For 2029|Slide 20. It wants to keep 28¢ to 32¢ of every $1 after running costs, again by its own count. Now it is about 26¢. The purchase of Zscaler is not included.
+OK|26|405 of 1583 = 25.6%, slide 17 and slide 15
+@INTC|2026-10-29|16|https://d1io3yog0oux5.cloudfront.net/_47986fe477a6ac84fe34efbcbf38dd13/intel/db/887/9273/earnings_presentation/Q3_2026_Earnings_Deck.pdf
+L|Better Than Promised|Slide 5. Sales were $0.2B higher than the middle of its July forecast. It also kept 2.1¢ more of every $1 after making the chips.
+L|Data Centers|Slide 7. This part now keeps 41.5¢ of every $1 after running costs. A year ago it was 23.4¢. It is the main reason why Intel looks healthier.
+L|PC Chips|Slide 8. Sales went down to $8.1B, but it kept 28.2¢ of every $1, up from 26.4¢ three months ago. A year ago it was 31.6¢.
+L|The Factories|Slide 9. They still lose about 28¢ on every $1 of sales. A year ago they lost about 55¢, so the direction is right.
+L|Next Quarter|Slide 11. Here comes the step back. It expects to keep only 38¢ of every $1 after making the chips, down from 44.1¢ now. Sales should be $15B to $16B.
+OK|28|27.7% loss on slide 9, rounded
+OK|55|54.8% loss on slide 9, rounded
+@ORCL|2026-12-14|23|https://s23.q4cdn.com/440135859/files/content_files/Q2-FY27-Oracle-Earnings-Slides.pdf
+L|Two Kinds Of Cloud|Slide 5. Renting out computers grew 146% to $10.0B. Office programs that companies use over the internet grew only 10%, to $4.3B.
+L|Cash|Slide 6. The business brought in $6.4B, but $30.8B went into data centers. That is why $24.4B was missing at the end.
+L|New Data Centers|Slide 10. It has 77 projects in 7 countries. Once the power is on, it takes less than 35 days on average until the first money comes in.
+L|This Fiscal Year|Slide 15. It expects more than $90B of sales. It will also spend $90B to $95B on data centers, but only about $70B of that is its own cash.
+L|A Loan From A Supplier|Slide 18. It can borrow up to $15.7B to buy equipment, at 5.5% a year. If Oracle could not pay, the lender would be first in line for the machines.
+L|Goals For 2030|Slide 19. More than $225B of sales and more than $21 per share, by its own count. These are goals for its 2030 fiscal year. Nothing here is certain.
+@ANET|2026-11-03|17|https://s21.q4cdn.com/861911615/files/doc_financials/2026/q3/ANET_Earnings_Presentation_Q326.pdf
+L|Paid In Advance|Slide 6. Customers have paid $6.8B that Arista does not count as sales yet. $5.1B of it is short term, so it should turn into sales within a year.
+L|Parts It Must Buy|Slide 7. It has promised to buy parts for $11.4B, up from $6.8B at the end of 2025. It expects to use about 80% of them within 12 months.
+L|Where It Sells|Slide 8. North and South America grew 62% to almost $3.0B. Asia was the slowest part with 32%, and it is still small.
+L|What Is Left After Making The Products|Slide 9. By its own count it kept 64.0¢ of every $1, less than the 65.2¢ a year ago. The slide says it depends on which customers buy. It had promised about 63¢.
+L|Profit|Slide 11. Profit from the business rose 60.1% to $1.80B by its own count. That is a bit faster than sales, so its own costs grow slower.
+L|Goals For 2027|Slide 16. About $7B from AI networks and about $2B from offices. It wants to keep about 49¢ of every $1 after running costs, the same as now.
+OK|3.0|$2.975B on slide 8, rounded
+@CAT|2026-10-29|28|https://s25.q4cdn.com/358376879/files/content_files/3Q-2026-Analyst-Slide-Deck_Final.pdf
+L|From One Year To The Next|Slide 8. This picture shows where the extra profit came from. Selling more added $989M and higher prices added $663M. Making the machines cost $415M more.
+L|Engines And Turbines|Slide 10. Now the biggest part, with $8.8B of sales. Profit rose 31% to $2.1B.
+L|Mining|Slide 12. The weaker part. Sales grew 15%, but it kept only 13.5¢ of every $1, about the same as a year ago. Higher costs ate up the higher prices.
+L|Cash|Slide 14. $3.8B was left after investments. It gave $2.0B to its owners: $1.2B by buying its own shares and almost $750M as dividends.
+L|Who Really Buys|Slide 20. This is what final customers bought. Builders in North America bought 27% more and in Asia Pacific 2% less. Sales for trains fell 70%.
+L|Machines In The Yard|Slide 22. Dealers have $0.8B more in stock than three months ago, after $2.0B more in the first quarter. Those machines still have to find a buyer.

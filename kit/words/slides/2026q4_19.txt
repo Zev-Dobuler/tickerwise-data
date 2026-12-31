@@ -1,0 +1,60 @@
+@IBM|2026-10-21|31|https://www.ibm.com/downloads/documents/us-en/17f55bddaac4eb7e
+L|Software|Slide 6. Three of its four software groups grew 10% or more. The one for running computer systems by themselves, called Automation, fell 3%.
+L|Machines|Slide 7. Sales of the big mainframes fell 19%. Even so, the newest model has brought in over $1B more than the one before it.
+L|Regions|Slide 12. Asia grew fastest with 10%. The Americas grew 5% and Europe, with the Middle East and Africa, 4%.
+L|Where The Cash Went|Slide 14. In nine months $7.8B was left, but $11.4B went into buying companies and $4.8B into dividends. So its cash shrank to $11.1B from $14.5B.
+L|Consulting|Slide 17. The part to watch. New orders fell 2% to $5.0B, and it kept 12.2¢ of every $1, a bit less than a year ago.
+@AMGN|2026-11-03|28|https://investors.amgen.com/static-files/2456044f-5e82-46e6-935c-46eedf1b2a3a
+L|Three Fast Growers|Slide 7. Repatha for cholesterol grew 37%, Evenity for weak bones 39% and Tezspire for asthma 43%.
+L|Copies Of Other Medicines|Slide 8. Amgen also makes cheaper versions of other companies' medicines. That business grew 26%, faster than its rare disease and cancer medicines with 21% each.
+L|Studies|Slide 12. 43,000 patients take part in 297 studies. That is where the next medicines come from, and why research is so expensive.
+L|Profit|Slide 18. By its own count it earned $6.45 per share, 14% more. Costs grew 8%, exactly as fast as sales.
+L|Cash And Debt|Slide 19. It owes $54.0B and has $13.2B of cash. The cash left in this quarter was $3.7B, a bit less than the $4.2B a year ago.
+L|Forecast|Slide 20. It now expects at least $38.9B of sales in 2026, up from $38.2B. Per share it expects $22.90 to $23.70 by its own count, before at least $22.30.
+@MRK|2026-10-29|28|https://www.merck.com/wp-content/uploads/sites/124/2026/10/3Q26-Merck-Earnings-Presentation.pdf
+L|New Medicines|Slide 8. This is the hope for the time after Keytruda. Its newest products brought in $2.2B, up from $0.8B a year ago.
+L|Other Cancer Medicines|Slide 10. Welireg grew 58% to $307M. Lynparza went the other way and fell 7% to $352M, because of lower prices in the US and China.
+L|The Lung Medicine|Slide 12. About 1,600 new patients in the US started with Winrevair. Part of the big jump came from sellers filling their shelves.
+L|Forecast|Slide 15. It raised its profit forecast for 2026 to between $2.77 and $2.82 per share, from at most $2.76. A lower tax rate helps: 32% to 33%, not 35% to 36%.
+L|What Will Be Missing Later|Slide 16. Customers bought about $550M early. For Keytruda and Winrevair this will be missing in the last quarter of 2026, for most vaccines in 2027.
+L|Shopping|Slide 26. Look at the tallest bar. In 12 months it spent $27.4B on buying companies and new medicines, twice as much as on its own research.
+OK|2.76|top of the old range on slide 15
+@JNJ|2026-10-13|27|https://s203.q4cdn.com/636242992/files/content_files/JNJ-Earnings-Presentation-Q3-2026-Final.pdf
+L|Many Big Sellers|Slide 8. 29 of its products sell for more than $1B a year: 16 medicines and 13 medical devices. So it doesn't depend on only one.
+L|Medicines|Slide 17. Cancer medicines brought in $7.6B of $16.8B. Stelara, which now has cheaper copies, took almost 7 points off the growth. Without it, growth would have been about twice as high.
+L|Medical Devices|Slide 18. Sales were $8.6B. The biggest group, tools for operations, was the only one of the four that shrank.
+L|Profit Of The Two Halves|Slide 20. By its own count, profit from medicines fell 14%, because research cost 32% more. Buying new medicines is part of that. Profit from devices rose 12%.
+L|Debt|Slide 22. It owes $45B and has $17B of cash and investments. It paid $3.2B in dividends in three months.
+L|Forecast|Slide 23. The changes are small. It now expects to earn $11.05 to $11.15 per share by its own count. In July the lowest number was $10.96.
+OK|7|690 basis points on slide 17 = 6.9 points
+OK|16.8|$16,757M on slide 17
+@PANW|2026-11-18|34|https://investors.paloaltonetworks.com/static-files/633a3ac1-9b2a-4ab6-b12e-ae2ad9e74006
+L|The Big Package|Slide 6. Two thirds of its newer subscriptions come from customers who bought the big package. Those customers pay over 20% more than a year ago.
+L|AI Without A Lock|Slide 11. It quotes a study: about 90% of companies don't protect their AI. That is the market it wants. Remember that the seller of the locks is showing this.
+L|The Purchase|Slide 21. Applied Compute has about 70 employees and sells for about $100M a year. Palo Alto pays $4.5B for it. The deal should close in early 2027.
+L|The Price Of It|Slide 22. If the deal closes, it will keep up to 1¢ less of every $1 this fiscal year and up to 2¢ less in the next one. By 2029 that should be back to normal.
+L|Better Than Promised|Slide 23. It had promised at most $3.31B of sales and $0.98 per share by its own count. It got $3.44B and $1.05.
+L|Growth Gets Slower|Slide 24. Newer subscriptions should grow 61% next quarter, but only 26% to 27% for the whole fiscal year. One reason: by then, the companies it bought are in both years.
+OK|2|200 basis points on slide 22
+@AMAT|2026-11-12|47|https://ir.appliedmaterials.com/static-files/bbcd46e8-4188-4b4b-918b-f572dcfb232d
+L|Why AI Matters So Much|Slide 7. In a data center for AI, about 60% of the cost is chips. Most of them need exactly the kind of machines that Applied Materials sells.
+L|The Spending Behind It|Slide 17. It expects that the big cloud companies will spend over 50% more in 2027, well over $1 trillion. Its own sales depend on that.
+L|The Two Halves|Slide 21. The part that sells machines kept 39¢ of every $1 after running costs, up from 29.6¢ a year ago. Repairs and parts kept 30.5¢.
+L|Cash For Owners|Slide 22. In the whole fiscal year $6.2B was left. It gave $4.7B of that to its owners, and half of it in the last three months.
+L|Next Quarter|Slide 23. Read the small print here. The forecast is about $11.1B of sales, but this quarter has 14 weeks, one more than usual. So part of the growth is just an extra week.
+L|Savings And Debt|Slide 28. It has $14.1B in cash and investments and owes $6.5B.
+@REG|2026-11-05|17|https://investors.regencycenters.com/static-files/aad0d26b-59ca-4316-a54f-f2d0e0d4978c
+L|Rent That Is Still Coming|Slide 8. Shops that have signed but not opened yet will pay about $36M a year. 87% of that should have started by the middle of 2027.
+L|How Rent Grows|Slide 9. The secret is boring and steady. Most leases go up about 2% every year, and that alone brings 1.3 to 1.4 points of growth.
+L|Who Pays The Rent|Slide 10. Grocery stores pay 20% and restaurants another 20%. Pharmacies are down to about 2%, because it wanted fewer of them.
+L|New Buildings|Slide 11. It started projects for $318M in 2025, the most on this chart. It plans about $330M a year until 2028.
+L|Debt|Slide 13. About $773M of its loans must be renewed in 2027. The company said on the call that new loans will slow its profit growth in 2027.
+OK|1.3|130 basis points on slide 9
+OK|1.4|140 basis points on slide 9
+@PM|2026-10-21|30|https://philipmorrisinternational.gcs-web.com/static-files/f9c416c5-8aea-45b1-93e3-63bb700730cd
+L|Smoke And No Smoke|Slide 7. Cigarettes are still most of what it ships: 158 billion pieces, against 48.2 billion without smoke. But only the products without smoke grow.
+L|Its E-Cigarette|Slide 14. Veev is small but fast. It shipped 4.0 billion units in nine months, 68% more than a year ago.
+L|Japan|Slide 17. Its heated tobacco has 32.9% of the market there. After a weak spring, use grew again, by 3.4%.
+L|ZYN Wins Some Back|Slide 18. Its share of nicotine pouches in the US fell from 47.5% in March to 44.6% in June. In September it was back at 46.0%.
+L|Higher Cigarette Prices|Slide 20. Prices went up 9.1% this year, more than in any of the last three years. That is where the extra money from cigarettes comes from.
+L|Forecast For The Year|Slide 26. By its own count it expects $8.29 to $8.44 per share, after $7.54 in 2025. The official number should be $7.11 to $7.26, about the same as last year or a bit less.
