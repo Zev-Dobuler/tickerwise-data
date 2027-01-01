@@ -367,7 +367,7 @@ header.nav .nav-cta{order:4;align-items:center}header.nav .brand{order:1}header.
   const dfix = t => { if (!HASM.test(t)) return t; return t.replace(DRE, (x, m, d, y) => { const n = +d; if (n < 1 || n > 31) return x; return full(m) + ' ' + ord(n) + (y ? ', ' + y : ''); }).replace(MRE, (x, m, y) => full(m) + ' ' + y); };
   function walk(root) {
     if (!root) return;
-    const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => { for (let p = n.parentNode; p && p !== root.parentNode; p = p.parentNode) { if (SKIP[p.nodeName] || (p.isContentEditable)) return NodeFilter.FILTER_REJECT; if (p === root) break; } return /\d{4}/.test(n.nodeValue) || HASM.test(n.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP; } });
+    const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => { for (let p = n.parentNode; p && p !== root.parentNode; p = p.parentNode) { if (SKIP[p.nodeName] || (p.isContentEditable) || (p.dataset && p.dataset.nodate)) return NodeFilter.FILTER_REJECT; if (p === root) break; } return /\d{4}/.test(n.nodeValue) || HASM.test(n.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP; } });
     const L = []; while (w.nextNode()) L.push(w.currentNode);
     L.forEach(n => { let v = fix(n.nodeValue); if (!(n.parentNode && n.parentNode.closest && n.parentNode.closest('svg'))) v = dfix(v); if (v !== n.nodeValue) n.nodeValue = v; });
     if (root.querySelectorAll) root.querySelectorAll('[data-tip],[title]').forEach(e => { ['data-tip', 'title'].forEach(a => { const v = e.getAttribute(a); if (v && /\d{4}/.test(v)) { const f = fix(v); if (f !== v) e.setAttribute(a, f); } }); });
