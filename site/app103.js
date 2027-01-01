@@ -32,7 +32,7 @@ const LOWER = { includes: () => true }; /* every stock on phones since January 1
     /* preview only (Zev, January 1st, 2027): ?tw_tabs=a|b|c puts the colourful section tiles above the chart in three looks; normal visitors never see it */
     /* preview only (Zev, January 1st, 2027): ?tw_tabs=a|b|c keeps the colourful section tiles in the header, right above the chart, in three looks; normal visitors never see it.
        The tiles sit in their own box just before the page body (outside the header, whose scripts pull blocks back, and outside the body, whose scripts reorder it), so nothing jumps. */
-    if (V) { if (!ab) { ab = document.createElement('div'); ab.id = 'tw-above'; } ab.className = 'tw-tabs-' + V; if (main.previousElementSibling !== ab) main.before(ab); } else if (ab) { ab.remove(); ab = null; }
+    if (V) { if (!ab) { ab = document.createElement('div'); ab.id = 'tw-above'; } ['a', 'b', 'c'].forEach(k => ab.classList.toggle('tw-tabs-' + k, V === k)); if (main.previousElementSibling !== ab) main.before(ab); } else if (ab) { ab.remove(); ab = null; }
     /* the phone text-size script enlarges inline sizes again on nodes it sees being added, so put back the sizes they had in the header */
     SEL.forEach(q => { const e = hd.querySelector(':scope > ' + q); if (!e) return; const snap = [e, ...e.querySelectorAll('*')].map(x => [x, x.style.getPropertyValue('font-size'), x.style.getPropertyPriority('font-size')]); (V && q === '.tabs-box' ? ab : box).appendChild(e);
       const put = () => snap.forEach(([x, v, pr]) => { if (x.style.getPropertyValue('font-size') !== v) { if (v) x.style.setProperty('font-size', v, pr); else x.style.removeProperty('font-size'); } }); setTimeout(put, 30); setTimeout(put, 400); });
