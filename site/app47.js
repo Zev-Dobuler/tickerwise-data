@@ -287,4 +287,9 @@ foot(); new MutationObserver(foot).observe(document.body, { childList: true });
 const on = () => ROUTES.includes(location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0]);
 window.addEventListener('hashchange', () => { if (on()) { render(); window.scrollTo(0, 0); } else { cancelAnimationFrame(RAF); clearInterval(ROT); clearInterval(TK); clearTimeout(TY); } });
 if (on()) render();
+/* the two logo rows drift slowly (Zev, January 1st, 2027: "flying by at extreme speeds"). The rows hold every stock we cover, so a fixed 60 seconds
+   made them race; the speed is now set from each row's length: about 22 pixels a second, and they stop while a finger or mouse is on them */
+{ const st = document.createElement('style'); st.textContent = '.mx-band:hover .mx-row,.mx-band:active .mx-row{animation-play-state:paused}'; document.head.appendChild(st);
+  const slow = () => { if (!on()) return; $$('.mx-band .mx-row').forEach(r => { const w = r.scrollWidth / 2; if (w > 0) { const d = Math.max(40, Math.round(w / 22)) + 's'; if (r.style.animationDuration !== d) r.style.animationDuration = d; } }); };
+  new MutationObserver(() => setTimeout(slow, 50)).observe(document.getElementById('app') || document.body, { childList: true }); addEventListener('resize', () => setTimeout(slow, 100)); setTimeout(slow, 100); }
 })();
