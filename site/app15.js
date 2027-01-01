@@ -358,7 +358,7 @@ function fairvalue(t0) {
     sum(); divFill(); calcAll(); };
   const divFill = () => { const x = C.x; put('yl', ''); put('dg', ''); put('pg', 6); P('yl', `<b>Dividend yield:</b> the yearly dividend ÷ today's price. Loading ${esc(x)}'s dividends…`); P('dg', `<b>Dividend growth:</b> how fast the company raises its dividend each year.`);
     fvDivs().then(D => { if (C.x !== x) return; const e = D && D.T && D.T[x], px = C.px; let yl = 0, dg = 0, note = '';
-      if (e && px) { const an = e[1], H = String(e[2] || '').split(',').map(z => z.split(':')).filter(z => z.length === 2).map(z => [z[0], +z[1]]); yl = an / px * 100;
+      if (e && px) { const an = e[1], H = String(e[2] || '').split(',').map(z => z.split(':')).filter(z => z.length >= 2 && z[1] !== '').map(z => [z[0], +z[1]]) /* some rows carry a third field, the pay date */; yl = an / px * 100;
         const by = d => { const s = H.filter(h => h[0] > d[0] && h[0] <= d[1]).reduce((p, h) => p + h[1], 0); return s; }, now = new Date(), ymd = y => String(y % 100).padStart(2, '0') + String(now.getMonth() + 1).padStart(2, '0') + String(now.getDate()).padStart(2, '0');
         const yN = now.getFullYear(), s0 = by([ymd(yN - 1), ymd(yN)]), s5 = by([ymd(yN - 6), ymd(yN - 5)]); if (s0 > 0 && s5 > 0) { dg = (Math.pow(s0 / s5, 1 / 5) - 1) * 100; note = `Over the last five years ${esc(x)} raised its dividend by about <b>${n1(dg)}%</b> a year.`; } else note = `${esc(x)} hasn't paid dividends for five full years, so we start at 0%.`;
         P('yl', `<b>Dividend yield:</b> the yearly dividend ÷ today's price. ${esc(x)} pays about ${usd(an)} a share a year, which is <b>${n1(yl)}%</b> of ${usd(px)}.`); }
