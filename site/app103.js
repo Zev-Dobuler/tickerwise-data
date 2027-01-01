@@ -7,6 +7,8 @@
 (function () {
 if (window.TWCH) return;
 const LOWER = ['AMD'];
+/* What's Happening rows, every stock (January 1st, 2027): the date column was sized for "Dec 24" and the badge sat on top of the long dates */
+(() => { if (document.getElementById('tw-wh-fix')) return; const st = document.createElement('style'); st.id = 'tw-wh-fix'; st.textContent = '.wh li{grid-template-columns:max-content 78px 1fr!important}.wh li>.badge{justify-self:start;align-self:start}@media (max-width:760px){.wh li{grid-template-columns:max-content 1fr!important}}'; (document.head || document.documentElement).appendChild(st); })();
 /* phones, trial on AMD (January 1st, 2027): the "members watching" line shows only from 25 members up, and Share moves into the stock's header buttons */
 (() => { const fix = () => { const m = /^#\/stock\/([^/?#]+)/.exec(location.hash), t = m && decodeURIComponent(m[1]).toUpperCase(), on = !!t && LOWER.includes(t) && window.innerWidth <= 760, w = document.getElementById('r2-wch'); if (!w) return;
     const pill = w.querySelector('.r2-pill'), sh = document.getElementById('r2-sh'), act = document.querySelector('#app .ph-act') || document.querySelector('#app .dk-act'), mine = document.querySelector('#app .tw-shb');
