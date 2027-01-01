@@ -44,6 +44,7 @@ function tidy() { const app = document.body; app.querySelectorAll('a[href*="#/"]
     if (a.closest('nav, header, aside, [class*="menu"], [class*="drawer"], [class*="mega"], [class*="nav"]')) { const li = a.closest('li'); (li && li.children.length === 1 ? li : a).remove(); return; }
     a.setAttribute('href', '#/' + MERGED[k]); }); }
 window.addEventListener('hashchange', fwd, true); fwd();
-let tt; new MutationObserver(() => { clearTimeout(tt); tt = setTimeout(tidy, 200); }).observe(document.body, { childList: true, subtree: true }); tidy();
+let tt = 0; new MutationObserver(() => { if (!tt) tt = setTimeout(() => { tt = 0; tidy(); }, 200); }) /* throttle, not debounce: a page that redraws all the time never went quiet, so old cards and links stayed (January 2nd, 2027) */
+  .observe(document.body, { childList: true, subtree: true }); tidy();
 window.TWMERGED = MERGED;
 })();

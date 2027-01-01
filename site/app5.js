@@ -67,6 +67,33 @@
 window.erFmt = d => /^\d{4}-\d\d-\d\d/.test(d || '') ? window.TWX.dfmtS(d) : (d || '');
 /* ---------- Tickerwise new features (Nov 22, 2026): Market Heatmap, Fair Value, Analyst Target History, Revenue by Segment & Geography, Seasonality,
    Superinvestors, Congress Trades, ETFs That Own This, Saved Screens, Pricing Plans and more Pro banners. Same data and layout for every stock. ---------- */
+/* OFF THE TOOLS PAGE ONLY (Zev, January 2nd, 2027): these cards are removed from #/tools; the tools themselves are unchanged and open from the place named last.
+   To put a card back, delete its line, bundle and push. The seven from December 30th, 2026 also forward elsewhere: delete their line in MERGED (app115) too.
+   [link, icon, name, text on the card, section it was in, removed, where it is now]. Same list for people: project doc claude/tickerwise-retired-sections.md */
+window.TW_TOOLS_OFF = [
+  ["#/portfolio-check", "🩺", "Portfolio Check", "One check-up for your stocks: X-Ray, risk scan, crash test, how much they move together, and which big fallers look healthy.", "Analyze", "January 2nd, 2027", "Tools tab of My Portfolio, My Watchlist and My Built Portfolios; Research menu"],
+  ["#/paper", "🏆", "Contests", "Paper Trading challenges, weekly Pick 5, earnings predictions and private leagues, all in one place.", "Analyze and Play", "January 2nd, 2027", "Trading menu"],
+  ["#/community", "👥", "Community", "Discussions on every stock, the activity feed, members to follow and groups for families and clubs.", "Analyze and Community", "January 2nd, 2027", "Trading menu"],
+  ["#/investors", "🏛️", "Famous Investors", "What Buffett, Ackman and 28 more legends own and changed last quarter.", "Analyze", "January 2nd, 2027", "Research menu"],
+  ["#/trading-patterns", "📐", "Trading Patterns", "The popular shapes on a price chart, what people expect from them, and a quiz.", "Analyze", "January 2nd, 2027", "Research menu"],
+  ["#/stay-invested", "🧘", "Stay Invested", "What missing the 10 best days costs, what happened to people who sold, and when buying the fall paid off.", "Analyze", "January 2nd, 2027", "Markets menu"],
+  ["#/fed-watch", "🏛️", "Fed Watch", "Odds for every Fed meeting, inflation vs the 2% target, rates and what bettors expect.", "Analyze", "January 2nd, 2027", "Markets menu"],
+  ["#/crashes", "📉", "Market Crashes", "Every drop since 1950, why it happened and how long recovery took, plus the VIX Spike Playbook.", "Analyze", "January 2nd, 2027", "Markets menu"],
+  ["#/off-the-high", "🏔️", "Market Off The High", "How far the indexes are from their records, returns by period, and what came after each Market Temperature band.", "Analyze", "January 2nd, 2027", "Markets menu"],
+  ["#/market-temperature", "🌡️", "Market Temperature", "Our own 0° to 100° mood index: is the market scared or chasing? Seven readings, explained.", "Analyze", "January 2nd, 2027", "Markets menu and the top strip"],
+  ["#/champions", "🏆", "Industry Champions", "The leaders and laggards of every industry and theme, from one day to 30 years.", "Analyze", "January 2nd, 2027", "Research menu"],
+  ["#/best-days", "📅", "Best Days & Months", "Which weekdays and months have been green or red for each index, over any period.", "Analyze", "January 2nd, 2027", "Markets menu"],
+  ["#/my-agents", "🤖", "My Agents", "AI agents that debate a stock for you, and one that hunts for stocks that fit your rules.", "Analyze", "January 2nd, 2027", "Its own menu"],
+  ["#/markets/calendar", "📅", "Calendar", "Earnings, Fed meetings and economic releases, and add them to your phone calendar.", "Track", "January 2nd, 2027", "Markets menu"],
+  ["#/ask", "🤖", "Ask Tickerwise AI", "Research chat on any stock or portfolio.", "Analyze", "December 30th, 2026", "Page forwards to My Agents"],
+  ["#/chartdesk", "🖥️", "Chart Desk", "Side-by-side charts with a synced crosshair.", "Analyze", "December 30th, 2026", "Page forwards to the SPY stock page"],
+  ["#/orders", "🧾", "Limit & Stop Orders", "Paper orders that fill automatically at the close.", "Play", "December 30th, 2026", "Page forwards to Paper Trading"],
+  ["#/recap", "📸", "Your Week", "Your week on Tickerwise as a shareable card, plus your year Wrapped.", "Track", "December 30th, 2026", "Page forwards to My Watchlist"],
+  ["#/portfolio-lab", "🧪", "Portfolio Lab", "Benchmarks, rebalancing, sell regret and risk warnings for paper portfolios.", "Track", "December 30th, 2026", "Page forwards to My Portfolio"],
+  ["#/theses", "🧭", "My Theses", "Why you own each stock, checked against the data every night.", "Track", "December 30th, 2026", "Page forwards to My Portfolio; Bodyguard does the same job"],
+  ["#/mynews", "🗞️", "My News", "Headlines for your watchlist and paper holdings only.", "Track", "December 30th, 2026", "Page forwards to My Watchlist"]
+];
+window.twToolOff = h => window.TW_TOOLS_OFF.some(t => t[0] === h);
 /* RETIRED SECTIONS (Zev, Nov 24, 2026): switched off, code kept. To restore one, remove its key from TW_OFF.
    Log with snapshots: project doc claude/tickerwise-retired-sections.md */
 window.TW_OFF = window.TW_OFF || ['tickerdle', 'replay', 'subway', 'bots', 'widgets', 'brokers', 'legendquiz', 'showcase', 'dna', 'river'];

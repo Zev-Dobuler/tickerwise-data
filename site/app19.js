@@ -308,7 +308,7 @@ function route() {
   if (p[0] === 'stock' && p[1]) { const t = decodeURIComponent(p[1]).toUpperCase(), tab = p[2] || 'overview'; wait(() => $('.main') && (tab !== 'overview' || $('#r2-why') || n > 15), () => stockTab(t, tab)); }
   if (p[0] === 'brokers') wait(() => $('#app .sec .wrap'), brokerLinks);
   if (!p[0] || p[0] === 'home') wait(() => $('#r2-hsotd') || $('#hm-social', app), homeAd);
-  if (p[0] === 'paper' && !p[1]) wait(() => $('#app .sec .wrap') && !$('#r3-pl'), () => { const w = $('#app .sec .wrap'), d = document.createElement('div'); d.id = 'r3-pl'; d.innerHTML = `<div class="tz-lock" style="border-color:#93C5FD;background:#EFF6FF"><p>🧪 <b>Portfolio Lab:</b> benchmark your portfolios, rebalance to target weights, see sell regret and risk warnings.</p><a class="btn primary" href="#/portfolio-lab">Open Lab</a></div>`; w.prepend(d); });
+  if (p[0] === 'paper' && !p[1] && !window.twToolOff('#/portfolio-lab')) wait(() => $('#app .sec .wrap') && !$('#r3-pl'), () => { const w = $('#app .sec .wrap'), d = document.createElement('div'); d.id = 'r3-pl'; d.innerHTML = `<div class="tz-lock" style="border-color:#93C5FD;background:#EFF6FF"><p>🧪 <b>Portfolio Lab:</b> benchmark your portfolios, rebalance to target weights, see sell regret and risk warnings.</p><a class="btn primary" href="#/portfolio-lab">Open Lab</a></div>`; w.prepend(d); });
 }
 window.addEventListener('hashchange', () => setTimeout(route, 75)); setTimeout(route, 90);
 window.addEventListener('storage', () => bell()); setInterval(() => { if (document.visibilityState === 'visible') bell(); }, 60000);

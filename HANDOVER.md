@@ -775,3 +775,6 @@ Zev: "very boxy, I don't like it ... lines with a circle for each quarter, perce
 - Cash: a deals number that is missing in the file is never shown as zero; it stays inside Everything Else and the note says so.
 - Insiders: TW.X[t].i[7] buys and i[8] sales, informative only, with the reason on the card. 298 of 800 stocks had an informative buy on December 30th, 2026.
 - **Rollout, only after Zev approves:** same list as Share Count above, plus banks and insurers (cash flow means something else there: hide Where Did The Cash Go), companies with two reports a year, foreign-currency filers (What $1,000 Buys You), and stocks without `max/<T>.txt`.
+
+## Tools page clean-up (January 2nd, 2027)
+Zev took the cards that already have their own place off `#/tools`, because people got lost among them. Every removed card, with its icon, text, old section, date and where it is now, is in `window.TW_TOOLS_OFF` (site/app5.js). Put one back: delete its line, bundle, push. The seven dated December 30th, 2026 also forward to another page: delete their line in `MERGED` (app115) too. The "Open Lab" banner on Paper Trading (app19) comes back with the Portfolio Lab line.
