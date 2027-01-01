@@ -275,6 +275,26 @@ W.append(dict(id='iran-oil', name='War With Iran And Oil Prices', sev=4, att=5, 
  g=['^TNX', '^VIX'], tk=['XOM', 'CVX', 'OXY', 'DAL', 'UAL'], links=[['Market Crashes', '#/crashes']],
  src=[['Oil posts biggest annual gain in 5 years as Trump weighs renewed Iran strikes (CNBC, December 31st, 2026)', 'https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html'], ['Stocks end 2026 on 4-day losing streak (CNBC, December 31st, 2026)', 'https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html'], ['Before the bell, December 31st, 2026 (The Company Chronicle)', 'https://thecompanychronicle.com/story/before-the-bell-december-31-2026']]))
 
+# ---------- Weekly review of January 1st, 2027, second pass (New Year's Day; U.S. markets closed, they reopen January 4th, 2027) ----------
+# Only the Iran worry moved overnight; the others have no news since the December 31st, 2026 close and stay as above.
+R2 = {
+ 'iran-oil': dict(trend='worse', next='2027-01-04', nextTxt='January 4th, 2027: first trading day of 2027 and the market’s first chance to react; any day: a White House decision on new strikes',
+   latest='Latest (January 1st, 2027): unexplained explosions were reported overnight near Bandar Abbas, Qeshm Island and Isfahan. Both Iran and the U.S. military denied any strikes, and the local governor reported no damage. The President said "nothing imminent, but Iran is misbehaving," and Iran said two more tankers hit mines in the Strait of Hormuz. Brent ended 2026 up about 48%, its biggest yearly gain since 2021, while a U.S. naval blockade keeps Iran’s oil exports shut.',
+   nums=[['Brent crude, December 31st, 2026', '$90.33 (+7% that day)'], ['Brent in 2026', 'up about 48%'], ['10-year yield, December 31st, 2026', '5.21%']],
+   tl=[['January 1st, 2027', 'Unexplained blasts reported in southern and central Iran; both sides deny strikes; Iran reports two more tankers hit by mines'], ['Ahead: January 4th, 2027', 'U.S. markets reopen after the New Year holiday']],
+   src=[['Mystery explosions rock Iran on New Year’s night (Euronews, January 1st, 2027)', 'https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving'], ['Brent posts biggest annual gain in five years (The National, January 1st, 2027)', 'https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/']]),
+}
+for w in W:
+    r = R2.get(w['id'])
+    if not r: continue
+    r = dict(r); lat = r.pop('latest', None); tl = r.pop('tl', []); src = r.pop('src', [])
+    w.update(r)
+    if lat: w['pro'] = [lat] + [x for x in w['pro'] if not x.startswith('Latest (')]
+    if tl:
+        k = next((i for i, x in enumerate(w['tl']) if x[0].startswith('Ahead')), len(w['tl']))
+        w['tl'] = w['tl'][:k] + [x for x in tl if not x[0].startswith('Ahead')] + w['tl'][k:] + [x for x in tl if x[0].startswith('Ahead')]
+    w['src'] = src + [x for x in w['src'] if x not in src]
+
 out = dict(reviewed='2027-01-01', next_review='2027-01-08', W=W)
 p = os.path.join(os.path.dirname(__file__), '..', 'worries.json')
 json.dump(out, open(p, 'w'), ensure_ascii=False, separators=(',', ':'))
