@@ -18,18 +18,22 @@ const LOWER = ['AMD'];
   /* phones, trial on AMD (January 1st, 2027, Zev: "push the chart higher"): the chart moves up under the price, a small score badge sits top right,
      then Score and Grades, the key numbers, and the section tiles last */
   const lay = on => { const hd = document.querySelector('#app .sp-head > .wrap'), ptl = document.getElementById('ptl'); if (!hd || !ptl) return;
-    const hin = hd.querySelector('.sp-head-in'), tabs = hd.querySelector('.tabs-box'), k = hd.querySelector('.ph-k'), ps = hd.querySelector('.ph-s'); let mk = document.getElementById('tw-ptl-mk'), bd = hd.querySelector('.tw-sbdg');
-    if (!on) { if (mk && ptl.parentElement === hd) mk.replaceWith(ptl); if (tabs && k && tabs.nextElementSibling !== k && tabs.parentElement === hd) hd.insertBefore(tabs, k); if (bd) bd.remove(); hd.classList.remove('tw-up'); return; }
-    if (!hin) return; hd.classList.add('tw-up');
-    if (ptl.parentElement !== hd) { if (!mk) { mk = document.createElement('i'); mk.id = 'tw-ptl-mk'; mk.hidden = true; } ptl.replaceWith(mk); hin.after(ptl); }
-    if (tabs && hd.lastElementChild !== tabs) hd.appendChild(tabs);
+    const hin = hd.querySelector('.sp-head-in'), main = ptl.parentElement; let box = document.getElementById('tw-below'), bd = hd.querySelector('.tw-sbdg');
+    const SEL = ['.ph-s', '.tg-strip', '.ph-k', '.ph-row', '.kpis', '.tabs-box'];
+    if (!on) { if (box) { [...box.children].forEach(c => hd.appendChild(c)); const tabs = hd.querySelector('.tabs-box'), k = hd.querySelector('.ph-k'); if (tabs && k) hd.insertBefore(tabs, k); box.remove(); } if (bd) bd.remove(); return; }
+    if (!hin || !main) return;
+    if (!box) { box = document.createElement('div'); box.id = 'tw-below'; }
+    if (box.parentElement !== main || ptl.nextElementSibling !== box) ptl.after(box);
+    box.style.order = getComputedStyle(ptl).order;
+    SEL.forEach(q => { const e = hd.querySelector(':scope > ' + q); if (e) box.appendChild(e); });
+    const ps = box.querySelector('.ph-s');
     if (ps && !bd) { const n = ps.querySelector('.n'), lab = (ps.querySelector('b') || {}).textContent || '', sc = n ? parseFloat(n.textContent) : NaN; if (!isFinite(sc)) return;
-      const col = getComputedStyle(n).color, r = 15, C = 2 * Math.PI * r, box = hin.firstElementChild || hin;
+      const col = getComputedStyle(n).color, r = 15, C = 2 * Math.PI * r, tgt = hin.querySelector('.sp-id') || hin;
       bd = document.createElement('button'); bd.type = 'button'; bd.className = 'tw-sbdg'; bd.setAttribute('aria-label', 'Tickerwise Score ' + n.textContent + ', ' + lab + '. See why');
-      bd.innerHTML = `<svg viewBox="0 0 36 36" width="38" height="38"><circle cx="18" cy="18" r="${r}" fill="none" stroke="#E5E7EB" stroke-width="3.5"/><circle cx="18" cy="18" r="${r}" fill="none" stroke="${col}" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="${(C * sc / 10).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 18 18)"/><text x="18" y="22.5" text-anchor="middle" font-size="12" font-weight="800" fill="${col}">${sc}</text></svg><span><small>Tickerwise Score</small><b style="color:${col}">${esc(lab.replace(/^Score:\s*/, ''))}</b></span>`;
+      bd.innerHTML = `<svg viewBox="0 0 36 36" width="34" height="34"><circle cx="18" cy="18" r="${r}" fill="none" stroke="#E5E7EB" stroke-width="3.5"/><circle cx="18" cy="18" r="${r}" fill="none" stroke="${col}" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="${(C * sc / 10).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 18 18)"/><text x="18" y="22.5" text-anchor="middle" font-size="12" font-weight="800" fill="${col}">${sc}</text></svg><span><small>Tickerwise Score</small><b style="color:${col}">${esc(lab.replace(/^Score:\s*/, ''))}</b></span>`;
       bd.onclick = () => window.scrollTo({ top: ps.getBoundingClientRect().top + scrollY - 90, behavior: 'smooth' });
-      box.style.position = 'relative'; box.appendChild(bd); }
-    if (!document.getElementById('tw-up-css')) { const st = document.createElement('style'); st.id = 'tw-up-css'; st.textContent = '.tw-up>#ptl{margin:10px 0 14px}.tw-sbdg{position:absolute;right:0;bottom:0;display:flex;align-items:center;gap:6px;padding:4px 10px 4px 4px;border:1px solid #E5E7EB;border-radius:999px;background:#fff;cursor:pointer;font:inherit}.tw-sbdg span{display:flex;flex-direction:column;line-height:1.1;text-align:left}.tw-sbdg small{font-size:.62rem;color:#64748B}.tw-sbdg b{font-size:.8rem}.tw-up .ph-s{scroll-margin-top:90px}'; document.head.appendChild(st); } };
+      tgt.appendChild(bd); }
+    if (!document.getElementById('tw-up-css')) { const st = document.createElement('style'); st.id = 'tw-up-css'; st.textContent = '#tw-below{display:flex;flex-direction:column;gap:10px;min-width:0;max-width:100%}#tw-below>*{margin-top:0!important;margin-bottom:0!important;max-width:100%;box-sizing:border-box}.tw-sbdg{display:inline-flex;align-items:center;gap:6px;margin-top:6px;padding:3px 10px 3px 3px;border:1px solid #E5E7EB;border-radius:999px;background:#fff;cursor:pointer;font:inherit}.tw-sbdg span{display:flex;flex-direction:column;line-height:1.1;text-align:left}.tw-sbdg small{font-size:.62rem;color:#64748B}.tw-sbdg b{font-size:.8rem}'; document.head.appendChild(st); } };
   let q = 0; new MutationObserver(() => { if (q) return; q = 1; setTimeout(() => { q = 0; fix(); }, 120); }).observe(document.getElementById('app') || document.body, { childList: true, subtree: true }); addEventListener('resize', fix); })(); /* phone layout with the boxes and Compare With under the chart: trial on AMD (January 1st, 2027) */
 const CALM = { includes: () => true }; /* the calm chart look: every stock (Zev approved on AMD and rolled it out, January 1st, 2027). Phones start with every box unticked, computers with every box ticked. */
 const X = window.TWX || {}, TW = window.TW || {}, BY = X.BY || {}, PREVIEW = ['*'], ON = t => !!t; /* every stock since December 30th, 2026 (Zev approved) */
