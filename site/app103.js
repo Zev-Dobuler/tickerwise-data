@@ -9,7 +9,7 @@ if (window.TWCH) return;
 const LOWER = ['AMD'];
 /* phones, trial on AMD (January 1st, 2027): the "members watching" line shows only from 25 members up, and Share moves into the stock's header buttons */
 (() => { const fix = () => { const m = /^#\/stock\/([^/?#]+)/.exec(location.hash), t = m && decodeURIComponent(m[1]).toUpperCase(), on = !!t && LOWER.includes(t) && window.innerWidth <= 760, w = document.getElementById('r2-wch'); if (!w) return;
-    const pill = w.querySelector('.r2-pill'), sh = document.getElementById('r2-sh'), act = document.querySelector('#app .dk-act'), mine = document.querySelector('#app .tw-shb');
+    const pill = w.querySelector('.r2-pill'), sh = document.getElementById('r2-sh'), act = document.querySelector('#app .ph-act') || document.querySelector('#app .dk-act'), mine = document.querySelector('#app .tw-shb');
     if (!on) { if (pill) pill.style.display = ''; if (sh) sh.style.display = ''; if (mine) mine.remove(); w.style.display = ''; return; }
     const n = pill ? parseInt(pill.textContent.replace(/[^\d]/g, ''), 10) || 0 : 0; if (pill) pill.style.display = n >= 25 ? '' : 'none';
     if (sh && act && !mine) { const b = document.createElement('button'); b.type = 'button'; b.className = (act.querySelector('button') || {}).className + ' tw-shb'; b.setAttribute('aria-label', 'Share ' + t); b.title = 'Share'; b.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>'; b.onclick = e => { e.preventDefault(); sh.click(); }; act.appendChild(b); }
