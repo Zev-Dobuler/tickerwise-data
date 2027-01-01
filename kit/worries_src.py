@@ -192,7 +192,90 @@ dict(id='ai-supply', name='A Flood Of New AI Shares', sev=2, att=3, soon=0, tren
  links=[],
  src=[['S&P 500 correction and Anthropic’s debut (Fortune)', 'https://fortune.com/2026/11/20/sp-500-correction-panic-selling-ai-selloff-nasdaq-2026-gains-bnp-paribas/'], ['Anthropic unlock (Yahoo Finance)', 'https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html']]),
 ]
-out = dict(reviewed='2026-12-11', next_review='2026-12-18', W=W)
+
+# ---------- Review of January 1st, 2027 (news through the December 31st, 2026 close) ----------
+# Each entry updates a worry in place: 'latest' goes first in the long read, 'tl' lines are added before the "Ahead" lines,
+# 'src' lines are added. Earlier text stays unless replaced here.
+R = {
+ 'ai-buildout': dict(trend='worse', next='2027-01-27', nextTxt='Late January 2027: 2027 spending plans from Microsoft, Alphabet, Amazon and Meta; late February 2027: Nvidia earnings',
+   latest='Latest (January 1st, 2027): the money question got sharper in December. Nscale paused its West Virginia campus while it worked to close financing, amid reports that it struggled to get a credit backstop from Nvidia, and Nvidia’s own delayed quarterly report warned that its neocloud customers face financing delays. A fund that tracks neocloud stocks lost nearly 8% in the days after the news. The big four still report their 2027 budgets in late January.',
+   tl=[['December 9th–12th, 2026', 'Nscale pauses its West Virginia campus to close financing; neocloud stocks fall about 8%']],
+   src=[['Nscale’s data center stall (Fortune, December 12th, 2026)', 'https://fortune.com/2026/12/12/nscale-data-center-stall-nvidia-financing-ai-boom-outlook/']]),
+ 'dc-politics': dict(trend='worse',
+   latest='Latest (January 1st, 2027): New York signed its Responsible Data Center Development Act on December 23rd, 2026, keeping its pause on large new data centers through 2027 at a 36-megawatt threshold and ending tax breaks for big sites. Local pauses kept coming: Denton, Texas adopted a 90-day moratorium on December 1st and Petersburg, Alaska a nine-month one on December 14th. New state sessions open in January.',
+   nums=[['New York’s pause on large data centers', 'through 2027 (36 MW and up)'], ['New local moratoriums in December', 'Texas, Georgia, Connecticut, Alaska and more'], ['State sessions open', 'January 2027']],
+   tl=[['December 23rd, 2026', 'New York signs a law extending its pause on large data centers through 2027']],
+   src=[['Hochul signs compromise data center moratorium (December 23rd, 2026)', 'https://tldrdailynews.com/news/nation/politics/hochul-signs-compromise-data-center-moratorium-setting-2027-deadline-wi5px7o3nl'], ['Petersburg adopts data center moratorium (KTOO, December 28th, 2026)', 'https://www.ktoo.org/2026/12/28/petersburg-borough-assembly-adopts-data-center-moratorium/']]),
+ 'fed-hikes': dict(trend='worse',
+   latest='Latest (January 1st, 2027): markets now see about an 85% chance of another quarter-point hike on January 27th, 2027, Inflation is still well above the Fed’s 2% goal, and the minutes of the December meeting showed officials still worried about prices.',
+   nums=[['Fed funds target', '4.00–4.25%'], ['Odds of a hike on January 27th, 2027', 'about 85%'], ['Fed decisions in 2026', 'hikes in September and December']],
+   src=[['Markets see another Fed hike coming in January 2027 (Forbes, December 23rd, 2026)', 'https://www.forbes.com/sites/simonmoore/2026/12/23/markets-expect-fed-to-hike-again-on-jan-28/'], ['Fed officials signal readiness to hike, traders see 85% (January 1st, 2027)', 'https://time.news/fed-officials-signal-readiness-hike-rates-traders-project-85/']]),
+ 'yields-debt': dict(trend='worse', att=4,
+   latest='Latest (January 1st, 2027): the 10-year Treasury yield jumped about 15 basis points on the last day of 2026 to 5.21%, its first year-end close above 5% since 2001, as oil surged on Iran news. It rose about 35 basis points from mid-December. The 30-year ended near 5.58%.',
+   nums=[['10-year yield, December 31st, 2026', '5.21%'], ['Rise since mid-December', 'about 0.35 points'], ['30-year yield', 'about 5.58%']],
+   tl=[['December 31st, 2026', 'The 10-year yield ends the year at 5.21%, the first year-end close above 5% since 2001']],
+   src=[['10-year yield jumps to 5.2% to end 2026 (CNBC, December 31st, 2026)', 'https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html'], ['Long-term Treasury yields spike (Wolf Street, December 31st, 2026)', 'https://wolfstreet.com/2026/12/31/long-term-treasury-yields-spike-20-year-treasury-yield-to-5-62-10-year-to-5-21-it-started-two-weeks-ago/']]),
+ 'private-credit': dict(trend='steady',
+   latest='Latest (January 1st, 2027): the rush to pull money out eased. At four big funds run by Apollo, Blackstone, HPS and Cliffwater, new withdrawal requests fell about 10% in the fourth quarter after a 63% drop in the third, and requests at Apollo’s biggest fund fell to 13.3% of its shares. But the loans themselves look weaker: restructured private loans more than doubled in the third quarter and expected recoveries slipped to about 51%.',
+   nums=[['Direct-lending market', '~$1.8 trillion'], ['New withdrawal requests, Q4 (4 big funds)', 'down about 10%'], ['Expected recovery on restructured loans', 'about 51%']],
+   src=[['Private credit roundup: redemptions ease, loan stress rises (Reuters, December 24th, 2026)', 'https://kfgo.com/2026/12/24/private-credit-roundup-as-2026-closes-redemptions-ease-and-loan-stress-rises/']]),
+ 'oracle-credit': dict(trend='steady', next='2027-03-15', nextTxt='Mid-March 2027: Oracle’s next earnings; any rating-agency review',
+   latest='Latest (January 1st, 2027): Oracle reported on December 14th, 2026: revenue up 38% to $22.1 billion, but free cash flow of about minus $24.4 billion in the quarter as it built faster. It says it is now fully funded for its fiscal 2027 to 2030 building plan, not counting refinancing, and expects free cash flow to turn positive in the second half of fiscal 2028. Days earlier the cost of insuring its debt had passed what typical junk bonds pay. S&P still rates it BBB−, the lowest investment grade, and Moody’s keeps a negative outlook.',
+   tl=[['December 14th, 2026', 'Oracle: revenue up 38%, quarter cash burn about $24 billion, 2027–2030 build-out fully funded']],
+   src=[['Oracle Q2 fiscal 2027 results (Oracle, December 14th, 2026)', 'https://www.oracle.com/sg/news/announcement/q2fy27-earnings-release-2026-12-14/'], ['Oracle results release (PR Newswire via YCharts)', 'https://ycharts.com/news/story/PRN-SF19402-20261214']]),
+ 'nvidia': dict(trend='worse',
+   latest='Latest (January 1st, 2027): Nvidia filed its delayed quarterly report, which lists investigations by the SEC, the Justice and Commerce departments and several states, and new shareholder lawsuits. Lawmakers have asked for more inquiries into how the chief executive returned, and a law that bans sales of its most advanced chips to China takes effect on January 1st, 2027.',
+   nums=[['Investigations named in its filing', 'SEC, Justice, Commerce and states'], ['New law on China chip sales', 'from January 1st, 2027'], ['Next earnings', 'late February 2027']],
+   tl=[['December 21st–22nd, 2026', 'Congress passes the chip export bill; chip stocks fall']],
+   src=[['Nvidia quarterly report (SEC filing)', 'https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm'], ['Scrutiny of Huang’s return deepens (CNBC, December 11th, 2026)', 'https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html']]),
+ 'jobs': dict(trend='steady', next='2027-01-08', nextTxt='January 8th, 2027: December 2026 jobs report',
+   latest='Latest (January 1st, 2027): the picture is slow hiring, not layoffs. Weekly jobless claims were just 181,000 in the week to December 19th, 2026 and consumer spending picked up in November, but fewer people say jobs are plentiful. The December jobs report on January 8th, 2027 is the last one before the Fed decides.',
+   src=[['Weekly economic outlook (U.S. Bank, December 23rd, 2026)', 'https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-23-26.pdf'], ['December jobs report date (January 8th, 2027)', 'https://www.regardsofwallstreet.com/news/december-jobs-report-2026-january-8-date-forecast']]),
+ 'dollar': dict(trend='worse',
+   latest='Latest (January 1st, 2027): the dollar index closed 2026 at about 107.45, its highest since February 2025 and up about 9% for the year, helped by the Fed’s hawkish minutes. That cuts the value of sales U.S. companies make abroad.',
+   nums=[['Dollar index, December 31st, 2026', 'about 107.45'], ['Change in 2026', 'up about 9%'], ['S&P 500 sales from abroad', 'about 40%']],
+   src=[['US Dollar Index close, December 31st, 2026', 'https://portfolio-terminal.com/markets/us-dollar-index'], ['Dollar hits 22-month high to close out 2026 (FinScans)', 'https://finscans.com/news/2026/12/31/us-dollar-index-hits-22-month-high-above-10720-to-close-out']]),
+ 'tariffs': dict(trend='worse', sev=3, next='2027-06-23', nextTxt='January 1st, 2027: the chip export law takes effect; June 23rd, 2027: U.S. tariffs on Chinese chips are set to start',
+   latest='Latest (January 1st, 2027): the Export Controls Modernization Act of 2026 passed both chambers without opposition in December and becomes law on January 1st, 2027 without the President’s signature. It bans licenses for the most advanced AI chips, such as Nvidia’s Blackwell, to China and puts stricter licensing on others, such as the H200.',
+   nums=[['Export law vote in the House', '331–0'], ['Takes effect', 'January 1st, 2027'], ['Chinese chip tariffs start', 'June 23rd, 2027']],
+   tl=[['December 21st, 2026', 'The House passes the chip export bill 331–0 after the Senate'], ['January 1st, 2027', 'The bill becomes law without the President’s signature']],
+   src=[['Congress unanimously passes bill to restrict AI chip sales to China (Law Commentary)', 'https://www.lawcommentary.com/articles/congress-unanimously-passes-bill-to-restrict-ai-chip-sales-to-china'], ['Congress passes bill that tightens chip export controls (Manufacturing Dive)', 'https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/']]),
+ 'ai-supply': dict(trend='steady', next='2027-01-05', nextTxt='January 5th, 2027: the next Anthropic release; January 19th and February 2nd, 2027: more releases',
+   latest='Latest (January 1st, 2027): the December 15th, 2026 unlock of up to 303 million Anthropic shares passed without a crash: the stock dipped about 4% before it, then steadied, and it joined the Nasdaq-100 on December 21st. More releases come on January 5th, January 19th and February 2nd, 2027, and a much larger one after its first yearly results.',
+   nums=[['Shares unlocked December 15th, 2026', 'up to 303 million'], ['Next releases', 'January 5th, January 19th, February 2nd, 2027'], ['After first yearly results', 'about 1.7 billion']],
+   tl=[['December 15th, 2026', 'Up to 303 million Anthropic shares become sellable; the stock steadies'], ['December 21st, 2026', 'Anthropic joins the Nasdaq-100']],
+   src=[['Anthropic lock-up schedule (Highwire)', 'https://www.highwire.news/insights/anthropic-lockup-schedule'], ['Anthropic lock-up expiration, December 15th (FinanceFeeds)', 'https://financefeeds.com/anthropic-lock-up-expiration-303-million-shares-december-15/']]),
+}
+for w in W:
+    r = R.get(w['id'])
+    if not r: continue
+    r = dict(r); lat = r.pop('latest', None); tl = r.pop('tl', []); src = r.pop('src', [])
+    w.update(r)
+    if w['id'] == 'ai-supply':
+        w['tl'] = [x for x in w['tl'] if not x[0].startswith('Ahead: December 15th')]
+    if lat: w['pro'] = [lat] + [x for x in w['pro'] if not x.startswith('Latest (')]
+    if tl:
+        k = next((i for i, x in enumerate(w['tl']) if x[0].startswith('Ahead')), len(w['tl']))
+        w['tl'] = w['tl'][:k] + tl + w['tl'][k:]
+    w['src'] = src + [x for x in w['src'] if x not in src]
+
+W.append(dict(id='iran-oil', name='War With Iran And Oil Prices', sev=4, att=5, soon=0, trend='worse',
+ since='2026-03', sinceTxt='Spring 2026, when fighting with Iran pushed oil above $100 a barrel',
+ next='2027-01-04', nextTxt='Any day: a White House decision on new strikes on Iran',
+ short='A long conflict with Iran and attacks on tankers near the Strait of Hormuz keep oil expensive. New U.S. strikes would push oil, inflation and interest rates higher.',
+ quick='About a fifth of the world’s oil moves through the Strait of Hormuz. Each flare-up with Iran lifts oil, which feeds straight into inflation, and higher inflation means more Fed hikes and higher bond yields, the two things already weighing on stocks.',
+ pro=['On December 31st, 2026, The New York Times reported that the White House was weighing a new round of major strikes on Iran. Brent crude jumped 7% to $90.33 a barrel, giving oil its biggest yearly gain in five years, and the President told Axios that no decision had been made. Efforts to end the 10-month conflict have stalled.',
+  'The same day, Iranian state media said seven tankers caught fire after hitting mines in the Strait of Hormuz. The 10-year Treasury yield rose about 15 basis points to 5.21% and the S&P 500 fell 0.9%, ending 2026 with four losing days in a row.',
+  'Oil is the channel to watch. Airlines, shippers and other big fuel users lose when oil rises; energy producers gain. For the wider market, the bigger danger is that pricier oil keeps inflation high and gives the Fed more reason to keep raising rates.'],
+ nums=[['Brent crude, December 31st, 2026', '$90.33 (+7% that day)'], ['10-year yield, same day', '5.21%'], ['S&P 500 in 2026', 'up about 6.1%']],
+ out=[dict(t='A tense stalemate keeps oil near $80 to $90', odds='Likely', fx='mixed', d='No big new strikes, but no deal either. Oil stays high enough to keep inflation sticky. Winners: energy producers. Losers: airlines and heavy fuel users. What to watch: tanker attacks and the weekly oil price.'),
+      dict(t='New strikes send oil above $100', odds='Possible', fx='-', d='A new round of strikes or wider attacks on shipping pushes oil back above $100, as in March 2026. Inflation fears rise, bond yields climb and stocks fall, led by growth and fuel-heavy companies. What to watch: a White House decision and any closure of shipping lanes.'),
+      dict(t='Talks restart and oil eases', odds='Possible', fx='+', d='Diplomacy resumes and oil drops back toward $70. That would cool inflation, help the Fed stop sooner and lift most stocks outside energy. What to watch: any announcement of talks.')],
+ tl=[['March 23rd, 2026', 'Oil tops $100 as Iran attacks, then falls when strikes are put off after talks'], ['December 31st, 2026', 'Report that new U.S. strikes are being weighed; Brent jumps 7% to $90.33'], ['Ahead: any day', 'A White House decision on new strikes']],
+ g=['^TNX', '^VIX'], tk=['XOM', 'CVX', 'OXY', 'DAL', 'UAL'], links=[['Market Crashes', '#/crashes']],
+ src=[['Oil posts biggest annual gain in 5 years as Trump weighs renewed Iran strikes (CNBC, December 31st, 2026)', 'https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html'], ['Stocks end 2026 on 4-day losing streak (CNBC, December 31st, 2026)', 'https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html'], ['Before the bell, December 31st, 2026 (The Company Chronicle)', 'https://thecompanychronicle.com/story/before-the-bell-december-31-2026']]))
+
+out = dict(reviewed='2027-01-01', next_review='2027-01-08', W=W)
 p = os.path.join(os.path.dirname(__file__), '..', 'worries.json')
 json.dump(out, open(p, 'w'), ensure_ascii=False, separators=(',', ':'))
 print(len(W), 'worries', os.path.getsize(p), 'bytes')
