@@ -14,7 +14,7 @@ const LOWER = ['AMD'];
     const n = pill ? parseInt(pill.textContent.replace(/[^\d]/g, ''), 10) || 0 : 0; if (pill) pill.style.display = n >= 25 ? '' : 'none';
     if (sh && act && !mine) { const b = document.createElement('button'); b.type = 'button'; b.className = (act.querySelector('button') || {}).className + ' tw-shb'; b.setAttribute('aria-label', 'Share ' + t); b.title = 'Share'; b.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>'; b.onclick = e => { e.preventDefault(); sh.click(); }; act.appendChild(b); }
     if (sh) sh.style.display = act ? 'none' : '';
-    const vis = [...w.children].some(c => c.style.display !== 'none' && c.offsetHeight > 0); w.style.display = vis ? '' : 'none'; };
+    const vis = [...w.children].some(c => c.style.display !== 'none' && c.textContent.trim()); w.style.display = vis ? '' : 'none'; };
   let q = 0; new MutationObserver(() => { if (q) return; q = 1; setTimeout(() => { q = 0; fix(); }, 120); }).observe(document.getElementById('app') || document.body, { childList: true, subtree: true }); addEventListener('resize', fix); })(); /* phone layout with the boxes and Compare With under the chart: trial on AMD (January 1st, 2027) */
 const CALM = { includes: () => true }; /* the calm chart look: every stock (Zev approved on AMD and rolled it out, January 1st, 2027). Phones start with every box unticked, computers with every box ticked. */
 const X = window.TWX || {}, TW = window.TW || {}, BY = X.BY || {}, PREVIEW = ['*'], ON = t => !!t; /* every stock since December 30th, 2026 (Zev approved) */
