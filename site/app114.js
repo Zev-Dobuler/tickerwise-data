@@ -66,13 +66,13 @@ function stockPage() { const m = /^#\/stock\/([A-Z0-9.\-]+)(?:\/(overview))?\/?$
 /* ---------- How We Score ---------- */
 function page() { const T = TW(), N = (T.MK || {}).grd || {}, nv = ST('NVDA'), gN = GR('NVDA');
   const top = (N.top || []).slice(0, 5), bot = (N.top || []).slice(-3);
-  const ex = nv ? `<div class="tg-tw"><table class="tg-tbl"><tr><th>Part</th><th>What it reads</th><th>Nvidia</th></tr>
+  const exT = t => { const nv = ST(t); if (!nv || !nv.P) return ''; const nm = esc(((nv.n || t).replace(/,? (Inc\.|Corporation|Corp\.|Company|Holdings,? Inc\.|plc|Ltd\.?|N\.V\.)$/i, '')).slice(0, 28)); return `<div class="tg-tw" id="tg-extbl"><table class="tg-tbl"><tr><th>Part</th><th>What it reads</th><th>${nm} (${esc(t)})</th></tr>
     <tr><td><b>Momentum</b></td><td>Price against its 50-day and 200-day averages, and against the Nasdaq 100</td><td>${nv.P.m}</td></tr>
     <tr><td><b>Earnings</b></td><td>How often it beat estimates, and whether growth and margins are improving</td><td>${nv.P.e}</td></tr>
     <tr><td><b>Growth</b></td><td>Sales growth over the last year</td><td>${nv.P.g}</td></tr>
     <tr><td><b>Profitability</b></td><td>Operating, net and free cash flow margins</td><td>${nv.P.p}</td></tr>
     <tr><td><b>Financial Health</b></td><td>Cash, debt and goodwill from SEC filings, and the biggest risks</td><td>${nv.P.b}</td></tr>
-    <tr><td colspan="2"><b>Average, on a 1 to 10 scale</b></td><td><b>${nv.ws}/10</b></td></tr></table></div>` : '';
+    <tr><td colspan="2"><b>Average, on a 1 to 10 scale</b></td><td><b>${nv.ws}/10</b></td></tr></table></div>`; }, ex = exT('NVDA');
   const best = k => (T.stocks || []).filter(s => GR(s.t) && s.ws).map(s => [s, fit(s, GR(s.t), k)]).filter(x => x[1] != null && ((x[0].val || {}).mc || 0) >= 0).sort((a, b) => b[1] - a[1]).slice(0, 5);
   return `<section class="page-h"><div class="wrap"><h1>How We Score</h1><p>Every Tickerwise score and grade, with the full recipe. We're a new name, so we don't ask you to trust it: we show our work, for all ${N.n || 800} companies, every night.</p></div></section>
   <section class="sec" style="padding-top:22px"><div class="wrap" style="display:flex;flex-direction:column;gap:18px">
@@ -101,7 +101,7 @@ function bestList() { const el = $('#tg-best'); if (!el) return; const T = TW(),
   el.innerHTML = `<p class="tg-p"><b>Top 10 for a ${esc(st[1].toLowerCase())}</b> today (examples of the method, not recommendations):</p><div class="tg-tw"><table class="tg-tbl"><tr><th>Stock</th><th>Score</th><th>${esc(st[2])}</th><th>Your Fit</th></tr>${L.map(([s, f]) => `<tr><td><a href="#/stock/${esc(s.t)}"><b>${esc(s.t)}</b></a> ${esc(s.n || '')}</td><td>${s.ws}</td><td>${chip(GR(s.t)[KEYS.indexOf(STY)])}</td><td><b>${f}</b></td></tr>`).join('')}</table></div>`; }
 function render() { css(); document.title = 'How We Score — Tickerwise'; app.innerHTML = page(); wire(app); bestList();
   const ps = $('#tg-psty'); if (ps) ps.onchange = () => { STY = ps.value; try { localStorage.setItem('tw_style', STY); } catch (e) {} bestList(); };
-  const go = () => { const t = ($('#tg-q').value || '').trim().toUpperCase(); const o = $('#tg-out'); if (!t) return; o.innerHTML = GR(t) ? scorecard(t, { id: 'tg-ex' }).replace('class="card tg-card"', `class="card tg-card" data-t="${esc(t)}"`) : `<p class="tg-p">We don't grade ${esc(t)} yet.</p>`; wire(o); };
+  const go = () => { const t = ($('#tg-q').value || '').trim().toUpperCase(); const o = $('#tg-out'); if (!t) return; o.innerHTML = GR(t) ? scorecard(t, { id: 'tg-ex' }).replace('class="card tg-card"', `class="card tg-card" data-t="${esc(t)}"`) : `<p class="tg-p">We don't grade ${esc(t)} yet.</p>`; wire(o); const xb = $('#tg-extbl'); if (xb && GR(t)) { const h = exT(t); if (h) xb.outerHTML = h; } };
   $('#tg-go').onclick = go; $('#tg-q').onkeydown = e => { if (e.key === 'Enter') go(); }; window.scrollTo(0, 0); }
 /* ---------- Compare and Upcoming Earnings (base pages on Wix): add our grades where the Zacks and TipRanks rows/columns were ---------- */
 const GI = [['Value Grade', 0], ['Growth Grade', 1], ['Momentum Grade', 2], ['Quality Grade', 3], ['Calm Grade', 4], ['Goodwill Check', 5], ['Debt & Cash', 6], ['All-Round Grade', 11]];
