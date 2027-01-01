@@ -24,18 +24,20 @@ const LOWER = { includes: () => true }; /* every stock on phones since January 1
     const hin = hd.querySelector('.sp-head-in'), main = ptl.parentElement; let box = document.getElementById('tw-below'), bd = hd.querySelector('.tw-sbdg');
     const SEL = ['.ph-s', '.tg-strip', '.ph-k', '.ph-row', '.kpis', '.tabs-box'];
     const V = (/[?&]tw_tabs=([abc])\b/.exec(location.search) || [])[1]; let ab = document.getElementById('tw-above');
-    if (!on) { if (ab) { [...ab.children].forEach(c => hd.appendChild(c)); ab.remove(); } if (box) { [...box.children].forEach(c => hd.appendChild(c)); const tabs = hd.querySelector('.tabs-box'), k = hd.querySelector('.ph-k'); if (tabs && k) hd.insertBefore(tabs, k); box.remove(); } if (bd) bd.remove(); const px0 = hd.querySelector('.sp-px'); if (px0) px0.style.paddingRight = ''; return; }
+    if (!on) { if (ab && ab !== hd && ab.remove) ab.remove(); if (box) { [...box.children].forEach(c => hd.appendChild(c)); const tabs = hd.querySelector('.tabs-box'), k = hd.querySelector('.ph-k'); if (tabs && k) hd.insertBefore(tabs, k); box.remove(); } if (bd) bd.remove(); const px0 = hd.querySelector('.sp-px'); if (px0) px0.style.paddingRight = ''; return; }
     if (!hin || !main) return;
     if (!box) { box = document.createElement('div'); box.id = 'tw-below'; }
     if (box.parentElement !== main || ptl.nextElementSibling !== box) ptl.after(box);
     const po = getComputedStyle(ptl).order; if (box.style.getPropertyValue('order') !== po) box.style.setProperty('order', po, 'important');
     /* preview only (Zev, January 1st, 2027): ?tw_tabs=a|b|c puts the colourful section tiles above the chart in three looks; normal visitors never see it */
-    if (V) { if (!ab) { ab = document.createElement('div'); ab.id = 'tw-above'; } ab.className = 'tw-tabs-' + V; if (ab.parentElement !== main || ptl.previousElementSibling !== ab) ptl.before(ab); if (ab.style.getPropertyValue('order') !== po) ab.style.setProperty('order', po, 'important'); }
+    /* preview only (Zev, January 1st, 2027): ?tw_tabs=a|b|c keeps the colourful section tiles in the header, right above the chart, in three looks; normal visitors never see it.
+       The tiles simply stay in the header (no reordering inside the page body), so nothing jumps. */
+    ['a', 'b', 'c'].forEach(k => hd.classList.toggle('tw-tabs-' + k, V === k)); ab = V ? hd : null;
     /* the phone text-size script enlarges inline sizes again on nodes it sees being added, so put back the sizes they had in the header */
-    SEL.forEach(q => { const e = hd.querySelector(':scope > ' + q); if (!e) return; const snap = [e, ...e.querySelectorAll('*')].map(x => [x, x.style.getPropertyValue('font-size'), x.style.getPropertyPriority('font-size')]); (V && q === '.tabs-box' ? ab : box).appendChild(e);
+    SEL.forEach(q => { const e = hd.querySelector(':scope > ' + q); if (!e) return; const snap = [e, ...e.querySelectorAll('*')].map(x => [x, x.style.getPropertyValue('font-size'), x.style.getPropertyPriority('font-size')]); if (V && q === '.tabs-box') { if (hd.lastElementChild !== e) hd.appendChild(e); return; } box.appendChild(e);
       const put = () => snap.forEach(([x, v, pr]) => { if (x.style.getPropertyValue('font-size') !== v) { if (v) x.style.setProperty('font-size', v, pr); else x.style.removeProperty('font-size'); } }); setTimeout(put, 30); setTimeout(put, 400); });
     /* the readable-text floor (12px) gets bumped to 16px by the phone size script when these blocks move; put it back to the floor */
-    [box, ab].forEach(bx => bx && bx.querySelectorAll('[style*="font-size"]').forEach(x => { if (x.style.getPropertyValue('font-size') === '16px') x.style.setProperty('font-size', '12px', 'important'); }));
+    [box, ab ? ab.querySelector(':scope > .tabs-box') : null].forEach(bx => bx && bx.querySelectorAll('[style*="font-size"]').forEach(x => { if (x.style.getPropertyValue('font-size') === '16px') x.style.setProperty('font-size', '12px', 'important'); }));
     if (V === 'b' && ab) { const nav = ab.querySelector('.dk-tabs'); if (nav && !nav.querySelector('.tw-more')) { const m = document.createElement('a'); m.href = '#'; m.className = 'tw-more'; m.innerHTML = '<i style="background:#0B1B3F"><svg viewBox="0 0 24 24" fill="#fff"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></i><span>More</span>'; m.onclick = e => { e.preventDefault(); ab.classList.toggle('open'); m.lastChild.textContent = ab.classList.contains('open') ? 'Less' : 'More'; }; nav.appendChild(m); } }
     const tk = ((/^#\/stock\/([^/?#]+)/.exec(location.hash) || [])[1] || '').toUpperCase(); if (bd && bd.dataset.t !== tk) { bd.remove(); bd = null; }
     const ps = box.querySelector('.ph-s');
