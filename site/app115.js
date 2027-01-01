@@ -32,10 +32,16 @@ const MERGED = {
   'ask': 'my-agents'
 };
 const key = h => (h || '').replace(/^.*?#\/?/, '').split(/[?#]/)[0].replace(/\/$/, '');
-function fwd() { const k = key(location.hash), base = k.split('/')[0]; const to = MERGED[k] || (k === base ? null : null); if (to) location.replace('#/' + to); }
-function tidy() { const app = document.body; app.querySelectorAll('a[href*="#/"]').forEach(a => { const k = key(a.getAttribute('href')); if (!MERGED[k]) return;
+/* Old section links of the first How We Score page now have pages of their own (January 1st, 2027: the footer had lost
+   Glossary, About Us and How We Score, because these links were removed as merged instead of being pointed at the new pages). */
+const SECT = { 'method#glossary': 'glossary', 'method#about': 'about', 'method#disclaimer': 'disclaimer' };
+const sect = h => SECT[(h || '').replace(/^.*?#\/?/, '').replace(/\?.*$/, '')] || null;
+function fwd() { const s = sect(location.hash); if (s) { location.replace('#/' + s); return; } const k = key(location.hash), base = k.split('/')[0]; const to = MERGED[k] || (k === base ? null : null); if (to) location.replace('#/' + to); }
+function tidy() { const app = document.body; app.querySelectorAll('a[href*="#/"]').forEach(a => { const s = sect(a.getAttribute('href')); if (s) { a.setAttribute('href', '#/' + s); return; } const k = key(a.getAttribute('href')); if (!MERGED[k]) return;
     const card = a.closest('.tt-tool'); if (card) { card.remove(); return; }
-    if (a.closest('nav, header, footer, aside, [class*="menu"], [class*="drawer"], [class*="mega"], [class*="nav"]')) { const li = a.closest('li'); (li && li.children.length === 1 ? li : a).remove(); return; }
+    /* the footer keeps the link, pointed at the merged page, unless the footer already links there */
+    const ft = a.closest('footer'); if (ft) { if (ft.querySelector('a[href="#/' + MERGED[k] + '"]')) a.remove(); else a.setAttribute('href', '#/' + MERGED[k]); return; }
+    if (a.closest('nav, header, aside, [class*="menu"], [class*="drawer"], [class*="mega"], [class*="nav"]')) { const li = a.closest('li'); (li && li.children.length === 1 ? li : a).remove(); return; }
     a.setAttribute('href', '#/' + MERGED[k]); }); }
 window.addEventListener('hashchange', fwd, true); fwd();
 let tt; new MutationObserver(() => { clearTimeout(tt); tt = setTimeout(tidy, 200); }).observe(document.body, { childList: true, subtree: true }); tidy();
