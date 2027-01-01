@@ -11,18 +11,18 @@ if (window.TWP47) return; window.TWP47 = 1;
 const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
 const X = window.TWX || {}, app = $('#app'); if (!app) return;
 const esc = X.esc || (s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])));
-const IMG = n => 'https://raw.githubusercontent.com/Zev-Dobuler/tickerwise-data/main/site/img/mobile/tall/' + n + '.jpg';
-const TALL = { stock: 2156, 'report-card': 2156, 'bull-bear': 1484, worries: 2156, 'fed-watch': 2156, crashes: 1484, compare: 2156, 'ai-prompts': 1484 };
+const IMG = n => 'https://raw.githubusercontent.com/Zev-Dobuler/tickerwise-data/main/site/img/mobile/tall/' + n + '.jpg?v=20270101';
+const TALL = { stock: 2156, 'report-card': 1040, 'bull-bear': 1321, worries: 2156, 'fed-watch': 2156, crashes: 1484, compare: 2156, 'ai-prompts': 1484 }; /* retaken from the live site on January 1st, 2027 */
 const ROUTES = ['mobile-app', 'mobile'];
 /* [image, title, text, tags, link, tilt (deg), lean (deg), accent] */
 const FEAT = [
   ['stock', 'Any Stock, Explained Before Your Coffee Cools', 'Logo, price, sector, trend, the Tickerwise Score and the full story of the company, all on one screen. Search a ticker and get the answer, not a wall of numbers.', ['Every stock we cover', 'Daily updates', 'Plain English'], '#/stock/AMD', -6, 14, '#2F6BFF'],
-  ['report-card', 'Grades, Not Guesswork', 'Momentum, earnings, growth, profitability and health, graded A to F against the rest of the sector, with the rank behind every grade.', ['Only on Tickerwise', 'Ranked within its sector'], '#/stock/AMD', 0, -12, '#7C3AED'],
-  ['bull-bear', 'Hear Both Sides Before You Buy', 'The bull case and the bear case, built from the numbers, side by side. Then cast your own vote.', ['Only on Tickerwise', 'Both sides, every stock'], '#/stock/AMD', 7, 16, '#00C176'],
-  ['worries', 'Know What Keeps The Market Up At Night', 'Every big worry ranked by how much it could hurt stocks and when its next key date lands. Tap one to read the whole story.', ['Only on Tickerwise', 'Reviewed every week'], '#/market-worries', -4, -16, '#F43F5E'],
+  ['report-card', 'Grades, Not Guesswork', 'Value, growth, momentum, quality and calm, each graded A to F against every stock we cover, plus the company\'s rank in its industry and a plain-words summary.', ['Only on Tickerwise', 'Ranked in its industry'], '#/stock/AMD', 0, -12, '#7C3AED'],
+  ['bull-bear', 'Hear Both Sides Before You Buy', 'The bull case and the bear case for every stock, written from the news and the numbers, side by side.', ['Only on Tickerwise', 'Both sides, every stock'], '#/stock/AMD', 7, 16, '#00C176'],
+  ['worries', 'Know What Keeps The Market Up At Night', 'Every big worry ranked by how much it could hurt stocks and when its next key date lands. Tap one to read the whole story.', ['Only on Tickerwise', 'Ranked by impact'], '#/market-worries', -4, -16, '#F43F5E'],
   ['fed-watch', 'Read The Fed Like A Pro', 'Hike, hold or cut odds for every meeting through 2028, plus inflation, yields and rates back to 1954.', ['Every meeting', 'Rates since 1954'], '#/fed-watch', 0, 12, '#F5A524'],
   ['crashes', 'History In Your Pocket When Markets Shake', 'Every drop since 1950: how deep it went, how long it lasted and how fast it came back. The calmest thing to read on a red day.', ['Only on Tickerwise', 'Since 1950'], '#/crashes', 6, -14, '#06B6D4'],
-  ['compare', 'Settle The Debate In One Tap', 'Two stocks, 27 metrics, one clear scoreboard. Perfect for the group chat argument.', ['27 metrics', 'Any two stocks'], '#/compare/AMD,NVDA', -7, 16, '#8B5CF6'],
+  ['compare', 'Settle The Debate In One Tap', 'Two stocks, 29 metrics, one clear scoreboard. Perfect for the group chat argument.', ['29 metrics', 'Any two stocks'], '#/compare/AMD,NVDA', -7, 16, '#8B5CF6'],
   ['ai-prompts', 'Ask Better Questions', '210 ready-made questions on earnings, leadership, valuation and risk. Pick a stock, tap a question, get an answer.', ['Upgraded Plan', '14 topics'], '#/ai-prompts', 3, -12, '#22D3EE']];
 const PERKS = [['⚡', 'Nothing to install', 'Open it in your phone’s browser and go.'], ['🔄', 'Synced everywhere', 'Your watchlist and portfolio follow your login.'], ['👍', 'Built for one thumb', 'Big targets, no sideways scrolling, nothing squeezed.'], ['🆓', 'Free to start', 'Research, watchlists and paper trading cost nothing.']];
 const WORDS = ['Research', 'Compare', 'Predict', 'Practice', 'Decide'];
@@ -208,6 +208,13 @@ function liveBits() { clearInterval(TK); clearTimeout(TY); if (matchMedia('(pref
   let ci = 0; const type = () => { const q = $('#mx-q'), a = $('#mx-a'); if (!q || !a) return; const [Q, A] = CHAT[ci % CHAT.length]; q.textContent = Q; a.textContent = ''; let k = 0; const step = () => { if (!a.isConnected) return; a.textContent = A.slice(0, ++k); if (k < A.length) TY = setTimeout(step, 22); else TY = setTimeout(() => { ci++; type(); }, 3500); }; TY = setTimeout(step, 700); }; type(); }
 function logos() { const B = X.BY || (window.TWX || {}).BY || {}, T = Object.keys(B).filter(t => !/^(EUV|HBMX)$/.test(t)); if (!T.length) return ''; const half = Math.ceil(T.length / 2), row = L => L.map(t => `<span><i class="logo">${esc(t)}</i>${esc(t)}</span>`).join(''); /* .logo squares get the real logo (and a navy square for white logos) from the site-wide logo code in app30 */
   const a = T.slice(0, half), b = T.slice(half); return `<div class="mx-band"><div class="mx-row">${row(a)}${row(a)}</div><div class="mx-row r">${row(b)}${row(b)}</div></div>`; }
+/* the three floating labels in the hero read today's data (January 1st, 2027: they were typed in on December 11th and went stale) */
+function heroChips() { const TX = window.TWX || {}, B = (TX.BY || {}).AMD || {}, d = TX.chgP ? TX.chgP('AMD', '1D') : null, ld = TX.lastDate ? TX.lastDate() : null, df = v => { try { return TX.dfmt ? TX.dfmt(v) : v; } catch (e) { return v; } };
+  const F = (((window.TW || {}).MK || {}).fomc || []), today = new Date().toISOString().slice(0, 10), nx = F.find(x => x >= today);
+  const chip1 = d != null && isFinite(d) ? `<div class="mx-chip" style="left:0;top:20px">AMD <b class="${d >= 0 ? 'up' : 'dn'}">${d >= 0 ? '+' : '−'}${Math.abs(d).toFixed(2)}%</b><small>${ld ? 'close, ' + esc(df(ld)) : 'last close'}</small></div>` : '';
+  const chip2 = B.ws != null ? `<div class="mx-chip" style="right:0;bottom:120px;animation-delay:-2s">Tickerwise Score <b class="up">${esc(B.ws)}/10</b><small>AMD, updated every night</small></div>` : '';
+  const chip3 = nx ? `<div class="mx-chip" style="left:8%;bottom:40px;animation-delay:-3.5s">Next Fed meeting<small>${esc(df(nx))} · odds on Fed Watch</small></div>` : '';
+  return chip1 + chip2 + chip3; }
 function render() {
   document.title = 'Tickerwise On Your Phone';
   const n = Object.keys(X.BY || (window.TWX || {}).BY || {}).length || 168;
@@ -219,9 +226,7 @@ function render() {
       <div class="mx-cta"><a class="p" href="#/stock/AMD">Try It On Your Phone →</a><a class="s" href="#mx-how">Add To Home Screen</a></div>
       <div class="mx-soon"><span>📱 iPhone app: coming soon</span><span>🤖 Android app: coming soon</span></div></div>
     <div class="mx-stage" id="mx-stage">${phone('report-card', 'h1')}${phone('stock', 'h2', '--glow:rgba(0,227,140,.35)')}${phone('worries', 'h3', '--glow:rgba(244,63,94,.35)')}
-      <div class="mx-chip" style="left:0;top:20px">AMD <b class="up">+3.14%</b><small>close, December 11th, 2026</small></div>
-      <div class="mx-chip" style="right:0;bottom:120px;animation-delay:-2s">Momentum <b class="up">A</b><small>#3 of 23 in its sector</small></div>
-      <div class="mx-chip" style="left:8%;bottom:40px;animation-delay:-3.5s">Next Fed meeting<small>January 27th, 2027 · hike 75%</small></div></div></section></div>
+      ${heroChips()}</div></section></div>
   ${logos()}
   <div class="mx-in">
     <h2 class="mx-h2 mx-rv" style="margin-top:70px">See It Move</h2><p class="mx-sub mx-rv">Charts that draw themselves, columns that grow, odds that shift, alerts that land. This is what research feels like on Tickerwise.</p>
