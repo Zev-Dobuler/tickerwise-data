@@ -30,6 +30,8 @@ const LOWER = ['AMD'];
     /* the phone text-size script enlarges inline sizes again on nodes it sees being added, so put back the sizes they had in the header */
     SEL.forEach(q => { const e = hd.querySelector(':scope > ' + q); if (!e) return; const snap = [e, ...e.querySelectorAll('*')].map(x => [x, x.style.getPropertyValue('font-size'), x.style.getPropertyPriority('font-size')]); box.appendChild(e);
       const put = () => snap.forEach(([x, v, pr]) => { if (x.style.getPropertyValue('font-size') !== v) { if (v) x.style.setProperty('font-size', v, pr); else x.style.removeProperty('font-size'); } }); setTimeout(put, 30); setTimeout(put, 400); });
+    /* the readable-text floor (12px) gets bumped to 16px by the phone size script when these blocks move; put it back to the floor */
+    box.querySelectorAll('[style*="font-size"]').forEach(x => { if (x.style.getPropertyValue('font-size') === '16px') x.style.setProperty('font-size', '12px', 'important'); });
     const ps = box.querySelector('.ph-s');
     if (ps && !bd) { const n = ps.querySelector('.n'), lab = (ps.querySelector('b') || {}).textContent || '', sc = n ? parseFloat(n.textContent) : NaN; if (!isFinite(sc)) return;
       const col = getComputedStyle(n).color, r = 15, C = 2 * Math.PI * r, tgt = hin.querySelector('.sp-id') || hin;
