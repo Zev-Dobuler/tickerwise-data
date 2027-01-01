@@ -64,15 +64,17 @@ function stockPage() { const m = /^#\/stock\/([A-Z0-9.\-]+)(?:\/(overview))?\/?$
   const rc = document.getElementById('tt-rc'); if (!rc) return; const at = rc.closest('.card') || rc; css();
   at.insertAdjacentHTML('afterend', scorecard(t).replace('class="card tg-card"', `class="card tg-card" data-t="${esc(t)}"`)); wire(document); }
 /* ---------- How We Score ---------- */
-function page() { const T = TW(), N = (T.MK || {}).grd || {}, nv = ST('NVDA'), gN = GR('NVDA');
-  const top = (N.top || []).slice(0, 5), bot = (N.top || []).slice(-3);
-  const exT = t => { const nv = ST(t); if (!nv || !nv.P) return ''; const nm = esc(((nv.n || t).replace(/,? (Inc\.|Corporation|Corp\.|Company|Holdings,? Inc\.|plc|Ltd\.?|N\.V\.)$/i, '')).slice(0, 28)); return `<div class="tg-tw" id="tg-extbl"><table class="tg-tbl"><tr><th>Part</th><th>What it reads</th><th>${nm} (${esc(t)})</th></tr>
+/* the example table in part 1 follows the stock looked up below (January 1st, 2027: it stayed on Nvidia) */
+const exT = t => { const nv = ST(t); if (!nv || !nv.P) return ''; const nm = esc(((nv.n || t).replace(/,? (Inc\.|Corporation|Corp\.|Company|Holdings,? Inc\.|plc|Ltd\.?|N\.V\.)$/i, '')).slice(0, 28)); return `<div class="tg-tw" id="tg-extbl"><table class="tg-tbl"><tr><th>Part</th><th>What it reads</th><th>${nm} (${esc(t)})</th></tr>
     <tr><td><b>Momentum</b></td><td>Price against its 50-day and 200-day averages, and against the Nasdaq 100</td><td>${nv.P.m}</td></tr>
     <tr><td><b>Earnings</b></td><td>How often it beat estimates, and whether growth and margins are improving</td><td>${nv.P.e}</td></tr>
     <tr><td><b>Growth</b></td><td>Sales growth over the last year</td><td>${nv.P.g}</td></tr>
     <tr><td><b>Profitability</b></td><td>Operating, net and free cash flow margins</td><td>${nv.P.p}</td></tr>
     <tr><td><b>Financial Health</b></td><td>Cash, debt and goodwill from SEC filings, and the biggest risks</td><td>${nv.P.b}</td></tr>
-    <tr><td colspan="2"><b>Average, on a 1 to 10 scale</b></td><td><b>${nv.ws}/10</b></td></tr></table></div>`; }, ex = exT('NVDA');
+    <tr><td colspan="2"><b>Average, on a 1 to 10 scale</b></td><td><b>${nv.ws}/10</b></td></tr></table></div>`; };
+function page() { const T = TW(), N = (T.MK || {}).grd || {}, nv = ST('NVDA'), gN = GR('NVDA');
+  const top = (N.top || []).slice(0, 5), bot = (N.top || []).slice(-3);
+  const ex = exT('NVDA');
   const best = k => (T.stocks || []).filter(s => GR(s.t) && s.ws).map(s => [s, fit(s, GR(s.t), k)]).filter(x => x[1] != null && ((x[0].val || {}).mc || 0) >= 0).sort((a, b) => b[1] - a[1]).slice(0, 5);
   return `<section class="page-h"><div class="wrap"><h1>How We Score</h1><p>Every Tickerwise score and grade, with the full recipe. We're a new name, so we don't ask you to trust it: we show our work, for all ${N.n || 800} companies, every night.</p></div></section>
   <section class="sec" style="padding-top:22px"><div class="wrap" style="display:flex;flex-direction:column;gap:18px">
