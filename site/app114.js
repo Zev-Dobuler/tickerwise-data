@@ -23,6 +23,10 @@ const WHAT = {
 };
 const STYLES = [['v', 'Bargain Hunter', 'Value'], ['g', 'Growth Seeker', 'Growth'], ['m', 'Trend Rider', 'Momentum'], ['q', 'Long-Term Owner', 'Quality'], ['c', 'Good Sleeper', 'Calm']];
 let STY = 'g'; try { STY = localStorage.getItem('tw_style') || 'g'; } catch (e) {}
+/* The score ring with our seal, the same as the top of the stock page (Zev, January 1st, 2027: "put the circle and the icon ... for every single stock").
+   Same markup as the base page's ring(), so app27 stamps it with the logo seal and the TICKERWISE SCORE label. */
+const twRing = (v, size) => { const sw = 7, r = size / 2 - sw / 2 - 1.5, c = 2 * Math.PI * r, f = Math.max(0, Math.min(1, v / 10)), col = v >= 8 ? '#00B86B' : v >= 6 ? '#2F6BFF' : v >= 4 ? '#FFB020' : '#F0324F';
+  return `<div class="ring" style="width:${size}px;height:${size}px;flex:none"><svg width="${size}" height="${size}"><circle cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke="#EEF2F8" stroke-width="${sw}"/><circle cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linecap="round" stroke-dasharray="${(c * f).toFixed(1)} ${c.toFixed(1)}"/></svg><div class="v"><b style="font-size:30px">${v}</b><span>/10</span></div></div>`; };
 const fit = (s, g, k) => s && g && s.ws ? Math.round(Math.sqrt(s.ws / 10 * ((g[12] || {})[k] || 0) / 100) * 100) / 10 : null;
 function plain(g) { const L = NAMES.map((n, i) => [n, g[i]]), best = L.filter(x => x[1] === 'A').map(x => x[0].toLowerCase()), worst = L.filter(x => 'DF'.includes(x[1])).map(x => x[0].toLowerCase());
   const j = a => a.length > 1 ? a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1] : a[0];
@@ -47,7 +51,7 @@ function scorecard(t, opts) { const g = GR(t), s = ST(t); if (!g) return ''; opt
   const ir = g[8] ? `Industry Rank: <b>#${g[8]} of ${g[9]}</b> · ${esc(g[10])}` : `${esc(g[10] || '')} (too few companies to rank)`;
   const f = fit(s, g, STY), st = STYLES.find(x => x[0] === STY) || STYLES[1];
   return `<div class="card tg-card" id="${opts.id || 'tw-gr'}"><div class="card-h"><h3>Tickerwise Scorecard</h3><span>our own grades · <a href="#/how-we-score">how we score</a></span></div>
-  <div class="tg-top"><p class="tg-ws">${s && s.ws ? s.ws : '—'}<small>/10</small></p><div><b style="font:800 17px Inter,sans-serif">Tickerwise Score</b><br><span style="font:14px Inter,sans-serif;color:#475569">${ir}</span><br><span style="font:14px Inter,sans-serif;color:#475569">All-Round Grade ${chip(g[11])}</span></div></div>
+  <div class="tg-top">${s && s.ws ? twRing(s.ws, 96) : '<p class="tg-ws">—<small>/10</small></p>'}<div><b style="font:800 17px Inter,sans-serif">Tickerwise Score</b><br><span style="font:14px Inter,sans-serif;color:#475569">${ir}</span><br><span style="font:14px Inter,sans-serif;color:#475569">All-Round Grade ${chip(g[11])}</span></div></div>
   <p class="tg-h">Style Grades</p><div class="tg-row">${NAMES.map((n, i) => tile(n, g[i], i)).join('')}</div>
   <p class="tg-h">Health Checks</p><div class="tg-row two">${tile('Goodwill', g[5])}${tile('Debt & Cash', g[6])}</div>
   ${g[7] ? `<p style="margin:6px 0 0;font:13.5px Inter,sans-serif;color:#475569">Debt &amp; Cash: ${esc(g[7])}.</p>` : ''}
