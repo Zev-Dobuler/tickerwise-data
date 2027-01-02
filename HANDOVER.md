@@ -778,3 +778,11 @@ Zev: "very boxy, I don't like it ... lines with a circle for each quarter, perce
 
 ## Tools page clean-up (January 2nd, 2027)
 Zev took the cards that already have their own place off `#/tools`, because people got lost among them. Every removed card, with its icon, text, old section, date and where it is now, is in `window.TW_TOOLS_OFF` (site/app5.js). Put one back: delete its line, bundle, push. The seven dated December 30th, 2026 also forward to another page: delete their line in `MERGED` (app115) too. The "Open Lab" banner on Paper Trading (app19) comes back with the Portfolio Lab line.
+
+## 1,100 stocks (Zev, January 2nd, 2027) - BUILD IN PROGRESS
+Zev: every US-listed company worth $10 billion or more, plus the most traded, most popular names below that ("About 1,100: everything"). This replaces "exactly 800". Target: 1,074 companies + 26 funds = 1,100 (`TWX.S.length`).
+- **The 274 new ones** are in the Google Sheet, Wish List tab, rows 795-1068 (53 popular names under $10B first, CIFR to SG; then 221 at $10B+, BP to ALSN, biggest first). All checked on January 2nd, 2027: real, trading on NYSE or Nasdaq, quoted in US dollars.
+- **How they were picked:** $10B+ = the full size list minus what we had, minus second share classes (GOOG, BRK-A, PBR-A, HEI-A, BF-A, MOG-B, LEN-B, FOX, NWS, FWONA), when-issued lines, preferreds and trusts. Liberty Live = LLYVK (the more traded class). Under $10B = ranked by dollar volume, share volume and turnover, minimum $1B market value.
+- **Foreign companies** (about 150 of the 274): statements through kit/finy.js + kit/finy.py (`yh: 1`), ADR ratios in `RAT`, twice-a-year reporters in HALF. Same rules as the 26 of December 29th, 2026.
+- **One-letter and short tickers** (B, E, M, AG, AR, AS, BB, BN, CM, CP, CR, CX, DB, EC, GH, IX, KB, MP, MT, PS, SE, SG, SU, TS, TU, TX, VG, WF, WU, XP): match news and text by company name, never by the bare ticker.
+- Every text with a fixed number of companies must count by itself or be changed when the build is done. kit/debweek.py must cover all companies within 7 days (about 136 a day instead of 97).
