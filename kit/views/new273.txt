@@ -1,0 +1,75 @@
+rates|Earns more on its loans|BAP BBD BCH BCS BMO BNS BSAC BSBR CIB CM DB ING ITUB KB LYG NWG SHG WF
+rates|Invests its customers|AEG MFC PUK RNR SLF
+rates|Earns interest on client cash|LPLA
+rates|Buys property with borrowed|AHR AMH JAN SUI WPC LAMR
+rates|Bought for its dividend, and it borrows|EMA FTS NGG BIP BEP
+rates|Bought for its steady dividend|DEO HLN BCE TU ENB TRP PBA
+rates|Its value rests on drugs|BBIO ARGX ASND INSM KYMR RVMD RXRX SLS VKTX MDGL KRYS BNTX
+rates|Costlier credit leaves shoppers|AEO GAP KSS M MAT ONON AS SGI BBWI
+rates|Fewer people can afford a mortgage|TOL
+rates|Fewer homes and buildings|COMP JLL OPEN
+rates|Borrows money to make loans|KLAR UPST
+rates|Fewer loans mean fewer credit checks|TRU
+rates|Companies trim software|BRZE KVYO PATH PAYC TEAM GIB INFY WIT
+rates|Labs and drug companies|ICLR MEDP RGEN TWST
+rates|People move and renovate|WHR JHX CSL
+rates|Gold and silver pay no interest|AEM AG AGI B BTG EQX FNV GFI KGC PAAS WPM
+rates|+-2|Most of its customers finance their solar panels, so sales slow when rates rise.|RUN ENPH
+oil|Pumps oil, so its profit follows|CNQ WDS
+oil|Pumps oil, but its other businesses|BP CVE E EC EQNR IMO PBR SU YPF
+oil|Mostly natural gas|AR
+oil|Oil companies drill more|FTI RIG TS
+oil|More drilling means more to move|ENB PAA PBA TRP WES CQP
+oil|Jet fuel is one of its biggest|ALK JBLU LTM RYAAY
+oil|Airlines cut back when fuel|AER EMBJ
+oil|Fuel for its ships|VIK
+oil|Higher gas prices mean fewer meals|QSR WEN SG
+oil|Higher gas prices leave shoppers|AEO GAP KSS M
+oil|Plastic, packaging|CCK COKE CCEP KOF MAT
+oil|Higher fuel prices make trips|IHG PAC
+oil|Its drivers pay more for gas|GRAB
+china|Relies heavily on factories|LOGI MAT TTMI
+china|China is a major market|MKSI SQM TECK STM AS HMC
+china|China is one of its largest|VALE
+china|Most of its factories are in Taiwan|UMC ASX
+china|Makes chips outside China|TSEM
+china|Produces critical minerals|UEC
+china|Worried investors often buy gold|AEM AG AGI B BTG EQX FNV GFI KGC PAAS WPM
+china|+1|Its biggest rival is Chinese, and some countries ban that rival’s equipment.|NOK ERIC
+ai|Most of its growth|CLS
+ai|AI data centers are a growing|TTMI MKSI ASX FPS INIO MOD SITM WCC TSEM
+ai|Rents its sites and power|CIFR CORZ GLXY CLSK
+ai|Sells some equipment|NOK MAIR APG STM RRX SNX ACM
+ai|Data centers need more power|FRVO BEP
+ai|Data centers use a lot of copper|TECK
+ai|Its funds lend|BAM BN
+ai|If AI keeps advancing|TRI RELX GIB INFY WIT TEAM BRZE KVYO PAYC PATH PSO
+eco|People cut trips and fun|ALK JBLU LTM RYAAY VIK IHG FLUT AMC LLYVK PAC
+eco|People put off big purchases|HMC MGA STLA TOL SGI WHR CSL JHX RACE
+eco|Shoppers spend more|AEO BBWI GAP KSS M MAT ONON AS QSR WEN SG SE GRAB LOGI
+eco|Orders for machines|CNH CR GGG ITT LECO RBC RRX WTS AIT WCC ALSN
+eco|There is more to ship|XPO CNI CP
+eco|More borrowers pay back|KLAR UPST
+eco|More loans and fewer bad|BAP BBD BCH BCS BMO BNS BSAC BSBR CIB CM DB ING ITUB KB LYG NWG SHG WF
+eco|Deals, share sales|NMR BAM BN
+eco|Markets usually rise|LPLA XP
+eco|Builders, factories and carmakers|CX MT PKX TX TECK VALE SUZ SOLS AMRZ MLI
+eco|A stronger economy uses more oil|BP CNQ CVE E EC EQNR IMO PBR SU YPF WDS FTI RIG TS
+eco|Offices, warehouses|AMH SUI WPC JLL COMP OPEN
+eco|Companies spend more on ads|LAMR
+eco|Its income grows with the number|PAYC
+eco|Companies spend more on software|GIB INFY WIT TEAM BRZE
+eco|Cars, phones and factories|STM UMC WOLF
+eco|Investors want gold|AEM AG AGI B BTG EQX FNV GFI KGC PAAS WPM
+eco|Raising fresh money|RXRX RUN FRVO
+tar|Imports most of what it sells|AEO GAP MAT LOGI ONON AS
+tar|Less trade means fewer goods|CNI CP
+tar|Makes many of the medicines|GSK TAK RDY TEVA
+tar|Imports its beer|DEO
+tar|Other countries often hit back|CTVA NTR
+tar|+-1|Sells foreign steel, which US tariffs help keep out.|MT TX PKX
+wr|Part of its sales go to the military|EMBJ
+wr|Military or security customers|CACI
+wr|Wars make people put off trips|ALK JBLU LTM VIK IHG
+wr|More conflict usually brings|CHKP TENB
+wr|Worried investors often buy gold|AEM AG AGI B BTG EQX FNV GFI KGC PAAS WPM

@@ -87,7 +87,7 @@ function card(w) {
   const on = !!OPEN[w.id], tab = TAB[w.id] || 'p', tr = TR[w.trend] || TR.steady;
   const tabs = [['p', 'The Problem'], ['o', 'Possible Outcomes'], ['t', 'Timeline']];
   const body = tab === 'p' ? `<p class="mw-p">${esc(w.quick)}</p><div class="mw-nums">${(w.nums || []).map(n => `<div><span>${esc(n[0])}</span><b>${esc(n[1])}</b></div>`).join('')}</div><details class="mw-pro"${OPEN[w.id + ':pro'] ? ' open' : ''}><summary>The full analysis, for professionals</summary>${(w.pro || []).map(p => `<p class="mw-p">${esc(p)}</p>`).join('')}</details>`
-    : tab === 'o' ? `<div class="mw-o">${(w.out || []).map(o => { const f = FX[o.fx] || FX.mixed; return `<div><div class="t"><span>${esc(o.odds)}</span><span class="${f[1]}">${f[0]}</span></div><h4>${esc(o.t)}</h4><p>${esc(o.d)}</p></div>`; }).join('')}</div><p class="mw-note" style="margin-top:8px">Scenarios, not predictions. "Likely", "Possible" and "Less likely" are our rough read of the odds.</p>`
+    : tab === 'o' ? `<div class="mw-o">${(w.out || []).map(o => { const f = FX[o.fx] || FX.mixed; return `<div><div class="t"><span>${esc(o.odds)}</span><span class="${f[1]}">${f[0]}</span></div><h4>${esc(o.t)}</h4><p>${esc(o.d)}</p>${o.who ? `<a class="bv-go" style="margin-top:10px" href="#/market-worries/believe/${esc(w.id)}-${w.out.indexOf(o) + 1}">See Who Wins</a>` : ''}</div>`; }).join('')}</div><p class="mw-note" style="margin-top:8px">Scenarios, not predictions. "Likely", "Possible" and "Less likely" are our rough read of the odds.</p>`
     : `<ul class="mw-tl">${(w.tl || []).map(x => { const a = /^Ahead: /.test(x[0]); return `<li${a ? ' class="ah"' : ''}>${a ? '<span class="mw-cu">Coming up</span> ' : ''}<b>${esc(x[0].replace(/^Ahead: /, ''))}</b>: ${esc(x[1])}</li>`; }).join('')}</ul>`;
   const g = (w.g || []).map(gauge).join(''), tk = (w.tk || []).map(t => cov(t) ? `<a href="#/stock/${esc(t)}">${esc(t)}</a>` : `<span>${esc(t)}</span>`).join(''), lk = (w.links || []).map(x => `<a href="${esc(x[1])}">${esc(x[0])} →</a>`).join('');
   return `<div class="mw-c${on ? ' on' : ''}" id="mw-${esc(w.id)}"><button type="button" class="mw-h" data-id="${esc(w.id)}" aria-expanded="${on}"><span class="mw-n" style="background:${tr[1]}">${w._n}</span><span style="min-width:0"><h3>${esc(w.name)}</h3><p>${esc(w.short)}</p>
@@ -102,14 +102,18 @@ const signup = id => `<div class="mw-ml" id="${id}"><div><h3>Get the market’s 
   <div class="r"><label><input type="checkbox" name="d" checked> Daily market update</label><label><input type="checkbox" name="w" checked> Market Risks & Worries changes</label></div>
   <div class="r" style="align-items:center"><button type="submit">Join The List</button><span class="m"></span></div></form></div>`;
 function sorted() { const L = D.W.slice().sort((a, b) => b.sev - a.sev || b.att - a.att || a.soon - b.soon).map((w, i) => Object.assign(w, { _n: i + 1 })); const imp = (a, b) => b.sev - a.sev || b.att - a.att; if (TR[SORT]) return L.filter(w => w.trend === SORT).sort(imp); return L.slice().sort(SORT === 'soon' ? (a, b) => a.soon - b.soon || b.sev - a.sev : imp); }
+const BEL = () => location.hash.replace(/^#\/?/, '').split(/[/?#]/)[1] === 'believe'; /* the sliders, app124 */
+let WANT = '';
 function render() {
+  if (BEL()) return;
   if (!ROUTES.includes(location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0])) return;
   document.title = 'Market Risks & Worries — Tickerwise';
-  const head = `<section class="page-h"><div class="wrap"><h1>Market Risks & Worries</h1><p>Every risk the market is worried about right now: how it started, what could fix it, when, and what each outcome would mean for stocks.</p></div></section>`;
+  const head = `<section class="page-h"><div class="wrap"><h1>Market Risks & Worries</h1><p>What could go wrong, and who wins. Read what worries the market, then slide to what you believe and see the stocks.</p></div></section>`, TB = window.TWBV || { tabs: () => '', fine: '' };
   if (!D) { app.innerHTML = head + `<section class="sec"><div class="wrap"><div class="card"><p style="margin:0">Loading the worries…</p></div></div></section>`; load().then(w => { if (w) render(); else app.innerHTML = head + `<section class="sec"><div class="wrap"><div class="card"><p style="margin:0">This page is not available right now. Please try again later.</p></div></div></section>`; }); return; }
-  const L = sorted(), A = D.W.slice().sort((a, b) => a._n - b._n), nx = A.filter(w => w.next >= new Date().toISOString().slice(0, 10)).sort((a, b) => a.next < b.next ? -1 : 1)[0], worse = A.filter(w => w.trend === 'worse').length, soon = A.filter(w => w.soon <= 1).length;
+  const L = sorted(), A = D.W.slice().sort((a, b) => a._n - b._n), nx = A.filter(w => w.next >= new Date().toISOString().slice(0, 10)).sort((a, b) => a.next < b.next ? -1 : 1)[0], worse = A.filter(w => w.trend === 'worse').length, soon = A.filter(w => hcol(w) <= 1).length /* the same dates as the map (January 2nd, 2027: it said 6 while the map showed 8) */;
   app.innerHTML = head + `<section class="sec" style="padding-top:22px"><div class="wrap" style="display:flex;flex-direction:column;gap:18px">
-    <div class="mw-k"><div><span>Worries Tracked</span><b>${A.length}</b><small>reviewed ${esc(fmtD(D.reviewed))}</small></div><div><span>Getting Worse</span><b style="color:#D72B45">${worse}</b><small>of ${A.length}</small></div><div><span>Key Date Within A Month</span><b>${soon}</b><small>worries</small></div>${nx ? `<div><span>Next Key Date</span><b>${esc(fmtD(nx.next).replace(/, \d{4}$/, ''))}</b><small>${esc(nx.next.slice(0, 4))} · ${esc(nx.name)}</small></div>` : ''}</div>
+    <div>${TB.tabs(0)}<p style="margin:16px 0 0;font-size:1rem"><b>Last Updated: ${esc(fmtD(D.reviewed))}</b> · Next Update: ${esc(fmtD(D.next_review))}</p></div>
+    <div class="mw-k"><div><span>Worries Tracked</span><b>${A.length}</b><small>big risks</small></div><div><span>Getting Worse</span><b style="color:#D72B45">${worse}</b><small>of ${A.length}</small></div><div><span>Key Date Within A Month</span><b>${soon}</b><small>worries</small></div>${nx ? `<div><span>Next Key Date</span><b>${esc(fmtD(nx.next).replace(/, \d{4}$/, ''))}</b><small>${esc(nx.next.slice(0, 4))} · ${esc(nx.name)}</small></div>` : ''}</div>
     <div class="card"><div class="card-h"><h3>The Worry Map</h3><span>Hotter Square = Bigger Hit, Sooner · Click One To Read It</span></div>${map(A)}<div class="mw-key">${Object.values(TR).map(x => `<span><b style="background:${x[1]}"></b>${x[0]}</span>`).join('')}</div>
       <p class="mw-note" style="margin-top:8px">Rows show how much each worry could hurt stocks; columns show when its next key date comes. Numbered by rank: biggest possible hit to stocks first; ties go to the one the market is watching most.</p></div>
     <div class="mw-bar"><span class="mp-seg" id="mw-s" style="flex-wrap:wrap;max-width:100%">${[['sev', 'Biggest Impact'], ['soon', 'Soonest'], ['worse', 'Getting Worse (' + D.W.filter(w => w.trend === 'worse').length + ')'], ['steady', 'Steady (' + D.W.filter(w => w.trend === 'steady').length + ')'], ['easing', 'Easing (' + D.W.filter(w => w.trend === 'easing').length + ')']].map(([k, n]) => `<button type="button" class="b${SORT === k ? ' on' : ''}" data-v="${k}" style="padding:7px 11px;font-size:12.5px">${n}</button>`).join('')}</span>
@@ -117,9 +121,12 @@ function render() {
     <div style="display:flex;flex-direction:column;gap:36px">${L.length ? L.map(card).join('') : `<div class="card"><p style="margin:0">No worries are ${esc((TR[SORT] || [''])[0].toLowerCase())} right now. When one starts to improve or settle, it moves here.</p></div>`}</div>
     ${signup('mw-ml1')}
     <p class="mw-note">Tickerwise’s own summary of public reporting, reviewed every week (next review ${esc(fmtD(D.next_review))}). Outcomes are scenarios, not predictions, and nothing here is investment advice. Live gauges are the last close.</p>
+    ${TB.fine}
   </div></section>`;
   bind();
+  const wid = location.hash.replace(/^#\/?/, '').split(/[/?#]/)[1]; if (wid && WANT !== wid && D.W.some(w => w.id === wid)) { WANT = wid; OPEN[wid] = true; TAB[wid] = 'o'; SORT = 'sev'; render(); const el = $('#mw-' + wid); if (el) setTimeout(() => el.scrollIntoView({ block: 'start' }), 60); }
 }
+window.TW41 = { load };
 function bind() {
   $$('.mw-h').forEach(b => b.onclick = () => { const id = b.dataset.id; OPEN[id] = !OPEN[id]; const c = b.closest('.mw-c'); c.classList.toggle('on', OPEN[id]); b.setAttribute('aria-expanded', OPEN[id]); });
   $$('.mw-tabs button').forEach(b => b.onclick = () => { TAB[b.dataset.id] = b.dataset.t; const w = D.W.find(x => x.id === b.dataset.id), el = $('#mw-' + w.id); const t = document.createElement('div'); t.innerHTML = card(w); el.replaceWith(t.firstElementChild); bind(); });
@@ -134,6 +141,6 @@ function bind() {
     m.textContent = 'Joining…'; try { const t = PP.token ? await PP.token() : null; const r = await fetch(API + '/wix-data/v2/items', { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: t || '' }, body: JSON.stringify({ dataCollectionId: 'MailingList', dataItem: { data: { email: em, name: f.n.value.trim(), lists: lists.join(', '), source: 'Market Risks & Worries' } } }) }); if (!r.ok) throw 0;
       m.textContent = 'You’re on the list. Thank you!'; f.querySelector('button').disabled = true; } catch (x) { m.textContent = 'Could not join right now. Please try again.'; } });
 }
-window.addEventListener('hashchange', () => { if (ROUTES.includes(location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0])) { render(); window.scrollTo(0, 0); } });
+window.addEventListener('hashchange', () => { WANT = ''; if (BEL()) return; if (ROUTES.includes(location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0])) { render(); window.scrollTo(0, 0); } });
 if (ROUTES.includes(location.hash.replace(/^#\/?/, '').split(/[/?#]/)[0])) render();
 })();

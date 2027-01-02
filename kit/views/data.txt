@@ -1,0 +1,107 @@
+DELL|-1|0|-2|Companies put off big hardware orders when borrowing costs more.||Buys and builds many of its parts in China and Taiwan.
+ANF|-1|-1|-1|Costlier credit leaves shoppers less to spend on clothes.|Higher gas prices eat into young shoppers’ spending money.|Its clothes come mostly from factories in Asia.
+KO|-1|-1|-1|Bought for its dividend, which looks less special when bonds pay more.|Plastic bottles, fuel and trucking all cost more.|China is one of its larger markets.
+SN|-1|-1|-2|Shoppers delay new home gadgets when credit costs more.|Plastics and shipping cost more.|Has long relied on factories in China, though it has been moving work out.
+APA|0|3|0||Pumps oil and gas, and is smaller than the giants, so it swings more with the price.|
+COP|0|3|0||Pumps oil and has no large refining business to soften the swings.|
+CVX|0|2|0||Pumps oil, but its refineries soften the swings.|
+DINO|0|-1|0||Buys crude oil to make fuel, so its margin shrinks unless pump prices follow.|
+DVN|0|3|0||Its profit follows the price of the oil it pumps in the US.|
+EOG|0|3|0||Its profit follows the price of the oil and gas it pumps in the US.|
+LNG|-1|1|-1|Carries a lot of debt from building its export plants.|Some of its gas is sold at prices that move with world energy.|Chinese companies are among its long-term customers.
+MPC|0|-1|0||Buys crude oil to make fuel, so its margin shrinks unless pump prices follow.|
+MPLX|-1|1|0|Bought for its payout, which looks less special when bonds pay more.|More drilling means more to move, though its fees are mostly fixed.|
+OXY|0|3|0||One of the most oil-heavy of the large producers.|
+PSX|0|-1|0||Buys crude oil to make fuel, so its margin shrinks unless pump prices follow.|
+RRC|0|1|0||Mostly natural gas. Oil only lifts the price of its gas liquids.|
+VLO|0|-1|0||The purest refiner here: crude oil is its biggest cost.|
+XOM|0|2|0||Pumps oil, but its refining and chemicals soften the swings.|
+AFRM|-3|-1|0|Borrows money to fund the loans it makes, so its costs rise directly.|Higher gas prices squeeze the shoppers who owe it money.|
+CBOE|0|0|0|||
+CME|1|0|0|Earns interest on the cash that traders leave with it as a deposit.||
+MA|-1|0|-1|Costlier credit can slow card spending.||Runs a joint venture that handles card payments inside China.
+NDAQ|-1|0|0|Fewer companies go public when money is expensive.||
+SCHW|2|0|0|Earns interest on the cash its clients leave in their accounts.||
+SEIC|-1|0|0|Its fees follow the value of the investments it looks after, which higher rates can push down.||
+TW|0|0|0|||
+V|-1|0|0|Costlier credit can slow card spending.||
+DXCM|0|0|0|||
+HNGE|-2|0|0|The price rests on profits far in the future, which are worth less today when rates rise.||
+IDXX|-1|0|0|An expensive stock, and expensive stocks feel rates more.||
+ILMN|-1|0|-3|Labs buy fewer machines when funding is tight.||It is on China’s Unreliable Entities List, and its sales there have already been hit.
+ISRG|-1|0|-1|Hospitals delay buying surgical robots when borrowing costs more.||Sells robots in China, where local rivals gain when tensions rise.
+LLY|0|0|0|||
+REGN|0|0|0|||
+RPRX|-2|0|0|Buys drug royalties partly with borrowed money, and future payments are worth less.||
+VEEV|-1|0|0|Smaller drug companies cut spending when funding is tight.||
+ATI|0|-1|1||Airlines cut back when fuel is expensive, which slows orders for jet parts.|Makes special metals in the US, which buyers avoiding Chinese supply may want.
+BE|-2|0|-1|Its customers borrow to pay for large power projects.||Some of its raw materials trace back to China.
+EXPD|0|-1|-2||Fuel makes freight more expensive, which can slow shipments.|Much of its business is moving goods out of Asia, with China a major part.
+FIX|-1|0|0|The buildings it works on are usually paid for with loans.||
+PWR|-1|0|0|Utilities borrow to pay for the grid projects it builds.||
+UNP|0|-1|-1||Diesel is a major cost, though extra charges pass much of it on.|Carries imported containers inland from West Coast ports.
+VRT|-1|0|-1|Many data centers are built with borrowed money.||Has factories and customers in China.
+NEM|-2|-1|1|Gold pays no interest, so it looks worse when bonds pay more.|Mines burn a lot of diesel.|Worried investors often buy gold.
+RGLD|-2|0|1|Gold pays no interest, so it looks worse when bonds pay more.||Worried investors often buy gold.
+SCCO|-1|-1|-3|Higher rates slow building, which uses a lot of copper.|Mines use a lot of fuel and power.|China is the world’s biggest copper buyer by far.
+APP|-2|0|-1|An expensive, fast-growing stock, and those feel rates more.||Some of its app makers and advertisers are Chinese.
+ADI|-1|0|-2|Factories order fewer machines, and fewer chips, when money is tight.||China is a major market for its chips.
+ALAB|-2|0|-2|The price rests on profits far in the future, which are worth less today when rates rise.||Its chips are made by outside factories in Taiwan.
+AMAT|-1|0|-3|Chipmakers delay new factories when money is expensive.||Sells a lot of chip-making machines to China, where export rules keep tightening.
+AMD|-1|0|-3|An expensive growth stock, and those feel rates more.||Its chips are made in Taiwan, and export rules limit its AI chip sales to China.
+ASML|-1|0|-3|Chipmakers delay new factories when money is expensive.||China is roughly 20% of its sales, and export rules keep tightening.
+AVGO|-1|0|-2|Carries large debt from its past takeovers.||Its chips are made in Taiwan, and it sells to customers in China.
+AXTI|0|0|-3|||Makes its products in China, and Chinese export permits decide what it can ship.
+CRDO|-2|0|-2|An expensive, fast-growing stock, and those feel rates more.||Depends on factories in Taiwan and elsewhere in Asia.
+KLAC|-1|0|-3|Chipmakers delay new factories when money is expensive.||China is a large market for its machines, and export rules keep tightening.
+LRCX|-1|0|-3|Chipmakers delay new factories when money is expensive.||About a third of its sales come from China.
+LSCC|-1|0|-2|An expensive stock, and expensive stocks feel rates more.||Sells many chips into Asia and has them made there.
+MPWR|-1|0|-2|An expensive stock, and expensive stocks feel rates more.||Has long had both factories and customers in China.
+MTSI|-1|0|-1|An expensive stock, and expensive stocks feel rates more.||Needs gallium, and China controls most of the world’s supply.
+MU|0|0|-2|||China has already restricted its chips, and it runs large plants in Asia.
+NVDA|-1|0|-3|Many of its customers borrow to buy its chips.||Its chips are made in Taiwan, and export rules limit what it can sell to China.
+NXPI|-1|0|-2|Fewer cars sell when car loans cost more, and cars are its biggest market.||China is a major market, and it has warned of steps against US export rules.
+RMBS|-1|0|-1|An expensive stock, and expensive stocks feel rates more.||Its biggest customers are memory makers in Asia.
+SKHY|0|0|-2|||Runs large memory plants inside China.
+TER|-1|0|-2|Chipmakers delay new equipment when money is expensive.||China and the rest of Asia buy a big share of its chip testers.
+TXN|-1|0|-2|Factories and carmakers order fewer chips when money is tight.||China is a major market for its everyday chips.
+ADP|2|0|0|Earns interest on payroll money it holds before paying workers.||
+BOX|-1|0|0|Companies trim software budgets when money is tight.||
+CHYM|0|-1|0||Many of its members live paycheck to paycheck, so gas prices bite.|
+CRWD|-2|0|1|A very expensive stock, and expensive stocks feel rates more.||More tension usually means more fear of hacking and bigger security budgets.
+DBX|-1|0|0|Has borrowed to buy back its own shares.||
+DDOG|-2|0|0|A very expensive stock, and expensive stocks feel rates more.||
+DOCU|-1|0|0|Fewer home loans mean fewer contracts to sign.||
+DT|-1|0|0|Companies trim software budgets when money is tight.||
+FFIV|0|0|0|||
+FROG|-2|0|0|A very expensive stock, and expensive stocks feel rates more.||
+FTNT|-1|0|0|Smaller businesses delay new security equipment when money is tight.||
+GEN|-2|0|0|Carries heavy debt from past takeovers.||
+GTLB|-1|0|0|Companies trim software budgets when money is tight.||
+IOT|-2|1|0|The price rests on profits far in the future, which are worth less today when rates rise.|Helps truck fleets save fuel, which matters more when diesel is expensive.|
+MANH|-1|0|0|An expensive stock, and expensive stocks feel rates more.||
+MSFT|-1|0|0|Spends heavily on data centers, so the cost of money matters more than it used to.||
+NET|-3|0|0|One of the most expensive stocks here, at about 218 times expected profit.||
+NTAP|-1|0|-1|Companies put off big hardware orders when borrowing costs more.||Depends on parts and factories in Asia.
+NTNX|-1|0|0|Companies delay data-center upgrades when money is tight.||
+OKTA|-1|0|0|Companies trim software budgets when money is tight.||
+PANW|-2|0|1|A very expensive stock, at about 106 times expected profit.||More tension usually means more fear of hacking and bigger security budgets.
+PLTR|-3|0|2|One of the most expensive stocks in the market, so it feels rates more than most.||Sells to the military and spy agencies, whose budgets tend to grow when tensions rise.
+RDDT|-1|0|0|Advertisers cut back when money is tight.||
+SHOP|-2|0|-1|An expensive stock, and costlier credit slows online shopping.||Many of its stores sell goods made in China.
+ZETA|-1|0|0|Companies cut marketing budgets when money is tight.||
+ZS|-1|0|1|An expensive stock, and expensive stocks feel rates more.||More tension usually means more fear of hacking and bigger security budgets.
+HWM|-1|-1|0|An expensive stock, and expensive stocks feel rates more.|Airlines cut back when fuel is expensive, which slows orders for jet parts.|
+AAPL|-1|0|-3|Shoppers keep their phones longer when credit costs more.||Most iPhones are assembled in China, and China is a major sales region.
+ANET|-1|0|-1|An expensive stock, and expensive stocks feel rates more.||Depends on parts and factories in Asia.
+APH|-1|0|-2|Borrows to buy other companies.||Has factories and customers in China.
+CSCO|-1|0|-1|Companies put off big network orders when borrowing costs more.||Depends on parts and factories in Asia.
+GRMN|-1|0|-1|Shoppers delay new gadgets when credit costs more.||Makes many of its products in Taiwan.
+KEYS|-1|0|-2|Customers delay new test equipment when money is tight.||Sells test equipment to chip and electronics makers in China and the rest of Asia.
+MSI|-1|0|1|An expensive stock, and expensive stocks feel rates more.||One of its main radio rivals is Chinese, and US agencies are already barred from buying from it.
+P|-1|0|-1|Companies put off big hardware orders when borrowing costs more.||Depends on parts and factories in Asia.
+SNDK|0|0|-2|||Part of its production and sales run through China.
+STX|-1|0|-1|Carries a lot of debt.||Makes its drives in Asia and sells some in China.
+UI|0|0|-2|||Its equipment is made by outside factories in Asia, China included.
+VICR|-1|0|0|An expensive stock, and expensive stocks feel rates more.||
+WDC|0|0|-1|||Makes its drives in Asia and sells some in China.

@@ -23,7 +23,7 @@
       if (G.length) out[mk] = G; });
     if (out.Markets && out.Research) CACHE = out; return out; };
   const cur = () => { const p = location.hash.replace(/^#\/?/, '').split(/[?#]/)[0].split('/').filter(Boolean); return { two: '#/' + p.slice(0, 2).join('/'), one: '#/' + (p[0] || ''), first: p[0] || '' }; };
-  const which = () => { const G = groups(), c = cur(); for (const mk of ['Markets', 'Research']) { const all = (G[mk] || []).flatMap(g => g.L); let a = all.find(x => x.h === c.two) || all.find(x => x.h === c.one) || (ALIAS[c.first] && all.find(x => x.h === ALIAS[c.first]));
+  const which = () => { const G = groups(), c = cur(); if (c.two === '#/markets/geo') c.two = c.one = '#/market-worries'; /* its third tab (app124) */ for (const mk of ['Markets', 'Research']) { const all = (G[mk] || []).flatMap(g => g.L); let a = all.find(x => x.h === c.two) || all.find(x => x.h === c.one) || (ALIAS[c.first] && all.find(x => x.h === ALIAS[c.first]));
       if (a) return { mk, act: a.h }; } return null; };
 
   const css = document.createElement('style'); css.id = 'tw-tabs61';

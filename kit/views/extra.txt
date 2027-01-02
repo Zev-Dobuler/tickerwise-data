@@ -1,0 +1,71 @@
+# AI spending (up = growing)
+ai|3|Most of its growth comes from building AI data centers.|NVDA AVGO AMD MU SKHY TSM VRT ANET CRDO ALAB LITE COHR CRWV NBIS APLD IREN SMCI DELL CBRS AAOI MRVL CIEN ORCL SNDK STX WDC VICR FN ANT
+ai|2|AI data centers are a growing part of its orders.|GEV ETN PWR NVT APH GLW FIX EME AMAT LRCX KLAC ASML TER MPWR MTSI RMBS SMTC ENTG Q HPE JBL FLEX ARM SNPS CDNS P BE VIAV MXL LSCC
+ai|2|Data centers need huge amounts of power, and it sells that power.|CEG VST TLN
+ai|2|Rents its sites and power to AI companies, or plans to.|HUT WULF
+ai|2|Rents space to the companies that run data centers.|DLR EQIX
+ai|1|Data centers need more power from it.|AEP SO DUK D ETR NEE XEL PPL DTE CMS AEE EVRG WEC LNT NI CNP OGE PNW FE EXC PEG NRG OKLO SMR SRE HZN
+ai|1|Sells some equipment or services to data centers.|HUBB MTZ JCI TT CARR CAT CMI CSCO TEL KEYS NTAP INTC ADI MCHP ON NVTS GFS AXTI J IRM WMB KMI GNRC FTV CRS EXPD FLS HON EMR PH SUNB URI GDS DOCN BKR
+ai|1|Data centers use a lot of copper.|FCX SCCO
+ai|1|Earns money from AI through its cloud, though it also pays for the building.|MSFT GOOGL AMZN BABA
+ai|1|More AI projects mean more use of its products.|PLTR SNOW MDB DDOG NET NOW IBM AKAM RBRK TEM SOUN DT FROG NTNX
+ai|1|Much of its value rests on self-driving cars and robots.|TSLA
+ai|1|Its funds lend to or own data centers.|BX APO OWL ARES KKR
+ai|-1|If AI keeps advancing, customers may need less of what it sells.|ADBE ACN CTSH IT GTLB DOCU BOX DBX CRM WDAY MNDY HUBS U FIG DUOL ZM INTU TWLO GDDY PAYX ADP TRMB WIX? FDS MORN OMC ETSY ZETA SSNC BR
+# economy (up = stronger)
+ec|2|People cut trips and fun first when the economy weakens.|ABNB BKNG EXPE MAR HLT H CCL NCLH RCL AAL DAL UAL LUV LVS WYNN MGM CZR DKNG LYV HST CAR TCOM HTHT
+ec|2|People put off big purchases when they worry about their jobs.|F GM TM TSLA RIVN CVNA KMX PAG DHI LEN NVR PHM HD LOW W WSM BBY POOL APTV BWA WY WSO MAS LII SWK OC QXO ALLE CARR FERG AOS HAS TPR RL LI NIO XPEV UHAL
+ec|1|Shoppers spend more when jobs are safe.|AMZN ANF SN BURL CHWY CPNG CROX DECK LULU NKE VFC LEVI MNSO DDS DKS TGT URBN ULTA TSCO EBAY ETSY EL ELF GME CPRT MELI SHOP JD PDD BABA VIPS BZUN AAPL SONY GRMN CMG DPZ DRI TXRH BROS CAVA SBUX MCD YUM YUMC DASH CART UBER LYFT MTCH DIS SPG KIM REG FRT O ALGN TKO FWONK
+ec|-1|Shoppers trade down to it when money is tight, so good times help rivals more.|DG DLTR WMT
+ec|-1|People repair their old cars when they can’t afford new ones.|AZO ORLY
+ec|2|Orders for machines and parts rise and fall with the economy.|CAT DE CMI PCAR EMR ROK PH DOV ITW IR NDSN IEX AME FAST GWW SNA DCI FLS GNRC URI SUNB R CGNX ZBRA SYM WAB FTV HON MMM PNR TEL KEYS CRH MLM VMC ETN OTIS JCI TT HUBB
+ec|2|There is more to ship when the economy is strong.|FDX UPS FDXF JBHT ODFL CHRW EXPD UNP CSX NSC YMM ZTO
+ec|2|More borrowers pay back on time when the economy is strong.|AFRM COF SYF ALLY SOFI AXP FIGR ARCC NU UPS? XYZ
+ec|1|More loans and fewer bad ones when the economy is strong.|BAC C CFG EWBC FCNCA FITB HBAN HDB HSBC IBN JPM KEY MFG MTB MUFG PNC PNFP RF RY SAN SMFG TD TFC USB WFC BBVA CHYM FIS JKHY RKT FNF EFX
+ec|2|Deals, share sales and investments grow when the economy is strong.|GS MS JEF EVR BX APO KKR CG TPG ARES OWL
+ec|1|Markets usually rise with a strong economy, and so do its fees.|AMP BEN BLK IVZ TROW SCHW RJF UBS STT NTRS BNY SEIC HOOD COIN SPGI MCO
+ec|1|People spend more on cards and online when jobs are safe.|V MA PYPL GPN FISV CPAY TOST BILL
+ec|1|Companies spend more on ads when business is good.|META GOOGL PINS SNAP RDDT TTD OMC FOXA NYT NWSA APP U ZETA SKYD CMCSA BIDU
+ec|2|Its income grows with the number of people on company payrolls.|ADP PAYX
+ec|1|Companies spend more on software and projects when business is good.|ACN CTSH IT CDW CRM WDAY NOW HUBS MNDY ADSK PCOR TWLO IOT MANH PTC BSY TRMB DELL HPQ HPE CSCO SAP INTU CTAS BZ
+ec|2|Cars, phones and factories use more of its chips when the economy is strong.|TXN ADI NXPI MCHP ON SWKS QCOM GFS MPWR STX? LSCC
+ec|2|Builders, factories and carmakers use more of its materials.|AA ALB BHP RIO CLF NUE STLD RS DD DOW LYB FCX SCCO PPG SHW RPM IP PKG SW APD LIN? AVY ATI CRS
+ec|1|A stronger economy uses more oil and fuel.|APA COP CVX DVN EOG FANG OVV PR OXY XOM SHEL TTE TPL VNOM MPC PSX VLO DINO HAL SLB BKR
+ec|1|Offices, warehouses and apartments fill up when companies hire.|BXP PLD EGP CPT MAA UDR ESS VMRK INVH EXR PSA CBRE CSGP Z DLR? 
+ec|-1|Investors want gold and silver less when they feel safe.|NEM RGLD AU HL CDE
+ec|1|Raising fresh money is easier when the economy is strong.|PLUG FCEL AUR ACHR JOBY LUNR RDW BKSY MNTS SATL VOYG FLY QUBT SOUN SERV AMPX IONQ QBTS RGTI INFQ QNT ASTS BETA CRWV APLD NBIS
+# tariffs (up = rising)
+ta|-2|Imports most of what it sells, so tariffs add directly to its costs.|NKE LULU DECK CROX VFC LEVI RL TPR HAS SN ELF BBY W WSM MNSO SWK HPQ SONY UI ANF URBN
+ta|-1|Imports part of what it sells, so tariffs add to its costs.|WMT TGT COST AMZN HD LOW DG DLTR DKS DDS ULTA TSCO BURL ROST TJX AZO ORLY GPC BJ CHWY GRMN AAPL DELL HPE SMCI CSCO ANET POOL FAST GWW EL GME FERG QXO WSO LII CDW ZBRA
+ta|-2|Builds cars or car parts across borders, so tariffs hit it more than once.|GM F TM APTV BWA
+ta|-1|Tariffs raise the cost of its metals and parts.|CAT DE CMI PCAR EMR ROK PH DOV ITW IR AME CARR TT JCI HON MMM GE BA RTX AOS MAS ALLE OTIS SNA GNRC ETN HUBB RIVN TSLA BALL KO GEHC ZBH BSX SYK ABT MDLN WAB TXT DCI PNR AMCR
+ta|-1|Lumber, steel and appliances cost builders more.|DHI LEN NVR PHM OC
+ta|-1|New chip tariffs or trade limits would raise costs or cut sales.|NVDA AMD AVGO TSM ASML AMAT LRCX KLAC MU SKHY TXN ADI NXPI MCHP ON QCOM SWKS MRVL TER ENTG MPWR ARM SNDK STX WDC
+ta|-1|Less trade means fewer goods to move.|FDX UPS EXPD CHRW UNP CSX NSC JBHT
+ta|-1|Other countries often hit back at US crops.|ADM BG DE CF MOS VYLR TSN
+ta|-2|Imports its beer or spirits, or sells them abroad, where rivals hit back.|STZ BF-B
+ta|-1|Ships most of its aluminum into the US from abroad.|AA
+ta|-2|Sells cheap goods from China straight to shoppers abroad.|PDD
+ta|-1|Many of its sellers bring in goods from abroad.|SHOP ETSY EBAY AFRM BABA
+ta|-1|Makes many of the medicines it sells in the US abroad.|AZN NVS NVO SNY
+ta|2|Tariffs on foreign steel keep cheaper rivals out.|NUE STLD CLF
+ta|1|Tariffs on foreign metal lift the price of what it sells.|RS ATI
+ta|1|Tariffs on foreign solar panels keep cheaper rivals out.|FSLR
+# dollar (up = stronger)
+dl|-2|Earns nearly all its money abroad, so those sales shrink in dollars.|PM MELI NU
+dl|-1|Earns a lot abroad, and those sales shrink when turned into dollars.|KO PEP PG CL MDLZ KMB EL MCD YUM SBUX NKE BKNG ABNB MSFT AAPL GOOGL META NFLX AMZN ORCL CRM ADBE IBM ACN CTSH CSCO NVDA QCOM TXN ADI AMAT LRCX KLAC MU AVGO INTC ABT JNJ MRK PFE ABBV LLY AMGN BMY GILD BSX MDT SYK BDX ISRG EW DHR TMO A MTD WAT ILMN ALGN ZBH GEHC CAT DE EMR HON MMM ITW DOV PH ROK OTIS CMI GE BA MA V PYPL SPGI MSCI BLK AON UBER EBAY MAR HLT SLB HAL BKR PPG SHW? IFF ECL DD APD LYB DOW AVY AMCR RL TPR LEVI LVS WYNN TSLA APH TEL GLW KEYS SHOP SNPS CDNS ADSK HAS IQV ZTS IDXX COO MTCH SPOT FTNT
+dl|-2|Gold and silver are priced in dollars, so they usually fall when the dollar rises.|NEM RGLD AU HL CDE
+dl|-1|Metals are priced in dollars, so they usually fall when the dollar rises.|FCX SCCO BHP RIO AA
+dl|-1|US crops get more expensive for buyers abroad.|ADM BG MOS CF VYLR
+dl|-1|Oil is priced in dollars, which makes it dearer for buyers abroad.|XOM CVX COP EOG OXY DVN FANG APA
+dl|-1|Digital coins usually fall when the dollar rises.|COIN MSTR RIOT BMNR
+dl|1|Buys a lot of its goods abroad, which cost less when the dollar is strong.|DLTR DG BBY TGT WSM W BURL TJX? SN BJ
+dl|1|Sells in dollars but pays many of its costs in yen.|TM SONY
+# war (up = more conflict and military spending)
+wr|3|Lives on military orders, which grow when the world gets more dangerous.|LMT NOC RTX GD LHX HII ESLT KTOS AVAV DRS KRMN
+wr|2|Military or security customers are a large part of its sales.|PLTR ONDS RCAT DPRO CW BWXT LDOS BAH TDY MOG-A ARXS PL BKSY
+wr|1|Part of its sales go to the military or to space defense.|BA HWM WWD HEI TDG ATI TXT RKLB SPCX VSAT LUNR VOYG RDW FLY SATL HONA GE CRS HON KEYS FTAI? MSI AXON? J VIAV TRMB? MP
+wr|1|More conflict usually brings more hacking and bigger security budgets.|CRWD PANW ZS FTNT S NTSK OKTA NET
+wr|1|Worried investors often buy gold.|NEM RGLD AU HL CDE
+wr|-2|Wars close air routes and scare travelers.|AAL DAL UAL
+wr|-1|Wars make people put off trips.|LUV CCL NCLH RCL BKNG EXPE ABNB MAR HLT H TCOM

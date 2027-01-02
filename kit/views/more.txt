@@ -1,0 +1,237 @@
+burn|-|-: BKSY LUNR MNTS RDW SATL VOYG FLY ACHR JOBY SERV FCEL PLUG AMPX QUBT SOUN SPCX? 
+aidebt|-|-: APLD CRWV IREN NBIS
+debt|-|-: ORCL
+fac|-|tw: SMCI
+trip|road|-: ABNB BKNG EXPE
+div|-|-: ACI KR PEP MO HRL CAG CPB GIS SJM LW KHC KDP TAP TSN PM BTI UL
+div|bio2|crop: ADM BG
+debt|plas|-: AMCR BALL IP PKG SW
+-|-|mk1: AMZN 
+car|-|cs2: APTV BWA
+burn|-|-: AUR
+burn|-|cn: PONY
+-|plas|cs1: AVY
+-|pumpc|mk1: AZO ORLY GPC
+-|-|cn: BABA BZUN EDU TAL VIPS PDD JD TCOM BIDU BILI BZ TME NTES HTHT
+shop|-|mk2: BBY
+div|-|-: BF-B STZ
+div|-|cs1: BUD MDLZ HSY MKC
+-|pumpc|-: BJ BURL ROST CASY DLTR DG TJX WMT COST
+grow|eat|-: BROS CAVA
+shop|drive|-: CART DASH
+trip|ship|-: CCL NCLH RCL
+grow|-|cs1: CELH MNST
+div|plas|-: CHD CLX KMB
+-|-|-: CHWY
+div|plas|cs1: CL PG
+-|eat|-: CMG DPZ DRI TXRH
+grow|-|-: CPNG
+shop|-|mk2: CROX DECK LULU NKE VFC RL LEVI MNSO
+car|-|-: CVNA KMX PAG
+debt2|-|-: CZR
+shop|pumpc|mk1: DDS DKS TGT URBN ULTA TSCO
+home|-|-: DHI LEN NVR PHM
+grow|-|-: DKNG DUOL MELI TTWO NFLX
+shop|-|ads: EBAY ETSY
+shop|-|cs2: EL
+shop|-|mk2: ELF HAS TPR
+car|pick|-: F
+car|pick|cs1: GM
+-|-|mk1: GME
+trip|-|cs1: H HLT MAR
+reno|-|mk1: HD LOW
+-|-|-: HRB ROL
+-|-|cn: HSAI YUMC ZTO YMM
+car|ev|cn: LI NIO XPEV
+debt|-|mac3: LVS WYNN
+debt|-|mac2: MGM
+-|eat|cs1: MCD YUM
+burn|ev|mk1: RIVN
+-|eat|cs2: SBUX
+div|-|-: SCI
+-|truck|-: SYY
+car|-|cs1: TM
+car|ev|cs3: TSLA
+reno|plas|mk2: W WSM
+util|-|-: AEE AEP ATO AWK CMS CNP D DTE DUK ED EIX ES ETR EVRG EXC FE HZN LNT NEE NI OGE PCG PEG PNW PPL SO SRE WEC WTRG XEL
+debt|pipe|-: AM DTM EPD ET KMI OKE TRGP WMB
+-|svc|cs1: BKR HAL SLB
+-|-|-: CCJ 
+power|-|-: CEG NRG TLN VST
+-|gas|-: EQT EXE
+-|pump|-: FANG OVV PR
+burn|-|-: OKLO SMR
+-|major|-: SHEL TTE
+-|roy|-: TPL VNOM
+-|-|rare2: UUUU
+ins|-|-: ACGL AFG AIG AIZ ALL CB CINF CNA EG ERIE HIG L MKL PGR TRV WRB RGA UNM
+ins|-|-: AFL CRBG EQH GL MET PFG PRU BRK-B
+cash|-|-: AJG AON BRO MRSH WTW RYAN
+lend|-|-: ALLY SOFI
+fee|-|-: AMP BEN BLK IVZ TROW FDS MORN MSCI
+pe|-|-: APO ARES BX CG KKR OWL TPG
+float|-|-: ARCC
+card|-|-: AXP COF SYF
+bank|-|-: BAC BBVA BNY CFG FCNCA FITB HBAN HDB IBN JPM KEY MFG MTB MUFG NTRS PNC PNFP RF RY SAN SMFG STT TD TFC USB WFC
+bank|-|world: C HSBC EWBC
+coin|-|-: BMNR HUT MSTR RIOT WULF
+coin|-|-: COIN
+usdc|-|-: CRCL
+deal|-|-: EVR GS JEF MS MCO SPGI
+mort|-|-: RKT
+lend|-|-: FIGR
+prop|-|-: FNF
+-|-|cn: FUTU
+cash|-|-: HOOD RJF
+cash2|-|-: IBKR
+-|-|-: ICE VIRT
+grow|-|-: NU
+pay|-|-: PYPL GPN CPAY FISV XYZ TOST BILL
+-|-|world: UBS
+farm|-|crop: VYLR DE CF MOS
+lab|-|cs2: A DHR MTD RVTY WAT TMO
+-|-|-: ABBV AMGN BIIB BMY CAH CI CNC COR CVS DGX ELV GILD HUM INCY JNJ LH MCK MDT MOH MRK NVS OSCR PFE RMD SNY UNH UTHR VRTX ZTS
+-|-|cs1: ABT COO GEHC SYK NVO
+shop|-|cs1: ALGN
+bio|-|-: ALNY BMRN MRNA ROIV
+-|-|cs2: AZN
+debt|plas|-: BAX SOLV
+debt|-|cs1: BDX VTRS
+-|-|cs1: BSX ZBH EW
+lab|-|-: CRL IQV
+debt|-|-: DVA HCA UHS
+-|-|-: HSIC PODD
+debt|plas|mk1: MDLN
+grow2|-|-: NTRA TEM
+bio|-|part: SMMT
+hosp|-|-: STE
+-|-|cs1: WST
+debt2|fly|-: AAL
+-|fly|-: DAL LUV UAL
+debt2|-|-: ADT
+build|-|mk1: ALLE JCI FERG WSO
+fac|-|cs1: AME DOV IEX IR NDSN EMR ROK FTV
+build|-|cs2: AOS
+-|-|def: BAH LDOS
+debt|road|-: CAR
+build|-|cs1: CARR LII MAS TT
+build|-|cs2: CAT OTIS
+-|truck|trade: CHRW
+fac|mile|cs1: CMI
+-|-|-: CPRT
+-|dies|trade: CSX NSC
+-|-|-: CTAS VLTO VRSK VRSN
+fac|-|cs1: DCI ITW PH PNR XYL SNA GNRC
+cred|-|-: EFX FICO
+build|-|-: EME MTZ J OC HUBB NVT URI SUNB QXO
+build|-|cs1: ETN
+fac|-|mk1: FAST GWW
+-|truck|trade: FDX UPS
+-|truck|-: FDXF JBHT ODFL
+fac|svc|-: FLS
+power|-|-: GEV
+fac|jet|cs1: HON
+-|oilin|cs2: MMM
+fleet|dies|-: PCAR R
+reno|-|-: POOL
+-|dies|-: RSG WCN WM
+build|-|mk2: SWK
+fac|-|-: SYM
+fleet|road|-: UHAL
+fac|-|cs1: WAB
+metal|ener|-: AA
+metal|-|cs3: ALB
+power|-|-: APD
+gold|mine|safe: AU CDE HL
+metal|mine|cs3: BHP RIO
+metal|ener|steel: CLF NUE STLD
+build|ener|-: CRH MLM VMC
+fac|-|cs2: DD
+metal|gaspl|-: DOW LYB
+fac|plas|-: ECL
+metal|mine|cs2: FCX
+debt|oilin|cs1: IFF
+-|ener|cs1: LIN
+-|-|rare: MP
+burn|-|rare: USAR
+reno|oilin|cs1: PPG SHW
+reno|oilin|-: RPM
+metal|-|steel: RS
+debt2|-|-: CHTR SIRI SKYD
+debt|-|-: CMCSA T TMUS VZ LUMN ECHO
+shop|-|cs1: DIS
+adv|-|-: FOXA NWSA OMC NYT TTD RDDT?
+debt|-|-: FWONK LYV TKO
+grow|-|-: GSAT
+grow2|-|-: RBLX
+sw|-|-: IBM
+burn|-|def: IONQ QBTS RGTI INFQ
+burn|-|-: QNT
+mreit|-|-: AGNC NLY
+tower|-|-: AMT CCI SBAC
+prop|-|cn: BEKE
+prop|-|-: CBRE CSGP Z
+reit|-|-: BXP CPT CTRE DLR DOC EGP ELS EQIX ESS EXR FRT GLPI HST INVH IRM KIM MAA O OHI PLD PSA REG SPG UDR VICI VMRK VTR WELL
+home|-|cs1: WY
+grow2|-|cs2: ARM
+grow2|-|tw: CBRS
+fac|-|cs3: ENTG
+chipr|-|fab: GFS
+fac|-|intc: INTC
+chipr|-|cs2: MCHP ON SWKS
+grow|-|tw: MRVL
+grow|-|tw: MXL SMTC
+grow2|-|galli: NVTS
+fac|-|cs2: Q
+-|-|cs3: QCOM
+-|-|tw3: TSM
+sw|-|-: ACN ADBE AKAM BR BSY CDW CRM CTSH GWRE HUBS IT JKHY PCOR PTC RBRK ROP SAP SSNC TWLO TYL WDAY ZM INTU MNDY
+sw|-|cs1: ADSK
+sw|-|cs2: CDNS SNPS
+burn|-|-: ANT
+debt|-|-: DOCN GDDY
+debt|-|cn: GDS
+grow|-|-: FIG MDB NOW SNOW
+debt|-|-: FIS
+-|-|ads: GOOGL SNAP PINS
+-|-|ads2: META
+-|drive|-: LYFT UBER
+shop|-|-: MTCH
+cash|-|-: PAYX
+grow|-|cyb: NTSK S
+grow|-|-: SPOT
+adv|-|ads: U
+debt|jet|def: ARXS HEI
+grow2|-|def2: AVAV KTOS
+grow|-|-: AXON
+debt|-|plane: BA
+burn|-|-: BETA
+-|-|def: BWXT CW DRS
+fac|jet|-: CRS
+burn|-|drone: DPRO RCAT
+-|-|def2: ESLT GD HII LHX LMT NOC
+debt|jet|-: FTAI
+-|jet|cs1: GE HONA
+grow2|-|def2: KRMN
+-|jet|def: MOG-A RTX WWD
+grow2|-|def: PL RKLB
+debt|jet|def: TDG
+fac|-|def: TXT
+grow2|-|def: SPCX
+grow2|-|mk2: AAOI
+burn|-|-: ASTS
+fac|-|cs2: CGNX TEL
+fac|-|mk1: CIEN HPE
+debt|-|cs2: COHR
+-|-|mk2: FLEX JBL
+-|-|mk1: FN
+power|-|solar: FSLR
+fac|-|cs2: GLW
+shop|-|mk2: HPQ SONY
+grow|-|cs2: LITE
+burn|-|def2: ONDS
+-|-|def: TDY
+fac|-|-: TRMB
+fac|-|cs1: VIAV
+debt2|-|def: VSAT
+fac|-|mk2: ZBRA

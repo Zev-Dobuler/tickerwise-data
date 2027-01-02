@@ -1,0 +1,100 @@
+bank|1|Earns more on its loans when rates rise, though it also pays more on deposits.
+ins|1|Invests its customers’ premiums in bonds, which pay more when rates rise.
+cash|1|Earns interest on client cash that it holds.
+cash2|2|Earns interest on the large cash balances its clients hold.
+usdc|3|Most of its income is interest on the reserves behind its digital dollar.
+float|1|Most of its loans charge a rate that moves up with the market.
+fee|-1|Its fees follow the value of investments, which higher rates can push down.
+deal|-1|Fewer deals and share sales happen when money is expensive.
+pe|-2|Its funds buy companies with borrowed money, so deals get harder when rates rise.
+pay|-1|Costlier credit can slow spending on cards and online.
+card|-1|Its funding costs more, and its borrowers struggle more, when rates rise.
+lend|-2|Borrows money to make loans, and fewer people borrow when rates rise.
+mort|-3|Far fewer people take a mortgage or refinance when rates rise.
+coin|-2|Digital coins tend to fall when safe cash pays more.
+util|-2|Bought for its dividend, and it borrows heavily to build, so higher rates hurt twice.
+power|-1|Carries debt, and new power projects cost more to finance.
+reit|-2|Buys property with borrowed money, and its dividend has to compete with bonds.
+mreit|-3|Lives on the gap between short and long-term rates, using a lot of borrowed money.
+tower|-2|Carries heavy debt, and its dividend has to compete with bonds.
+home|-3|Fewer people can afford a mortgage when rates rise, so fewer homes sell.
+reno|-2|People move and renovate less when mortgages cost more.
+prop|-2|Fewer homes and buildings change hands when rates rise.
+car|-2|Most car buyers need a loan, so sales slow when rates rise.
+shop|-1|Costlier credit leaves shoppers less to spend.
+trip|-1|Trips are easy to skip when credit costs more.
+div|-1|Bought for its steady dividend, which looks less special when bonds pay more.
+debt|-1|Carries a lot of debt, which costs more to renew when rates rise.
+debt2|-2|Carries very heavy debt for its size, so rates matter a lot.
+grow|-1|An expensive stock, and expensive stocks feel rates more.
+grow2|-2|The price rests on profits far in the future, which are worth less today when rates rise.
+burn|-3|Still spending more than it earns, and raising new money gets harder when rates rise.
+sw|-1|Companies trim software and tech budgets when money is tight.
+fac|-1|Factories and businesses delay new equipment when money is expensive.
+chipr|-1|Customers order fewer chips when money is tight.
+build|-1|The building projects it serves are usually paid for with loans.
+farm|-1|Farmers borrow to buy equipment and supplies, and cut back when loans cost more.
+fleet|-1|Borrows money to buy its trucks, cars or equipment.
+aidebt|-3|Borrows heavily to build data centers, so higher rates hit it directly.
+metal|-1|Higher rates slow building and car sales, which use its products.
+gold|-2|Gold and silver pay no interest, so they look worse when bonds pay more.
+adv|-1|Advertisers cut back when money is tight.
+lab|-1|Labs and drug companies buy less when funding is tight.
+hosp|-1|Hospitals delay big purchases when borrowing costs more.
+bio|-2|Its value rests on drugs that pay off years from now, which are worth less today when rates rise.
+pump|3|Pumps oil, so its profit follows the oil price.
+major|2|Pumps oil, but its other businesses soften the swings.
+gas|1|Mostly natural gas. Oil only lifts a smaller part of its sales.
+svc|2|Oil companies drill more, and hire it more, when prices are high.
+pipe|1|More drilling means more to move, though its fees are mostly fixed.
+roy|3|Collects a share of the oil sold from its land, with few costs of its own.
+fly|-3|Jet fuel is one of its biggest bills.
+ship|-2|Fuel for its ships is a big bill.
+truck|-1|Fuel is a major cost, though extra charges pass much of it on.
+dies|-1|Its trucks and machines burn a lot of diesel.
+mine|-1|Mines burn a lot of diesel.
+plas|-1|Plastic, packaging and shipping all cost more.
+ener|-1|Uses a lot of energy to make its products.
+oilin|-1|Many of its ingredients are made from oil.
+gaspl|1|Makes plastics from cheap US gas, while rivals abroad use oil.
+fert|1|Makes fertilizer from cheap US gas, while rivals abroad pay more for energy.
+pumpc|-1|Higher gas prices leave shoppers less to spend.
+eat|-1|Higher gas prices mean fewer meals out.
+drive|-1|Its drivers pay more for gas, which makes rides and deliveries harder to price.
+road|-1|Higher fuel prices make trips more expensive.
+pick|-1|Earns most on large trucks and SUVs, which sell less when gas is expensive.
+ev|1|Expensive gas makes electric cars look like a better deal.
+jet|-1|Airlines cut back when fuel is expensive.
+mile|1|Helps drivers or businesses burn less fuel.
+bio2|1|Its crops also become fuel, which sells for more when oil is expensive.
+cn|-3|A Chinese company, so sanctions or delisting fears hit its shares directly.
+tw3|-3|Most of its factories are in Taiwan, the center of the tension.
+tw|-2|Its chips are mostly made in Taiwan, and many of its customers are in Asia.
+exp|-3|Export rules limit what it can sell to China, and its chips are made in Taiwan.
+cs3|-3|China is one of its largest sources of sales.
+cs2|-2|China is a major market for it.
+cs1|-1|Sells in China, though it is a smaller part of the business.
+mk2|-2|Relies heavily on factories and suppliers in China or close to it.
+mk1|-1|Buys some of its products or parts from China.
+mac3|-3|Earns most of its money from casinos in Macau, which is part of China.
+mac2|-2|Earns a good part of its money from casinos in Macau, which is part of China.
+ads|-1|Chinese sellers and app makers are among its advertisers.
+ads2|-2|Chinese sellers spend billions on its ads.
+crop|-1|China is a big buyer of US crops, and it has stopped buying in past disputes.
+plane|-2|China is a huge market for planes, and its orders can freeze when tensions rise.
+part|-2|Its main drug comes from a Chinese partner.
+def|1|Sells to the military, whose budgets tend to grow when tensions rise.
+def2|2|Lives on military orders, which tend to grow when tensions rise.
+cyb|1|More tension usually means more fear of hacking and bigger security budgets.
+rare|3|Supplies or is building a source of rare metals outside China, which matters most when China holds back supply.
+rare2|2|Produces critical minerals in the US, which buyers want more when China holds back supply.
+steel|1|Trade barriers on foreign metal protect US mills.
+safe|1|Worried investors often buy gold.
+fab|1|Makes chips outside China and Taiwan, which buyers may want more.
+galli|-2|Depends on suppliers in Asia, and China controls key chip materials.
+intc|-1|China is a big market for it, though its US factories gain support when tensions rise.
+trade|-1|Less trade with Asia means fewer goods to move.
+world|-1|Earns money from trade and wealth across Asia, China included.
+solar|1|Makes solar panels with little reliance on China, which buyers may want more.
+drone|2|Makes drones in the West, which buyers want more when Chinese ones are banned.
+cred|-1|Fewer loans mean fewer credit checks.

@@ -790,3 +790,10 @@ Zev: every US-listed company worth $10 billion or more, plus the most traded, mo
 - **Still missing for the new ones:** analyst lists, insiders and the earnings scorecard of 25 (NXT RGEN AGI MLI PAYC GGG FMS INIO ALKS RRX GRAB SOLS EQX ENLT SUZ GMED AIT KRYS TX AR MDGL PSO ACM LLYVK ALSN; the account was blocked), which ETFs hold them (security page), target history for about 42 mostly foreign ones (not enough analysts), sales by segment where a company has no XBRL. Embraer's old prices were adjusted by hand for the November 2026 share change (Yahoo had not done it). JBS: Yahoo's share count is wrong, `SHFIX` in kit/yv.py.
 - own.bin was not rebuilt: the owner's view has no scores for the 273 until the next nightly run.
 - kit/debweek.py now always takes at least a seventh of all debates, so each is rewritten within 7 days. The home page description (Wix index.html) says 1,073 companies and 26 funds.
+
+## Market Risks & Worries: three tabs (app124, January 2nd, 2027)
+- One page, three tabs: The Worries `#/market-worries` (app41), What Do You Believe? `#/market-worries/believe` (app124), Oil, Gold & World `#/markets/geo`. One menu line: Markets > Market Today.
+- `views.json` holds the ratings (-3 to 3 plus a reason number) for the seven sliders, in this order: rates, economy, AI, oil, China, tariffs, war. `ok` is the track record out of 10. Companies missing from `T` are not rated: add a line for every new company.
+- Sources and the price test are in `kit/views/`. A group of ratings that fails the price test is dropped.
+- "See Who Wins" buttons come from the `WHO` table in `kit/worries_src.py` (worry id + outcome title). When an outcome title changes in the weekly review, update `WHO` too. Then rebuild `worries.json`.
+- `NO` in `kit/worries_src.py` keeps vendor and competitor links out of the sources. Do not remove it.

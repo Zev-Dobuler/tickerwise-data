@@ -295,6 +295,55 @@ for w in W:
         w['tl'] = w['tl'][:k] + [x for x in tl if not x[0].startswith('Ahead')] + w['tl'][k:] + [x for x in tl if x[0].startswith('Ahead')]
     w['src'] = src + [x for x in w['src'] if x not in src]
 
+# ---------- "See Who Wins" buttons (Zev, January 2nd, 2027): the sliders each outcome moves on #/market-worries/believe (site/app124.js) ----------
+# Sliders: rates, eco, ai, oil, china, tar, wr; from -3 (falling / weakening / slowing / cooling down a lot) to 3. Keyed by worry id + outcome title:
+# when a weekly review rewrites or adds an outcome, add its line here, or that outcome simply has no button. Nothing fits = leave it out.
+WHO = {
+  ('ai-buildout', 'Big Tech keeps spending while the small builders consolidate'): 'ai:1',
+  ('ai-buildout', 'The funding squeeze spreads to the big buyers'): 'ai:-3,eco:-1',
+  ('ai-buildout', 'Rates ease and the money flows again'): 'ai:3,rates:-2',
+  ('dc-politics', 'Projects move to friendlier states and cost more'): 'ai:-1',
+  ('dc-politics', 'Moratoriums spread to more big states in 2027 sessions'): 'ai:-2',
+  ('dc-politics', 'Power-price deals calm the backlash'): 'ai:2',
+  ('fed-hikes', 'Two more hikes, then a long pause (what the market expects)'): 'rates:2',
+  ('fed-hikes', 'Inflation cools and the Fed stops after one more hike'): 'rates:-2',
+  ('fed-hikes', 'Stagflation scare: hikes while jobs fall'): 'rates:3,eco:-2',
+  ('yields-debt', 'Yields stay near 5% while the Fed finishes hiking'): 'rates:1',
+  ('yields-debt', 'Yields drift toward 4.5% as growth slows'): 'rates:-1,eco:-1',
+  ('yields-debt', 'A bond-market tantrum above 5.5%'): 'rates:3',
+  ('private-credit', 'A slow leak: withdrawal limits hold and defaults rise slowly'): 'eco:-1',
+  ('private-credit', 'Defaults jump and banks pull back'): 'eco:-3,ai:-1',
+  ('private-credit', 'Rate relief calms the market'): 'rates:-2',
+  ('oracle-credit', 'A slow grind at BBB−'): 'ai:-1',
+  ('oracle-credit', 'Cut to junk'): 'ai:-2',
+  ('oracle-credit', 'Rescued by partners or asset sales'): 'ai:1',
+  ('nvidia', 'The filing lands with only small fixes'): 'ai:1',
+  ('nvidia', 'Restatement, fines or export penalties'): 'ai:-2,china:1',
+  ('nvidia', 'Leadership change'): 'ai:-1',
+  ('jobs', 'A slow slide that makes the Fed stop sooner'): 'eco:-1,rates:-1',
+  ('jobs', 'Hiring steadies'): 'eco:1',
+  ('jobs', 'Recession'): 'eco:-3,rates:-1',
+  ('dollar', 'The dollar peaks as the Fed nears the end of its hiking cycle'): 'rates:-1',
+  ('dollar', 'A flight to safety pushes it higher'): 'eco:-1,wr:1',
+  ('tariffs', 'Tariffs stay but stop growing'): 'tar:1',
+  ('tariffs', 'New chip tariffs and tighter export limits'): 'tar:3,china:2',
+  ('tariffs', 'Refunds paid out to importers'): 'tar:-2',
+  ('iran-oil', 'A tense stalemate keeps oil near $80 to $90'): 'oil:1,wr:1',
+  ('iran-oil', 'New strikes send oil above $100'): 'oil:3,wr:3,rates:1',
+  ('iran-oil', 'Talks restart and oil eases'): 'oil:-2,wr:-2',
+}
+for w in W:
+    for o in w['out']:
+        x = WHO.get((w['id'], o['t']))
+        if x: o['who'] = x
+        else: o.pop('who', None)
+_miss = [(w['id'], o['t']) for w in W for o in w['out'] if 'who' not in o]
+print('outcomes without a See Who Wins button:', _miss)
+
+# Never name a data vendor or competitor on the site (Zev, December 31st, 2026): links to these are left out of the source lists
+NO = ['finance.yahoo.com', 'morningstar.com', 'stockanalysis.com', 'trefis.com']
+for w in W: w['src'] = [x for x in w['src'] if not any(n in x[1] for n in NO)]
+
 out = dict(reviewed='2027-01-01', next_review='2027-01-08', W=W)
 p = os.path.join(os.path.dirname(__file__), '..', 'worries.json')
 json.dump(out, open(p, 'w'), ensure_ascii=False, separators=(',', ':'))
