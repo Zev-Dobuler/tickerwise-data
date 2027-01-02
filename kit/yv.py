@@ -19,10 +19,14 @@ PUB = lambda: json.loads(gzip.open(os.path.join(R, 'pub.json.gz')).read())
 quarters = lambda r: [q for q in (r[7][11] or []) if q and q[1]] if isinstance(r[7], list) and len(r[7]) > 11 else []
 
 # Foreign companies added December 29th, 2026. Yahoo's numbers that don't compare are blanked on every run (a dash, never a mixed-up ratio):
-HALF = ('BHP', 'RIO', 'BTI')                                                       # full results twice a year: the adjusted profit of 12 months is the last TWO reports, not four
-NOREV = ('HSBC', 'RY', 'MUFG', 'TD', 'SAN', 'HDB', 'SMFG', 'UBS', 'IBN', 'BBVA', 'MFG') # banks: analysts count sales before loan losses, Yahoo's own total is after them
-NOEPS = ('SMFG', 'HDB')                                                            # one or two old estimates on another share count (company guidance and Zacks say otherwise)
+HALF = ('BHP', 'RIO', 'BTI', 'NGG', 'RELX', 'DEO', 'CCEP', 'FER', 'WDS', 'HLN', 'VOD', 'GFI', 'PUK', 'IHG', 'SNN', 'RTO', 'MICC', 'AEG', 'WSE', 'PSO')                                                       # full results twice a year: the adjusted profit of 12 months is the last TWO reports, not four
+NOREV = ('HSBC', 'RY', 'MUFG', 'TD', 'SAN', 'HDB', 'SMFG', 'UBS', 'IBN', 'BBVA', 'MFG', 'BMO', 'BNS', 'CM', 'ING', 'ITUB', 'BCS', 'LYG', 'DB', 'NWG', 'KB', 'SHG', 'NMR', 'BAP', 'BBD', 'CIB', 'BCH', 'BSBR', 'WF', 'BSAC', 'KSPI',
+         'BN', 'MFC', 'INFY', 'VALE', 'GMAB', 'GFI', 'PUK', 'IHG', 'KOF', 'SBS', 'JBS', 'EMBJ', 'ENLT') # second line (January 2nd, 2027): estimates in another currency or on another basis than the reported sales. First line: banks: analysts count sales before loan losses, Yahoo's own total is after them
+NOEPS = ('SMFG', 'HDB', 'JBS')                                                            # one or two old estimates on another share count (company guidance and Zacks say otherwise)
+SHFIX = {'JBS': 1071948200}                                                         # Yahoo counts 3.3 billion shares; the company's own reports say 1.07 billion (January 2nd, 2027)
 def foreign(y):
+    for t, n in SHFIX.items():
+        if t in y['T']: y['T'][t]['shares'] = n
     for t in NOREV:
         if t in y['T']: y['T'][t].update(rev0=None, rev1=None, q0r=None, q1r=None)
     for t in NOEPS:

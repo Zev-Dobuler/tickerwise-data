@@ -399,3 +399,276 @@ ZM|Zoom is known for video calls.|Growth has nearly stopped, but it makes a lot 
 ZS|Zscaler checks all of a company's internet traffic in the cloud to keep hackers out.|Customers pay a yearly subscription.
 ZTO|ZTO delivers more packages than any other company in China.|Local partners pick up and drop off, and it runs the large sorting centers.
 ZTS|Zoetis makes medicines and vaccines for pets and farm animals.|It is the largest company in the world in this field.
+CIFR|Cipher Digital builds and runs giant buildings full of computers, called data centers, in the United States.|It is moving from mining bitcoin to earning rent from big technology companies that need computers for AI.
+MARA|MARA runs huge numbers of computers that earn bitcoin, a kind of digital money, and it owns power plants too.|It makes nearly all its money from bitcoin and now wants to rent power and computers to AI companies.
+PATH|UiPath makes software robots that do boring office work, like copying data and filling in forms, so people don't have to.|Companies pay to use its platform, which lets robots, AI helpers and people work together on the same job.
+CORZ|Core Scientific owns big buildings with lots of power and cooling where other companies place their computers.|It earns rent from companies that run AI, and it still makes a smaller amount from mining bitcoin.
+BB|BlackBerry, once famous for phones, now makes software that keeps cars, machines and secret messages safe.|Carmakers pay it a fee for vehicles that use its QNX software, and governments pay for secure communication.
+XP|XP is a Brazilian company that helps people and businesses save, invest, borrow and buy insurance.|It earns fees and interest when clients invest, trade or borrow, and it serves more than 4.7 million clients.
+ONON|On is a Swiss company that designs running shoes and sports clothes with special soft, springy soles.|It sells through stores, its own shops and its website, and people pay high prices for its comfort and look.
+HIMS|Hims & Hers lets people talk to a doctor online and get medicine sent to their home.|It earns money mostly from customers who pay regularly for weight loss, hair, skin and sexual health treatments.
+STLA|Stellantis makes cars, vans and trucks under 14 brands, including Jeep, Ram, Fiat, Peugeot and Chrysler.|It earns money by selling vehicles and parts through dealers around the world, plus car loans and repairs.
+CLSK|CleanSpark runs buildings full of computers that earn Bitcoin, and it is building data centers for AI.|It makes money from the Bitcoin it earns and plans to collect long-term rent from big technology companies.
+BRZE|Braze makes software that helps brands send the right message to people by app, email or text.|Companies pay to use it, and Salesforce has agreed to buy the whole business.
+FPS|Forgent builds the big electrical boxes that bring power safely into data centers, factories and the power grid.|It makes money by selling this equipment, often built to order, and by repairing and testing it.
+MMED|MiniMed makes insulin pumps and sugar sensors that help people with diabetes stay healthy.|It earns money on each new pump and then on the supplies people need again and again.
+ASST|Strive is a small company that buys Bitcoin and keeps it, a bit like a giant piggy bank.|It raises money by selling shares, and it also earns small fees from running investment funds.
+JBLU|JetBlue is an airline that flies people to about 100 places in the Americas and Europe.|It makes money from plane tickets, extra fees and vacation packages, and it is known for its New York base.
+TTMI|TTM Technologies makes circuit boards, the flat green plates that connect the parts inside computers, radars and machines.|It earns money by building complex boards and radio parts for AI data centers, aircraft makers and the military.
+PURR|Hyperliquid Strategies is a company that buys and keeps a digital coin called HYPE.|It earns rewards on its coins, and its stock rises and falls mostly with the price of HYPE.
+TWST|Twist Bioscience makes artificial DNA, the building plan of living things, for scientists and drug makers.|It sells DNA pieces and test kits, and prints them on tiny silicon chips to make many at once.
+SLS|SELLAS is a small company that develops new medicines for people with blood cancer.|It has no product on sale yet, and its hopes rest on a cancer vaccine and a second drug.
+AG|First Majestic digs silver and gold out of mines in Mexico.|It makes money by selling the metal, so its profit rises and falls with the price of silver.
+FRVO|Fervo Energy drills deep into hot rock and turns the heat of the Earth into electricity.|It earns money by selling that power under long contracts to big buyers such as Google.
+TENB|Tenable makes software that finds weak spots in computers and networks before hackers can use them.|It earns money when companies pay for its tools, and it serves over 40,000 customers around the world.
+BTG|B2Gold digs gold out of the ground at mines in Mali, the Philippines, Namibia and Canada.|It makes money by selling that gold for more than it costs to dig it up.
+RXRX|Recursion uses computers, robots and AI to search for new medicines much faster than people can by hand.|It earns money from big drug makers that pay for its help, while it tests its own drugs on patients.
+COMP|Compass helps people buy and sell homes, using thousands of agents and its own computer tools.|It earns a fee when a home is sold, and also from title, closing and mortgage services.
+ENPH|Enphase makes small devices that turn the power from rooftop solar panels into electricity a home can use.|It earns money by selling these devices, home batteries and car chargers to installers, sellers and homeowners.
+AMC|AMC runs movie theaters in the United States and other countries, where people watch new films on big screens.|It makes money from tickets, popcorn and drinks, and was founded more than 100 years ago, in 1920.
+OPEN|Opendoor buys homes from people through its website, fixes them up and sells them to new owners.|It tries to earn a little on each home, plus fees for services such as title and closing paperwork.
+VKTX|Viking Therapeutics is working on new medicines that help people lose weight and treat liver disease.|It has no products to sell yet, so its value depends on test results for its drugs.
+M|Macy's runs big department stores and websites that sell clothes, makeup, perfume and things for the home.|It also owns the fancier Bloomingdale's and the beauty chain Bluemercury, and earns money from store credit cards.
+CTVA|Corteva makes products that help farmers protect their crops from weeds, insects and plant diseases.|It sells them to farmers around the world, and in 2026 it split off its seed business as Vylor.
+WHR|Whirlpool makes washing machines, fridges, ovens, dishwashers and kitchen mixers for homes.|It sells them through stores and builders under names like Whirlpool, KitchenAid and Maytag.
+RUN|Sunrun puts solar panels and batteries on people's homes across the United States.|It often keeps owning the systems, and families pay it every month for the power.
+BBWI|Bath & Body Works sells soaps, body lotions, sprays and scented candles in its own stores and online.|Most of its US sales come from members of its loyalty club, who come back again and again.
+SFM|Sprouts runs grocery stores that focus on fresh fruit, vegetables, organic food and healthy snacks.|It makes money with items that normal supermarkets often lack, and about a quarter carry its own brand.
+FSLY|Fastly runs computers around the world that help websites, videos and apps load quickly and stay safe.|It earns money when companies pay to send their online traffic through its network and block attacks.
+DNN|Denison Mines looks for uranium in Canada, the metal that nuclear power plants use as fuel.|It is building its first big mine, Phoenix, and hopes to earn money by selling the uranium.
+AEHR|Aehr makes machines that heat and stress computer chips to find the weak ones before they are used.|It earns money by selling these machines and the special holders that customers need for each new chip.
+GAP|Gap sells everyday clothes for adults and kids under the names Old Navy, Gap, Banana Republic and Athleta.|It makes money from its own shops and websites, and partners run more stores in other countries.
+WOLF|Wolfspeed makes special computer chips that control electricity in electric cars, chargers and big machines.|It grows its own silicon carbide, a very hard material, and sells both the material and finished chips.
+KSS|Kohl's runs big stores across the United States that sell clothes, shoes, beauty products and things for the home.|It makes money from store and website sales, and also from shoppers who use its own credit card.
+ALK|Alaska Air Group flies people and cargo on Alaska Airlines, Hawaiian Airlines and smaller regional planes.|It earns money from tickets, cargo and its loyalty program, with Seattle as its main home.
+GLXY|Galaxy helps big investors buy, sell and borrow digital money such as Bitcoin, and it builds giant computer centers in Texas.|It earns money from trading, loans and fees, and wants to earn rent from AI companies that use its computer centers.
+WU|Western Union helps people send money to family and friends in other countries, through shops, a website and a phone app.|It earns a fee on each transfer and a little extra when it changes one country's money into another's.
+WEN|Wendy's is a fast food chain that sells burgers, chicken, fries and its famous Frosty desserts in about 7,400 restaurants.|Other owners run about 95% of the restaurants and pay Wendy's fees, so it does not have to cook every burger itself.
+KVYO|Klaviyo makes software that helps online shops send the right email or text message to the right customer.|Shops pay a regular fee to use it, and about 211,000 customers do so, from tiny stores to big brands.
+UEC|Uranium Energy takes uranium out of the ground in Wyoming and Texas, and uranium is the fuel for nuclear power plants.|It earns money by selling uranium at market prices, and it stores 1.7 million pounds to sell later.
+UPST|Upstart uses a smart computer program to decide who can get a loan for things like bills, a car or a home.|Banks and investors supply much of the money, and Upstart earns fees for finding borrowers and handling their loans.
+KLAR|Klarna is a payment app and bank that lets shoppers pay right away, later, or in small parts over time.|Shops pay it a fee for each sale, and it also earns money from interest, ads and paid memberships.
+AEO|American Eagle sells jeans, tops and underwear to teens and young adults in its own stores and online.|It earns money on each item sold, and its Aerie brand for comfy underwear and activewear is growing fastest.
+MAT|Mattel makes toys children know well, like Barbie dolls, Hot Wheels cars, Fisher-Price baby toys and UNO cards.|It earns money by selling toys to stores, and by letting others use its characters in films and games.
+SG|Sweetgreen runs fast restaurants across the United States that serve salads, warm bowls, plates and wraps.|It earns money on each meal, and most digital orders are changed by customers to fit their own taste.
+BP|BP finds oil and gas around the world and sells fuel at its own gas stations.|It earns money from pumping, trading and refining oil, so it makes more when energy prices are high.
+ENB|Enbridge moves oil and natural gas through giant pipelines across Canada and the United States.|It works like a toll road for energy, and it also brings gas to millions of homes.
+PBR|Petrobras is Brazil's state-controlled oil company and pumps oil from deep under the sea.|It earns money by selling oil, gas and fuels, mostly from a few giant fields off Brazil's coast.
+BMO|BMO is a big Canadian bank that keeps people's savings and lends money in Canada and the United States.|It earns money from interest on loans, from fees, and from helping people and companies invest.
+GSK|GSK makes medicines and vaccines that help people fight illnesses such as shingles, asthma, HIV and cancer.|It earns money by selling these products around the world and uses part of it to discover new ones.
+BNS|Scotiabank is a large Canadian bank that keeps people's savings and lends money for homes, cars and businesses.|It earns interest and fees, and unlike most rivals it also runs banks in Mexico, Peru, Chile and the Caribbean.
+CNQ|Canadian Natural pulls oil and natural gas out of the ground, mostly in Western Canada.|It sells that fuel around the world, and its oil sands fields can keep producing for decades.
+EQNR|Equinor is a Norwegian company that gets oil and natural gas from under the sea and also builds wind farms.|It makes most of its money by selling that oil and gas, and the Norwegian state is its largest owner.
+CM|CIBC is a big Canadian bank where people save money, borrow for homes and use credit cards.|It earns money from interest on loans and from fees for investing, trading and everyday banking.
+AEM|Agnico Eagle digs gold out of the ground in Canada, Australia, Finland and Mexico.|It earns money by selling that gold for much more than it costs to dig up.
+ING|ING is a big Dutch bank where people and companies save, borrow and pay.|It earns money from interest on loans and from fees, mostly in Europe.
+BAM|Brookfield looks after money for big investors and uses it to buy things like power plants, pipelines and buildings.|It earns yearly fees for managing that money, plus extra pay when investments do well.
+ITUB|Itaú is a big bank in Brazil that keeps people's money safe and gives loans, cards and insurance.|It earns money from interest on loans, and from fees on cards, payments, insurance and investments.
+NGG|National Grid owns the wires and pipes that bring electricity and gas to homes in Britain and the northeastern United States.|Customers pay it through their bills, and government regulators decide how much it is allowed to charge.
+CP|Its freight trains carry grain, cars, fuel and containers across Canada, the United States and Mexico.|Customers pay it to move goods, and its own track links all three countries.
+SU|Suncor digs oil out of sandy ground in Canada and turns it into fuel for cars, trucks and planes.|It earns money at every step, from pumping the oil to refining it and selling fuel to drivers.
+RACE|Ferrari builds some of the fastest and most famous sports cars in the world.|It makes few cars on purpose, so people wait in line and pay very high prices.
+E|Eni finds and pumps oil and natural gas, and sells fuel, power and heat to homes and businesses.|It earns money from every step, from wells at sea to fuel stations, and also runs green energy businesses.
+AMX|América Móvil runs mobile phone, internet and television services for people and companies across Latin America.|It earns money from monthly plans and prepaid phone use, and it also sells phones and computers.
+RELX|RELX sells information and smart computer tools to lawyers, scientists, doctors and insurance companies.|It earns money from data and software that customers need every day, and it also runs big trade shows.
+CNI|Canadian National runs long freight trains that carry grain, oil, cars and other goods across Canada and the United States.|Companies pay it to move their goods, and few others own tracks along the same routes.
+BN|Brookfield owns and runs big things like power plants, buildings, roads and whole companies around the world.|It earns money from those assets and from fees for investing other people's money.
+ARGX|argenx makes medicines for people whose immune system attacks their own body by mistake.|It earns money mainly by selling Vyvgart, a drug for muscle weakness and nerve illnesses.
+TRP|TC Energy runs giant pipelines that carry natural gas across Canada, the United States and Mexico.|Customers pay to move and store gas, often under long contracts, and it also owns power plants.
+TAK|Takeda makes medicines for stomach illnesses, rare diseases, cancer, sleep problems and more.|It earns money by selling its medicines around the world and by teaming up with smaller labs.
+BCS|Barclays is a big British bank that looks after money, lends it and helps companies make deals.|It earns interest on loans and cards, plus fees from trading, advice and managing wealth.
+ASX|ASE puts finished computer chips into protective packages and tests whether they work.|Chip companies pay it for this work, and AI chips need its most advanced and best-paid packaging.
+LYG|Lloyds is a big British bank where people keep money, borrow for homes and buy insurance.|It earns money by charging more interest on loans than it pays to savers, plus fees.
+MFC|Manulife sells life insurance and helps people save for when they stop working.|It earns money from insurance payments and from fees on savings, in Canada, Asia and the US under the name John Hancock.
+DB|Deutsche Bank is Germany's big bank, and it keeps people's money safe and lends it to others.|It earns interest on loans and fees for trading, business deals and managing savings around the world.
+WPM|Wheaton gives mining companies money early and later gets some of their gold and silver at a low price.|It then sells that metal at the normal market price and keeps the difference, without running any mines itself.
+NWG|NatWest is a large British bank that keeps people's savings and lends money for homes and businesses.|It makes money by charging more interest on loans than it pays on savings.
+B|Barrick digs up gold and copper from big mines in several parts of the world.|It makes money when the metal sells for more than it costs to dig out.
+IMO|Imperial Oil digs up oil in Canada and turns it into fuel for cars, trucks and planes.|It earns money at every step, from oil sands to Esso and Mobil branded fuel.
+DEO|Diageo makes famous drinks for adults, such as Guinness beer, Johnnie Walker whisky and Smirnoff vodka.|It makes money because people pay more for brands they know, in shops and bars worldwide.
+ONC|BeOne makes medicines that help people fight cancer, mostly cancers of the blood.|It earns money by selling its drugs, led by the pill BRUKINSA, and spends heavily on finding new ones.
+CCEP|This company fills and delivers bottles and cans of Coca-Cola, Fanta and Sprite in Europe and the Pacific region.|It buys the right to use the Coke brands, then earns money on every drink sold to shops and restaurants.
+CVE|It pumps oil and gas, mostly in Canada, and turns part of it into gasoline and diesel.|It earns money by selling oil and fuel, and it does both the pumping and the refining.
+FNV|Franco-Nevada gives mining companies money and in return gets a share of the gold and silver they dig up.|It does not run mines itself, so it has few costs and keeps most of its sales as profit.
+NOK|Nokia makes the gear that carries phone calls and internet traffic around the world.|It sells equipment and software to phone companies, and it also earns fees from its inventions.
+INFY|Infosys builds and runs computer systems for big companies all over the world.|It earns money by renting out the skills of its many engineers, most of them working from India.
+HMC|Honda makes cars, motorcycles, lawn mowers and even small jets that are sold all over the world.|It earns money by selling vehicles and spare parts, and by lending money to people who buy them.
+TEVA|Teva makes medicines, mostly cheaper copies of well-known drugs, for people around the world.|It earns money from huge numbers of low-cost medicines and from its own brand drugs.
+MT|ArcelorMittal digs up iron ore and turns it into steel for cars, buildings, machines and home appliances.|It earns money by selling steel, and making some of its own iron ore helps control costs.
+SE|Sea runs the Shopee shopping app, the Garena games business and the Monee money app, mostly in Southeast Asia.|It earns money from seller fees and ads, interest on loans, and things players buy inside games.
+TRI|Thomson Reuters gives lawyers, accountants and companies trusted information and software, and runs the Reuters news agency.|Most of its money comes from customers who pay regularly, so sales are steady.
+FER|Ferrovial builds and runs toll roads, airports and other big projects in North America and Europe.|It earns money from drivers' tolls, airport stakes and building work for governments and companies.
+WDS|Woodside finds gas and oil under the ground and sea, mostly in Australia, and sells it.|It cools gas into a liquid, so ships can carry it to buyers far away.
+VIK|Viking runs river and ocean cruises, mostly for English-speaking adults who love history and culture.|It earns money from tickets, tours and extras that guests buy before and during the trip.
+CHT|Chunghwa Telecom gives people in Taiwan mobile phone service, home internet and television.|Customers pay every month, and companies also pay it for cloud services and data centers.
+ABEV|Ambev makes beer, soft drinks and other beverages, with famous brands such as Brahma, Skol and Guaraná Antarctica.|It earns money by selling drinks to shops and bars, many of which order through its own online platform.
+VALE|Vale digs iron ore out of the ground in Brazil, and steel makers turn it into steel for cars and buildings.|It sells iron ore, nickel and copper by the shipload and owns railways and ports to move them.
+HLN|Haleon makes everyday health products such as Sensodyne toothpaste, Advil pain pills and Centrum vitamins.|It earns money each time a shop sells one of its trusted brands, in countries all over the world.
+BIP|Brookfield Infrastructure owns big things people need, such as pipelines, railways, toll roads, power lines and data centers.|It makes money from fees and long contracts, then sells older assets to buy new ones.
+STM|STMicroelectronics makes small computer chips and sensors that go into cars, phones, factories and data centers.|It designs and builds its own chips, and sells them to more than 200,000 customers.
+SLF|Sun Life sells insurance and looks after people's savings in Canada, the US and Asia.|It collects payments for policies, invests that money, and earns fees for managing funds.
+INSM|Insmed makes medicines for people with serious and rare lung diseases.|It earns money by selling the drugs Arikayce and Brinsupri, and it is being bought by Sanofi.
+RVMD|Revolution Medicines makes pills that fight cancers caused by a broken gene switch called RAS.|It earns money by selling Rasonque, its first approved drug, while it tests several others.
+KB|KB is one of South Korea's biggest banks, where people save money and get loans for homes.|It earns interest on loans, plus fees from credit cards, insurance, and buying and selling stocks.
+ALC|Alcon makes contact lenses, eye drops and the tools doctors use to fix cloudy or sick eyes.|It earns money again and again, because lenses, drops and surgery supplies get used up and bought again.
+FMX|It runs thousands of OXXO corner shops and bottles Coca-Cola drinks across Latin America.|It earns a little on each drink, snack, medicine and tank of fuel sold, many times a day.
+VOD|Vodafone runs mobile phone and internet networks in Germany, the UK, Turkey, South Africa and other countries.|People and companies pay it every month, and its M-PESA service lets Africans send money by phone.
+IX|ORIX is a Japanese company that lends money, leases cars and planes, and sells insurance.|It earns from fees, rent and interest, and it also owns buildings, green power plants and whole companies.
+QSR|It owns the fast food brands Burger King, Tim Hortons, Popeyes and Firehouse Subs.|Most restaurants belong to other people, who pay the company fees and rent from what they sell.
+ERIC|Ericsson makes the antennas, radios and software that let mobile phones connect to a network.|It earns money by selling network gear to phone companies, then keeping it running and up to date.
+GMAB|Genmab is a Danish company that makes medicines from antibodies to fight cancer.|It earns money from its own drugs and gets a share of sales from drugs sold by big partners.
+GFI|Gold Fields digs gold out of the ground in South Africa, Ghana, Australia, Peru, Canada and Chile.|It earns money by selling that gold, so it does best when the gold price is high.
+TEAM|Atlassian makes online tools like Jira, Confluence and Trello that help teams plan and share their work.|Companies pay regular fees to use the tools, and the firm now adds AI helpers to them.
+TS|Tenaris makes strong steel pipes that energy companies use to drill wells and move oil and gas.|It sells pipes and services around the world, including special joints for very hot or deep wells.
+UMC|UMC is a Taiwanese company that makes computer chips that other companies have designed.|It is paid for each batch of chips and focuses on proven technology for phones, cars and gadgets.
+NTR|Nutrien digs up and makes plant food that helps farmers grow more crops.|It sells this plant food, seeds and crop care products, many through its own farm stores.
+PBA|Pembina owns pipes, tanks and plants that move and clean oil and gas in Canada.|Customers pay it fees to use them, so much of its income is steady.
+FTS|Fortis brings electricity and natural gas to homes and businesses in Canada, the United States and the Caribbean.|Customers pay regular bills, and officials set prices that let it earn a fair profit on its networks.
+SHG|Shinhan is a large South Korean group with a bank, credit cards, insurance and a business for trading stocks.|It earns money from interest on loans and from fees, so it does not rely on banking alone.
+CQP|The company cools natural gas until it turns liquid, so ships can carry it across the sea.|Customers sign long contracts and pay fees to use its huge Sabine Pass plant in Louisiana.
+PUK|Prudential sells life and health insurance and savings plans to families in Asia and Africa.|It collects regular payments from customers, invests the money and keeps part of the gains and fees.
+BSP|Bending Spoons is an Italian company that buys well-known apps and websites, such as Evernote, AOL and Eventbrite.|It improves them, cuts their costs and earns money from subscriptions, ads and fees.
+RYAAY|Ryanair is a low-cost airline that flies people between hundreds of places around Europe.|It sells cheap tickets, keeps planes full, and earns extra money from snacks, car hire and travel insurance.
+VG|Venture Global cools natural gas until it turns liquid, so ships can carry it overseas.|It sells this gas to other countries, often with deals that last 20 years.
+CLS|Celestica designs and builds the computers and network boxes that fill giant data centers.|Big cloud companies pay it to design, make and deliver this equipment.
+PHG|Philips makes machines that help doctors look inside the body, plus toothbrushes and shavers for your home.|It earns money by selling the machines and by looking after them for hospitals for years.
+BAP|Credicorp is the biggest finance group in Peru, with banks, insurance, pensions and a popular payment app.|It earns interest on loans and fees from payments, and its Yape app has 17 million monthly users.
+AER|AerCap owns a huge number of airplanes, engines and helicopters and rents them to airlines around the world.|Airlines pay rent every month, and AerCap also earns money when it sells older planes for a good price.
+NMR|It is a big Japanese firm that helps people and companies invest, trade and raise money.|It earns fees from managing savings, trading stocks and bonds, and advising companies on deals.
+BEP|Brookfield Renewable owns dams, wind farms and solar parks that make electricity without burning coal or oil.|It sells the power to customers, and also sells parts of its plants to raise money for new ones.
+EC|Ecopetrol is Colombia's biggest oil company, and it pumps, moves and refines oil and gas.|It earns money from fuel, and it also owns power lines and toll roads in several countries.
+BBD|Bradesco is a big bank in Brazil that keeps people's savings, makes loans and offers credit cards.|It earns money from interest and fees, and it also sells life, health, car and pension insurance.
+IHG|IHG is the company behind hotel names such as Holiday Inn, Crowne Plaza and InterContinental.|Most hotels belong to other owners, who pay IHG fees to use its brands and booking system.
+TECK|Teck digs copper and zinc out of the ground in the Americas.|It earns money by selling these metals to factories, and copper is its biggest business.
+THC|Tenet runs hospitals and same-day surgery centers in the United States, where doctors treat and operate on patients.|Patients, insurance companies and government programs pay for the care, and its surgery centers are growing.
+FTI|TechnipFMC builds and installs the pipes and machines that bring up oil and gas from under the sea.|It earns money from large projects, and from looking after the equipment for many years.
+AMRZ|Amrize makes cement, concrete and roofing that builders use for roads, homes and offices in North America.|It earns money by selling these materials, and became its own company in June 2025.
+GH|Guardant Health makes blood tests that can find cancer and help doctors choose the right treatment.|It earns money for each test, and drug makers also pay to use its data.
+KOF|Coca-Cola FEMSA fills, sells and delivers Coca-Cola drinks in Mexico, Brazil and other Latin American countries.|It earns money on every bottle it sells to shops, restaurants and homes.
+USFD|US Foods delivers food and kitchen supplies to restaurants, hospitals, schools and hotels across the United States.|It buys in huge amounts, sells at a small markup and offers an app for easy ordering.
+XPO|XPO drives goods in trucks for many companies, often putting several customers' freight in one truck.|It charges for each shipment and earns more when its trucks and terminals are full.
+CIB|Grupo Cibest owns Bancolombia, a large bank in Colombia, and the popular money app Nequi.|It earns money from interest on loans and from fees for cards, payments and investments.
+KGC|Kinross digs gold out of mines in the US, Brazil, Chile, Canada and Mauritania.|It earns money by selling gold for more than it costs to dig, and it also sells some silver.
+RCI|Rogers connects Canadians with mobile phones, home internet and TV, and it owns sports teams.|Customers pay a monthly bill, and the company also earns from tickets, sports shows and advertising.
+BNTX|BioNTech is a German company that helped create one of the first Covid vaccines and now works on cancer drugs.|It earns money mainly from the Covid vaccine and spends much of it on testing new cancer medicines.
+VIV|Telefônica Brasil connects people across Brazil with mobile phones, home internet and television.|It earns money from monthly bills and from extra digital services for families and businesses.
+ITT|ITT makes pumps, brake pads and connectors that go into factories, cars, trains and planes.|It earns money by selling these parts and then the spare parts that keep them working.
+CHKP|Check Point makes digital guards that keep hackers out of company computers, phones and networks.|It earns money from firewall boxes and from yearly subscriptions for protection.
+WIT|Wipro is a company from India that builds and looks after computer systems for other companies.|It charges clients for the work of about 240,000 people, many of them based in India.
+SNX|TD SYNNEX moves computers, phones and software from the companies that make them to the shops and firms that sell them.|It earns a small profit on huge sales, and its Hyve unit builds computer systems for cloud giants.
+APG|APi Group puts in and checks fire sprinklers, alarms, security systems and elevators in buildings.|Safety rules mean this gear must be checked often, so customers keep coming back and paying.
+BCE|It sells phone, internet and TV service to homes and businesses across Canada under the Bell name.|Customers pay a bill every month, and it also owns TV channels and is building data centers.
+LPLA|LPL gives thousands of independent money advisors in America the tools they need to help families save and invest.|It earns fees on the money those advisors look after, and interest on the cash that clients keep there.
+BCH|Banco de Chile is a large bank that keeps people's savings and lends money in Chile.|It earns interest on home, card and business loans, plus fees for insurance, payments and investments.
+MEDP|Medpace tests new medicines and medical devices on volunteers for the companies that invent them.|Drug makers pay it to plan and run the whole test, from the first patient to the final report.
+BSBR|Santander Brasil is a large bank in Brazil that serves families, shops and big companies.|It earns money by lending, and by charging for cards, insurance and help with big business deals.
+WMG|Warner Music finds singers and bands and sells their songs around the world.|It earns money each time its songs are streamed, sold or used in films and shows.
+AS|Amer Sports makes outdoor jackets, running shoes, skis, tennis rackets and balls under names like Arc'teryx, Salomon and Wilson.|It earns money by selling this gear in shops and online, and its well-known brands can charge high prices.
+GIB|CGI helps companies and governments build, fix and run their computer systems.|It earns money from projects and from long contracts to look after those systems.
+WES|Western Midstream runs pipes and plants that collect and clean natural gas, oil and water from wells.|Energy producers pay it fees to move and treat these, and it passes much cash to owners.
+PFGC|Performance Food Group delivers food and supplies to restaurants, schools, shops and convenience stores.|It buys in huge amounts, sells at a small markup and earns a little on every box.
+PAA|Plains moves and stores oil through long pipes, tanks, trucks and trains in the US and Canada.|It earns fees for moving and storing oil and passes much of that cash to its owners.
+GFL|GFL picks up trash and recycling from homes and businesses in Canada and the United States.|It earns fees for pickup, sorting and landfill space, and grows by buying smaller waste companies.
+SBS|Sabesp brings clean water to homes in São Paulo, Brazil, and takes away the dirty water.|Customers pay monthly bills, and a regulator decides how high those bills may be.
+SAIL|SailPoint makes software that decides which people and computer programs may open a company's files and systems.|It earns money from yearly subscriptions, and now also helps companies control their AI helpers.
+ASND|Ascendis makes medicines for rare illnesses, such as when a child's body does not make enough growth hormone.|Its special method releases medicine slowly in the body, so some patients need fewer shots.
+KSPI|Kaspi.kz runs a popular app in Kazakhstan for paying bills, shopping online and borrowing money.|It earns fees from shops, interest on loans and a share of what people buy in the app.
+BBIO|BridgeBio makes medicines for people born with rare diseases that are caused by faulty genes.|It earns most of its money from Attruby, a pill for a serious heart disease.
+PKX|POSCO makes steel in South Korea for cars, ships, buildings and machines all over the world.|It also sells gas, builds big projects and makes materials that go into rechargeable batteries.
+RBC|RBC Bearings makes small, strong parts that help planes, submarines and machines move smoothly.|It earns money by selling exact parts that few others can make well.
+EXEL|Exelixis makes pills that fight cancers that are hard to treat, such as kidney cancer.|It earns almost all its money from one drug, Cabometyx, and is testing a new one.
+WF|Woori is a big bank group in South Korea where people save money, borrow and use credit cards.|It makes money by lending at a higher rate than it pays savers, and from cards and insurance.
+NBIX|Neurocrine makes medicines for problems of the brain, nerves and hormones, such as body movements people cannot control.|It earns money by selling three main drugs and uses about a third of sales to look for new ones.
+RBA|RB Global runs auctions where people buy and sell used trucks, diggers, farm machines and crashed cars.|It takes a fee on each sale, so it earns more when more goods change hands.
+GKOS|It makes tiny implants and medicines that treat eye diseases such as glaucoma.|It sells them to eye doctors and hospitals, and one implant slowly releases medicine inside the eye.
+JLL|JLL helps companies and investors rent, buy, sell, build and take care of offices, warehouses, shops and hotels worldwide.|It earns fees on deals, and steady money for running buildings day after day for its clients.
+ULS|UL Solutions tests things like toasters, batteries and robots to check that they are safe.|Companies pay it for tests and for the right to show the well-known UL mark.
+YPF|YPF is Argentina's big energy company: it drills for oil and gas and runs many fuel stations.|It earns money by turning its own oil into fuel, and it wants to ship gas to other countries.
+TU|TELUS gives people in Canada mobile phone service, home internet and television.|It earns money from monthly bills, and it also runs health services and customer help for other companies.
+CACI|CACI builds technology and gives expert help to the US military and spy agencies.|It earns money from long government contracts, such as cyber defense and tools that stop enemy drones.
+ICLR|ICON runs tests of new medicines on people for drug companies, to see if they are safe and work.|Drug makers pay it for planning studies, finding patients and checking the results, so they need fewer workers of their own.
+EMA|Emera makes and delivers electricity and gas to homes and businesses in Canada, Florida and the Caribbean.|Customers pay monthly bills at prices that officials must approve, so its income is fairly steady.
+ARMK|Aramark cooks meals and cleans buildings for schools, hospitals, offices, stadiums and prisons.|Customers sign contracts with it, and its huge size helps it buy food and supplies more cheaply.
+MGA|Magna makes parts for cars, such as seats, doors, mirrors and cameras, and even builds whole cars.|It earns money by selling these parts and services to big carmakers around the world.
+WCC|Wesco delivers cables, lights, electrical parts and network gear to builders, factories, power companies and data centers.|It buys goods from many makers, sells them for a bit more and helps customers manage supplies.
+COKE|Coca-Cola Consolidated is the largest Coca-Cola bottler in the United States, and it makes and delivers the drinks.|It earns money by selling drinks to stores, restaurants and vending machines in 14 states and Washington, D.C.
+JBS|JBS turns cattle, pigs and chickens into meat and ready meals for shops and restaurants around the world.|It earns a small profit on each pound of meat, but it sells a huge amount.
+LAMR|Lamar owns billboards and other signs along roads, at airports and on buses in the United States and Canada.|It earns money by renting this space to companies, and it has more than 5,900 digital billboards.
+CSL|Carlisle makes roofs, insulation and waterproof layers that keep buildings dry and warm.|It earns much of its money when old roofs on shops, schools and offices must be replaced.
+CLH|Clean Harbors collects dangerous waste, cleans up spills and recycles used motor oil.|Factories, garages and governments pay it, because few companies own the special sites needed for this work.
+PS|Pershing Square is a company that invests money for others, led by the well-known investor Bill Ackman.|It earns fees for managing the money, and more when its few large stock picks do well.
+MAIR|Madison Air makes fans, heaters, air filters and cooling machines that keep indoor air clean and comfortable.|It sells brands like Big Ass Fans and AprilAire to homes, factories, hospitals and data centers.
+KYMR|Kymera is creating pills that help the body clear away proteins that make people sick.|It has no medicine for sale yet and lives on money from investors and partners.
+JAZZ|Jazz makes medicines for sleep problems, epilepsy and cancer.|It earns most from drugs for rare diseases, where there are few other treatments.
+AHR|American Healthcare REIT owns homes for older people, nursing homes and doctors' buildings.|It earns money from rent and from running senior homes, and pays part of it out to shareholders.
+BSAC|This is a big bank in Chile where people and companies save money, borrow and pay with cards.|It earns interest on loans and fees on cards, insurance and investments, and it keeps its costs very low.
+TIGO|Millicom sells mobile phone, internet and TV service in Latin America under the name Tigo.|Customers pay every month, and people can also use their phones to send money and pay bills.
+LTM|It flies people and cargo across South America and to other parts of the world.|It earns money from tickets, cargo and a loyalty program with 58 million members.
+SUI|Sun Communities owns hundreds of neighborhoods for factory-built homes and parks for campers in the US and Canada.|It earns rent every month from people who place their home or camper on its land.
+EMBJ|Embraer is a Brazilian company that builds small passenger jets, private jets and military planes.|It earns money by selling planes and then by fixing and servicing them for many years.
+WPC|W. P. Carey is a landlord that owns warehouses, factories and shops in the United States and Europe.|Companies rent the buildings for many years, pay most of the running costs, and the rent goes up over time.
+CNH|CNH makes tractors, harvesters and digging machines under names like Case IH and New Holland.|It earns money by selling machines and parts, and by lending money to the farmers and builders who buy them.
+TSEM|Tower makes special computer chips that other companies design, for phones, cars and data centers.|It earns money for each chip wafer it makes, and its light-based chips for AI are growing fastest.
+JHX|James Hardie makes strong cement boards for the outside of houses, plus decks, railings and shade roofs.|It sells to builders and homeowners, and its boards do not rot like wood.
+BTSG|BrightSpring brings medicine, nurses and therapy to people in their homes and communities.|It earns most of its money from its pharmacies, and the rest from care at home.
+LOGI|Logitech makes computer mice, keyboards, webcams, headsets and gaming gear used at home, work and school.|It earns money by selling these gadgets through stores, websites and business partners worldwide.
+LECO|Lincoln Electric makes machines, wire and robots that join pieces of metal together by welding.|It sells the machines once, and customers keep coming back for wire, rods and other supplies.
+SQM|SQM takes lithium, iodine and plant food out of the ground in Chile.|It sells lithium to makers of batteries, iodine for medical uses and special plant food to farmers.
+PAAS|Pan American digs silver and gold out of mines in Canada and Latin America.|It sells the metals at market prices, so its profit jumps or drops with silver and gold.
+MOD|Modexus makes machines that keep computers, buildings and engines from getting too hot.|It sells cooling systems, and big data centers full of AI computers are its fastest growing customers.
+SITM|SiTime makes tiny silicon parts that work like a heartbeat and keep electronic devices on time.|It earns money by selling them for AI data centers, phones, cars and many other machines.
+RNR|RenaissanceRe insures other insurance companies, so they can pay when a hurricane or earthquake hits.|It collects payments up front, invests that money, and does best in years with few disasters.
+AMH|American Homes 4 Rent owns over 61,000 houses and rents them to families across the United States.|It collects rent every month and also builds new houses made for renting.
+TRU|TransUnion keeps records of how well people pay their bills and turns them into credit reports and scores.|Banks, insurers and shops pay for this data to decide who gets a loan and to stop fraud.
+SNN|Smith & Nephew makes new knees and hips, tools for surgery and products that help wounds heal.|It earns money by selling them to hospitals and clinics in many countries.
+KEP|Korea Electric Power makes electricity and brings it to homes and factories in South Korea.|It earns money from power bills, but the government has a big say in the price.
+CR|Crane makes important parts for airplanes, and valves and pumps for factories.|It sells parts that must not fail, and earns more when customers need spare parts.
+SGI|Somnigroup makes and sells beds, with names like Tempur-Pedic, Sealy and Stearns & Foster.|It makes the mattresses and also sells them in its own shops, such as Mattress Firm in America.
+PEN|Penumbra makes thin tubes and pumps that doctors use to pull dangerous blood clots out of the body.|It earns money by selling these tools to hospitals, and Boston Scientific has agreed to buy the company.
+ELAN|Elanco makes medicines and vaccines that keep dogs, cats, cows, pigs and chickens healthy.|It sells to vets, farmers and pet owners, who buy many of its flea, tick and worm products again and again.
+CCK|It makes metal cans for drinks and food, plus straps and film that protect goods in shipping.|It sells billions of cans to big drink brands, usually near their factories around the world.
+CX|Cemex makes cement, concrete, sand and gravel that builders use for houses, roads and bridges in many countries.|It earns money by selling these heavy materials from its own plants, quarries and trucks near the building sites.
+PAC|This company runs 12 airports in Mexico and two in Jamaica, including Guadalajara and Los Cabos.|It earns fees from airlines and passengers, plus rent from shops, restaurants and parking.
+FLUT|Flutter runs sports betting and online casino games, with brands like FanDuel, Paddy Power and PokerStars.|It earns money because players, taken together, lose a little more than they win.
+MKSI|MKS makes lasers, gas controls, chemicals and other key parts that factories need to build computer chips.|It earns money from selling equipment, and again when customers keep buying the chemicals that go with it.
+EHC|Encompass Health runs hospitals that help people get strong again after a stroke or serious injury.|It earns money for each patient it treats, and much of that is paid by Medicare.
+RTO|Rentokil gets rid of rats, insects and other pests, and also keeps washrooms and workplaces clean.|Customers pay for regular visits again and again, which brings in steady money all year.
+FRO|Frontline owns about 80 large ships that carry oil and fuel across the world's oceans.|It rents the ships out for daily prices and pays most of its profit to shareholders.
+JAN|Janus Living owns homes where older people live and get help with daily life.|It earns money from what residents pay, and it focuses only on senior homes in the United States.
+MICC|Magnum makes ice cream that is sold around the world, such as Magnum, Ben & Jerry's and Cornetto.|It earns money from shops, kiosks and supermarkets, and its famous brands let it ask higher prices.
+AEG|Aegon sells life insurance and helps people save for when they stop working.|It works mostly in the US, under the Transamerica name, and earns fees and returns on savings.
+SKM|SK Telecom gives people in South Korea mobile phone service, fast internet and TV.|Customers pay every month, and the company is now also building AI services and data centers.
+HALO|Halozyme makes a special helper that lets medicine go in as a quick shot under the skin.|Large drug companies pay it a share of their sales when they use this helper in their medicines.
+RIG|Transocean owns giant floating rigs that drill for oil and gas deep under the sea.|Oil companies pay it a daily fee to use the rigs and their crews, often for years.
+RDY|Dr. Reddy's is an Indian company that makes low-cost copies of well-known medicines.|It sells pills and shots in the US, India, Europe and Russia, and also makes ingredients for other drug makers.
+TLK|Telkom Indonesia connects people in Indonesia with mobile phones, home internet and TV.|Customers and companies pay it for calls, data and cables, and the Indonesian state is in control.
+FRHC|Freedom Holding lets people in Kazakhstan and nearby countries buy stocks, use a bank and get insurance.|It earns money from trading fees, interest on loans and insurance payments.
+WSE|Wise is an app that lets people send, hold and spend money in different countries and currencies.|It charges small, clear fees, and banks can also use its network to move money.
+TOL|Toll Brothers builds and sells large, fancy homes in many parts of the United States.|It makes money on each home and on the extras that buyers pick, such as nicer kitchens.
+WTS|Watts makes valves and other parts that keep water safe and flowing in buildings.|It sells to builders and plumbers, and now also to large data centers.
+ENSG|Ensign runs homes where nurses and therapists look after older people and patients who are getting better.|It often buys weak nursing homes, improves them, and is paid for each patient's care.
+NXT|Nextpower makes machines that turn solar panels to follow the sun, so they make more electricity.|It sells these trackers and smart software to the companies that build and run very large solar farms.
+RGEN|Repligen makes the filters and tools that factories use to produce medicines from living cells.|Many of its products are used up and must be bought again, so drug makers keep ordering.
+AGI|It digs gold out of mines in Canada and Mexico and looks for more gold nearby.|It earns the difference between the world gold price and what it costs to dig up each ounce.
+MLI|Mueller makes copper pipes, brass parts and fittings that carry water and cool air inside homes and buildings.|It buys metal, shapes it into parts and sells them to plumbers' suppliers, stores and air conditioner makers.
+PAYC|Paycom makes software that helps companies pay their workers and hire new ones.|Customers pay regular fees, and the software does much of the payroll work on its own.
+GGG|Graco makes machines that spray paint and pump thick liquids for painters, builders and factories.|It earns money selling sprayers and pumps, and customers come back for spare parts as they wear out.
+FMS|Fresenius Medical Care cleans the blood of people whose kidneys no longer work well.|It earns money from its dialysis clinics, and by making the machines and supplies that clinics and hospitals use.
+INIO|Innio makes big gas engines that create electricity for data centers, factories and towns.|It earns money by selling the engines and then fixing and servicing them for many years.
+ALKS|Alkermes makes medicines for people with addiction, serious mental illness and sleep problems.|It earns money by selling these medicines, and it is testing a new pill that helps very sleepy people stay awake.
+RRX|Regal Rexnord makes electric motors, gears, bearings and other parts that make machines move.|It sells them to factories, plane makers, builders and data centers in many parts of the world.
+GRAB|Grab is a phone app for ordering rides, food and groceries in eight Southeast Asian countries.|It earns a fee on each order and also makes money from ads, payments and loans.
+SOLS|Solstice makes special chemicals, such as cooling gases for air conditioners and materials for computer chips.|It sells them to factories and also prepares uranium for nuclear power plants under long contracts.
+EQX|Equinox Gold digs gold out of the ground at mines in the Americas.|It makes money when gold sells for more than it costs to dig up, and it grew by joining with Orla Mining.
+ENLT|Enlight builds and runs wind farms, solar parks and big batteries in Israel, Europe and the United States.|It earns money by selling the electricity, often through long contracts with set prices.
+SUZ|Suzano grows trees in Brazil and turns them into pulp, the soft material for paper and tissues.|It sells this pulp to paper makers around the world and also makes its own paper and tissue.
+GMED|Globus Medical makes screws, rods, artificial joints and robots that help doctors repair bones and backs.|It earns money each time hospitals buy its implants and tools, and spine surgery is its main field.
+AIT|Applied Industrial Technologies sells parts that keep factory machines running, such as bearings, belts, pumps and motors.|It earns money on each part and also by repairing machines and building custom systems for factories.
+KRYS|Krystal Biotech makes medicines that bring a healthy gene to people with rare illnesses.|Its first product, Vyjuvek, helps heal the wounds of people whose skin is very fragile.
+TX|Ternium makes steel that goes into cars, buildings and home appliances, mainly in Mexico, Brazil and Argentina.|It makes money by selling steel, and it owns iron ore mines that feed its own factories.
+AR|Antero Resources drills for natural gas deep under the Appalachian hills in the eastern United States.|It sells that gas, plus fuels like propane and butane, to homes, factories and other countries.
+MDGL|Madrigal sells a pill for people whose livers are sick from too much fat.|All its sales come from this one drug, called Rezdiffra.
+PSO|Pearson makes school exams, English tests and learning material for students around the world.|Schools, companies and students pay for its tests, online classes and digital books.
+ACM|AECOM plans and designs big things like bridges, water systems, airports and power lines.|Governments and companies pay for the know-how of its 52,000 people, from the first drawing to the finished job.
+LLYVK|Liberty Live is a company that owns a large piece of Live Nation, which runs concerts and sells tickets.|Its value goes up and down with Live Nation, and it also has smaller businesses tied to live events.
+ALSN|Allison makes automatic transmissions, the part that changes gears, for trucks, buses and army vehicles.|It sells them to vehicle makers and then earns more from spare parts and repairs for years.
